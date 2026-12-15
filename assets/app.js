@@ -1,0 +1,460 @@
+/* bank.in Birth & Death Registry — static, no deps */
+const state = {
+  stats: null, banks: [], hosts: [], byBank: new Map(),
+  tab: "census",
+  view: "banks",
+  q: "",
+  status: "all",
+  sort: "hosts-desc",
+  page: 1,
+  pageSize: 50,
+  expanded: null,
+};
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = (n) => Number(n).toLocaleString("en-IN");
+const STATUS_LABEL = { a: "alive", s: "silent", d: "dead" };
+
+async function init() {
+  const [stats, banks, hosts] = await Promise.all([
+    fetch("data/stats.json").then((r) => r.json()),
+    fetch("data/banks.json").then((r) => r.json()),
+    fetch("data/hosts.json").then((r) => r.json()),
+  ]);
+  state.stats = stats;
+  state.banks = banks;
+  state.hosts = hosts;
+  for (const h of hosts) {
+    if (!state.byBank.has(h.a)) state.byBank.set(h.a, []);
+    state.byBank.get(h.a).push(h);
+  }
+  renderHero();
+  syncControls();
+  renderCensus();
+  renderTimeline();
+  renderDeaths();
+  renderTrivia();
+  wire();
+}
+
+/* ---------- Hero & stat strip ---------- */
+function renderHero() {
+  const t = state.stats.totals;
+  $("#snapshot").textContent = state.stats.snapshot;
+  const strip = $("#stats-strip");
+  const defs = [
+    ["banks", fmt(t.banks), "banks", "", "census", "all"],
+    ["hosts", fmt(t.hosts), "hosts", "", "census", "hosts"],
+    ["alive", fmt(t.alive), "alive", "a", "census", "alive"],
+    ["silent", fmt(t.silent), "silent", "s", "census", "silent"],
+    ["dead", fmt(t.dead), "verified dead", "d", "census", "dead"],
+    ["signed", fmt(t.banks_signed), "banks signed", "", "census", "signed"],
+  ];
+  strip.innerHTML = defs.map(([cls, num, lbl, dotcls, tab, target]) => `
+    <button class="stat ${cls}" data-goto="${tab}" data-target="${target}">
+      <span class="num">${num}</span>
+      <span class="lbl">${dotcls ? `<i class="dot" style="background:var(--${dotcls === "a" ? "green" : dotcls === "s" ? "amber" : "red"})"></i>` : ""}${lbl}</span>
+    </button>`).join("");
+  strip.querySelectorAll(".stat").forEach((b) => b.addEventListener("click", () => {
+    const target = b.dataset.target;
+    if (target === "hosts") { switchTab("census"); setView("hosts"); return; }
+    switchTab("census"); setView("banks");
+    if (target === "signed") { state.status = "signed"; state.q = ""; }
+    else if (target === "alive" || target === "silent" || target === "dead") { state.status = target; state.q = ""; }
+    else { state.status = "all"; state.q = ""; }
+    state.page = 1;
+    syncControls();
+    renderCensus();
+  }));
+}
+
+/* ---------- Tabs ---------- */
+function switchTab(name) {
+  state.tab = name;
+  document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
+  document.querySelectorAll(".tab-panel").forEach((p) => { p.hidden = p.id !== `panel-${name}`; });
+}
+
+/* ---------- Census controls ---------- */
+function setView(v) {
+  state.view = v; state.page = 1;
+  if (v === "hosts" && state.pageSize === 50) state.pageSize = 100;
+  syncControls();
+  renderCensus();
+}
+
+function syncControls() {
+  document.querySelectorAll("#view-seg button").forEach((b) => b.classList.toggle("on", b.dataset.view === state.view));
+  $("#search").value = state.q;
+  $("#search").placeholder = state.view === "banks"
+    ? "Search 1,606 banks — domain, registrant, hostname…"
+    : "Search 18,054 hosts — domain, page title…";
+  const sel = $("#sort");
+  sel.innerHTML = state.view === "banks"
+    ? `<option value="hosts-desc">Most hosts</option>
+       <option value="name-asc">Name A→Z</option>
+       <option value="created-desc">Newest born</option>
+       <option value="created-asc">Oldest born</option>
+       <option value="first-desc">Newest in census</option>
+       <option value="first-asc">Earliest in census</option>`
+    : `<option value="name-asc">Name A→Z</option>
+       <option value="first-desc">Newest discovery</option>
+       <option value="first-asc">Earliest discovery</option>
+       <option value="status">Status</option>`;
+  sel.value = state.sort;
+  renderStatusChips();
+}
+
+function renderStatusChips() {
+  const box = $("#status-chips");
+  if (state.view === "banks") {
+    const b = state.banks;
+    const chips = [
+      ["all", "All", b.length],
+      ["alive", "Alive", b.filter((x) => x.a > 0).length],
+      ["silent", "Silent", b.filter((x) => x.a === 0 && x.dl === 0 && x.h > 0).length],
+      ["dead", "Has dead", b.filter((x) => x.dl > 0).length],
+      ["signed", "DNSSEC signed", b.filter((x) => x.sig).length],
+    ];
+    box.innerHTML = chips.map(([k, lbl, n]) =>
+      `<button class="chip ${state.status === k ? "on" : ""}" data-status="${k}">${lbl} <span class="n">${fmt(n)}</span></button>`).join("");
+  } else {
+    const h = state.hosts;
+    const c = { all: h.length, alive: 0, silent: 0, dead: 0 };
+    for (const x of h) c[STATUS_LABEL[x.s]]++;
+    const chips = [["all", "All", c.all], ["alive", "Alive", c.alive], ["silent", "Silent", c.silent], ["dead", "Dead", c.dead]];
+    box.innerHTML = chips.map(([k, lbl, n]) =>
+      `<button class="chip ${state.status === k ? "on" : ""}" data-status="${k}">${lbl} <span class="n">${fmt(n)}</span></button>`).join("");
+  }
+  box.querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => {
+    state.status = c.dataset.status; state.page = 1; renderStatusChips(); renderCensus();
+  }));
+}
+
+/* ---------- Census tables ---------- */
+function matches(q, fields) {
+  if (!q) return true;
+  const toks = q.toLowerCase().split(/\s+/).filter(Boolean);
+  const hay = fields.join(" ").toLowerCase();
+  return toks.every((t) => hay.includes(t));
+}
+
+function filterBanks() {
+  const q = state.q;
+  let rows = state.banks.filter((b) => {
+    if (state.status === "alive" && !(b.a > 0)) return false;
+    if (state.status === "silent" && !(b.a === 0 && b.dl === 0 && b.h > 0)) return false;
+    if (state.status === "dead" && !(b.dl > 0)) return false;
+    if (state.status === "signed" && !b.sig) return false;
+    if (q) {
+      const hostsOf = (state.byBank.get(b.d) || []).map((h) => h.d).join(" ");
+      if (!matches(q, [b.d, b.regr, hostsOf])) return false;
+    }
+    return true;
+  });
+  const cmp = {
+    "hosts-desc": (x, y) => y.h - x.h || x.d.localeCompare(y.d),
+    "name-asc": (x, y) => x.d.localeCompare(y.d),
+    "created-desc": (x, y) => (y.created || "").localeCompare(x.created || ""),
+    "created-asc": (x, y) => (x.created || "9999").localeCompare(y.created || "9999"),
+    "first-desc": (x, y) => (y.ourfirst || "").localeCompare(x.ourfirst || ""),
+    "first-asc": (x, y) => (x.ourfirst || "9999").localeCompare(y.ourfirst || "9999"),
+  }[state.sort];
+  rows.sort(cmp);
+  return rows;
+}
+
+function filterHosts() {
+  let rows = state.hosts.filter((h) => {
+    if (state.status !== "all" && STATUS_LABEL[h.s] !== state.status) return false;
+    if (state.q && !matches(state.q, [h.d, h.t, h.a])) return false;
+    return true;
+  });
+  const order = { a: 0, s: 1, d: 2 };
+  const cmp = {
+    "name-asc": (x, y) => x.d.localeCompare(y.d),
+    "first-desc": (x, y) => (y.f || "").localeCompare(x.f || ""),
+    "first-asc": (x, y) => (x.f || "9999").localeCompare(y.f || "9999"),
+    "status": (x, y) => order[x.s] - order[y.s] || x.d.localeCompare(y.d),
+  }[state.sort];
+  rows.sort(cmp);
+  return rows;
+}
+
+function statusBadge(s) {
+  const lbl = { a: "alive", s: "silent", d: "dead" }[s];
+  return `<span class="badge ${lbl}"><span class="dot"></span>${lbl}</span>`;
+}
+
+function lifeBar(b) {
+  const tot = b.h || 1;
+  const pa = (b.a / tot) * 100, ps = (b.s / tot) * 100, pd = (b.dl / tot) * 100;
+  return `<div class="lifebar" title="${b.a} alive · ${b.s} silent · ${b.dl} dead"><i class="a" style="width:${pa}%"></i><i class="s" style="width:${ps}%"></i><i class="d" style="width:${pd}%"></i></div>
+          <div class="life-nums">${b.a}/${b.s}/${b.dl}</div>`;
+}
+
+function renderCensus() {
+  const isBanks = state.view === "banks";
+  const rows = isBanks ? filterBanks() : filterHosts();
+  const pageSize = state.pageSize;
+  const pages = Math.max(1, Math.ceil(rows.length / pageSize));
+  if (state.page > pages) state.page = pages;
+  const start = (state.page - 1) * pageSize;
+  const slice = rows.slice(start, start + pageSize);
+
+  $("#results-meta").innerHTML = `Showing <b>${fmt(rows.length)}</b> ${isBanks ? "banks" : "hosts"}${state.q ? ` matching “<b>${esc(state.q)}</b>”` : ""}${state.status !== "all" ? ` · filter: <b>${state.status}</b>` : ""}`;
+
+  const wrap = $("#table-wrap");
+  if (isBanks) {
+    wrap.innerHTML = `
+      <table>
+        <thead><tr>
+          <th>Bank</th><th>Born</th><th class="num">Hosts</th><th>Life</th>
+          <th>DNSSEC</th><th>Registrant</th><th>First seen</th>
+        </tr></thead>
+        <tbody>
+        ${slice.map((b) => {
+          const open = state.expanded === b.d;
+          const detail = open ? renderBankDetail(b) : "";
+          return `<tr class="expandable" data-bank="${esc(b.d)}">
+            <td class="domain">${open ? "▾" : "▸"} ${esc(b.d)}${b.reg === false ? ' <span class="badge dead" style="margin-left:4px">unregistered</span>' : ""}</td>
+            <td class="dim mono" style="font-size:12.5px">${esc(b.created || "—")}</td>
+            <td class="num"><b>${fmt(b.h)}</b></td>
+            <td>${lifeBar(b)}</td>
+            <td>${b.sig ? '<span class="sig">✓ signed</span>' : '<span class="sig no">—</span>'}</td>
+            <td class="dim" style="font-size:12px; max-width:190px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap" title="${esc(b.regr)}">${esc(b.regr || "—")}</td>
+            <td class="dim mono" style="font-size:12px">${esc(b.ourfirst || "—")}</td>
+          </tr>${detail}`;
+        }).join("")}
+        </tbody>
+      </table>`;
+    wrap.querySelectorAll("tr.expandable").forEach((tr) => tr.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
+      const d = tr.dataset.bank;
+      state.expanded = state.expanded === d ? null : d;
+      renderCensus();
+    }));
+  } else {
+    wrap.innerHTML = `
+      <table>
+        <thead><tr>
+          <th>Host</th><th>Bank</th><th>Status</th><th>First seen</th><th>Title</th><th class="num">Code</th>
+        </tr></thead>
+        <tbody>
+        ${slice.map((h) => `<tr>
+          <td class="domain"><a class="host-link" href="https://${esc(h.d)}/" target="_blank" rel="noopener">${esc(h.d)}</a></td>
+          <td class="domain dim"><a class="host-link" data-banklink="${esc(h.a)}" href="javascript:void 0">${esc(h.a)}</a></td>
+          <td>${statusBadge(h.s)}</td>
+          <td class="dim mono" style="font-size:12px">${esc(h.f || "—")}</td>
+          <td class="title-cell" title="${esc(h.t)}">${esc(h.t || "—")}</td>
+          <td class="num dim mono" style="font-size:12px">${esc(h.c && h.c !== "0" ? h.c : "")}</td>
+        </tr>`).join("")}
+        </tbody>
+      </table>`;
+    wrap.querySelectorAll("[data-banklink]").forEach((a) => a.addEventListener("click", () => {
+      state.q = a.dataset.banklink; state.status = "all"; state.page = 1;
+      setView("banks"); state.sort = "hosts-desc"; syncControls(); renderCensus();
+    }));
+  }
+
+  const pinfo = rows.length
+    ? `${fmt(start + 1)}–${fmt(Math.min(start + pageSize, rows.length))} of ${fmt(rows.length)}`
+    : "0 results";
+  $("#pager").innerHTML = `
+    <button id="pg-prev" ${state.page <= 1 ? "disabled" : ""}>← Prev</button>
+    <span class="pinfo">page ${state.page} / ${pages} · ${pinfo}</span>
+    <button id="pg-next" ${state.page >= pages ? "disabled" : ""}>Next →</button>`;
+  const prev = $("#pg-prev"), next = $("#pg-next");
+  if (prev) prev.addEventListener("click", () => { state.page--; renderCensus(); });
+  if (next) next.addEventListener("click", () => { state.page++; renderCensus(); });
+}
+
+function renderBankDetail(b) {
+  const hs = (state.byBank.get(b.d) || []).slice().sort((x, y) => ({ a: 0, s: 1, d: 2 }[x.s] - { a: 0, s: 1, d: 2 }[y.s]));
+  const shown = hs.slice(0, 120);
+  const more = hs.length - shown.length;
+  const chips = shown.map((h) =>
+    `<span class="hchip" title="${esc(h.t || "")}${h.f ? " · first seen " + esc(h.f) : ""}">
+      <span class="dot ${h.s}"></span><a href="https://${esc(h.d)}/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(h.d)}</a>
+    </span>`).join("");
+  return `<tr class="detail-row"><td colspan="7"><div class="detail-box">
+    <div class="dh">${fmt(b.h)} hosts · ${b.a} alive · ${b.s} silent · ${b.dl} dead · created ${esc(b.created || "unknown")} · delegated ${b.del ? "yes" : "no"} · nameservers ${b.inz ? "in-zone" : "external/unknown"}</div>
+    <div class="host-chips">${chips}${more > 0 ? `<span class="hchip">… ${fmt(more)} more (search to narrow)</span>` : ""}</div>
+  </div></td></tr>`;
+}
+
+/* ---------- SVG bar charts ---------- */
+function barChart(data, { color = "#1e3a5f", labelEvery = 2, height = 190, valueKey = "n", labelKey = "m" } = {}) {
+  const W = 640, H = height, padL = 34, padR = 8, padT = 16, padB = 26;
+  const iw = W - padL - padR, ih = H - padT - padB;
+  const max = Math.max(...data.map((d) => d[valueKey]), 1);
+  const step = iw / data.length;
+  const bw = Math.max(4, step * 0.72);
+  const niceMax = niceCeil(max);
+  let out = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img">`;
+  for (let i = 0; i <= 4; i++) {
+    const y = padT + ih - (ih * i) / 4;
+    const v = Math.round((niceMax * i) / 4);
+    out += `<line class="gridline" x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}"/>`;
+    out += `<text x="${padL - 6}" y="${y + 3}" text-anchor="end">${v >= 1000 ? (v / 1000) + "k" : v}</text>`;
+  }
+  data.forEach((d, i) => {
+    const v = d[valueKey];
+    const h = (v / niceMax) * ih;
+    const x = padL + i * step + (step - bw) / 2;
+    const y = padT + ih - h;
+    out += `<rect class="bar" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="${color}"><title>${esc(d[labelKey])}: ${fmt(v)}</title></rect>`;
+    if (i % labelEvery === 0 || i === data.length - 1) {
+      out += `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle">${esc(String(d[labelKey]).slice(2))}</text>`;
+    }
+  });
+  out += `</svg>`;
+  return out;
+}
+
+function niceCeil(n) {
+  if (n <= 10) return 10;
+  const p = Math.pow(10, Math.floor(Math.log10(n)));
+  for (const m of [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) {
+    if (m * p >= n) return m * p;
+  }
+  return 10 * p;
+}
+
+function hbars(items, color = "#1e3a5f") {
+  const max = Math.max(...items.map(([, n]) => n), 1);
+  return `<div class="bars">${items.map(([lbl, n]) => `
+    <div class="brow">
+      <span class="bl" title="${esc(lbl)}">${esc(lbl)}</span>
+      <span class="btrack"><span class="bfill" style="width:${(n / max) * 100}%; background:${color}"></span></span>
+      <span class="bn">${fmt(n)}</span>
+    </div>`).join("")}</div>`;
+}
+
+/* ---------- Timeline tab ---------- */
+function renderTimeline() {
+  const s = state.stats;
+  const births = s.births_by_month;
+  const disc = s.discoveries_by_month;
+  const peakBirth = births.reduce((a, b) => (b.n > a.n ? b : a));
+  const peakDisc = disc.reduce((a, b) => (b.n > a.n ? b : a));
+  $("#panel-timeline").innerHTML = `
+    <div class="card">
+      <h2>Birth certificates — <span style="color:var(--navy)">WHOIS registration dates</span></h2>
+      <p class="card-sub">When each <code>X.bank.in</code> apex was created in the .bank.in registry, from WHOIS <code>created</code> fields: 1,569 registered apexes, 2025-06 → 2026-12. .bank.in opened for registration in 2025. Peak month: <b>${esc(peakBirth.m)}</b> with <b>${fmt(peakBirth.n)}</b> new banks.</p>
+      <div class="chart">${barChart(births, { color: "#1c6b3d", labelEvery: 2 })}</div>
+    </div>
+    <div class="card">
+      <h2>Our census first sighting — <span style="color:var(--navy)">discovery dates</span></h2>
+      <p class="card-sub">When a host first appeared in the bank-in-domains probe ledger (daily git, Jun → Dec 2026). The June baseline holds everything known at census start; the August spike is the CT-log expansion. Peak: <b>${esc(peakDisc.m)}</b> with <b>${fmt(peakDisc.n)}</b> first-sightings. <i>Caveat: the ledger freezes each row's probe result at first sighting, so this is a discovery timeline, not a liveness-over-time timeline.</i></p>
+      <div class="chart">${barChart(disc, { color: "#1e3a5f", labelEvery: 1 })}</div>
+    </div>
+    <div class="two-col">
+      <div class="card">
+        <h2>Where hosts live</h2>
+        <p class="card-sub">Top hostname prefixes across all 18,054 hosts. The cPanel quartet (cpanel, webdisk, cpcontacts, cpcalendars — 441 hosts) are default cPanel subdomains left in DNS.</p>
+        ${hbars(state.stats.top_prefixes.slice(0, 14))}
+      </div>
+      <div class="card">
+        <h2>Who holds the most apexes</h2>
+        <p class="card-sub">Registrant name on registered apexes (WHOIS). Most banks hold a single apex.</p>
+        ${hbars(state.stats.top_registrants.slice(0, 12).map((r) => [r.name, r.n]), "#1c6b3d")}
+      </div>
+    </div>`;
+}
+
+/* ---------- Deaths tab ---------- */
+function renderDeaths() {
+  const s = state.stats;
+  const deadHosts = state.hosts.filter((h) => h.s === "d").sort((a, b) => a.d.localeCompare(b.d));
+  const silentBanks = s.trivia.silent_banks_top;
+  $("#panel-deaths").innerHTML = `
+    <div class="defs">
+      <div class="def alive"><span class="dot"></span><span><b>Alive</b> — resolves now (captn3m0 live DNS, 2026-12-15) or in our probe.</span></div>
+      <div class="def silent"><span class="dot"></span><span><b>Silent</b> — in the ever-seen corpus, NXDOMAIN on the 2026-12-15 recheck. Gone quiet, not declared dead.</span></div>
+      <div class="def dead"><span class="dot"></span><span><b>Dead</b> — was probed alive in our ledger, now NXDOMAIN on the 2026-12-15 recheck. A confirmed death.</span></div>
+    </div>
+    <div class="card">
+      <h2>Death registry <span class="count-pill">${fmt(deadHosts.length)} confirmed dead</span></h2>
+      <p class="card-sub">Seen resolving in the bank-in-domains probe ledger, re-checked on <b>${esc(s.snapshot)}</b> and now NXDOMAIN. DNS has no death certificates — these are tombstones from the last recheck.</p>
+      <div class="table-wrap" style="max-height:420px">
+        <table>
+          <thead><tr><th>Host</th><th>Bank</th><th>First seen</th><th>Status</th></tr></thead>
+          <tbody>
+          ${deadHosts.map((h) => `<tr>
+            <td class="domain">${esc(h.d)}</td>
+            <td class="domain dim">${esc(h.a)}</td>
+            <td class="dim mono" style="font-size:12px">${esc(h.f || "—")}</td>
+            <td>${statusBadge(h.s)}</td>
+          </tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Silent banks</h2>
+      <p class="card-sub">Banks whose every known host is silent on the 2026-12-15 check — ${fmt(state.stats.totals.banks)} banks total, ${fmt(s.trivia.silent_banks)} with zero alive hosts. Largest silent estates:</p>
+      <div class="host-chips">
+        ${silentBanks.map((b) => `<span class="hchip"><span class="dot s"></span>${esc(b.d)} <b>· ${b.n}</b></span>`).join("")}
+      </div>
+    </div>`;
+}
+
+/* ---------- Trivia tab ---------- */
+function renderTrivia() {
+  const s = state.stats;
+  const t = s.trivia;
+  const cpanel = ["cpanel", "webdisk", "cpcontacts", "cpcalendars"].reduce((sum, p) => {
+    const row = s.top_prefixes.find(([k]) => k === p);
+    return sum + (row ? row[1] : 0);
+  }, 0);
+  const mailish = ["mail", "webmail", "autodiscover", "autoconfig", "mx", "smtp"].reduce((sum, p) => {
+    const row = s.top_prefixes.find(([k]) => k === p);
+    return sum + (row ? row[1] : 0);
+  }, 0);
+  const cards = [
+    ["Oldest bank", t.oldest.d, `Born <b>${esc(t.oldest.c)}</b> — first .bank.in registration in the WHOIS set.`],
+    ["Newest bank", t.newest.d, `Born <b>${esc(t.newest.c)}</b> — the most recent birth certificate.`],
+    ["Biggest estate", fmt(t.biggest_estate.n), `<b>${esc(t.biggest_estate.d)}</b> alone holds ${fmt(t.biggest_estate.n)} hosts — ${(100 * t.biggest_estate.n / s.totals.hosts).toFixed(1)}% of the whole namespace.`],
+    ["Longest hostname", "", `<span class="t-figure mono">${esc(t.longest_hostname.d)}</span><span class="t-desc">${t.longest_hostname.n} characters — the deepest DNS name in the namespace.</span>`],
+    ["Median estate", fmt(t.median_hosts_per_bank), `hosts per bank — the typical bank has a tiny footprint.`],
+    ["One-host banks", fmt(t.single_host_banks), `banks have exactly one known host.`],
+    ["Default cPanel silhouettes", fmt(cpanel), `hosts are cPanel defaults (cpanel, webdisk, cpcontacts, cpcalendars) that still resolve.`],
+    ["Mail furniture", fmt(mailish), `hosts are mail-related prefixes (mail, webmail, autodiscover, autoconfig, mx, smtp).`],
+    ["Unregistered ghosts", fmt(t.ghost_apexes.length), `apexes seen in CT/wild but absent from .bank.in WHOIS — never registered, or dropped.`, t.ghost_apexes],
+    ["Only our census sees them", fmt(t.ours_only_apexes.length), `apexes present in our ledger but not in captn3m0's registry list.`, t.ours_only_apexes],
+  ];
+  $("#panel-trivia").innerHTML = `
+    <div class="trivia-grid">
+      ${cards.map(([k, figure, desc, list]) => `
+      <div class="tcard ${list ? "wide" : ""}">
+        <span class="t-kicker">${esc(k)}</span>
+        ${figure ? `<span class="t-figure">${figure}</span>` : ""}
+        ${desc.startsWith("<span") ? desc : `<span class="t-desc">${desc}</span>`}
+        ${Array.isArray(list) ? `<div class="pill-list">${list.map((x) => `<span class="pl">${esc(x)}</span>`).join("")}</div>` : ""}
+      </div>`).join("")}
+    </div>`;
+}
+
+/* ---------- Wiring ---------- */
+function wire() {
+  document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+  document.querySelectorAll("#view-seg button").forEach((b) => b.addEventListener("click", () => {
+    state.status = "all"; state.sort = b.dataset.view === "banks" ? "hosts-desc" : "name-asc"; state.expanded = null;
+    setView(b.dataset.view);
+  }));
+  $("#search").addEventListener("input", (e) => {
+    state.q = e.target.value.trim();
+    state.page = 1;
+    renderCensus();
+  });
+  $("#sort").addEventListener("change", (e) => { state.sort = e.target.value; state.page = 1; renderCensus(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && !/input|textarea|select/i.test(document.activeElement.tagName)) {
+      e.preventDefault(); switchTab("census"); $("#search").focus();
+    }
+  });
+}
+
+init();

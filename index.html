@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>bank.in Birth &amp; Death Registry</title>
+<meta name="description" content="A census of India's .bank.in namespace: every apex bank, every host, birth certificates (WHOIS), tombstones (dead hosts), and trivia. Snapshot 2026-12-15.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="mh-inner">
+    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
+    <div>
+      <h1>Birth &amp; Death Registry</h1>
+      <p class="mh-sub">A census of India's <code>.bank.in</code> namespace — every apex bank, every host, alive or gone.</p>
+      <p class="mh-meta">Snapshot <b id="snapshot"></b> · 18,054 hosts across 1,606 banks · sources: bank-in-domains probe ledger + captn3m0/bank.in</p>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <button data-tab="census" class="on">Census</button>
+  <button data-tab="timeline">Timeline</button>
+  <button data-tab="deaths">Death registry</button>
+  <button data-tab="trivia">Trivia</button>
+</nav>
+
+<section id="stats-strip" class="stats-strip" aria-label="Headline numbers"></section>
+
+<main class="wrap">
+  <section id="panel-census" class="tab-panel">
+    <div class="controls">
+      <div class="seg" id="view-seg">
+        <button data-view="banks" class="on">Banks</button>
+        <button data-view="hosts">Hosts</button>
+      </div>
+      <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search…">
+      <select id="sort" aria-label="Sort"></select>
+    </div>
+    <div id="status-chips" class="chips"></div>
+    <div id="results-meta" class="meta"></div>
+    <div id="table-wrap" class="table-wrap"></div>
+    <div id="pager" class="pager"></div>
+  </section>
+
+  <section id="panel-timeline" class="tab-panel" hidden></section>
+  <section id="panel-deaths" class="tab-panel" hidden></section>
+  <section id="panel-trivia" class="tab-panel" hidden></section>
+</main>
+
+<footer class="foot">
+  <p>Sources: <a href="https://github.com/CCAgentOrg/bank-in-domains">CCAgentOrg/bank-in-domains</a> daily probe ledger · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS registry + live DNS) · death recheck 2026-12-15.</p>
+  <p>Alive = resolves now or previously probed resolving · Silent = seen once, NXDOMAIN at recheck · Dead = probed resolving earlier, NXDOMAIN at the 2026-12-15 recheck. DNS has no death certificates; these are the closest thing.</p>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+# bank-registry
+
+Static GitHub Pages site: **https://ccagentorg.github.io/bank-registry/** (repo `CCAgentOrg/bank-registry`, branch `main`, Pages root).
+
+Birth & death census of India's `.bank.in` namespace. Data snapshot 2026-12-15: 18,054 hosts, 1,606 apex banks.
+
+## Layout
+
+- `index.html` — shell with tabs (Census, Timeline, Death registry, Trivia)
+- `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load
+- `data/hosts.json`, `data/banks.json`, `data/stats.json` — built artifacts (committed)
+- `data/upstream/` — raw captn3m0/bank.in files (domains.csv, hostnames.txt, hostnames-live.txt, domains.txt)
+- `scripts/build.py` — builds the three JSON artifacts from the upstream files + bank-in-domains master CSV + cache/
+- `cache/` — regenerated intermediates (gitignored): `lifecycle.json` (first-seen per host from bank-in-domains git history), `dead_verify.json` (2026-12-15 recheck of suspect deaths)
+
+## Rebuild
+
+```bash
+python3 scripts/build.py   # needs ../bank-in-domains/data/bank_domains_status.csv
+```
+
+Then refresh upstream files from captn3m0/bank.in (`data/domains.csv`, `data/hostnames.txt`, `data/hostnames-live.txt`) and rerun. Update `SNAPSHOT` in `scripts/build.py` and the footer date in `index.html`.
+
+## Conventions
+
+- Status codes: `a` alive, `s` silent, `d` dead (see README definitions).
+- Host flags bitmask `fl`: 1 our probe DNS, 2 upstream live, 4 our HTTPS, 8 verified dead, 16 in our ledger.
+- Frontend keys are abbreviated for size: host `{d,a,s,f,t,c,fl}`, bank `{d,reg,del,sig,created,first,ourfirst,h,a,dl,s,ht,nsc,inz,regr}`.
+- Preview locally: `python3 -m http.server 8127` from project root.
