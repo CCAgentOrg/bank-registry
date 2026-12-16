@@ -4,7 +4,7 @@
 Inputs (relative to project root):
     ../bank-in-domains/data/bank_domains_status.csv   our master probe ledger
     cache/lifecycle.json                               first-seen dates from our git history
-    cache/dead_verify.json                             re-check of suspect deaths (2026-12-15)
+    cache/dead_verify.json                             re-check of suspect deaths
     data/upstream/domains.csv                          captn3m0/bank.in WHOIS/delegation registry
     data/upstream/hostnames.txt                        captn3m0/bank.in ever-seen hostnames
     data/upstream/hostnames-live.txt                   captn3m0/bank.in currently-resolving hosts
@@ -23,7 +23,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SNAPSHOT = "2026-12-15"
+SNAPSHOT = date.today().isoformat()
 
 FLAG_OUR_DNS = 1
 FLAG_UP_LIVE = 2

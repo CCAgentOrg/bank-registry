@@ -17,14 +17,16 @@ const fmt = (n) => Number(n).toLocaleString("en-IN");
 const STATUS_LABEL = { a: "alive", s: "silent", d: "dead" };
 
 async function init() {
-  const [stats, banks, hosts] = await Promise.all([
+  const [stats, banks, hosts, reports] = await Promise.all([
     fetch("data/stats.json").then((r) => r.json()),
     fetch("data/banks.json").then((r) => r.json()),
     fetch("data/hosts.json").then((r) => r.json()),
+    fetch("data/reports.json").then((r) => r.json()),
   ]);
   state.stats = stats;
   state.banks = banks;
   state.hosts = hosts;
+  state.reports = reports;
   for (const h of hosts) {
     if (!state.byBank.has(h.a)) state.byBank.set(h.a, []);
     state.byBank.get(h.a).push(h);
@@ -35,6 +37,7 @@ async function init() {
   renderTimeline();
   renderDeaths();
   renderTrivia();
+  renderReports();
   wire();
 }
 
@@ -42,6 +45,7 @@ async function init() {
 function renderHero() {
   const t = state.stats.totals;
   $("#snapshot").textContent = state.stats.snapshot;
+  document.querySelectorAll(".js-snapshot").forEach((el) => (el.textContent = state.stats.snapshot));
   const strip = $("#stats-strip");
   const defs = [
     ["banks", fmt(t.banks), "banks", "", "census", "all"],
@@ -373,9 +377,9 @@ function renderDeaths() {
   const silentBanks = s.trivia.silent_banks_top;
   $("#panel-deaths").innerHTML = `
     <div class="defs">
-      <div class="def alive"><span class="dot"></span><span><b>Alive</b> — resolves now (captn3m0 live DNS, 2026-12-15) or in our probe.</span></div>
-      <div class="def silent"><span class="dot"></span><span><b>Silent</b> — in the ever-seen corpus, NXDOMAIN on the 2026-12-15 recheck. Gone quiet, not declared dead.</span></div>
-      <div class="def dead"><span class="dot"></span><span><b>Dead</b> — was probed alive in our ledger, now NXDOMAIN on the 2026-12-15 recheck. A confirmed death.</span></div>
+      <div class="def alive"><span class="dot"></span><span><b>Alive</b> — resolves now (captn3m0 live DNS, ${esc(s.snapshot)}) or in our probe.</span></div>
+      <div class="def silent"><span class="dot"></span><span><b>Silent</b> — in the ever-seen corpus, NXDOMAIN on the ${esc(s.snapshot)} recheck. Gone quiet, not declared dead.</span></div>
+      <div class="def dead"><span class="dot"></span><span><b>Dead</b> — was probed alive in our ledger, now NXDOMAIN on the ${esc(s.snapshot)} recheck. A confirmed death.</span></div>
     </div>
     <div class="card">
       <h2>Death registry <span class="count-pill">${fmt(deadHosts.length)} confirmed dead</span></h2>
@@ -396,7 +400,7 @@ function renderDeaths() {
     </div>
     <div class="card">
       <h2>Silent banks</h2>
-      <p class="card-sub">Banks whose every known host is silent on the 2026-12-15 check — ${fmt(state.stats.totals.banks)} banks total, ${fmt(s.trivia.silent_banks)} with zero alive hosts. Largest silent estates:</p>
+      <p class="card-sub">Banks whose every known host is silent on the ${esc(s.snapshot)} check — ${fmt(state.stats.totals.banks)} banks total, ${fmt(s.trivia.silent_banks)} with zero alive hosts. Largest silent estates:</p>
       <div class="host-chips">
         ${silentBanks.map((b) => `<span class="hchip"><span class="dot s"></span>${esc(b.d)} <b>· ${b.n}</b></span>`).join("")}
       </div>
@@ -438,6 +442,69 @@ function renderTrivia() {
         ${Array.isArray(list) ? `<div class="pill-list">${list.map((x) => `<span class="pl">${esc(x)}</span>`).join("")}</div>` : ""}
       </div>`).join("")}
     </div>`;
+}
+
+
+/* ---------- Reports tab ---------- */
+function renderReports() {
+  const r = state.reports;
+  if (!r) return;
+  const d = r.dnssec, te = r.testestates, hg = r.httpsgap, ho = r.hosting;
+  const bars = d.by_type.filter((t) => t.n >= 3).map((t) => `
+    <div class="rbar">
+      <span class="rlab">${esc(t.type)}</span>
+      <span class="rtrack"><span class="rfill" style="width:${Math.max(2, t.pct)}%"></span></span>
+      <span class="rval">${t.signed}/${t.n} · ${t.pct}%</span>
+    </div>`).join("");
+  const mini = (head, rows) => `<table><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table>`;
+  const unsRows = d.largest_unsigned.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td></tr>`).join("");
+  const cntRows = (rows) => rows.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
+  const prefixChips = ho.prefixes.map((x) => `<span class="hchip"><b>${esc(x.p)}</b> · ${fmt(x.n)}</span>`).join("");
+  const scoreRows = r.scoreboard.map((x) => `<tr>
+      <td class="domain">${esc(x.d)}</td>
+      <td class="dim">${esc(x.t || "—")}</td>
+      <td class="num">${fmt(x.h)}</td>
+      <td>${x.signals.map((s) => `<span class="sigchip">${esc(s)}</span>`).join(" ")}</td>
+    </tr>`).join("");
+
+  $("#panel-reports").innerHTML = `
+    <div class="card">
+      <h2>DNSSEC gap <span class="count-pill">${d.pct}% signed</span></h2>
+      <p class="card-sub">DNSSEC lets a resolver verify that a bank's DNS answer was not tampered with — without it, DNS spoofing can redirect customers to a look-alike site. ${fmt(d.signed)} of ${fmt(d.registered)} registered apexes sign their zone; ${fmt(d.unsigned_banks)} do not. Coverage by institution type:</p>
+      <div class="rbars">${bars}</div>
+      <h3 class="rsub-h">Largest unsigned estates</h3>
+      <div class="table-wrap" style="max-height:250px">${mini(["Bank", "Type", "Hosts"], unsRows)}</div>
+    </div>
+
+    <div class="card">
+      <h2>Public test estates <span class="count-pill">${fmt(te.hosts)} hosts · ${te.banks} banks</span></h2>
+      <p class="card-sub">Alive hosts whose name carries a test/UAT/dev token — staging portals, test APIs and pre-production apps resolving in public DNS. Test environments typically run older code with weaker controls; they are a routine target for attackers and a gap RBI/CERT-In guidance tells banks to keep segregated from production. Counted here: DNS-resolving hosts with a label containing “uat” or a label token in test/testing/stage/staging/qa/sit/dev/demo/sandbox/sbx/preprod.</p>
+      <div class="table-wrap" style="max-height:250px">${mini(["Bank", "Test hosts"], cntRows(te.top))}</div>
+    </div>
+
+    <div class="card">
+      <h2>HTTPS gap <span class="count-pill">${fmt(hg.gap)} of ${fmt(hg.probed)} probed</span></h2>
+      <p class="card-sub">Hosts our probe ledger saw resolving in DNS where an HTTPS request did not succeed — plaintext HTTP or a broken certificate. ${hg.banks} banks affected. Browsers warn before loading these, but any form or login sent over the wire travels unencrypted.</p>
+      <div class="table-wrap" style="max-height:250px">${mini(["Bank", "No-HTTPS hosts"], cntRows(hg.top))}</div>
+    </div>
+
+    <div class="card">
+      <h2>Default hosting hostnames <span class="count-pill">${fmt(ho.hosts)} hosts · ${ho.banks} banks</span></h2>
+      <p class="card-sub">Alive hosts left on stock hosting and mail-detection names — cPanel, webmail, autodiscover and friends. Each is a default install surface: unpatched control panels are continuously scanned and attacked. Breakdown by prefix:</p>
+      <div class="host-chips" style="margin-bottom:12px">${prefixChips}</div>
+      <div class="table-wrap" style="max-height:250px">${mini(["Bank", "Default hosts"], cntRows(ho.top))}</div>
+    </div>
+
+    <div class="card">
+      <h2>Hygiene scoreboard <span class="count-pill">worst ${r.scoreboard.length} banks</span></h2>
+      <p class="card-sub">Banks carrying the most independent hygiene warnings at once — no DNSSEC, public test hosts, no-HTTPS hosts, default hostnames.</p>
+      <div class="table-wrap" style="max-height:520px">
+        <table><thead><tr><th>Bank</th><th>Type</th><th>Hosts</th><th>Signals</th></tr></thead>
+        <tbody>${scoreRows}</tbody></table>
+      </div>
+    </div>
+
+    <p class="rnote">Reports regenerate on every refresh (${esc(r.date || state.stats.snapshot)}). Method: ${esc(r.method.testestates || "")}</p>`;
 }
 
 /* ---------- Wiring ---------- */
