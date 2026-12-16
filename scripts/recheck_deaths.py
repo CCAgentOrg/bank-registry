@@ -83,6 +83,7 @@ def main() -> int:
     hosts = suspect_hosts()
     print(f"suspects: {len(hosts)}")
     out = ROOT / "cache" / "dead_verify.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
     prev = json.loads(out.read_text()) if out.exists() else {}
     result = {}
     unknown = 0

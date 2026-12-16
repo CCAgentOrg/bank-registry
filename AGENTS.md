@@ -8,7 +8,11 @@ Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot da
 
 - `index.html` — shell with tabs (Census, Timeline, Death registry, Trivia, Reports)
 - `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load
-- `data/hosts.json`, `data/banks.json`, `data/stats.json` — built artifacts (committed)
+- `data/hosts.json`, `data/banks.json`, `data/stats.json`, `data/reports.json` — built artifacts (committed)
+- `scripts/reports.py` — consumer/regulatory reports → `data/reports.json` (DNSSEC gap by type, test/UAT estates, HTTPS gap, hosting hostnames, hygiene scoreboard)
+- `scripts/fetch_upstream.py` — refresh captn3m0/bank.in snapshots → `data/upstream/`; `scripts/recheck_deaths.py` — DNS re-check (dig; NXDOMAIN or NOERROR-without-address = dead) → `cache/dead_verify.json`
+- `scripts/refresh.sh` — local full rebuild (fetch_upstream → extract_history → recheck_deaths → build → reports → commit/push); called from `../bank-in-domains/scripts/zo_refresh.sh`
+- `.github/workflows/refresh.yml` — **the daily auto-refresh** (04:00 UTC): checks out both repos, rebuilds, pushes if data changed
 - `data/ifsc_dir.json` — IFSC bank directory (code → name/type/sample/branches), from razorpay/ifsc v2.0.62; `data/ifsc_map.json` — apex → IFSC bank code map (threshold 0.7 on registrant-name match, 1,055/1,606 mapped)
 - `scripts/fetch_ifsc.py` — downloads razorpay/ifsc release assets (`cache/`), resolves 1,389 bank names via ifsc.razorpay.com, writes `data/ifsc_dir.json`
 - `scripts/map_ifsc.py` — WHOIS registrant → IFSC bank matching → `data/ifsc_map.json`, review list in `cache/ifsc_review.json`
