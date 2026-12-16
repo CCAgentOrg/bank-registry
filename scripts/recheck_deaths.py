@@ -3,7 +3,8 @@
 
 Suspects: hosts our bank-in-domains ledger once saw resolve (dns_resolves=true)
 that captn3m0/bank.in's live list no longer includes.
-A host is declared dead only on an NXDOMAIN answer from the resolver.
+A host is declared dead when the resolver returns no address for it: NXDOMAIN,
+or NOERROR with no A and no AAAA record. SERVFAIL/timeouts are left unknown.
 Output: cache/dead_verify.json  {host: ip_or_null}
 """
 import csv
@@ -41,6 +42,7 @@ def _is_ip(s: str) -> bool:
 
 
 A_RECORD_RE = re.compile(r"\sIN\s+A\s+([0-9.]+)\s*$")
+AAAA_RECORD_RE = re.compile(r"\sIN\s+AAAA\s+[0-9a-fA-F:]+\s*$")
 
 
 def _check_once(host: str):
@@ -58,7 +60,14 @@ def _check_once(host: str):
             am = A_RECORD_RE.search(line)
             if am and _is_ip(am.group(1)):
                 return am.group(1)
-        return "resolves"
+        try:
+            q = subprocess.run(["dig", "+time=3", "+tries=1", host, "AAAA", "+noall", "+answer"],
+                               capture_output=True, text=True, timeout=15)
+            if AAAA_RECORD_RE.search(q.stdout):
+                return "resolves"
+        except Exception:
+            return "unknown"
+        return None
     return "unknown"
 
 
@@ -88,7 +97,7 @@ def main() -> int:
     dead = sum(1 for v in result.values() if v is None)
     alive = len(result) - dead
     out.write_text(json.dumps(result))
-    print(f"rechecked {len(result)}: {dead} NXDOMAIN, {alive} still resolving, {unknown} unknown (assumed alive)")
+    print(f"rechecked {len(result)}: {dead} no-address, {alive} still resolving, {unknown} unknown (assumed alive)")
     return 0
 
 
