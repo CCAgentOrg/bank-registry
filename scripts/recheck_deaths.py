@@ -40,42 +40,55 @@ def _is_ip(s: str) -> bool:
         return False
 
 
-def check(host: str):
+A_RECORD_RE = re.compile(r"\sIN\s+A\s+([0-9.]+)\s*$")
+
+
+def _check_once(host: str):
     try:
-        p = subprocess.run(["dig", "+time=2", "+tries=1", "+short", host, "A"],
-                           capture_output=True, text=True, timeout=10)
+        p = subprocess.run(["dig", "+time=3", "+tries=1", host, "A", "+noall", "+comments", "+answer"],
+                           capture_output=True, text=True, timeout=15)
+    except Exception:
+        return "unknown"
+    m = STATUS_RE.search(p.stdout)
+    status = m.group(1) if m else ""
+    if status == "NXDOMAIN":
+        return None
+    if status == "NOERROR":
         for line in p.stdout.splitlines():
-            tok = line.strip().split()[-1] if line.strip() else ""
-            if _is_ip(tok):
-                return host, tok
-        if p.stdout.strip():
-            return host, "resolves"
-    except Exception:
-        pass
-    try:
-        p = subprocess.run(["dig", "+time=2", "+tries=1", host, "A", "+noall", "+comments"],
-                           capture_output=True, text=True, timeout=10)
-        m = STATUS_RE.search(p.stdout)
-        if m and m.group(1) == "NXDOMAIN":
-            return host, None
-    except Exception:
-        pass
+            am = A_RECORD_RE.search(line)
+            if am and _is_ip(am.group(1)):
+                return am.group(1)
+        return "resolves"
+    return "unknown"
+
+
+def check(host: str):
+    for _ in range(2):
+        r = _check_once(host)
+        if r != "unknown":
+            return host, r
     return host, "unknown"
 
 
 def main() -> int:
     hosts = suspect_hosts()
     print(f"suspects: {len(hosts)}")
+    out = ROOT / "cache" / "dead_verify.json"
+    prev = json.loads(out.read_text()) if out.exists() else {}
     result = {}
+    unknown = 0
     with ThreadPoolExecutor(max_workers=20) as ex:
         for host, res in ex.map(check, hosts):
             if res != "unknown":
                 result[host] = res
+            elif host in prev:
+                result[host] = prev[host]
+            else:
+                unknown += 1
     dead = sum(1 for v in result.values() if v is None)
     alive = len(result) - dead
-    out = ROOT / "cache" / "dead_verify.json"
     out.write_text(json.dumps(result))
-    print(f"rechecked {len(result)}: {dead} NXDOMAIN, {alive} still resolving")
+    print(f"rechecked {len(result)}: {dead} NXDOMAIN, {alive} still resolving, {unknown} unknown (assumed alive)")
     return 0
 
 
