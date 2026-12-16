@@ -1,6 +1,6 @@
 # bank.in — Birth & Death Registry
 
-Static census of India's `.bank.in` namespace: every apex bank, every host, alive or gone. Live at **https://ccagentorg.github.io/bank-registry/**.
+Static census of India's `.bank.in` namespace: every apex bank, every host, alive or gone. Live at **https://bankregistry.cashlessconsumer.in/**.
 
 Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts across 1,609 banks).
 
@@ -18,7 +18,7 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
   - *Hygiene scoreboard* — banks carrying multiple independent warnings at once.
 - **About** — why the registry exists (from the published `.bank.in` audit), how it is built, and what it measures.
 - **IFSC identity** — each bank's row shows its IFSC bank code (e.g. `icici.bank.in` → `ICIC`) and the expandable detail carries the official IFSC bank name, bank type and branch count from the razorpay/ifsc directory. Search accepts a full IFSC (the 4-letter bank prefix is matched, e.g. `HDFC0000001` → HDFC Bank's apexes). 1,055 of 1,606 apexes match an IFSC bank code.
-- **Active banks** (tab) / **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://ccagentorg.github.io/bank-registry/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
+- **Active banks** (tab) / **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://bankregistry.cashlessconsumer.in/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
 
 ## Definitions
 
@@ -79,7 +79,7 @@ Probe kinds: `dmarc`, `spf`, `caa`, `mx`, `ns`, `ipv6`, `securitytxt`. Output JS
 
 [`master/`](master/README.md) is the canonical register of active Indian banks (one record per bank: category, IFSC codes, branch footprint by state, `.bank.in` apexes, websites, host counts), built by `scripts/build_master.py` from the RBI List of Banks in India + the razorpay/ifsc directory + the `.bank.in` census. Legacy/merged IFSC codes go to `master/legacy.json`; unmatched apexes and unbound banks go to `master/review-queue.json`.
 
-Review gaps at **https://ccagentorg.github.io/bank-registry/review.html** (source `review.html` + `assets/review.js`): pick a candidate, search the bank index, flag a legacy code — then **Raise PR** from the page (bring a fine-grained GitHub token; nothing else needs a backend) or download `decisions.json` and run the CLI:
+Review gaps at **https://bankregistry.cashlessconsumer.in/review.html** (source `review.html` + `assets/review.js`): pick a candidate, search the bank index, flag a legacy code — then **Raise PR** from the page (bring a fine-grained GitHub token; nothing else needs a backend) or download `decisions.json` and run the CLI:
 
 ```bash
 python3 scripts/review_submit.py decisions.json        # merge → master/overrides.json + rebuild master/

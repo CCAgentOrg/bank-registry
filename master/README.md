@@ -80,7 +80,7 @@ Written by the Review → PR page or `scripts/review_submit.py`:
 
 ## Reviewing gaps → PR
 
-Open **https://ccagentorg.github.io/bank-registry/review.html** (or `review.html` locally via `python3 -m http.server 8127`).
+Open **https://bankregistry.cashlessconsumer.in/review.html** (or `review.html` locally via `python3 -m http.server 8127`).
 
 - Pick a candidate, search the active-bank index (name / code), flag an IFSC orphan as legacy/non-bank/active, or create a new bank from a registrant name.
 - Decisions stay in the browser until you either **Raise PR** (paste a fine-grained GitHub token with `contents` + `pull requests` read/write for `CCAgentOrg/bank-registry`; it creates branch `review/<date>-<rand>`, updates `master/overrides.json` and opens the PR — calls go straight to api.github.com, token is not stored unless you tick "remember") or **Download decisions.json**.

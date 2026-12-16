@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "upstream" / "rbi-banklist.json"
 RAW = ROOT / "cache" / "rbi-banklist.html"
 URL = "https://www.rbi.org.in/commonman/English/Scripts/BanksinIndia.aspx"
-UA = "Mozilla/5.0 (compatible; bank-registry/1.0; +https://ccagentorg.github.io/bank-registry/)"
+UA = "Mozilla/5.0 (compatible; bank-registry/1.0; +https://bankregistry.cashlessconsumer.in/)"
 OCITWO = Path("/home/workspace/Skills/ocitwo-access/scripts/ocitwo.sh")
 
 # table header text -> canonical category

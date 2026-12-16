@@ -1,6 +1,6 @@
 # bank-registry
 
-Static GitHub Pages site: **https://ccagentorg.github.io/bank-registry/** (repo `CCAgentOrg/bank-registry`, branch `main`, Pages root).
+Static GitHub Pages site: **https://bankregistry.cashlessconsumer.in/** (repo `CCAgentOrg/bank-registry`, branch `main`, Pages root).
 
 Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot date in `data/stats.json`; currently ~18,090 hosts across ~1,609 apex banks). Daily refresh: `scripts/refresh.sh`, invoked from `../bank-in-domains/scripts/zo_refresh.sh` step 14 after the bank-in-domains push (08:00 IST automation).
 

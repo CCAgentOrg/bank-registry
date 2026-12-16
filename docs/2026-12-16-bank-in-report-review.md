@@ -24,7 +24,7 @@ snapshot" without an as-of date.
 | 40% of namespace without DMARC | `IDRBT/angular-app/.bank.in-ANALYSIS.md` (June 2026) | sourced but not re-measured; our registry has no DMARC check yet |
 | 33+ unauth endpoints, 5,576 records, bcrypt hashes | `IDRBT/report/executive-summary/executive-summary.md` | accurate |
 | TLS cert landscape (DigiCert 1,591 …) | no reproducible source found in repo; likely one-off CT pull | label the source/as-of or drop the table |
-| Data & reproductions → "Searchable live UI: ccagentorg.github.io/bank-domains-ui" | repo last commit 2026-07-21 ("docs: deployment links"); successor site bank-registry is daily | **stale link** — point at https://ccagentorg.github.io/bank-registry/ |
+| Data & reproductions → "Searchable live UI: ccagentorg.github.io/bank-domains-ui" | repo last commit 2026-07-21 ("docs: deployment links"); successor site bank-registry is daily | **stale link** — point at https://bankregistry.cashlessconsumer.in/ |
 | Sources line "Wayback Machine CDX, HackerTarget certificate-transparency" | discovery sources are Wayback CDX, urlscan, HackerTarget hostsearch, crt.sh CT, subfinder | **mislabel** — HackerTarget is hostsearch, CT is crt.sh |
 
 ## Numbers if refreshed today (registry, 2026-12-16)
@@ -38,7 +38,7 @@ snapshot" without an as-of date.
 
 1. Date-stamp the table ("snapshot 2026-06-09") or replace with today's numbers from `bank-registry/data/stats.json`.
 2. CERT-In fix date 26 → 25 June 2026 (three IDRBT sources say 25).
-3. Replace the bank-domains-ui mention with `https://ccagentorg.github.io/bank-registry/` (and make the three dataset bullets real links, they are plain `span.mono` today).
+3. Replace the bank-domains-ui mention with `https://bankregistry.cashlessconsumer.in/` (and make the three dataset bullets real links, they are plain `span.mono` today).
 4. Fix the discovery-sources line (urlscan, crt.sh, subfinder; HackerTarget = hostsearch).
 5. Either source/date the TLS cert table or drop it.
 6. Say "as measured June 2026" on the DMARC 40% line; the registry DMARC check is still a P0 gap.
