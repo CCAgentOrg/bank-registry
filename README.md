@@ -31,6 +31,23 @@ The portal is organised for two readers — a bank customer and a researcher. Pr
 - **IFSC identity** — each bank's row shows its IFSC bank code (e.g. `icici.bank.in` → `ICIC`) and the expandable detail carries the official IFSC bank name, bank type and branch count from the razorpay/ifsc directory. Search accepts a full IFSC (the 4-letter bank prefix is matched, e.g. `HDFC0000001` → HDFC Bank's apexes). 1,055 of 1,606 apexes match an IFSC bank code.
 - **Active banks** (tab) / **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://bankregistry.cashlessconsumer.in/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
 
+## Permalinks
+
+Every view is deep-linkable and the address bar tracks what you're looking at (browser back/forward works; the nav and section headers carry a **Copy link** button). Scheme:
+
+| URL | Opens |
+| --- | --- |
+| `/` or `?tab=overview` | Overview dashboard |
+| `?tab=bank&bank=<id>` | A bank's consumer profile (e.g. `?tab=bank&bank=hdfc-bank-limited`) |
+| `?tab=bank&q=<query>` | Find-your-bank search (name, IFSC, domain) |
+| `?tab=census&view=banks\|hosts&q=&status=&sort=&page=&expanded=<apex>` | Census explorer with filters, page and expanded bank row |
+| `?tab=states&state=<state>` | States tab with that state selected |
+| `?tab=master&mq=&mcat=&msort=&mpage=&mexpanded=<id>` | Active-bank master with search/category/sort/page/expanded row |
+| `?tab=reports\|email\|changes\|about\|timeline\|deaths\|trivia` | Any other tab |
+| `bank/<apex>.html` | Static per-bank Kundli page (permanent URL) |
+
+Legacy `#<tab>` hash links and bare `?q=` links still resolve. Implemented in `assets/app.js` (`parseBankRegistryUrl` / `syncUrl` / `wirePermalinks`).
+
 ## Definitions
 
 | Status | Meaning |

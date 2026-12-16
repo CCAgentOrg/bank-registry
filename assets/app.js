@@ -57,6 +57,150 @@ const qh = (key) => HELP[key]
   ? `<button type="button" class="qhelp" data-help="${esc(key)}" aria-label="What does this mean?">?</button>`
   : "";
 
+/* ---------- Permalinks: URL <-> view state ---------- */
+const CENSUS_SORTS = {
+  banks: ["hosts-desc", "name-asc", "created-desc", "created-asc", "first-desc", "first-asc"],
+  hosts: ["name-asc", "first-desc", "first-asc", "status"],
+};
+const CENSUS_STATUS = ["all", "alive", "silent", "dead", "signed"];
+const MASTER_SORTS = ["branches-desc", "hosts-desc", "apexes-desc", "name-asc"];
+
+function parseBankRegistryUrl() {
+  const p = new URLSearchParams(location.search);
+  const hash = location.hash.replace(/^#/, "");
+  const validTab = (t) => !!t && !!document.getElementById(`panel-${t}`);
+  const tabParam = p.get("tab");
+  const tab = validTab(tabParam) ? tabParam : (validTab(hash) ? hash : "overview");
+  const viewParam = p.get("view");
+  const view = viewParam === "hosts" ? "hosts" : "banks";
+  const sortParam = p.get("sort");
+  const sort = sortParam && CENSUS_SORTS[view].includes(sortParam)
+    ? sortParam
+    : (view === "hosts" ? "name-asc" : "hosts-desc");
+  const statusParam = p.get("status");
+  const msortParam = p.get("msort");
+  const u = {
+    tab,
+    hasTabParam: !!tabParam,
+    bank: p.get("bank"),
+    q: p.get("q"),
+    view,
+    viewSet: viewParam === "hosts" || viewParam === "banks",
+    sort,
+    status: CENSUS_STATUS.includes(statusParam) ? statusParam : "all",
+    page: Math.max(1, parseInt(p.get("page") || "1", 10) || 1),
+    expanded: p.get("expanded"),
+    state: p.get("state"),
+    mq: p.get("mq"),
+    mcat: p.get("mcat"),
+    msort: MASTER_SORTS.includes(msortParam) ? msortParam : "branches-desc",
+    mpage: Math.max(1, parseInt(p.get("mpage") || "1", 10) || 1),
+    mexpanded: p.get("mexpanded"),
+  };
+  if (u.q != null && u.tab === "overview" && !u.hasTabParam) u.tab = "census";
+  if (u.bank) u.tab = "bank";
+  return u;
+}
+
+function applyUrlState(u) {
+  if (u.tab === "bank") {
+    state.bankSel = u.bank || null;
+    state.bankQ = u.q != null ? u.q.trim() : "";
+  } else if (u.q != null) {
+    state.q = u.q.trim();
+  }
+  if (u.tab === "census") {
+    state.view = u.view;
+    state.status = u.status;
+    state.sort = u.sort;
+    state.page = u.page;
+    state.expanded = u.expanded || null;
+  }
+  if (u.state != null) state.sState = u.state;
+  state.mQ = u.mq || "";
+  state.mCat = u.mcat || "all";
+  state.mSort = u.msort;
+  state.mPage = u.mpage;
+  state.mExpanded = u.mexpanded || null;
+  return u.tab;
+}
+
+function syncUrl(push) {
+  if (!state._urlReady) return;
+  const p = new URLSearchParams();
+  const tab = state.tab;
+  if (tab !== "overview") p.set("tab", tab);
+  if (tab === "bank") {
+    if (state.bankSel) p.set("bank", state.bankSel);
+    else if (state.bankQ.trim()) p.set("q", state.bankQ.trim());
+  } else if (tab === "census") {
+    if (state.view === "hosts") p.set("view", "hosts");
+    if (state.q.trim()) p.set("q", state.q.trim());
+    if (state.status !== "all") p.set("status", state.status);
+    if (state.sort) p.set("sort", state.sort);
+    if (state.page > 1) p.set("page", state.page);
+    if (state.expanded) p.set("expanded", state.expanded);
+  } else if (tab === "states") {
+    if (state.sState) p.set("state", state.sState);
+  } else if (tab === "master") {
+    if (state.mQ.trim()) p.set("mq", state.mQ.trim());
+    if (state.mCat && state.mCat !== "all") p.set("mcat", state.mCat);
+    if (state.mSort && state.mSort !== "branches-desc") p.set("msort", state.mSort);
+    if (state.mPage > 1) p.set("mpage", state.mPage);
+    if (state.mExpanded) p.set("mexpanded", state.mExpanded);
+  }
+  const qs = p.toString();
+  const url = location.pathname + (qs ? "?" + qs : "");
+  const cur = location.pathname + location.search;
+  if (url === cur) return;
+  if (push) history.pushState(null, "", url);
+  else history.replaceState(null, "", url);
+}
+
+function renderTabFromState() {
+  if (state.tab === "census") { syncControls(); renderCensus(); }
+  else if (state.tab === "states") renderStates();
+  else if (state.tab === "master" && state.master) renderMaster();
+  else if (state.tab === "bank" && state.lookup) renderBankPanel();
+}
+
+function copyCurrentUrl(btn) {
+  const url = location.href;
+  const done = () => {
+    if (!btn) return;
+    const old = btn.dataset.label || btn.textContent;
+    btn.dataset.label = old;
+    btn.textContent = "Copied ✓";
+    setTimeout(() => { btn.textContent = old; }, 1500);
+  };
+  const fallback = () => {
+    const t = document.createElement("textarea");
+    t.value = url; t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); done(); } catch (e) {}
+    t.remove();
+  };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(done).catch(fallback);
+  } else fallback();
+}
+
+function wirePermalinks() {
+  window.addEventListener("popstate", () => {
+    const u = parseBankRegistryUrl();
+    state._urlReady = false;
+    const tab = applyUrlState(u);
+    state.tab = tab;
+    renderTabFromState();
+    switchTab(tab, false);
+    state._urlReady = true;
+  });
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-copyurl]");
+    if (b) copyCurrentUrl(b);
+  });
+}
+
 async function init() {
   const opt = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const [stats, banks, hosts, reports, changes, states, alerts, masterSummary] = await Promise.all([
@@ -88,6 +232,9 @@ async function init() {
     if (!state.byBank.has(h.a)) state.byBank.set(h.a, []);
     state.byBank.get(h.a).push(h);
   }
+  state._urlReady = false;
+  const u = parseBankRegistryUrl();
+  applyUrlState(u);
   renderHero();
   renderOverview();
   syncControls();
@@ -101,26 +248,9 @@ async function init() {
   renderStates();
   renderAbout();
   wire();
-  const params = new URLSearchParams(location.search);
-  const q = params.get("q");
-  const tab = params.get("tab");
-  const hash = location.hash.replace(/^#/, "");
-  let initial = (tab && document.getElementById(`panel-${tab}`)) ? tab
-    : (hash && document.getElementById(`panel-${hash}`)) ? hash : "overview";
-  if (q) {
-    if (initial === "bank") {
-      state.bankQ = q.trim();
-    } else {
-      state.q = q.trim();
-      const el = $("#search");
-      if (el) el.value = q;
-      renderCensus();
-      if (initial === "overview") initial = "census";
-    }
-  }
-  const bankId = params.get("bank");
-  if (bankId) { state.bankSel = bankId; initial = "bank"; }
-  switchTab(initial);
+  wirePermalinks();
+  state._urlReady = true;
+  switchTab(u.tab, false);
 }
 
 /* ---------- Hero & stat strip ---------- */
@@ -298,7 +428,7 @@ function renderOverview() {
 }
 
 /* ---------- Tabs ---------- */
-function switchTab(name) {
+function switchTab(name, push = true) {
   if (!document.getElementById(`panel-${name}`)) return;
   state.tab = name;
   document.querySelectorAll(".tabs [data-tab]").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
@@ -307,6 +437,7 @@ function switchTab(name) {
   if (strip) strip.hidden = name !== "overview";
   if (name === "master") loadMaster();
   if (name === "bank") loadLookup();
+  syncUrl(push);
 }
 
 /* ---------- Census controls ---------- */
@@ -437,7 +568,7 @@ function renderCensus() {
   const start = (state.page - 1) * pageSize;
   const slice = rows.slice(start, start + pageSize);
 
-  $("#results-meta").innerHTML = `Showing <b>${fmt(rows.length)}</b> ${isBanks ? "banks" : "hosts"}${state.q ? ` matching “<b>${esc(state.q)}</b>”` : ""}${state.status !== "all" ? ` · filter: <b>${state.status}</b>` : ""}`;
+  $("#results-meta").innerHTML = `Showing <b>${fmt(rows.length)}</b> ${isBanks ? "banks" : "hosts"}${state.q ? ` matching “<b>${esc(state.q)}</b>”` : ""}${state.status !== "all" ? ` · filter: <b>${state.status}</b>` : ""} · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this view">🔗 Copy link</button>`;
 
   const wrap = $("#table-wrap");
   if (isBanks) {
@@ -502,6 +633,7 @@ function renderCensus() {
   const prev = $("#pg-prev"), next = $("#pg-next");
   if (prev) prev.addEventListener("click", () => { state.page--; renderCensus(); });
   if (next) next.addEventListener("click", () => { state.page++; renderCensus(); });
+  syncUrl(false);
 }
 
 function renderBankDetail(b) {
@@ -1013,7 +1145,7 @@ function renderStates() {
     </div>
     <div class="card">
       <h2>${esc(cur.name)} <span class="count-pill">${fmt(cur.branches)} branches</span></h2>
-      <p class="card-sub">${fmt(cur.banks)} IFSC bank codes · ${fmt(cur.apexes)} .bank.in apexes · ${fmt(cur.with_hosts)} with hosts. Largest banks by branch count in ${esc(cur.name)}:</p>
+      <p class="card-sub">${fmt(cur.banks)} IFSC bank codes · ${fmt(cur.apexes)} .bank.in apexes · ${fmt(cur.with_hosts)} with hosts. Largest banks by branch count in ${esc(cur.name)}: · <button type="button" class="linklike" data-copyurl="1">🔗 Copy link</button></p>
       <table>
         <thead><tr><th>Bank apex</th><th class="num">Branches</th><th class="num">Hosts</th><th>Type</th></tr></thead>
         <tbody>${topRows}</tbody>
@@ -1021,8 +1153,10 @@ function renderStates() {
     </div>`;
   el.querySelectorAll(".st-row").forEach((tr) => tr.addEventListener("click", () => {
     state.sState = tr.dataset.state;
+    syncUrl(true);
     renderStates();
   }));
+  syncUrl(false);
 }
 
 /* ---------- About tab ---------- */
@@ -1222,6 +1356,7 @@ function renderMasterList() {
   const prev = $("#mp-prev"), next = $("#mp-next");
   if (prev) prev.addEventListener("click", () => { state.mPage--; renderMasterList(); });
   if (next) next.addEventListener("click", () => { state.mPage++; renderMasterList(); });
+  syncUrl(false);
 }
 
 function masterDetail(b) {
@@ -1314,17 +1449,18 @@ function renderBankPanel() {
       <div id="bank-profile"></div>`;
     const inp = $("#bank-search");
     inp.value = state.bankQ;
-    inp.addEventListener("input", () => { state.bankQ = inp.value; state.bankSel = null; renderBankResults(); renderBankProfile(); });
+    inp.addEventListener("input", () => { state.bankQ = inp.value; state.bankSel = null; renderBankResults(); renderBankProfile(); syncUrl(false); });
     el.querySelectorAll("[data-bankq]").forEach((b) => b.addEventListener("click", () => {
       state.bankQ = b.dataset.bankq; state.bankSel = null;
       inp.value = state.bankQ;
-      renderBankResults(); renderBankProfile();
+      renderBankResults(); renderBankProfile(); syncUrl(true);
     }));
   }
   const inp = $("#bank-search");
   if (inp && inp.value !== state.bankQ) inp.value = state.bankQ;
   renderBankResults();
   renderBankProfile();
+  syncUrl(false);
 }
 
 function renderBankResults() {
@@ -1350,6 +1486,7 @@ function renderBankResults() {
   </div>`;
   box.querySelectorAll("[data-bankid]").forEach((b) => b.addEventListener("click", () => {
     state.bankSel = b.dataset.bankid;
+    syncUrl(true);
     renderBankResults();
     renderBankProfile();
   }));
@@ -1447,7 +1584,7 @@ function renderBankProfile() {
       <p class="ov-kicker">Bank profile · snapshot ${esc(L.snapshot || state.stats.snapshot)}</p>
       <h2>${esc(b.name)}</h2>
       <p class="card-sub">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? ` · IFSC <b class="mono">${esc(b.ifsc.join(", "))}</b>` : ""}${b.branches ? ` · ${fmt(b.branches)} branches` : ""}${webLinks ? ` · ${webLinks}` : ""}</p>
-      <button type="button" class="linklike" id="bank-clear">← Choose another bank</button>
+      <button type="button" class="linklike" id="bank-clear">← Choose another bank</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this bank profile">🔗 Copy link</button>
     </div>
     ${apexes.length ? `
     <div class="card">
@@ -1460,6 +1597,7 @@ function renderBankProfile() {
   if (clear) clear.addEventListener("click", () => {
     state.bankSel = null; state.bankQ = "";
     const inp = $("#bank-search"); if (inp) inp.value = "";
+    syncUrl(false);
     renderBankResults(); renderBankProfile();
   });
   const censusTarget = apexes.length ? apexes[0].d : ((b.ifsc || [])[0] || b.name);

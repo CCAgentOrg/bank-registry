@@ -421,6 +421,8 @@ tr.detail-row td { background: #f8f3e4; padding: 0; }
 .tabs-main { align-items: center; gap: 6px; }
 .tabs-main .tab-spacer { flex: 1 1 0; min-width: 8px; }
 .tabs-main .tab-link { margin-left: 0; padding: 6px 8px; }
+.tabs-main button.tab-link { background: none; border: 0; cursor: pointer; font-family: var(--sans); color: var(--muted); }
+.tabs-main button.tab-link:hover { color: var(--navy); }
 .tabs-sub { padding-top: 8px; align-items: center; gap: 6px; }
 .tabs-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-right: 4px; }
 .tabs-sub button {

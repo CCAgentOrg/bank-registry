@@ -7,7 +7,7 @@ Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot da
 ## Layout
 
 - `index.html` — shell with primary objective tabs (Overview dashboard · Find your bank · Security checks · Email trust · Changes · About) plus a Detailed records row (Census · Active banks · Timeline · Death registry · States · Trivia); links to `review.html`, `regulatory.html`, `monthly/`, `bank/`. Every technical check has a `?` help popover (glossary in `assets/app.js` `HELP`; kundli pages carry a `title` tooltip + glossary `<details>`)
-- `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load (`data/stats.json`, `banks.json`, `hosts.json`, `reports.json`, `changes.json`, `ifsc_states.json`, `alerts.json`, `data/probes/{dmarc,spf,dkim,mail}.json`)
+- `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load (`data/stats.json`, `banks.json`, `hosts.json`, `reports.json`, `changes.json`, `ifsc_states.json`, `alerts.json`, `data/probes/{dmarc,spf,dkim,mail}.json`). Permalink state in the query string (`?tab=bank&bank=<id>`, `?tab=census&view=&q=&status=&sort=&page=&expanded=`, `?tab=states&state=`, `?tab=master&mq=&mcat=&msort=&mpage=&mexpanded=`) via `parseBankRegistryUrl`/`applyUrlState`/`syncUrl`, with popstate support and 🔗 Copy link buttons (`data-copyurl`)
 - `assets/kundli.css` — style for per-bank Kundli pages
 - `bank/<apex>.html` + `scripts/build_kundli.py` — one generated page per apex (life record, trust signals, IFSC identity, facts, estate table); `bank/index.html` redirects to the census
 - `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` + `scripts/build_monthly.py` — monthly reports (births, discoveries, change events)
