@@ -45,6 +45,8 @@ async function init() {
 function renderHero() {
   const t = state.stats.totals;
   $("#snapshot").textContent = state.stats.snapshot;
+  const htEl = $("#hero-totals");
+  if (htEl) htEl.textContent = `${fmt(t.hosts)} hosts across ${fmt(t.banks)} banks`;
   document.querySelectorAll(".js-snapshot").forEach((el) => (el.textContent = state.stats.snapshot));
   const strip = $("#stats-strip");
   const defs = [
@@ -92,8 +94,8 @@ function syncControls() {
   document.querySelectorAll("#view-seg button").forEach((b) => b.classList.toggle("on", b.dataset.view === state.view));
   $("#search").value = state.q;
   $("#search").placeholder = state.view === "banks"
-    ? "Search 1,606 banks — domain, registrant, IFSC code…"
-    : "Search 18,054 hosts — domain, page title…";
+    ? `Search ${fmt(state.stats.totals.banks)} banks — domain, registrant, IFSC code…`
+    : `Search ${fmt(state.stats.totals.hosts)} hosts — domain, page title…`;
   const sel = $("#sort");
   sel.innerHTML = state.view === "banks"
     ? `<option value="hosts-desc">Most hosts</option>
@@ -341,6 +343,10 @@ function hbars(items, color = "#1e3a5f") {
 /* ---------- Timeline tab ---------- */
 function renderTimeline() {
   const s = state.stats;
+  const cpanelCount = ["cpanel", "webdisk", "cpcontacts", "cpcalendars"].reduce((sum, p) => {
+    const row = s.top_prefixes.find(([k]) => k === p);
+    return sum + (row ? row[1] : 0);
+  }, 0);
   const births = s.births_by_month;
   const disc = s.discoveries_by_month;
   const peakBirth = births.reduce((a, b) => (b.n > a.n ? b : a));
@@ -359,7 +365,7 @@ function renderTimeline() {
     <div class="two-col">
       <div class="card">
         <h2>Where hosts live</h2>
-        <p class="card-sub">Top hostname prefixes across all 18,054 hosts. The cPanel quartet (cpanel, webdisk, cpcontacts, cpcalendars — 441 hosts) are default cPanel subdomains left in DNS.</p>
+        <p class="card-sub">Top hostname prefixes across all ${fmt(s.totals.hosts)} hosts. The cPanel quartet (cpanel, webdisk, cpcontacts, cpcalendars — ${fmt(cpanelCount)} hosts) are default cPanel subdomains left in DNS.</p>
         ${hbars(state.stats.top_prefixes.slice(0, 14))}
       </div>
       <div class="card">
@@ -378,12 +384,12 @@ function renderDeaths() {
   $("#panel-deaths").innerHTML = `
     <div class="defs">
       <div class="def alive"><span class="dot"></span><span><b>Alive</b> — resolves now (captn3m0 live DNS, ${esc(s.snapshot)}) or in our probe.</span></div>
-      <div class="def silent"><span class="dot"></span><span><b>Silent</b> — in the ever-seen corpus, NXDOMAIN on the ${esc(s.snapshot)} recheck. Gone quiet, not declared dead.</span></div>
-      <div class="def dead"><span class="dot"></span><span><b>Dead</b> — was probed alive in our ledger, now NXDOMAIN on the ${esc(s.snapshot)} recheck. A confirmed death.</span></div>
+      <div class="def silent"><span class="dot"></span><span><b>Silent</b> — in the ever-seen corpus, no live address on the ${esc(s.snapshot)} recheck. Gone quiet, not declared dead.</span></div>
+      <div class="def dead"><span class="dot"></span><span><b>Dead</b> — was probed alive in our ledger, now answers with no address (NXDOMAIN or empty response) on the ${esc(s.snapshot)} recheck. A confirmed death.</span></div>
     </div>
     <div class="card">
       <h2>Death registry <span class="count-pill">${fmt(deadHosts.length)} confirmed dead</span></h2>
-      <p class="card-sub">Seen resolving in the bank-in-domains probe ledger, re-checked on <b>${esc(s.snapshot)}</b> and now NXDOMAIN. DNS has no death certificates — these are tombstones from the last recheck.</p>
+      <p class="card-sub">Seen resolving in the bank-in-domains probe ledger, re-checked on <b>${esc(s.snapshot)}</b> and now answering with no address (NXDOMAIN or empty response). DNS has no death certificates — these are tombstones from the last recheck.</p>
       <div class="table-wrap" style="max-height:420px">
         <table>
           <thead><tr><th>Host</th><th>Bank</th><th>First seen</th><th>Status</th></tr></thead>

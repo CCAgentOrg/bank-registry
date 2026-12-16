@@ -18,7 +18,7 @@
     <div>
       <h1>Birth &amp; Death Registry</h1>
       <p class="mh-sub">A census of India's <code>.bank.in</code> namespace — every apex bank, every host, alive or gone.</p>
-      <p class="mh-meta">Snapshot <b id="snapshot"></b> · 18,054 hosts across 1,606 banks · sources: bank-in-domains probe ledger + captn3m0/bank.in</p>
+      <p class="mh-meta">Snapshot <b id="snapshot"></b> · <span id="hero-totals"></span> · sources: bank-in-domains probe ledger + captn3m0/bank.in</p>
     </div>
   </div>
 </header>
@@ -57,7 +57,7 @@
 
 <footer class="foot">
   <p>Sources: <a href="https://github.com/CCAgentOrg/bank-in-domains">CCAgentOrg/bank-in-domains</a> daily probe ledger · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS registry + live DNS) · death recheck <span class="js-snapshot"></span>.</p>
-  <p>Alive = resolves now or previously probed resolving · Silent = seen once, NXDOMAIN at recheck · Dead = probed resolving earlier, NXDOMAIN at the <span class="js-snapshot"></span> recheck. DNS has no death certificates; these are the closest thing.</p>
+  <p>Alive = resolves now or previously probed resolving · Silent = in the ever-seen corpus with no live address · Dead = probed resolving earlier, now answers with no address (NXDOMAIN or empty response) at the <span class="js-snapshot"></span> recheck. DNS has no death certificates; these are the closest thing.</p>
 </footer>
 
 <script src="assets/app.js" defer></script>

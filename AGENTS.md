@@ -2,11 +2,11 @@
 
 Static GitHub Pages site: **https://ccagentorg.github.io/bank-registry/** (repo `CCAgentOrg/bank-registry`, branch `main`, Pages root).
 
-Birth & death census of India's `.bank.in` namespace. Data snapshot 2026-12-15: 18,054 hosts, 1,606 apex banks.
+Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot date in `data/stats.json`; currently ~18,090 hosts across ~1,609 apex banks). Daily refresh: `scripts/refresh.sh`, invoked from `../bank-in-domains/scripts/zo_refresh.sh` step 14 after the bank-in-domains push (08:00 IST automation).
 
 ## Layout
 
-- `index.html` — shell with tabs (Census, Timeline, Death registry, Trivia)
+- `index.html` — shell with tabs (Census, Timeline, Death registry, Trivia, Reports)
 - `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load
 - `data/hosts.json`, `data/banks.json`, `data/stats.json` — built artifacts (committed)
 - `data/ifsc_dir.json` — IFSC bank directory (code → name/type/sample/branches), from razorpay/ifsc v2.0.62; `data/ifsc_map.json` — apex → IFSC bank code map (threshold 0.7 on registrant-name match, 1,055/1,606 mapped)
@@ -18,7 +18,12 @@ Birth & death census of India's `.bank.in` namespace. Data snapshot 2026-12-15: 
 - `scripts/fetch_ifsc.py` — downloads razorpay/ifsc release, resolves bank names via API → `data/ifsc_dir.json` (cache in `cache/`)
 - `scripts/map_ifsc.py` — matches apex registrant names to IFSC bank names (weighted token score, threshold 0.7) → `data/ifsc_map.json`; review list → `cache/ifsc_review.json`
 - `scripts/build.py` — builds the three JSON artifacts from the upstream files + bank-in-domains master CSV + cache/
-- `cache/` — regenerated intermediates (gitignored): `lifecycle.json` (first-seen per host from bank-in-domains git history), `dead_verify.json` (2026-12-15 recheck of suspect deaths)
+- `scripts/reports.py` — builds `data/reports.json` (DNSSEC gap, public test estates, HTTPS gap, default hosting hostnames, hygiene scoreboard)
+- `scripts/fetch_upstream.py` — refreshes `data/upstream/` from captn3m0/bank.in raw files
+- `scripts/recheck_deaths.py` — DNS re-check of suspects (our ledger resolved them, captn3m0 live list no longer has them) → `cache/dead_verify.json`; dead only on NXDOMAIN or NOERROR-without-address (AAAA-checked); SERVFAIL/timeouts keep prior verdict
+- `scripts/extract_history.py` — recomputes `cache/lifecycle.json` from bank-in-domains git history
+- `scripts/refresh.sh` — daily rebuild entrypoint: upstream → history → death recheck → build → reports → commit/push
+- `cache/` — regenerated intermediates (gitignored): `lifecycle.json` (first-seen per host from bank-in-domains git history), `dead_verify.json` (latest death recheck), `ifsc_review.json`
 
 ## Rebuild
 
@@ -28,7 +33,7 @@ python3 scripts/map_ifsc.py     # re-match apexes → IFSC identity
 python3 scripts/build.py        # needs ../bank-in-domains/data/bank_domains_status.csv
 ```
 
-Then refresh upstream files from captn3m0/bank.in (`data/domains.csv`, `data/hostnames.txt`, `data/hostnames-live.txt`) and rerun. Update `SNAPSHOT` in `scripts/build.py` and the footer date in `index.html`.
+Daily refresh: `bash scripts/refresh.sh` (pulls, fetches upstream, rebuilds, pushes). Snapshot date is dynamic (`date.today()`); no dates are hand-maintained in the site.
 
 ## Conventions
 
