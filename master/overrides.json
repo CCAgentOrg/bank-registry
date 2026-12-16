@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "note": "Human/agent review decisions applied by scripts/build_master.py. Written by the Review -> PR page (review.html) and scripts/review_submit.py. Keys: apex_assignments {apex: ifsc_bank_code}, apex_flags {apex: 'ignored'}, bank_ifsc {rbi_slug: [code,...]}, ifsc_merges {src_code: dst_code}, ifsc_flags {code: 'legacy'|'nonbank'|'active'}.",
+  "bank_ifsc": {
+    "csb-bank-limited": ["CSBK"],
+    "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd": ["DBSS"],
+    "slice-small-finance-bank-limited": ["NESF"],
+    "west-bengal-gramin-bank": ["BGVX"],
+    "odisha-grameen-bank": ["ODGB"],
+    "tamil-nadu-grama-bank": ["PABX"],
+    "ctbc-bank-co-ltd": ["CTCB"],
+    "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a": ["RABO"]
+  },
+  "apex_assignments": {},
+  "apex_flags": {},
+  "ifsc_merges": {
+    "FINF": "AUBL",
+    "FSFB": "AUBL",
+    "APGB": "APGX",
+    "CGGX": "APGX",
+    "SPBX": "APGX",
+    "EDBX": "XJKG",
+    "NJGX": "MADX",
+    "SUBX": "BUGX",
+    "PURX": "BUGX",
+    "SAGX": "BGGX",
+    "WKGX": "MAHG",
+    "PKGB": "KVGB",
+    "PGBX": "KVGB",
+    "MBGX": "UBGX",
+    "PASX": "BGVX",
+    "UKGX": "BGVX",
+    "UGBX": "ODGB"
+  },
+  "ifsc_flags": {
+    "ALLA": "legacy",
+    "ANDB": "legacy",
+    "CORP": "legacy",
+    "BKDN": "legacy",
+    "ORBC": "legacy",
+    "SYNB": "legacy",
+    "UTBI": "legacy",
+    "VIJB": "legacy",
+    "LAVB": "legacy",
+    "DOHB": "legacy",
+    "OIBA": "legacy",
+    "RBIN": "nonbank",
+    "RBIP": "nonbank",
+    "RBIS": "nonbank",
+    "GPOX": "nonbank"
+  }
+}

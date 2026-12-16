@@ -101,10 +101,10 @@
       "path": "ifsc_dir.json",
       "class": "static",
       "moves": false,
-      "role": "IFSC bank-code directory: code -> {name, type, branches, sample} — razorpay/ifsc release + ifsc.razorpay.com names",
+      "role": "IFSC bank-code directory: code -> {name, type, branches, sample} \u2014 razorpay/ifsc release + ifsc.razorpay.com names",
       "source": "https://github.com/razorpay/ifsc release assets (IFSC-list.json, sublet.json, banks.json) + ifsc.razorpay.com",
       "producer": "scripts/fetch_ifsc.py",
-      "cadence": "manual — refresh when razorpay/ifsc makes a release (~2 min)",
+      "cadence": "manual \u2014 refresh when razorpay/ifsc makes a release (~2 min)",
       "consumer": "scripts/map_ifsc.py",
       "schema": "code -> {name, type, branches, sample}"
     },
@@ -115,7 +115,7 @@
       "role": "Apex -> IFSC bank identity match (code, name, type, branches, sample, score; threshold 0.7 on registrant-name match, 1,055 of 1,606 mapped)",
       "source": "data/ifsc_dir.json + WHOIS registrant names on apexes",
       "producer": "scripts/map_ifsc.py",
-      "cadence": "manual — re-run after fetch_ifsc.py or when registrants change",
+      "cadence": "manual \u2014 re-run after fetch_ifsc.py or when registrants change",
       "consumer": "scripts/build.py, scripts/reports.py",
       "schema": "apex -> {code, name, type, branches, sample, score}"
     },
@@ -123,12 +123,23 @@
       "path": "probes/*.json",
       "class": "probe",
       "moves": true,
-      "role": "Per-kind probe snapshots (dmarc, spf, caa, ipv6, mx, ns, securitytxt) — results keyed by apex + summary + vantage",
+      "role": "Per-kind probe snapshots (dmarc, spf, caa, ipv6, mx, ns, securitytxt) \u2014 results keyed by apex + summary + vantage",
       "source": "live DNS / HTTP; local sandbox or ocitwo (Mumbai) vantage",
       "producer": "scripts/bankprobe.py probe KIND --vantage local|ocitwo",
-      "cadence": "on demand / daily — refreshed via scripts/bankprobe.py",
+      "cadence": "on demand / daily \u2014 refreshed via scripts/bankprobe.py",
       "consumer": "scripts/reports.py (future), site Reports tab (future)",
       "schema": "probe, schema, generated_at, vantage, apex_count, summary, results"
+    },
+    {
+      "path": "upstream/rbi-banklist.json",
+      "class": "upstream",
+      "moves": true,
+      "role": "RBI List of Banks in India (scheduled commercial banks, SFBs, PBs, RRBs, foreign banks, state co-op banks, LABs)",
+      "source": "https://www.rbi.org.in/commonman/English/Scripts/BanksinIndia.aspx",
+      "producer": "scripts/fetch_rbi_banklist.py",
+      "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+      "consumer": "scripts/build_master.py",
+      "schema": "json: {source, fetched_at, categories:{cat:[{name,website,apex}]}, banks:[{name,category,website,apex}]}"
     }
   ]
 }

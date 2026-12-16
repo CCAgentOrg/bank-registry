@@ -28,16 +28,20 @@ python3 scripts/extract_history.py --bankin "$BANKIN" || log "WARNING: extract_h
 # 3. re-check suspect deaths (NXDOMAIN → dead)
 python3 scripts/recheck_deaths.py || log "WARNING: recheck_deaths failed"
 
+# 3b. active-bank master inputs (RBI List of Banks in India)
+python3 scripts/fetch_rbi_banklist.py || log "WARNING: fetch_rbi_banklist failed"
+
 # 4. rebuild datasets + reports
 python3 scripts/build.py || { log "FATAL: build failed"; exit 1; }
 python3 scripts/reports.py || log "WARNING: reports failed"
+python3 scripts/build_master.py || log "WARNING: build_master failed"
 python3 scripts/check_catalog.py || { log "FATAL: catalog check failed"; exit 1; }
 
 # 5. commit + push if anything changed
-if git diff --quiet -- data/ && [ -z "$(git status --porcelain -- data/)" ]; then
+if git diff --quiet -- data/ master/ && [ -z "$(git status --porcelain -- data/ master/)" ]; then
   log "no data changes"
 else
-  git add data/
+  git add data/ master/
   git -c user.name="Zo bot" -c user.email="cashlessconsumer@zo.computer" \
       commit -q -m "chore: refresh registry ($(date -u +%F))" || log "WARNING: commit failed"
   git push origin main 2>&1 | tail -1 || log "WARNING: push failed"

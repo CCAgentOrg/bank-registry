@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review → PR — bank.in Active-bank Master</title>
+<meta name="description" content="Review queue for the .bank.in active-bank master: match apexes to banks, bind RBI banks to IFSC codes, flag legacy codes — then raise a PR.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .rv-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 18px; align-items: start; }
+  .rv-side { position: sticky; top: 12px; background: var(--paper); border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; }
+  .rv-side h2 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
+  .rv-side .cnt { font-family: var(--sans); font-size: 11px; font-weight: 700; background: var(--navy); color: #fff; border-radius: 999px; padding: 1px 8px; }
+  .rv-side input[type=password], .rv-side input[type=text] {
+    width: 100%; padding: 7px 9px; border: 1.5px solid var(--line); border-radius: 7px;
+    font: inherit; font-size: 12.5px; background: #fff; margin-bottom: 7px;
+  }
+  .rv-side input[type=search] { width: 100%; padding: 7px 9px; border: 1.5px solid var(--line); border-radius: 7px; font: inherit; font-size: 13px; }
+  .rv-side .rv-btnrow { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+  .rv-side button, .rv-item button {
+    border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink);
+    padding: 5px 10px; border-radius: 7px; font-weight: 600; font-size: 12px; cursor: pointer;
+    font-family: var(--sans);
+  }
+  .rv-side button:hover, .rv-item button:hover { background: #f2ecdc; }
+  .rv-side button:disabled { opacity: 0.4; cursor: default; }
+  .rv-item button.ghost { border-color: var(--line); font-weight: 500; color: #4a4536; }
+  .rv-item button small { color: var(--muted); font-weight: 400; margin-left: 3px; }
+  .rv-check { display: flex; gap: 6px; align-items: center; font-size: 11.5px; color: var(--muted); margin-bottom: 8px; }
+  .rv-status { font-size: 12px; margin-top: 8px; word-break: break-word; }
+  .rv-status.err { color: var(--red); }
+  .rv-status.ok { color: var(--green); }
+  .rv-note { font-size: 11px; color: var(--muted); margin: 8px 0 0; line-height: 1.45; }
+
+  .rv-item { background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; margin-bottom: 8px; }
+  .rv-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .rv-kind { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 700; }
+  .rv-apex { font-family: var(--mono); font-weight: 600; font-size: 13px; }
+  .rv-regr { color: var(--muted); font-size: 11.5px; }
+  .rv-cands { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 4px; }
+  .rv-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-top: 5px; }
+  .rv-actions input { padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; font: inherit; font-size: 12.5px; min-width: 210px; }
+  .rv-res { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+  .rv-empty { padding: 30px; text-align: center; color: var(--muted); background: var(--paper); border: 1px dashed var(--line); border-radius: 10px; }
+  .rv-decision { display: flex; gap: 6px; justify-content: space-between; align-items: flex-start; font-size: 11.5px; padding: 4px 0; border-bottom: 1px solid var(--line-soft); }
+  .rv-decision button { border: 0; background: transparent; font-size: 14px; line-height: 1; padding: 0 3px; color: var(--muted); cursor: pointer; }
+  .rv-decision button:hover { color: var(--red); background: transparent; }
+  .rv-pager { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 10px 0; }
+  .rv-pager button { border: 1.5px solid var(--ink); background: var(--paper); padding: 6px 14px; border-radius: 7px; font-weight: 600; font-size: 12.5px; cursor: pointer; }
+  .rv-pager button:disabled { opacity: 0.35; cursor: default; }
+  @media (max-width: 900px) { .rv-layout { grid-template-columns: 1fr; } .rv-side { position: static; } }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="mh-inner">
+    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>MASTER REVIEW</small></div>
+    <div>
+      <h1>Review → PR</h1>
+      <p class="mh-sub">Close the gaps in the <a href="./">active-bank master</a>: bind <code>.bank.in</code> apexes to banks, bind RBI-listed banks to IFSC codes, flag legacy IFSC entities. Your decisions become a pull request.</p>
+      <p class="mh-meta"><a href="./">← Birth &amp; Death Registry</a> · queue <b id="qcount">…</b></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="rv-layout">
+    <section>
+      <div class="controls">
+        <select id="rv-kind" aria-label="Filter by queue kind"></select>
+        <input id="rv-search" type="search" autocomplete="off" placeholder="Filter queue: apex, bank, registrant, code…">
+        <label class="rv-check" style="margin:0"><input type="checkbox" id="rv-showdecided"> show decided</label>
+        <span class="meta" id="rv-meta" style="margin:0"></span>
+      </div>
+      <div id="rv-list"></div>
+      <div class="rv-pager" id="rv-pager"></div>
+    </section>
+
+    <aside class="rv-side">
+      <h2>Decisions <span class="cnt" id="rv-n">0</span></h2>
+      <div id="rv-decisions"></div>
+
+      <h2 style="margin-top:16px">Raise PR</h2>
+      <input id="rv-token" type="password" autocomplete="off" placeholder="Fine-grained GitHub PAT: Contents + Pull requests (read &amp; write)">
+      <label class="rv-check"><input type="checkbox" id="rv-remember"> remember token for this tab (sessionStorage)</label>
+      <div class="rv-btnrow">
+        <button id="rv-pr">Raise PR</button>
+        <button id="rv-download" class="ghost">Download decisions.json</button>
+      </div>
+      <a id="rv-issue" target="_blank" rel="noopener" style="font-size:12px">Open a GitHub issue with these decisions</a>
+      <div id="rv-status" class="rv-status"></div>
+      <p class="rv-note">The token stays in this browser and talks straight to <code>api.github.com</code>. The PR adds overrides to <code>master/overrides.json</code>; merging triggers the rebuild. Agentic path: save the downloaded decisions file and run <code>python3 scripts/review_submit.py decisions.json --pr</code>.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="foot">
+  <p>Queue and index: <code>master/review-queue.json</code>, <code>master/banks-index.json</code>. Overrides land in <code>master/overrides.json</code>; see <code>master/README.md</code>.</p>
+</footer>
+
+<script src="assets/review.js" defer></script>
+</body>
+</html>
