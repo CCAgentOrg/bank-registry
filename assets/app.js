@@ -1444,6 +1444,7 @@ function renderBankPanel() {
         <p class="card-sub">Search by bank name, IFSC code (the first four letters on your cheque identify the bank — or paste the full 11-character code), or a <code>.bank.in</code> domain.</p>
         <input id="bank-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC code or .bank.in domain…">
         <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-bankq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+        <p class="card-sub" style="margin-top:10px">Prefer to browse? See the <a href="bank/">A–Z index of all Bank Kundli pages →</a></p>
       </div>
       <div id="bank-results"></div>
       <div id="bank-profile"></div>`;

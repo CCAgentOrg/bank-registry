@@ -97,13 +97,6 @@ def main() -> int:
         by_apex.setdefault(h.get("a", ""), []).append(h)
 
     OUT.mkdir(exist_ok=True)
-    (OUT / "index.html").write_text(
-        '<!doctype html><html><head><meta charset="utf-8">'
-        '<meta http-equiv="refresh" content="0;url=../?tab=bank">'
-        f'<link rel="canonical" href="{BASE}/">'
-        "<title>Bank Kundli — bank.in Birth &amp; Death Registry</title></head>"
-        '<body><p><a href="../">bank.in Birth &amp; Death Registry</a></p></body></html>\n'
-    )
 
     written = 0
     for b in banks:
@@ -302,7 +295,212 @@ def main() -> int:
         written += 1
 
     print(f"wrote {written} kundli pages → bank/")
+    build_index(banks, master, snapshot)
     return 0
+
+
+def build_index(banks, master, snapshot):
+    """Write bank/index.html — an A–Z, searchable index of every bank and its kundli pages."""
+    pages = {b.get("d") for b in banks if b.get("d")}
+    master_banks = master.get("banks", []) if isinstance(master, dict) else []
+    rows = []
+    covered = set()
+    for b in master_banks:
+        apexes = [a for a in (b.get("apexes") or []) if a in pages]
+        if not apexes:
+            continue
+        covered.update(apexes)
+        rows.append({
+            "name": b.get("name") or apexes[0],
+            "cat": b.get("category_label") or b.get("category") or "",
+            "rbi": bool(b.get("rbi_listed")),
+            "ifsc": b.get("ifsc_codes") or [],
+            "aliases": b.get("aliases") or [],
+            "apexes": apexes,
+        })
+
+    def letter(name):
+        c = (name or "#").strip()[:1].upper()
+        return c if "A" <= c <= "Z" else "#"
+
+    rows.sort(key=lambda r: (letter(r["name"]) == "#", letter(r["name"]), r["name"].lower()))
+    unmatched = sorted(
+        [b for b in banks if b.get("d") and b.get("d") not in covered],
+        key=lambda b: (letter(b.get("d", "")) == "#", b.get("d", "").lower()),
+    )
+
+    groups = {}
+    for r in rows:
+        groups.setdefault(letter(r["name"]), []).append(r)
+
+    letters = sorted(set(groups) | {letter(b.get("d", "")) for b in unmatched},
+                     key=lambda x: (x == "#", x))
+
+    def bank_item(r):
+        q = " ".join([r["name"]] + list(r["aliases"]) + list(r["ifsc"]) + list(r["apexes"])).lower()
+        cat = f'<span class="kcat">{esc(r["cat"])}</span>' if r["cat"] else ""
+        rbi = ' <span class="krbi">RBI-listed</span>' if r["rbi"] else ""
+        ifsc = f'<span class="kifsc">IFSC {esc(", ".join(r["ifsc"]))}</span>' if r["ifsc"] else ""
+        apexes = "".join(f'<a class="kapexlink" href="{esc(a)}.html">{esc(a)}</a>' for a in r["apexes"])
+        return (
+            f'<li class="kbank" data-q="{esc(q)}" data-letter="{letter(r["name"])}">'
+            f'<div class="kbmain"><span class="kbname">{esc(r["name"])}</span>{rbi} {cat} {ifsc}</div>'
+            f'<div class="kapex">{apexes}</div></li>'
+        )
+
+    def other_item(b):
+        d = b.get("d", "")
+        label = b.get("ifn") or b.get("regr") or ""
+        q = " ".join([d, label, b.get("ift") or ""]).lower()
+        meta = f'<span class="kcat">{esc(label)}</span>' if label else ""
+        return (
+            f'<li class="kbank" data-q="{esc(q)}" data-letter="{letter(d)}">'
+            f'<div class="kbmain"><a class="kapexlink" href="{esc(d)}.html">{esc(d)}</a> {meta}</div></li>'
+        )
+
+    sections = []
+    for L in sorted(groups, key=lambda x: (x == "#", x)):
+        items = "".join(bank_item(r) for r in groups[L])
+        sections.append(
+            f'<section class="kgroup"><h2 class="kletter" id="l-{esc(L)}">{esc(L)}</h2>'
+            f'<ul class="klist">{items}</ul></section>'
+        )
+    other_items = "".join(other_item(b) for b in unmatched)
+    other_section = (
+        f'<section class="kgroup" id="ki-other-sec"><h2 class="kletter" id="other">Other .bank.in domains</h2>'
+        f'<p class="ksub kother-sub">Domains with a kundli page not yet tied to an active bank in the master register.</p>'
+        f'<ul class="klist" id="ki-other">{other_items}</ul></section>'
+    ) if unmatched else ""
+
+    chips = '<button type="button" class="on" data-letter="all">All</button>' + "".join(
+        f'<button type="button" data-letter="{esc(L)}">{esc(L)}</button>' for L in letters
+    )
+
+    total_banks = len(rows)
+    total_links = sum(len(r["apexes"]) for r in rows)
+    total_other = len(unmatched)
+
+    canonical = f"{BASE}/bank/"
+    desc = (f"A–Z index of Bank Kundli pages: {total_banks} banks, {total_links} .bank.in domains, "
+            f"plus {total_other} other .bank.in domains. Search by bank name, IFSC code or domain.")
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "All banks — Bank Kundli index",
+        "url": canonical,
+        "isPartOf": {"@type": "WebSite", "name": "bank.in Birth & Death Registry", "url": BASE + "/"},
+        "numberOfItems": total_banks + total_other,
+    }
+
+    css = """
+.kcontrols { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 8px; border-bottom: 1px solid var(--line); }
+#ki-q { width: 100%; padding: 11px 14px; font-size: 15px; border: 1.5px solid var(--ink); border-radius: 8px; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+#ki-q:focus { outline: 2px solid var(--navy); outline-offset: 1px; }
+.kletters { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+.kletters button { font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 999px; padding: 3px 8px; cursor: pointer; }
+.kletters button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.kcount { font-family: var(--mono); font-size: 11px; color: var(--muted); margin: 10px 0 0; }
+.kletter { font-family: var(--serif); font-size: 30px; font-weight: 400; margin: 28px 0 8px; border-bottom: 2px solid var(--ink); padding-bottom: 2px; }
+.klist { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.kbank { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
+.kbmain { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.kbname { font-weight: 600; font-size: 15px; }
+.kcat { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.krbi { font-family: var(--mono); font-size: 10px; background: rgba(28,107,61,.12); color: var(--green); border-radius: 999px; padding: 1px 7px; }
+.kifsc { font-family: var(--mono); font-size: 11px; color: var(--navy); }
+.kapex { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.kapexlink { font-family: var(--mono); font-size: 12px; text-decoration: none; background: rgba(30,58,95,.07); padding: 3px 8px; border-radius: 6px; }
+.kapexlink:hover { background: rgba(30,58,95,.16); }
+.kindex [hidden] { display: none !important; }
+.kother-sub { margin: 0 0 10px; font-size: 13px; }
+@media (max-width: 600px) { .kletter { font-size: 24px; } }
+"""
+
+    js = """
+(function () {
+  var q = document.getElementById('ki-q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.kletters button'));
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.kgroup'));
+  var banks = Array.prototype.slice.call(document.querySelectorAll('.kbank[data-letter]')).filter(function (el) { return !el.closest('#ki-other'); });
+  var others = Array.prototype.slice.call(document.querySelectorAll('#ki-other .kbank'));
+  var count = document.getElementById('ki-count');
+  var empty = document.getElementById('ki-empty');
+  var letter = 'all';
+  function apply() {
+    var s = (q.value || '').trim().toLowerCase();
+    var nb = 0, no = 0;
+    banks.forEach(function (el) {
+      var ok = (letter === 'all' || el.getAttribute('data-letter') === letter) && (!s || (el.getAttribute('data-q') || '').indexOf(s) !== -1);
+      if (ok) { el.removeAttribute('hidden'); nb++; } else { el.setAttribute('hidden', ''); }
+    });
+    others.forEach(function (el) {
+      var ok = (letter === 'all' || el.getAttribute('data-letter') === letter) && (!s || (el.getAttribute('data-q') || '').indexOf(s) !== -1);
+      if (ok) { el.removeAttribute('hidden'); no++; } else { el.setAttribute('hidden', ''); }
+    });
+    groups.forEach(function (g) {
+      var any = g.querySelector('.kbank:not([hidden])');
+      if (any) { g.removeAttribute('hidden'); } else { g.setAttribute('hidden', ''); }
+    });
+    count.textContent = 'Showing ' + nb + ' of ' + banks.length + ' banks \u00b7 ' + no + ' of ' + others.length + ' other domains';
+    if (empty) { if (nb + no === 0) { empty.removeAttribute('hidden'); } else { empty.setAttribute('hidden', ''); } }
+  }
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.remove('on'); });
+      c.classList.add('on');
+      letter = c.getAttribute('data-letter');
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+  apply();
+})();
+"""
+
+    page = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>All banks — Bank Kundli index · bank.in Birth &amp; Death Registry</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="All banks — Bank Kundli index">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
+<link rel="stylesheet" href="../assets/kundli.css">
+<style>{css}</style>
+<script type="application/ld+json">{json.dumps(ld)}</script>
+</head>
+<body>
+<header class="khead">
+  <a href="../">← bank.in Birth &amp; Death Registry</a>
+  <span class="snap">Snapshot {esc(snapshot)}</span>
+</header>
+<main class="kwrap kindex">
+  <p class="kicker">Bank Kundli · index</p>
+  <h1>All banks, A to Z</h1>
+  <p class="ksub">{total_banks:,} banks with a Bank Kundli · {total_links:,} .bank.in domains · {total_other:,} other .bank.in domains. One page per domain: birth date, hosts, trust checks, IFSC identity.</p>
+  <div class="kcontrols">
+    <input id="ki-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search bank name, IFSC code or .bank.in domain…" aria-label="Search banks">
+    <div class="kletters" id="ki-letters">{chips}</div>
+  </div>
+  <p class="kcount" id="ki-count"></p>
+  <p class="ksub" id="ki-empty" hidden>No bank matched. Try a shorter name or the four-letter IFSC code (e.g. HDFC).</p>
+  {''.join(sections)}
+  {other_section}
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census explorer</a> · <a href="../?tab=bank">find your bank</a> · <a href="../review.html">review queue</a></p>
+</main>
+<script>{js}</script>
+</body>
+</html>
+"""
+    (OUT / "index.html").write_text(page)
+    print(f"wrote bank/index.html — {total_banks} banks, {total_links} kundli links, {total_other} other domains")
 
 
 def fmtint(n):

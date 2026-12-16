@@ -95,7 +95,7 @@ def main():
     A(f"- [Birth & Death Registry]({BASE}/): consumer-facing audit portal — Overview dashboard (seven objective checks), Find your bank lookup (by name, IFSC code or .bank.in domain), Security checks, Email trust, Changes, About, plus detailed records: census explorer, active-bank master, timeline, death registry, states, trivia.")
     A(f"- [Find your bank]({BASE}/?tab=bank): consumer lookup — type a bank name, IFSC code or .bank.in domain to see plain-language results (email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files). Try `{BASE}/?tab=bank&q=HDFC`.")
     A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
-    A(f"- [Bank Kundli]({BASE}/bank/): one page per apex bank — `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`): life record, trust signals, IFSC identity, estate.")
+    A(f"- [Bank Kundli index]({BASE}/bank/): searchable A–Z index of every bank with links to each Bank Kundli page — one page per apex bank at `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`): life record, trust signals, IFSC identity, estate. Plain HTML, search by bank name, IFSC code or domain.")
     A(f"- [Regulatory map]({BASE}/regulatory.html): each registry signal mapped to the RBI / CERT-In / SEBI obligation it bears on.")
     A(f"- [Monthly reports]({BASE}/monthly/): monthly births, deaths and first-seen report pages.")
     A("")
