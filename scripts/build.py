@@ -65,6 +65,7 @@ def main() -> int:
 
     lifecycle = json.loads((ROOT / "cache" / "lifecycle.json").read_text())
     dead_verify = json.loads((ROOT / "cache" / "dead_verify.json").read_text())
+    ifsc_map = json.loads((ROOT / "data" / "ifsc_map.json").read_text()) if (ROOT / "data" / "ifsc_map.json").exists() else {}
 
     up_domains = {}
     with open(ROOT / "data" / "upstream" / "domains.csv", newline="") as f:
@@ -149,6 +150,11 @@ def main() -> int:
             "nsc": len(nsfull),
             "inz": bool(nsfull) and all(ns.endswith("." + a) for ns in nsfull),
             "regr": ((u or {}).get("registrant") or "").strip()[:60],
+            "ic": (ifsc_map.get(a) or {}).get("code", ""),
+            "ifn": (ifsc_map.get(a) or {}).get("name", ""),
+            "ift": (ifsc_map.get(a) or {}).get("type", ""),
+            "ifb": (ifsc_map.get(a) or {}).get("branches", 0),
+            "ifs": (ifsc_map.get(a) or {}).get("sample", ""),
         })
     print(f"banks {len(banks)}")
 
@@ -200,6 +206,16 @@ def main() -> int:
 
     status_code_counter = Counter(h["c"] for h in hosts if h["c"])
 
+    ifsc_codes = {}
+    for b in banks:
+        if b["ic"]:
+            ifsc_codes[b["ic"]] = b["ifb"]
+    ifsc_stats = {
+        "mapped_banks": sum(1 for b in banks if b["ic"]),
+        "distinct_codes": len(ifsc_codes),
+        "branches": sum(ifsc_codes.values()),
+    }
+
     stats = {
         "snapshot": SNAPSHOT,
         "sources": [
@@ -228,6 +244,7 @@ def main() -> int:
         "top_prefixes": top_prefixes,
         "top_registrants": reg_sample,
         "status_codes": [[c, n] for c, n in status_code_counter.most_common(10)],
+        "ifsc": ifsc_stats,
         "trivia": {
             "oldest": {"d": oldest["d"], "c": oldest["created"]} if oldest else None,
             "newest": {"d": newest["d"], "c": newest["created"]} if newest else None,
@@ -258,6 +275,7 @@ def main() -> int:
     print(f"oldest {stats['trivia']['oldest']} newest {stats['trivia']['newest']}")
     print(f"biggest {stats['trivia']['biggest_estate']} longest {stats['trivia']['longest_hostname']}")
     print(f"ours_only_apexes {len(ours_only_apexes)} up_only_apexes {len(up_only_apexes)} ghost {len(ghost)}")
+    print(f"ifsc {ifsc_stats}")
     print("top_prefixes", top_prefixes[:10])
     print("births tail", stats["births_by_month"][:3], "...", stats["births_by_month"][-3:])
     return 0

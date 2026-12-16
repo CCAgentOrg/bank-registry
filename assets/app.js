@@ -88,7 +88,7 @@ function syncControls() {
   document.querySelectorAll("#view-seg button").forEach((b) => b.classList.toggle("on", b.dataset.view === state.view));
   $("#search").value = state.q;
   $("#search").placeholder = state.view === "banks"
-    ? "Search 1,606 banks — domain, registrant, hostname…"
+    ? "Search 1,606 banks — domain, registrant, IFSC code…"
     : "Search 18,054 hosts — domain, page title…";
   const sel = $("#sort");
   sel.innerHTML = state.view === "banks"
@@ -149,7 +149,8 @@ function filterBanks() {
     if (state.status === "signed" && !b.sig) return false;
     if (q) {
       const hostsOf = (state.byBank.get(b.d) || []).map((h) => h.d).join(" ");
-      if (!matches(q, [b.d, b.regr, hostsOf])) return false;
+      const qq = q.trim().toLowerCase().replace(/^([a-z]{4})0[a-z0-9]+$/, "$1");
+      if (!matches(qq, [b.d, b.regr, hostsOf, b.ic || "", b.ifn || ""])) return false;
     }
     return true;
   });
@@ -218,7 +219,7 @@ function renderCensus() {
           const open = state.expanded === b.d;
           const detail = open ? renderBankDetail(b) : "";
           return `<tr class="expandable" data-bank="${esc(b.d)}">
-            <td class="domain">${open ? "▾" : "▸"} ${esc(b.d)}${b.reg === false ? ' <span class="badge dead" style="margin-left:4px">unregistered</span>' : ""}</td>
+            <td class="domain">${open ? "▾" : "▸"} ${esc(b.d)}${b.ic ? ` <span class="ictag" title="${esc((b.ifn || "") + (b.ift ? " · " + b.ift : "") + (b.ifb ? " · " + b.ifb.toLocaleString("en-IN") + " branches" : ""))}">${esc(b.ic)}</span>` : ""}${b.reg === false ? ' <span class="badge dead" style="margin-left:4px">unregistered</span>' : ""}</td>
             <td class="dim mono" style="font-size:12.5px">${esc(b.created || "—")}</td>
             <td class="num"><b>${fmt(b.h)}</b></td>
             <td>${lifeBar(b)}</td>
@@ -280,6 +281,7 @@ function renderBankDetail(b) {
     </span>`).join("");
   return `<tr class="detail-row"><td colspan="7"><div class="detail-box">
     <div class="dh">${fmt(b.h)} hosts · ${b.a} alive · ${b.s} silent · ${b.dl} dead · created ${esc(b.created || "unknown")} · delegated ${b.del ? "yes" : "no"} · nameservers ${b.inz ? "in-zone" : "external/unknown"}</div>
+    ${b.ic ? `<div class="dh ifsc-line">IFSC bank code <b class="mono">${esc(b.ic)}</b> · ${esc(b.ifn || "")}${b.ift ? " · " + esc(b.ift) : ""} · ${fmt(b.ifb)} branches · sample <span class="mono">${esc(b.ifs || "")}</span></div>` : ""}
     <div class="host-chips">${chips}${more > 0 ? `<span class="hchip">… ${fmt(more)} more (search to narrow)</span>` : ""}</div>
   </div></td></tr>`;
 }
@@ -414,6 +416,7 @@ function renderTrivia() {
     return sum + (row ? row[1] : 0);
   }, 0);
   const cards = [
+    ["IFSC anchored", fmt(s.ifsc ? s.ifsc.mapped_banks : 0), `${fmt(s.ifsc ? s.ifsc.distinct_codes : 0)} IFSC bank codes matched to .bank.in apexes, spanning ${fmt(s.ifsc ? s.ifsc.branches : 0)} IFSC branch records.`],
     ["Oldest bank", t.oldest.d, `Born <b>${esc(t.oldest.c)}</b> — first .bank.in registration in the WHOIS set.`],
     ["Newest bank", t.newest.d, `Born <b>${esc(t.newest.c)}</b> — the most recent birth certificate.`],
     ["Biggest estate", fmt(t.biggest_estate.n), `<b>${esc(t.biggest_estate.d)}</b> alone holds ${fmt(t.biggest_estate.n)} hosts — ${(100 * t.biggest_estate.n / s.totals.hosts).toFixed(1)}% of the whole namespace.`],
