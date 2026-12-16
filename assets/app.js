@@ -38,6 +38,7 @@ async function init() {
   renderDeaths();
   renderTrivia();
   renderReports();
+  renderAbout();
   wire();
 }
 
@@ -511,6 +512,45 @@ function renderReports() {
     </div>
 
     <p class="rnote">Reports regenerate on every refresh (${esc(r.date || state.stats.snapshot)}). Method: ${esc(r.method.testestates || "")}</p>`;
+}
+
+/* ---------- About tab ---------- */
+function renderAbout() {
+  const s = state.stats;
+  const t = s.totals;
+  const r = state.reports;
+  $("#panel-about").innerHTML = `
+    <div class="card about">
+      <h2>Why this exists</h2>
+      <p><code>.bank.in</code> is the de-facto namespace for Indian banking on the web — every bank, cooperative and payments bank hangs its internet presence off it. RBI's IDRBT runs the exclusive registry (<span class="mono">registrar.idrbt.ac.in</span>), yet no registry publishes a complete list of what lives in the zone. In 2026 we mapped the namespace and published the <a href="https://cyber.cashlessconsumer.in/pages/bank-in-report.html">.bank.in Security Audit</a> (reviewed 2026-12-04): 4,199 <code>.bank.in</code> hosts probed, 1,680 resolving, more than 80 bank UAT environments exposed in public DNS, and prefix collisions on the global <code>.bank</code> fTLD (<code>sbi.bank</code> is not SBI India). It turned an unmapped attack surface into flat, open data. The same measurement, run daily here, now reports ${fmt(r ? r.testestates.hosts : 0)} test/UAT hosts resolving in public DNS, ${fmt(r ? r.httpsgap.gap : 0)} hosts that resolve but do not serve HTTPS, and ${fmt(r ? r.dnssec.unsigned_banks : 0)} banks whose zones are not DNSSEC-signed.</p>
+      <p>The companion <a href="https://bankin-report.cashlessconsumer.in/">IDRBT registry investigation</a> found 33+ unauthenticated API endpoints on the registrar portal exposing 5,576 user records with bcrypt hashes, phantom domains, 40% of the namespace without DMARC, and data-residency violations; CERT-In confirmed the vulnerability fixed on 25 June 2026. That is the structural problem this registry stays watching: <b>the record of who holds a bank's name should not be private, and it should not go stale.</b></p>
+      <p>A one-off audit is a photograph. This is the time-lapse — a daily census of which bank domains are born, alive, silent or gone. A consumer can look up their bank and see its public footprint: how many hosts, any public test portal, any zone unsigned, any host that quietly died.</p>
+    </div>
+
+    <div class="card about">
+      <h2>What's in the registry</h2>
+      <ul>
+        <li><b>Census</b> — every apex bank and every host: WHOIS birth date, DNSSEC signature, registrant, IFSC identity (bank code, name, type, branch count), first seen in our ledger, live/silent/dead status.</li>
+        <li><b>Timeline</b> — registrations by month (WHOIS <code>created</code>), discoveries by month, top hostname prefixes and registrants.</li>
+        <li><b>Death registry</b> — hosts that resolved in our ledger and now answer with no address at the daily recheck; banks whose every host is silent.</li>
+        <li><b>Reports</b> — DNSSEC gap by institution type, public test/UAT estates, HTTPS gap, default hosting hostnames (cPanel, webmail, autodiscover…), hygiene scoreboard.</li>
+        <li><b>Trivia</b> — oldest and newest banks, biggest estate, longest hostname, default-panel silhouettes, unregistered ghosts.</li>
+      </ul>
+    </div>
+
+    <div class="card about">
+      <h2>How it's built</h2>
+      <p><b>Sources.</b> The <a href="https://github.com/CCAgentOrg/bank-in-domains">bank-in-domains</a> daily probe ledger (our DNS + HTTPS probes, ~${fmt(t.our_dns)} resolving hosts) · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS/delegation registry, passive hostname corpus, live DNS snapshot) · <a href="https://github.com/razorpay/ifsc">razorpay/ifsc</a> (IFSC bank directory, ${fmt(s.ifsc ? s.ifsc.branches : 0)} branch records) for bank identity. First-seen dates come from the bank-in-domains git history (Jun–Dec 2026).</p>
+      <p><b>Refresh.</b> A GitHub Actions workflow rebuilds the registry daily at 04:00 UTC (09:30 IST) from the fresh probe ledger, re-checks suspect deaths with DNS, and republishes the JSON. This snapshot: <b>${esc(s.snapshot)}</b> — ${fmt(t.hosts)} hosts across ${fmt(t.banks)} banks (${fmt(t.banks_registered)} registered).</p>
+      <p><b>Definitions.</b> <b>Alive</b> — resolves now (captn3m0 live DNS) or in our probe ledger. <b>Silent</b> — in the ever-seen corpus, no live address at the latest recheck. <b>Dead</b> — probed resolving earlier, now answers with no address (NXDOMAIN, or empty answer after an AAAA check) at the latest recheck. DNS has no death certificates; these tombstones are the closest thing.</p>
+      <p><b>Method.</b> Passive and read-only: public DNS queries and single GET/HEAD probes. No authentication is bypassed, no data is modified, no personal data is collected or published.</p>
+    </div>
+
+    <div class="card about">
+      <h2>What this is not</h2>
+      <p>Not a vulnerability scan, not an audit opinion, and not affiliated with RBI, IDRBT or the IBA. Findings are DNS observations, not proof a system is secure or insecure. If a number here is wrong, or a host state has changed, open an issue on the data repo — corrections are acknowledged in the record.</p>
+      <p class="about-links"><a href="https://cyber.cashlessconsumer.in/pages/bank-in-report.html">Read the .bank.in Security Audit →</a> · <a href="https://bankin-report.cashlessconsumer.in/">IDRBT registry investigation →</a> · <a href="https://github.com/CCAgentOrg/bank-registry">Source for this site →</a></p>
+    </div>`;
 }
 
 /* ---------- Wiring ---------- */
