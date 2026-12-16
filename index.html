@@ -9,7 +9,92 @@
 <meta property="og:title" content="bank.in Birth &amp; Death Registry">
 <meta property="og:description" content="A census of India's .bank.in namespace: every apex bank, every host, birth certificates (WHOIS), tombstones (dead hosts), and trivia. Refreshed daily.">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="website"><meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="bank.in Birth &amp; Death Registry">
+<meta name="twitter:description" content="A census of India's .bank.in namespace: every apex bank, every host, birth certificates (WHOIS), tombstones (dead hosts), and trivia. Refreshed daily.">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bankregistry.cashlessconsumer.in/#website",
+      "name": "bank.in Birth & Death Registry",
+      "url": "https://bankregistry.cashlessconsumer.in/",
+      "description": "A daily census of India's .bank.in namespace: every apex bank, every host, alive or gone.",
+      "inLanguage": "en",
+      "publisher": { "@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in/" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": "https://bankregistry.cashlessconsumer.in/?q={search_term_string}" },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://bankregistry.cashlessconsumer.in/#dataset",
+      "name": "bank.in Birth & Death Registry",
+      "description": "Daily census of India's .bank.in namespace: every apex bank and every host with WHOIS registration date, DNSSEC signing status, alive/silent/dead lifecycle state, registrant, IFSC bank identity, and consumer/regulatory hygiene reports (DNSSEC gap, public test/UAT estates, HTTPS gap, default hosting hostnames).",
+      "url": "https://bankregistry.cashlessconsumer.in/",
+      "creator": { "@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in/" },
+      "license": "https://github.com/CCAgentOrg/bank-registry",
+      "isBasedOn": [
+        "https://github.com/CCAgentOrg/bank-in-domains",
+        "https://github.com/captn3m0/bank.in",
+        "https://github.com/razorpay/ifsc"
+      ],
+      "keywords": [".bank.in", "Indian banks", "DNS", "DNSSEC", "WHOIS", "IFSC", "bank domains", "public test UAT hosts", "HTTPS", "consumer protection"],
+      "temporalCoverage": "2026/..",
+      "distribution": [
+        { "@type": "DataDownload", "name": "Apex banks (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/banks.json" },
+        { "@type": "DataDownload", "name": "Hosts (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/hosts.json" },
+        { "@type": "DataDownload", "name": "Stats and trivia (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/stats.json" },
+        { "@type": "DataDownload", "name": "Hygiene reports (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/reports.json" },
+        { "@type": "DataDownload", "name": "Active-bank master (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/master/active-banks.json" },
+        { "@type": "DataDownload", "name": "Active-bank master (CSV)", "encodingFormat": "text/csv", "contentUrl": "https://bankregistry.cashlessconsumer.in/master/active-banks.csv" }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bankregistry.cashlessconsumer.in/#webpage",
+      "url": "https://bankregistry.cashlessconsumer.in/",
+      "name": "bank.in Birth & Death Registry",
+      "isPartOf": { "@id": "https://bankregistry.cashlessconsumer.in/#website" },
+      "about": { "@id": "https://bankregistry.cashlessconsumer.in/#dataset" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bankregistry.cashlessconsumer.in/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the .bank.in namespace?",
+          "acceptedAnswer": { "@type": "Answer", "text": ".bank.in is the de-facto namespace for Indian banking on the web. RBI's IDRBT runs the exclusive registry (registrar.idrbt.ac.in), yet no registry publishes a complete list of what lives in the zone." }
+        },
+        {
+          "@type": "Question",
+          "name": "What does 'alive', 'silent' and 'dead' mean in this registry?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Alive: resolves now (captn3m0 live DNS) or in our probe ledger. Silent: in the ever-seen corpus with no live address at the latest recheck. Dead: probed resolving earlier, now answers with no address (NXDOMAIN or empty answer after an AAAA check) at the latest recheck." }
+        },
+        {
+          "@type": "Question",
+          "name": "How often is the registry refreshed?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Daily. A GitHub Actions workflow rebuilds the registry every day at 04:00 UTC (09:30 IST), re-checks suspect deaths with DNS, and republishes the JSON datasets." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does the data come from?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The CCAgentOrg/bank-in-domains daily DNS and HTTPS probe ledger, captn3m0/bank.in WHOIS/delegation snapshots and passive hostname corpus, and razorpay/ifsc for IFSC bank identity." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -68,6 +153,7 @@
 <footer class="foot">
   <p>Sources: <a href="https://github.com/CCAgentOrg/bank-in-domains">CCAgentOrg/bank-in-domains</a> daily probe ledger · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS registry + live DNS) · death recheck <span class="js-snapshot"></span>.</p>
   <p>Alive = resolves now or previously probed resolving · Silent = in the ever-seen corpus with no live address · Dead = probed resolving earlier, now answers with no address (NXDOMAIN or empty response) at the <span class="js-snapshot"></span> recheck. DNS has no death certificates; these are the closest thing.</p>
+  <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap</a> — machine-readable maps of this registry for AI assistants.</p>
 </footer>
 
 <script src="assets/app.js" defer></script>

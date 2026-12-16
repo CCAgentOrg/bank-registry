@@ -50,6 +50,7 @@ jobs:
           python3 scripts/build.py
           python3 scripts/reports.py
           python3 scripts/build_master.py || echo "WARNING: build_master failed"
+          python3 scripts/build_llms.py || echo "WARNING: build_llms failed"
           python3 scripts/check_catalog.py
 
       - name: Commit and push
@@ -57,7 +58,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ master/
+          git add data/ master/ llms.txt llms-full.txt sitemap.xml
           if git diff --cached --quiet; then
             echo "no data changes"
           else

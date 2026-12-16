@@ -43,6 +43,16 @@ async function init() {
   renderReports();
   renderAbout();
   wire();
+  const params = new URLSearchParams(location.search);
+  const q = params.get("q");
+  if (q) {
+    state.q = q.trim();
+    const el = $("#search");
+    if (el) el.value = q;
+    renderCensus();
+  }
+  const tab = params.get("tab");
+  if (tab && document.getElementById(`panel-${tab}`)) switchTab(tab);
 }
 
 /* ---------- Hero & stat strip ---------- */

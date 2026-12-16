@@ -1,0 +1,62 @@
+# bank.in Birth & Death Registry
+
+> Daily census of India's .bank.in namespace — every apex bank and every host, alive or gone — with WHOIS birth dates, DNSSEC signing, lifecycle status (alive/silent/dead), registrant, IFSC bank identity, and consumer/regulatory hygiene reports. Published by CashlessConsumer.
+
+Snapshot: 2026-12-16. 18,090 hosts across 1,609 apex banks (1,569 registered, 1,564 delegated, 266 DNSSEC-signed). Alive: 10,445 · Silent: 7,493 · Dead: 152. Sites: https://bankregistry.cashlessconsumer.in/
+
+## Key findings (current snapshot)
+
+- Public test/UAT estates: 2,011 hosts resolving in public DNS across 126 banks.
+- HTTPS gap: 984 hosts across 225 banks resolve but do not serve HTTPS (of 4,517 hosts probed).
+- DNSSEC gap: 266 of 1,569 registered .bank.in zones are signed (17.0%).
+- Default hosting hostnames: 860 hosts across 434 banks match default hosting prefixes (cPanel, webmail, autodiscover, etc.).
+- IFSC identity: 1,055 apex banks mapped to 903 IFSC bank codes covering 174,799 branch records (razorpay/ifsc).
+- Active-bank master: 1,291 active banks (157 RBI-listed, 1,283 with IFSC, 925 with a .bank.in apex).
+- Oldest .bank.in registration: pnbuat.bank.in (2025-06-25).
+- Newest .bank.in registration: muslim.bank.in (2026-12-07).
+- Largest estate: icici.bank.in with 1,064 hosts.
+
+## Pages
+
+- [Birth & Death Registry](https://bankregistry.cashlessconsumer.in/): interactive census of banks and hosts, timeline, death registry, trivia, reports, about.
+- [Review → PR](https://bankregistry.cashlessconsumer.in/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.
+
+## Datasets (JSON/CSV, same origin)
+
+- [data/banks.json](https://bankregistry.cashlessconsumer.in/data/banks.json): one row per apex bank (d, reg, del, sig, created, first, h, a, dl, s, ht, nsc, inz, regr, ic, ifn, ift, ifb, ifs).
+- [data/hosts.json](https://bankregistry.cashlessconsumer.in/data/hosts.json): one row per host (d, a=apex, s=status a/s/d, f=first, l=last, t=title, c=cert, fl=flags).
+- [data/stats.json](https://bankregistry.cashlessconsumer.in/data/stats.json): snapshot totals, births/discoveries by month, top prefixes/registrants, status codes, IFSC stats, trivia.
+- [data/reports.json](https://bankregistry.cashlessconsumer.in/data/reports.json): DNSSEC gap by institution type, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard.
+- [data/catalog.json](https://bankregistry.cashlessconsumer.in/data/catalog.json): catalog of every data file, its class (static/upstream/derived/probe), producer and cadence.
+- [master/active-banks.json](https://bankregistry.cashlessconsumer.in/master/active-banks.json): canonical active-bank master joined to RBI list, IFSC codes and .bank.in apexes.
+- [master/active-banks.csv](https://bankregistry.cashlessconsumer.in/master/active-banks.csv): same master as CSV.
+- [master/summary.json](https://bankregistry.cashlessconsumer.in/master/summary.json): master counts by bank category, IFSC codes, legacy codes, review queue sizes.
+- [master/review-queue.json](https://bankregistry.cashlessconsumer.in/master/review-queue.json): open matching questions for human/agent review.
+
+## Definitions
+
+- **Apex bank**: a registered `X.bank.in` domain (e.g. `sbi.bank.in`).
+- **Alive**: resolves now (captn3m0 live DNS) or in our probe ledger.
+- **Silent**: in the ever-seen hostname corpus, no live address at the latest recheck.
+- **Dead**: probed resolving earlier, now answers with no address (NXDOMAIN or empty answer after an AAAA check) at the daily recheck.
+- **DNSSEC-signed**: the zone publishes signed DNS records (DNSKEY/DS).
+- **Test/UAT estate**: hostnames on test/staging/UAT-like labels visible in public DNS.
+
+## Sources & method
+
+- [CCAgentOrg/bank-in-domains](https://github.com/CCAgentOrg/bank-in-domains): daily DNS + HTTPS probe ledger of .bank.in subdomains.
+- [captn3m0/bank.in](https://github.com/captn3m0/bank.in): WHOIS/delegation snapshots, passive hostname corpus, live DNS list.
+- [razorpay/ifsc](https://github.com/razorpay/ifsc): IFSC bank-code directory used for bank identity.
+- [CCAgentOrg/bank-registry](https://github.com/CCAgentOrg/bank-registry): source of this site; rebuilt daily at 04:00 UTC.
+- Method: passive and read-only — public DNS queries and single GET/HEAD probes. No auth bypassed, no data modified, no personal data published.
+
+## Related reading
+
+- [.bank.in Security Audit](https://cyber.cashlessconsumer.in/pages/bank-in-report.html)
+- [IDRBT registry investigation](https://bankin-report.cashlessconsumer.in/)
+
+## Optional
+
+- [llms-full.txt](https://bankregistry.cashlessconsumer.in/llms-full.txt): expanded digest with full report tables and trivia.
+- [sitemap.xml](https://bankregistry.cashlessconsumer.in/sitemap.xml)
+- [robots.txt](https://bankregistry.cashlessconsumer.in/robots.txt)

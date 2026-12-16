@@ -1,0 +1,292 @@
+#!/usr/bin/env python3
+"""Generate AEO/GEO surfaces for the static site from the live registry data.
+
+Writes to the repo root (all served by GitHub Pages):
+  llms.txt        — concise LLM-friendly map (https://llmstxt.org spec)
+  llms-full.txt   — expanded plain-text digest of every headline dataset
+  sitemap.xml     — sitemap for the two public pages
+
+Run after build.py / reports.py / build_master.py so numbers match the snapshot.
+"""
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+BASE = "https://bankregistry.cashlessconsumer.in"
+
+
+def fmt(n):
+    return f"{n:,}"
+
+
+def load(rel):
+    p = ROOT / rel
+    if not p.exists():
+        return None
+    return json.loads(p.read_text())
+
+
+def main():
+    stats = load("data/stats.json")
+    reports = load("data/reports.json")
+    master = load("master/summary.json")
+    catalog = load("data/catalog.json")
+    if not stats:
+        print("build_llms: data/stats.json missing", file=sys.stderr)
+        return 1
+
+    snap = stats["snapshot"]
+    t = stats["totals"]
+    triv = stats.get("trivia", {})
+    ifsc = stats.get("ifsc", {})
+    r = reports or {}
+    dn = r.get("dnssec", {})
+    te = r.get("testestates", {})
+    hg = r.get("httpsgap", {})
+    ho = r.get("hosting", {})
+    m = master or {}
+
+    def pct(x, total):
+        return round(100.0 * x / total, 1) if total else 0.0
+
+    lines = []
+    A = lines.append
+
+    A("# bank.in Birth & Death Registry")
+    A("")
+    A("> Daily census of India's .bank.in namespace — every apex bank and every host, alive or gone — with WHOIS birth dates, DNSSEC signing, lifecycle status (alive/silent/dead), registrant, IFSC bank identity, and consumer/regulatory hygiene reports. Published by CashlessConsumer.")
+    A("")
+    A(f"Snapshot: {snap}. {fmt(t['hosts'])} hosts across {fmt(t['banks'])} apex banks "
+      f"({fmt(t['banks_registered'])} registered, {fmt(t['banks_delegated'])} delegated, "
+      f"{fmt(t['banks_signed'])} DNSSEC-signed). "
+      f"Alive: {fmt(t['alive'])} · Silent: {fmt(t['silent'])} · Dead: {fmt(t['dead'])}. "
+      f"Sites: {BASE}/")
+    A("")
+    A("## Key findings (current snapshot)")
+    A("")
+    if te:
+        A(f"- Public test/UAT estates: {fmt(te.get('hosts', 0))} hosts resolving in public DNS across {fmt(te.get('banks', 0))} banks.")
+    if hg:
+        A(f"- HTTPS gap: {fmt(hg.get('gap', 0))} hosts across {fmt(hg.get('banks', 0))} banks resolve but do not serve HTTPS "
+          f"(of {fmt(hg.get('probed', 0))} hosts probed).")
+    if dn:
+        A(f"- DNSSEC gap: {fmt(dn.get('signed', 0))} of {fmt(dn.get('registered', 0))} registered .bank.in zones are signed "
+          f"({dn.get('pct', 0)}%).")
+    if ho:
+        A(f"- Default hosting hostnames: {fmt(ho.get('hosts', 0))} hosts across {fmt(ho.get('banks', 0))} banks match "
+          "default hosting prefixes (cPanel, webmail, autodiscover, etc.).")
+    if ifsc:
+        A(f"- IFSC identity: {fmt(ifsc.get('mapped_banks', 0))} apex banks mapped to {fmt(ifsc.get('distinct_codes', 0))} IFSC bank codes "
+          f"covering {fmt(ifsc.get('branches', 0))} branch records (razorpay/ifsc).")
+    if m:
+        A(f"- Active-bank master: {fmt(m.get('banks', 0))} active banks ({fmt(m.get('rbi_listed', 0))} RBI-listed, "
+          f"{fmt(m.get('with_ifsc', 0))} with IFSC, {fmt(m.get('with_apex', 0))} with a .bank.in apex).")
+    if triv.get("oldest"):
+        A(f"- Oldest .bank.in registration: {triv['oldest']['d']} ({triv['oldest']['c']}).")
+    if triv.get("newest"):
+        A(f"- Newest .bank.in registration: {triv['newest']['d']} ({triv['newest']['c']}).")
+    if triv.get("biggest_estate"):
+        A(f"- Largest estate: {triv['biggest_estate']['d']} with {fmt(triv['biggest_estate']['n'])} hosts.")
+    A("")
+    A("## Pages")
+    A("")
+    A(f"- [Birth & Death Registry]({BASE}/): interactive census of banks and hosts, timeline, death registry, trivia, reports, about.")
+    A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
+    A("")
+    A("## Datasets (JSON/CSV, same origin)")
+    A("")
+    A(f"- [data/banks.json]({BASE}/data/banks.json): one row per apex bank (d, reg, del, sig, created, first, h, a, dl, s, ht, nsc, inz, regr, ic, ifn, ift, ifb, ifs).")
+    A(f"- [data/hosts.json]({BASE}/data/hosts.json): one row per host (d, a=apex, s=status a/s/d, f=first, l=last, t=title, c=cert, fl=flags).")
+    A(f"- [data/stats.json]({BASE}/data/stats.json): snapshot totals, births/discoveries by month, top prefixes/registrants, status codes, IFSC stats, trivia.")
+    A(f"- [data/reports.json]({BASE}/data/reports.json): DNSSEC gap by institution type, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard.")
+    A(f"- [data/catalog.json]({BASE}/data/catalog.json): catalog of every data file, its class (static/upstream/derived/probe), producer and cadence.")
+    A(f"- [master/active-banks.json]({BASE}/master/active-banks.json): canonical active-bank master joined to RBI list, IFSC codes and .bank.in apexes.")
+    A(f"- [master/active-banks.csv]({BASE}/master/active-banks.csv): same master as CSV.")
+    A(f"- [master/summary.json]({BASE}/master/summary.json): master counts by bank category, IFSC codes, legacy codes, review queue sizes.")
+    A(f"- [master/review-queue.json]({BASE}/master/review-queue.json): open matching questions for human/agent review.")
+    A("")
+    A("## Definitions")
+    A("")
+    A("- **Apex bank**: a registered `X.bank.in` domain (e.g. `sbi.bank.in`).")
+    A("- **Alive**: resolves now (captn3m0 live DNS) or in our probe ledger.")
+    A("- **Silent**: in the ever-seen hostname corpus, no live address at the latest recheck.")
+    A("- **Dead**: probed resolving earlier, now answers with no address (NXDOMAIN or empty answer after an AAAA check) at the daily recheck.")
+    A("- **DNSSEC-signed**: the zone publishes signed DNS records (DNSKEY/DS).")
+    A("- **Test/UAT estate**: hostnames on test/staging/UAT-like labels visible in public DNS.")
+    A("")
+    A("## Sources & method")
+    A("")
+    A("- [CCAgentOrg/bank-in-domains](https://github.com/CCAgentOrg/bank-in-domains): daily DNS + HTTPS probe ledger of .bank.in subdomains.")
+    A("- [captn3m0/bank.in](https://github.com/captn3m0/bank.in): WHOIS/delegation snapshots, passive hostname corpus, live DNS list.")
+    A("- [razorpay/ifsc](https://github.com/razorpay/ifsc): IFSC bank-code directory used for bank identity.")
+    A("- [CCAgentOrg/bank-registry](https://github.com/CCAgentOrg/bank-registry): source of this site; rebuilt daily at 04:00 UTC.")
+    A("- Method: passive and read-only — public DNS queries and single GET/HEAD probes. No auth bypassed, no data modified, no personal data published.")
+    A("")
+    A("## Related reading")
+    A("")
+    A("- [.bank.in Security Audit](https://cyber.cashlessconsumer.in/pages/bank-in-report.html)")
+    A("- [IDRBT registry investigation](https://bankin-report.cashlessconsumer.in/)")
+    A("")
+    A("## Optional")
+    A("")
+    A(f"- [llms-full.txt]({BASE}/llms-full.txt): expanded digest with full report tables and trivia.")
+    A(f"- [sitemap.xml]({BASE}/sitemap.xml)")
+    A(f"- [robots.txt]({BASE}/robots.txt)")
+    A("")
+
+    (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+
+    # ---- full digest ----
+    F = []
+    B = F.append
+    B("bank.in Birth & Death Registry — full digest")
+    B("=" * 46)
+    B("")
+    B(f"Snapshot: {snap}")
+    B(f"Site: {BASE}/")
+    B("Publisher: CashlessConsumer (https://cashlessconsumer.in/)")
+    B("Source repo: https://github.com/CCAgentOrg/bank-registry")
+    B("")
+    B("TOTALS")
+    B(f"  apex banks: {fmt(t['banks'])}")
+    B(f"  registered: {fmt(t['banks_registered'])}")
+    B(f"  delegated: {fmt(t['banks_delegated'])}")
+    B(f"  DNSSEC-signed: {fmt(t['banks_signed'])} ({pct(t['banks_signed'], t['banks_registered'])}% of registered)")
+    B(f"  hosts: {fmt(t['hosts'])}")
+    B(f"  alive: {fmt(t['alive'])}")
+    B(f"  silent: {fmt(t['silent'])}")
+    B(f"  dead: {fmt(t['dead'])}")
+    B(f"  https: {fmt(t['https'])}")
+    B(f"  our_dns: {fmt(t['our_dns'])}")
+    B(f"  up_live: {fmt(t['up_live'])}")
+    B("")
+    if r:
+        B("REPORTS")
+        if dn:
+            B(f"  DNSSEC: {fmt(dn.get('signed', 0))}/{fmt(dn.get('registered', 0))} signed ({dn.get('pct', 0)}%)")
+            B("  Signed by institution type:")
+            for row in dn.get("by_type", []):
+                B(f"    {row['type']}: {row['signed']}/{row['n']} ({row['pct']}%)")
+            if dn.get("largest_unsigned"):
+                B("  Largest unsigned zones:")
+                for row in dn["largest_unsigned"][:10]:
+                    B(f"    {row.get('d')} — {row.get('h', row.get('n', ''))} hosts ({row.get('t', '')})")
+        if te:
+            B(f"  Test/UAT estates: {fmt(te.get('hosts', 0))} hosts across {fmt(te.get('banks', 0))} banks")
+            B("  Top banks:")
+            for row in te.get("top", [])[:12]:
+                B(f"    {row['d']}: {row['n']}")
+        if hg:
+            B(f"  HTTPS gap: {fmt(hg.get('gap', 0))} of {fmt(hg.get('probed', 0))} probed hosts across {fmt(hg.get('banks', 0))} banks")
+            B("  Top banks:")
+            for row in hg.get("top", [])[:12]:
+                B(f"    {row['d']}: {row['n']}")
+        if ho:
+            B(f"  Default hosting hostnames: {fmt(ho.get('hosts', 0))} hosts across {fmt(ho.get('banks', 0))} banks")
+            if ho.get("prefixes"):
+                B("  Top prefixes:")
+                for row in ho["prefixes"][:20]:
+                    B(f"    {row.get('p') or row.get('prefix') or row}: {row.get('n', '') if isinstance(row, dict) else ''}")
+            B("  Top banks:")
+            for row in ho.get("top", [])[:12]:
+                B(f"    {row['d']}: {row['n']}")
+        if r.get("scoreboard"):
+            B("  Hygiene scoreboard (most signals):")
+            for row in r["scoreboard"][:15]:
+                B(f"    {row['d']} ({row.get('t', '')}, {row.get('h', '')} hosts): " + "; ".join(row.get("signals", [])))
+        B("")
+    if m:
+        B("ACTIVE-BANK MASTER")
+        B(f"  banks: {fmt(m.get('banks', 0))} · RBI-listed: {m.get('rbi_listed', 0)} · with IFSC: {m.get('with_ifsc', 0)} · with apex: {m.get('with_apex', 0)}")
+        B(f"  IFSC codes: {m.get('ifsc_codes', 0)} · legacy codes: {m.get('legacy_codes', 0)} · apexes assigned: {m.get('apexes_assigned', 0)}")
+        B("  By category:")
+        for k, v in (m.get("by_category") or {}).items():
+            B(f"    {k}: {v}")
+        if m.get("queue"):
+            B("  Review queue: " + ", ".join(f"{k}={v}" for k, v in m["queue"].items()))
+        B("")
+    B("TRIVIA")
+    for k in ("oldest", "newest", "biggest_estate", "longest_hostname"):
+        if triv.get(k):
+            B(f"  {k}: {json.dumps(triv[k])}")
+    for k in ("median_hosts_per_bank", "single_host_banks", "silent_banks", "in_zone_ns", "known_created", "known_created_missing"):
+        if k in triv:
+            B(f"  {k}: {triv[k]}")
+    for k in ("ghost_apexes", "ours_only_apexes", "up_only_apexes"):
+        v = triv.get(k)
+        if isinstance(v, list):
+            B(f"  {k} ({len(v)}): " + ", ".join(map(str, v[:20])))
+        elif v is not None:
+            B(f"  {k}: {v}")
+    B("")
+    if stats.get("top_prefixes"):
+        B("TOP HOSTNAME PREFIXES")
+        for row in stats["top_prefixes"][:30]:
+            if isinstance(row, dict):
+                B(f"  {row.get('p') or row.get('prefix') or row.get('name')}: {row.get('n', '')}")
+            else:
+                B(f"  {row}")
+        B("")
+    if stats.get("top_registrants"):
+        B("TOP REGISTRANTS")
+        for row in stats["top_registrants"][:20]:
+            if isinstance(row, dict):
+                B(f"  {row.get('r') or row.get('name')}: {row.get('n', '')}")
+            else:
+                B(f"  {row}")
+        B("")
+    if catalog:
+        B("DATA CATALOG (data/)")
+        for f in catalog.get("files", []):
+            B(f"  {f['path']} [{f.get('class')}] — {f.get('role')} (producer: {f.get('producer')}; cadence: {f.get('cadence')})")
+        B("")
+    B("DEFINITIONS")
+    B("  Apex bank: a registered X.bank.in domain.")
+    B("  Alive: resolves now or in our probe ledger.")
+    B("  Silent: in the ever-seen corpus, no live address at the latest recheck.")
+    B("  Dead: probed resolving earlier, now no address (NXDOMAIN / empty after AAAA) at the daily recheck.")
+    B("  DNSSEC-signed: zone publishes signed DNS records.")
+    B("")
+    B("METHOD")
+    B("  Passive and read-only: public DNS queries and single GET/HEAD probes.")
+    B("  No authentication bypassed, no data modified, no personal data collected or published.")
+    B("")
+    B("SOURCES")
+    B("  https://github.com/CCAgentOrg/bank-in-domains")
+    B("  https://github.com/captn3m0/bank.in")
+    B("  https://github.com/razorpay/ifsc")
+    B("  https://github.com/CCAgentOrg/bank-registry")
+    B("")
+    B("RELATED")
+    B("  https://cyber.cashlessconsumer.in/pages/bank-in-report.html")
+    B("  https://bankin-report.cashlessconsumer.in/")
+    B("")
+    (ROOT / "llms-full.txt").write_text("\n".join(F), encoding="utf-8")
+
+    # ---- sitemap ----
+    sm = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>{BASE}/</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>{BASE}/review.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>
+"""
+    (ROOT / "sitemap.xml").write_text(sm, encoding="utf-8")
+
+    print(f"wrote llms.txt ({len(lines)} lines), llms-full.txt ({len(F)} lines), sitemap.xml (snapshot {snap})")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,231 @@
+bank.in Birth & Death Registry — full digest
+==============================================
+
+Snapshot: 2026-12-16
+Site: https://bankregistry.cashlessconsumer.in/
+Publisher: CashlessConsumer (https://cashlessconsumer.in/)
+Source repo: https://github.com/CCAgentOrg/bank-registry
+
+TOTALS
+  apex banks: 1,609
+  registered: 1,569
+  delegated: 1,564
+  DNSSEC-signed: 266 (17.0% of registered)
+  hosts: 18,090
+  alive: 10,445
+  silent: 7,493
+  dead: 152
+  https: 3,533
+  our_dns: 4,517
+  up_live: 10,231
+
+REPORTS
+  DNSSEC: 266/1,569 signed (17.0%)
+  Signed by institution type:
+    unmapped: 82/557 (14.7%)
+    O-UCB: 74/530 (14.0%)
+    DCCB: 4/235 (1.7%)
+    Private: 52/66 (78.8%)
+    S-UCB: 9/45 (20.0%)
+    RRB: 5/35 (14.3%)
+    SCB: 1/29 (3.4%)
+    PSB: 20/28 (71.4%)
+    Foreign: 4/17 (23.5%)
+    SFB: 10/13 (76.9%)
+    PB: 5/11 (45.5%)
+    LAB: 0/3 (0.0%)
+  Largest unsigned zones:
+    axis.bank.in — 660 hosts (Private)
+    indusind.bank.in — 534 hosts (Private)
+    deutsche.bank.in — 182 hosts ()
+    southindianbank.bank.in — 143 hosts (Private)
+    bankofbaroda.bank.in — 117 hosts (PSB)
+    jkb.bank.in — 103 hosts (Private)
+    airtelpayments.bank.in — 100 hosts (PB)
+    hsbc.bank.in — 86 hosts (Foreign)
+    sc.bank.in — 83 hosts (Foreign)
+    karnatakagb.bank.in — 72 hosts (RRB)
+  Test/UAT estates: 2,011 hosts across 126 banks
+  Top banks:
+    hdfcuat.bank.in: 218
+    axis.bank.in: 159
+    icici.bank.in: 155
+    sbiuat.bank.in: 131
+    idfcfirst.bank.in: 111
+    yesuat.bank.in: 92
+    pnbuat.bank.in: 88
+    indianbankuat.bank.in: 87
+    kvbuat.bank.in: 57
+    kotakuat.bank.in: 45
+    deutsche.bank.in: 45
+    equitasuat.bank.in: 43
+  HTTPS gap: 984 of 4,517 probed hosts across 225 banks
+  Top banks:
+    axis.bank.in: 72
+    sbiuat.bank.in: 57
+    icici.bank.in: 54
+    yesuat.bank.in: 39
+    indianbank.bank.in: 38
+    bankofindia.bank.in: 31
+    indianbankuat.bank.in: 30
+    sbi.bank.in: 27
+    yes.bank.in: 26
+    canarabank.bank.in: 25
+    idbi.bank.in: 21
+    federal.bank.in: 21
+  Default hosting hostnames: 860 hosts across 434 banks
+  Top prefixes:
+    mail: 408
+    webmail: 142
+    cpanel: 66
+    webdisk: 53
+    cpcontacts: 50
+    cpcalendars: 49
+    autodiscover: 45
+    autoconfig: 21
+    smtp: 13
+    pop: 11
+  Top banks:
+    mrb.bank.in: 12
+    zsblghaziabad.bank.in: 11
+    arunachalapexbank.bank.in: 8
+    dcbayodhya.bank.in: 8
+    dcbvaranasi.bank.in: 8
+    dhakuriacoop.bank.in: 8
+    innespeta.bank.in: 8
+    kbsbank.bank.in: 8
+    namcobank.bank.in: 8
+    nccbank.bank.in: 8
+    nddcub.bank.in: 8
+    poornawadi.bank.in: 8
+  Hygiene scoreboard (most signals):
+    jkb.bank.in (Private, 103 hosts): no DNSSEC; 5 test hosts; 7 no HTTPS; 1 default hostnames
+    karnatakagb.bank.in (RRB, 72 hosts): no DNSSEC; 13 test hosts; 1 no HTTPS; 1 default hostnames
+    kbsbank.bank.in (LAB, 24 hosts): no DNSSEC; 4 test hosts; 3 no HTTPS; 8 default hostnames
+    burdwanccb.bank.in (DCCB, 23 hosts): no DNSSEC; 2 test hosts; 3 no HTTPS; 7 default hostnames
+    kerala.bank.in (SCB, 8 hosts): no DNSSEC; 1 test hosts; 1 no HTTPS; 1 default hostnames
+    icici.bank.in (Private, 1064 hosts): 155 test hosts; 54 no HTTPS; 1 default hostnames
+    axis.bank.in (Private, 660 hosts): no DNSSEC; 159 test hosts; 72 no HTTPS
+    indusind.bank.in (Private, 534 hosts): no DNSSEC; 39 test hosts; 15 no HTTPS
+    idfcfirst.bank.in (Private, 392 hosts): 111 test hosts; 10 no HTTPS; 1 default hostnames
+    idbi.bank.in (Private, 346 hosts): 23 test hosts; 21 no HTTPS; 1 default hostnames
+    centralbank.bank.in (PSB, 256 hosts): 31 test hosts; 1 no HTTPS; 1 default hostnames
+    deutsche.bank.in (, 182 hosts): no DNSSEC; 45 test hosts; 1 no HTTPS
+    southindianbank.bank.in (Private, 143 hosts): no DNSSEC; 13 no HTTPS; 1 default hostnames
+    bankofbaroda.bank.in (PSB, 117 hosts): no DNSSEC; 10 test hosts; 8 no HTTPS
+    hsbc.bank.in (Foreign, 86 hosts): no DNSSEC; 34 test hosts; 1 no HTTPS
+
+ACTIVE-BANK MASTER
+  banks: 1,291 · RBI-listed: 157 · with IFSC: 1283 · with apex: 925
+  IFSC codes: 1390 · legacy codes: 23 · apexes assigned: 1065
+  By category:
+    private: 21
+    psb: 12
+    sfb: 11
+    foreign: 44
+    pb: 5
+    rrb: 28
+    scb: 34
+    ucb-s: 47
+    dccb: 314
+    ucb-o: 773
+    lab: 2
+  Review queue: apex_review=512, apex_unmatched=39, rbi_bank_unmatched=8, ifsc_orphan=1
+
+TRIVIA
+  oldest: {"d": "pnbuat.bank.in", "c": "2025-06-25"}
+  newest: {"d": "muslim.bank.in", "c": "2026-12-07"}
+  biggest_estate: {"d": "icici.bank.in", "n": 1064}
+  longest_hostname: {"d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in", "n": 57}
+  median_hosts_per_bank: 3
+  single_host_banks: 229
+  silent_banks: 92
+  in_zone_ns: 1564
+  known_created: 1567
+  known_created_missing: 2
+  ghost_apexes (20): 032sbm.bank.in, 740046-balangirdccb.bank.in, 744615-sambalpurdccb.bank.in, 746622-nayagarhdccb.bank.in, 746623-boudhccb.bank.in, 747644-kovvurcoopurban.bank.in, ajack.bank.in, api.bank.in, avva.bank.in, bagalkotdcc.bank.in, bapujibank.bank.in, chiasolapursocial.bank.in, comko.bank.in, internal.bank.in, janaseva.bank.in, ml2.bank.in, payout.bank.in, tmcbl.bank.in, u003epayout.bank.in, www.bank.in
+  ours_only_apexes (20): ausmallfinance.bank.in, b.bank.in, bailhongalmerchants.bank.in, bobrrb.bank.in, corp.bank.in, dcbbank.bank.in, dharmapuritcb.bank.in, emailg.bank.in, erodecub.bank.in, gudiyattamucb.bank.in, indian.bank.in, issmco.bank.in, karurvysyabank.bank.in, msmnsb.bank.in, pragatipattan.bank.in, priyadarshini.bank.in, raverpeoples.bank.in, rblbank.bank.in, ucbmainpuri.bank.in, vidyanand.bank.in
+  up_only_apexes (10): easf.bank.in, hdfcbk.bank.in, indusinds.bank.in, iobuat.bank.in, jpbuat.bank.in, kalyan.bank.in, kalyanjanatauat.bank.in, kotakapis.bank.in, kucblho.bank.in, rcub.bank.in
+
+TOP HOSTNAME PREFIXES
+  ['www', 4816]
+  ['mail', 707]
+  ['webmail', 215]
+  ['cpanel', 119]
+  ['webdisk', 110]
+  ['cpcontacts', 108]
+  ['uat', 107]
+  ['cpcalendars', 104]
+  ['autodiscover', 103]
+  ['api', 97]
+  ['netbanking', 91]
+  ['gscneftrtgs', 78]
+  ['autoconfig', 68]
+  ['admin', 55]
+  ['emandate', 52]
+  ['ipv6', 46]
+  ['whm', 46]
+  ['delivery', 39]
+  ['enach', 38]
+  ['vkyc', 38]
+  ['ns1', 37]
+  ['inb', 35]
+  ['vps', 35]
+  ['online', 33]
+
+TOP REGISTRANTS
+  IDFC FIRST BANK LIMITED: 8
+  HDFC BANK LIMITED: 6
+  THE KARNATAKA BANK LTD: 5
+  KOTAK MAHINDRA BANK LTD: 5
+  UNION BANK OF INDIA: 5
+  THE KARUR VYSYA BANK LIMITED: 4
+  THE SOUTH INDIAN BANK LTD: 4
+  TAMILNAD MERCANTILE BANK LTD: 4
+  AIRTEL PAYMENTS BANK: 3
+  MADHYA PRADESH RAJYA SAHAKARI BANK MARYADIT: 3
+  AXIS BANK LIMITED: 3
+  CANARA BANK: 3
+  CITY UNION BANK: 3
+  DCB BANK LTD: 3
+  ESAF SMALL FINANCE BANK: 3
+  SARVA HARYANA GRAMIN BANK: 3
+  JHARKHAND RAJYA GRAMIN BANK: 3
+  THE KALYAN JANATA SAHAKARI BANK LTD: 3
+  PAYTM PAYMENTS BANK LIMITED: 3
+  PUNJAB NATIONAL BANK: 3
+
+DATA CATALOG (data/)
+  upstream/domains.csv [upstream] — captn3m0/bank.in per-domain WHOIS/delegation snapshot: registered, delegated, created, signed, registrant, nameservers (producer: scripts/fetch_upstream.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  upstream/domains.txt [upstream] — Registered X.bank.in apex list (one per line) (producer: scripts/fetch_upstream.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  upstream/hostnames.txt [upstream] — Every hostname ever seen by captn3m0's passive DNS + CT crawl (producer: scripts/fetch_upstream.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  upstream/hostnames-live.txt [upstream] — Hostnames resolving on the last upstream live-DNS run (producer: scripts/fetch_upstream.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  banks.json [derived] — One row per apex (1,609): host counts (h/a/dl/s/ht), registration + DNSSEC flags, created/first-seen, registrant, IFSC identity (ic/ifn/ift/ifb/ifs) (producer: scripts/build.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  hosts.json [derived] — One row per host (18k): status a/s/d, flags bitmask, first/last seen, cert and title, owning apex (producer: scripts/build.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  stats.json [derived] — Hero totals, births/discoveries by month, top prefixes/registrants, status codes, IFSC stats, trivia (oldest/newest, ghost apexes, ...) (producer: scripts/build.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  reports.json [derived] — Consumer/regulatory hygiene reports: DNSSEC gap by type, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard (producer: scripts/reports.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+  ifsc_dir.json [static] — IFSC bank-code directory: code -> {name, type, branches, sample} — razorpay/ifsc release + ifsc.razorpay.com names (producer: scripts/fetch_ifsc.py; cadence: manual — refresh when razorpay/ifsc makes a release (~2 min))
+  ifsc_map.json [static] — Apex -> IFSC bank identity match (code, name, type, branches, sample, score; threshold 0.7 on registrant-name match, 1,055 of 1,606 mapped) (producer: scripts/map_ifsc.py; cadence: manual — re-run after fetch_ifsc.py or when registrants change)
+  probes/*.json [probe] — Per-kind probe snapshots (dmarc, spf, caa, ipv6, mx, ns, securitytxt) — results keyed by apex + summary + vantage (producer: scripts/bankprobe.py probe KIND --vantage local|ocitwo; cadence: on demand / daily — refreshed via scripts/bankprobe.py)
+  upstream/rbi-banklist.json [upstream] — RBI List of Banks in India (scheduled commercial banks, SFBs, PBs, RRBs, foreign banks, state co-op banks, LABs) (producer: scripts/fetch_rbi_banklist.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
+
+DEFINITIONS
+  Apex bank: a registered X.bank.in domain.
+  Alive: resolves now or in our probe ledger.
+  Silent: in the ever-seen corpus, no live address at the latest recheck.
+  Dead: probed resolving earlier, now no address (NXDOMAIN / empty after AAAA) at the daily recheck.
+  DNSSEC-signed: zone publishes signed DNS records.
+
+METHOD
+  Passive and read-only: public DNS queries and single GET/HEAD probes.
+  No authentication bypassed, no data modified, no personal data collected or published.
+
+SOURCES
+  https://github.com/CCAgentOrg/bank-in-domains
+  https://github.com/captn3m0/bank.in
+  https://github.com/razorpay/ifsc
+  https://github.com/CCAgentOrg/bank-registry
+
+RELATED
+  https://cyber.cashlessconsumer.in/pages/bank-in-report.html
+  https://bankin-report.cashlessconsumer.in/
