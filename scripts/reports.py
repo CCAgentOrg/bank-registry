@@ -15,6 +15,8 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from probe_reports import build as probe_sections
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
@@ -147,6 +149,7 @@ def main() -> int:
             "hosting": "alive hosts whose first label is a default hosting/mail name (cpanel, whm, webmail, webdisk, cpcontacts, cpcalendars, autoconfig, autodiscover, mail, mx, smtp, imap, pop, pop3, mailgw, mailhost)",
         },
     }
+    out.update(probe_sections(banks, hosts))
     (DATA / "reports.json").write_text(json.dumps(out, separators=(",", ":")))
     print(f"reports: dnssec {dnssec['signed']}/{dnssec['registered']} · test {testestates['hosts']} hosts/{testestates['banks']} banks"
           f" · https gap {httpsgap['gap']}/{httpsgap['probed']} · hosting {hosting['hosts']} · scoreboard {len(scoreboard)}")

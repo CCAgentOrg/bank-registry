@@ -32,7 +32,7 @@ DATA = ROOT / "data"
 PROBES_DIR = DATA / "probes"
 OCITWO = Path("/home/workspace/Skills/ocitwo-access/scripts/ocitwo.sh")
 REPO = "CCAgentOrg/bank-registry"
-KINDS = ("dmarc", "spf", "caa", "mx", "ns", "ipv6", "securitytxt")
+KINDS = ("dmarc", "spf", "dkim", "mail", "dnssec", "caa", "mx", "ns", "ipv6", "securitytxt", "cname")
 
 
 # ---------------------------------------------------------------- apex list
@@ -182,14 +182,164 @@ def probe_securitytxt(apex: str) -> dict:
     }
 
 
+
+# ---------------------------------------------------------------- email / DNS chain probes
+
+DKIM_SELECTORS = ("default", "google", "s1", "s2", "2048", "mail", "dkim", "k1", "selector1", "selector2")
+TAKEOVER_CNAME_PATTERNS = (
+    ".s3.amazonaws.com", ".s3-website", ".cloudfront.net", ".github.io", ".herokuapp.com",
+    ".azurewebsites.net", ".trafficmanager.net", ".wordpress.com", ".netlify.app",
+    ".vercel.app", ".herokudns.com", ".ghs.google.com", ".zendesk.com",
+)
+
+
+def probe_dkim(apex: str) -> dict:
+    found = {}
+    for sel in DKIM_SELECTORS:
+        vals = [txt_join(r) for r in dig(f"{sel}._domainkey.{apex}", "TXT")]
+        rec = next((v for v in vals if "p=" in v.lower() or "v=dkim1" in v.lower()), None)
+        if rec:
+            found[sel] = rec
+    return {"selectors": sorted(found), "records": found}
+
+
+def _fetch_text(url: str, timeout: int = 10) -> tuple[int | None, str | None]:
+    import ssl  # noqa: PLC0415
+    ctx = ssl._create_unverified_context()
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "bankprobe/1.0 (bank-registry)"})
+        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+            return r.status, r.read(20000).decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, None
+    except Exception:  # noqa: BLE001
+        return None, None
+
+
+def probe_mail(apex: str) -> dict:
+    mx = probe_mx(apex)["records"]
+    mta_txt = [txt_join(r) for r in dig(f"_mta-sts.{apex}", "TXT")]
+    sts_present = any("v=stsv1" in v.lower() for v in mta_txt)
+    sts_mode = None
+    if sts_present:
+        status, body = _fetch_text(f"https://mta-sts.{apex}/.well-known/mta-sts.txt")
+        if body:
+            for line in body.splitlines():
+                if line.lower().startswith("mode:"):
+                    sts_mode = line.split(":", 1)[1].strip().lower()
+                    break
+    tlsrpt = any("v=tlsrptv1" in txt_join(r).lower() for r in dig(f"_smtp._tls.{apex}", "TXT"))
+    bimi = bool(dig(f"default._bimi.{apex}", "TXT"))
+    dane = False
+    if mx:
+        for m in mx[:2]:
+            if dig(f"_25._tcp.{m['host']}", "TLSA"):
+                dane = True
+                break
+    return {"mx": len(mx), "mta_sts": bool(sts_present), "mta_sts_mode": sts_mode,
+            "tls_rpt": tlsrpt, "dane": dane, "bimi": bimi}
+
+
+def _key_tag(rdata: str) -> int:
+    """RFC 4034 Appendix B key tag from a DNSKEY rdata string."""
+    import base64  # noqa: PLC0415
+    # rdata: flags proto alg base64...
+    parts = rdata.split(None, 3)
+    if len(parts) < 4:
+        return 0
+    try:
+        flags, proto, alg = int(parts[0]), int(parts[1]), int(parts[2])
+        key = base64.b64decode("".join(parts[3].split()))
+    except Exception:  # noqa: BLE001
+        return 0
+    rdata_bytes = flags.to_bytes(2, "big") + proto.to_bytes(1, "big") + alg.to_bytes(1, "big") + key
+    ac = 0
+    for i, b in enumerate(rdata_bytes):
+        if i & 1:
+            ac += b
+        else:
+            ac += b << 8
+    ac += (ac >> 16) & 0xFFFF
+    return ac & 0xFFFF
+
+
+def probe_dnssec(apex: str) -> dict:
+    ds_raw = dig(apex, "DS")
+    ds = []
+    for r in ds_raw:
+        parts = r.split()
+        if len(parts) >= 4 and parts[0].isdigit():
+            ds.append({"tag": int(parts[0]), "alg": int(parts[1]) if parts[1].isdigit() else parts[1],
+                       "digest_type": int(parts[2]) if parts[2].isdigit() else parts[2]})
+    key_raw = dig(apex, "DNSKEY")
+    keys = []
+    algs = set()
+    for r in key_raw:
+        parts = r.split()
+        if len(parts) >= 4:
+            try:
+                tag = _key_tag(r)
+            except Exception:  # noqa: BLE001
+                tag = 0
+            try:
+                alg = int(parts[2])
+            except ValueError:
+                alg = parts[2]
+            keys.append({"tag": tag, "alg": alg, "flags": parts[0]})
+            if isinstance(alg, int):
+                algs.add(alg)
+    # RRSIG for DNSKEY: re-query with +dnssec to see the signature
+    try:
+        p = subprocess.run(
+            ["dig", "+time=2", "+tries=1", "+dnssec", "+noall", "+answer", apex, "DNSKEY"],
+            capture_output=True, text=True, timeout=8,
+        )
+        has_rrsig = "\tRRSIG\t" in p.stdout or " RRSIG " in p.stdout
+    except Exception:  # noqa: BLE001
+        has_rrsig = False
+    ds_tags = {d["tag"] for d in ds}
+    key_tags = {k["tag"] for k in keys}
+    if ds and keys and (ds_tags & key_tags):
+        state = "signed"
+    elif ds and keys:
+        state = "ds_key_mismatch"
+    elif ds and not keys:
+        state = "ds_no_dnskey"
+    elif keys and not ds:
+        state = "dnskey_no_ds"
+    else:
+        state = "unsigned"
+    return {"ds": ds, "ds_count": len(ds), "keys": len(keys), "algs": sorted(algs),
+            "has_rrsig": has_rrsig, "state": state}
+
+
+def probe_cname(name: str) -> dict:
+    targets = []
+    for r in dig(name, "CNAME"):
+        t = r.split()[-1].rstrip(".").lower()
+        if t and t not in targets:
+            targets.append(t)
+    out = {"cname": targets[0] if targets else None, "target_resolves": None}
+    if targets:
+        tgt = targets[0]
+        a = dig(tgt, "A")
+        out["target_resolves"] = bool(a)
+        out["takeover_risk"] = (not a) and any(tgt.endswith(pat) or pat in tgt for pat in TAKEOVER_CNAME_PATTERNS)
+    return out
+
+
 PROBES = {
     "dmarc": probe_dmarc,
     "spf": probe_spf,
+    "dkim": probe_dkim,
+    "mail": probe_mail,
+    "dnssec": probe_dnssec,
     "caa": probe_caa,
     "mx": probe_mx,
     "ns": probe_ns,
     "ipv6": probe_ipv6,
     "securitytxt": probe_securitytxt,
+    "cname": probe_cname,
 }
 
 
@@ -234,6 +384,51 @@ def summarize(kind: str, results: dict) -> dict:
     if kind == "securitytxt":
         found = sum(1 for r in results.values() if r.get("found"))
         return {"found": found, "missing_or_unreachable": len(results) - found}
+    if kind == "dkim":
+        has = sum(1 for r in results.values() if r.get("selectors"))
+        by_sel = {}
+        for r in results.values():
+            for sel in r.get("selectors", []):
+                by_sel[sel] = by_sel.get(sel, 0) + 1
+        return {"apexes_with_selector": has, "none_found": len(results) - has,
+                "by_selector": dict(sorted(by_sel.items()))}
+    if kind == "mail":
+        s = {"mta_sts": 0, "mta_sts_enforce": 0, "mta_sts_testing": 0, "tls_rpt": 0, "dane": 0, "bimi": 0,
+             "with_mx": 0, "no_mx": 0}
+        for r in results.values():
+            if r.get("mx"):
+                s["with_mx"] += 1
+            else:
+                s["no_mx"] += 1
+            if r.get("mta_sts"):
+                s["mta_sts"] += 1
+            if r.get("mta_sts_mode") == "enforce":
+                s["mta_sts_enforce"] += 1
+            elif r.get("mta_sts_mode") == "testing":
+                s["mta_sts_testing"] += 1
+            if r.get("tls_rpt"):
+                s["tls_rpt"] += 1
+            if r.get("dane"):
+                s["dane"] += 1
+            if r.get("bimi"):
+                s["bimi"] += 1
+        return s
+    if kind == "dnssec":
+        states = {}
+        algos = {}
+        for r in results.values():
+            st = r.get("state", "unknown")
+            states[st] = states.get(st, 0) + 1
+            for a in r.get("algs", []):
+                algos[str(a)] = algos.get(str(a), 0) + 1
+        return {"states": dict(sorted(states.items())), "algorithms": dict(sorted(algos.items()))}
+    if kind == "cname":
+        have = sum(1 for r in results.values() if r.get("cname"))
+        dangling = sum(1 for r in results.values() if r.get("cname") and r.get("target_resolves") is False)
+        risky = sum(1 for r in results.values() if r.get("takeover_risk"))
+        return {"hosts": len(results), "cnames": have, "dangling": dangling, "takeover_risk": risky}
+    if kind == "dnssec_state":
+        pass
     return {}
 
 

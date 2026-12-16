@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Downloadable flat exports + per-bank shields.io endpoint badges.
+
+Outputs (committed, served by GitHub Pages):
+  data/exports/banks.csv     one row per apex bank (census + IFSC + probes)
+  data/exports/hosts.csv     one row per host
+  data/exports/reports.csv   tidy metric table from reports.json
+  data/exports/summary.csv   headline totals
+  data/badges/<apex>.json    shields.io endpoint badge (schemaVersion 1)
+"""
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+OUT = DATA / "exports"
+BADGES = DATA / "badges"
+
+
+def load(rel, default):
+    try:
+        return json.loads((DATA / rel).read_text())
+    except Exception:  # noqa: BLE001
+        return default
+
+
+def probe(name):
+    return load(f"probes/{name}.json", {}).get("results", {}) or {}
+
+
+def yn(v):
+    if v is None or v == "":
+        return ""
+    return "true" if v else "false"
+
+
+def grade_letter(g):
+    return "A" if g >= 80 else "B" if g >= 60 else "C" if g >= 40 else "D" if g >= 20 else "F"
+
+
+GRADE_COLOR = {"A": "brightgreen", "B": "green", "C": "yellow", "D": "orange", "F": "red"}
+
+
+def main() -> int:
+    banks = load("banks.json", [])
+    hosts = load("hosts.json", [])
+    reports = load("reports.json", {})
+    stats = load("stats.json", {})
+    snapshot = stats.get("snapshot", "")
+    OUT.mkdir(exist_ok=True)
+    BADGES.mkdir(exist_ok=True)
+
+    dnssec = probe("dnssec")
+    dmarc = probe("dmarc")
+    spf = probe("spf")
+    mail = probe("mail")
+    web = probe("web")
+    sec = probe("securitytxt")
+
+    master = load("../master/active-banks.json", {})
+    apex_master = {}
+    for b in (master.get("banks") or []) if isinstance(master, dict) else []:
+        for a in b.get("apexes") or []:
+            apex_master[a] = b
+
+    web_apex_grade = {}
+    for b in banks:
+        d = b.get("d", "")
+        wb = web.get(d) or {}
+        if wb.get("s") is None:
+            wb = web.get("www." + d) or {}
+        if wb.get("s") is not None:
+            web_apex_grade[d] = grade_letter(wb.get("g", 0))
+
+    # ---- banks.csv ----
+    bank_cols = [
+        "apex", "registered", "delegated", "signed", "created", "first_seen", "our_first",
+        "hosts", "alive", "silent", "dead", "https_hosts", "nameservers", "in_zone_ns",
+        "registrant", "ifsc_code", "ifsc_name", "ifsc_type", "ifsc_branches", "ifsc_sample",
+        "active_bank", "category", "rbi_listed", "dnssec", "dmarc_policy", "spf_pass",
+        "mta_sts", "security_txt", "web_grade",
+    ]
+    with (OUT / "banks.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(bank_cols)
+        for b in banks:
+            d = b.get("d", "")
+            dn = dnssec.get(d) or {}
+            dm = dmarc.get(d) or {}
+            sp = spf.get(d) or {}
+            ml = mail.get(d) or {}
+            st = sec.get(d) or {}
+            m = apex_master.get(d) or {}
+            w.writerow([
+                d, yn(b.get("reg")), yn(b.get("del")), yn(b.get("sig")),
+                b.get("created", ""), b.get("first", ""), b.get("ourfirst", ""),
+                b.get("h", 0), b.get("a", 0), b.get("s", 0), b.get("dl", 0), b.get("ht", 0),
+                b.get("nsc", 0), yn(b.get("inz")), b.get("regr", ""),
+                b.get("ic", ""), b.get("ifn", ""), b.get("ift", ""), b.get("ifb", 0), b.get("ifs", ""),
+                m.get("name", ""), m.get("category", ""), yn(m.get("rbi_listed")) if m else "",
+                dn.get("state", ""), dm.get("policy") or "", "true" if sp.get("qualifier") == "-" else ("false" if sp else ""),
+                yn(ml.get("mta_sts")) if ml else "", yn(st.get("found")) if st else "",
+                web_apex_grade.get(d, ""),
+            ])
+
+    # ---- hosts.csv ----
+    host_cols = [
+        "host", "apex", "status", "first_seen", "title", "http_code",
+        "our_dns", "upstream_live", "our_https", "verified_dead", "in_ledger",
+    ]
+    with (OUT / "hosts.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(host_cols)
+        for h in hosts:
+            fl = h.get("fl", 0) or 0
+            w.writerow([
+                h.get("d", ""), h.get("a", ""), h.get("s", ""), h.get("f", ""), h.get("t", ""),
+                h.get("c", ""),
+                "1" if fl & 1 else "0", "1" if fl & 2 else "0", "1" if fl & 4 else "0",
+                "1" if fl & 8 else "0", "1" if fl & 16 else "0",
+            ])
+
+    # ---- reports.csv (tidy) ----
+    rows = []
+
+    def walk(prefix, obj):
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                walk(f"{prefix}.{k}" if prefix else k, v)
+        elif isinstance(obj, list):
+            if all(isinstance(x, (int, float, str)) for x in obj):
+                rows.append((prefix, ",".join(map(str, obj))))
+            else:
+                for i, v in enumerate(obj):
+                    if isinstance(v, dict):
+                        label = v.get("d") or v.get("type") or v.get("name") or v.get("p") or i
+                        walk(f"{prefix}[{label}]", v)
+        else:
+            rows.append((prefix, obj))
+
+    walk("reports", reports)
+    with (OUT / "reports.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["metric", "value"])
+        for k, v in rows:
+            if k.startswith("reports.method"):
+                continue
+            w.writerow([k, v])
+
+    # ---- summary.csv ----
+    t = (stats.get("totals") or {})
+    with (OUT / "summary.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["metric", "value"])
+        w.writerow(["snapshot", snapshot])
+        for k, v in t.items():
+            if isinstance(v, (int, float, str)):
+                w.writerow([k, v])
+
+    # ---- badges (shields.io endpoint) ----
+    for b in banks:
+        d = b.get("d", "")
+        if not d:
+            continue
+        g = web_apex_grade.get(d, "")
+        if g:
+            message = f"grade {g} · {b.get('h', 0)} hosts"
+            color = GRADE_COLOR[g]
+        else:
+            message = f"{b.get('h', 0)} hosts"
+            color = "lightgrey"
+        badge = {"schemaVersion": 1, "label": d, "message": message, "color": color}
+        (BADGES / f"{d}.json").write_text(json.dumps(badge, separators=(",", ":")))
+
+    print(f"exports: banks={len(banks)} hosts={len(hosts)} reports_rows={len(rows)} badges={len(banks)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

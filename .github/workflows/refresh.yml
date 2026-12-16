@@ -50,6 +50,12 @@ jobs:
           python3 scripts/build.py
           python3 scripts/reports.py
           python3 scripts/build_master.py || echo "WARNING: build_master failed"
+          if [ -f cache/IFSC.csv ]; then python3 scripts/build_ifsc_states.py || echo "WARNING: build_ifsc_states failed"; else echo "ifsc states: cache/IFSC.csv missing — keeping committed data/ifsc_states.json"; fi
+          python3 scripts/build_exports.py || echo "WARNING: build_exports failed"
+          python3 scripts/changes.py || echo "WARNING: changes failed"
+          python3 scripts/alerts.py || echo "WARNING: alerts failed"
+          python3 scripts/build_kundli.py || echo "WARNING: build_kundli failed"
+          python3 scripts/build_monthly.py || echo "WARNING: build_monthly failed"
           python3 scripts/build_llms.py || echo "WARNING: build_llms failed"
           python3 scripts/check_catalog.py
 
@@ -58,7 +64,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ master/ llms.txt llms-full.txt sitemap.xml
+          git add data/ master/ bank/ monthly/ llms.txt llms-full.txt sitemap.xml
           if git diff --cached --quiet; then
             echo "no data changes"
           else

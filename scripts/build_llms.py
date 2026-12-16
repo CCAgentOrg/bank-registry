@@ -94,6 +94,9 @@ def main():
     A("")
     A(f"- [Birth & Death Registry]({BASE}/): interactive census of banks and hosts, timeline, death registry, trivia, reports, about.")
     A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
+    A(f"- [Bank Kundli]({BASE}/bank/): one page per apex bank — `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`): life record, trust signals, IFSC identity, estate.")
+    A(f"- [Regulatory map]({BASE}/regulatory.html): each registry signal mapped to the RBI / CERT-In / SEBI obligation it bears on.")
+    A(f"- [Monthly reports]({BASE}/monthly/): monthly births, deaths and first-seen report pages.")
     A("")
     A("## Datasets (JSON/CSV, same origin)")
     A("")
@@ -102,6 +105,10 @@ def main():
     A(f"- [data/stats.json]({BASE}/data/stats.json): snapshot totals, births/discoveries by month, top prefixes/registrants, status codes, IFSC stats, trivia.")
     A(f"- [data/reports.json]({BASE}/data/reports.json): DNSSEC gap by institution type, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard.")
     A(f"- [data/catalog.json]({BASE}/data/catalog.json): catalog of every data file, its class (static/upstream/derived/probe), producer and cadence.")
+    A(f"- [data/changes.json]({BASE}/data/changes.json): rolling daily change feed (new hosts, deaths, revivals, new banks, expiring certs, grade drops).")
+    A(f"- [data/ifsc_states.json]({BASE}/data/ifsc_states.json): state-level bank/branch coverage from razorpay/ifsc.")
+    A(f"- [data/exports/banks.csv]({BASE}/data/exports/banks.csv) · [hosts.csv]({BASE}/data/exports/hosts.csv) · [reports.csv]({BASE}/data/exports/reports.csv) · [summary.csv]({BASE}/data/exports/summary.csv): flat downloads.")
+    A(f"- [data/badges/<apex>.json]({BASE}/data/badges/sbi.bank.in.json): shields.io endpoint badge per bank.")
     A(f"- [master/active-banks.json]({BASE}/master/active-banks.json): canonical active-bank master joined to RBI list, IFSC codes and .bank.in apexes.")
     A(f"- [master/active-banks.csv]({BASE}/master/active-banks.csv): same master as CSV.")
     A(f"- [master/summary.json]({BASE}/master/summary.json): master counts by bank category, IFSC codes, legacy codes, review queue sizes.")
@@ -280,8 +287,35 @@ def main():
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>{BASE}/regulatory.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>{BASE}/monthly/</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>{BASE}/bank/</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+__BANK_URLS__
 </urlset>
 """
+    bank_urls = []
+    for p in sorted((ROOT / "bank").glob("*.html")) if (ROOT / "bank").exists() else []:
+        if p.name == "index.html":
+            continue
+        bank_urls.append(f"  <url><loc>{BASE}/bank/{p.name}</loc><lastmod>{snap}</lastmod></url>")
+    for p in sorted((ROOT / "monthly").glob("2*.html")) if (ROOT / "monthly").exists() else []:
+        bank_urls.append(f"  <url><loc>{BASE}/monthly/{p.name}</loc><lastmod>{snap}</lastmod><changefreq>monthly</changefreq></url>")
+    sm = sm.replace("__BANK_URLS__", "\n".join(bank_urls))
     (ROOT / "sitemap.xml").write_text(sm, encoding="utf-8")
 
     print(f"wrote llms.txt ({len(lines)} lines), llms-full.txt ({len(F)} lines), sitemap.xml (snapshot {snap})")

@@ -2,24 +2,27 @@
 
 > Daily census of India's .bank.in namespace — every apex bank and every host, alive or gone — with WHOIS birth dates, DNSSEC signing, lifecycle status (alive/silent/dead), registrant, IFSC bank identity, and consumer/regulatory hygiene reports. Published by CashlessConsumer.
 
-Snapshot: 2026-12-16. 18,150 hosts across 1,611 apex banks (1,570 registered, 1,568 delegated, 266 DNSSEC-signed). Alive: 10,483 · Silent: 7,515 · Dead: 152. Sites: https://bankregistry.cashlessconsumer.in/
+Snapshot: 2026-12-16. 18,125 hosts across 1,609 apex banks (1,570 registered, 1,568 delegated, 266 DNSSEC-signed). Alive: 10,483 · Silent: 7,491 · Dead: 151. Sites: https://bankregistry.cashlessconsumer.in/
 
 ## Key findings (current snapshot)
 
-- Public test/UAT estates: 2,007 hosts resolving in public DNS across 127 banks.
-- HTTPS gap: 985 hosts across 225 banks resolve but do not serve HTTPS (of 4,518 hosts probed).
+- Public test/UAT estates: 2,008 hosts resolving in public DNS across 126 banks.
+- HTTPS gap: 984 hosts across 225 banks resolve but do not serve HTTPS (of 4,517 hosts probed).
 - DNSSEC gap: 266 of 1,570 registered .bank.in zones are signed (16.9%).
-- Default hosting hostnames: 862 hosts across 436 banks match default hosting prefixes (cPanel, webmail, autodiscover, etc.).
+- Default hosting hostnames: 862 hosts across 435 banks match default hosting prefixes (cPanel, webmail, autodiscover, etc.).
 - IFSC identity: 1,055 apex banks mapped to 903 IFSC bank codes covering 174,799 branch records (razorpay/ifsc).
 - Active-bank master: 1,291 active banks (157 RBI-listed, 1,283 with IFSC, 925 with a .bank.in apex).
 - Oldest .bank.in registration: pnbuat.bank.in (2025-06-25).
 - Newest .bank.in registration: muslim.bank.in (2026-12-07).
-- Largest estate: icici.bank.in with 1,066 hosts.
+- Largest estate: icici.bank.in with 1,064 hosts.
 
 ## Pages
 
 - [Birth & Death Registry](https://bankregistry.cashlessconsumer.in/): interactive census of banks and hosts, timeline, death registry, trivia, reports, about.
 - [Review → PR](https://bankregistry.cashlessconsumer.in/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.
+- [Bank Kundli](https://bankregistry.cashlessconsumer.in/bank/): one page per apex bank — `https://bankregistry.cashlessconsumer.in/bank/<apex>.html` (e.g. `https://bankregistry.cashlessconsumer.in/bank/sbi.bank.in.html`): life record, trust signals, IFSC identity, estate.
+- [Regulatory map](https://bankregistry.cashlessconsumer.in/regulatory.html): each registry signal mapped to the RBI / CERT-In / SEBI obligation it bears on.
+- [Monthly reports](https://bankregistry.cashlessconsumer.in/monthly/): monthly births, deaths and first-seen report pages.
 
 ## Datasets (JSON/CSV, same origin)
 
@@ -28,6 +31,10 @@ Snapshot: 2026-12-16. 18,150 hosts across 1,611 apex banks (1,570 registered, 1,
 - [data/stats.json](https://bankregistry.cashlessconsumer.in/data/stats.json): snapshot totals, births/discoveries by month, top prefixes/registrants, status codes, IFSC stats, trivia.
 - [data/reports.json](https://bankregistry.cashlessconsumer.in/data/reports.json): DNSSEC gap by institution type, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard.
 - [data/catalog.json](https://bankregistry.cashlessconsumer.in/data/catalog.json): catalog of every data file, its class (static/upstream/derived/probe), producer and cadence.
+- [data/changes.json](https://bankregistry.cashlessconsumer.in/data/changes.json): rolling daily change feed (new hosts, deaths, revivals, new banks, expiring certs, grade drops).
+- [data/ifsc_states.json](https://bankregistry.cashlessconsumer.in/data/ifsc_states.json): state-level bank/branch coverage from razorpay/ifsc.
+- [data/exports/banks.csv](https://bankregistry.cashlessconsumer.in/data/exports/banks.csv) · [hosts.csv](https://bankregistry.cashlessconsumer.in/data/exports/hosts.csv) · [reports.csv](https://bankregistry.cashlessconsumer.in/data/exports/reports.csv) · [summary.csv](https://bankregistry.cashlessconsumer.in/data/exports/summary.csv): flat downloads.
+- [data/badges/<apex>.json](https://bankregistry.cashlessconsumer.in/data/badges/sbi.bank.in.json): shields.io endpoint badge per bank.
 - [master/active-banks.json](https://bankregistry.cashlessconsumer.in/master/active-banks.json): canonical active-bank master joined to RBI list, IFSC codes and .bank.in apexes.
 - [master/active-banks.csv](https://bankregistry.cashlessconsumer.in/master/active-banks.csv): same master as CSV.
 - [master/summary.json](https://bankregistry.cashlessconsumer.in/master/summary.json): master counts by bank category, IFSC codes, legacy codes, review queue sizes.

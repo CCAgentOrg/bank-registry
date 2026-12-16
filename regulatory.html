@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regulatory map — .bank.in obligations &amp; what the registry shows</title>
+<meta name="description" content="Mapping .bank.in domain security signals (DNSSEC, DMARC, HTTPS, test estates, IPv6) to RBI and CERT-In obligations, with live evidence from the bank.in registry.">
+<link rel="canonical" href="https://bankregistry.cashlessconsumer.in/regulatory.html">
+<meta property="og:title" content="Regulatory map — .bank.in obligations &amp; what the registry shows">
+<meta property="og:description" content="Every signal in the registry mapped to the rule that should stop it: RBI .bank.in mandate, RBI 2026 Cybersecurity Directions, CERT-In 2022 Directions.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bankregistry.cashlessconsumer.in/regulatory.html">
+<meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="https://bankregistry.cashlessconsumer.in/llms.txt">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="running">
+    <span>Registry of Records · .bank.in</span>
+    <span>CashlessConsumer</span>
+    <span>Regulatory map</span>
+  </div>
+  <div class="mh-inner">
+    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
+    <div>
+      <h1>What the rules <em>require</em></h1>
+      <p class="mh-sub">Every security signal in this registry, mapped to the Indian rule that should be stopping it — and the gap our data shows.</p>
+      <p class="mh-meta"><a href="./">← Birth &amp; Death Registry</a> · <a href="review.html">Review → PR</a> · <a href="monthly/">Monthly reports</a></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="card">
+  <h2>How to read this page</h2>
+  <p class="card-sub">This registry is a passive census: public DNS records, WHOIS, and single read-only HTTPS/TLS handshakes. It does not test authentication, does not send payloads, and does not touch customer data. Each row below takes one thing we measured and asks: <b>under which obligation would a bank have to fix it?</b> Where no rule directly mandates the practice, we say so and label it a hygiene gap.</p>
+  <p class="card-sub"><b>Snapshot <b class="js-snapshot"></b>.</b> Live counts below are loaded from the registry's own datasets.</p>
+</section>
+
+<section class="card">
+  <h2>1. The .bank.in mandate <span class="count-pill">RBI · 22 April 2025</span></h2>
+  <p class="card-sub">RBI operationalised <code>.bank.in</code> through IDRBT — the exclusive registrar authorised by NIXI — and directed banks to register and migrate to the domain. The circular is <a href="https://rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=12837" target="_blank" rel="noopener">RBI/DoS circular, 22 April 2025</a>; IDRBT sets out the rules at <a href="https://registrar.idrbt.ac.in/" target="_blank" rel="noopener">registrar.idrbt.ac.in</a>. Banks were to complete migration by 31 October 2025.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>What we measure</th><th>Obligation</th><th>What the data shows</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Active banks with a <code>.bank.in</code> apex</td>
+          <td>RBI Apr 2025 circular: migrate to the .bank.in domain</td>
+          <td><b id="reg-apex">…</b> of <b id="reg-banks">…</b> active banks hold a .bank.in apex (active-bank master, <span class="js-snapshot"></span>) — <b id="reg-missing">…</b> still without one.</td>
+        </tr>
+        <tr>
+          <td>Apexes registered but with no live host</td>
+          <td>Same circular — a registered domain that does not resolve is not a migration</td>
+          <td><b id="reg-ghost">…</b> apexes resolve to nothing today; <b id="reg-silent-banks">…</b> banks have no alive host.</td>
+        </tr>
+        <tr>
+          <td>Registered apexes that are not in the active-bank master</td>
+          <td>Registry hygiene — every .bank.in registration should belong to an RBI-regulated entity</td>
+          <td>The master tracks <b id="reg-master-banks">…</b> active banks and <b id="reg-apex-total">…</b> apexes; the open review queue (<a href="review.html">Review → PR</a>) holds the unmatched apexes.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>2. Cyber resilience directions <span class="count-pill">RBI · 31 July 2026</span></h2>
+  <p class="card-sub">On 31 July 2026 RBI replaced the 2016 Cyber Security Framework and the 2023 IT Governance Master Direction for commercial banks with the <b>Commercial Banks — Cybersecurity, Technology: Risk, Resilience and Assurance Framework Directions, 2026</b> (RBI/DoS/2026-27/410), effective immediately, with parallel directions for small finance banks, payments banks and NBFCs. Reporting summary: <a href="https://taxguru.in/rbi/rbi-issues-commercial-banks-cybersecurity-technology-risk-resilience-framework-directions-2026.html" target="_blank" rel="noopener">text summary (TaxGuru)</a> · <a href="https://www.dsci.in/resource/content/brief-rbi-cybersecurity-technology-risk-resilience-and-assurance-framework-directions-2026" target="_blank" rel="noopener">DSCI brief</a>. The directions cover IT governance, a 24×7 SOC, incident response with <b>6-hour reporting on RBI's DAKSH platform</b>, vendor risk, cryptography, IPv6 readiness and assurance.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>What we measure</th><th>Obligation</th><th>What the data shows</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Public test/UAT estates</td>
+          <td>Vulnerability management &amp; risk treatment: internet-facing non-production systems must be governed (2026 Directions, assurance &amp; vulnerability remediation chapters)</td>
+          <td><b id="te-hosts">…</b> test/UAT-like hosts resolve in public DNS across <b id="te-banks">…</b> banks. Open ports and credentials are not tested — this is exposure of the estate, not a breach.</td>
+        </tr>
+        <tr>
+          <td>HTTPS gap (resolves, no HTTPS response)</td>
+          <td>Cryptographic controls; secure configuration of customer-facing services</td>
+          <td><b id="hg-gap">…</b> hosts across <b id="hg-banks">…</b> banks answer DNS but fail HTTPS.</td>
+        </tr>
+        <tr>
+          <td>Expired &amp; soon-expiring certificates</td>
+          <td>Cryptographic controls; 24×7 SOC monitoring</td>
+          <td><b id="web-expired">…</b> live hosts serve an expired certificate; <b id="web-soon">…</b> expire within 30 days.</td>
+        </tr>
+        <tr>
+          <td>IPv6 readiness</td>
+          <td>2026 Directions explicitly cover IPv6 readiness</td>
+          <td><b id="v6-pct">…</b> of apexes publish an IPv6 address (benchmark: <b id="v6-bench">…</b> for top Indian banks).</td>
+        </tr>
+        <tr>
+          <td>Security headers (HSTS, CSP, XFO, XCTO, Referrer-Policy, Permissions-Policy)</td>
+          <td>Secure configuration / assurance — hygiene, not a specific numeric mandate</td>
+          <td><b id="web-grades">…</b> hosts graded from our read-only header check; grade A = 80+ points.</td>
+        </tr>
+        <tr>
+          <td>Cookie flags (<code>Secure</code>, <code>HttpOnly</code>, <code>SameSite</code>)</td>
+          <td>Data protection / session security — hygiene gap where unset</td>
+          <td><b id="web-cookies">…</b> cookies observed; <b id="web-unflagged">…</b> missing at least one flag.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>3. Incident reporting &amp; logs <span class="count-pill">CERT-In · 28 April 2022</span></h2>
+  <p class="card-sub">CERT-In Directions under §70B(6) of the IT Act, dated 28 April 2022 (No. 20(3)/2022-CERT-In), bind service providers, intermediaries, data centres, body corporates and government organisations to report listed cyber incidents <b>within 6 hours</b> of noticing, keep ICT logs for a rolling <b>180 days within Indian jurisdiction</b>, sync clocks to NIC/NPL time servers and name a point of contact. Explainer: <a href="https://www.tcsa.in/learn/cert-in-directions-2022-explained" target="_blank" rel="noopener">TCSA</a> · regulator: <a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">cert-in.org.in</a>.</p>
+  <p class="card-sub">The registry cannot see whether a bank complies with incident reporting or log retention — those are internal processes. What it can see is the surface an incident would start from: exposed configuration paths, stale certificates and forgotten estates. Use the <a href="?tab=changes">Changes</a> alerts and the <a href="?tab=exposed">Reports</a> exposure section as early-warning signals, not as proof of compromise.</p>
+</section>
+
+<section class="card">
+  <h2>4. Email trust — spoofing a bank's envelope <span class="count-pill">Hygiene gap (no direct mandate)</span></h2>
+  <p class="card-sub">No RBI or CERT-In instrument prescribes DMARC, SPF or MTA-STS for .bank.in zones by name. But the entire purpose of the .bank.in mandate is to stop phishing that impersonates a bank — and a domain without DMARC <code>p=reject</code> and strict SPF can be forged in transit.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>What we measure</th><th>Obligation</th><th>What the data shows</th></tr></thead>
+      <tbody>
+        <tr><td>DMARC policy</td><td>Hygiene — spoofing prevention</td><td><b id="mail-spoofable">…</b> apexes are spoofable (p=none or no record); <b id="mail-reject">…</b> publish p=reject.</td></tr>
+        <tr><td>SPF strictness</td><td>Hygiene</td><td><b id="spf-weak">…</b> apexes lack a strict <code>-all</code>.</td></tr>
+        <tr><td>DKIM, MTA-STS, DANE, BIMI</td><td>Hygiene</td><td><b id="mail-mtasts">…</b> apexes publish MTA-STS; DKIM selector discovery is a lower bound (see <a href="?tab=email">Email trust</a>).</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>5. Consumer remedies</h2>
+  <ul>
+    <li><b>Check the domain:</b> a genuine Indian bank's customer-facing site should end in <code>.bank.in</code>. Use the <a href="./">census search</a> to confirm an apex before trusting a login page.</li>
+    <li><b>Registrar verification:</b> if a domain claims to be a bank but is not in the registry, report it to IDRBT (<code>sahyog@idrbt.ac.in</code>) and CERT-In (<code>incident@cert-in.org.in</code>).</li>
+    <li><b>Bank grievance:</b> RBI's Integrated Ombudsman Scheme (RB-IOS 2021) covers complaints after the bank's own grievance redressal; file at <a href="https://cms.rbi.org.in/" target="_blank" rel="noopener">RBI CMS</a>.</li>
+    <li><b>Correct a record:</b> if our census is wrong about your bank, the <a href="review.html">Review → PR</a> page raises a correction — every master decision is a public pull request.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Method &amp; limits</h2>
+  <p class="card-sub">Passive and read-only: public DNS queries (A, AAAA, MX, TXT, NS, CAA, DS), WHOIS/registry snapshots from captn3m0/bank.in, and single GET/HEAD probes with TLS handshakes. No authentication attempted, no writes, no payloads, no personal data published. Counts are from the snapshot named above and change daily; the datasets behind every figure are on the <a href="?tab=about">About</a> tab and in <code>data/catalog.json</code>.</p>
+</section>
+</main>
+
+<script>
+const fmt = (n) => Number(n).toLocaleString("en-IN");
+const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+Promise.all([
+  fetch("data/stats.json").then((r) => r.json()),
+  fetch("data/reports.json").then((r) => r.json()),
+  fetch("master/summary.json").then((r) => r.json()),
+]).then(([s, r, m]) => {
+  document.querySelectorAll(".js-snapshot").forEach((el) => (el.textContent = s.snapshot));
+  const t = s.totals || {};
+  set("reg-apex", fmt(m.with_apex)); set("reg-banks", fmt(m.banks)); set("reg-missing", fmt(m.banks - m.with_apex));
+  set("reg-ghost", fmt((s.trivia || {}).ghost_apexes ? s.trivia.ghost_apexes.length : 0));
+  set("reg-silent-banks", fmt((s.trivia || {}).silent_banks || 0));
+  set("reg-master-banks", fmt(m.banks)); set("reg-apex-total", fmt(t.banks));
+  const te = r.testestates || {}; set("te-hosts", fmt(te.hosts || 0)); set("te-banks", fmt(te.banks || 0));
+  const hg = r.httpsgap || {}; set("hg-gap", fmt(hg.gap || 0)); set("hg-banks", fmt(hg.banks || 0));
+  const w = r.web || {};
+  set("web-expired", fmt(w.cert_expired || 0)); set("web-soon", fmt(w.cert_within_30d || 0));
+  const bm = (r.benchmark || {}).banks_main || {};
+  set("v6-pct", ((r.ipv6 || {}).any_pct ?? "—") + "%"); set("v6-bench", (bm.ipv6 ?? "—") + "%");
+  const grades = (w.grades || {}); set("web-grades", fmt(Object.values(grades).reduce((a, b) => a + b, 0)) + " (A " + fmt(grades.A || 0) + ", F " + fmt(grades.F || 0) + ")");
+  set("web-cookies", fmt(w.cookies || 0)); set("web-unflagged", fmt(w.cookies_unflagged || 0));
+  const d = r.dmarc || {}; set("mail-spoofable", fmt(d.spoofable || 0)); set("mail-reject", fmt((d.policies || {}).reject || 0));
+  set("spf-weak", fmt((r.spf || {}).weak || 0));
+  set("mail-mtasts", fmt((r.mail || {}).mta_sts || 0));
+}).catch(() => {});
+</script>
+</body>
+</html>

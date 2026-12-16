@@ -10,8 +10,10 @@ const state = {
   pageSize: 50,
   expanded: null,
   master: null,
+  probes: null,
   masterLoading: false,
   mQ: "", mCat: "all", mSort: "branches-desc", mPage: 1, mExpanded: null,
+  changes: null, states: null, alerts: null, sState: null,
 };
 
 const $ = (s) => document.querySelector(s);
@@ -20,16 +22,30 @@ const fmt = (n) => Number(n).toLocaleString("en-IN");
 const STATUS_LABEL = { a: "alive", s: "silent", d: "dead" };
 
 async function init() {
-  const [stats, banks, hosts, reports] = await Promise.all([
+  const opt = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [stats, banks, hosts, reports, changes, states, alerts] = await Promise.all([
     fetch("data/stats.json").then((r) => r.json()),
     fetch("data/banks.json").then((r) => r.json()),
     fetch("data/hosts.json").then((r) => r.json()),
     fetch("data/reports.json").then((r) => r.json()),
+    opt("data/changes.json"),
+    opt("data/ifsc_states.json"),
+    opt("data/alerts.json"),
   ]);
   state.stats = stats;
   state.banks = banks;
   state.hosts = hosts;
   state.reports = reports;
+  state.changes = changes;
+  state.states = states;
+  state.alerts = alerts;
+  const loadProbe = (k) => fetch(`data/probes/${k}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  Promise.all(["dmarc", "spf", "dkim", "mail"].map(loadProbe)).then(([dmarc, spf, dkim, mail]) => {
+    state.probes = {
+      dmarc: dmarc && dmarc.results || null, spf: spf && spf.results || null,
+      dkim: dkim && dkim.results || null, mail: mail && mail.results || null,
+    };
+  });
   for (const h of hosts) {
     if (!state.byBank.has(h.a)) state.byBank.set(h.a, []);
     state.byBank.get(h.a).push(h);
@@ -41,6 +57,9 @@ async function init() {
   renderDeaths();
   renderTrivia();
   renderReports();
+  renderEmail();
+  renderChanges();
+  renderStates();
   renderAbout();
   wire();
   const params = new URLSearchParams(location.search);
@@ -53,6 +72,8 @@ async function init() {
   }
   const tab = params.get("tab");
   if (tab && document.getElementById(`panel-${tab}`)) switchTab(tab);
+  const hash = location.hash.replace(/^#/, "");
+  if (hash && document.getElementById(`panel-${hash}`)) switchTab(hash);
 }
 
 /* ---------- Hero & stat strip ---------- */
@@ -301,8 +322,9 @@ function renderBankDetail(b) {
       <span class="dot ${h.s}"></span><a href="https://${esc(h.d)}/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(h.d)}</a>
     </span>`).join("");
   return `<tr class="detail-row"><td colspan="7"><div class="detail-box">
-    <div class="dh">${fmt(b.h)} hosts · ${b.a} alive · ${b.s} silent · ${b.dl} dead · created ${esc(b.created || "unknown")} · delegated ${b.del ? "yes" : "no"} · nameservers ${b.inz ? "in-zone" : "external/unknown"}</div>
+    <div class="dh"><a class="kundli-link" href="bank/${esc(b.d)}.html">Bank Kundli →</a> · ${fmt(b.h)} hosts · ${b.a} alive · ${b.s} silent · ${b.dl} dead · created ${esc(b.created || "unknown")} · delegated ${b.del ? "yes" : "no"} · nameservers ${b.inz ? "in-zone" : "external/unknown"}</div>
     ${b.ic ? `<div class="dh ifsc-line">IFSC bank code <b class="mono">${esc(b.ic)}</b> · ${esc(b.ifn || "")}${b.ift ? " · " + esc(b.ift) : ""} · ${fmt(b.ifb)} branches · sample <span class="mono">${esc(b.ifs || "")}</span></div>` : ""}
+    ${probeBadges(b.d)}
     <div class="host-chips">${chips}${more > 0 ? `<span class="hchip">… ${fmt(more)} more (search to narrow)</span>` : ""}</div>
   </div></td></tr>`;
 }
@@ -525,7 +547,291 @@ function renderReports() {
       </div>
     </div>
 
+    ${extraReportCards(r)}
     <p class="rnote">Reports regenerate on every refresh (${esc(r.date || state.stats.snapshot)}). Method: ${esc(r.method.testestates || "")}</p>`;
+}
+
+function rTable(head, rows) {
+  if (!rows) return "";
+  return `<div class="table-wrap" style="max-height:300px"><table><thead><tr>${head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+function rBarRows(rows) {
+  return `<div class="rbars">${rows.map((x) => `
+    <div class="rbar"><span class="rlab">${esc(x.label)}</span>
+      <span class="rtrack"><span class="rfill" style="width:${Math.max(2, Number(x.pct) || 0)}%"></span></span>
+      <span class="rval">${esc(x.val)}</span></div>`).join("")}</div>`;
+}
+
+function extraReportCards(r) {
+  let out = "";
+  const dp = r.dnssec_probe, caa = r.caa, ip6 = r.ipv6, nsp = r.ns, cn = r.cname;
+  if (dp || caa || ip6 || nsp || cn) {
+    const stateRows = dp ? Object.entries(dp.states).sort((a, b) => b[1] - a[1])
+      .map(([k, v]) => `<tr><td class="domain">${esc(k)}</td><td class="num">${fmt(v)}</td></tr>`).join("") : "";
+    const algChips = dp ? Object.entries(dp.algorithms).map(([k, v]) => `<span class="hchip"><b>${esc(k)}</b> · ${fmt(v)}</span>`).join("") : "";
+    const dnsBars = dp && dp.by_type ? rBarRows(dp.by_type.filter((t) => t.n >= 3).map((t) => ({ label: t.type, pct: t.pct, val: `${t.hit}/${t.n} · ${t.pct}%` }))) : "";
+    const caaBars = caa && caa.by_type ? rBarRows(caa.by_type.filter((t) => t.n >= 3).map((t) => ({ label: t.type, pct: t.pct, val: `${t.hit}/${t.n} · ${t.pct}%` }))) : "";
+    const ipRows = ip6 ? Object.entries(ip6.counts).map(([k, v]) => `<tr><td class="domain">${esc(k)}</td><td class="num">${fmt(v)}</td></tr>`).join("") : "";
+    const nsRows = nsp ? nsp.providers.map((x) => `<tr><td class="domain">${esc(x.provider)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("") : "";
+    const cnRows = cn ? (cn.risky_sample || []).map((x) => `<tr><td class="domain">${esc(x.host)}</td><td class="dim mono">${esc(x.cname || "")}</td></tr>`).join("") : "";
+    out += `<div class="card">
+      <h2>DNS hygiene <span class="count-pill">${dp ? dp.signed_pct + "% DNSSEC-signed" : "probe"}</span></h2>
+      <p class="card-sub">Direct DNS queries across every registered apex: DNSSEC chain state (DS + DNSKEY match, RRSIG), CAA record adoption, IPv6 readiness, nameserver diversity and dangling CNAMEs across alive hosts. A broken DNSSEC chain fails closed; a dangling CNAME is a subdomain takeover risk.</p>
+      ${dp ? `<h3 class="rsub-h">DNSSEC chain (${fmt(dp.signed)} of ${fmt(dp.total)} signed)</h3>
+        <div class="host-chips" style="margin-bottom:10px">${algChips}</div>
+        ${dnsBars}
+        ${rTable(["Chain state", "Apexes"], stateRows)}` : ""}
+      ${caa ? `<h3 class="rsub-h">CAA records — ${fmt(caa.present)} of ${fmt(caa.total)} (${caa.pct}%)</h3>${caaBars}` : ""}
+      ${ip6 ? `<h3 class="rsub-h">IPv6 readiness — ${ip6.any_pct}% have AAAA (${ip6.pct_both}% apex+www)</h3>${rTable(["Coverage", "Apexes"], ipRows)}` : ""}
+      ${nsp ? `<h3 class="rsub-h">Nameserver spread — median ${nsp.median} NS per apex, ${fmt(nsp.one_or_zero)} with ≤1</h3>${rTable(["DNS provider", "Apexes"], nsRows)}` : ""}
+      ${cn ? `<h3 class="rsub-h">Dangling CNAMEs — ${fmt(cn.dangling)} of ${fmt(cn.cnames)} CNAMEs (${fmt(cn.takeover_risk)} takeover-prone)</h3>${cnRows ? rTable(["Host", "CNAME target"], cnRows) : ""}` : ""}
+    </div>`;
+  }
+  const w = r.web;
+  if (w) {
+    const gradeRows = Object.entries(w.grades).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<tr><td class="domain">${esc(k)}</td><td class="num">${fmt(v)}</td></tr>`).join("");
+    const srvRows = w.servers.map((x) => `<tr><td class="domain">${esc(x.name)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
+    const cdnRows = w.cdn.map((x) => `<tr><td class="domain">${esc(x.name)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
+    const trkRows = w.trackers.map((x) => `<tr><td class="domain">${esc(x.host)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
+    const weakRows = w.weak_hosts_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
+    const missHsts = w.missing_hsts_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
+    const cookiePct = w.cookies ? Math.round(100 * w.cookies_unflagged / w.cookies) : 0;
+    out += `<div class="card">
+      <h2>Web &amp; TLS hygiene <span class="count-pill">${fmt(w.responded)} of ${fmt(w.hosts)} hosts answered</span></h2>
+      <p class="card-sub">One HTTPS GET plus TLS handshakes per alive host — read-only. Header grade from HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy; certificate expiry and chain validity verified against the hostname; TLS 1.0/1.1 support flagged; cookies checked for Secure/HttpOnly/SameSite; third-party script hosts inventoried from the HTML head.</p>
+      <div class="rbars">${rBarRows(Object.entries(w.grades).sort((a, b) => b[0].localeCompare(a[0])).map(([g, n]) => ({ label: `header grade ${g}`, pct: Math.round(100 * n / Math.max(1, w.responded)), val: fmt(n) })))}</div>
+      <h3 class="rsub-h">HSTS — ${fmt(w.hsts)} hosts set it, ${fmt(w.hsts_preload)} preload-ready</h3>
+      ${rTable(["Bank", "Hosts missing HSTS"], missHsts)}
+      <h3 class="rsub-h">Certificates — ${fmt(w.cert_expired)} expired · ${fmt(w.cert_within_14d)} ≤14d · ${fmt(w.cert_within_30d)} ≤30d · ${fmt(w.chain_invalid)} invalid chain · ${fmt(w.san_mismatch)} SAN mismatch</h3>
+      ${rTable(["Server", "Hosts"], srvRows)}
+      ${cdnRows ? `<h3 class="rsub-h">CDN / WAF fingerprint</h3>${rTable(["Fingerprint", "Hosts"], cdnRows)}` : ""}
+      <h3 class="rsub-h">Cookies &amp; trackers — ${fmt(w.cookies)} cookies, ${fmt(w.cookies_unflagged)} (${cookiePct}%) missing a flag</h3>
+      ${trkRows ? rTable(["Third-party script/tracker host", "Hosts"], trkRows) : ""}
+      ${weakRows ? `<h3 class="rsub-h">Weak header-grade hosts by bank</h3>${rTable(["Bank", "Low-grade hosts"], weakRows)}` : ""}
+    </div>`;
+  }
+  if (r.exposed) {
+    const ex = r.exposed;
+    const c = ex.counts || {};
+    const sig = (o) => Object.entries(o || {}).map(([k, v]) => `<span class="sigchip">${esc(k)} · ${fmt(v)}</span>`).join(" ");
+    const exRows = (ex.by_bank || []).map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${sig(x.signals)}</td></tr>`).join("");
+    out += `<div class="card">
+      <h2>Exposed files <span class="count-pill">${fmt(ex.hosts_with_any || 0)} of ${fmt(ex.hosts_probed || 0)} hosts show a leak</span></h2>
+      <p class="card-sub">Read-only GET checks for well-known exposed files (<code>/.git/config</code>, <code>/.env</code>, <code>/phpinfo.php</code>, <code>/server-status</code>) across alive hosts. A hit means HTTP 200 and the body matches the file's expected shape; contents are never stored. <code>/admin</code> presence is counted as an informational status (200/401/403), not an exposure.</p>
+      <div class="host-chips" style="margin-bottom:10px">
+        <span class="hchip"><b>.git</b> · ${fmt(c.git || 0)}</span>
+        <span class="hchip"><b>.env</b> · ${fmt(c.env || 0)}</span>
+        <span class="hchip"><b>phpinfo</b> · ${fmt(c.phpinfo || 0)}</span>
+        <span class="hchip"><b>server-status</b> · ${fmt(c.server_status || 0)}</span>
+        <span class="hchip"><b>admin present</b> · ${fmt(ex.admin_present || 0)}</span>
+      </div>
+      ${exRows ? rTable(["Bank", "Type", "Hosts", "Exposures"], exRows) : `<p class="card-sub">No exposed files found on the probed estate.</p>`}
+    </div>`;
+  }
+  const cmp = r.comparison;
+  if (cmp && cmp.length) {
+    const rows = cmp.map((t) => `<tr><td class="domain">${esc(t.type)}</td><td class="num">${fmt(t.n)}</td><td class="num">${t.dnssec}%</td><td class="num">${t.dmarc_reject}%</td><td class="num">${t.spf_strict}%</td><td class="num">${t.mta_sts}%</td><td class="num">${t.caa}%</td><td class="num">${t.ipv6}%</td><td class="num">${t.hsts}%</td></tr>`).join("");
+    const fRows = r.hall_of_fame.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td></tr>`).join("");
+    const sRows = r.hall_of_shame.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${x.signals.map((sg) => `<span class="sigchip">${esc(sg)}</span>`).join(" ")}</td></tr>`).join("");
+    out += `<div class="card">
+      <h2>Bank-type comparison <span class="count-pill">${fmt(r.clean_count)} of ${fmt(r.scored_count)} banks with no warning</span></h2>
+      <p class="card-sub">Hygiene percentage by institution type (IFSC directory type, else unmapped): DNSSEC-signed, DMARC p=reject, SPF -all, MTA-STS, CAA present, IPv6, HSTS on hosts.</p>
+      ${rTable(["Type", "Banks", "DNSSEC", "DMARC", "SPF", "MTA-STS", "CAA", "IPv6", "HSTS"], rows)}
+      <h3 class="rsub-h">Hall of fame — cleanest estates</h3>
+      ${rTable(["Bank", "Type", "Hosts"], fRows)}
+      <h3 class="rsub-h">Hall of shame — most simultaneous warnings</h3>
+      ${rTable(["Bank", "Type", "Hosts", "Signals"], sRows)}
+    </div>`;
+  }
+  return out;
+}
+
+/* ---------- Email trust ---------- */
+function probeBadges(apex) {
+  const P = state.probes;
+  if (!P) return "";
+  const out = [];
+  if (P.dmarc && P.dmarc[apex]) {
+    const d = P.dmarc[apex];
+    out.push(`<span class="sigchip">DMARC ${esc(d.policy || "missing")}</span>`);
+  }
+  if (P.spf && P.spf[apex]) {
+    const q = P.spf[apex].qualifier;
+    out.push(`<span class="sigchip">SPF ${esc(q ? q + "all" : "missing")}</span>`);
+  }
+  if (P.dkim && P.dkim[apex]) {
+    const n = (P.dkim[apex].selectors || []).length;
+    if (n) out.push(`<span class="sigchip">DKIM ${n} selector${n > 1 ? "s" : ""}</span>`);
+  }
+  if (P.mail && P.mail[apex]) {
+    const m = P.mail[apex];
+    if (m.mta_sts) out.push(`<span class="sigchip">MTA-STS ${esc(m.mta_sts_mode || "")}</span>`);
+  }
+  return out.length ? `<div class="dh">${out.join(" ")}</div>` : "";
+}
+
+function renderEmail() {
+  const r = state.reports;
+  const d = r && r.dmarc, s = r && r.spf, k = r && r.dkim, m = r && r.mail, dormant = r && r.dormant;
+  if (!d && !s && !k && !m) {
+    const el = $("#panel-email");
+    if (el) el.innerHTML = `<div class="card"><h2>Email trust</h2><p class="card-sub">Probe data not yet collected. Run <code>scripts/bankprobe.py probe dmarc|spf|dkim|mail</code> and rebuild reports.</p></div>`;
+    return;
+  }
+  const bars = (rows) => rBarRows(rows.filter((t) => t.n >= 3).map((t) => ({ label: t.type, pct: t.pct, val: `${t.hit}/${t.n} · ${t.pct}%` })));
+  const dm = d ? `
+    <div class="card">
+      <h2>Can someone spoof this bank? <span class="count-pill">${d.enforced_pct}% at p=reject</span></h2>
+      <p class="card-sub">DMARC tells receiving mail servers what to do when a message claiming to be from the bank fails SPF/DKIM. <code>p=none</code> or no record means the envelope From can be forged in transit. Of ${fmt(d.total)} registered apexes, ${fmt(d.spoofable)} (${d.spoofable_pct}%) are spoofable today: ${fmt(d.policies.none)} publish p=none and ${fmt(d.policies.missing)} have no record. ${fmt(d.policies.quarantine)} quarantine and ${fmt(d.policies.reject)} reject.</p>
+      ${bars(d.by_type)}
+      <h3 class="rsub-h">Largest spoofable estates</h3>
+      ${rTable(["Bank", "Type", "Hosts", "DMARC"], d.spoofable_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${esc(x.policy)}</td></tr>`).join(""))}
+    </div>` : "";
+  const sp = s ? `
+    <div class="card">
+      <h2>SPF strictness <span class="count-pill">${fmt(s.strict)} of ${fmt(s.total)} end in -all</span></h2>
+      <p class="card-sub">SPF lists which servers may send mail for a domain. The terminal qualifier decides what happens to everything else: <code>-all</code> is strict, <code>~all</code> softfails (often delivered), missing or <code>+all</code> is wide open. ${fmt(s.weak)} apexes are weak: ${fmt(s.qualifiers.tilde_all)} ~all, ${fmt(s.qualifiers.no_all)} with no all, ${fmt(s.qualifiers.missing)} with no SPF record. ${fmt(s.over10)} exceed 10 DNS lookups.</p>
+      ${bars(s.by_type)}
+      <h3 class="rsub-h">Weakest SPF by estate size</h3>
+      ${rTable(["Bank", "Type", "Hosts", "SPF"], s.weak_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${esc(x.spf)}</td></tr>`).join(""))}
+    </div>` : "";
+  const dk = k ? `
+    <div class="card">
+      <h2>DKIM selector discovery <span class="count-pill">${fmt(k.apexes_with_selector)} apexes show a selector</span></h2>
+      <p class="card-sub">Probed ${Object.keys(k.by_selector).length} common selectors (<code>${Object.keys(k.by_selector).slice(0, 6).map(esc).join(", ")}</code>…). A found selector means the zone publishes a DKIM key — a lower bound, since absence is not proof no DKIM is used.</p>
+      ${bars(k.by_type)}
+      ${rTable(["Selector", "Apexes"], Object.entries(k.by_selector).map(([sel, n]) => `<tr><td class="domain mono">${esc(sel)}</td><td class="num">${fmt(n)}</td></tr>`).join(""))}
+    </div>` : "";
+  const ml = m ? `
+    <div class="card">
+      <h2>Mail transport security <span class="count-pill">${fmt(m.mta_sts)} MTA-STS · ${fmt(m.tls_rpt)} TLS-RPT</span></h2>
+      <p class="card-sub">MTA-STS and DANE pin a domain's mail transport, TLS-RPT reports failures, and BIMI displays the bank's logo in supporting inboxes. Of ${fmt(m.total)} apexes, ${fmt(m.with_mx)} publish MX records and ${fmt(m.no_mx)} do not; MTA-STS is set on ${fmt(m.mta_sts)} (${fmt(m.mta_sts_enforce)} enforce, ${fmt(m.mta_sts_testing)} testing), TLS-RPT on ${fmt(m.tls_rpt)}, DANE on ${fmt(m.dane)}, BIMI on ${fmt(m.bimi)}.</p>
+      ${bars(m.by_type)}
+    </div>` : "";
+  const dr = dormant ? `
+    <div class="card">
+      <h2>Dormant apex lockdown <span class="count-pill">${fmt(dormant.spoofable)} of ${fmt(dormant.with_hosts)} spoofable</span></h2>
+      <p class="card-sub">Apexes with hosts but no MX records do not send mail — they should still be locked with <code>_dmarc p=reject</code> and <code>v=spf1 -all</code> so nobody can spoof them. Of ${fmt(dormant.with_hosts)} dormant apexes with hosts, ${fmt(dormant.locked)} are locked and ${fmt(dormant.spoofable)} are not.</p>
+      ${rTable(["Bank", "Type", "Hosts", "DMARC", "SPF"], dormant.spoofable_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${esc(x.dmarc)}</td><td>${esc(x.spf)}</td></tr>`).join(""))}
+    </div>` : "";
+  $("#panel-email").innerHTML = dm + sp + dk + ml + dr;
+}
+
+/* ---------- Changes tab ---------- */
+function renderChanges() {
+  const c = state.changes;
+  const al = state.alerts;
+  const el = $("#panel-changes");
+  if (!c || !c.days || !c.days.length) {
+    el.innerHTML = `<div class="card"><h2>Changes</h2><p class="card-sub">Daily change feed not yet generated. Run <code>scripts/changes.py</code> and rebuild.</p></div>`;
+    return;
+  }
+  const days = c.days.slice().reverse();
+  const total = (k) => days.reduce((n, d) => n + (d[k] || 0), 0);
+  const idx = {};
+  for (const a of (al && al.items) || []) {
+    (idx[a.d] = idx[a.d] || []).push(a);
+  }
+  const dayHtml = days.map((d) => {
+    const events = [];
+    for (const h of d.new_hosts || []) events.push(`<li><span class="chg-tag new">new host</span> <span class="mono">${esc(h.a)}</span> → <span class="mono">${esc(h.d)}</span>${(idx[h.d] || []).map((a) => ` <span class="chg-tag ${a.severity === "high" ? "alert" : "warn"}" title="${esc(a.detail)}">${esc(a.kind)}</span>`).join("")}</li>`);
+    for (const b of d.new_banks || []) events.push(`<li><span class="chg-tag new">new bank</span> <span class="mono">${esc(typeof b === "string" ? b : b.d)}</span>${(idx[typeof b === "string" ? b : b.d] || []).map((a) => ` <span class="chg-tag warn" title="${esc(a.detail)}">${esc(a.kind)}</span>`).join("")}</li>`);
+    for (const h of d.deaths || []) events.push(`<li><span class="chg-tag dead">death</span> <span class="mono">${esc(h.a)}</span> → <span class="mono">${esc(h.d)}</span> <span class="dim">(was ${esc(h.was || "alive")})</span></li>`);
+    for (const h of d.revived || []) events.push(`<li><span class="chg-tag rev">revived</span> <span class="mono">${esc(h.a)}</span> → <span class="mono">${esc(h.d)}</span> <span class="dim">(now ${esc(h.now || "alive")})</span></li>`);
+    for (const x of d.grade_drops || []) events.push(`<li><span class="chg-tag warn">grade drop</span> <span class="mono">${esc(x.d)}</span> <span class="dim">${esc(x.from || x.was || "")} → ${esc(x.to || x.now || "")}</span></li>`);
+    const exp = d.cert_expiring_30d_n ? `<li><span class="chg-tag warn">certs</span> ${fmt(d.cert_expiring_30d_n)} certs expiring within 30 days${(d.cert_expiring || []).length ? ` — soonest: <span class="mono">${esc(d.cert_expiring[0].d)}</span> (${esc(d.cert_expiring[0].days)}d)` : ""}</li>` : "";
+    if (!events.length && !exp) events.push(`<li class="dim">No changes recorded.</li>`);
+    return `<div class="card chg-day">
+      <h3>${esc(d.date)} <span class="count-pill">${fmt((d.new_hosts_n || 0) + (d.deaths_n || 0) + (d.revived_n || 0) + (d.new_banks_n || 0))} changes</span></h3>
+      <ul class="chg-list">${events.join("")}${exp}</ul>
+    </div>`;
+  }).join("");
+
+  const alertsHtml = (al && al.items && al.items.length) ? `
+    <div class="card">
+      <h2>Alerts <span class="count-pill">${fmt(al.items.length)} open signals</span></h2>
+      <p class="card-sub">Automated flags from <code>scripts/alerts.py</code>: exposed admin/config paths and soon-expiring certificates detected by today's read-only probes. These are signals, not confirmed vulnerabilities.</p>
+      <div class="table-wrap" style="max-height:360px">
+        <table>
+          <thead><tr><th>Bank</th><th>Host</th><th>Signal</th><th>Detail</th></tr></thead>
+          <tbody>${al.items.slice(0, 120).map((a) => `<tr>
+            <td class="domain"><a class="kundli-link" href="bank/${esc(a.a)}.html">${esc(a.a)}</a></td>
+            <td class="domain mono" style="font-size:12px">${esc(a.d)}</td>
+            <td><span class="chg-tag ${a.severity === "high" ? "alert" : "warn"}">${esc(a.kind)}</span></td>
+            <td class="dim">${esc(a.detail)}</td>
+          </tr>`).join("")}</tbody>
+        </table>
+      </div>
+    </div>` : "";
+
+  el.innerHTML = `
+    <div class="defs">
+      <div class="def alive"><span class="dot"></span><span><b>Daily change feed</b> — today's registry diffed against the last committed snapshot, rolling ${fmt(days.length)} day${days.length > 1 ? "s" : ""}.</span></div>
+    </div>
+    <div class="trio-cards">
+      <div class="card stat-card"><span class="num">${fmt(total("new_hosts_n"))}</span><span class="lbl">new hosts</span></div>
+      <div class="card stat-card"><span class="num">${fmt(total("deaths_n"))}</span><span class="lbl">deaths</span></div>
+      <div class="card stat-card"><span class="num">${fmt(total("new_banks_n"))}</span><span class="lbl">new banks</span></div>
+      <div class="card stat-card"><span class="num">${fmt(total("revived_n"))}</span><span class="lbl">revived</span></div>
+    </div>
+    ${alertsHtml}
+    ${dayHtml}`;
+}
+
+/* ---------- States tab ---------- */
+function renderStates() {
+  const S = state.states;
+  const el = $("#panel-states");
+  if (!S || !S.states) {
+    el.innerHTML = `<div class="card"><h2>States</h2><p class="card-sub">State dataset missing. Run <code>scripts/build_ifsc_states.py</code>.</p></div>`;
+    return;
+  }
+  const states = S.states.slice().sort((a, b) => b.branches - a.branches);
+  const sel = state.sState || states[0].name;
+  state.sState = sel;
+  const cur = states.find((s) => s.name === sel) || states[0];
+
+  const topRows = (cur.top || []).map((x) => `<tr>
+    <td class="domain"><a class="kundli-link" href="bank/${esc(x.d)}.html">${esc(x.d)}</a></td>
+    <td class="num">${fmt(x.b)}</td>
+    <td class="num">${fmt(x.h)}</td>
+    <td class="dim">${esc(x.t || "—")}</td>
+  </tr>`).join("");
+
+  el.innerHTML = `
+    <div class="card">
+      <h2>IFSC coverage by state <span class="count-pill">${fmt(S.total_branches)} branches · ${fmt(S.states_total)} states</span></h2>
+      <p class="card-sub">Branch counts and bank presence by state from the IFSC directory (razorpay/ifsc), joined to the .bank.in census. <b>apexes</b> = distinct .bank.in apexes registered by banks operating in the state; <b>with hosts</b> = those with at least one known host. Click a state to see its largest banks.</p>
+      <div class="table-wrap" style="max-height:460px">
+        <table>
+          <thead><tr><th>State</th><th class="num">Branches</th><th class="num">Bank codes</th><th class="num">Apexes</th><th class="num">With hosts</th><th>Largest type</th></tr></thead>
+          <tbody>${states.map((s) => {
+            const tmax = Object.entries(s.by_type || {}).sort((a, b) => b[1] - a[1])[0];
+            return `<tr class="st-row ${s.name === sel ? "on" : ""}" data-state="${esc(s.name)}" style="cursor:pointer">
+              <td class="domain">${esc(s.name)}</td>
+              <td class="num">${fmt(s.branches)}</td>
+              <td class="num">${fmt(s.banks)}</td>
+              <td class="num">${fmt(s.apexes)}</td>
+              <td class="num">${fmt(s.with_hosts)}</td>
+              <td class="dim">${tmax ? esc(tmax[0]) + " (" + fmt(tmax[1]) + ")" : "—"}</td>
+            </tr>`;
+          }).join("")}</tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <h2>${esc(cur.name)} <span class="count-pill">${fmt(cur.branches)} branches</span></h2>
+      <p class="card-sub">${fmt(cur.banks)} IFSC bank codes · ${fmt(cur.apexes)} .bank.in apexes · ${fmt(cur.with_hosts)} with hosts. Largest banks by branch count in ${esc(cur.name)}:</p>
+      <table>
+        <thead><tr><th>Bank apex</th><th class="num">Branches</th><th class="num">Hosts</th><th>Type</th></tr></thead>
+        <tbody>${topRows}</tbody>
+      </table>
+    </div>`;
+  el.querySelectorAll(".st-row").forEach((tr) => tr.addEventListener("click", () => {
+    state.sState = tr.dataset.state;
+    renderStates();
+  }));
 }
 
 /* ---------- About tab ---------- */
@@ -548,7 +854,8 @@ function renderAbout() {
         <li><b>Active banks</b> — the canonical active-bank master (<code>master/</code>): RBI-listed banks joined to the IFSC directory and the <code>.bank.in</code> census, with category, IFSC codes, branch footprint by state, apexes, websites and host counts. Open match gaps feed the <a href="review.html">Review → PR</a> queue.</li>
         <li><b>Timeline</b> — registrations by month (WHOIS <code>created</code>), discoveries by month, top hostname prefixes and registrants.</li>
         <li><b>Death registry</b> — hosts that resolved in our ledger and now answer with no address at the daily recheck; banks whose every host is silent.</li>
-        <li><b>Reports</b> — DNSSEC gap by institution type, public test/UAT estates, HTTPS gap, default hosting hostnames (cPanel, webmail, autodiscover…), hygiene scoreboard.</li>
+        <li><b>Reports</b> — DNSSEC gap by institution type, public test/UAT estates, HTTPS gap, default hosting hostnames (cPanel, webmail, autodiscover…), hygiene scoreboard, DNS hygiene (DNSSEC chain, CAA, IPv6, nameserver providers, dangling CNAMEs), web &amp; TLS hygiene (headers, HSTS, certificates, trackers), exposed files, bank-type comparison, hall of fame / shame.</li>
+        <li><b>Email trust</b> — DMARC policy map (who is spoofable today), SPF strictness, DKIM selector discovery, MTA-STS / TLS-RPT / DANE / BIMI, dormant apex lockdown.</li>
         <li><b>Trivia</b> — oldest and newest banks, biggest estate, longest hostname, default-panel silhouettes, unregistered ghosts.</li>
       </ul>
     </div>

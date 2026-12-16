@@ -17,6 +17,13 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
   - *Default hosting hostnames* — alive hosts on cPanel/mail furniture (cpanel, webmail, autodiscover…), by bank.
   - *Hygiene scoreboard* — banks carrying multiple independent warnings at once.
 - **About** — why the registry exists (from the published `.bank.in` audit), how it is built, and what it measures.
+- **Email trust** — DMARC policies (spoofable leaderboard), SPF strictness, DKIM selectors, MTA-STS / TLS-RPT / DANE / BIMI, and dormant-apex lockdown, from `data/probes/*.json`.
+- **Changes** — daily change feed (new hosts, deaths, revivals, new banks, cert expiry, grade drops; rolling 60 days in `data/changes.json`) plus automated alerts (`data/alerts.json`: exposed admin paths, admin-like new hostnames, soon-expiring certs).
+- **States** — IFSC branch coverage by state (42 states, 183,208 branch records from razorpay/ifsc), joined to `.bank.in` apexes — largest banks per state, co-op/DCCB vs PSB mix.
+- **Bank Kundli** — one page per apex bank at `bank/<apex>.html`: life record (WHOIS created, first seen, dead hosts), trust signals (DNSSEC, DMARC, SPF, DKIM, MTA-STS, CAA, IPv6, security.txt, web grade), IFSC identity, estate (top hosts).
+- **Monthly reports** — `monthly/<YYYY-MM>.html` + `.md` per month (births, discoveries, change events), index at `monthly/`.
+- **Regulatory mapping** — `regulatory.html`: each registry signal mapped to the RBI / CERT-In obligation it bears on (`.bank.in` migration circular, 2026 cybersecurity framework directions, CERT-In 2022 directions) with RTI hooks.
+- **Downloads & badges** — `data/exports/{banks,hosts,reports,summary}.csv`, `data/badges/<apex>.json` (shields.io endpoint badges), and the raw JSON files under `data/` and `master/`.
 - **IFSC identity** — each bank's row shows its IFSC bank code (e.g. `icici.bank.in` → `ICIC`) and the expandable detail carries the official IFSC bank name, bank type and branch count from the razorpay/ifsc directory. Search accepts a full IFSC (the 4-letter bank prefix is matched, e.g. `HDFC0000001` → HDFC Bank's apexes). 1,055 of 1,606 apexes match an IFSC bank code.
 - **Active banks** (tab) / **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://bankregistry.cashlessconsumer.in/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
 
@@ -73,7 +80,7 @@ python3 scripts/bankprobe.py pr --branch probe/dmarc-baseline \
 python3 scripts/bankprobe.py catalog --list                          # data catalog table
 ```
 
-Probe kinds: `dmarc`, `spf`, `caa`, `mx`, `ns`, `ipv6`, `securitytxt`. Output JSON: `{probe, schema, generated_at, vantage, apex_count, summary, results}` (results keyed by apex; sums stay deterministic so unchanged runs don't rewrite the file). Default apex list = `reg: true` apexes in `data/banks.json`; `--apex-list FILE` / `--limit N` override. `--vantage ocitwo` uploads the script + apex list to the Mumbai VM, runs the same code there, pulls the JSON back and labels the vantage. The `pr` subcommand creates a branch, stages the named paths, commits, pushes and opens a GitHub PR with `gh`.
+Probe kinds: `dmarc`, `spf`, `dkim`, `mail` (MX/STS/TLS-RPT/DANE/BIMI), `dnssec` (chain), `caa`, `ns`, `ipv6`, `securitytxt`, `cname` (dangling candidates). Plus estate-scale probe scripts: `scripts/webprobe.py` (HTTP/TLS: headers grade, HSTS, redirect, cert expiry/chain/SAN, TLS version, cookies, trackers, server/CDN → `data/probes/web.json`), `scripts/exposed.py` (well-known exposed-path checks on alive hosts → `data/probes/exposed.json`), `scripts/benchmarks.py` (control-group comparison → `data/probes/benchmark.json`). Output JSON: `{probe, schema, generated_at, vantage, apex_count, summary, results}` (results keyed by apex; sums stay deterministic so unchanged runs don't rewrite the file). Default apex list = `reg: true` apexes in `data/banks.json`; `--apex-list FILE` / `--limit N` override. `--vantage ocitwo` uploads the script + apex list to the Mumbai VM, runs the same code there, pulls the JSON back and labels the vantage. The `pr` subcommand creates a branch, stages the named paths, commits, pushes and opens a GitHub PR with `gh`.
 
 ## Active-bank master (`master/`)
 
@@ -93,9 +100,26 @@ Human/agent decisions live in `master/overrides.json`; everything else in `maste
 
 `data/catalog.json` classifies every file under `data/` as **static** (manual refresh: IFSC reference) or **moving** (daily `upstream` snapshots, daily `derived` JSON, `probe/*.json` outputs), with role, source, producer, cadence, consumer and schema per file. `scripts/check_catalog.py` (also run by `refresh.sh` and the daily workflow) fails when a data file is uncataloged, a catalog entry is missing, or an entry is malformed. Run `python3 scripts/check_catalog.py --list` for the table.
 
+## Builders and outputs
+
+Daily (in order, wired into `scripts/refresh.sh` and `.github/workflows/refresh.yml`):
+
+| Script | Output |
+|---|---|
+| `scripts/build.py` | `data/hosts.json`, `data/banks.json`, `data/stats.json` |
+| `scripts/reports.py` + `scripts/probe_reports.py` | `data/reports.json` (DNSSEC gap, test/UAT, HTTPS gap, hosting, hygiene scoreboard, DMARC/SPF/DKIM/mail/dormant, DNSSEC probe, CAA, IPv6, NS, CNAME, security.txt, web, exposed, comparison, hall of fame/shame, benchmark) |
+| `scripts/build_master.py` | `master/` (active-bank register) |
+| `scripts/build_ifsc_states.py` | `data/ifsc_states.json` (state-level coverage) |
+| `scripts/build_exports.py` | `data/exports/*.csv`, `data/badges/<apex>.json` |
+| `scripts/changes.py` | `data/changes.json` (daily diff vs last committed snapshot, rolling 60 days) |
+| `scripts/alerts.py` | `data/alerts.json` |
+| `scripts/build_kundli.py` | `bank/<apex>.html` (one per apex) |
+| `scripts/build_monthly.py` | `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` |
+| `scripts/build_llms.py` | `llms.txt`, `llms-full.txt`, `sitemap.xml` |
+
 ## Hosting
 
-GitHub Pages, branch `main`, root. Static files only: `index.html`, `review.html`, `assets/` (CSS + JS), `data/` (JSON), `master/`.
+GitHub Pages, branch `main`, root. Static files only: `index.html`, `review.html`, `regulatory.html`, `bank/`, `monthly/`, `assets/` (CSS + JS), `data/` (JSON/CSV/badges), `master/`.
 
 ## AEO / GEO (AI-engine surfaces)
 

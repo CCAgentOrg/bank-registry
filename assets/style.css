@@ -393,3 +393,22 @@ tr.detail-row td { background: #f8f3e4; padding: 0; }
     transition-duration: 0.001ms !important;
   }
 }
+
+/* ---- Changes / States tabs ---- */
+.trio-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0; }
+.trio-cards .stat-card { text-align: center; padding: 16px 10px; margin: 0; }
+.trio-cards .stat-card .num { display: block; font-family: var(--serif); font-size: 34px; color: var(--navy); }
+.trio-cards .stat-card .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+@media (max-width: 720px) { .trio-cards { grid-template-columns: repeat(2, 1fr); } }
+.chg-day h3 { margin: 0 0 10px; font-family: var(--serif); font-size: 22px; display: flex; align-items: center; gap: 10px; }
+.chg-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.chg-list li { font-size: 13px; }
+.chg-tag { display: inline-block; font-family: var(--mono); font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; padding: 2px 7px; border-radius: 3px; border: 1px solid currentColor; }
+.chg-tag.new { color: var(--green); }
+.chg-tag.dead { color: var(--red); }
+.chg-tag.rev { color: var(--navy); }
+.chg-tag.warn { color: var(--amber); }
+.chg-tag.alert { color: var(--red); background: rgba(155, 44, 44, 0.08); }
+.st-row:hover { background: rgba(30, 58, 95, 0.05); }
+.st-row.on { background: rgba(30, 58, 95, 0.1); }
+.kundli-link { font-weight: 600; }

@@ -35,14 +35,25 @@ python3 scripts/fetch_rbi_banklist.py || log "WARNING: fetch_rbi_banklist failed
 python3 scripts/build.py || { log "FATAL: build failed"; exit 1; }
 python3 scripts/reports.py || log "WARNING: reports failed"
 python3 scripts/build_master.py || log "WARNING: build_master failed"
+if [ -f cache/IFSC.csv ]; then
+  python3 scripts/build_ifsc_states.py || log "WARNING: build_ifsc_states failed"
+else
+  log "ifsc states: cache/IFSC.csv missing — keeping committed data/ifsc_states.json"
+fi
+python3 scripts/build_exports.py || log "WARNING: build_exports failed"
+python3 scripts/changes.py || log "WARNING: changes failed"
+python3 scripts/alerts.py || log "WARNING: alerts failed"
+python3 scripts/build_kundli.py || log "WARNING: build_kundli failed"
+python3 scripts/build_monthly.py || log "WARNING: build_monthly failed"
 python3 scripts/build_llms.py || log "WARNING: build_llms failed"
 python3 scripts/check_catalog.py || { log "FATAL: catalog check failed"; exit 1; }
 
 # 5. commit + push if anything changed
-if git diff --quiet -- data/ master/ llms.txt llms-full.txt sitemap.xml && [ -z "$(git status --porcelain -- data/ master/ llms.txt llms-full.txt sitemap.xml)" ]; then
+TRACKED="data/ master/ bank/ monthly/ llms.txt llms-full.txt sitemap.xml"
+if git diff --quiet -- $TRACKED && [ -z "$(git status --porcelain -- $TRACKED)" ]; then
   log "no data changes"
 else
-  git add data/ master/ llms.txt llms-full.txt sitemap.xml
+  git add $TRACKED
   git -c user.name="Zo bot" -c user.email="cashlessconsumer@zo.computer" \
       commit -q -m "chore: refresh registry ($(date -u +%F))" || log "WARNING: commit failed"
   git push origin main 2>&1 | tail -1 || log "WARNING: push failed"
