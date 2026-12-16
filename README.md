@@ -17,6 +17,7 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
   - *HTTPS gap* — hosts in our probe ledger that resolve but did not complete an HTTPS request.
   - *Default hosting hostnames* — alive hosts on cPanel/mail furniture (cpanel, webmail, autodiscover…), by bank.
   - *Hygiene scoreboard* — banks carrying multiple independent warnings at once.
+- **About** — why the registry exists (from the published `.bank.in` audit), how it is built, and what it measures.
 - **IFSC identity** — each bank's row shows its IFSC bank code (e.g. `icici.bank.in` → `ICIC`) and the expandable detail carries the official IFSC bank name, bank type and branch count from the razorpay/ifsc directory. Search accepts a full IFSC (the 4-letter bank prefix is matched, e.g. `HDFC0000001` → HDFC Bank's apexes). 1,055 of 1,606 apexes match an IFSC bank code.
 
 ## Definitions
@@ -58,6 +59,25 @@ First-time setup also needs `data/ifsc_dir.json` and `data/ifsc_map.json` (both 
 Inputs (see `scripts/build.py` header): `../bank-in-domains/data/bank_domains_status.csv`, `cache/lifecycle.json`, `cache/dead_verify.json`, `data/upstream/*`. Outputs `data/hosts.json`, `data/banks.json`, `data/stats.json`.
 
 `cache/` is gitignored (regenerated intermediates); `data/upstream/` holds the raw upstream files for provenance.
+
+## Probe CLI (`scripts/bankprobe.py`)
+
+Read-only DNS/HTTP probes over the `.bank.in` apexes, runnable from the local sandbox or the ocitwo Mumbai vantage, plus a PR helper:
+
+```bash
+python3 scripts/bankprobe.py probe dmarc --vantage ocitwo            # → data/probes/dmarc.json (all registered apexes)
+python3 scripts/bankprobe.py probe spf --limit 20                    # quick local sample
+python3 scripts/bankprobe.py probe securitytxt --vantage ocitwo      # HTTP probes: use ocitwo (Indian vantage)
+python3 scripts/bankprobe.py pr --branch probe/dmarc-baseline \
+    --title "probe: DMARC baseline" --body-file body.md --path data/probes/dmarc.json
+python3 scripts/bankprobe.py catalog --list                          # data catalog table
+```
+
+Probe kinds: `dmarc`, `spf`, `caa`, `mx`, `ns`, `ipv6`, `securitytxt`. Output JSON: `{probe, schema, generated_at, vantage, apex_count, summary, results}` (results keyed by apex; sums stay deterministic so unchanged runs don't rewrite the file). Default apex list = `reg: true` apexes in `data/banks.json`; `--apex-list FILE` / `--limit N` override. `--vantage ocitwo` uploads the script + apex list to the Mumbai VM, runs the same code there, pulls the JSON back and labels the vantage. The `pr` subcommand creates a branch, stages the named paths, commits, pushes and opens a GitHub PR with `gh`.
+
+## Data catalog
+
+`data/catalog.json` classifies every file under `data/` as **static** (manual refresh: IFSC reference) or **moving** (daily `upstream` snapshots, daily `derived` JSON, `probe/*.json` outputs), with role, source, producer, cadence, consumer and schema per file. `scripts/check_catalog.py` (also run by `refresh.sh` and the daily workflow) fails when a data file is uncataloged, a catalog entry is missing, or an entry is malformed. Run `python3 scripts/check_catalog.py --list` for the table.
 
 ## Hosting
 

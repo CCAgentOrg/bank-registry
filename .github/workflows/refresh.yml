@@ -48,6 +48,7 @@ jobs:
           python3 scripts/recheck_deaths.py
           python3 scripts/build.py
           python3 scripts/reports.py
+          python3 scripts/check_catalog.py
 
       - name: Commit and push
         working-directory: registry

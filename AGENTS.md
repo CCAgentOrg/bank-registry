@@ -27,6 +27,9 @@ Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot da
 - `scripts/recheck_deaths.py` — DNS re-check of suspects (our ledger resolved them, captn3m0 live list no longer has them) → `cache/dead_verify.json`; dead only on NXDOMAIN or NOERROR-without-address (AAAA-checked); SERVFAIL/timeouts keep prior verdict
 - `scripts/extract_history.py` — recomputes `cache/lifecycle.json` from bank-in-domains git history
 - `scripts/refresh.sh` — daily rebuild entrypoint: upstream → history → death recheck → build → reports → commit/push
+- `scripts/bankprobe.py` — probe CLI: `probe KIND` (dmarc, spf, caa, mx, ns, ipv6, securitytxt; `--vantage local|ocitwo`; default apexes = registered in data/banks.json) → `data/probes/<kind>.json`; `pr --branch --title --path` opens a PR via gh; `catalog` checks the catalog
+- `data/catalog.json` + `scripts/check_catalog.py` — manifest of every `data/` file (class static/moving, producer, cadence); check runs in refresh.sh + GHA; `--list` prints table
+- `data/probes/` — probe outputs from bankprobe.py (moving; one JSON per probe kind)
 - `cache/` — regenerated intermediates (gitignored): `lifecycle.json` (first-seen per host from bank-in-domains git history), `dead_verify.json` (latest death recheck), `ifsc_review.json`
 
 ## Rebuild

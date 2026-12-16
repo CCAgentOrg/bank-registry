@@ -31,6 +31,7 @@ python3 scripts/recheck_deaths.py || log "WARNING: recheck_deaths failed"
 # 4. rebuild datasets + reports
 python3 scripts/build.py || { log "FATAL: build failed"; exit 1; }
 python3 scripts/reports.py || log "WARNING: reports failed"
+python3 scripts/check_catalog.py || { log "FATAL: catalog check failed"; exit 1; }
 
 # 5. commit + push if anything changed
 if git diff --quiet -- data/ && [ -z "$(git status --porcelain -- data/)" ]; then
