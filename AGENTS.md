@@ -6,7 +6,7 @@ Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot da
 
 ## Layout
 
-- `index.html` — shell with tabs: Census · Active banks · Timeline · Death registry · Trivia · Email trust · Changes · States · Reports · About; links to `review.html`, `regulatory.html`, `monthly/`, `bank/`
+- `index.html` — shell with primary objective tabs (Overview dashboard · Find your bank · Security checks · Email trust · Changes · About) plus a Detailed records row (Census · Active banks · Timeline · Death registry · States · Trivia); links to `review.html`, `regulatory.html`, `monthly/`, `bank/`. Every technical check has a `?` help popover (glossary in `assets/app.js` `HELP`; kundli pages carry a `title` tooltip + glossary `<details>`)
 - `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load (`data/stats.json`, `banks.json`, `hosts.json`, `reports.json`, `changes.json`, `ifsc_states.json`, `alerts.json`, `data/probes/{dmarc,spf,dkim,mail}.json`)
 - `assets/kundli.css` — style for per-bank Kundli pages
 - `bank/<apex>.html` + `scripts/build_kundli.py` — one generated page per apex (life record, trust signals, IFSC identity, facts, estate table); `bank/index.html` redirects to the census
@@ -30,6 +30,7 @@ Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot da
 
 - `scripts/build.py` — builds `hosts.json`, `banks.json`, `stats.json` from upstream files + bank-in-domains master CSV + cache/
 - `scripts/reports.py` — builds `data/reports.json` (DNSSEC gap, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard, email trust dmarc/spf/dkim/mail/dormant, dnssec_probe, caa, ipv6, ns, cname, securitytxt, web, exposed, comparison, hall_of_fame/shame, benchmark); section logic lives in `scripts/probe_reports.py`
+- `scripts/build_lookup.py` — builds `data/lookup.json` (consumer per-bank lookup: master banks + their apexes + plain-language trust facts from probes)
 - `scripts/build_master.py` — rebuilds `master/` (IFSC groups, RBI bank matching under same-category constraint, apexes/hosts/ifsc_states, legacy split, review queue, overrides)
 - `scripts/fetch_rbi_banklist.py` — parses RBI List of Banks in India → `data/upstream/rbi-banklist.json`
 - `scripts/fetch_ifsc.py` / `scripts/map_ifsc.py` — IFSC directory download (/ cache) and apex↔IFSC matching

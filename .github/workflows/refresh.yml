@@ -55,6 +55,7 @@ jobs:
           python3 scripts/changes.py || echo "WARNING: changes failed"
           python3 scripts/alerts.py || echo "WARNING: alerts failed"
           python3 scripts/build_kundli.py || echo "WARNING: build_kundli failed"
+          python3 scripts/build_lookup.py || echo "WARNING: build_lookup failed"
           python3 scripts/build_monthly.py || echo "WARNING: build_monthly failed"
           python3 scripts/build_llms.py || echo "WARNING: build_llms failed"
           python3 scripts/check_catalog.py

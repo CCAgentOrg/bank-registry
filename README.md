@@ -6,6 +6,10 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
 
 ## What it shows
 
+The portal is organised for two readers — a bank customer and a researcher. Primary tabs are objective dashboards; every technical check carries a `?` button that explains it in plain English; the full records sit behind them.
+
+- **Overview** (default tab) — consumer-facing dashboard: a "Check your bank" search box and seven objective cards (email spoofing, HTTPS, DNS hijack, public test portals, exposed files, domain life, RBI mandate), each with the headline number, a plain-language line, and a link to the detailed evidence.
+- **Find your bank** — per-bank lookup for customers: search by bank name, IFSC code (full code or 4-letter prefix) or `.bank.in` domain, then see a plain-language trust checklist (email spoofing protection, SPF, DKIM, DNSSEC, website security, public test portals, exposed files) and the bank's `.bank.in` estate with links to each Bank Kundli. Backed by `data/lookup.json` (1,291 active banks).
 - **Census** — searchable, filterable registry of every apex bank (WHOIS `created` birth dates, DNSSEC, registrant, host-count) and 18,054 hosts (status, first-seen date, page title). Expand a bank to see its hosts.
 - **Timeline** — births by month (WHOIS registration dates), census discoveries by month, top hostname prefixes, top registrants.
 - **Death registry** — hosts verified dead (resolved in our ledger, then answered with no address — NXDOMAIN or empty answer — at the latest daily recheck), plus banks whose every host is silent.
@@ -16,7 +20,7 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
   - *HTTPS gap* — hosts in our probe ledger that resolve but did not complete an HTTPS request.
   - *Default hosting hostnames* — alive hosts on cPanel/mail furniture (cpanel, webmail, autodiscover…), by bank.
   - *Hygiene scoreboard* — banks carrying multiple independent warnings at once.
-- **About** — why the registry exists (from the published `.bank.in` audit), how it is built, and what it measures.
+- **About & method** — how to read the portal, help glossary of every check, why the registry exists (from the published `.bank.in` audit), how it is built, and what it measures.
 - **Email trust** — DMARC policies (spoofable leaderboard), SPF strictness, DKIM selectors, MTA-STS / TLS-RPT / DANE / BIMI, and dormant-apex lockdown, from `data/probes/*.json`.
 - **Changes** — daily change feed (new hosts, deaths, revivals, new banks, cert expiry, grade drops; rolling 60 days in `data/changes.json`) plus automated alerts (`data/alerts.json`: exposed admin paths, admin-like new hostnames, soon-expiring certs).
 - **States** — IFSC branch coverage by state (42 states, 183,208 branch records from razorpay/ifsc), joined to `.bank.in` apexes — largest banks per state, co-op/DCCB vs PSB mix.
@@ -113,6 +117,7 @@ Daily (in order, wired into `scripts/refresh.sh` and `.github/workflows/refresh.
 | `scripts/build_exports.py` | `data/exports/*.csv`, `data/badges/<apex>.json` |
 | `scripts/changes.py` | `data/changes.json` (daily diff vs last committed snapshot, rolling 60 days) |
 | `scripts/alerts.py` | `data/alerts.json` |
+| `scripts/build_lookup.py` | `data/lookup.json` (consumer bank lookup index: master banks + plain-language trust facts) |
 | `scripts/build_kundli.py` | `bank/<apex>.html` (one per apex) |
 | `scripts/build_monthly.py` | `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` |
 | `scripts/build_llms.py` | `llms.txt`, `llms-full.txt`, `sitemap.xml` |

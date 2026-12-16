@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>bank.in Birth &amp; Death Registry</title>
-<meta name="description" content="A census of India's .bank.in namespace: every apex bank, every host, birth certificates (WHOIS), tombstones (dead hosts), and trivia. Refreshed daily.">
+<meta name="description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
 <link rel="canonical" href="https://bankregistry.cashlessconsumer.in/">
 <meta property="og:title" content="bank.in Birth &amp; Death Registry">
-<meta property="og:description" content="A census of India's .bank.in namespace: every apex bank, every host, birth certificates (WHOIS), tombstones (dead hosts), and trivia. Refreshed daily.">
+<meta property="og:description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="bank.in Birth &amp; Death Registry">
-<meta name="twitter:description" content="A census of India's .bank.in namespace: every apex bank, every host, birth certificates (WHOIS), tombstones (dead hosts), and trivia. Refreshed daily.">
+<meta name="twitter:description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
 <link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
 <script type="application/ld+json">
@@ -87,6 +87,16 @@
         },
         {
           "@type": "Question",
+          "name": "Can I check my own bank?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open the Find your bank tab (https://bankregistry.cashlessconsumer.in/?tab=bank) and search by bank name, IFSC code or .bank.in domain. You get a plain-language checklist of its email protection, DNSSEC, HTTPS, public test portals and exposed files." }
+        },
+        {
+          "@type": "Question",
+          "name": "What do checks like DNSSEC or dangling CNAME mean?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Every technical check on the portal has a question-mark button that explains it in plain language. DNSSEC signs a domain's DNS answers so they cannot be silently altered; a dangling CNAME is a hostname pointing at a name that no longer exists, which someone else could register." }
+        },
+        {
+          "@type": "Question",
           "name": "Where does the data come from?",
           "acceptedAnswer": { "@type": "Answer", "text": "The CCAgentOrg/bank-in-domains daily DNS and HTTPS probe ledger, captn3m0/bank.in WHOIS/delegation snapshots and passive hostname corpus, and razorpay/ifsc for IFSC bank identity." }
         }
@@ -112,33 +122,40 @@
     <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
     <div>
       <h1>Birth &amp; Death <em>Registry</em></h1>
-      <p class="mh-sub">A census of India's <code>.bank.in</code> namespace — every apex bank, every host, alive or gone.</p>
+      <p class="mh-sub">CashlessConsumer's continuous audit of India's <code>.bank.in</code> banking domains — every bank, every host, alive or exposed.</p>
       <p class="mh-meta">Snapshot <b id="snapshot"></b> · <span id="hero-totals"></span> · sources: bank-in-domains probe ledger + captn3m0/bank.in</p>
     </div>
   </div>
 </header>
 
-<nav class="tabs">
-  <button data-tab="census" class="on">Census</button>
+<nav class="tabs tabs-main" aria-label="Primary">
+  <button data-tab="overview" class="on">Overview</button>
+  <button data-tab="bank">Find your bank</button>
+  <button data-tab="reports">Security checks</button>
+  <button data-tab="email">Email trust</button>
+  <button data-tab="changes">Changes</button>
+  <button data-tab="about">About</button>
+  <span class="tab-spacer"></span>
+  <a class="tab-link" href="regulatory.html">RBI rules</a>
+  <a class="tab-link" href="monthly/">Monthly</a>
+  <a class="tab-link" href="review.html">Review → PR</a>
+</nav>
+<nav class="tabs tabs-sub" aria-label="Detailed records">
+  <span class="tabs-label">Detailed records</span>
+  <button data-tab="census">Census explorer</button>
   <button data-tab="master">Active banks</button>
   <button data-tab="timeline">Timeline</button>
   <button data-tab="deaths">Death registry</button>
-  <button data-tab="trivia">Trivia</button>
-  <button data-tab="email">Email trust</button>
-  <button data-tab="changes">Changes</button>
   <button data-tab="states">States</button>
-  <button data-tab="reports">Reports</button>
-  <button data-tab="about">About</button>
-  <a class="tab-link" href="regulatory.html">Regulatory</a>
-  <a class="tab-link" href="monthly/">Monthly</a>
-  <a class="tab-link" href="regulatory.html">Regulatory map</a>
-  <a class="tab-link" href="review.html">Review → PR</a>
+  <button data-tab="trivia">Trivia</button>
 </nav>
 
 <section id="stats-strip" class="stats-strip" aria-label="Headline numbers"></section>
 
 <main class="wrap">
-  <section id="panel-census" class="tab-panel">
+  <section id="panel-overview" class="tab-panel"></section>
+  <section id="panel-bank" class="tab-panel" hidden></section>
+  <section id="panel-census" class="tab-panel" hidden>
     <div class="controls">
       <div class="seg" id="view-seg">
         <button data-view="banks" class="on">Banks</button>
@@ -170,6 +187,7 @@
   <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap</a> — machine-readable maps of this registry for AI assistants.</p>
 </footer>
 
+<div id="help-pop" class="help-pop" role="dialog" aria-label="Explanation" hidden></div>
 <script src="assets/app.js" defer></script>
 </body>
 </html>

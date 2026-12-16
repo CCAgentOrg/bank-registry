@@ -44,6 +44,7 @@ python3 scripts/build_exports.py || log "WARNING: build_exports failed"
 python3 scripts/changes.py || log "WARNING: changes failed"
 python3 scripts/alerts.py || log "WARNING: alerts failed"
 python3 scripts/build_kundli.py || log "WARNING: build_kundli failed"
+python3 scripts/build_lookup.py || log "WARNING: build_lookup failed"
 python3 scripts/build_monthly.py || log "WARNING: build_monthly failed"
 python3 scripts/build_llms.py || log "WARNING: build_llms failed"
 python3 scripts/check_catalog.py || { log "FATAL: catalog check failed"; exit 1; }

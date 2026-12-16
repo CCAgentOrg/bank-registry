@@ -1,7 +1,7 @@
 /* bank.in Birth & Death Registry — static, no deps */
 const state = {
   stats: null, banks: [], hosts: [], byBank: new Map(),
-  tab: "census",
+  tab: "overview",
   view: "banks",
   q: "",
   status: "all",
@@ -10,8 +10,10 @@ const state = {
   pageSize: 50,
   expanded: null,
   master: null,
+  masterSummary: null,
   probes: null,
   masterLoading: false,
+  lookup: null, lookupLoading: false, bankQ: "", bankSel: null,
   mQ: "", mCat: "all", mSort: "branches-desc", mPage: 1, mExpanded: null,
   changes: null, states: null, alerts: null, sState: null,
 };
@@ -21,9 +23,43 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const fmt = (n) => Number(n).toLocaleString("en-IN");
 const STATUS_LABEL = { a: "alive", s: "silent", d: "dead" };
 
+/* Plain-language explanations for every technical check (rendered in the ? popup). */
+const HELP = {
+  dmarc: ["DMARC", "An email rulebook that tells Gmail, Outlook and other mail services what to do when a message claims to be from your bank but fails authenticity checks. p=reject blocks it; p=quarantine spam-files it; p=none only watches."],
+  spf: ["SPF", "SPF lists which servers are allowed to send email for a bank's domain. A record ending in -all tells receivers to reject everyone else; ~all only soft-fails."],
+  dkim: ["DKIM", "DKIM attaches a digital signature to outgoing email so the receiver can verify the message really came from the bank's server."],
+  mta_sts: ["MTA-STS", "MTA-STS tells other mail servers to deliver mail to this bank only over an encrypted connection."],
+  tls_rpt: ["TLS-RPT", "TLS-RPT is a reporting address where mail servers send alerts when an encrypted mail connection fails."],
+  dane: ["DANE", "DANE publishes the bank's mail-server certificate in DNS, so a sender can verify it is talking to the right mail server."],
+  bimi: ["BIMI", "BIMI lets a verified bank show its logo next to the sender name in supporting inboxes."],
+  dnssec: ["DNSSEC", "A tamper-proof signature on a domain's DNS records. It lets your device verify that the address it got really belongs to the bank, not a look-alike site someone redirected it to."],
+  dnssec_chain: ["DNSSEC chain", "The chain of trust from the .bank.in parent down to the bank's own signed DNS records. A broken chain fails closed — resolvers reject the answers."],
+  testestates: ["Test / UAT estates", "Hostnames like uat.bank.in or staging... that resolve on the public internet. They are pre-production systems, often running older code with weaker controls — a routine target for attackers."],
+  httpsgap: ["HTTPS gap", "Hosts that resolve in DNS (they have an address) but did not answer a secure HTTPS request. A visitor would get a warning or an unencrypted connection."],
+  hosting: ["Default hosting hostnames", "Stock hostnames left from hosting control panels — cpanel, webdisk, webmail, autodiscover and friends. Each is a well-known attack surface."],
+  exposed: ["Exposed files", "We ask the web server for a few well-known config/backup paths (like /.env or /.git/config) with a plain read-only GET. A hit means the server returned a file matching the expected shape. Contents are never stored."],
+  scoreboard: ["Hygiene scoreboard", "Banks carrying the most independent warnings at the same time — e.g. no DNSSEC, test hosts in public DNS, hosts without HTTPS, default hosting names."],
+  caa: ["CAA records", "CAA says which certificate authorities are allowed to issue HTTPS certificates for a domain. Without it, any authority could issue a certificate that impersonates the bank."],
+  ipv6: ["IPv6", "The newer internet address system. An AAAA record gives a host an IPv6 address."],
+  ns: ["Nameserver spread", "How many DNS servers answer for a domain. One or zero nameservers is fragile: if it fails, the whole domain disappears."],
+  cname: ["Dangling CNAME", "A CNAME points one hostname to another name. 'Dangling' means the target no longer exists — someone could register it and take over the bank's hostname (a subdomain takeover)."],
+  header_grade: ["Security header grade", "Websites can send instructions with each page (HSTS, CSP, X-Frame-Options and others). We grade them A–F. A good grade lowers the risk of script injection and clickjacking."],
+  hsts: ["HSTS", "HSTS tells browsers to always use HTTPS for this site — even if a link says http:// — so a downgrade attack can't happen."],
+  certs: ["TLS certificates", "A certificate proves a website's identity. Expired certificates or wrong names cause browser warnings and train users to click through them."],
+  cookies: ["Cookie flags", "Cookies store session data. Without Secure, HttpOnly and SameSite flags they can be stolen or misused."],
+  trackers: ["Third-party scripts", "External scripts loaded by the page (analytics, ads, trackers). Each one is another company that can see some visitor data."],
+  dormant: ["Dormant apex lockdown", "A domain that doesn't send mail should still be locked (DMARC reject, SPF -all) so spammers can't use its reputation to send fake mail."],
+  ifsc: ["IFSC code", "The 11-character code printed on a cheque leaf. The first four letters identify the bank (HDFC, SBIN), the fifth is 0, and the rest identify the branch."],
+  kundli: ["Bank Kundli", "A one-page record for a single .bank.in domain: its birth date, hosts, trust checks and probe results."],
+  lifecycle: ["Alive / silent / dead", "Alive: resolves today. Silent: seen before but no answer at the latest check. Dead: used to resolve, now answers with no address (NXDOMAIN). DNS has no death certificates — these are the closest."],
+};
+const qh = (key) => HELP[key]
+  ? `<button type="button" class="qhelp" data-help="${esc(key)}" aria-label="What does this mean?">?</button>`
+  : "";
+
 async function init() {
   const opt = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [stats, banks, hosts, reports, changes, states, alerts] = await Promise.all([
+  const [stats, banks, hosts, reports, changes, states, alerts, masterSummary] = await Promise.all([
     fetch("data/stats.json").then((r) => r.json()),
     fetch("data/banks.json").then((r) => r.json()),
     fetch("data/hosts.json").then((r) => r.json()),
@@ -31,6 +67,7 @@ async function init() {
     opt("data/changes.json"),
     opt("data/ifsc_states.json"),
     opt("data/alerts.json"),
+    opt("master/summary.json"),
   ]);
   state.stats = stats;
   state.banks = banks;
@@ -39,6 +76,7 @@ async function init() {
   state.changes = changes;
   state.states = states;
   state.alerts = alerts;
+  state.masterSummary = masterSummary;
   const loadProbe = (k) => fetch(`data/probes/${k}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   Promise.all(["dmarc", "spf", "dkim", "mail"].map(loadProbe)).then(([dmarc, spf, dkim, mail]) => {
     state.probes = {
@@ -51,6 +89,7 @@ async function init() {
     state.byBank.get(h.a).push(h);
   }
   renderHero();
+  renderOverview();
   syncControls();
   renderCensus();
   renderTimeline();
@@ -64,16 +103,24 @@ async function init() {
   wire();
   const params = new URLSearchParams(location.search);
   const q = params.get("q");
-  if (q) {
-    state.q = q.trim();
-    const el = $("#search");
-    if (el) el.value = q;
-    renderCensus();
-  }
   const tab = params.get("tab");
-  if (tab && document.getElementById(`panel-${tab}`)) switchTab(tab);
   const hash = location.hash.replace(/^#/, "");
-  if (hash && document.getElementById(`panel-${hash}`)) switchTab(hash);
+  let initial = (tab && document.getElementById(`panel-${tab}`)) ? tab
+    : (hash && document.getElementById(`panel-${hash}`)) ? hash : "overview";
+  if (q) {
+    if (initial === "bank") {
+      state.bankQ = q.trim();
+    } else {
+      state.q = q.trim();
+      const el = $("#search");
+      if (el) el.value = q;
+      renderCensus();
+      if (initial === "overview") initial = "census";
+    }
+  }
+  const bankId = params.get("bank");
+  if (bankId) { state.bankSel = bankId; initial = "bank"; }
+  switchTab(initial);
 }
 
 /* ---------- Hero & stat strip ---------- */
@@ -110,12 +157,156 @@ function renderHero() {
   }));
 }
 
+/* ---------- Overview: objective dashboard ---------- */
+function renderOverview() {
+  const s = state.stats, t = s.totals, r = state.reports || {};
+  const dm = r.dmarc || {}, dn = r.dnssec || {}, te = r.testestates || {};
+  const hg = r.httpsgap || {}, ex = r.exposed || {}, web = r.web || {};
+  const ms = state.masterSummary || {};
+  const days = (state.changes && state.changes.days) || [];
+  const chg = days.length ? days[days.length - 1] : null;
+  const cards = [
+    {
+      k: "Email trust", help: "dmarc",
+      q: "Can someone email me pretending to be my bank?",
+      fig: dm.spoofable_pct != null ? `${dm.spoofable_pct}%` : "—",
+      lbl: "of bank domains can still be spoofed",
+      desc: dm.spoofable != null
+        ? `${fmt(dm.spoofable)} of ${fmt(dm.total)} registered .bank.in domains publish DMARC p=none or no record at all, so a forged sender isn't blocked.`
+        : "",
+      tab: "email",
+    },
+    {
+      k: "Website encryption", help: "httpsgap",
+      q: "Is my bank's website encrypted?",
+      fig: hg.gap != null ? fmt(hg.gap) : "—",
+      lbl: "hosts don't answer HTTPS",
+      desc: hg.gap != null
+        ? `Of ${fmt(hg.probed)} hosts checked, ${fmt(hg.gap)} resolve in DNS without a working secure connection — across ${fmt(hg.banks || 0)} banks. ${fmt(web.cert_expired || 0)} hosts had expired certificates.`
+        : "",
+      tab: "reports",
+    },
+    {
+      k: "DNS hijack protection", help: "dnssec",
+      q: "Could a hijacker redirect my bank's website?",
+      fig: dn.pct != null ? `${dn.pct}%` : "—",
+      lbl: "of registered domains are DNSSEC-signed",
+      desc: dn.registered != null
+        ? `${fmt(dn.unsigned_banks != null ? dn.unsigned_banks : dn.registered - dn.signed)} of ${fmt(dn.registered)} bank domains leave their DNS answers unsigned — a network attacker could send visitors to a look-alike site.`
+        : "",
+      tab: "reports",
+    },
+    {
+      k: "Test portals", help: "testestates",
+      q: "Are banks' test logins visible on the internet?",
+      fig: te.hosts != null ? fmt(te.hosts) : "—",
+      lbl: "test / UAT hostnames are public",
+      desc: te.hosts != null
+        ? `Staging and pre-production hosts resolving publicly across ${fmt(te.banks)} banks — often older code with weaker security.`
+        : "",
+      tab: "reports",
+    },
+    {
+      k: "Exposed files", help: "exposed",
+      q: "Are internal files readable on bank websites?",
+      fig: ex.hosts_with_any != null ? fmt(ex.hosts_with_any) : "—",
+      lbl: "hosts exposed config or backup files",
+      desc: ex.hosts_probed
+        ? `Of ${fmt(ex.hosts_probed)} hosts checked, ${fmt(ex.hosts_with_any)} served a file like .env or .git/config that should never be public. Contents are never stored.`
+        : "",
+      tab: "reports",
+    },
+    {
+      k: "Domain life", help: "lifecycle",
+      q: "Are banks' .bank.in domains alive and maintained?",
+      fig: fmt(t.alive),
+      lbl: "hosts alive today",
+      desc: `${fmt(t.dead)} confirmed dead and ${fmt(t.silent)} silent out of ${fmt(t.hosts)} hosts across ${fmt(t.banks)} .bank.in bank domains.`,
+      tab: "deaths",
+    },
+  ];
+  const rulesCard = {
+    k: "RBI's .bank.in mandate", help: null,
+    q: "Does my bank follow RBI's .bank.in rules?",
+    fig: ms.with_apex != null ? fmt(ms.with_apex) : "—",
+    lbl: "active banks hold a .bank.in domain",
+    desc: ms.banks
+      ? `Of ${fmt(ms.banks)} active Indian banks in our master register (${fmt(ms.rbi_listed || 0)} RBI-listed), ${fmt(ms.banks - (ms.with_apex || 0))} have no .bank.in domain yet. RBI's April 2025 circular requires banks to move to .bank.in.`
+      : "",
+    href: "regulatory.html",
+  };
+  const cardHtml = (c) => `
+    <article class="ov-card">
+      <div class="ov-card-top"><span class="ov-kicker">${esc(c.k)}</span>${c.help ? qh(c.help) : ""}</div>
+      <h3>${esc(c.q)}</h3>
+      <p class="ov-fig"><span class="ov-num">${c.fig}</span><span class="ov-lbl">${esc(c.lbl)}</span></p>
+      <p class="ov-desc">${esc(c.desc)}</p>
+      ${c.href ? `<a class="ov-go" href="${esc(c.href)}">See the rules →</a>` : `<button type="button" class="ov-go" data-goto="${esc(c.tab)}">See the details →</button>`}
+    </article>`;
+  const changeLine = chg
+    ? `<p class="ov-change">Latest refresh <b>${esc(chg.date)}</b>: ${fmt(chg.new_hosts_n || 0)} new hosts · ${fmt(chg.deaths_n || 0)} deaths · ${fmt(chg.revived_n || 0)} revived · ${fmt(chg.new_banks_n || 0)} new banks — <button type="button" class="linklike" data-goto="changes">see changes</button></p>`
+    : `<p class="card-sub">No daily change record yet.</p>`;
+  const quick = [
+    ["census", "Census explorer"], ["master", "Active banks"], ["timeline", "Timeline"],
+    ["deaths", "Death registry"], ["states", "States"], ["trivia", "Trivia"], ["about", "About & method"],
+  ];
+  $("#panel-overview").innerHTML = `
+    <div class="card ov-hero">
+      <p class="ov-kicker">CashlessConsumer · continuous public audit · snapshot ${esc(s.snapshot)}</p>
+      <h2>Start with your bank</h2>
+      <p class="card-sub">Type your bank's name, IFSC code or <code>.bank.in</code> domain to see what our daily public audit finds — its websites, email protection, DNS and exposed surfaces.</p>
+      <form class="ov-search" id="ov-search-form" role="search">
+        <label class="sr-only" for="ov-search">Find your bank</label>
+        <input id="ov-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC code (HDFC0001234) or domain…">
+        <button type="submit">Check your bank →</button>
+      </form>
+      <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-ovq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+    </div>
+
+    <div class="ov-sec-head">
+      <h2>Today's audit at a glance</h2>
+      <p>Seven <b>objective</b> questions a bank customer can ask. Tap the <span class="qhelp qstatic" aria-hidden="true">?</span> on any check for a plain-language explanation, or drill into the evidence.</p>
+    </div>
+    <div class="ov-grid">
+      ${cards.map(cardHtml).join("")}
+      ${cardHtml(rulesCard)}
+    </div>
+
+    <div class="card ov-more">
+      <h3>What changed latest</h3>
+      ${changeLine}
+      <div class="ov-quicklinks">
+        <span>Drill into the detailed records:</span>
+        ${quick.map(([tt, l]) => `<button type="button" class="chip" data-goto="${tt}">${esc(l)}</button>`).join("")}
+      </div>
+      <p class="card-sub" style="margin-top:10px">New here? Read <a href="?tab=about">how this works and why</a>, or the <a href="regulatory.html">RBI rules map</a>.</p>
+    </div>`;
+  const p = $("#panel-overview");
+  p.querySelectorAll("[data-goto]").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.goto)));
+  const form = $("#ov-search-form");
+  if (form) form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const v = $("#ov-search").value.trim();
+    if (!v) return;
+    state.bankQ = v; state.bankSel = null;
+    switchTab("bank");
+  });
+  p.querySelectorAll("[data-ovq]").forEach((b) => b.addEventListener("click", () => {
+    state.bankQ = b.dataset.ovq; state.bankSel = null;
+    switchTab("bank");
+  }));
+}
+
 /* ---------- Tabs ---------- */
 function switchTab(name) {
+  if (!document.getElementById(`panel-${name}`)) return;
   state.tab = name;
-  document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
+  document.querySelectorAll(".tabs [data-tab]").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
   document.querySelectorAll(".tab-panel").forEach((p) => { p.hidden = p.id !== `panel-${name}`; });
+  const strip = $("#stats-strip");
+  if (strip) strip.hidden = name !== "overview";
   if (name === "master") loadMaster();
+  if (name === "bank") loadLookup();
 }
 
 /* ---------- Census controls ---------- */
@@ -254,7 +445,7 @@ function renderCensus() {
       <table>
         <thead><tr>
           <th>Bank</th><th>Born</th><th class="num">Hosts</th><th>Life</th>
-          <th>DNSSEC</th><th>Registrant</th><th>First seen</th>
+          <th>DNSSEC ${qh("dnssec")}</th><th>Registrant</th><th>First seen</th>
         </tr></thead>
         <tbody>
         ${slice.map((b) => {
@@ -512,7 +703,7 @@ function renderReports() {
 
   $("#panel-reports").innerHTML = `
     <div class="card">
-      <h2>DNSSEC gap <span class="count-pill">${d.pct}% signed</span></h2>
+      <h2>DNSSEC gap ${qh("dnssec")} <span class="count-pill">${d.pct}% signed</span></h2>
       <p class="card-sub">DNSSEC lets a resolver verify that a bank's DNS answer was not tampered with — without it, DNS spoofing can redirect customers to a look-alike site. ${fmt(d.signed)} of ${fmt(d.registered)} registered apexes sign their zone; ${fmt(d.unsigned_banks)} do not. Coverage by institution type:</p>
       <div class="rbars">${bars}</div>
       <h3 class="rsub-h">Largest unsigned estates</h3>
@@ -520,26 +711,26 @@ function renderReports() {
     </div>
 
     <div class="card">
-      <h2>Public test estates <span class="count-pill">${fmt(te.hosts)} hosts · ${te.banks} banks</span></h2>
+      <h2>Public test estates ${qh("testestates")} <span class="count-pill">${fmt(te.hosts)} hosts · ${te.banks} banks</span></h2>
       <p class="card-sub">Alive hosts whose name carries a test/UAT/dev token — staging portals, test APIs and pre-production apps resolving in public DNS. Test environments typically run older code with weaker controls; they are a routine target for attackers and a gap RBI/CERT-In guidance tells banks to keep segregated from production. Counted here: DNS-resolving hosts with a label containing “uat” or a label token in test/testing/stage/staging/qa/sit/dev/demo/sandbox/sbx/preprod.</p>
       <div class="table-wrap" style="max-height:250px">${mini(["Bank", "Test hosts"], cntRows(te.top))}</div>
     </div>
 
     <div class="card">
-      <h2>HTTPS gap <span class="count-pill">${fmt(hg.gap)} of ${fmt(hg.probed)} probed</span></h2>
+      <h2>HTTPS gap ${qh("httpsgap")} <span class="count-pill">${fmt(hg.gap)} of ${fmt(hg.probed)} probed</span></h2>
       <p class="card-sub">Hosts our probe ledger saw resolving in DNS where an HTTPS request did not succeed — plaintext HTTP or a broken certificate. ${hg.banks} banks affected. Browsers warn before loading these, but any form or login sent over the wire travels unencrypted.</p>
       <div class="table-wrap" style="max-height:250px">${mini(["Bank", "No-HTTPS hosts"], cntRows(hg.top))}</div>
     </div>
 
     <div class="card">
-      <h2>Default hosting hostnames <span class="count-pill">${fmt(ho.hosts)} hosts · ${ho.banks} banks</span></h2>
+      <h2>Default hosting hostnames ${qh("hosting")} <span class="count-pill">${fmt(ho.hosts)} hosts · ${ho.banks} banks</span></h2>
       <p class="card-sub">Alive hosts left on stock hosting and mail-detection names — cPanel, webmail, autodiscover and friends. Each is a default install surface: unpatched control panels are continuously scanned and attacked. Breakdown by prefix:</p>
       <div class="host-chips" style="margin-bottom:12px">${prefixChips}</div>
       <div class="table-wrap" style="max-height:250px">${mini(["Bank", "Default hosts"], cntRows(ho.top))}</div>
     </div>
 
     <div class="card">
-      <h2>Hygiene scoreboard <span class="count-pill">worst ${r.scoreboard.length} banks</span></h2>
+      <h2>Hygiene scoreboard ${qh("scoreboard")} <span class="count-pill">worst ${r.scoreboard.length} banks</span></h2>
       <p class="card-sub">Banks carrying the most independent hygiene warnings at once — no DNSSEC, public test hosts, no-HTTPS hosts, default hostnames.</p>
       <div class="table-wrap" style="max-height:520px">
         <table><thead><tr><th>Bank</th><th>Type</th><th>Hosts</th><th>Signals</th></tr></thead>
@@ -578,14 +769,14 @@ function extraReportCards(r) {
     out += `<div class="card">
       <h2>DNS hygiene <span class="count-pill">${dp ? dp.signed_pct + "% DNSSEC-signed" : "probe"}</span></h2>
       <p class="card-sub">Direct DNS queries across every registered apex: DNSSEC chain state (DS + DNSKEY match, RRSIG), CAA record adoption, IPv6 readiness, nameserver diversity and dangling CNAMEs across alive hosts. A broken DNSSEC chain fails closed; a dangling CNAME is a subdomain takeover risk.</p>
-      ${dp ? `<h3 class="rsub-h">DNSSEC chain (${fmt(dp.signed)} of ${fmt(dp.total)} signed)</h3>
+      ${dp ? `<h3 class="rsub-h">DNSSEC chain ${qh("dnssec_chain")} (${fmt(dp.signed)} of ${fmt(dp.total)} signed)</h3>
         <div class="host-chips" style="margin-bottom:10px">${algChips}</div>
         ${dnsBars}
         ${rTable(["Chain state", "Apexes"], stateRows)}` : ""}
-      ${caa ? `<h3 class="rsub-h">CAA records — ${fmt(caa.present)} of ${fmt(caa.total)} (${caa.pct}%)</h3>${caaBars}` : ""}
-      ${ip6 ? `<h3 class="rsub-h">IPv6 readiness — ${ip6.any_pct}% have AAAA (${ip6.pct_both}% apex+www)</h3>${rTable(["Coverage", "Apexes"], ipRows)}` : ""}
-      ${nsp ? `<h3 class="rsub-h">Nameserver spread — median ${nsp.median} NS per apex, ${fmt(nsp.one_or_zero)} with ≤1</h3>${rTable(["DNS provider", "Apexes"], nsRows)}` : ""}
-      ${cn ? `<h3 class="rsub-h">Dangling CNAMEs — ${fmt(cn.dangling)} of ${fmt(cn.cnames)} CNAMEs (${fmt(cn.takeover_risk)} takeover-prone)</h3>${cnRows ? rTable(["Host", "CNAME target"], cnRows) : ""}` : ""}
+      ${caa ? `<h3 class="rsub-h">CAA records ${qh("caa")} — ${fmt(caa.present)} of ${fmt(caa.total)} (${caa.pct}%)</h3>${caaBars}` : ""}
+      ${ip6 ? `<h3 class="rsub-h">IPv6 readiness ${qh("ipv6")} — ${ip6.any_pct}% have AAAA (${ip6.pct_both}% apex+www)</h3>${rTable(["Coverage", "Apexes"], ipRows)}` : ""}
+      ${nsp ? `<h3 class="rsub-h">Nameserver spread ${qh("ns")} — median ${nsp.median} NS per apex, ${fmt(nsp.one_or_zero)} with ≤1</h3>${rTable(["DNS provider", "Apexes"], nsRows)}` : ""}
+      ${cn ? `<h3 class="rsub-h">Dangling CNAMEs ${qh("cname")} — ${fmt(cn.dangling)} of ${fmt(cn.cnames)} CNAMEs (${fmt(cn.takeover_risk)} takeover-prone)</h3>${cnRows ? rTable(["Host", "CNAME target"], cnRows) : ""}` : ""}
     </div>`;
   }
   const w = r.web;
@@ -598,15 +789,15 @@ function extraReportCards(r) {
     const missHsts = w.missing_hsts_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="num">${fmt(x.n)}</td></tr>`).join("");
     const cookiePct = w.cookies ? Math.round(100 * w.cookies_unflagged / w.cookies) : 0;
     out += `<div class="card">
-      <h2>Web &amp; TLS hygiene <span class="count-pill">${fmt(w.responded)} of ${fmt(w.hosts)} hosts answered</span></h2>
+      <h2>Web &amp; TLS hygiene ${qh("header_grade")} <span class="count-pill">${fmt(w.responded)} of ${fmt(w.hosts)} hosts answered</span></h2>
       <p class="card-sub">One HTTPS GET plus TLS handshakes per alive host — read-only. Header grade from HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy and Permissions-Policy; certificate expiry and chain validity verified against the hostname; TLS 1.0/1.1 support flagged; cookies checked for Secure/HttpOnly/SameSite; third-party script hosts inventoried from the HTML head.</p>
       <div class="rbars">${rBarRows(Object.entries(w.grades).sort((a, b) => b[0].localeCompare(a[0])).map(([g, n]) => ({ label: `header grade ${g}`, pct: Math.round(100 * n / Math.max(1, w.responded)), val: fmt(n) })))}</div>
-      <h3 class="rsub-h">HSTS — ${fmt(w.hsts)} hosts set it, ${fmt(w.hsts_preload)} preload-ready</h3>
+      <h3 class="rsub-h">HSTS ${qh("hsts")} — ${fmt(w.hsts)} hosts set it, ${fmt(w.hsts_preload)} preload-ready</h3>
       ${rTable(["Bank", "Hosts missing HSTS"], missHsts)}
-      <h3 class="rsub-h">Certificates — ${fmt(w.cert_expired)} expired · ${fmt(w.cert_within_14d)} ≤14d · ${fmt(w.cert_within_30d)} ≤30d · ${fmt(w.chain_invalid)} invalid chain · ${fmt(w.san_mismatch)} SAN mismatch</h3>
+      <h3 class="rsub-h">Certificates ${qh("certs")} — ${fmt(w.cert_expired)} expired · ${fmt(w.cert_within_14d)} ≤14d · ${fmt(w.cert_within_30d)} ≤30d · ${fmt(w.chain_invalid)} invalid chain · ${fmt(w.san_mismatch)} SAN mismatch</h3>
       ${rTable(["Server", "Hosts"], srvRows)}
       ${cdnRows ? `<h3 class="rsub-h">CDN / WAF fingerprint</h3>${rTable(["Fingerprint", "Hosts"], cdnRows)}` : ""}
-      <h3 class="rsub-h">Cookies &amp; trackers — ${fmt(w.cookies)} cookies, ${fmt(w.cookies_unflagged)} (${cookiePct}%) missing a flag</h3>
+      <h3 class="rsub-h">Cookies &amp; trackers ${qh("cookies")}${qh("trackers")} — ${fmt(w.cookies)} cookies, ${fmt(w.cookies_unflagged)} (${cookiePct}%) missing a flag</h3>
       ${trkRows ? rTable(["Third-party script/tracker host", "Hosts"], trkRows) : ""}
       ${weakRows ? `<h3 class="rsub-h">Weak header-grade hosts by bank</h3>${rTable(["Bank", "Low-grade hosts"], weakRows)}` : ""}
     </div>`;
@@ -617,7 +808,7 @@ function extraReportCards(r) {
     const sig = (o) => Object.entries(o || {}).map(([k, v]) => `<span class="sigchip">${esc(k)} · ${fmt(v)}</span>`).join(" ");
     const exRows = (ex.by_bank || []).map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${sig(x.signals)}</td></tr>`).join("");
     out += `<div class="card">
-      <h2>Exposed files <span class="count-pill">${fmt(ex.hosts_with_any || 0)} of ${fmt(ex.hosts_probed || 0)} hosts show a leak</span></h2>
+      <h2>Exposed files ${qh("exposed")} <span class="count-pill">${fmt(ex.hosts_with_any || 0)} of ${fmt(ex.hosts_probed || 0)} hosts show a leak</span></h2>
       <p class="card-sub">Read-only GET checks for well-known exposed files (<code>/.git/config</code>, <code>/.env</code>, <code>/phpinfo.php</code>, <code>/server-status</code>) across alive hosts. A hit means HTTP 200 and the body matches the file's expected shape; contents are never stored. <code>/admin</code> presence is counted as an informational status (200/401/403), not an exposure.</p>
       <div class="host-chips" style="margin-bottom:10px">
         <span class="hchip"><b>.git</b> · ${fmt(c.git || 0)}</span>
@@ -682,7 +873,7 @@ function renderEmail() {
   const bars = (rows) => rBarRows(rows.filter((t) => t.n >= 3).map((t) => ({ label: t.type, pct: t.pct, val: `${t.hit}/${t.n} · ${t.pct}%` })));
   const dm = d ? `
     <div class="card">
-      <h2>Can someone spoof this bank? <span class="count-pill">${d.enforced_pct}% at p=reject</span></h2>
+      <h2>Can someone spoof this bank? ${qh("dmarc")} <span class="count-pill">${d.enforced_pct}% at p=reject</span></h2>
       <p class="card-sub">DMARC tells receiving mail servers what to do when a message claiming to be from the bank fails SPF/DKIM. <code>p=none</code> or no record means the envelope From can be forged in transit. Of ${fmt(d.total)} registered apexes, ${fmt(d.spoofable)} (${d.spoofable_pct}%) are spoofable today: ${fmt(d.policies.none)} publish p=none and ${fmt(d.policies.missing)} have no record. ${fmt(d.policies.quarantine)} quarantine and ${fmt(d.policies.reject)} reject.</p>
       ${bars(d.by_type)}
       <h3 class="rsub-h">Largest spoofable estates</h3>
@@ -690,7 +881,7 @@ function renderEmail() {
     </div>` : "";
   const sp = s ? `
     <div class="card">
-      <h2>SPF strictness <span class="count-pill">${fmt(s.strict)} of ${fmt(s.total)} end in -all</span></h2>
+      <h2>SPF strictness ${qh("spf")} <span class="count-pill">${fmt(s.strict)} of ${fmt(s.total)} end in -all</span></h2>
       <p class="card-sub">SPF lists which servers may send mail for a domain. The terminal qualifier decides what happens to everything else: <code>-all</code> is strict, <code>~all</code> softfails (often delivered), missing or <code>+all</code> is wide open. ${fmt(s.weak)} apexes are weak: ${fmt(s.qualifiers.tilde_all)} ~all, ${fmt(s.qualifiers.no_all)} with no all, ${fmt(s.qualifiers.missing)} with no SPF record. ${fmt(s.over10)} exceed 10 DNS lookups.</p>
       ${bars(s.by_type)}
       <h3 class="rsub-h">Weakest SPF by estate size</h3>
@@ -698,20 +889,20 @@ function renderEmail() {
     </div>` : "";
   const dk = k ? `
     <div class="card">
-      <h2>DKIM selector discovery <span class="count-pill">${fmt(k.apexes_with_selector)} apexes show a selector</span></h2>
+      <h2>DKIM selector discovery ${qh("dkim")} <span class="count-pill">${fmt(k.apexes_with_selector)} apexes show a selector</span></h2>
       <p class="card-sub">Probed ${Object.keys(k.by_selector).length} common selectors (<code>${Object.keys(k.by_selector).slice(0, 6).map(esc).join(", ")}</code>…). A found selector means the zone publishes a DKIM key — a lower bound, since absence is not proof no DKIM is used.</p>
       ${bars(k.by_type)}
       ${rTable(["Selector", "Apexes"], Object.entries(k.by_selector).map(([sel, n]) => `<tr><td class="domain mono">${esc(sel)}</td><td class="num">${fmt(n)}</td></tr>`).join(""))}
     </div>` : "";
   const ml = m ? `
     <div class="card">
-      <h2>Mail transport security <span class="count-pill">${fmt(m.mta_sts)} MTA-STS · ${fmt(m.tls_rpt)} TLS-RPT</span></h2>
+      <h2>Mail transport security ${qh("mta_sts")}${qh("tls_rpt")}${qh("dane")}${qh("bimi")} <span class="count-pill">${fmt(m.mta_sts)} MTA-STS · ${fmt(m.tls_rpt)} TLS-RPT</span></h2>
       <p class="card-sub">MTA-STS and DANE pin a domain's mail transport, TLS-RPT reports failures, and BIMI displays the bank's logo in supporting inboxes. Of ${fmt(m.total)} apexes, ${fmt(m.with_mx)} publish MX records and ${fmt(m.no_mx)} do not; MTA-STS is set on ${fmt(m.mta_sts)} (${fmt(m.mta_sts_enforce)} enforce, ${fmt(m.mta_sts_testing)} testing), TLS-RPT on ${fmt(m.tls_rpt)}, DANE on ${fmt(m.dane)}, BIMI on ${fmt(m.bimi)}.</p>
       ${bars(m.by_type)}
     </div>` : "";
   const dr = dormant ? `
     <div class="card">
-      <h2>Dormant apex lockdown <span class="count-pill">${fmt(dormant.spoofable)} of ${fmt(dormant.with_hosts)} spoofable</span></h2>
+      <h2>Dormant apex lockdown ${qh("dormant")} <span class="count-pill">${fmt(dormant.spoofable)} of ${fmt(dormant.with_hosts)} spoofable</span></h2>
       <p class="card-sub">Apexes with hosts but no MX records do not send mail — they should still be locked with <code>_dmarc p=reject</code> and <code>v=spf1 -all</code> so nobody can spoof them. Of ${fmt(dormant.with_hosts)} dormant apexes with hosts, ${fmt(dormant.locked)} are locked and ${fmt(dormant.spoofable)} are not.</p>
       ${rTable(["Bank", "Type", "Hosts", "DMARC", "SPF"], dormant.spoofable_top.map((x) => `<tr><td class="domain">${esc(x.d)}</td><td class="dim">${esc(x.t || "—")}</td><td class="num">${fmt(x.h)}</td><td>${esc(x.dmarc)}</td><td>${esc(x.spf)}</td></tr>`).join(""))}
     </div>` : "";
@@ -1047,9 +1238,278 @@ function masterDetail(b) {
   </div></td></tr>`;
 }
 
+/* ---------- Find your bank (consumer lookup) ---------- */
+function goCensus(q) {
+  state.q = q || "";
+  state.status = "all";
+  state.page = 1;
+  state.view = "banks";
+  state.sort = "hosts-desc";
+  const el = $("#search");
+  if (el) el.value = state.q;
+  switchTab("census");
+  syncControls();
+  renderCensus();
+}
+
+function loadLookup() {
+  if (state.lookup) { renderBankPanel(); return; }
+  if (state.lookupLoading) return;
+  state.lookupLoading = true;
+  const el = $("#panel-bank");
+  if (el) el.innerHTML = `<div class="card"><h2>Find your bank</h2><p class="card-sub">Loading the bank lookup index…</p></div>`;
+  fetch("data/lookup.json").then((r) => r.json()).then((d) => {
+    state.lookup = d;
+    state.lookupLoading = false;
+    if (state.tab === "bank") renderBankPanel();
+  }).catch((e) => {
+    state.lookupLoading = false;
+    if (el) el.innerHTML = `<div class="card"><h2>Find your bank</h2><p class="card-sub">Could not load the lookup data: ${esc(e.message)}</p></div>`;
+  });
+}
+
+function searchLookup(q) {
+  const L = state.lookup;
+  if (!L) return [];
+  const s = (q || "").trim().toLowerCase();
+  if (s.length < 2) return [];
+  let qs = s;
+  if (/^[a-z]{4}0[a-z0-9]{0,6}$/.test(s)) qs = s.slice(0, 4);
+  const toks = qs.split(/\s+/).filter(Boolean);
+  const out = [];
+  for (const b of L.banks) {
+    const ifsc = (b.ifsc || []).map((c) => c.toLowerCase());
+    const aps = (b.apexes || []).map((a) => a.d.toLowerCase());
+    const hay = [b.name, ...(b.aliases || []), ...ifsc, ...aps, b.cat || ""].join(" ").toLowerCase();
+    if (!toks.every((t) => hay.includes(t))) continue;
+    let score = 0;
+    const nm = b.name.toLowerCase();
+    if (nm === s) score += 100;
+    else if (nm.startsWith(s)) score += 60;
+    else if (nm.includes(s)) score += 40;
+    if (ifsc.includes(s) || ifsc.includes(qs)) score += 80;
+    if (aps.includes(s)) score += 90;
+    if (b.rbi) score += 4;
+    score += Math.min(15, (b.hosts || 0) / 100);
+    out.push([score, b]);
+  }
+  out.sort((a, b) => b[0] - a[0]);
+  return out.slice(0, 12).map((x) => x[1]);
+}
+
+function renderBankPanel() {
+  const L = state.lookup;
+  const el = $("#panel-bank");
+  if (!L || !el) return;
+  if (!el.querySelector("#bank-search")) {
+    el.innerHTML = `
+      <div class="card bank-hero">
+        <p class="ov-kicker">Consumer lookup · ${fmt(L.banks.length)} active banks</p>
+        <h2>Find your bank</h2>
+        <p class="card-sub">Search by bank name, IFSC code (the first four letters on your cheque identify the bank — or paste the full 11-character code), or a <code>.bank.in</code> domain.</p>
+        <input id="bank-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC code or .bank.in domain…">
+        <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-bankq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+      </div>
+      <div id="bank-results"></div>
+      <div id="bank-profile"></div>`;
+    const inp = $("#bank-search");
+    inp.value = state.bankQ;
+    inp.addEventListener("input", () => { state.bankQ = inp.value; state.bankSel = null; renderBankResults(); renderBankProfile(); });
+    el.querySelectorAll("[data-bankq]").forEach((b) => b.addEventListener("click", () => {
+      state.bankQ = b.dataset.bankq; state.bankSel = null;
+      inp.value = state.bankQ;
+      renderBankResults(); renderBankProfile();
+    }));
+  }
+  const inp = $("#bank-search");
+  if (inp && inp.value !== state.bankQ) inp.value = state.bankQ;
+  renderBankResults();
+  renderBankProfile();
+}
+
+function renderBankResults() {
+  const box = $("#bank-results");
+  if (!box) return;
+  const q = state.bankQ.trim();
+  if (state.bankSel || q.length < 2) { box.innerHTML = ""; return; }
+  const res = searchLookup(q);
+  if (!res.length) {
+    const ql = q.toLowerCase();
+    const apexHit = ql.endsWith(".bank.in") ? state.banks.find((b) => b.d === ql) : null;
+    box.innerHTML = `<div class="card bank-empty"><p class="card-sub">No active bank matched “<b>${esc(q)}</b>”. Try a shorter name or the four-letter IFSC bank code (e.g. <b>HDFC</b> — the first four letters on your cheque).${apexHit ? ` Found the <code>.bank.in</code> domain <a href="bank/${esc(apexHit.d)}.html">${esc(apexHit.d)} — open its Bank Kundli →</a>` : ""} <button type="button" class="linklike" data-bankto-census="1">Search all ${fmt(state.stats.totals.banks)} .bank.in domains →</button></p></div>`;
+    const bc = box.querySelector("[data-bankto-census]");
+    if (bc) bc.addEventListener("click", () => goCensus(q));
+    return;
+  }
+  box.innerHTML = `<div class="card bank-reslist">
+    <p class="meta">${fmt(res.length)} match${res.length > 1 ? "es" : ""} — choose your bank</p>
+    ${res.map((b) => `<button type="button" class="bank-row" data-bankid="${esc(b.id)}">
+      <span class="bank-row-name">${esc(b.name)}</span>
+      <span class="bank-row-meta">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? " · IFSC " + esc(b.ifsc.join(", ")) : ""} · ${(b.apexes || []).length} .bank.in domain${(b.apexes || []).length === 1 ? "" : "s"}</span>
+    </button>`).join("")}
+  </div>`;
+  box.querySelectorAll("[data-bankid]").forEach((b) => b.addEventListener("click", () => {
+    state.bankSel = b.dataset.bankid;
+    renderBankResults();
+    renderBankProfile();
+  }));
+}
+
+function renderBankProfile() {
+  const box = $("#bank-profile");
+  if (!box) return;
+  if (!state.bankSel) { box.innerHTML = ""; return; }
+  const L = state.lookup;
+  const b = L && L.banks.find((x) => x.id === state.bankSel);
+  if (!b) { box.innerHTML = ""; return; }
+  const apexes = b.apexes || [];
+  const sum = (k) => apexes.reduce((n, a) => n + (a[k] || 0), 0);
+  const tot = { h: sum("h"), a: sum("a"), s: sum("s"), dl: sum("dl"), ht: sum("ht"), test: sum("test"), exposed: sum("exposed") };
+  const webLinks = (b.web || []).map((w) => `<a href="${esc(w)}" target="_blank" rel="noopener">${esc(w.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`).join(" · ");
+  const checks = [];
+  if (apexes.length) {
+    const dms = apexes.map((a) => a.dmarc || "missing");
+    const dmSt = dms.some((x) => x === "none" || x === "missing") ? "bad" : dms.some((x) => x === "quarantine") ? "warn" : "ok";
+    checks.push({
+      st: dmSt, help: "dmarc", title: "Email spoofing protection",
+      text: dmSt === "ok"
+        ? `DMARC is set to <b>reject</b> on ${apexes.length > 1 ? `all ${apexes.length} domains` : "its domain"} — mail services block forged messages that claim to be your bank.`
+        : `A forged sender is not fully blocked: ${apexes.map((a) => `<span class="mono">${esc(a.d)}</span> → <b>${esc(a.dmarc || "missing")}</b>`).join(" · ")}.`,
+    });
+    const spfs = apexes.map((a) => a.spf || "");
+    const spSt = spfs.every((x) => x === "-") ? "ok" : spfs.some((x) => x === "-" || x === "~") ? "warn" : "bad";
+    checks.push({
+      st: spSt, help: "spf", title: "SPF strictness",
+      text: spSt === "ok" ? "Every domain ends its SPF record with <code>-all</code> — servers not listed by the bank are told to reject mail." : `SPF is loose or missing on some domains: ${apexes.map((a) => `<span class="mono">${esc(a.d)}</span> → <b>${esc(a.spf ? a.spf + "all" : "no record")}</b>`).join(" · ")}.`,
+    });
+    const dk = apexes.filter((a) => (a.dkim || 0) > 0);
+    checks.push({
+      st: dk.length ? "ok" : "warn", help: "dkim", title: "DKIM email signing",
+      text: dk.length ? `A DKIM signing key was found on ${dk.length} of ${apexes.length} domain${apexes.length > 1 ? "s" : ""}.` : "No DKIM selector was found by our probe — absence is not proof no signing is in use.",
+    });
+    const signed = apexes.filter((a) => a.dnssec === "signed").length;
+    checks.push({
+      st: signed === apexes.length ? "ok" : "bad", help: "dnssec", title: "DNSSEC (DNS tamper protection)",
+      text: signed === apexes.length ? "All of its domains sign their DNS answers so a hijacker can't silently redirect visitors." : `${apexes.length - signed} of ${apexes.length} domain${apexes.length > 1 ? "s" : ""} do not sign DNS answers — an attacker on the network path could redirect visitors to a fake site.`,
+    });
+    const grades = apexes.map((a) => a.grade).filter(Boolean);
+    const rank = { A: 0, B: 1, C: 2, D: 3, F: 4 };
+    const worst = grades.slice().sort((x, y) => rank[y] - rank[x])[0] || "";
+    const webSt = !worst ? "na" : (worst === "A" || worst === "B") ? "ok" : worst === "C" ? "warn" : "bad";
+    checks.push({
+      st: webSt, help: "header_grade", title: "Website security",
+      text: `${fmt(tot.ht)} of ${fmt(tot.h)} hosts answered HTTPS in our probe ledger${worst ? `; worst security-header grade on its domains: <b>${esc(worst)}</b>` : ""}.`,
+    });
+    checks.push({
+      st: tot.test > 0 ? "bad" : "ok", help: "testestates", title: "Public test portals",
+      text: tot.test > 0 ? `<b>${fmt(tot.test)}</b> test / UAT hostname${tot.test > 1 ? "s resolve" : " resolves"} on the public internet.` : "No public test or UAT hosts found.",
+    });
+    checks.push({
+      st: tot.exposed > 0 ? "bad" : "ok", help: "exposed", title: "Exposed files",
+      text: tot.exposed > 0 ? `<b>${fmt(tot.exposed)}</b> host${tot.exposed > 1 ? "s" : ""} served a file like .env or .git/config that should never be public.` : "No exposed config or backup files found on its hosts.",
+    });
+  }
+  const sym = { ok: "✓", warn: "!", bad: "✗", na: "·" };
+  const checkHtml = checks.map((c) => `
+    <li class="tcheck ${c.st}">
+      <span class="tstate" aria-hidden="true">${sym[c.st]}</span>
+      <div class="tbody"><span class="ttitle">${esc(c.title)}${qh(c.help)}</span><span class="ttext">${c.text}</span></div>
+    </li>`).join("");
+  const apexTable = apexes.length ? `
+    <div class="card">
+      <h2>Its .bank.in domains <span class="count-pill">${apexes.length}</span></h2>
+      <p class="card-sub">Every <code>.bank.in</code> domain we can tie to this bank. Click a domain for its full Bank Kundli (host list, probe detail, dates).</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr>
+            <th>Domain</th><th class="num">Alive / hosts</th><th>DNSSEC ${qh("dnssec")}</th><th>DMARC ${qh("dmarc")}</th>
+            <th>SPF ${qh("spf")}</th><th>Grade ${qh("header_grade")}</th><th class="num">Test hosts ${qh("testestates")}</th><th class="num">Exposed ${qh("exposed")}</th>
+          </tr></thead>
+          <tbody>${apexes.map((a) => `<tr>
+            <td class="domain"><a class="kundli-link" href="bank/${esc(a.d)}.html">${esc(a.d)}</a></td>
+            <td class="num"><b>${fmt(a.a || 0)}</b><span class="dim"> / ${fmt(a.h || 0)}</span></td>
+            <td>${a.dnssec === "signed" ? '<span class="sig">✓ signed</span>' : '<span class="sig no">—</span>'}</td>
+            <td>${esc(a.dmarc || "—")}</td>
+            <td>${a.spf === "-" ? "-all ✓" : esc(a.spf || "—")}</td>
+            <td>${esc(a.grade || "—")}</td>
+            <td class="num">${a.test ? `<b style="color:var(--red)">${fmt(a.test)}</b>` : "0"}</td>
+            <td class="num">${a.exposed ? `<b style="color:var(--red)">${fmt(a.exposed)}</b>` : "0"}</td>
+          </tr>`).join("")}</tbody>
+        </table>
+      </div>
+      <p class="card-sub" style="margin-top:8px"><button type="button" class="linklike" data-census-bank="1">Search this bank in the census explorer →</button> · <a href="?tab=master">active-bank master</a></p>
+    </div>` : `<div class="card"><h2>No .bank.in domain on record</h2>
+      <p class="card-sub">We have no <code>.bank.in</code> domain linked to <b>${esc(b.name)}</b> yet. RBI's April 2025 circular requires banks to register and use a <code>.bank.in</code> domain — this one may still be on an older domain.${(b.web || []).length ? " Website on record: " + webLinks + "." : ""}</p>
+      <p class="card-sub"><a href="review.html">Help bind its apex on the Review → PR page</a> · <button type="button" class="linklike" data-census-bank="1">search the census</button></p>
+    </div>`;
+  box.innerHTML = `
+    <div class="card bank-head">
+      <p class="ov-kicker">Bank profile · snapshot ${esc(L.snapshot || state.stats.snapshot)}</p>
+      <h2>${esc(b.name)}</h2>
+      <p class="card-sub">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? ` · IFSC <b class="mono">${esc(b.ifsc.join(", "))}</b>` : ""}${b.branches ? ` · ${fmt(b.branches)} branches` : ""}${webLinks ? ` · ${webLinks}` : ""}</p>
+      <button type="button" class="linklike" id="bank-clear">← Choose another bank</button>
+    </div>
+    ${apexes.length ? `
+    <div class="card">
+      <h2>What we check <span class="count-pill">${checks.filter((c) => c.st === "ok").length} of ${checks.length} good</span></h2>
+      <p class="card-sub">Plain-language results from today's public audit. Tap a <span class="qhelp qstatic" aria-hidden="true">?</span> for what the term means.</p>
+      <ul class="tchecks">${checkHtml}</ul>
+    </div>` : ""}
+    ${apexTable}`;
+  const clear = box.querySelector("#bank-clear");
+  if (clear) clear.addEventListener("click", () => {
+    state.bankSel = null; state.bankQ = "";
+    const inp = $("#bank-search"); if (inp) inp.value = "";
+    renderBankResults(); renderBankProfile();
+  });
+  const censusTarget = apexes.length ? apexes[0].d : ((b.ifsc || [])[0] || b.name);
+  box.querySelectorAll("[data-census-bank]").forEach((el) => el.addEventListener("click", () => goCensus(censusTarget)));
+}
+
+/* ---------- Help popup (?) ---------- */
+function wireHelp() {
+  const pop = $("#help-pop");
+  if (!pop) return;
+  let cur = null;
+  const close = () => {
+    pop.hidden = true;
+    if (cur) cur.setAttribute("aria-expanded", "false");
+    cur = null;
+  };
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".qhelp");
+    if (btn) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (cur === btn) { close(); return; }
+      const h = HELP[btn.dataset.help];
+      if (!h) return;
+      if (cur) cur.setAttribute("aria-expanded", "false");
+      cur = btn;
+      btn.setAttribute("aria-expanded", "true");
+      pop.innerHTML = `<button type="button" class="help-x" aria-label="Close">×</button><b>${esc(h[0])}</b><p>${esc(h[1])}</p>`;
+      pop.hidden = false;
+      const r = btn.getBoundingClientRect();
+      const pw = Math.min(340, window.innerWidth - 24);
+      pop.style.width = pw + "px";
+      const ph = pop.offsetHeight || 120;
+      let left = r.left + r.width / 2 - pw / 2;
+      left = Math.max(12, Math.min(window.innerWidth - pw - 12, left));
+      let top = r.bottom + 8;
+      if (top + ph > window.innerHeight - 12) top = Math.max(12, r.top - ph - 8);
+      pop.style.left = left + "px";
+      pop.style.top = top + "px";
+      return;
+    }
+    if (!e.target.closest("#help-pop")) close();
+    else if (e.target.closest(".help-x")) close();
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+}
+
 /* ---------- Wiring ---------- */
 function wire() {
-  document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
+  document.querySelectorAll(".tabs [data-tab]").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.tab)));
   document.querySelectorAll("#view-seg button").forEach((b) => b.addEventListener("click", () => {
     state.status = "all"; state.sort = b.dataset.view === "banks" ? "hosts-desc" : "name-asc"; state.expanded = null;
     setView(b.dataset.view);
@@ -1065,6 +1525,7 @@ function wire() {
       e.preventDefault(); switchTab("census"); $("#search").focus();
     }
   });
+  wireHelp();
 }
 
 init();

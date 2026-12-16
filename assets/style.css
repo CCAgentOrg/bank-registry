@@ -412,3 +412,134 @@ tr.detail-row td { background: #f8f3e4; padding: 0; }
 .st-row:hover { background: rgba(30, 58, 95, 0.05); }
 .st-row.on { background: rgba(30, 58, 95, 0.1); }
 .kundli-link { font-weight: 600; }
+
+/* ---- Consumer IA: overview dashboard, bank lookup, help popups ---- */
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+/* two-tier navigation */
+.tabs-main { align-items: center; gap: 6px; }
+.tabs-main .tab-spacer { flex: 1 1 0; min-width: 8px; }
+.tabs-main .tab-link { margin-left: 0; padding: 6px 8px; }
+.tabs-sub { padding-top: 8px; align-items: center; gap: 6px; }
+.tabs-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); padding-right: 4px; }
+.tabs-sub button {
+  font-family: var(--sans); font-size: 12px; font-weight: 600; color: var(--muted);
+  border: 1px solid var(--line); background: transparent; border-radius: 999px;
+  padding: 5px 12px; cursor: pointer; top: 0; position: static;
+  transition: color 0.12s, background 0.12s, border-color 0.12s;
+}
+.tabs-sub button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.tabs-sub button:hover:not(.on) { color: var(--ink); border-color: var(--ink); }
+
+/* ? help button + popup */
+.qhelp {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 17px; height: 17px; padding: 0; margin-left: 5px;
+  border: 1px solid var(--navy); border-radius: 50%;
+  background: transparent; color: var(--navy);
+  font-family: var(--mono); font-size: 11px; font-weight: 600; line-height: 1;
+  cursor: pointer; vertical-align: middle; flex: none;
+  transition: background 0.12s, color 0.12s;
+}
+.qhelp:hover, .qhelp[aria-expanded="true"] { background: var(--navy); color: var(--paper); }
+.qstatic { pointer-events: none; opacity: 0.85; }
+.help-pop {
+  position: fixed; z-index: 1000; max-width: calc(100vw - 24px);
+  background: var(--paper); border: 1.5px solid var(--ink); border-radius: 10px;
+  padding: 12px 14px; box-shadow: 4px 4px 0 rgba(29, 26, 19, 0.18);
+  font-size: 13px; line-height: 1.45;
+}
+.help-pop b { display: block; font-family: var(--serif); font-size: 18px; font-weight: 400; margin-bottom: 2px; padding-right: 20px; }
+.help-pop p { margin: 0; }
+.help-x { position: absolute; top: 6px; right: 8px; border: 0; background: transparent; font-size: 18px; line-height: 1; cursor: pointer; color: var(--muted); }
+.linklike { border: 0; background: none; padding: 0; font: inherit; color: var(--navy); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+
+/* overview */
+.ov-hero { background: linear-gradient(135deg, var(--paper) 0%, #fbf6e8 100%); }
+.ov-kicker { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+.ov-hero h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 4px; }
+.ov-search { display: flex; gap: 8px; margin: 14px 0 10px; flex-wrap: wrap; }
+.ov-search input {
+  flex: 1 1 320px; min-width: 220px; padding: 12px 14px;
+  border: 1.5px solid var(--ink); border-radius: 9px; background: var(--paper);
+  font-family: var(--sans); font-size: 15px; color: var(--ink); outline: none;
+}
+.ov-search input:focus { box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.14); }
+.ov-search button {
+  padding: 12px 18px; border-radius: 9px; border: 1.5px solid var(--ink);
+  background: var(--ink); color: var(--paper); font-family: var(--sans);
+  font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.ov-search button:hover { background: var(--navy); border-color: var(--navy); }
+.ov-try { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+.ov-try span { margin-right: 2px; }
+.ov-sec-head { margin: 22px 2px 12px; }
+.ov-sec-head h2 { font-family: var(--serif); font-weight: 400; font-size: 30px; margin: 0 0 2px; }
+.ov-sec-head p { margin: 0; font-size: 13px; color: var(--muted); }
+.ov-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.ov-card {
+  background: var(--paper); border: 1.5px solid var(--ink); border-radius: 12px;
+  padding: 16px 18px; box-shadow: 3px 3px 0 rgba(29, 26, 19, 0.09);
+  display: flex; flex-direction: column; gap: 6px;
+}
+.ov-card-top { display: flex; align-items: center; justify-content: space-between; }
+.ov-card h3 { font-family: var(--serif); font-weight: 400; font-size: 21px; line-height: 1.15; margin: 0; }
+.ov-fig { margin: 6px 0 2px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ov-num { font-family: var(--serif); font-size: 38px; line-height: 1; color: var(--navy); font-variant-numeric: tabular-nums; }
+.ov-lbl { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+.ov-desc { font-size: 13px; color: #45402f; margin: 0; flex: 1; }
+.ov-go {
+  align-self: flex-start; margin-top: 4px; padding: 6px 0 0;
+  border: 0; border-top: 1px solid var(--line-soft); width: 100%; text-align: left;
+  background: none; font-family: var(--sans); font-size: 13px; font-weight: 600;
+  color: var(--navy); cursor: pointer; text-decoration: none; display: block;
+}
+.ov-go:hover { text-decoration: underline; text-underline-offset: 2px; }
+.ov-more h3 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin: 0 0 4px; }
+.ov-change { font-size: 13px; margin: 0 0 10px; color: #45402f; }
+.ov-quicklinks { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12.5px; color: var(--muted); }
+
+/* find your bank lookup */
+#bank-search {
+  width: 100%; padding: 12px 14px; border: 1.5px solid var(--ink); border-radius: 9px;
+  font-family: var(--sans); font-size: 15px; background: var(--paper); color: var(--ink);
+  margin: 12px 0 10px; outline: none;
+}
+#bank-search:focus { box-shadow: 0 0 0 3px rgba(30, 58, 95, 0.14); }
+.bank-reslist { padding: 10px 14px; }
+.bank-reslist .meta { margin: 4px 4px 8px; }
+.bank-row {
+  display: flex; flex-direction: column; gap: 2px; width: 100%;
+  border: 0; border-top: 1px solid var(--line-soft); background: transparent;
+  padding: 10px 6px; text-align: left; cursor: pointer; font-family: var(--sans);
+}
+.bank-row:first-of-type { border-top: 0; }
+.bank-row:hover { background: #f6f0df; }
+.bank-row-name { font-family: var(--serif); font-size: 20px; color: var(--ink); }
+.bank-row-meta { font-size: 12px; color: var(--muted); }
+.bank-head h2 { font-size: 32px; }
+.bank-head .linklike { margin-top: 6px; font-size: 12.5px; }
+.tchecks { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 10px; }
+.tcheck { display: flex; gap: 10px; align-items: flex-start; border-top: 1px solid var(--line-soft); padding-top: 10px; }
+.tcheck:first-child { border-top: 0; padding-top: 0; }
+.tstate {
+  flex: none; width: 22px; height: 22px; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700; border: 1px solid;
+}
+.tcheck.ok .tstate { color: var(--green); border-color: rgba(28, 107, 61, 0.4); background: rgba(28, 107, 61, 0.08); }
+.tcheck.warn .tstate { color: var(--amber); border-color: rgba(163, 114, 15, 0.4); background: rgba(163, 114, 15, 0.08); }
+.tcheck.bad .tstate { color: var(--red); border-color: rgba(155, 44, 44, 0.4); background: rgba(155, 44, 44, 0.08); }
+.tcheck.na .tstate { color: var(--muted); border-color: var(--line); }
+.tcheck .tbody { display: flex; flex-direction: column; gap: 2px; }
+.ttitle { font-weight: 600; font-size: 13.5px; display: inline-flex; align-items: center; }
+.ttext { font-size: 13px; color: #45402f; }
+
+@media (max-width: 560px) {
+  .tabs-main { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .tabs-main .tab-spacer { display: none; }
+  .tabs-sub { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .ov-search input { flex: 1 1 100%; }
+  .ov-search button { flex: 1 1 100%; }
+}

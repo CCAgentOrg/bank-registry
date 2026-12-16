@@ -35,12 +35,36 @@ def badge_cls(status):
     return {"a": "st-a", "s": "st-s", "d": "st-d"}.get(status, "")
 
 
+PILL_TIPS = [
+    ("DNSSEC", "DNSSEC signs the domain's DNS answers so resolvers can verify they were not tampered with."),
+    ("DMARC", "DMARC tells mail services what to do when mail claiming to be from this domain fails authentication: reject = block, quarantine = spam, none = watch only."),
+    ("SPF", "SPF lists which servers may send mail for this domain. Strict (-all) rejects all others."),
+    ("DKIM", "DKIM adds a digital signature to outgoing mail so receivers can verify it came from the bank's server."),
+    ("MTA-STS", "MTA-STS asks other mail servers to deliver mail to this domain only over an encrypted connection."),
+    ("DANE", "DANE publishes the mail server's certificate in DNS so senders can verify they reached the right server."),
+    ("BIMI", "BIMI displays a verified logo next to the sender name in supporting inboxes."),
+    ("CAA", "CAA records list which certificate authorities may issue HTTPS certificates for this domain."),
+    ("IPv6", "IPv6 apex = the domain itself has an IPv6 (AAAA) address in DNS."),
+    ("security.txt", "security.txt is a standard file where security researchers find a contact to report flaws."),
+    ("HTTPS", "HTTPS responses = our probe received an HTTPS response from the domain or its www host."),
+]
+
+
+def pill_tip(label):
+    for k, v in PILL_TIPS:
+        if label.startswith(k):
+            return v
+    return ""
+
+
 def pill(label, ok):
+    tip = pill_tip(label)
+    ta = f' title="{esc(tip)}"' if tip else ""
     if ok is True:
-        return f'<span class="kp ok">{esc(label)} ✓</span>'
+        return f'<span class="kp ok"{ta}>{esc(label)} ✓</span>'
     if ok is False:
-        return f'<span class="kp bad">{esc(label)} ✗</span>'
-    return f'<span class="kp">{esc(label)} ·</span>'
+        return f'<span class="kp bad"{ta}>{esc(label)} ✗</span>'
+    return f'<span class="kp"{ta}>{esc(label)} ·</span>'
 
 
 def main() -> int:
@@ -75,7 +99,7 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     (OUT / "index.html").write_text(
         '<!doctype html><html><head><meta charset="utf-8">'
-        '<meta http-equiv="refresh" content="0;url=../?tab=census">'
+        '<meta http-equiv="refresh" content="0;url=../?tab=bank">'
         f'<link rel="canonical" href="{BASE}/">'
         "<title>Bank Kundli — bank.in Birth &amp; Death Registry</title></head>"
         '<body><p><a href="../">bank.in Birth &amp; Death Registry</a></p></body></html>\n'
@@ -254,6 +278,7 @@ def main() -> int:
   <section class="kcard">
     <h2>Trust signals</h2>
     <div class="kpills">{''.join(ps)}</div>
+    <details class="kgloss"><summary>What do these checks mean? (?)</summary><ul>{''.join(f'<li><b>{esc(k)}</b> — {esc(v)}</li>' for k, v in PILL_TIPS)}</ul></details>
     <p class="knote">Probes are read-only DNS/HTTP checks. Grade is the web-header grade (HSTS/CSP/XFO/XCTO/Referrer-Policy/Permissions-Policy).</p>
   </section>
   <section class="kcard">
