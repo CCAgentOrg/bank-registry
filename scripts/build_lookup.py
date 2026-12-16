@@ -6,10 +6,12 @@ daily census (data/banks.json, data/hosts.json) and the read-only DNS/HTTP
 probe results (data/probes/*.json). The lookup page uses this instead of
 loading the heavy probe files.
 
-Each bank carries its .bank.in apexes with consumer-readable trust facts:
-host lifecycle counts, DNSSEC state, DMARC policy, SPF qualifier, DKIM
-selectors, MTA-STS/BIMI, web header grade + HSTS, public test-host count and
-exposed-file count.
+Each bank carries its .bank.in apexes with the full Bank Kundli record:
+life dates, lifecycle counts, trust checks (DNSSEC, DMARC, SPF, DKIM,
+MTA-STS, DANE, BIMI, CAA, IPv6, security.txt, web grade), IFSC identity
+and state mix. Apexes not yet tied to an active bank are emitted under
+"others" with the same shape so the Find your bank tab can show their
+kundli too.
 
 Usage: python3 scripts/build_lookup.py
 """
@@ -58,7 +60,7 @@ def main() -> int:
     master = json.loads((MASTER / "active-banks.json").read_text())
     stats = load("stats.json", {})
     banks = load("banks.json", [])
-    hosts = load("hosts.json", [])
+    ifsc_states = load("ifsc_states.json", {})
     by_d = {b["d"]: b for b in banks}
 
     dnssec = probe("dnssec")
@@ -68,10 +70,15 @@ def main() -> int:
     mail = probe("mail")
     web = probe("web")
     exposed = probe("exposed")
+    caa = probe("caa")
+    ipv6 = probe("ipv6")
+    ns = probe("ns")
+    sectxt = probe("securitytxt")
+    apex_states = ifsc_states.get("apex_states") or {}
 
     # alive hosts whose name carries a test/staging-style label, per apex
     test_hosts = defaultdict(int)
-    for h in hosts:
+    for h in load("hosts.json", []):
         if h.get("s") != "a":
             continue
         labels = h.get("d", "").split(".")[:-2]
@@ -86,42 +93,72 @@ def main() -> int:
         ):
             exposed_hosts[apex_of(host)] += 1
 
+    def apex_record(d):
+        rec = by_d.get(d, {})
+        dn = dnssec.get(d, {})
+        dm = dmarc.get(d, {})
+        sp = spf.get(d, {})
+        dk = dkim.get(d, {})
+        ml = mail.get(d, {})
+        ca = caa.get(d, {})
+        ip = ipv6.get(d, {})
+        st = sectxt.get(d, {})
+        nsv = (ns.get(d) or {}).get("ns") or []
+        wb_apex = web.get(d) or {}
+        wb_www = web.get("www." + d) or {}
+        wb = wb_apex if wb_apex.get("s") is not None else wb_www
+        dk_sel = dk.get("selectors") or list((dk.get("records") or {}).keys())
+        grade = grade_letter(wb.get("g")) if wb and wb.get("s") is not None else ""
+        states = apex_states.get(d) or []
+        return {
+            "d": d,
+            "h": rec.get("h", 0),
+            "a": rec.get("a", 0),
+            "s": rec.get("s", 0),
+            "dl": rec.get("dl", 0),
+            "ht": rec.get("ht", 0),
+            "created": rec.get("created") or "",
+            "first": rec.get("first") or "",
+            "ourfirst": rec.get("ourfirst") or "",
+            "reg": rec.get("reg"),
+            "del": rec.get("del"),
+            "sig": rec.get("sig"),
+            "regr": rec.get("regr") or "",
+            "nsc": rec.get("nsc", 0),
+            "inz": rec.get("inz"),
+            "nsv": nsv[:4],
+            "ic": rec.get("ic") or "",
+            "ifn": rec.get("ifn") or "",
+            "ift": rec.get("ift") or "",
+            "ifb": rec.get("ifb") or 0,
+            "ifs": rec.get("ifs") or "",
+            "states": states[:8],
+            "dnssec": dn.get("state") or "",
+            "dmarc": dm.get("policy") or ("missing" if not dm else ""),
+            "spf": sp.get("qualifier") or "",
+            "dkim": len(dk_sel) if isinstance(dk_sel, list) else 0,
+            "mta": bool(ml.get("mta_sts")),
+            "dane": bool(ml.get("dane")),
+            "bimi": bool(ml.get("bimi")),
+            "caa": bool(ca.get("records")),
+            "ipv6": bool(ip.get("apex")),
+            "sectxt": bool(st.get("found")),
+            "https": bool(wb and wb.get("s") is not None),
+            "grade": grade,
+            "hsts": bool((wb.get("h") or {}).get("m")),
+            "test": test_hosts.get(d, 0),
+            "exposed": exposed_hosts.get(d, 0),
+        }
+
     out_banks = []
+    claimed = set()
     for b in master.get("banks", []):
         apexes = []
         for d in b.get("apexes", []) or []:
-            rec = by_d.get(d, {})
-            dn = dnssec.get(d, {})
-            dm = dmarc.get(d, {})
-            sp = spf.get(d, {})
-            dk = dkim.get(d, {})
-            ml = mail.get(d, {})
-            wb_apex = web.get(d) or {}
-            wb_www = web.get("www." + d) or {}
-            wb = wb_apex if wb_apex.get("s") is not None else wb_www
-            dk_sel = dk.get("selectors") or list((dk.get("records") or {}).keys())
-            grade = grade_letter(wb.get("g")) if wb and wb.get("s") is not None else ""
-            apexes.append({
-                "d": d,
-                "h": rec.get("h", 0),
-                "a": rec.get("a", 0),
-                "s": rec.get("s", 0),
-                "dl": rec.get("dl", 0),
-                "ht": rec.get("ht", 0),
-                "created": rec.get("created") or "",
-                "reg": rec.get("reg"),
-                "dnssec": dn.get("state") or "",
-                "dmarc": dm.get("policy") or ("missing" if not dm else ""),
-                "spf": sp.get("qualifier") or "",
-                "dkim": len(dk_sel) if isinstance(dk_sel, list) else 0,
-                "mta": bool(ml.get("mta_sts")),
-                "bimi": bool(ml.get("bimi")),
-                "grade": grade,
-                "hsts": bool((wb.get("h") or {}).get("m")),
-                "test": test_hosts.get(d, 0),
-                "exposed": exposed_hosts.get(d, 0),
-            })
-
+            if not str(d).endswith(".bank.in"):
+                continue
+            claimed.add(d)
+            apexes.append(apex_record(d))
         out_banks.append({
             "id": b.get("id", ""),
             "name": b.get("name", ""),
@@ -137,15 +174,27 @@ def main() -> int:
             "apexes": apexes,
         })
 
+    others = []
+    for rec in banks:
+        d = rec.get("d", "")
+        if not d or d in claimed:
+            continue
+        ar = apex_record(d)
+        ar["name"] = rec.get("ifn") or rec.get("regr") or d
+        ar["cat"] = rec.get("ift") or ""
+        others.append(ar)
+    others.sort(key=lambda x: x["d"])
+
     out = {
-        "schema": 1,
+        "schema": 2,
         "snapshot": stats.get("snapshot") or master.get("snapshot") or "",
         "banks": out_banks,
+        "others": others,
     }
     dest = DATA / "lookup.json"
     dest.write_text(json.dumps(out, separators=(",", ":")))
     n_ap = sum(len(b["apexes"]) for b in out_banks)
-    print(f"wrote lookup.json: {len(out_banks)} banks, {n_ap} apexes, {dest.stat().st_size // 1024}KB")
+    print(f"wrote lookup.json: {len(out_banks)} banks, {n_ap} apexes, {len(others)} others, {dest.stat().st_size // 1024}KB")
     return 0
 
 

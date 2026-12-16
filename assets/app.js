@@ -14,6 +14,7 @@ const state = {
   probes: null,
   masterLoading: false,
   lookup: null, lookupLoading: false, bankQ: "", bankSel: null,
+  bankApex: null, browseLetter: "all", browseShown: 80, browseOthersShown: 20,
   mQ: "", mCat: "all", mSort: "branches-desc", mPage: 1, mExpanded: null,
   changes: null, states: null, alerts: null, sState: null,
 };
@@ -83,6 +84,7 @@ function parseBankRegistryUrl() {
     tab,
     hasTabParam: !!tabParam,
     bank: p.get("bank"),
+    apex: p.get("apex"),
     q: p.get("q"),
     view,
     viewSet: viewParam === "hosts" || viewParam === "banks",
@@ -98,14 +100,15 @@ function parseBankRegistryUrl() {
     mexpanded: p.get("mexpanded"),
   };
   if (u.q != null && u.tab === "overview" && !u.hasTabParam) u.tab = "census";
-  if (u.bank) u.tab = "bank";
+  if (u.bank || u.apex) u.tab = "bank";
   return u;
 }
 
 function applyUrlState(u) {
   if (u.tab === "bank") {
     state.bankSel = u.bank || null;
-    state.bankQ = u.q != null ? u.q.trim() : "";
+    state.bankApex = u.apex || null;
+    state.bankQ = (u.bank || u.apex) ? "" : (u.q != null ? u.q.trim() : "");
   } else if (u.q != null) {
     state.q = u.q.trim();
   }
@@ -133,6 +136,7 @@ function syncUrl(push) {
   if (tab === "bank") {
     if (state.bankSel) p.set("bank", state.bankSel);
     else if (state.bankQ.trim()) p.set("q", state.bankQ.trim());
+    if (state.bankApex) p.set("apex", state.bankApex);
   } else if (tab === "census") {
     if (state.view === "hosts") p.set("view", "hosts");
     if (state.q.trim()) p.set("q", state.q.trim());
@@ -161,7 +165,7 @@ function renderTabFromState() {
   if (state.tab === "census") { syncControls(); renderCensus(); }
   else if (state.tab === "states") renderStates();
   else if (state.tab === "master" && state.master) renderMaster();
-  else if (state.tab === "bank" && state.lookup) renderBankPanel();
+  else if (state.tab === "bank") { if (state.lookup) renderBankPanel(); else loadLookup(); }
 }
 
 function copyCurrentUrl(btn) {
@@ -387,7 +391,7 @@ function renderOverview() {
       <p class="card-sub">Type your bank's name, IFSC code or <code>.bank.in</code> domain to see what our daily public audit finds — its websites, email protection, DNS and exposed surfaces.</p>
       <form class="ov-search" id="ov-search-form" role="search">
         <label class="sr-only" for="ov-search">Find your bank</label>
-        <input id="ov-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC code (HDFC0001234) or domain…">
+        <input id="ov-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC code or domain…">
         <button type="submit">Check your bank →</button>
       </form>
       <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-ovq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
@@ -431,7 +435,19 @@ function renderOverview() {
 function switchTab(name, push = true) {
   if (!document.getElementById(`panel-${name}`)) return;
   state.tab = name;
-  document.querySelectorAll(".tabs [data-tab]").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
+  document.querySelectorAll(".tabs [data-tab]").forEach((b) => {
+    const on = b.dataset.tab === name;
+    b.classList.toggle("on", on);
+    if (on) {
+      b.setAttribute("aria-current", "true");
+      const nav = b.closest(".tabs");
+      if (nav && nav.scrollWidth > nav.clientWidth + 2) {
+        const nr = nav.getBoundingClientRect(), br = b.getBoundingClientRect();
+        const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        nav.scrollBy({ left: (br.left - nr.left) - (nav.clientWidth - br.width) / 2, behavior: reduce ? "auto" : "smooth" });
+      }
+    } else b.removeAttribute("aria-current");
+  });
   document.querySelectorAll(".tab-panel").forEach((p) => { p.hidden = p.id !== `panel-${name}`; });
   const strip = $("#stats-strip");
   if (strip) strip.hidden = name !== "overview";
@@ -645,7 +661,7 @@ function renderBankDetail(b) {
       <span class="dot ${h.s}"></span><a href="https://${esc(h.d)}/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(h.d)}</a>
     </span>`).join("");
   return `<tr class="detail-row"><td colspan="7"><div class="detail-box">
-    <div class="dh"><a class="kundli-link" href="bank/${esc(b.d)}.html">Bank Kundli →</a> · ${fmt(b.h)} hosts · ${b.a} alive · ${b.s} silent · ${b.dl} dead · created ${esc(b.created || "unknown")} · delegated ${b.del ? "yes" : "no"} · nameservers ${b.inz ? "in-zone" : "external/unknown"}</div>
+    <div class="dh"><a class="kundli-link" href="?tab=bank&amp;apex=${encodeURIComponent(b.d)}">Bank Kundli →</a> · ${fmt(b.h)} hosts · ${b.a} alive · ${b.s} silent · ${b.dl} dead · created ${esc(b.created || "unknown")} · delegated ${b.del ? "yes" : "no"} · nameservers ${b.inz ? "in-zone" : "external/unknown"}</div>
     ${b.ic ? `<div class="dh ifsc-line">IFSC bank code <b class="mono">${esc(b.ic)}</b> · ${esc(b.ifn || "")}${b.ift ? " · " + esc(b.ift) : ""} · ${fmt(b.ifb)} branches · sample <span class="mono">${esc(b.ifs || "")}</span></div>` : ""}
     ${probeBadges(b.d)}
     <div class="host-chips">${chips}${more > 0 ? `<span class="hchip">… ${fmt(more)} more (search to narrow)</span>` : ""}</div>
@@ -1079,7 +1095,7 @@ function renderChanges() {
         <table>
           <thead><tr><th>Bank</th><th>Host</th><th>Signal</th><th>Detail</th></tr></thead>
           <tbody>${al.items.slice(0, 120).map((a) => `<tr>
-            <td class="domain"><a class="kundli-link" href="bank/${esc(a.a)}.html">${esc(a.a)}</a></td>
+            <td class="domain"><a class="kundli-link" href="?tab=bank&amp;apex=${encodeURIComponent(a.a)}">${esc(a.a)}</a></td>
             <td class="domain mono" style="font-size:12px">${esc(a.d)}</td>
             <td><span class="chg-tag ${a.severity === "high" ? "alert" : "warn"}">${esc(a.kind)}</span></td>
             <td class="dim">${esc(a.detail)}</td>
@@ -1116,7 +1132,7 @@ function renderStates() {
   const cur = states.find((s) => s.name === sel) || states[0];
 
   const topRows = (cur.top || []).map((x) => `<tr>
-    <td class="domain"><a class="kundli-link" href="bank/${esc(x.d)}.html">${esc(x.d)}</a></td>
+    <td class="domain"><a class="kundli-link" href="?tab=bank&amp;apex=${encodeURIComponent(x.d)}">${esc(x.d)}</a></td>
     <td class="num">${fmt(x.b)}</td>
     <td class="num">${fmt(x.h)}</td>
     <td class="dim">${esc(x.t || "—")}</td>
@@ -1146,10 +1162,12 @@ function renderStates() {
     <div class="card">
       <h2>${esc(cur.name)} <span class="count-pill">${fmt(cur.branches)} branches</span></h2>
       <p class="card-sub">${fmt(cur.banks)} IFSC bank codes · ${fmt(cur.apexes)} .bank.in apexes · ${fmt(cur.with_hosts)} with hosts. Largest banks by branch count in ${esc(cur.name)}: · <button type="button" class="linklike" data-copyurl="1">🔗 Copy link</button></p>
-      <table>
-        <thead><tr><th>Bank apex</th><th class="num">Branches</th><th class="num">Hosts</th><th>Type</th></tr></thead>
-        <tbody>${topRows}</tbody>
-      </table>
+      <div class="table-wrap" style="max-height:420px" tabindex="0" role="region" aria-label="Largest banks in ${esc(cur.name)} table">
+        <table>
+          <thead><tr><th>Bank apex</th><th class="num">Branches</th><th class="num">Hosts</th><th>Type</th></tr></thead>
+          <tbody>${topRows}</tbody>
+        </table>
+      </div>
     </div>`;
   el.querySelectorAll(".st-row").forEach((tr) => tr.addEventListener("click", () => {
     state.sState = tr.dataset.state;
@@ -1373,7 +1391,7 @@ function masterDetail(b) {
   </div></td></tr>`;
 }
 
-/* ---------- Find your bank (consumer lookup) ---------- */
+/* ---------- Find your bank (consumer lookup + inline Bank Kundli) ---------- */
 function goCensus(q) {
   state.q = q || "";
   state.status = "all";
@@ -1387,20 +1405,70 @@ function goCensus(q) {
   renderCensus();
 }
 
+const PILL_TIPS = [
+  ["DNSSEC", "DNSSEC signs the domain's DNS answers so resolvers can verify they were not tampered with."],
+  ["DMARC", "DMARC tells mail services what to do when mail claiming to be from this domain fails authentication: reject = block, quarantine = spam, none = watch only."],
+  ["SPF", "SPF lists which servers may send mail for this domain. Strict (-all) rejects all others."],
+  ["DKIM", "DKIM adds a digital signature to outgoing mail so receivers can verify it came from the bank's server."],
+  ["MTA-STS", "MTA-STS asks other mail servers to deliver mail to this domain only over an encrypted connection."],
+  ["DANE", "DANE publishes the mail server's certificate in DNS so senders can verify they reached the right server."],
+  ["BIMI", "BIMI displays a verified logo next to the sender name in supporting inboxes."],
+  ["CAA", "CAA records list which certificate authorities may issue HTTPS certificates for this domain."],
+  ["IPv6", "IPv6 apex = the domain itself has an IPv6 (AAAA) address in DNS."],
+  ["security.txt", "security.txt is a standard file where security researchers find a contact to report flaws."],
+  ["HTTPS", "HTTPS responses = our probe received an HTTPS response from the domain or its www host."],
+];
+function pillTip(label) {
+  const t = PILL_TIPS.find(([k]) => label.startsWith(k));
+  return t ? t[1] : "";
+}
+function kPill(label, ok) {
+  const tip = pillTip(label);
+  const ta = tip ? ` title="${esc(tip)}"` : "";
+  if (ok === true) return `<span class="kp ok"${ta}>${esc(label)} ✓</span>`;
+  if (ok === false) return `<span class="kp bad"${ta}>${esc(label)} ✗</span>`;
+  return `<span class="kp"${ta}>${esc(label)} ·</span>`;
+}
+const yesno = (v) => (v === null || v === undefined || v === "") ? "—" : (v ? "yes" : "no");
+
 function loadLookup() {
   if (state.lookup) { renderBankPanel(); return; }
   if (state.lookupLoading) return;
   state.lookupLoading = true;
   const el = $("#panel-bank");
-  if (el) el.innerHTML = `<div class="card"><h2>Find your bank</h2><p class="card-sub">Loading the bank lookup index…</p></div>`;
-  fetch("data/lookup.json").then((r) => r.json()).then((d) => {
-    state.lookup = d;
-    state.lookupLoading = false;
-    if (state.tab === "bank") renderBankPanel();
-  }).catch((e) => {
-    state.lookupLoading = false;
-    if (el) el.innerHTML = `<div class="card"><h2>Find your bank</h2><p class="card-sub">Could not load the lookup data: ${esc(e.message)}</p></div>`;
-  });
+  if (el) {
+    el.innerHTML = `
+      <div class="card bank-hero" role="status" aria-live="polite">
+        <p class="ov-kicker">Consumer lookup</p>
+        <h2>Find your bank</h2>
+        <p class="card-sub">Loading the bank lookup index…</p>
+        <div class="skel skel-input" aria-hidden="true"></div>
+        <div class="skel skel-line" style="max-width:260px;margin-top:10px" aria-hidden="true"></div>
+      </div>
+      <div class="card" aria-hidden="true">
+        <div class="skel skel-line" style="max-width:40%"></div>
+        <div class="skel skel-line"></div>
+        <div class="skel skel-line" style="max-width:80%"></div>
+      </div>`;
+  }
+  fetch("data/lookup.json")
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then((d) => {
+      state.lookup = d;
+      state.lookupLoading = false;
+      if (state.tab === "bank") renderBankPanel();
+    })
+    .catch((e) => {
+      state.lookupLoading = false;
+      if (!el) return;
+      el.innerHTML = `<div class="card bank-error" role="alert">
+        <h2>Find your bank</h2>
+        <p class="card-sub">The bank lookup index could not be loaded (${esc(e.message || "network error")}). Check your connection and try again.</p>
+        <button type="button" class="btn-primary" id="bank-retry">Retry loading</button>
+      </div>`;
+      const btn = el.querySelector("#bank-retry");
+      if (btn) btn.addEventListener("click", () => loadLookup());
+    });
 }
 
 function searchLookup(q) {
@@ -1432,75 +1500,423 @@ function searchLookup(q) {
   return out.slice(0, 12).map((x) => x[1]);
 }
 
+function searchOthers(q) {
+  const L = state.lookup;
+  if (!L || !L.others) return [];
+  const s = (q || "").trim().toLowerCase();
+  if (s.length < 2) return [];
+  return L.others.filter((o) => {
+    const hay = [o.d, o.name, o.ifn, o.regr, o.ift].join(" ").toLowerCase();
+    return hay.includes(s);
+  }).slice(0, 12);
+}
+
+function resolveBankSelection() {
+  const L = state.lookup;
+  if (!L) return;
+  if (state.bankSel) {
+    const b = L.banks.find((x) => x.id === state.bankSel);
+    if (!b) {
+      if (!state.bankQ) state.bankQ = String(state.bankSel).replace(/-/g, " ");
+      state.bankSel = null;
+    } else if (state.bankApex && !(b.apexes || []).some((a) => a.d === state.bankApex)) state.bankApex = null;
+  }
+  if (!state.bankSel && state.bankApex) {
+    const d = state.bankApex;
+    const b = L.banks.find((x) => (x.apexes || []).some((a) => a.d === d));
+    if (b) { state.bankSel = b.id; state.bankQ = ""; }
+    else if (!(L.others || []).some((o) => o.d === d)) state.bankApex = null;
+  }
+}
+
 function renderBankPanel() {
   const L = state.lookup;
   const el = $("#panel-bank");
   if (!L || !el) return;
+  resolveBankSelection();
   if (!el.querySelector("#bank-search")) {
+    const nApex = L.banks.reduce((n, b) => n + (b.apexes || []).length, 0) + (L.others || []).length;
     el.innerHTML = `
       <div class="card bank-hero">
-        <p class="ov-kicker">Consumer lookup · ${fmt(L.banks.length)} active banks</p>
+        <p class="ov-kicker">Consumer lookup · ${fmt(L.banks.length)} active banks · ${fmt(nApex)} domains</p>
         <h2>Find your bank</h2>
-        <p class="card-sub">Search by bank name, IFSC code (the first four letters on your cheque identify the bank — or paste the full 11-character code), or a <code>.bank.in</code> domain.</p>
-        <input id="bank-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC code or .bank.in domain…">
+        <p class="card-sub">Search by bank name, IFSC code (the first four letters on your cheque, or the full 11-character code) or a <code>.bank.in</code> domain. Every bank opens its <b>Bank Kundli</b> — life record, trust checks, facts and hosts. <span class="nowrap">No match? <button type="button" class="linklike" data-browse-all="1" id="bank-browse-all">Browse all banks A–Z</button>.</span></p>
+        <label class="sr-only" for="bank-search">Search banks by name, IFSC code or .bank.in domain</label>
+        <input id="bank-search" type="search" autocomplete="off" spellcheck="false" placeholder="Bank name, IFSC or domain…">
         <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-bankq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
-        <p class="card-sub" style="margin-top:10px">Prefer to browse? See the <a href="bank/">A–Z index of all Bank Kundli pages →</a></p>
       </div>
       <div id="bank-results"></div>
-      <div id="bank-profile"></div>`;
+      <div id="bank-profile"></div>
+      <div id="bank-browse"></div>`;
     const inp = $("#bank-search");
     inp.value = state.bankQ;
-    inp.addEventListener("input", () => { state.bankQ = inp.value; state.bankSel = null; renderBankResults(); renderBankProfile(); syncUrl(false); });
+    inp.addEventListener("input", () => {
+      state.bankQ = inp.value; state.bankSel = null; state.bankApex = null;
+      syncUrl(false); renderBankView();
+    });
+    inp.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && inp.value) { e.preventDefault(); inp.value = ""; state.bankQ = ""; syncUrl(false); renderBankView(); }
+      else if (e.key === "Enter") {
+        const first = $("#bank-results .bank-row");
+        if (first) { e.preventDefault(); first.click(); }
+      }
+    });
     el.querySelectorAll("[data-bankq]").forEach((b) => b.addEventListener("click", () => {
-      state.bankQ = b.dataset.bankq; state.bankSel = null;
+      state.bankQ = b.dataset.bankq; state.bankSel = null; state.bankApex = null;
       inp.value = state.bankQ;
-      renderBankResults(); renderBankProfile(); syncUrl(true);
+      syncUrl(true); renderBankView();
     }));
+    const browseAll = $("#bank-browse-all");
+    if (browseAll) browseAll.addEventListener("click", () => {
+      state.bankQ = ""; state.bankSel = null; state.bankApex = null; state.browseLetter = "all";
+      inp.value = ""; syncUrl(true); renderBankView(); scrollToEl($("#bank-browse"));
+    });
+    $("#bank-results").addEventListener("click", (e) => {
+      const bk = e.target.closest("[data-bankid]");
+      if (bk) { selectBank(bk.dataset.bankid); return; }
+      const ap = e.target.closest("[data-open-apex]");
+      if (ap) { openApex(ap.dataset.openApex); return; }
+      const cs = e.target.closest("[data-bankto-census]");
+      if (cs) goCensus(state.bankQ.trim());
+    });
+    $("#bank-profile").addEventListener("click", (e) => {
+      if (e.target.closest("#bank-clear")) { clearBankSelection(); return; }
+      const pick = e.target.closest("[data-apex-pick]");
+      if (pick) { setBankApex(pick.dataset.apexPick, true); return; }
+      const show = e.target.closest("[data-showall]");
+      if (show) { expandHosts(show); return; }
+      const cs = e.target.closest("[data-census-bank]");
+      if (cs) goCensus(cs.dataset.censusBank || "");
+    });
+    $("#bank-browse").addEventListener("click", (e) => {
+      const letter = e.target.closest("[data-letter]");
+      if (letter) { state.browseLetter = letter.dataset.letter; state.browseShown = 80; state.browseOthersShown = 20; renderBrowse(); return; }
+      if (e.target.closest("[data-more-banks]")) { state.browseShown += 80; renderBrowse(); return; }
+      if (e.target.closest("[data-more-others]")) { state.browseOthersShown += 40; renderBrowse(); return; }
+      const bk = e.target.closest("[data-bankid]");
+      if (bk) { selectBank(bk.dataset.bankid); return; }
+      const ap = e.target.closest("[data-open-apex]");
+      if (ap) openApex(ap.dataset.openApex);
+    });
   }
   const inp = $("#bank-search");
   if (inp && inp.value !== state.bankQ) inp.value = state.bankQ;
-  renderBankResults();
-  renderBankProfile();
+  renderBankView();
   syncUrl(false);
+}
+
+function renderBankView() {
+  const L = state.lookup;
+  if (!L) return;
+  const results = $("#bank-results"), profile = $("#bank-profile"), browse = $("#bank-browse");
+  if (!results || !profile || !browse) return;
+  const hero = document.querySelector("#panel-bank .bank-hero");
+  const searching = !state.bankSel && !state.bankApex && state.bankQ.trim().length >= 2;
+  if (hero) hero.classList.toggle("searching", searching);
+  if (state.bankSel || state.bankApex) {
+    results.innerHTML = "";
+    browse.hidden = true; browse.innerHTML = "";
+    renderBankProfile();
+    return;
+  }
+  browse.hidden = false;
+  profile.innerHTML = "";
+  if (searching) {
+    browse.hidden = true;
+    renderBankResults();
+  } else {
+    results.innerHTML = "";
+    renderBrowse();
+  }
 }
 
 function renderBankResults() {
   const box = $("#bank-results");
   if (!box) return;
   const q = state.bankQ.trim();
-  if (state.bankSel || q.length < 2) { box.innerHTML = ""; return; }
+  if (q.length < 2) { box.innerHTML = ""; return; }
   const res = searchLookup(q);
-  if (!res.length) {
+  const others = searchOthers(q);
+  if (!res.length && !others.length) {
     const ql = q.toLowerCase();
     const apexHit = ql.endsWith(".bank.in") ? state.banks.find((b) => b.d === ql) : null;
-    box.innerHTML = `<div class="card bank-empty"><p class="card-sub">No active bank matched “<b>${esc(q)}</b>”. Try a shorter name or the four-letter IFSC bank code (e.g. <b>HDFC</b> — the first four letters on your cheque).${apexHit ? ` Found the <code>.bank.in</code> domain <a href="bank/${esc(apexHit.d)}.html">${esc(apexHit.d)} — open its Bank Kundli →</a>` : ""} <button type="button" class="linklike" data-bankto-census="1">Search all ${fmt(state.stats.totals.banks)} .bank.in domains →</button></p></div>`;
-    const bc = box.querySelector("[data-bankto-census]");
-    if (bc) bc.addEventListener("click", () => goCensus(q));
+    box.innerHTML = `<div class="card bank-empty"><p class="card-sub">No active bank matched “<b>${esc(q)}</b>”. Try a shorter name or the four-letter IFSC bank code (e.g. <b>HDFC</b> — the first four letters on your cheque).${apexHit ? ` Found the <code>.bank.in</code> domain <button type="button" class="linklike" data-open-apex="${esc(apexHit.d)}">${esc(apexHit.d)} — open its Bank Kundli →</button>` : ""} <button type="button" class="linklike" data-bankto-census="1">Search all ${fmt(state.stats.totals.banks)} .bank.in domains →</button></p></div>`;
     return;
   }
-  box.innerHTML = `<div class="card bank-reslist">
-    <p class="meta">${fmt(res.length)} match${res.length > 1 ? "es" : ""} — choose your bank</p>
-    ${res.map((b) => `<button type="button" class="bank-row" data-bankid="${esc(b.id)}">
+  const total = res.length + others.length;
+  const bankRows = res.map((b) => `<button type="button" class="bank-row" data-bankid="${esc(b.id)}">
       <span class="bank-row-name">${esc(b.name)}</span>
-      <span class="bank-row-meta">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? " · IFSC " + esc(b.ifsc.join(", ")) : ""} · ${(b.apexes || []).length} .bank.in domain${(b.apexes || []).length === 1 ? "" : "s"}</span>
-    </button>`).join("")}
+      <span class="bank-row-meta">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? " · IFSC " + esc(b.ifsc.join(", ")) : ""} · ${(b.apexes || []).length} .bank.in domain${(b.apexes || []).length === 1 ? "" : "s"}${(b.apexes || []).length ? "" : " · no .bank.in domain yet"}</span>
+    </button>`).join("");
+  const otherRows = others.map((o) => `<button type="button" class="bank-row" data-open-apex="${esc(o.d)}">
+      <span class="bank-row-name mono">${esc(o.d)}</span>
+      <span class="bank-row-meta">${esc(o.name || "—")}${o.ift ? " · " + esc(o.ift) : ""} · not yet tied to an active bank</span>
+    </button>`).join("");
+  box.innerHTML = `<div class="card bank-reslist">
+    <p class="meta" role="status">${total} match${total > 1 ? "es" : ""} — choose your bank</p>
+    ${bankRows}
+    ${otherRows ? `<p class="rsub-h">Other .bank.in domains</p>${otherRows}` : ""}
   </div>`;
-  box.querySelectorAll("[data-bankid]").forEach((b) => b.addEventListener("click", () => {
-    state.bankSel = b.dataset.bankid;
-    syncUrl(true);
-    renderBankResults();
-    renderBankProfile();
-  }));
+}
+
+function selectBank(id) {
+  state.bankSel = id; state.bankApex = null; state.bankQ = "";
+  const inp = $("#bank-search"); if (inp) inp.value = "";
+  syncUrl(true);
+  renderBankView();
+  scrollToEl($("#bank-profile"));
+  const head = $("#bank-profile .bank-head");
+  if (head) { head.setAttribute("tabindex", "-1"); head.focus({ preventScroll: true }); }
+}
+
+function openApex(d) {
+  const L = state.lookup; if (!L) return;
+  const b = L.banks.find((x) => (x.apexes || []).some((a) => a.d === d));
+  if (b) { state.bankSel = b.id; state.bankApex = d; }
+  else { state.bankSel = null; state.bankApex = d; }
+  state.bankQ = "";
+  const inp = $("#bank-search"); if (inp) inp.value = "";
+  syncUrl(true);
+  renderBankView();
+  scrollToEl($("#bank-profile"));
+}
+
+function clearBankSelection() {
+  state.bankSel = null; state.bankApex = null; state.bankQ = "";
+  const inp = $("#bank-search"); if (inp) inp.value = "";
+  syncUrl(true);
+  renderBankView();
+  scrollToEl($("#bank-browse"));
+  if (inp) inp.focus({ preventScroll: true });
+}
+
+function scrollToEl(el) {
+  if (!el) return;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+}
+
+function setBankApex(d, scroll) {
+  state.bankApex = d;
+  syncUrl(true);
+  document.querySelectorAll("#bank-profile [data-apex-pick]").forEach((btn) => {
+    const on = btn.dataset.apexPick === d;
+    btn.setAttribute("aria-expanded", on ? "true" : "false");
+    const tr = btn.closest("tr"); if (tr) tr.classList.toggle("on", on);
+  });
+  const L = state.lookup;
+  const b = L && L.banks.find((x) => x.id === state.bankSel);
+  const a = b && (b.apexes || []).find((x) => x.d === d);
+  const k = $("#bank-kundli");
+  if (k && a && b) {
+    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi });
+    if (scroll) scrollToEl(k);
+  }
+}
+
+function bankLetter(name) {
+  const c = String(name || "#").trim().charAt(0).toUpperCase();
+  return c >= "A" && c <= "Z" ? c : "#";
+}
+
+function renderBrowse() {
+  const box = $("#bank-browse");
+  const L = state.lookup;
+  if (!box || !L) return;
+  const letter = state.browseLetter || "all";
+  const allBanks = L.banks.filter((b) => letter === "all" || bankLetter(b.name) === letter)
+    .slice().sort((a, b) => String(a.name || "").localeCompare(String(b.name || "")));
+  const allOthers = (L.others || []).filter((o) => letter === "all" || bankLetter(o.d) === letter)
+    .slice().sort((a, b) => String(a.d).localeCompare(String(b.d)));
+  const banks = letter === "all" ? allBanks.slice(0, state.browseShown) : allBanks;
+  const others = letter === "all" ? allOthers.slice(0, state.browseOthersShown) : allOthers;
+  const letters = new Set();
+  L.banks.forEach((b) => letters.add(bankLetter(b.name)));
+  (L.others || []).forEach((o) => letters.add(bankLetter(o.d)));
+  const sortedLetters = Array.from(letters).sort((a, b) => (a === "#") - (b === "#") || a.localeCompare(b));
+  const chips = `<button type="button" class="chip${letter === "all" ? " on" : ""}" data-letter="all" aria-pressed="${letter === "all"}">All</button>` +
+    sortedLetters.map((l) => `<button type="button" class="chip${letter === l ? " on" : ""}" data-letter="${esc(l)}" aria-pressed="${letter === l}">${esc(l)}</button>`).join("");
+  let listHtml = "";
+  if (!allBanks.length && !allOthers.length) {
+    listHtml = `<p class="card-sub">No bank or domain starts with “${esc(letter)}”. <button type="button" class="linklike" data-letter="all">Show all →</button></p>`;
+  } else {
+    const groups = {};
+    for (const b of banks) {
+      const l = bankLetter(b.name);
+      (groups[l] ||= []).push(
+        `<button type="button" class="brow-item" data-bankid="${esc(b.id)}">
+          <span class="brow-name">${esc(b.name)}</span>
+          <span class="brow-meta">${esc(b.cat || "")}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? " · IFSC " + esc(b.ifsc.join(", ")) : ""} · ${(b.apexes || []).length} .bank.in domain${(b.apexes || []).length === 1 ? "" : "s"}</span>
+        </button>`);
+    }
+    listHtml += sortedLetters.filter((l) => groups[l]).map((l) =>
+      `<section class="bgroup"><h3 class="bletter" aria-hidden="true">${esc(l)}</h3><div class="blist">${groups[l].join("")}</div></section>`).join("");
+    if (letter === "all" && allBanks.length > banks.length) {
+      listHtml += `<div class="browse-more"><button type="button" class="btn-ghost" data-more-banks="1">Show more banks (${fmt(allBanks.length - banks.length)} remaining)</button></div>`;
+    }
+    if (allOthers.length) {
+      const shownOthers = others.map((o) =>
+        `<button type="button" class="brow-item" data-open-apex="${esc(o.d)}">
+          <span class="brow-name mono">${esc(o.d)}</span>
+          <span class="brow-meta">${esc(o.name || "—")}${o.ift ? " · " + esc(o.ift) : ""} · not yet tied to an active bank</span>
+        </button>`).join("");
+      listHtml += `<section class="bgroup" id="browse-others"><h3 class="bletter">Other .bank.in domains <span class="count-pill">${fmt(allOthers.length)}</span></h3>
+        <p class="card-sub">Domains with a record not yet tied to an active bank in the master register.</p>
+        <div class="blist">${shownOthers}</div>
+        ${letter === "all" && allOthers.length > others.length ? `<div class="browse-more"><button type="button" class="btn-ghost" data-more-others="1">Show more other domains (${fmt(allOthers.length - others.length)} remaining)</button></div>` : ""}
+      </section>`;
+    }
+  }
+  const nApex = L.banks.reduce((n, b) => n + (b.apexes || []).length, 0);
+  box.innerHTML = `<div class="card">
+    <h2>All banks A–Z</h2>
+    <p class="card-sub">${fmt(L.banks.length)} active banks · ${fmt(nApex)} .bank.in domains · ${fmt((L.others || []).length)} other domains. Pick a bank to open its Bank Kundli.</p>
+    <div class="browse-tools" role="group" aria-label="Filter by first letter">${chips}</div>
+    <p class="meta" role="status">Showing ${fmt(banks.length)} of ${fmt(allBanks.length)} banks · ${fmt(others.length)} of ${fmt(allOthers.length)} other domains${letter === "all" ? " (A–Z)" : " starting " + esc(letter)}</p>
+    ${listHtml}
+  </div>`;
+}
+
+function sortedHosts(d) {
+  const hs = (state.byBank.get(d) || []).slice();
+  const order = { a: 0, s: 1, d: 2 };
+  hs.sort((x, y) => (order[x.s] ?? 3) - (order[y.s] ?? 3) || String(x.f || "").localeCompare(String(y.f || "")) || String(x.d).localeCompare(String(y.d)));
+  return hs;
+}
+
+function hostRowHtml(h) {
+  const sl = { a: "alive", s: "silent", d: "dead" }[h.s] || (h.s || "");
+  return `<tr><td class="mono hostcell">${esc(h.d || "")}</td><td class="nowrap"><span class="dot ${esc(h.s || "")}"></span>${esc(sl)}</td><td class="nowrap">${esc(h.f || "")}</td><td class="tcap ktitle">${esc((h.t || "").slice(0, 70))}</td></tr>`;
+}
+
+function expandHosts(btn) {
+  const d = btn.dataset.showall;
+  const card = btn.closest(".kundli-card"); if (!card) return;
+  const tb = card.querySelector(".khosts tbody"); if (!tb) return;
+  tb.innerHTML = sortedHosts(d).map(hostRowHtml).join("");
+  btn.remove();
+}
+
+function kundliCard(a, opts = {}) {
+  const d = a.d;
+  const hs = sortedHosts(d);
+  const bankName = opts.bankName || "";
+  const st = (a.states || []).map((x) => `${x[0]} (${fmt(x[1])})`).join(", ");
+  const facts = [
+    ["Registrant", a.regr || "—"],
+    ["Born (WHOIS created)", a.created || "—"],
+    ["First seen", a.first || "—"],
+    ["Our first probe", a.ourfirst || "—"],
+    ["Registered", yesno(a.reg)],
+    ["Delegated", yesno(a.del)],
+    ["DNSSEC signed (WHOIS)", yesno(a.sig)],
+    ["Nameservers", (a.nsv || []).length ? a.nsv.join(", ") : (a.nsc ? `${a.nsc} known` : "—")],
+    ["In-zone NS", yesno(a.inz)],
+    ["IFSC code", a.ic || "—"],
+    ["IFSC bank", a.ifn || "—"],
+    ["IFSC type", a.ift || "—"],
+    ["IFSC branches", a.ifb ? fmt(a.ifb) : "—"],
+    ["Sample IFSC", a.ifs || "—"],
+    ["IFSC states", st || "—"],
+    ["Active-bank master", bankName || "Not yet tied to a bank"],
+    ["Category", opts.cat || a.cat || "—"],
+    ["RBI listed", opts.rbi === undefined ? "—" : yesno(opts.rbi)],
+  ];
+  const factsHtml = facts.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("");
+  const tl = [];
+  if (a.created) tl.push(["Birth certificate (WHOIS created)", a.created]);
+  if (a.first) tl.push(["First seen in corpus", a.first]);
+  if (a.ourfirst) tl.push(["First live in our probe ledger", a.ourfirst]);
+  if (a.dl) tl.push(["Dead hosts", String(a.dl)]);
+  const tlHtml = tl.length
+    ? tl.map(([lbl, dt]) => `<li><span class="tldate">${esc(dt)}</span><span>${esc(lbl)}</span></li>`).join("")
+    : `<li><span>No dates recorded</span></li>`;
+  const pills = [
+    kPill("DNSSEC signed", a.dnssec === "signed"),
+    kPill("DMARC " + (a.dmarc || "missing"), a.dmarc === "reject" || a.dmarc === "quarantine"),
+    kPill("SPF strict", a.spf === "-"),
+    kPill("DKIM", (a.dkim || 0) > 0),
+    kPill("MTA-STS", !!a.mta),
+    kPill("DANE", !!a.dane),
+    kPill("BIMI", !!a.bimi),
+    kPill("CAA", !!a.caa),
+    kPill("IPv6 apex", !!a.ipv6),
+    kPill("security.txt", !!a.sectxt),
+    kPill("HTTPS responses", a.https ? true : null),
+  ].join("");
+  const kpis = [
+    ["hosts", fmt(a.h || 0)], ["alive", fmt(a.a || 0)], ["silent", fmt(a.s || 0)],
+    ["dead", fmt(a.dl || 0)], ["HTTPS hosts", fmt(a.ht || 0)], ["web grade", a.grade || "—"],
+  ].map(([l, v]) => `<div class="kpi"><span class="n">${v}</span><span class="l">${esc(l)}</span></div>`).join("");
+  const shown = hs.slice(0, 25).map(hostRowHtml).join("");
+  const snapshot = (state.lookup && state.lookup.snapshot) || state.stats.snapshot;
+  return `<section class="card kundli-card" id="k-${esc(d)}" aria-label="Bank Kundli for ${esc(d)}">
+    <div class="kc-head">
+      <div>
+        <p class="ov-kicker">Bank Kundli${bankName ? " · " + esc(bankName) : ""}</p>
+        <h2 class="kc-domain">${esc(d)}</h2>
+        <p class="card-sub">${esc(a.ifn || a.name || bankName || "—")}${(a.ift || opts.cat) ? " · " + esc(a.ift || opts.cat) : ""}${a.ic ? " · IFSC " + esc(a.ic) : ""} · snapshot ${esc(snapshot)}</p>
+      </div>
+      <div class="kc-actions"><a class="kc-staticlink" href="bank/${esc(d)}.html">Standalone page ↗</a></div>
+    </div>
+    <div class="kgrid">${kpis}</div>
+    <div class="ksec">
+      <h3>Life record</h3>
+      <ul class="ktimeline">${tlHtml}</ul>
+    </div>
+    <div class="ksec">
+      <h3>Trust signals</h3>
+      <div class="kpills">${pills}</div>
+      <details class="kgloss"><summary>What do these checks mean?</summary><ul>${PILL_TIPS.map(([k, v]) => `<li><b>${esc(k)}</b> — ${esc(v)}</li>`).join("")}</ul></details>
+    </div>
+    <div class="ksec">
+      <h3>Facts</h3>
+      <table class="kfacts">${factsHtml}</table>
+    </div>
+    <div class="ksec">
+      <h3>Estate <span class="kcount-inline">${fmt(hs.length)} host${hs.length === 1 ? "" : "s"}</span></h3>
+      <div class="table-wrap ktable-wrap" tabindex="0" role="region" aria-label="Hosts of ${esc(d)}">
+        <table class="khosts">
+          <thead><tr><th>Host</th><th>Status</th><th>First seen</th><th class="ktitle">Title</th></tr></thead>
+          <tbody>${shown || `<tr><td colspan="4">No hosts recorded</td></tr>`}</tbody>
+        </table>
+      </div>
+      ${hs.length > 25 ? `<button type="button" class="btn-ghost" data-showall="${esc(d)}">Show all ${fmt(hs.length)} hosts</button>` : ""}
+      <p class="knote"><a href="?tab=census&amp;q=${encodeURIComponent(d)}&amp;view=banks">Search ${esc(d)} in the census explorer →</a></p>
+    </div>
+  </section>`;
+}
+
+function renderOtherApex(box) {
+  const L = state.lookup;
+  const o = (L.others || []).find((x) => x.d === state.bankApex);
+  if (!o) { box.innerHTML = ""; return; }
+  box.innerHTML = `
+    <div class="card bank-head">
+      <p class="ov-kicker">Bank Kundli · other .bank.in domain</p>
+      <h2 class="mono kc-domain">${esc(o.d)}</h2>
+      <p class="card-sub">${esc(o.name || "—")}${o.cat ? " · " + esc(o.cat) : ""}${o.ic ? " · IFSC " + esc(o.ic) : ""} — not yet tied to an active bank in the master register.</p>
+      <button type="button" class="linklike" id="bank-clear">← All banks</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link">🔗 Copy link</button> · <a class="linklike" href="review.html">Help bind this domain to a bank →</a>
+    </div>
+    ${kundliCard(o, { bankName: "", cat: o.cat || "", rbi: undefined })}`;
+  if (state._urlReady) syncUrl(false);
 }
 
 function renderBankProfile() {
   const box = $("#bank-profile");
   if (!box) return;
-  if (!state.bankSel) { box.innerHTML = ""; return; }
   const L = state.lookup;
-  const b = L && L.banks.find((x) => x.id === state.bankSel);
+  if (!L) { box.innerHTML = ""; return; }
+  if (!state.bankSel && state.bankApex) { renderOtherApex(box); return; }
+  const b = L.banks.find((x) => x.id === state.bankSel);
   if (!b) { box.innerHTML = ""; return; }
   const apexes = b.apexes || [];
+  let sel = state.bankApex;
+  if (!sel || !apexes.some((a) => a.d === sel)) {
+    sel = apexes.length ? apexes.slice().sort((x, y) => (y.h || 0) - (x.h || 0))[0].d : null;
+    state.bankApex = sel;
+  }
+  const selApex = apexes.find((a) => a.d === sel) || null;
   const sum = (k) => apexes.reduce((n, a) => n + (a[k] || 0), 0);
   const tot = { h: sum("h"), a: sum("a"), s: sum("s"), dl: sum("dl"), ht: sum("ht"), test: sum("test"), exposed: sum("exposed") };
   const webLinks = (b.web || []).map((w) => `<a href="${esc(w)}" target="_blank" rel="noopener">${esc(w.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>`).join(" · ");
@@ -1512,13 +1928,13 @@ function renderBankProfile() {
       st: dmSt, help: "dmarc", title: "Email spoofing protection",
       text: dmSt === "ok"
         ? `DMARC is set to <b>reject</b> on ${apexes.length > 1 ? `all ${apexes.length} domains` : "its domain"} — mail services block forged messages that claim to be your bank.`
-        : `A forged sender is not fully blocked: ${apexes.map((a) => `<span class="mono">${esc(a.d)}</span> → <b>${esc(a.dmarc || "missing")}</b>`).join(" · ")}.`,
+        : `A forged sender is not fully blocked: ${apexes.map((a) => `<span class="ditem"><span class="mono">${esc(a.d)}</span> → <b>${esc(a.dmarc || "missing")}</b></span>`).join("")}.`,
     });
     const spfs = apexes.map((a) => a.spf || "");
     const spSt = spfs.every((x) => x === "-") ? "ok" : spfs.some((x) => x === "-" || x === "~") ? "warn" : "bad";
     checks.push({
       st: spSt, help: "spf", title: "SPF strictness",
-      text: spSt === "ok" ? "Every domain ends its SPF record with <code>-all</code> — servers not listed by the bank are told to reject mail." : `SPF is loose or missing on some domains: ${apexes.map((a) => `<span class="mono">${esc(a.d)}</span> → <b>${esc(a.spf ? a.spf + "all" : "no record")}</b>`).join(" · ")}.`,
+      text: spSt === "ok" ? "Every domain ends its SPF record with <code>-all</code> — servers not listed by the bank are told to reject mail." : `SPF is loose or missing on some domains: ${apexes.map((a) => `<span class="ditem"><span class="mono">${esc(a.d)}</span> → <b>${a.spf ? esc(a.spf) + "all" : "no record"}</b></span>`).join("")}.`,
     });
     const dk = apexes.filter((a) => (a.dkim || 0) > 0);
     checks.push({
@@ -1553,18 +1969,18 @@ function renderBankProfile() {
       <span class="tstate" aria-hidden="true">${sym[c.st]}</span>
       <div class="tbody"><span class="ttitle">${esc(c.title)}${qh(c.help)}</span><span class="ttext">${c.text}</span></div>
     </li>`).join("");
-  const apexTable = apexes.length ? `
+  const picker = apexes.length > 1 ? `
     <div class="card">
       <h2>Its .bank.in domains <span class="count-pill">${apexes.length}</span></h2>
-      <p class="card-sub">Every <code>.bank.in</code> domain we can tie to this bank. Click a domain for its full Bank Kundli (host list, probe detail, dates).</p>
-      <div class="table-wrap">
-        <table>
+      <p class="card-sub">Every <code>.bank.in</code> domain we can tie to this bank. Choose a domain to open its Bank Kundli below.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Bank domains table, scroll sideways for more columns">
+        <table class="apex-table">
           <thead><tr>
             <th>Domain</th><th class="num">Alive / hosts</th><th>DNSSEC ${qh("dnssec")}</th><th>DMARC ${qh("dmarc")}</th>
             <th>SPF ${qh("spf")}</th><th>Grade ${qh("header_grade")}</th><th class="num">Test hosts ${qh("testestates")}</th><th class="num">Exposed ${qh("exposed")}</th>
           </tr></thead>
-          <tbody>${apexes.map((a) => `<tr>
-            <td class="domain"><a class="kundli-link" href="bank/${esc(a.d)}.html">${esc(a.d)}</a></td>
+          <tbody>${apexes.map((a) => `<tr class="${a.d === sel ? "on" : ""}">
+            <td class="domain"><button type="button" class="apex-open" data-apex-pick="${esc(a.d)}" aria-expanded="${a.d === sel}">${esc(a.d)}</button></td>
             <td class="num"><b>${fmt(a.a || 0)}</b><span class="dim"> / ${fmt(a.h || 0)}</span></td>
             <td>${a.dnssec === "signed" ? '<span class="sig">✓ signed</span>' : '<span class="sig no">—</span>'}</td>
             <td>${esc(a.dmarc || "—")}</td>
@@ -1575,17 +1991,18 @@ function renderBankProfile() {
           </tr>`).join("")}</tbody>
         </table>
       </div>
-      <p class="card-sub" style="margin-top:8px"><button type="button" class="linklike" data-census-bank="1">Search this bank in the census explorer →</button> · <a href="?tab=master">active-bank master</a></p>
-    </div>` : `<div class="card"><h2>No .bank.in domain on record</h2>
+      <p class="table-hint">Swipe the table sideways for more columns →</p>
+    </div>` : "";
+  const noApex = `<div class="card"><h2>No .bank.in domain on record</h2>
       <p class="card-sub">We have no <code>.bank.in</code> domain linked to <b>${esc(b.name)}</b> yet. RBI's April 2025 circular requires banks to register and use a <code>.bank.in</code> domain — this one may still be on an older domain.${(b.web || []).length ? " Website on record: " + webLinks + "." : ""}</p>
-      <p class="card-sub"><a href="review.html">Help bind its apex on the Review → PR page</a> · <button type="button" class="linklike" data-census-bank="1">search the census</button></p>
+      <p class="card-sub"><a href="review.html">Help bind its apex on the Review → PR page</a> · <button type="button" class="linklike" data-census-bank="${esc((b.ifsc || [])[0] || b.name)}">search the census</button></p>
     </div>`;
   box.innerHTML = `
     <div class="card bank-head">
       <p class="ov-kicker">Bank profile · snapshot ${esc(L.snapshot || state.stats.snapshot)}</p>
       <h2>${esc(b.name)}</h2>
       <p class="card-sub">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? ` · IFSC <b class="mono">${esc(b.ifsc.join(", "))}</b>` : ""}${b.branches ? ` · ${fmt(b.branches)} branches` : ""}${webLinks ? ` · ${webLinks}` : ""}</p>
-      <button type="button" class="linklike" id="bank-clear">← Choose another bank</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this bank profile">🔗 Copy link</button>
+      <button type="button" class="linklike" id="bank-clear">← All banks</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this bank profile">🔗 Copy link</button>
     </div>
     ${apexes.length ? `
     <div class="card">
@@ -1593,16 +2010,10 @@ function renderBankProfile() {
       <p class="card-sub">Plain-language results from today's public audit. Tap a <span class="qhelp qstatic" aria-hidden="true">?</span> for what the term means.</p>
       <ul class="tchecks">${checkHtml}</ul>
     </div>` : ""}
-    ${apexTable}`;
-  const clear = box.querySelector("#bank-clear");
-  if (clear) clear.addEventListener("click", () => {
-    state.bankSel = null; state.bankQ = "";
-    const inp = $("#bank-search"); if (inp) inp.value = "";
-    syncUrl(false);
-    renderBankResults(); renderBankProfile();
-  });
-  const censusTarget = apexes.length ? apexes[0].d : ((b.ifsc || [])[0] || b.name);
-  box.querySelectorAll("[data-census-bank]").forEach((el) => el.addEventListener("click", () => goCensus(censusTarget)));
+    ${picker}
+    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi }) : ""}</div>
+    ${apexes.length ? `<p class="card-sub kfootline"><a href="?tab=master">active-bank master</a></p>` : noApex}`;
+  if (state._urlReady) syncUrl(false);
 }
 
 /* ---------- Help popup (?) ---------- */
@@ -1610,10 +2021,13 @@ function wireHelp() {
   const pop = $("#help-pop");
   if (!pop) return;
   let cur = null;
-  const close = () => {
+  const close = (focusBack) => {
+    if (pop.hidden) return;
     pop.hidden = true;
+    const t = cur;
     if (cur) cur.setAttribute("aria-expanded", "false");
     cur = null;
+    if (focusBack && t) t.focus();
   };
   document.addEventListener("click", (e) => {
     const btn = e.target.closest(".qhelp");
@@ -1638,12 +2052,14 @@ function wireHelp() {
       if (top + ph > window.innerHeight - 12) top = Math.max(12, r.top - ph - 8);
       pop.style.left = left + "px";
       pop.style.top = top + "px";
+      const x = pop.querySelector(".help-x");
+      if (x) x.focus({ preventScroll: true });
       return;
     }
-    if (!e.target.closest("#help-pop")) close();
-    else if (e.target.closest(".help-x")) close();
+    if (!e.target.closest("#help-pop")) close(false);
+    else if (e.target.closest(".help-x")) close(true);
   });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") close(true); });
 }
 
 /* ---------- Wiring ---------- */
@@ -1667,4 +2083,7 @@ function wire() {
   wireHelp();
 }
 
-init();
+init().catch((e) => {
+  const main = document.querySelector("main.wrap");
+  if (main) main.innerHTML = `<div class="card" role="alert"><h2>The registry could not be loaded</h2><p class="card-sub">${esc(e && e.message ? e.message : "Network or data error")}. Check your connection and reload the page.</p><button type="button" class="btn-primary" onclick="location.reload()">Reload</button></div>`;
+});
