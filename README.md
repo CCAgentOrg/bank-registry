@@ -9,7 +9,6 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
 - **Census** — searchable, filterable registry of every apex bank (WHOIS `created` birth dates, DNSSEC, registrant, host-count) and 18,054 hosts (status, first-seen date, page title). Expand a bank to see its hosts.
 - **Timeline** — births by month (WHOIS registration dates), census discoveries by month, top hostname prefixes, top registrants.
 - **Death registry** — hosts verified dead (resolved in our ledger, then answered with no address — NXDOMAIN or empty answer — at the latest daily recheck), plus banks whose every host is silent.
-- **Reports** — consumer/regulatory hygiene reports: DNSSEC coverage by bank type (266 / 1,569 signed, 17%), public test/UAT estates (2,011 hosts, 126 banks), hosts without HTTPS from our probe (984), default hosting hostnames left in DNS (861), and a per-bank hygiene scoreboard.
 - **Trivia** — oldest/newest bank, biggest estate, longest hostname, median estate, default-cPanel silhouettes, unregistered ghosts, census-only apexes.
 - **Reports** — consumer/regulatory reading of the same data:
   - *DNSSEC gap* — signed share on registered apexes (17%) and coverage by institution type (Private 79%, PSB 71%, SFB 77% vs DCCB 2%, SCB 3%), plus the largest unsigned estates.
@@ -19,7 +18,7 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
   - *Hygiene scoreboard* — banks carrying multiple independent warnings at once.
 - **About** — why the registry exists (from the published `.bank.in` audit), how it is built, and what it measures.
 - **IFSC identity** — each bank's row shows its IFSC bank code (e.g. `icici.bank.in` → `ICIC`) and the expandable detail carries the official IFSC bank name, bank type and branch count from the razorpay/ifsc directory. Search accepts a full IFSC (the 4-letter bank prefix is matched, e.g. `HDFC0000001` → HDFC Bank's apexes). 1,055 of 1,606 apexes match an IFSC bank code.
-- **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://ccagentorg.github.io/bank-registry/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
+- **Active banks** (tab) / **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://ccagentorg.github.io/bank-registry/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
 
 ## Definitions
 

@@ -9,6 +9,9 @@ const state = {
   page: 1,
   pageSize: 50,
   expanded: null,
+  master: null,
+  masterLoading: false,
+  mQ: "", mCat: "all", mSort: "branches-desc", mPage: 1, mExpanded: null,
 };
 
 const $ = (s) => document.querySelector(s);
@@ -81,6 +84,7 @@ function switchTab(name) {
   state.tab = name;
   document.querySelectorAll(".tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === name));
   document.querySelectorAll(".tab-panel").forEach((p) => { p.hidden = p.id !== `panel-${name}`; });
+  if (name === "master") loadMaster();
 }
 
 /* ---------- Census controls ---------- */
@@ -531,6 +535,7 @@ function renderAbout() {
       <h2>What's in the registry</h2>
       <ul>
         <li><b>Census</b> — every apex bank and every host: WHOIS birth date, DNSSEC signature, registrant, IFSC identity (bank code, name, type, branch count), first seen in our ledger, live/silent/dead status.</li>
+        <li><b>Active banks</b> — the canonical active-bank master (<code>master/</code>): RBI-listed banks joined to the IFSC directory and the <code>.bank.in</code> census, with category, IFSC codes, branch footprint by state, apexes, websites and host counts. Open match gaps feed the <a href="review.html">Review → PR</a> queue.</li>
         <li><b>Timeline</b> — registrations by month (WHOIS <code>created</code>), discoveries by month, top hostname prefixes and registrants.</li>
         <li><b>Death registry</b> — hosts that resolved in our ledger and now answer with no address at the daily recheck; banks whose every host is silent.</li>
         <li><b>Reports</b> — DNSSEC gap by institution type, public test/UAT estates, HTTPS gap, default hosting hostnames (cPanel, webmail, autodiscover…), hygiene scoreboard.</li>
@@ -551,6 +556,178 @@ function renderAbout() {
       <p>Not a vulnerability scan, not an audit opinion, and not affiliated with RBI, IDRBT or the IBA. Findings are DNS observations, not proof a system is secure or insecure. If a number here is wrong, or a host state has changed, open an issue on the data repo — corrections are acknowledged in the record.</p>
       <p class="about-links"><a href="https://cyber.cashlessconsumer.in/pages/bank-in-report.html">Read the .bank.in Security Audit →</a> · <a href="https://bankin-report.cashlessconsumer.in/">IDRBT registry investigation →</a> · <a href="https://github.com/CCAgentOrg/bank-registry">Source for this site →</a></p>
     </div>`;
+}
+
+/* ---------- Active-bank master tab ---------- */
+function loadMaster() {
+  if (state.master || state.masterLoading) return;
+  state.masterLoading = true;
+  $("#panel-master").innerHTML = `<div class="card"><h2>Active-bank master</h2><p class="card-sub">Loading active-bank register…</p></div>`;
+  Promise.all([
+    fetch("master/summary.json").then((r) => r.json()),
+    fetch("master/active-banks.json").then((r) => r.json()),
+  ]).then(([summary, act]) => {
+    state.master = { summary, banks: act.banks, snapshot: act.snapshot };
+    state.masterLoading = false;
+    if (state.tab === "master") renderMaster();
+  }).catch((e) => {
+    state.masterLoading = false;
+    $("#panel-master").innerHTML = `<div class="card"><h2>Active-bank master</h2><p class="card-sub">Could not load master data: ${esc(e.message)}</p></div>`;
+  });
+}
+
+function masterCatLabels(banks) {
+  const m = {};
+  for (const b of banks) m[b.category] = b.category_label || b.category;
+  return m;
+}
+
+function filterMaster() {
+  const banks = state.master.banks;
+  const toks = state.mQ.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = banks.filter((b) => {
+    if (state.mCat !== "all" && b.category !== state.mCat) return false;
+    if (toks.length) {
+      const hay = [b.name, b.rbi_name || "", (b.aliases || []).join(" "), (b.ifsc_codes || []).join(" "), (b.apexes || []).join(" ")].join(" ").toLowerCase();
+      if (!toks.every((t) => hay.includes(t))) return false;
+    }
+    return true;
+  });
+  const cmp = {
+    "branches-desc": (x, y) => (y.ifsc_branches || 0) - (x.ifsc_branches || 0) || x.name.localeCompare(y.name),
+    "hosts-desc": (x, y) => (y.hosts || 0) - (x.hosts || 0) || x.name.localeCompare(y.name),
+    "apexes-desc": (x, y) => (y.apexes || []).length - (x.apexes || []).length || x.name.localeCompare(y.name),
+    "name-asc": (x, y) => x.name.localeCompare(y.name),
+  }[state.mSort];
+  rows.sort(cmp);
+  return rows;
+}
+
+function renderMaster() {
+  const m = state.master;
+  if (!m) return;
+  const s = m.summary, banks = m.banks;
+  const labels = masterCatLabels(banks);
+  const cats = Object.entries(s.by_category || {}).sort((a, b) => b[1] - a[1]);
+  const q = s.queue || {};
+  const qn = Object.values(q).reduce((a, b) => a + b, 0);
+
+  $("#panel-master").innerHTML = `
+    <div class="card">
+      <h2>Active-bank master <span class="count-pill">${fmt(s.banks)} active banks</span></h2>
+      <p class="card-sub">Canonical register of active Indian banks — RBI's List of Banks in India joined to the razorpay/ifsc directory and the <code>.bank.in</code> census. One record per bank: category, IFSC codes, branch footprint by state, apexes, websites, host counts. Snapshot <b>${esc(m.snapshot || s.snapshot)}</b>.</p>
+      <div class="mgrid">
+        <div class="mcell"><span class="n">${fmt(s.banks)}</span><span class="l">active banks</span></div>
+        <div class="mcell"><span class="n">${fmt(s.rbi_listed)}</span><span class="l">RBI-listed</span></div>
+        <div class="mcell"><span class="n">${fmt(s.with_ifsc)}</span><span class="l">with IFSC</span></div>
+        <div class="mcell"><span class="n">${fmt(s.with_apex)}</span><span class="l">with .bank.in apex</span></div>
+        <div class="mcell"><span class="n">${fmt(s.ifsc_codes)}</span><span class="l">IFSC codes</span></div>
+        <div class="mcell"><span class="n">${fmt(qn)}</span><span class="l">in review queue</span></div>
+      </div>
+      <p class="card-sub" style="margin-bottom:0">${cats.map(([c, n]) => `<b>${fmt(n)}</b> ${esc(labels[c] || c)}`).join(" · ")}</p>
+      <p style="margin:10px 0 0;font-size:13px"><a href="review.html">Review open matches → raise PR</a> — ${fmt(q.apex_review || 0)} apex matches, ${fmt(q.apex_unmatched || 0)} unmatched apexes, ${fmt(q.rbi_bank_unmatched || 0)} unbound RBI banks, ${fmt(q.ifsc_orphan || 0)} orphan IFSC codes.</p>
+    </div>
+    <div class="controls">
+      <input id="m-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search ${fmt(s.banks)} active banks — name, IFSC code, apex…">
+      <select id="m-sort" aria-label="Sort">
+        <option value="branches-desc">Most branches</option>
+        <option value="hosts-desc">Most hosts</option>
+        <option value="apexes-desc">Most apexes</option>
+        <option value="name-asc">Name A→Z</option>
+      </select>
+    </div>
+    <div id="m-chips" class="chips"></div>
+    <div id="m-meta" class="meta"></div>
+    <div id="m-wrap" class="table-wrap"></div>
+    <div id="m-pager" class="pager"></div>`;
+
+  $("#m-search").value = state.mQ;
+  $("#m-search").addEventListener("input", (e) => { state.mQ = e.target.value; state.mPage = 1; renderMasterList(); });
+  $("#m-sort").addEventListener("change", (e) => { state.mSort = e.target.value; state.mPage = 1; renderMasterList(); });
+  $("#m-sort").value = state.mSort;
+  renderMasterList();
+}
+
+function renderMasterList() {
+  const m = state.master;
+  if (!m) return;
+  const banks = m.banks;
+  const labels = masterCatLabels(banks);
+  const counts = {};
+  for (const b of banks) counts[b.category] = (counts[b.category] || 0) + 1;
+  const chips = [["all", "All", banks.length]]
+    .concat(Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([c, n]) => [c, labels[c] || c, n]));
+  const chipsEl = $("#m-chips");
+  chipsEl.innerHTML = chips.map(([k, lbl, n]) =>
+    `<button class="chip ${state.mCat === k ? "on" : ""}" data-cat="${esc(k)}">${esc(lbl)} <span class="n">${fmt(n)}</span></button>`).join("");
+  chipsEl.querySelectorAll(".chip").forEach((c) => c.addEventListener("click", () => {
+    state.mCat = c.dataset.cat; state.mPage = 1; renderMasterList();
+  }));
+
+  const rows = filterMaster();
+  const pageSize = 50;
+  const pages = Math.max(1, Math.ceil(rows.length / pageSize));
+  if (state.mPage > pages) state.mPage = pages;
+  const start = (state.mPage - 1) * pageSize;
+  const slice = rows.slice(start, start + pageSize);
+
+  $("#m-meta").innerHTML = `Showing <b>${fmt(rows.length)}</b> active banks${state.mQ ? ` matching “<b>${esc(state.mQ)}</b>”` : ""}${state.mCat !== "all" ? ` · <b>${esc(labels[state.mCat] || state.mCat)}</b>` : ""}`;
+
+  const wrap = $("#m-wrap");
+  wrap.innerHTML = `
+    <table>
+      <thead><tr>
+        <th>Bank</th><th>Category</th><th>IFSC codes</th><th class="num">Branches</th><th class="num">Apexes</th><th class="num">Hosts</th><th>Website</th>
+      </tr></thead>
+      <tbody>
+      ${slice.map((b) => {
+        const open = state.mExpanded === b.id;
+        const aps = b.apexes || [];
+        const codes = b.ifsc_codes || [];
+        const web = (b.websites || []).find((w) => /^https?:\/\//i.test(w)) || "";
+        return `<tr class="expandable" data-id="${esc(b.id)}">
+          <td class="domain">${open ? "▾" : "▸"} ${esc(b.name)}${b.rbi_listed ? ' <span class="ictag" title="Listed in RBI List of Banks in India">RBI</span>' : ""}</td>
+          <td class="dim" style="font-size:12px">${esc(b.category_label || b.category)}</td>
+          <td>${codes.map((c) => `<span class="ictag" style="margin-left:0">${esc(c)}</span>`).join(" ") || "—"}</td>
+          <td class="num"><b>${fmt(b.ifsc_branches || 0)}</b></td>
+          <td class="num">${fmt(aps.length)}</td>
+          <td class="num">${fmt(b.hosts || 0)}</td>
+          <td class="dim" style="font-size:12px">${web ? `<a href="${esc(web)}" target="_blank" rel="noopener">${esc(web.replace(/^https?:\/\//, "").replace(/\/$/, ""))}</a>` : "—"}</td>
+        </tr>${open ? masterDetail(b) : ""}`;
+      }).join("")}
+      </tbody>
+    </table>`;
+
+  wrap.querySelectorAll("tr.expandable").forEach((tr) => tr.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
+    state.mExpanded = state.mExpanded === tr.dataset.id ? null : tr.dataset.id;
+    renderMasterList();
+  }));
+
+  const pinfo = rows.length
+    ? `${fmt(start + 1)}–${fmt(Math.min(start + pageSize, rows.length))} of ${fmt(rows.length)}`
+    : "0 results";
+  $("#m-pager").innerHTML = `
+    <button id="mp-prev" ${state.mPage <= 1 ? "disabled" : ""}>← Prev</button>
+    <span class="pinfo">page ${state.mPage} / ${pages} · ${pinfo}</span>
+    <button id="mp-next" ${state.mPage >= pages ? "disabled" : ""}>Next →</button>`;
+  const prev = $("#mp-prev"), next = $("#mp-next");
+  if (prev) prev.addEventListener("click", () => { state.mPage--; renderMasterList(); });
+  if (next) next.addEventListener("click", () => { state.mPage++; renderMasterList(); });
+}
+
+function masterDetail(b) {
+  const states = Object.entries(b.ifsc_states || {}).sort((a, c) => c[1] - a[1]).slice(0, 8);
+  const aps = b.apexes || [];
+  const aliases = b.aliases || [];
+  const web = (b.websites || []).filter((w) => /^https?:\/\//i.test(w));
+  return `<tr class="detail-row"><td colspan="7"><div class="detail-box">
+    <div class="dh">${fmt(b.ifsc_branches || 0)} IFSC branches${(b.ifsc_codes || []).length ? ` · code${(b.ifsc_codes || []).length > 1 ? "s" : ""} <b class="mono">${esc((b.ifsc_codes || []).join(", "))}</b>` : ""}${b.rbi_name ? ` · RBI name: ${esc(b.rbi_name)}` : ""}${aliases.length ? ` · aliases: ${esc(aliases.slice(0, 4).join("; "))}` : ""}</div>
+    ${aps.length ? `<div class="dh ifsc-line">.bank.in apexes<div class="host-chips" style="margin-top:4px">${aps.map((a) => `<span class="hchip"><a href="https://${esc(a)}/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(a)}</a></span>`).join("")}</div></div>` : ""}
+    ${states.length ? `<div class="dh ifsc-line">Top states by branches: ${states.map(([st, n]) => `${esc(st)} <b>${fmt(n)}</b>`).join(" · ")}</div>` : ""}
+    ${web.length ? `<div class="dh ifsc-line">Websites: ${web.map((w) => `<a href="${esc(w)}" target="_blank" rel="noopener">${esc(w)}</a>`).join(" · ")}</div>` : ""}
+    <div class="dh ifsc-line">${fmt(b.hosts || 0)} hosts in census · ${fmt(b.hosts_alive || 0)} alive${b.first_seen ? ` · first seen ${esc(b.first_seen)}` : ""}</div>
+  </div></td></tr>`;
 }
 
 /* ---------- Wiring ---------- */
