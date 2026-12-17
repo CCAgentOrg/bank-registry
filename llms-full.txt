@@ -1,7 +1,7 @@
 bank.in Birth & Death Registry — full digest
 ==============================================
 
-Snapshot: 2026-12-16
+Snapshot: 2026-12-17
 Site: https://bankregistry.cashlessconsumer.in/
 Publisher: CashlessConsumer (https://cashlessconsumer.in/)
 Source repo: https://github.com/CCAgentOrg/bank-registry
@@ -22,22 +22,22 @@ TOTALS
 REPORTS
   DNSSEC: 266/1,570 signed (16.9%)
   Signed by institution type:
-    unmapped: 82/558 (14.7%)
-    O-UCB: 74/530 (14.0%)
-    DCCB: 4/235 (1.7%)
+    O-UCB: 90/623 (14.4%)
+    unmapped: 63/388 (16.2%)
+    DCCB: 4/297 (1.3%)
     Private: 52/66 (78.8%)
-    S-UCB: 9/45 (20.0%)
-    RRB: 5/35 (14.3%)
-    SCB: 1/29 (3.4%)
+    S-UCB: 11/52 (21.2%)
+    RRB: 5/37 (13.5%)
+    SCB: 1/30 (3.3%)
     PSB: 20/28 (71.4%)
-    Foreign: 4/17 (23.5%)
+    Foreign: 5/22 (22.7%)
     SFB: 10/13 (76.9%)
     PB: 5/11 (45.5%)
     LAB: 0/3 (0.0%)
   Largest unsigned zones:
     axis.bank.in — 660 hosts (Private)
     indusind.bank.in — 534 hosts (Private)
-    deutsche.bank.in — 182 hosts ()
+    deutsche.bank.in — 182 hosts (Foreign)
     southindianbank.bank.in — 143 hosts (Private)
     bankofbaroda.bank.in — 117 hosts (PSB)
     jkb.bank.in — 103 hosts (Private)
@@ -110,7 +110,7 @@ REPORTS
     idfcfirst.bank.in (Private, 392 hosts): 111 test hosts; 10 no HTTPS; 1 default hostnames
     idbi.bank.in (Private, 346 hosts): 23 test hosts; 21 no HTTPS; 1 default hostnames
     centralbank.bank.in (PSB, 256 hosts): 31 test hosts; 1 no HTTPS; 1 default hostnames
-    deutsche.bank.in (, 182 hosts): no DNSSEC; 45 test hosts; 1 no HTTPS
+    deutsche.bank.in (Foreign, 182 hosts): no DNSSEC; 45 test hosts; 1 no HTTPS
     southindianbank.bank.in (Private, 143 hosts): no DNSSEC; 13 no HTTPS; 1 default hostnames
     bankofbaroda.bank.in (PSB, 117 hosts): no DNSSEC; 10 test hosts; 8 no HTTPS
     hsbc.bank.in (Foreign, 86 hosts): no DNSSEC; 34 test hosts; 1 no HTTPS
@@ -131,7 +131,7 @@ ACTIVE-BANK MASTER
     ucb-o: 1054
     lab: 2
     other: 3
-  Review queue: apex_review=2, apex_unmatched=16, rbi_bank_unmatched=8, ifsc_orphan=1
+  Review queue: apex_review=2, apex_unmatched=19, rbi_bank_unmatched=8, ifsc_orphan=1
 
 TRIVIA
   oldest: {"d": "pnbuat.bank.in", "c": "2025-06-25"}

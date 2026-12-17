@@ -100,6 +100,24 @@ def main():
                 ],
             })
 
+    # Apply reviewed apex→IFSC assignments from master/overrides.json so the
+    # census (stats, reports, ifsc_states) agrees with the active-bank master.
+    ov_path = ROOT / "master" / "overrides.json"
+    if ov_path.exists():
+        ov = json.loads(ov_path.read_text())
+        for apex, c in (ov.get("apex_assignments") or {}).items():
+            if c in D:
+                v = D[c]
+                mapped[apex] = {
+                    "code": c,
+                    "name": v["name"],
+                    "type": v["type"],
+                    "branches": v["branches"],
+                    "sample": v["sample"],
+                    "score": 1.0,
+                    "source": "override",
+                }
+
     (ROOT / "data" / "ifsc_map.json").write_text(
         json.dumps(mapped, sort_keys=True, indent=0)
     )
