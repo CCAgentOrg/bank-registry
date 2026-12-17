@@ -116,21 +116,22 @@ REPORTS
     hsbc.bank.in (Foreign, 86 hosts): no DNSSEC; 34 test hosts; 1 no HTTPS
 
 ACTIVE-BANK MASTER
-  banks: 1,291 · RBI-listed: 157 · with IFSC: 1283 · with apex: 925
-  IFSC codes: 1390 · legacy codes: 23 · apexes assigned: 1065
+  banks: 1,610 · RBI-listed: 157 · with IFSC: 1283 · with apex: 1391
+  IFSC codes: 1390 · legacy codes: 23 · apexes assigned: 1574
   By category:
-    private: 21
+    private: 22
     psb: 12
     sfb: 11
     foreign: 44
     pb: 5
     rrb: 28
     scb: 34
-    ucb-s: 47
-    dccb: 314
-    ucb-o: 773
+    ucb-s: 63
+    dccb: 332
+    ucb-o: 1054
     lab: 2
-  Review queue: apex_review=512, apex_unmatched=39, rbi_bank_unmatched=8, ifsc_orphan=1
+    other: 3
+  Review queue: apex_review=2, apex_unmatched=16, rbi_bank_unmatched=8, ifsc_orphan=1
 
 TRIVIA
   oldest: {"d": "pnbuat.bank.in", "c": "2025-06-25"}

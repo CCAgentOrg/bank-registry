@@ -101,3 +101,13 @@ python3 scripts/build_master.py         # match RBI ↔ IFSC, attach apexes/host
 ```
 
 `scripts/build_master.py` steps: group IFSC codes by bank name (merging same-name groups) → infer type for blank-type codes → match RBI banks to groups under a same-category constraint (apex signal → name score ≥ 0.7 → override) → add co-op groups and RBI banks without a group → apply `new_banks` → assign apexes (map + overrides) → attach hosts/states/branches → classify unclaimed groups as legacy/non-bank → build the review queue.
+
+
+## Agentic research of queued apexes
+
+```bash
+python3 scripts/research_unmapped.py run --limit 50 --batch-size 10 --concurrency 2   # TokenRouter research agent
+python3 scripts/research_unmapped.py apply [--dry-run]                               # validate → overrides → rebuild master
+```
+
+Decisions validate against `data/ifsc_dir.json` (no invented IFSC codes); `new_bank`/`map`/`ignore` land in `master/overrides.json` with an audit entry in `master/research-log.json`. Repeated hits are deduped into existing records (`apex_assignments` or name-merge).
