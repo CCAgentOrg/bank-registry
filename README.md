@@ -9,7 +9,7 @@ Snapshot: the date in `data/stats.json` (rebuilt daily; currently 18,090 hosts a
 The portal is organised for two readers — a bank customer and a researcher. Primary tabs are objective dashboards; every technical check carries a `?` button that explains it in plain English; the full records sit behind them.
 
 - **Overview** (default tab) — consumer-facing dashboard: a "Check your bank" search box and seven objective cards (email spoofing, HTTPS, DNS hijack, public test portals, exposed files, domain life, RBI mandate), each with the headline number, a plain-language line, and a link to the detailed evidence.
-- **Find your bank** — per-bank lookup and the Bank Kundli in one tab: search by bank name, IFSC code (full code or 4-letter prefix) or `.bank.in` domain, or browse the A–Z index of active banks and other `.bank.in` domains. A selected bank shows a plain-language trust checklist (email spoofing protection, SPF, DKIM, DNSSEC, website security, public test portals, exposed files) and the full Bank Kundli inline — life record, trust signals, facts, estate hosts. Backed by `data/lookup.json` (1,291 active banks, 1,065 apex domains + 544 other domains). Standalone per-apex pages remain at `bank/<apex>.html`.
+- **Find your bank** — per-bank lookup and the Bank Kundli in one tab: search by bank name, IFSC code (full code or 4-letter prefix) or `.bank.in` domain, or browse the A–Z index of active banks and other `.bank.in` domains. A selected bank shows a plain-language trust checklist (email spoofing protection, SPF, DKIM, DNSSEC, website security, public test portals, exposed files) and the full Bank Kundli inline — contact details (website, email, support numbers), life record, trust signals, facts, estate hosts. Backed by `data/lookup.json` (1,291 active banks, 1,065 apex domains + 544 other domains). Standalone per-apex pages remain at `bank/<apex>.html`.
 - **Census** — searchable, filterable registry of every apex bank (WHOIS `created` birth dates, DNSSEC, registrant, host-count) and 18,054 hosts (status, first-seen date, page title). Expand a bank to see its hosts.
 - **Timeline** — births by month (WHOIS registration dates), census discoveries by month, top hostname prefixes, top registrants.
 - **Death registry** — hosts verified dead (resolved in our ledger, then answered with no address — NXDOMAIN or empty answer — at the latest daily recheck), plus banks whose every host is silent.
@@ -24,10 +24,10 @@ The portal is organised for two readers — a bank customer and a researcher. Pr
 - **Email trust** — DMARC policies (spoofable leaderboard), SPF strictness, DKIM selectors, MTA-STS / TLS-RPT / DANE / BIMI, and dormant-apex lockdown, from `data/probes/*.json`.
 - **Changes** — daily change feed (new hosts, deaths, revivals, new banks, cert expiry, grade drops; rolling 60 days in `data/changes.json`) plus automated alerts (`data/alerts.json`: exposed admin paths, admin-like new hostnames, soon-expiring certs).
 - **States** — IFSC branch coverage by state (42 states, 183,208 branch records from razorpay/ifsc), joined to `.bank.in` apexes — largest banks per state, co-op/DCCB vs PSB mix.
-- **Bank Kundli** — rendered inline in the Find your bank tab for every bank/apex (life record: WHOIS created, first seen, dead hosts; trust signals: DNSSEC, DMARC, SPF, DKIM, MTA-STS, DANE, BIMI, CAA, IPv6, security.txt, web grade; IFSC identity; facts; estate hosts) plus A–Z letter-filtered browsing of all active banks and other unmatched `.bank.in` domains. A static standalone copy per apex remains at `bank/<apex>.html` (life record, trust signals, IFSC identity, estate table), and `bank/` is a generated static A–Z index.
+- **Bank Kundli** — rendered inline in the Find your bank tab for every bank/apex (contact block in a standard format — website, email addresses and support numbers harvested from the bank's own public website pages; life record: WHOIS created, first seen, dead hosts; trust signals: DNSSEC, DMARC, SPF, DKIM, MTA-STS, DANE, BIMI, CAA, IPv6, security.txt, web grade; IFSC identity; facts; estate hosts) plus A–Z letter-filtered browsing of all active banks and other unmatched `.bank.in` domains. A static standalone copy per apex remains at `bank/<apex>.html` (contact block, life record, trust signals, IFSC identity, estate table), and `bank/` is a generated static A–Z index.
 - **Monthly reports** — `monthly/<YYYY-MM>.html` + `.md` per month (births, discoveries, change events), index at `monthly/`.
 - **Regulatory mapping** — `regulatory.html`: each registry signal mapped to the RBI / CERT-In obligation it bears on (`.bank.in` migration circular, 2026 cybersecurity framework directions, CERT-In 2022 directions) with RTI hooks.
-- **Downloads & badges** — `data/exports/{banks,hosts,reports,summary}.csv`, `data/badges/<apex>.json` (shields.io endpoint badges), and the raw JSON files under `data/` and `master/`.
+- **Downloads & badges** — `data/exports/{banks,hosts,reports,summary,contacts}.csv`, `data/badges/<apex>.json` (shields.io endpoint badges), and the raw JSON files under `data/` and `master/`.
 - **IFSC identity** — each bank's row shows its IFSC bank code (e.g. `icici.bank.in` → `ICIC`) and the expandable detail carries the official IFSC bank name, bank type and branch count from the razorpay/ifsc directory. Search accepts a full IFSC (the 4-letter bank prefix is matched, e.g. `HDFC0000001` → HDFC Bank's apexes). 1,055 of 1,606 apexes match an IFSC bank code.
 - **Active banks** (tab) / **Active-bank master** — [`master/`](master/README.md) holds the canonical register of active Indian banks (1,291 records: RBI-listed commercial/RRB/SCB banks + IFSC-directory co-operatives, with IFSC codes, branch counts by state, `.bank.in` apexes, websites and host counts). Open gaps are queued for human/agent review in [`review.html`](https://bankregistry.cashlessconsumer.in/review.html): pick a candidate, search the bank index, flag a legacy code, then raise a PR straight from the page (fine-grained GitHub token) or export decisions and run `scripts/review_submit.py`.
 
@@ -65,6 +65,7 @@ DNS has no death certificates; the recheck tombstones are the closest thing. Our
 - Our census first-seen dates come from `bank-in-domains` git history (Jun–Dec 2026)
 - Death recheck: fresh DNS re-check of suspect deaths, run daily (`scripts/recheck_deaths.py`); a host is only called dead on NXDOMAIN or NOERROR-without-address (verified against AAAA), and SERVFAIL/timeouts keep the prior verdict
 - IFSC identity: `razorpay/ifsc` release v2.0.62 — bank directory (`banks.json`, `sublet.json`, `IFSC-list.json`) and bank names resolved via `ifsc.razorpay.com`; 1,389 named IFSC bank codes, 183,214 branch records. Matching is by WHOIS registrant name (weighted token score, threshold 0.7); unmatched/ambiguous results stay in `cache/ifsc_review.json` (512 review + 39 no-registrant apexes). The IFSC directory has no entry for some banks (e.g. Slice SFB, several state/district co-ops), so not every apex is anchored.- RBI *List of Banks in India* — `data/upstream/rbi-banklist.json`, fetched daily (`scripts/fetch_rbi_banklist.py`); 157 active banks across PSB, private, foreign, SFB, PB, RRB, SCB and LAB categories, with website apexes.
+- Bank contact details — `data/contacts.json`, built by `scripts/build_contacts.py`: a read-only crawl of each active bank's own public website (official RBI-list website, else its `.bank.in` apex; home page plus up to four contact/grievance pages). Every active bank has a standard record — website, email(s), support number(s), source pages, fetched date and status. Missing/unreachable values stay explicitly empty rather than guessed.
 
 ## Daily refresh
 
@@ -77,6 +78,7 @@ A local equivalent is `scripts/refresh.sh` (also hooked at the end of `../bank-i
 ```bash
 python3 scripts/fetch_ifsc.py   # downloads razorpay/ifsc release → cache/, resolves names, writes data/ifsc_dir.json (rarely needed; monthly)
 python3 scripts/map_ifsc.py     # matches apexes by registrant → data/ifsc_map.json (+ cache/ifsc_review.json)
+python3 scripts/build_contacts.py  # harvest bank contact directory → data/contacts.json (read-only bank website crawl; --refresh, --limit, --max-age-days)
 bash scripts/refresh.sh         # full daily rebuild: upstream fetch → history → death recheck → build → reports → commit/push
 ```
 
@@ -134,7 +136,8 @@ Daily (in order, wired into `scripts/refresh.sh` and `.github/workflows/refresh.
 | `scripts/build_exports.py` | `data/exports/*.csv`, `data/badges/<apex>.json` |
 | `scripts/changes.py` | `data/changes.json` (daily diff vs last committed snapshot, rolling 60 days) |
 | `scripts/alerts.py` | `data/alerts.json` |
-| `scripts/build_lookup.py` | `data/lookup.json` (consumer bank lookup index: master banks + plain-language trust facts) |
+| `scripts/build_lookup.py` | `data/lookup.json` (consumer bank lookup index: master banks + plain-language trust facts + contact block) |
+| `scripts/build_contacts.py` | `data/contacts.json` (standard contact directory: website, email, support numbers for every active bank) |
 | `scripts/build_kundli.py` | `bank/<apex>.html` (one per apex) |
 | `scripts/build_monthly.py` | `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` |
 | `scripts/build_llms.py` | `llms.txt`, `llms-full.txt`, `sitemap.xml` |

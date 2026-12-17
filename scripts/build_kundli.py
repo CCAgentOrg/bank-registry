@@ -7,6 +7,7 @@ data/probes/*.json. Read-only, no JS required.
 """
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -67,6 +68,69 @@ def pill(label, ok):
     return f'<span class="kp"{ta}>{esc(label)} ·</span>'
 
 
+CONTACT_STATUS_NOTE = {
+    "no_website": "No public website is on record for this bank yet.",
+    "unreachable": "We could not reach the bank's website at the last check, so no contact details were extracted.",
+    "website_only": "The bank's website was reached, but no email address or support number was found on its public pages.",
+}
+
+
+def tel_href(value: str) -> str:
+    s = str(value or "").strip()
+    digits = re.sub(r"\D", "", s)
+    if not digits:
+        return "#"
+    return "tel:" + ("+" if s.startswith("+") else "") + digits
+
+
+def contact_rows(c) -> tuple[str, str]:
+    """Standard Contact block: Website, Email, Support numbers (always all three rows)."""
+    c = c if isinstance(c, dict) else {}
+    website = (c.get("website") or "").strip()
+    if website and not re.match(r"^https?://", website, re.I):
+        website = "https://" + website
+    web_cell = (
+        f'<a href="{esc(website)}" target="_blank" rel="noopener">{esc(website)}</a>'
+        if website and website.lower().startswith(("http://", "https://")) else "—"
+    )
+    e_lines = []
+    for e in (c.get("emails") or [])[:8]:
+        v = str(e.get("value") or "").strip()
+        if not v:
+            continue
+        lbl = e.get("label") or "Email"
+        e_lines.append(f'<a href="mailto:{esc(v)}">{esc(v)}</a> <span class="klbl">{esc(lbl)}</span>')
+    email_cell = "<br>".join(e_lines) or "—"
+    p_lines = []
+    for p in (c.get("phones") or [])[:8]:
+        v = str(p.get("value") or "").strip()
+        if not v:
+            continue
+        lbl = p.get("label") or "Phone"
+        p_lines.append(f'<a href="{esc(tel_href(v))}">{esc(v)}</a> <span class="klbl">{esc(lbl)}</span>')
+    phone_cell = "<br>".join(p_lines) or "—"
+    rows = (
+        f'<tr><th>Website</th><td>{web_cell}</td></tr>'
+        f'<tr><th>Email</th><td>{email_cell}</td></tr>'
+        f'<tr><th>Support numbers</th><td>{phone_cell}</td></tr>'
+    )
+    status = c.get("status") or ""
+    fetched = c.get("fetched_at") or ""
+    parts = []
+    if not c:
+        parts.append("This domain is not yet linked to an active bank in the master register, so no bank contact details are recorded.")
+    elif status in CONTACT_STATUS_NOTE:
+        parts.append(esc(CONTACT_STATUS_NOTE[status]))
+    elif fetched:
+        parts.append(f"Contact details as published on the bank's own website (fetched {esc(fetched)}).")
+    sources = c.get("sources") or []
+    if sources:
+        src = sources[0]
+        parts.append(f'Source: <a href="{esc(src)}" target="_blank" rel="noopener">{esc(src)}</a>')
+    note = f'<p class="knote">{" · ".join(parts)}</p>' if parts else ""
+    return rows, note
+
+
 def main() -> int:
     banks = load("banks.json", [])
     hosts = load("hosts.json", [])
@@ -91,6 +155,7 @@ def main() -> int:
     for b in master.get("banks", []) if isinstance(master, dict) else []:
         for a in b.get("apexes", []) or []:
             apex_master[a] = b
+    contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
 
     by_apex = {}
     for h in hosts:
@@ -214,6 +279,8 @@ def main() -> int:
         facts_html = "".join(
             f'<tr><th>{esc(k)}</th><td>{esc(v) if v not in (None, "") else "—"}</td></tr>' for k, v in facts
         )
+        contact = contacts.get(m.get("id")) or {}
+        contact_facts_html, contact_note_html = contact_rows(contact)
 
         timeline = []
         if b.get("created"):
@@ -264,6 +331,11 @@ def main() -> int:
   <h1>{esc(d)}</h1>
   <p class="ksub">{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}</p>
   <div class="kgrid">{kpi_html}</div>
+  <section class="kcard kcontact">
+    <h2>Contact</h2>
+    <table class="kfacts">{contact_facts_html}</table>
+    {contact_note_html}
+  </section>
   <section class="kcard">
     <h2>Life record</h2>
     <ul class="ktimeline">{tl_html or '<li>No dates recorded</li>'}</ul>

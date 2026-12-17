@@ -763,3 +763,6 @@ tr.on td { background: #f1ead8; }
   .tabs-main, .tabs-sub { scroll-snap-type: x proximity; }
   .tabs-main > *, .tabs-sub > * { scroll-snap-align: start; }
 }
+.klbl { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-left: 5px; }
+.kcontact-sec .kfacts td a { text-decoration: none; }
+.kcontact-sec .kfacts td a:hover { text-decoration: underline; }

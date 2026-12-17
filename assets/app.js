@@ -1709,7 +1709,7 @@ function setBankApex(d, scroll) {
   const a = b && (b.apexes || []).find((x) => x.d === d);
   const k = $("#bank-kundli");
   if (k && a && b) {
-    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi });
+    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, contact: b.contact });
     if (scroll) scrollToEl(k);
   }
 }
@@ -1797,6 +1797,45 @@ function expandHosts(btn) {
   btn.remove();
 }
 
+const CONTACT_STATUS_NOTE = {
+  no_website: "No public website is on record for this bank yet.",
+  unreachable: "We could not reach this bank's website at the last check, so no contact details were extracted.",
+  website_only: "The bank's website was reached, but no email address or support number was found on its public pages.",
+};
+
+function contactBlock(c) {
+  c = c || {};
+  const website = String(c.website || "");
+  const webOk = /^https?:\/\//i.test(website);
+  const webHtml = webOk ? `<a href="${esc(website)}" target="_blank" rel="noopener">${esc(website)}</a>` : "—";
+  const emailHtml = (c.emails || []).map((e) => {
+    const v = String((e && e.value) || "").trim();
+    if (!v) return "";
+    return `<a href="mailto:${esc(v)}">${esc(v)}</a><span class="klbl">${esc((e && e.label) || "Email")}</span>`;
+  }).filter(Boolean).join("<br>") || "—";
+  const phoneHtml = (c.phones || []).map((p) => {
+    const v = String((p && p.value) || "").trim();
+    if (!v) return "";
+    const tel = "tel:" + (v.startsWith("+") ? "+" : "") + v.replace(/\D/g, "");
+    return `<a href="${esc(tel)}">${esc(v)}</a><span class="klbl">${esc((p && p.label) || "Phone")}</span>`;
+  }).filter(Boolean).join("<br>") || "—";
+  let note = "";
+  if (CONTACT_STATUS_NOTE[c.status]) {
+    note = CONTACT_STATUS_NOTE[c.status] + (c.fetched_at ? ` (last checked ${c.fetched_at})` : "");
+  } else if (c.fetched_at) {
+    note = `As published on the bank's own website (fetched ${c.fetched_at}).`;
+  }
+  return `<div class="ksec kcontact-sec">
+      <h3>Contact</h3>
+      <table class="kfacts">
+        <tr><th>Website</th><td>${webHtml}</td></tr>
+        <tr><th>Email</th><td>${emailHtml}</td></tr>
+        <tr><th>Support numbers</th><td>${phoneHtml}</td></tr>
+      </table>
+      ${note ? `<p class="knote">${esc(note)}</p>` : ""}
+    </div>`;
+}
+
 function kundliCard(a, opts = {}) {
   const d = a.d;
   const hs = sortedHosts(d);
@@ -1860,6 +1899,7 @@ function kundliCard(a, opts = {}) {
       <div class="kc-actions"><a class="kc-staticlink" href="bank/${esc(d)}.html">Standalone page ↗</a></div>
     </div>
     <div class="kgrid">${kpis}</div>
+    ${opts.contact ? contactBlock(opts.contact) : ""}
     <div class="ksec">
       <h3>Life record</h3>
       <ul class="ktimeline">${tlHtml}</ul>
@@ -2011,7 +2051,7 @@ function renderBankProfile() {
       <ul class="tchecks">${checkHtml}</ul>
     </div>` : ""}
     ${picker}
-    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi }) : ""}</div>
+    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, contact: b.contact }) : ""}</div>
     ${apexes.length ? `<p class="card-sub kfootline"><a href="?tab=master">active-bank master</a></p>` : noApex}`;
   if (state._urlReady) syncUrl(false);
 }

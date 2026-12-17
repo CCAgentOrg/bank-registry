@@ -158,6 +158,29 @@ def main() -> int:
             if isinstance(v, (int, float, str)):
                 w.writerow([k, v])
 
+    # ---- contacts.csv ----
+    contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
+    master_by_id = {}
+    for mb in (master.get("banks") or []) if isinstance(master, dict) else []:
+        master_by_id[mb.get("id", "")] = mb
+    contact_cols = [
+        "bank_id", "name", "category", "rbi_listed", "website",
+        "emails", "phones", "status", "fetched_at", "source_url",
+    ]
+    with (OUT / "contacts.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(contact_cols)
+        for bid, c in sorted(contacts.items()):
+            mb = master_by_id.get(bid, {})
+            emails = "; ".join(f"{e.get('value','')} ({e.get('label','Email')})" for e in c.get("emails") or [])
+            phones = "; ".join(f"{p.get('value','')} ({p.get('label','Phone')})" for p in c.get("phones") or [])
+            src = (c.get("sources") or [""])[0] if c.get("sources") else ""
+            w.writerow([
+                bid, c.get("name", ""), mb.get("category", ""), yn(mb.get("rbi_listed")) if mb else "",
+                c.get("website", ""), emails, phones, c.get("status", ""),
+                c.get("fetched_at", ""), src,
+            ])
+
     # ---- badges (shields.io endpoint) ----
     for b in banks:
         d = b.get("d", "")

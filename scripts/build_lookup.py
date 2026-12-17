@@ -152,6 +152,19 @@ def main() -> int:
 
     out_banks = []
     claimed = set()
+    contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
+
+    def compact_contact(c):
+        if not isinstance(c, dict):
+            return None
+        return {
+            "website": c.get("website", "") or "",
+            "emails": c.get("emails", []) or [],
+            "phones": c.get("phones", []) or [],
+            "status": c.get("status", "") or "",
+            "fetched_at": c.get("fetched_at", "") or "",
+        }
+
     for b in master.get("banks", []):
         apexes = []
         for d in b.get("apexes", []) or []:
@@ -171,6 +184,7 @@ def main() -> int:
             "web": [w for w in (b.get("websites") or []) if re.match(r"^https?://", w)],
             "hosts": b.get("hosts", 0) or 0,
             "alive": b.get("hosts_alive", 0) or 0,
+            "contact": compact_contact(contacts.get(b.get("id", ""))),
             "apexes": apexes,
         })
 
@@ -186,7 +200,7 @@ def main() -> int:
     others.sort(key=lambda x: x["d"])
 
     out = {
-        "schema": 2,
+        "schema": 3,
         "snapshot": stats.get("snapshot") or master.get("snapshot") or "",
         "banks": out_banks,
         "others": others,
