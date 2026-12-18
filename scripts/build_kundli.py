@@ -359,7 +359,9 @@ def main() -> int:
     {more}
   </section>
   <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census</a> · <a href="../?q={esc(d)}">search {esc(d)}</a> · <a href="../review.html">review queue</a></p>
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankregistry/count" async src="https://ocitwo.hen-economy.ts.net/bankregistry/count.js"></script>
 </body>
 </html>
 """
@@ -566,8 +568,10 @@ def build_index(banks, master, snapshot):
   {''.join(sections)}
   {other_section}
   <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census explorer</a> · <a href="../?tab=bank">find your bank</a> · <a href="../review.html">review queue</a></p>
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script>{js}</script>
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankregistry/count" async src="https://ocitwo.hen-economy.ts.net/bankregistry/count.js"></script>
 </body>
 </html>
 """

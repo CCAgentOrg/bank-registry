@@ -48,7 +48,10 @@ PAGE = """<!doctype html>
 <main class="kwrap">
 {body}
 <p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a></p>
-</main></body></html>
+<p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+</main>
+<script data-goatcounter="https://ocitwo.hen-economy.ts.net/bankregistry/count" async src="https://ocitwo.hen-economy.ts.net/bankregistry/count.js"></script>
+</body></html>
 """
 
 
