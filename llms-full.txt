@@ -1,29 +1,29 @@
 bank.in Birth & Death Registry — full digest
 ==============================================
 
-Snapshot: 2026-12-17
+Snapshot: 2026-12-18
 Site: https://bankregistry.cashlessconsumer.in/
 Publisher: CashlessConsumer (https://cashlessconsumer.in/)
 Source repo: https://github.com/CCAgentOrg/bank-registry
 
 TOTALS
   apex banks: 1,613
-  registered: 1,574
-  delegated: 1,571
+  registered: 1,577
+  delegated: 1,572
   DNSSEC-signed: 266 (16.9% of registered)
-  hosts: 18,181
-  alive: 10,507
-  silent: 7,518
-  dead: 156
-  https: 3,544
-  our_dns: 4,532
-  up_live: 10,305
+  hosts: 18,230
+  alive: 10,549
+  silent: 7,524
+  dead: 157
+  https: 3,549
+  our_dns: 4,540
+  up_live: 10,354
 
 REPORTS
-  DNSSEC: 266/1,574 signed (16.9%)
+  DNSSEC: 266/1,577 signed (16.9%)
   Signed by institution type:
     O-UCB: 90/623 (14.4%)
-    unmapped: 63/392 (16.1%)
+    unmapped: 63/395 (15.9%)
     DCCB: 4/297 (1.3%)
     Private: 52/66 (78.8%)
     S-UCB: 11/52 (21.2%)
@@ -36,7 +36,7 @@ REPORTS
     LAB: 0/3 (0.0%)
   Largest unsigned zones:
     axis.bank.in — 661 hosts (Private)
-    indusind.bank.in — 535 hosts (Private)
+    indusind.bank.in — 541 hosts (Private)
     deutsche.bank.in — 182 hosts (Foreign)
     southindianbank.bank.in — 143 hosts (Private)
     bankofbaroda.bank.in — 117 hosts (PSB)
@@ -45,21 +45,21 @@ REPORTS
     hsbc.bank.in — 86 hosts (Foreign)
     sc.bank.in — 83 hosts (Foreign)
     karnatakagb.bank.in — 72 hosts (RRB)
-  Test/UAT estates: 2,006 hosts across 127 banks
+  Test/UAT estates: 2,014 hosts across 127 banks
   Top banks:
-    hdfcuat.bank.in: 216
+    hdfcuat.bank.in: 217
     axis.bank.in: 159
     icici.bank.in: 155
     sbiuat.bank.in: 131
-    idfcfirst.bank.in: 111
-    yesuat.bank.in: 88
+    idfcfirst.bank.in: 110
+    yesuat.bank.in: 93
+    indianbankuat.bank.in: 90
     pnbuat.bank.in: 87
-    indianbankuat.bank.in: 87
     kvbuat.bank.in: 57
     kotakuat.bank.in: 46
     deutsche.bank.in: 45
-    equitasuat.bank.in: 43
-  HTTPS gap: 988 of 4,532 probed hosts across 226 banks
+    equitasuat.bank.in: 42
+  HTTPS gap: 991 of 4,540 probed hosts across 227 banks
   Top banks:
     axis.bank.in: 72
     sbiuat.bank.in: 57
@@ -73,16 +73,16 @@ REPORTS
     canarabank.bank.in: 25
     idbi.bank.in: 21
     federal.bank.in: 21
-  Default hosting hostnames: 869 hosts across 437 banks
+  Default hosting hostnames: 870 hosts across 437 banks
   Top prefixes:
-    mail: 412
+    mail: 411
     webmail: 143
     cpanel: 66
-    webdisk: 53
+    webdisk: 54
     cpcontacts: 51
     cpcalendars: 50
     autodiscover: 46
-    autoconfig: 22
+    autoconfig: 23
     smtp: 13
     pop: 11
   Top banks:
@@ -104,10 +104,10 @@ REPORTS
     kbsbank.bank.in (LAB, 24 hosts): no DNSSEC; 4 test hosts; 3 no HTTPS; 8 default hostnames
     burdwanccb.bank.in (DCCB, 23 hosts): no DNSSEC; 2 test hosts; 3 no HTTPS; 7 default hostnames
     kerala.bank.in (SCB, 8 hosts): no DNSSEC; 1 test hosts; 1 no HTTPS; 1 default hostnames
-    icici.bank.in (Private, 1067 hosts): 155 test hosts; 54 no HTTPS; 1 default hostnames
+    icici.bank.in (Private, 1068 hosts): 155 test hosts; 54 no HTTPS; 1 default hostnames
     axis.bank.in (Private, 661 hosts): no DNSSEC; 159 test hosts; 72 no HTTPS
-    indusind.bank.in (Private, 535 hosts): no DNSSEC; 39 test hosts; 15 no HTTPS
-    idfcfirst.bank.in (Private, 392 hosts): 111 test hosts; 10 no HTTPS; 1 default hostnames
+    indusind.bank.in (Private, 541 hosts): no DNSSEC; 39 test hosts; 16 no HTTPS
+    idfcfirst.bank.in (Private, 392 hosts): 110 test hosts; 10 no HTTPS; 1 default hostnames
     idbi.bank.in (Private, 346 hosts): 23 test hosts; 21 no HTTPS; 1 default hostnames
     centralbank.bank.in (PSB, 256 hosts): 30 test hosts; 1 no HTTPS; 1 default hostnames
     deutsche.bank.in (Foreign, 182 hosts): no DNSSEC; 45 test hosts; 1 no HTTPS
@@ -135,21 +135,21 @@ ACTIVE-BANK MASTER
 
 TRIVIA
   oldest: {"d": "pnbuat.bank.in", "c": "2025-06-25"}
-  newest: {"d": "muslim.bank.in", "c": "2026-12-07"}
-  biggest_estate: {"d": "icici.bank.in", "n": 1067}
+  newest: {"d": "kalwanmerchant.bank.in", "c": "2026-12-14"}
+  biggest_estate: {"d": "icici.bank.in", "n": 1068}
   longest_hostname: {"d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in", "n": 57}
   median_hosts_per_bank: 3
-  single_host_banks: 227
-  silent_banks: 91
-  in_zone_ns: 1571
-  known_created: 1572
+  single_host_banks: 225
+  silent_banks: 89
+  in_zone_ns: 1572
+  known_created: 1575
   known_created_missing: 2
-  ghost_apexes (22): 032sbm.bank.in, 740046-balangirdccb.bank.in, 744615-sambalpurdccb.bank.in, 746622-nayagarhdccb.bank.in, 746623-boudhccb.bank.in, 747644-kovvurcoopurban.bank.in, ajack.bank.in, api.bank.in, avva.bank.in, bagalkotdcc.bank.in, bapujibank.bank.in, chiasolapursocial.bank.in, comko.bank.in, internal.bank.in, janaseva.bank.in, kalwanmerchant.bank.in, ml2.bank.in, payout.bank.in, ranipetucb.bank.in, tpcbl.bank.in
-  ours_only_apexes (17): ausmallfinance.bank.in, b.bank.in, bailhongalmerchants.bank.in, bobrrb.bank.in, corp.bank.in, dcbbank.bank.in, dharmapuritcb.bank.in, emailg.bank.in, erodecub.bank.in, excellent.bank.in, indian.bank.in, issmco.bank.in, karurvysyabank.bank.in, msmnsb.bank.in, priyadarshini.bank.in, raverpeoples.bank.in, rblbank.bank.in
+  ghost_apexes (20): 032sbm.bank.in, 740046-balangirdccb.bank.in, 744615-sambalpurdccb.bank.in, 746622-nayagarhdccb.bank.in, 746623-boudhccb.bank.in, 747644-kovvurcoopurban.bank.in, ajack.bank.in, api.bank.in, avva.bank.in, bagalkotdcc.bank.in, bapujibank.bank.in, chiasolapursocial.bank.in, comko.bank.in, excellent.bank.in, internal.bank.in, janaseva.bank.in, ml2.bank.in, payout.bank.in, u003epayout.bank.in, www.bank.in
+  ours_only_apexes (16): ausmallfinance.bank.in, b.bank.in, bailhongalmerchants.bank.in, bobrrb.bank.in, corp.bank.in, dcbbank.bank.in, dharmapuritcb.bank.in, emailg.bank.in, erodecub.bank.in, indian.bank.in, issmco.bank.in, karurvysyabank.bank.in, msmnsb.bank.in, priyadarshini.bank.in, raverpeoples.bank.in, rblbank.bank.in
   up_only_apexes (10): easf.bank.in, hdfcbk.bank.in, indusinds.bank.in, iobuat.bank.in, jpbuat.bank.in, kalyan.bank.in, kalyanjanatauat.bank.in, kotakapis.bank.in, kucblho.bank.in, rcub.bank.in
 
 TOP HOSTNAME PREFIXES
-  ['www', 4838]
+  ['www', 4854]
   ['mail', 708]
   ['webmail', 216]
   ['cpanel', 119]
@@ -158,19 +158,19 @@ TOP HOSTNAME PREFIXES
   ['uat', 107]
   ['cpcalendars', 104]
   ['autodiscover', 103]
-  ['api', 97]
+  ['api', 98]
   ['netbanking', 91]
   ['gscneftrtgs', 80]
-  ['autoconfig', 69]
+  ['autoconfig', 70]
   ['admin', 55]
   ['emandate', 53]
   ['ipv6', 46]
   ['whm', 46]
   ['ns1', 40]
+  ['vkyc', 40]
   ['delivery', 39]
-  ['vkyc', 39]
   ['enach', 38]
-  ['inb', 36]
+  ['inb', 38]
   ['vps', 35]
   ['ns2', 34]
 
