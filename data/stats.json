@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-19",
+ "snapshot": "2026-12-20",
  "sources": [
   "bank-in-domains master probe ledger (CCAgentOrg/bank-in-domains)",
   "captn3m0/bank.in hostnames.txt + hostnames-live.txt + domains.csv"
@@ -7,19 +7,19 @@
  "totals": {
   "banks": 1614,
   "banks_registered": 1578,
-  "banks_delegated": 1572,
-  "banks_signed": 266,
+  "banks_delegated": 1573,
+  "banks_signed": 267,
   "banks_with_hosts": 1605,
-  "hosts": 18253,
-  "alive": 10546,
-  "dead": 166,
-  "silent": 7541,
-  "https": 3558,
-  "our_dns": 4554,
-  "up_live": 10355,
-  "ours_dns_not_up": 357,
-  "up_live_not_ours": 6158,
-  "titles": 1945
+  "hosts": 18300,
+  "alive": 10579,
+  "dead": 169,
+  "silent": 7552,
+  "https": 3562,
+  "our_dns": 4560,
+  "up_live": 10393,
+  "ours_dns_not_up": 355,
+  "up_live_not_ours": 6188,
+  "titles": 1949
  },
  "births_by_month": [
   {
@@ -126,13 +126,13 @@
   },
   {
    "m": "2026-12",
-   "n": 448
+   "n": 461
   }
  ],
  "top_prefixes": [
   [
    "www",
-   4860
+   4870
   ],
   [
    "mail",
@@ -140,7 +140,7 @@
   ],
   [
    "webmail",
-   216
+   217
   ],
   [
    "cpanel",
@@ -168,11 +168,11 @@
   ],
   [
    "api",
-   98
+   99
   ],
   [
    "netbanking",
-   92
+   93
   ],
   [
    "gscneftrtgs",
@@ -200,7 +200,7 @@
   ],
   [
    "ns1",
-   40
+   41
   ],
   [
    "vkyc",
@@ -211,20 +211,20 @@
    39
   ],
   [
+   "inb",
+   39
+  ],
+  [
    "enach",
    38
   ],
   [
-   "inb",
-   38
+   "ns2",
+   35
   ],
   [
    "vps",
    35
-  ],
-  [
-   "ns2",
-   34
   ]
  ],
  "top_registrants": [
@@ -312,7 +312,7 @@
  "status_codes": [
   [
    "200",
-   2305
+   2308
   ],
   [
    "403",
@@ -320,7 +320,7 @@
   ],
   [
    "404",
-   324
+   325
   ],
   [
    "503",
@@ -367,7 +367,7 @@
   },
   "biggest_estate": {
    "d": "icici.bank.in",
-   "n": 1068
+   "n": 1075
   },
   "longest_hostname": {
    "d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in",
@@ -394,10 +394,6 @@
     "n": 8
    },
    {
-    "d": "bccbbundi.bank.in",
-    "n": 4
-   },
-   {
     "d": "jucobl.bank.in",
     "n": 4
    },
@@ -411,6 +407,10 @@
    },
    {
     "d": "dhanuat.bank.in",
+    "n": 3
+   },
+   {
+    "d": "noble.bank.in",
     "n": 3
    },
    {
@@ -443,6 +443,7 @@
    "internal.bank.in",
    "janaseva.bank.in",
    "ml2.bank.in",
+   "mscu.bank.in",
    "payout.bank.in",
    "u003epayout.bank.in",
    "www.bank.in"
@@ -460,7 +461,6 @@
    "indian.bank.in",
    "issmco.bank.in",
    "karurvysyabank.bank.in",
-   "mscu.bank.in",
    "msmnsb.bank.in",
    "priyadarshini.bank.in",
    "raverpeoples.bank.in",
@@ -477,7 +477,7 @@
    "kotakapis.bank.in",
    "kucblho.bank.in"
   ],
-  "in_zone_ns": 1572,
+  "in_zone_ns": 1573,
   "known_created": 1576,
   "known_created_missing": 2
  }
