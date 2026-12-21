@@ -1,6 +1,6 @@
 metric,value
-reports.date,2026-12-20
-reports.dnssec.registered,1578
+reports.date,2026-12-21
+reports.dnssec.registered,1579
 reports.dnssec.signed,267
 reports.dnssec.pct,16.9
 reports.dnssec.by_type[O-UCB].type,O-UCB
@@ -8,7 +8,7 @@ reports.dnssec.by_type[O-UCB].n,623
 reports.dnssec.by_type[O-UCB].signed,90
 reports.dnssec.by_type[O-UCB].pct,14.4
 reports.dnssec.by_type[unmapped].type,unmapped
-reports.dnssec.by_type[unmapped].n,396
+reports.dnssec.by_type[unmapped].n,397
 reports.dnssec.by_type[unmapped].signed,63
 reports.dnssec.by_type[unmapped].pct,15.9
 reports.dnssec.by_type[DCCB].type,DCCB
@@ -96,7 +96,7 @@ reports.dnssec.largest_unsigned[mpgb.bank.in].t,
 reports.dnssec.largest_unsigned[jpmorgan.bank.in].d,jpmorgan.bank.in
 reports.dnssec.largest_unsigned[jpmorgan.bank.in].h,47
 reports.dnssec.largest_unsigned[jpmorgan.bank.in].t,Foreign
-reports.dnssec.unsigned_banks,1311
+reports.dnssec.unsigned_banks,1312
 reports.testestates.hosts,2019
 reports.testestates.banks,127
 reports.testestates.top[hdfcuat.bank.in].d,hdfcuat.bank.in
@@ -163,7 +163,7 @@ reports.httpsgap.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.httpsgap.top[hdfcuat.bank.in].n,18
 reports.httpsgap.top[hdfc.bank.in].d,hdfc.bank.in
 reports.httpsgap.top[hdfc.bank.in].n,17
-reports.hosting.hosts,867
+reports.hosting.hosts,869
 reports.hosting.banks,437
 reports.hosting.top[mrb.bank.in].d,mrb.bank.in
 reports.hosting.top[mrb.bank.in].n,12
@@ -196,9 +196,9 @@ reports.hosting.top[theadc.bank.in].n,8
 reports.hosting.top[dcbtehri.bank.in].d,dcbtehri.bank.in
 reports.hosting.top[dcbtehri.bank.in].n,7
 reports.hosting.prefixes[mail].p,mail
-reports.hosting.prefixes[mail].n,409
+reports.hosting.prefixes[mail].n,410
 reports.hosting.prefixes[webmail].p,webmail
-reports.hosting.prefixes[webmail].n,142
+reports.hosting.prefixes[webmail].n,143
 reports.hosting.prefixes[cpanel].p,cpanel
 reports.hosting.prefixes[cpanel].n,66
 reports.hosting.prefixes[webdisk].p,webdisk
@@ -1310,10 +1310,10 @@ reports.comparison[O-UCB].caa,7.7
 reports.comparison[O-UCB].ipv6,7.1
 reports.comparison[O-UCB].hsts,100.0
 reports.comparison[unmapped].type,unmapped
-reports.comparison[unmapped].n,396
+reports.comparison[unmapped].n,397
 reports.comparison[unmapped].dnssec,15.9
 reports.comparison[unmapped].dmarc_reject,34.8
-reports.comparison[unmapped].spf_strict,35.1
+reports.comparison[unmapped].spf_strict,35.0
 reports.comparison[unmapped].mta_sts,0.8
 reports.comparison[unmapped].caa,7.8
 reports.comparison[unmapped].ipv6,5.8
@@ -1502,7 +1502,7 @@ reports.hall_of_shame[umcb.bank.in].t,O-UCB
 reports.hall_of_shame[umcb.bank.in].n,6
 reports.hall_of_shame[umcb.bank.in].signals,"no DNSSEC,DMARC none,no MTA-STS,SPF weak,weak header grade,expired cert"
 reports.clean_count,6
-reports.scored_count,1569
+reports.scored_count,1570
 reports.benchmark.banks_main.caa,25.0
 reports.benchmark.banks_main.dmarc_reject,90.0
 reports.benchmark.banks_main.dnssec_signed,55.0
