@@ -30,7 +30,7 @@
 "hdfc.bank.in"
 ],
 "hosts": 1368,
-"hosts_alive": 498,
+"hosts_alive": 499,
 "first_seen": "2025-07-01",
 "status": "active",
 "rbi_name": "HDFC Bank Limited"
@@ -117,8 +117,8 @@
 "https://www.axis.bank.in/",
 "axis.bank.in"
 ],
-"hosts": 683,
-"hosts_alive": 517,
+"hosts": 688,
+"hosts_alive": 516,
 "first_seen": "2025-07-03",
 "status": "active",
 "rbi_name": "Axis Bank Limited"
@@ -150,7 +150,7 @@
 "kotak.bank.in"
 ],
 "hosts": 621,
-"hosts_alive": 237,
+"hosts_alive": 238,
 "first_seen": "2025-08-19",
 "status": "active",
 "rbi_name": "Kotak Mahindra Bank Limited"
@@ -178,8 +178,8 @@
 "https://www.indusind.bank.in/",
 "indusind.bank.in"
 ],
-"hosts": 541,
-"hosts_alive": 191,
+"hosts": 544,
+"hosts_alive": 192,
 "first_seen": "2025-07-21",
 "status": "active",
 "rbi_name": "IndusInd Bank Limited"
@@ -244,7 +244,7 @@
 "pnb.bank.in"
 ],
 "hosts": 388,
-"hosts_alive": 231,
+"hosts_alive": 233,
 "first_seen": "2025-06-25",
 "status": "active",
 "rbi_name": "Punjab National Bank"
@@ -272,7 +272,7 @@
 "https://www.federal.bank.in/",
 "federal.bank.in"
 ],
-"hosts": 382,
+"hosts": 387,
 "hosts_alive": 170,
 "first_seen": "2025-07-04",
 "status": "active",
@@ -327,7 +327,7 @@
 "bankofindia.bank.in"
 ],
 "hosts": 342,
-"hosts_alive": 132,
+"hosts_alive": 123,
 "first_seen": "2025-07-18",
 "status": "active",
 "rbi_name": "Bank of India"
@@ -388,7 +388,7 @@
 "au.bank.in"
 ],
 "hosts": 303,
-"hosts_alive": 211,
+"hosts_alive": 210,
 "first_seen": "2025-07-09",
 "status": "active",
 "rbi_name": "Au Small Finance Bank Limited"
@@ -418,7 +418,7 @@
 "yes.bank.in"
 ],
 "hosts": 288,
-"hosts_alive": 197,
+"hosts_alive": 196,
 "first_seen": "2025-07-24",
 "status": "active",
 "rbi_name": "YES Bank Limited"
@@ -540,8 +540,8 @@
 "https://cityunionbank.bank.in/",
 "cityunionbank.bank.in"
 ],
-"hosts": 209,
-"hosts_alive": 95,
+"hosts": 212,
+"hosts_alive": 96,
 "first_seen": "2025-07-30",
 "status": "active",
 "rbi_name": "City Union Bank Limited"
@@ -600,8 +600,8 @@
 "https://www.southindianbank.bank.in/",
 "southindianbank.bank.in"
 ],
-"hosts": 194,
-"hosts_alive": 97,
+"hosts": 195,
+"hosts_alive": 98,
 "first_seen": "2025-07-29",
 "status": "active",
 "rbi_name": "South Indian Bank Limited"
@@ -716,7 +716,7 @@
 "https://www.ujjivansfb.bank.in/",
 "ujjivansfb.bank.in"
 ],
-"hosts": 143,
+"hosts": 149,
 "hosts_alive": 51,
 "first_seen": "2025-09-01",
 "status": "active",
@@ -750,7 +750,7 @@
 "https://www.karnatakabank.bank.in/",
 "karnatakabank.bank.in"
 ],
-"hosts": 129,
+"hosts": 130,
 "hosts_alive": 58,
 "first_seen": "2025-09-16",
 "status": "active",
@@ -866,8 +866,8 @@
 "https://www.rbl.bank.in/",
 "rbl.bank.in"
 ],
-"hosts": 105,
-"hosts_alive": 76,
+"hosts": 108,
+"hosts_alive": 78,
 "first_seen": "2025-09-25",
 "status": "active",
 "rbi_name": "RBL Bank Limited"
@@ -1262,7 +1262,7 @@
 "kgb.bank.in"
 ],
 "hosts": 67,
-"hosts_alive": 40,
+"hosts_alive": 41,
 "first_seen": "2025-07-31",
 "status": "active",
 "rbi_name": "Kerala Grameena Bank"
@@ -1295,6 +1295,33 @@
 "rbi_name": "Fino Payments Bank Limited"
 },
 {
+"id": "sbm-bank-india-limited-subsidiary-of-sbm-group",
+"name": "SBM Bank (India) Limited (Subsidiary of SBM Group)*",
+"aliases": [
+"SBM Bank"
+],
+"category": "foreign",
+"category_label": "Foreign Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"STCB"
+],
+"ifsc_branches": 4,
+"ifsc_states": {},
+"apexes": [
+"sbm.bank.in"
+],
+"websites": [
+"https://www.sbm.bank.in/",
+"sbm.bank.in"
+],
+"hosts": 52,
+"hosts_alive": 33,
+"first_seen": "2025-09-04",
+"status": "active",
+"rbi_name": "SBM Bank (India) Limited (Subsidiary of SBM Group)*"
+},
+{
 "id": "citibank-n-a",
 "name": "Citibank N.A",
 "aliases": [
@@ -1324,33 +1351,6 @@
 "rbi_name": "Citibank N.A"
 },
 {
-"id": "sbm-bank-india-limited-subsidiary-of-sbm-group",
-"name": "SBM Bank (India) Limited (Subsidiary of SBM Group)*",
-"aliases": [
-"SBM Bank"
-],
-"category": "foreign",
-"category_label": "Foreign Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"STCB"
-],
-"ifsc_branches": 4,
-"ifsc_states": {},
-"apexes": [
-"sbm.bank.in"
-],
-"websites": [
-"https://www.sbm.bank.in/",
-"sbm.bank.in"
-],
-"hosts": 51,
-"hosts_alive": 32,
-"first_seen": "2025-09-04",
-"status": "active",
-"rbi_name": "SBM Bank (India) Limited (Subsidiary of SBM Group)*"
-},
-{
 "id": "madhya-pradesh-gramin-bank",
 "name": "Madhya Pradesh Gramin Bank",
 "aliases": [
@@ -1374,7 +1374,7 @@
 "mpgb.bank.in"
 ],
 "hosts": 49,
-"hosts_alive": 14,
+"hosts_alive": 15,
 "first_seen": "2025-08-12",
 "status": "active",
 "rbi_name": "Madhya Pradesh Gramin Bank"
@@ -1403,8 +1403,8 @@
 "https://www.uco.bank.in/",
 "uco.bank.in"
 ],
-"hosts": 48,
-"hosts_alive": 47,
+"hosts": 49,
+"hosts_alive": 48,
 "first_seen": "2025-08-29",
 "status": "active",
 "rbi_name": "UCO Bank"
@@ -1457,11 +1457,38 @@
 "arunachalapexbank.bank.in"
 ],
 "websites": [],
-"hosts": 45,
+"hosts": 47,
 "hosts_alive": 37,
 "first_seen": "2025-10-08",
 "status": "active",
 "rbi_name": "The Arunachal Pradesh State co-operative Apex Bank Ltd"
+},
+{
+"id": "nsdl-payments-bank-limited",
+"name": "NSDL Payments Bank Limited",
+"aliases": [
+"NSDL Payments Bank"
+],
+"category": "pb",
+"category_label": "Payments Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"NSPB"
+],
+"ifsc_branches": 4,
+"ifsc_states": {},
+"apexes": [
+"nsdlpayments.bank.in"
+],
+"websites": [
+"https://nsdlpayments.bank.in/",
+"nsdlpayments.bank.in"
+],
+"hosts": 44,
+"hosts_alive": 20,
+"first_seen": "2025-10-07",
+"status": "active",
+"rbi_name": "NSDL Payments Bank Limited"
 },
 {
 "id": "tripura-gramin-bank",
@@ -1493,31 +1520,34 @@
 "rbi_name": "Tripura Gramin Bank"
 },
 {
-"id": "nsdl-payments-bank-limited",
-"name": "NSDL Payments Bank Limited",
+"id": "haryana-gramin-bank",
+"name": "Haryana Gramin Bank",
 "aliases": [
-"NSDL Payments Bank"
+"SARVA HARYANA GRAMIN BANK",
+"Sarva Haryana Gramin Bank"
 ],
-"category": "pb",
-"category_label": "Payments Bank",
+"category": "rrb",
+"category_label": "Regional Rural Bank",
 "rbi_listed": true,
 "ifsc_codes": [
-"NSPB"
+"HGBX"
 ],
-"ifsc_branches": 4,
+"ifsc_branches": 1,
 "ifsc_states": {},
 "apexes": [
-"nsdlpayments.bank.in"
+"hgb.bank.in",
+"shgb.bank.in",
+"shgbuat.bank.in"
 ],
 "websites": [
-"https://nsdlpayments.bank.in/",
-"nsdlpayments.bank.in"
+"http://www.shgb.bank.in/",
+"shgb.bank.in"
 ],
-"hosts": 42,
-"hosts_alive": 20,
-"first_seen": "2025-10-07",
+"hosts": 39,
+"hosts_alive": 18,
+"first_seen": "2025-08-07",
 "status": "active",
-"rbi_name": "NSDL Payments Bank Limited"
+"rbi_name": "Haryana Gramin Bank"
 },
 {
 "id": "jio-payments-bank-limited",
@@ -1540,7 +1570,7 @@
 ],
 "websites": [],
 "hosts": 39,
-"hosts_alive": 18,
+"hosts_alive": 17,
 "first_seen": "2025-08-28",
 "status": "active",
 "rbi_name": "Jio Payments Bank Limited"
@@ -1572,36 +1602,6 @@
 "first_seen": "2025-09-09",
 "status": "active",
 "rbi_name": "Tamil Nadu Grama Bank"
-},
-{
-"id": "haryana-gramin-bank",
-"name": "Haryana Gramin Bank",
-"aliases": [
-"SARVA HARYANA GRAMIN BANK",
-"Sarva Haryana Gramin Bank"
-],
-"category": "rrb",
-"category_label": "Regional Rural Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"HGBX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"hgb.bank.in",
-"shgb.bank.in",
-"shgbuat.bank.in"
-],
-"websites": [
-"http://www.shgb.bank.in/",
-"shgb.bank.in"
-],
-"hosts": 38,
-"hosts_alive": 17,
-"first_seen": "2025-08-07",
-"status": "active",
-"rbi_name": "Haryana Gramin Bank"
 },
 {
 "id": "meghalaya-rural-bank",
@@ -1709,7 +1709,7 @@
 ],
 "websites": [],
 "hosts": 31,
-"hosts_alive": 20,
+"hosts_alive": 21,
 "first_seen": "2025-07-15",
 "status": "active"
 },
@@ -2578,6 +2578,35 @@
 "status": "active"
 },
 {
+"id": "bnp-paribas",
+"name": "BNP Paribas",
+"aliases": [
+"BNP PARIBAS",
+"BNP Paribas Bank"
+],
+"category": "foreign",
+"category_label": "Foreign Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"BNPA"
+],
+"ifsc_branches": 10,
+"ifsc_states": {},
+"apexes": [
+"bnpparibas.bank.in",
+"bnpparibasuat.bank.in"
+],
+"websites": [
+"https://www.bnpparibas.bank.in/en/",
+"bnpparibas.bank.in"
+],
+"hosts": 18,
+"hosts_alive": 16,
+"first_seen": "2025-08-25",
+"status": "active",
+"rbi_name": "BNP Paribas"
+},
+{
 "id": "bank-of-america-national-association",
 "name": "Bank of America National Association",
 "aliases": [
@@ -2628,35 +2657,6 @@
 "hosts_alive": 4,
 "first_seen": "2026-06-23",
 "status": "active"
-},
-{
-"id": "bnp-paribas",
-"name": "BNP Paribas",
-"aliases": [
-"BNP PARIBAS",
-"BNP Paribas Bank"
-],
-"category": "foreign",
-"category_label": "Foreign Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"BNPA"
-],
-"ifsc_branches": 10,
-"ifsc_states": {},
-"apexes": [
-"bnpparibas.bank.in",
-"bnpparibasuat.bank.in"
-],
-"websites": [
-"https://www.bnpparibas.bank.in/en/",
-"bnpparibas.bank.in"
-],
-"hosts": 17,
-"hosts_alive": 16,
-"first_seen": "2025-08-25",
-"status": "active",
-"rbi_name": "BNP Paribas"
 },
 {
 "id": "darussalam-co-operative-urban-bank",
@@ -4249,6 +4249,29 @@
 "status": "active"
 },
 {
+"id": "nasik-merchants-co-operative-bank",
+"name": "Nasik Merchants Co-operative Bank",
+"aliases": [
+"THE NASIK MERCHANTS COOPERATIVE BANK LTD NASHIK"
+],
+"category": "ucb-s",
+"category_label": "Scheduled Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"NMCB"
+],
+"ifsc_branches": 81,
+"ifsc_states": {},
+"apexes": [
+"namcobank.bank.in"
+],
+"websites": [],
+"hosts": 11,
+"hosts_alive": 11,
+"first_seen": "2025-10-16",
+"status": "active"
+},
+{
 "id": "nilgiris-district-central-co-operative-bank",
 "name": "Nilgiris District Central Co-operative Bank",
 "aliases": [
@@ -4830,29 +4853,6 @@
 "hosts": 10,
 "hosts_alive": 2,
 "first_seen": "2025-09-09",
-"status": "active"
-},
-{
-"id": "nasik-merchants-co-operative-bank",
-"name": "Nasik Merchants Co-operative Bank",
-"aliases": [
-"THE NASIK MERCHANTS COOPERATIVE BANK LTD NASHIK"
-],
-"category": "ucb-s",
-"category_label": "Scheduled Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"NMCB"
-],
-"ifsc_branches": 81,
-"ifsc_states": {},
-"apexes": [
-"namcobank.bank.in"
-],
-"websites": [],
-"hosts": 10,
-"hosts_alive": 10,
-"first_seen": "2025-10-16",
 "status": "active"
 },
 {
@@ -7224,6 +7224,31 @@
 "status": "active"
 },
 {
+"id": "the-rajasthan-state-co-operative-bank-ltd",
+"name": "The Rajasthan State Co-operative Bank Ltd",
+"aliases": [
+"Rajasthan State Co-operative Bank",
+"THE RAJASTHAN STATE COOPERATIVE BANK"
+],
+"category": "scb",
+"category_label": "State Co-operative Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"RSCB"
+],
+"ifsc_branches": 473,
+"ifsc_states": {},
+"apexes": [
+"rscb.bank.in"
+],
+"websites": [],
+"hosts": 7,
+"hosts_alive": 7,
+"first_seen": "2025-10-23",
+"status": "active",
+"rbi_name": "The Rajasthan State Co-operative Bank Ltd"
+},
+{
 "id": "united-overseas-bank-limited",
 "name": "United Overseas Bank Limited",
 "aliases": [
@@ -7726,6 +7751,29 @@
 "status": "active"
 },
 {
+"id": "jila-kendriya-bank-maryadit-khargone",
+"name": "Jila Kendriya Bank Maryadit Khargone",
+"aliases": [
+"JILA SAHKARI KENDRIYA BANK MARYADIT KHARGONE"
+],
+"category": "dccb",
+"category_label": "District Central Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"JKHX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"dccbkhargone.bank.in"
+],
+"websites": [],
+"hosts": 6,
+"hosts_alive": 6,
+"first_seen": "2025-10-21",
+"status": "active"
+},
+{
 "id": "lic-of-india-staff-co-operative-urban-bank-ltd",
 "name": "LIC of India Staff Co-operative Urban Bank Ltd",
 "aliases": [],
@@ -8171,7 +8219,7 @@
 ],
 "websites": [],
 "hosts": 6,
-"hosts_alive": 6,
+"hosts_alive": 5,
 "first_seen": "2025-12-18",
 "status": "active"
 },
@@ -8420,31 +8468,6 @@
 "hosts_alive": 5,
 "first_seen": "2025-12-30",
 "status": "active"
-},
-{
-"id": "the-rajasthan-state-co-operative-bank-ltd",
-"name": "The Rajasthan State Co-operative Bank Ltd",
-"aliases": [
-"Rajasthan State Co-operative Bank",
-"THE RAJASTHAN STATE COOPERATIVE BANK"
-],
-"category": "scb",
-"category_label": "State Co-operative Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"RSCB"
-],
-"ifsc_branches": 473,
-"ifsc_states": {},
-"apexes": [
-"rscb.bank.in"
-],
-"websites": [],
-"hosts": 6,
-"hosts_alive": 6,
-"first_seen": "2025-10-23",
-"status": "active",
-"rbi_name": "The Rajasthan State Co-operative Bank Ltd"
 },
 {
 "id": "the-trivandrum-co-operative-urban-bank-limited",
@@ -9482,29 +9505,6 @@
 "status": "active"
 },
 {
-"id": "jila-kendriya-bank-maryadit-khargone",
-"name": "Jila Kendriya Bank Maryadit Khargone",
-"aliases": [
-"JILA SAHKARI KENDRIYA BANK MARYADIT KHARGONE"
-],
-"category": "dccb",
-"category_label": "District Central Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"JKHX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"dccbkhargone.bank.in"
-],
-"websites": [],
-"hosts": 5,
-"hosts_alive": 5,
-"first_seen": "2025-10-21",
-"status": "active"
-},
-{
 "id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
 "name": "Jila Sahakari Kendriya Bank Maryadit Balaghat",
 "aliases": [
@@ -9779,6 +9779,25 @@
 "hosts": 5,
 "hosts_alive": 4,
 "first_seen": "2026-01-20",
+"status": "active"
+},
+{
+"id": "krishna-pattana-sahakar-bank-niyamitha",
+"name": "Krishna Pattana Sahakar Bank Niyamitha",
+"aliases": [],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [],
+"ifsc_branches": 0,
+"ifsc_states": {},
+"apexes": [
+"krishnabankshahapur.bank.in"
+],
+"websites": [],
+"hosts": 5,
+"hosts_alive": 5,
+"first_seen": "2026-02-11",
 "status": "active"
 },
 {
@@ -10800,6 +10819,29 @@
 "status": "active"
 },
 {
+"id": "vallabh-vidyanagar-commercial-bank",
+"name": "Vallabh Vidyanagar Commercial Bank",
+"aliases": [
+"THE VALLABH VIDYANAGAR COMMERCIAL COOPERATIVE BANK LTD"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"VVCX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"vvcc.bank.in"
+],
+"websites": [],
+"hosts": 5,
+"hosts_alive": 4,
+"first_seen": "2025-11-14",
+"status": "active"
+},
+{
 "id": "vidarbha-merchants-urban-co-operative-bank",
 "name": "Vidarbha Merchants Urban Co-operative Bank",
 "aliases": [
@@ -11003,7 +11045,7 @@
 ],
 "websites": [],
 "hosts": 4,
-"hosts_alive": 4,
+"hosts_alive": 3,
 "first_seen": "2025-10-27",
 "status": "active"
 },
@@ -13794,29 +13836,6 @@
 "status": "active"
 },
 {
-"id": "vallabh-vidyanagar-commercial-bank",
-"name": "Vallabh Vidyanagar Commercial Bank",
-"aliases": [
-"THE VALLABH VIDYANAGAR COMMERCIAL COOPERATIVE BANK LTD"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"VVCX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"vvcc.bank.in"
-],
-"websites": [],
-"hosts": 4,
-"hosts_alive": 3,
-"first_seen": "2025-11-14",
-"status": "active"
-},
-{
 "id": "veraval-mercantile-co-operative-bank",
 "name": "Veraval Mercantile Co-operative Bank",
 "aliases": [
@@ -14595,7 +14614,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 1,
+"hosts_alive": 2,
 "first_seen": "2026-06-10",
 "status": "active"
 },
@@ -17214,27 +17233,8 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 1,
+"hosts_alive": 0,
 "first_seen": "2026-01-01",
-"status": "active"
-},
-{
-"id": "krishna-pattana-sahakar-bank-niyamitha",
-"name": "Krishna Pattana Sahakar Bank Niyamitha",
-"aliases": [],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [],
-"ifsc_branches": 0,
-"ifsc_states": {},
-"apexes": [
-"krishnabankshahapur.bank.in"
-],
-"websites": [],
-"hosts": 3,
-"hosts_alive": 3,
-"first_seen": "2026-02-11",
 "status": "active"
 },
 {
@@ -17883,7 +17883,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 0,
+"hosts_alive": 3,
 "first_seen": "2026-08-21",
 "status": "active"
 },
@@ -19817,7 +19817,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 2,
+"hosts_alive": 3,
 "first_seen": "2026-03-26",
 "status": "active"
 },
@@ -20729,6 +20729,29 @@
 "hosts": 3,
 "hosts_alive": 2,
 "first_seen": "2025-12-05",
+"status": "active"
+},
+{
+"id": "vima-kamgar-co-operative-bank",
+"name": "Vima Kamgar Co-operative Bank",
+"aliases": [
+"VIMA KAMGAR COOPERATIVE BANK LIMITED"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"VKCX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"vimakamgar.bank.in"
+],
+"websites": [],
+"hosts": 3,
+"hosts_alive": 3,
+"first_seen": "2026-04-08",
 "status": "active"
 },
 {
@@ -25853,6 +25876,29 @@
 "status": "active"
 },
 {
+"id": "shree-mahavir-sahakari-bank",
+"name": "Shree Mahavir Sahakari Bank",
+"aliases": [
+"SHREE MAHAVIR SAHAKARI BANK LTD"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"MAVX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"smsbankj.bank.in"
+],
+"websites": [],
+"hosts": 2,
+"hosts_alive": 2,
+"first_seen": "2026-07-23",
+"status": "active"
+},
+{
 "id": "shree-mahesh-co-operative-bank-nashik",
 "name": "Shree Mahesh Co-operative Bank Nashik",
 "aliases": [
@@ -30282,29 +30328,6 @@
 "status": "active"
 },
 {
-"id": "shree-mahavir-sahakari-bank",
-"name": "Shree Mahavir Sahakari Bank",
-"aliases": [
-"SHREE MAHAVIR SAHAKARI BANK LTD"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"MAVX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"smsbankj.bank.in"
-],
-"websites": [],
-"hosts": 1,
-"hosts_alive": 1,
-"first_seen": "2026-07-23",
-"status": "active"
-},
-{
 "id": "shri-bharat-urban-co-operative-bank-jaysingpur",
 "name": "Shri Bharat Urban Co-operative Bank Jaysingpur",
 "aliases": [
@@ -31368,29 +31391,6 @@
 "ifsc_states": {},
 "apexes": [
 "vikasurban.bank.in"
-],
-"websites": [],
-"hosts": 1,
-"hosts_alive": 1,
-"first_seen": "2026-04-08",
-"status": "active"
-},
-{
-"id": "vima-kamgar-co-operative-bank",
-"name": "Vima Kamgar Co-operative Bank",
-"aliases": [
-"VIMA KAMGAR COOPERATIVE BANK LIMITED"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"VKCX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"vimakamgar.bank.in"
 ],
 "websites": [],
 "hosts": 1,
