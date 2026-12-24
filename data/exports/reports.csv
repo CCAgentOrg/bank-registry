@@ -1,5 +1,5 @@
 metric,value
-reports.date,2026-12-23
+reports.date,2026-12-24
 reports.dnssec.registered,1580
 reports.dnssec.signed,267
 reports.dnssec.pct,16.9
@@ -52,7 +52,7 @@ reports.dnssec.by_type[LAB].n,3
 reports.dnssec.by_type[LAB].signed,0
 reports.dnssec.by_type[LAB].pct,0.0
 reports.dnssec.largest_unsigned[axis.bank.in].d,axis.bank.in
-reports.dnssec.largest_unsigned[axis.bank.in].h,667
+reports.dnssec.largest_unsigned[axis.bank.in].h,670
 reports.dnssec.largest_unsigned[axis.bank.in].t,Private
 reports.dnssec.largest_unsigned[indusind.bank.in].d,indusind.bank.in
 reports.dnssec.largest_unsigned[indusind.bank.in].h,544
@@ -78,12 +78,12 @@ reports.dnssec.largest_unsigned[hsbc.bank.in].t,Foreign
 reports.dnssec.largest_unsigned[sc.bank.in].d,sc.bank.in
 reports.dnssec.largest_unsigned[sc.bank.in].h,83
 reports.dnssec.largest_unsigned[sc.bank.in].t,Foreign
+reports.dnssec.largest_unsigned[unionbankofindia.bank.in].d,unionbankofindia.bank.in
+reports.dnssec.largest_unsigned[unionbankofindia.bank.in].h,73
+reports.dnssec.largest_unsigned[unionbankofindia.bank.in].t,PSB
 reports.dnssec.largest_unsigned[karnatakagb.bank.in].d,karnatakagb.bank.in
 reports.dnssec.largest_unsigned[karnatakagb.bank.in].h,72
 reports.dnssec.largest_unsigned[karnatakagb.bank.in].t,RRB
-reports.dnssec.largest_unsigned[unionbankofindia.bank.in].d,unionbankofindia.bank.in
-reports.dnssec.largest_unsigned[unionbankofindia.bank.in].h,71
-reports.dnssec.largest_unsigned[unionbankofindia.bank.in].t,PSB
 reports.dnssec.largest_unsigned[fino.bank.in].d,fino.bank.in
 reports.dnssec.largest_unsigned[fino.bank.in].h,54
 reports.dnssec.largest_unsigned[fino.bank.in].t,PB
@@ -97,8 +97,8 @@ reports.dnssec.largest_unsigned[mpgb.bank.in].d,mpgb.bank.in
 reports.dnssec.largest_unsigned[mpgb.bank.in].h,48
 reports.dnssec.largest_unsigned[mpgb.bank.in].t,
 reports.dnssec.unsigned_banks,1313
-reports.testestates.hosts,2019
-reports.testestates.banks,127
+reports.testestates.hosts,2020
+reports.testestates.banks,126
 reports.testestates.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.testestates.top[hdfcuat.bank.in].n,218
 reports.testestates.top[axis.bank.in].d,axis.bank.in
@@ -129,10 +129,10 @@ reports.testestates.top[dbs.bank.in].d,dbs.bank.in
 reports.testestates.top[dbs.bank.in].n,39
 reports.testestates.top[indusind.bank.in].d,indusind.bank.in
 reports.testestates.top[indusind.bank.in].n,39
-reports.httpsgap.probed,4578
-reports.httpsgap.https,3574
-reports.httpsgap.gap,1004
-reports.httpsgap.banks,234
+reports.httpsgap.probed,4581
+reports.httpsgap.https,3575
+reports.httpsgap.gap,1006
+reports.httpsgap.banks,235
 reports.httpsgap.top[axis.bank.in].d,axis.bank.in
 reports.httpsgap.top[axis.bank.in].n,73
 reports.httpsgap.top[sbiuat.bank.in].d,sbiuat.bank.in
@@ -163,7 +163,7 @@ reports.httpsgap.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.httpsgap.top[hdfcuat.bank.in].n,18
 reports.httpsgap.top[hdfc.bank.in].d,hdfc.bank.in
 reports.httpsgap.top[hdfc.bank.in].n,17
-reports.hosting.hosts,867
+reports.hosting.hosts,868
 reports.hosting.banks,436
 reports.hosting.top[mrb.bank.in].d,mrb.bank.in
 reports.hosting.top[mrb.bank.in].n,12
@@ -196,7 +196,7 @@ reports.hosting.top[theadc.bank.in].n,8
 reports.hosting.top[dcbtehri.bank.in].d,dcbtehri.bank.in
 reports.hosting.top[dcbtehri.bank.in].n,7
 reports.hosting.prefixes[mail].p,mail
-reports.hosting.prefixes[mail].n,409
+reports.hosting.prefixes[mail].n,410
 reports.hosting.prefixes[webmail].p,webmail
 reports.hosting.prefixes[webmail].n,142
 reports.hosting.prefixes[cpanel].p,cpanel
@@ -246,7 +246,7 @@ reports.scoreboard[icici.bank.in].t,Private
 reports.scoreboard[icici.bank.in].n,3
 reports.scoreboard[icici.bank.in].signals,"155 test hosts,54 no HTTPS,1 default hostnames"
 reports.scoreboard[axis.bank.in].d,axis.bank.in
-reports.scoreboard[axis.bank.in].h,667
+reports.scoreboard[axis.bank.in].h,670
 reports.scoreboard[axis.bank.in].t,Private
 reports.scoreboard[axis.bank.in].n,3
 reports.scoreboard[axis.bank.in].signals,"no DNSSEC,161 test hosts,73 no HTTPS"
@@ -261,12 +261,12 @@ reports.scoreboard[idfcfirst.bank.in].t,Private
 reports.scoreboard[idfcfirst.bank.in].n,3
 reports.scoreboard[idfcfirst.bank.in].signals,"108 test hosts,10 no HTTPS,1 default hostnames"
 reports.scoreboard[idbi.bank.in].d,idbi.bank.in
-reports.scoreboard[idbi.bank.in].h,346
+reports.scoreboard[idbi.bank.in].h,350
 reports.scoreboard[idbi.bank.in].t,Private
 reports.scoreboard[idbi.bank.in].n,3
-reports.scoreboard[idbi.bank.in].signals,"23 test hosts,21 no HTTPS,1 default hostnames"
+reports.scoreboard[idbi.bank.in].signals,"25 test hosts,21 no HTTPS,1 default hostnames"
 reports.scoreboard[centralbank.bank.in].d,centralbank.bank.in
-reports.scoreboard[centralbank.bank.in].h,258
+reports.scoreboard[centralbank.bank.in].h,273
 reports.scoreboard[centralbank.bank.in].t,PSB
 reports.scoreboard[centralbank.bank.in].n,3
 reports.scoreboard[centralbank.bank.in].signals,"30 test hosts,1 no HTTPS,1 default hostnames"
@@ -296,7 +296,7 @@ reports.scoreboard[sc.bank.in].t,Foreign
 reports.scoreboard[sc.bank.in].n,3
 reports.scoreboard[sc.bank.in].signals,"no DNSSEC,38 test hosts,9 no HTTPS"
 reports.scoreboard[unionbankofindia.bank.in].d,unionbankofindia.bank.in
-reports.scoreboard[unionbankofindia.bank.in].h,71
+reports.scoreboard[unionbankofindia.bank.in].h,73
 reports.scoreboard[unionbankofindia.bank.in].t,PSB
 reports.scoreboard[unionbankofindia.bank.in].n,3
 reports.scoreboard[unionbankofindia.bank.in].signals,"no DNSSEC,3 test hosts,3 no HTTPS"
@@ -330,16 +330,16 @@ reports.scoreboard[mpgb.bank.in].h,48
 reports.scoreboard[mpgb.bank.in].t,
 reports.scoreboard[mpgb.bank.in].n,3
 reports.scoreboard[mpgb.bank.in].signals,"no DNSSEC,5 test hosts,4 no HTTPS"
-reports.scoreboard[arunachalapexbank.bank.in].d,arunachalapexbank.bank.in
-reports.scoreboard[arunachalapexbank.bank.in].h,47
-reports.scoreboard[arunachalapexbank.bank.in].t,SCB
-reports.scoreboard[arunachalapexbank.bank.in].n,3
-reports.scoreboard[arunachalapexbank.bank.in].signals,"no DNSSEC,2 test hosts,8 default hostnames"
 reports.scoreboard[jpmorgan.bank.in].d,jpmorgan.bank.in
 reports.scoreboard[jpmorgan.bank.in].h,47
 reports.scoreboard[jpmorgan.bank.in].t,Foreign
 reports.scoreboard[jpmorgan.bank.in].n,3
 reports.scoreboard[jpmorgan.bank.in].signals,"no DNSSEC,7 test hosts,5 no HTTPS"
+reports.scoreboard[tripuragramin.bank.in].d,tripuragramin.bank.in
+reports.scoreboard[tripuragramin.bank.in].h,38
+reports.scoreboard[tripuragramin.bank.in].t,RRB
+reports.scoreboard[tripuragramin.bank.in].n,3
+reports.scoreboard[tripuragramin.bank.in].signals,"no DNSSEC,1 no HTTPS,1 default hostnames"
 reports.dmarc.total,1569
 reports.dmarc.policies.reject,675
 reports.dmarc.policies.quarantine,201
@@ -718,7 +718,7 @@ reports.dormant.spoofable_top[dcbuat.bank.in].t,Private
 reports.dormant.spoofable_top[dcbuat.bank.in].dmarc,missing
 reports.dormant.spoofable_top[dcbuat.bank.in].spf,missing
 reports.dormant.spoofable_top[punjabandsind.bank.in].d,punjabandsind.bank.in
-reports.dormant.spoofable_top[punjabandsind.bank.in].h,64
+reports.dormant.spoofable_top[punjabandsind.bank.in].h,65
 reports.dormant.spoofable_top[punjabandsind.bank.in].t,PSB
 reports.dormant.spoofable_top[punjabandsind.bank.in].dmarc,quarantine
 reports.dormant.spoofable_top[punjabandsind.bank.in].spf,-
@@ -1260,7 +1260,7 @@ reports.exposed.by_bank[mamco.bank.in].h,4
 reports.exposed.by_bank[mamco.bank.in].t,
 reports.exposed.by_bank[mamco.bank.in].signals.env,3
 reports.exposed.by_bank[ponnampettownbank.bank.in].d,ponnampettownbank.bank.in
-reports.exposed.by_bank[ponnampettownbank.bank.in].h,15
+reports.exposed.by_bank[ponnampettownbank.bank.in].h,17
 reports.exposed.by_bank[ponnampettownbank.bank.in].t,
 reports.exposed.by_bank[ponnampettownbank.bank.in].signals.env,3
 reports.exposed.by_bank[tupc.bank.in].d,tupc.bank.in
@@ -1288,7 +1288,7 @@ reports.exposed.by_bank[bnsb.bank.in].h,2
 reports.exposed.by_bank[bnsb.bank.in].t,O-UCB
 reports.exposed.by_bank[bnsb.bank.in].signals.git,2
 reports.exposed.by_bank[axis.bank.in].d,axis.bank.in
-reports.exposed.by_bank[axis.bank.in].h,667
+reports.exposed.by_bank[axis.bank.in].h,670
 reports.exposed.by_bank[axis.bank.in].t,Private
 reports.exposed.by_bank[axis.bank.in].signals.ds_store,2
 reports.exposed.by_bank[chikkamagalurudcc.bank.in].d,chikkamagalurudcc.bank.in
