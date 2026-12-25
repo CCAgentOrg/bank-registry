@@ -1,25 +1,25 @@
 {
- "snapshot": "2026-12-24",
+ "snapshot": "2026-12-25",
  "sources": [
   "bank-in-domains master probe ledger (CCAgentOrg/bank-in-domains)",
   "captn3m0/bank.in hostnames.txt + hostnames-live.txt + domains.csv"
  ],
  "totals": {
   "banks": 1616,
-  "banks_registered": 1580,
+  "banks_registered": 1581,
   "banks_delegated": 1575,
   "banks_signed": 267,
   "banks_with_hosts": 1607,
-  "hosts": 18432,
-  "alive": 10620,
-  "dead": 181,
-  "silent": 7631,
-  "https": 3575,
-  "our_dns": 4581,
-  "up_live": 10441,
-  "ours_dns_not_up": 360,
-  "up_live_not_ours": 6220,
-  "titles": 1961
+  "hosts": 18472,
+  "alive": 10615,
+  "dead": 191,
+  "silent": 7666,
+  "https": 3581,
+  "our_dns": 4588,
+  "up_live": 10439,
+  "ours_dns_not_up": 367,
+  "up_live_not_ours": 6218,
+  "titles": 1967
  },
  "births_by_month": [
   {
@@ -96,7 +96,7 @@
   },
   {
    "m": "2026-12",
-   "n": 7
+   "n": 8
   }
  ],
  "discoveries_by_month": [
@@ -126,13 +126,13 @@
   },
   {
    "m": "2026-12",
-   "n": 554
+   "n": 584
   }
  ],
  "top_prefixes": [
   [
    "www",
-   4898
+   4905
   ],
   [
    "mail",
@@ -168,7 +168,7 @@
   ],
   [
    "api",
-   99
+   100
   ],
   [
    "netbanking",
@@ -312,7 +312,7 @@
  "status_codes": [
   [
    "200",
-   2315
+   2320
   ],
   [
    "403",
@@ -324,7 +324,7 @@
   ],
   [
    "503",
-   94
+   95
   ],
   [
    "401",
@@ -367,15 +367,15 @@
   },
   "biggest_estate": {
    "d": "icici.bank.in",
-   "n": 1075
+   "n": 1076
   },
   "longest_hostname": {
    "d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in",
    "n": 57
   },
   "median_hosts_per_bank": 3,
-  "single_host_banks": 221,
-  "silent_banks": 92,
+  "single_host_banks": 220,
+  "silent_banks": 93,
   "silent_banks_top": [
    {
     "d": "tamilnadugrama.bank.in",
@@ -395,6 +395,10 @@
    },
    {
     "d": "jucobl.bank.in",
+    "n": 4
+   },
+   {
+    "d": "keonjharccb.bank.in",
     "n": 4
    },
    {
@@ -420,10 +424,6 @@
    {
     "d": "snsbl.bank.in",
     "n": 3
-   },
-   {
-    "d": "abhivriddhi.bank.in",
-    "n": 2
    }
   ],
   "ghost_apexes": [
@@ -445,7 +445,6 @@
    "ml2.bank.in",
    "payout.bank.in",
    "u003epayout.bank.in",
-   "wbgbmail.bank.in",
    "www.bank.in"
   ],
   "ours_only_apexes": [
@@ -478,7 +477,7 @@
    "kucblho.bank.in"
   ],
   "in_zone_ns": 1575,
-  "known_created": 1578,
+  "known_created": 1579,
   "known_created_missing": 2
  }
 }
