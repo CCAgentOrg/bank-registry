@@ -109,7 +109,7 @@ def incident_card(inc, bank_name):
     if extra:
         links = " · ".join(f'<a href="{esc(u)}" rel="noopener">source {n}</a>' for n, u in enumerate(extra, 2))
         src_html = f" · {links}"
-    return f"""  <article class="kcard kincident">
+    return f"""  <article class="kcard kincident" id="{esc(inc["id"])}">
     <div class="kihead">
       <span class="kidate">{esc(inc.get("date_label") or inc["date"])}</span>
       <span class="kp {cls}">{esc(label)} · {esc(inc["level"])}</span>
