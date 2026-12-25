@@ -27,6 +27,8 @@ STATUS_LABEL = {
     "verified": "Verified by our bench",
     "defacement-verified": "Defacement verified",
     "bank-confirmed": "Bank-confirmed",
+    "regulator-confirmed": "Regulator-confirmed",
+    "reported": "Reported (media / filings)",
     "under-verification": "Under verification",
     "claim-unverified": "Claim unverified",
 }
@@ -34,6 +36,8 @@ STATUS_CLS = {
     "verified": "ok",
     "defacement-verified": "ok",
     "bank-confirmed": "ok",
+    "regulator-confirmed": "ok",
+    "reported": "warn",
     "under-verification": "warn",
     "claim-unverified": "bad",
 }
@@ -100,6 +104,11 @@ def validate(incidents, meta, statuses):
 def incident_card(inc, bank_name):
     cls = STATUS_CLS.get(inc["status"], "warn")
     label = STATUS_LABEL.get(inc["status"], inc["status"])
+    extra = [u for u in (inc.get("sources") or []) if u and u != inc["page"]]
+    src_html = ""
+    if extra:
+        links = " · ".join(f'<a href="{esc(u)}" rel="noopener">source {n}</a>' for n, u in enumerate(extra, 2))
+        src_html = f" · {links}"
     return f"""  <article class="kcard kincident">
     <div class="kihead">
       <span class="kidate">{esc(inc.get("date_label") or inc["date"])}</span>
@@ -109,17 +118,93 @@ def incident_card(inc, bank_name):
     <h2>{esc(inc["title"])}</h2>
     <p class="kimeta">Actor: {esc(inc["actor"])} · Entity: {esc(bank_name)}</p>
     <p class="kiclaim">{esc(inc["claim"])}</p>
-    <p class="knote"><b>Our verdict:</b> {esc(inc["verdict"])} · <a href="{esc(inc["page"])}" rel="noopener">Full verification →</a></p>
+    <p class="knote"><b>Our verdict:</b> {esc(inc["verdict"])} · <a href="{esc(inc["page"])}" rel="noopener">Primary source →</a>{src_html}</p>
   </article>"""
 
 
-def build_page(apex, bank_id, meta, incidents, snapshot):
-    m = meta.get(bank_id, {})
+def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window):
+    rows = []
+    for bid, incs in rec_by_bank.items():
+        if not incs:
+            continue
+        m = meta.get(bid, {})
+        apexes = m.get("apexes") or []
+        primary = apexes[0] if apexes else ""
+        name = m.get("name") or bid
+        latest = max((i.get("date") or "") for i in incs)
+        rows.append((latest, name, len(incs), primary, incs))
+    rows.sort(key=lambda r: (r[0], r[1]), reverse=True)
+    total_banks = len(meta)
+    items = []
+    for latest, name, n, primary, incs in rows:
+        links = "".join(
+            f'<li><span class="tldate">{esc(i.get("date_label") or i["date"])}</span>'
+            f'<span><a href="{esc(primary)}.html#{esc(i["id"])}">{esc(i["title"])}</a> '
+            f'<span class="kp {esc(incs and STATUS_CLS.get(i["status"], "warn") or "warn")}">'
+            f'{esc(i.get("status_label") or STATUS_LABEL.get(i["status"], i["status"]))} · {esc(i.get("level", ""))}</span></span></li>'
+            for i in incs
+        )
+        items.append(
+            f'<section class="kcard kincident">'
+            f'<h2><a href="{esc(primary)}.html">{esc(name)}</a> <span class="count-pill">{n}</span></h2>'
+            f'<p class="kimeta">Latest recorded: {esc(latest)} · primary domain <span class="mono">{esc(primary)}</span></p>'
+            f'<ul class="ktimeline">{links}</ul><p class="knote">'
+            f'<a href="{esc(primary)}.html">Full incident page →</a></p></section>'
+        )
+    body = "".join(items) if items else '<p class="kiclaim">No bank cyber incidents recorded yet.</p>'
+    canonical = f"{BASE}/bank/incidents/"
+    desc = ("Cyber incidents recorded against Indian banks: breach claims, ransomware, defacements, "
+            "cyber heists, confirmed disclosures and regulatory findings of the last three years, each with claim status and verification level.")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyber incidents per bank — bank.in Birth &amp; Death Registry</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="Cyber incidents per bank">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
+<link rel="stylesheet" href="../../assets/kundli.css">
+</head>
+<body>
+<header class="khead">
+  <a href="../../">← bank.in Birth &amp; Death Registry</a>
+  <span class="snap">Snapshot {esc(snapshot)}</span>
+</header>
+<main class="kwrap">
+  <p class="kicker">Bank Kundli · Cyber incidents</p>
+  <h1>Cyber incidents per bank</h1>
+  <p class="ksub">{len(rows)} of {total_banks} active banks have a recorded cyber incident in the last 3 years (25 Dec 2023 – 25 Dec 2026). Every bank has its own incident subpage — banks with no recorded incident are listed as clean for the window. Ledger updated {esc(seed_updated)}.</p>
+  {body}
+  <section class="kcard">
+    <h2>What this index tracks</h2>
+    <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data.</p>
+    <p class="knote">Browse all <a href="../">bank kundli pages</a> · <a href="../../?tab=bank">Find your bank</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
+  </section>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a></p>
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+</main>
+<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
+</body>
+</html>
+"""
+
+
+def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window):
+    m = meta.get(bank_id, {}) if bank_id else {}
     name = m.get("name") or apex
-    incs = incidents.get(bank_id) or []
+    incs = (incidents.get(bank_id) or []) if bank_id else []
     n = len(incs)
+    win_from = window.get("from") or "2023-12-25"
+    win_to = window.get("to") or "2026-12-25"
+    win_label = f"25 Dec 2023 – 25 Dec 2026" if (win_from == "2023-12-25" and win_to == "2026-12-25") else f"{win_from} – {win_to}"
     cards = "".join(incident_card(i, name) for i in incs)
-    updated = max((i.get("updated") or i.get("date") or "") for i in incs) if incs else ""
+    updated = max((i.get("updated") or i.get("date") or "") for i in incs) if incs else seed_updated
     other_apexes = [a for a in m.get("apexes", []) if a != apex]
     cross = ""
     if other_apexes:
@@ -127,12 +212,30 @@ def build_page(apex, bank_id, meta, incidents, snapshot):
             f'<a href="{esc(a)}.html">{esc(a)}</a>' for a in other_apexes
         )
         cross = f'<p class="knote">Incident pages for the other domains of this bank: {links}</p>'
-    title = f"{apex} — Cyber incidents ({n})"
-    desc = (
-        f"Cyber incidents (breach claims, defacements, confirmed disclosures) recorded against "
-        f"{name} and its .bank.in domain {apex}, with our verification status. Part of the "
-        f"bank.in Birth & Death Registry's Bank Kundli."
-    )
+    if n:
+        title = f"{apex} — Cyber incidents ({n})"
+        desc = (
+            f"Cyber incidents (breach claims, defacements, confirmed disclosures) recorded against "
+            f"{name} and its .bank.in domain {apex}, with our verification status. Part of the "
+            f"bank.in Birth & Death Registry's Bank Kundli."
+        )
+        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>) · last updated {esc(updated)}"
+        robots = "index,follow"
+        body_cards = cards
+    else:
+        title = f"{apex} — Cyber incidents (none in last 3 years)"
+        desc = (
+            f"No cyber incidents recorded against {name} and its .bank.in domain {apex} in the last "
+            f"three years ({win_label}). Part of the bank.in Birth & Death Registry's Bank Kundli."
+        )
+        sub = f"No cyber incidents recorded in the last 3 years ({win_label}) · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>) · checked {esc(updated)}"
+        robots = "noindex,follow"
+        body_cards = f"""  <section class="kcard kempty">
+    <h2>No cyber incidents recorded</h2>
+    <p class="kiclaim">We found no publicly reported cyber incident tied to {esc(name)} and its .bank.in domain {esc(apex)} in the last three years ({esc(win_label)}). Absence of an entry records what was publicly reported and verified — it is not proof that no incident occurred.</p>
+    <p class="knote">Check the <a href="../{esc(apex)}.html">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a>.</p>
+  </section>
+"""
     canonical = f"{BASE}/bank/incidents/{apex}.html"
     ld = {
         "@context": "https://schema.org",
@@ -154,7 +257,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
+<meta name="robots" content="{robots}">
 <link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
 <link rel="stylesheet" href="../../assets/kundli.css">
@@ -168,15 +271,15 @@ def build_page(apex, bank_id, meta, incidents, snapshot):
 <main class="kwrap">
   <p class="kicker">Bank Kundli · Cyber incidents</p>
   <h1>{esc(name)}</h1>
-  <p class="ksub">{n} recorded incident{n if n == 1 else "s"} · domain <a href="../{esc(apex)}.html">{esc(apex)}</a> (its <a href="../{esc(apex)}.html">Bank Kundli</a>) · last updated {esc(updated)}</p>
-{cards}
+  <p class="ksub">{sub}</p>
+{body_cards}
   <section class="kcard">
     <h2>What this page tracks</h2>
-    <p class="kiclaim">Public cyber incidents tied to this bank: breach and extortion claims, defacements, fraud events and incidents the bank itself disclosed. Every row carries a claim-status pill — bank-confirmed, verified by our bench, under verification, or unverified claim — and links to the full verification. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>
-    <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">full incident ledger across banks</a>.</p>
+    <p class="kiclaim">Public cyber incidents tied to this bank in the last 3 years: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, incidents the bank itself disclosed and regulatory findings. Every row carries a claim-status pill — bank-confirmed, regulator-confirmed, verified by our bench, reported, under verification, or unverified claim — and links to the source. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>
+    <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   {cross}
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../../?tab=bank&amp;apex={esc(apex)}">kundli</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">incident ledger</a></p>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../../?tab=bank&amp;apex={esc(apex)}">kundli</a> · <a href="./">incident index</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
@@ -203,10 +306,10 @@ def main() -> int:
     incidents = {}
     for inc in incidents_in:
         iid = inc["id"]
-        banks = inc["banks"]
+        bank_ids = inc["banks"]
         incidents[iid] = {
             "id": iid,
-            "banks": banks,
+            "banks": bank_ids,
             "apexes": inc.get("apexes") or [],
             "date": inc["date"],
             "date_label": inc.get("date_label") or inc["date"],
@@ -219,9 +322,10 @@ def main() -> int:
             "level": inc["level"],
             "verdict": inc["verdict"],
             "page": inc["page"],
+            "sources": [u for u in (inc.get("sources") or []) if u],
             "updated": inc.get("updated") or inc["date"],
         }
-        for bid in banks:
+        for bid in bank_ids:
             by_bank.setdefault(bid, []).append(iid)
         for apex in inc.get("apexes") or []:
             by_apex.setdefault(apex, []).append(iid)
@@ -231,9 +335,12 @@ def main() -> int:
     for v in by_bank.values():
         v.sort(key=lambda i: incidents[i]["date"], reverse=True)
 
+    window = seed.get("window") or {"from": "2023-12-25", "to": "2026-12-25"}
+    seed_updated = seed.get("updated") or str(date.today())
     out = {
         "schema": 1,
-        "updated": seed.get("updated") or str(date.today()),
+        "updated": seed_updated,
+        "window": window,
         "snapshot": snapshot,
         "counts": {"incidents": len(incidents), "banks": len(by_bank), "apexes": len(by_apex)},
         "status_labels": STATUS_LABEL,
@@ -246,25 +353,39 @@ def main() -> int:
 
     outdir = ROOT / "bank" / "incidents"
     outdir.mkdir(parents=True, exist_ok=True)
-    written = 0
-    # Every apex linked to an incident bank gets the bank's full incident page,
-    # so the kundli of any of the bank's domains links to a matching subpage.
+    # Every apex in the lookup (bank domains + unmatched bank-like domains) gets a
+    # subpage, so every kundli links to a matching incident page; banks with no
+    # recorded incident show an explicit clean-for-window state (noindex).
     apex_to_bank = {}
-    for bid, ids in by_bank.items():
-        for a in meta.get(bid, {}).get("apexes", []):
+    for bid, m in meta.items():
+        for a in m.get("apexes", []):
             apex_to_bank[a] = bid
+    for o in lookup.get("others") or []:
+        d = o.get("d")
+        if d and d not in apex_to_bank:
+            apex_to_bank[d] = None
     rec_by_bank = {
         bid: [incidents[i] for i in ids] for bid, ids in by_bank.items()
     }
+    written = 0
     for apex, bid in sorted(apex_to_bank.items()):
-        (outdir / f"{apex}.html").write_text(build_page(apex, bid, meta, rec_by_bank, snapshot))
+        (outdir / f"{apex}.html").write_text(
+            build_page(apex, bid, meta, rec_by_bank, snapshot, seed_updated, window)
+        )
         written += 1
+    (outdir / "index.html").write_text(
+        _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window)
+    )
 
-    stale = sorted(p.name for p in outdir.glob("*.html") if p.name not in {f"{a}.html" for a in apex_to_bank})
+    expected = {f"{a}.html" for a in apex_to_bank} | {"index.html"}
+    stale = sorted(p.name for p in outdir.glob("*.html") if p.name not in expected)
     for name in stale:
         (outdir / name).unlink()
 
-    print(f"build_incidents: {len(incidents)} incidents, {len(by_bank)} banks, wrote {written} pages → bank/incidents/")
+    print(
+        f"build_incidents: {len(incidents)} incidents, {len(by_bank)} banks with incidents, "
+        f"wrote {written} apex pages + index ({len(apex_to_bank)} apexes) → bank/incidents/"
+    )
     return 0
 
 

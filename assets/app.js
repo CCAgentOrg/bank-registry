@@ -1491,7 +1491,12 @@ function incidentKsecHtml(a, bankId) {
   const recs = inc.incidents || {};
   let ids = (inc.by_apex || {})[a.d];
   if (!ids && bankId) ids = (inc.by_bank || {})[bankId];
-  if (!ids || !ids.length) return "";
+  if (!ids || !ids.length) {
+    return `<div class="ksec">
+      <h3>Cyber incidents <span class="kcount-inline">0</span></h3>
+      <p class="knote">No cyber incidents recorded against this bank in the last 3 years (25 Dec 2023 – 25 Dec 2026). Absence of an entry is not proof of safety. <a href="bank/incidents/${esc(a.d)}.html">Full incident page →</a></p>
+    </div>`;
+  }
   const cls = inc.status_classes || {};
   const rows = ids.map((i) => recs[i]).filter(Boolean).map((r) =>
     `<li><span class="tldate">${esc(r.date_label || r.date)}</span><span>${esc(r.title)} <span class="kp ${esc(cls[r.status] || "warn")}">${esc(r.status_label || r.status)}${r.level ? " · " + esc(r.level) : ""}</span></span></li>`

@@ -1,16 +1,22 @@
 {
  "schema": 1,
  "updated": "2026-12-25",
+ "window": {
+  "from": "2023-12-25",
+  "to": "2026-12-25"
+ },
  "snapshot": "2026-12-25",
  "counts": {
-  "incidents": 9,
-  "banks": 8,
-  "apexes": 9
+  "incidents": 26,
+  "banks": 21,
+  "apexes": 24
  },
  "status_labels": {
   "verified": "Verified by our bench",
   "defacement-verified": "Defacement verified",
   "bank-confirmed": "Bank-confirmed",
+  "regulator-confirmed": "Regulator-confirmed",
+  "reported": "Reported (media / filings)",
   "under-verification": "Under verification",
   "claim-unverified": "Claim unverified"
  },
@@ -18,30 +24,203 @@
   "verified": "ok",
   "defacement-verified": "ok",
   "bank-confirmed": "ok",
+  "regulator-confirmed": "ok",
+  "reported": "warn",
   "under-verification": "warn",
   "claim-unverified": "bad"
  },
  "incidents": {
-  "sbi-deface-2026-12-07": {
-   "id": "sbi-deface-2026-12-07",
+  "bob-5tb-claim-2026-12-25": {
+   "id": "bob-5tb-claim-2026-12-25",
    "banks": [
-    "state-bank-of-india"
+    "bank-of-baroda"
    ],
    "apexes": [
-    "sbi.bank.in"
+    "bankofbaroda.bank.in"
    ],
-   "date": "2026-12-07",
-   "date_label": "7\u20138 Dec 2026",
-   "actor": "Evil Markhors",
-   "type": "defacement",
-   "title": "Homepage defacement claim on home.sbi.bank.in \u2014 defacement verified",
-   "claim": "Evil Markhors claimed it defaced the bank's English homepage; SBI called the claim \"fake news\". A Wayback Machine capture (7 Dec 2026, 19:37:53 UTC) preserves a red-on-black page titled REDLINE \u2014 the defacement is verified. The normal site was restored by 9 Dec. Server-side access or data theft remains unevidenced.",
-   "status": "defacement-verified",
-   "status_label": "Defacement verified",
+   "date": "2026-12-25",
+   "date_label": "24\u201325 Dec 2026",
+   "actor": "Mr_Raccoon (claimed)",
+   "type": "leak claim",
+   "title": "Hacker claims 5 TB Bank of Baroda leak \u2014 unverified and possibly recycled",
+   "claim": "A hacker using the name Mr_Raccoon claimed to hold 5 TB of Bank of Baroda data, including 1\u20133 lakh account-opening forms, ID photographs, loan records and customer-support data. A sample shared with the claim showed a matching branch code with account numbers, names, loan limits, balances and auditors' remarks dated April 2025. The bank has not confirmed the claim, and reporters noted the sample may be recycled from the July 2026 1 TB leak.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
    "level": "L1",
-   "verdict": "Defacement verified by archived capture; no evidence of data theft.",
-   "page": "https://cyber.cashlessconsumer.in/pages/sbi-evilmarkhors-deface.html",
-   "updated": "2026-12-10"
+   "verdict": "Claim captured; bank not confirmed; sample may be recycled from the July 2026 dump.",
+   "page": "https://www.indiatoday.in/technology/news/story/after-rs-92-crore-bank-of-maharashtra-hack-bank-of-baroda-faces-alleged-5tb-data-leak-3068590-2026-12-25",
+   "sources": [
+    "https://english.mathrubhumi.com/technology/bank-of-baroda-data-breach-hacker-claims-5tb-of-customer-records-leaked-online-eiwfyy1v"
+   ],
+   "updated": "2026-12-25"
+  },
+  "csb-unauthorised-tx-2026-12-24": {
+   "id": "csb-unauthorised-tx-2026-12-24",
+   "banks": [
+    "csb-bank-limited"
+   ],
+   "apexes": [
+    "csb.bank.in"
+   ],
+   "date": "2026-12-24",
+   "date_label": "24 Dec 2026",
+   "actor": "Unknown",
+   "type": "unauthorised transactions",
+   "title": "Unauthorised transactions in customer accounts; some digital services briefly suspended",
+   "claim": "CSB Bank's 24 Dec 2026 exchange filing said it detected unauthorised transactions in certain customer accounts and suspected a cyber incident behind them. It took precautionary and remedial measures including a temporary suspension of some digital banking services; those services were restored and affected customers are being safeguarded. The bank reported no material impact; the number of accounts and amount were not disclosed.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed suspected cyber incident involving customer-account debits; scope undisclosed.",
+   "page": "https://mallory.ai/stories/01a2a93f-d202-7756-bf52-f0d9fc78fa0d",
+   "sources": [
+    "https://bsc.news/news/csb-bank-cyber-incident-unauthorized-transactions"
+   ],
+   "updated": "2026-12-25"
+  },
+  "boi-universal-app-2026-12-24": {
+   "id": "boi-universal-app-2026-12-24",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2026-12-24",
+   "date_label": "24 Dec 2026",
+   "actor": "Unknown",
+   "type": "credential compromise (attempted)",
+   "title": "Fund transfers, new beneficiaries and QR payments suspended after Universal Application incident",
+   "claim": "Bank of India's 24 Dec 2026 exchange filing said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA) and that credentials of a few customers were suspected to have been compromised. As a precaution it suspended fund transfers, beneficiary additions and QR payments across retail internet, retail mobile and corporate internet banking; account viewing continued. The bank reported no material impact or money loss; a detailed assessment is underway. This is separate from the 19 Dec Kenya mobile-app disclosure.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed attempted incident and precautionary channel shutdown; affected-customer count undisclosed.",
+   "page": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
+   "sources": [
+    "https://abhs.in/blog/bank-of-india-cyber-incident-digital-transfers-suspended-december-2026",
+    "https://ysk.hk/en/news/2643/bank-of-india-official-detects-an-attempted-cyber-incident-and-suspends-fund-transfers-and-beneficiary-additions-on-retail-and-corporate-internet-banking-the-disclosure-says-creden"
+   ],
+   "updated": "2026-12-25"
+  },
+  "punjab-sind-attempt-2026-12-22": {
+   "id": "punjab-sind-attempt-2026-12-22",
+   "banks": [
+    "punjab-sind-bank"
+   ],
+   "apexes": [
+    "psb.bank.in",
+    "punjabandsind.bank.in"
+   ],
+   "date": "2026-12-22",
+   "date_label": "22 Dec 2026",
+   "actor": "Unknown",
+   "type": "intrusion attempt",
+   "title": "Attempted cyber security incident disclosed; no financial loss identified",
+   "claim": "Punjab & Sind Bank told BSE and NSE on 22 Dec 2026 that it had detected an attempted cyber security incident. Its preliminary assessment identified no financial loss to the bank or customers and no expected material impact on operations; a detailed assessment is underway with remedial measures being implemented. The filing gave no technical details.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed attempted incident; scope and vector undisclosed.",
+   "page": "https://ceofrontier.com/articles/fourth-bank-in-a-month-punjab-sind-flags-attempted-cyber-attack",
+   "sources": [
+    "https://www.kalkine.co.in/article/announcements/punjab-sind-bank-nsepsb-what-did-it-disclose-about-a-cyber-security-incident"
+   ],
+   "updated": "2026-12-25"
+  },
+  "indian-bank-bot-attack-2026-12-19": {
+   "id": "indian-bank-bot-attack-2026-12-19",
+   "banks": [
+    "indian-bank"
+   ],
+   "apexes": [
+    "indianbank.bank.in"
+   ],
+   "date": "2026-12-19",
+   "date_label": "19\u201323 Dec 2026",
+   "actor": "Unknown (bot-based traffic)",
+   "type": "DDoS / bot attack",
+   "title": "Bot-based attacks on internet banking force a four-day shutdown",
+   "claim": "Indian Bank took its retail and corporate internet banking platform offline for about four days after a surge of malicious bot traffic from multiple IP addresses in India and abroad. The bank said the downtime was used to scan systems and strengthen firewalls, and restored services in the early hours of 23 Dec 2026. The IndSMART mobile app stayed online; the bank reported no financial loss and did not say whether customer data was affected. About 1.2 crore customers use internet banking.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed bot attack and precautionary outage; data impact not disclosed.",
+   "page": "https://www.thehindubusinessline.com/money-and-banking/indian-bank-restores-internet-banking/article71848243.ece",
+   "sources": [
+    "https://www.nationpress.com/business/indian-bank-restores-internet-banking-services-after-bot-based-cyberattacks",
+    "https://www.ap7am.com/en/142060/indian-bank-restores-internet-banking-services-after-bot-based-cyberattacks"
+   ],
+   "updated": "2026-12-25"
+  },
+  "bom-disclosure-2026-12-19": {
+   "id": "bom-disclosure-2026-12-19",
+   "banks": [
+    "bank-of-maharashtra"
+   ],
+   "apexes": [
+    "bankofmaharashtra.bank.in"
+   ],
+   "date": "2026-12-19",
+   "date_label": "14\u201319 Dec 2026",
+   "actor": "not attributed (self-disclosure)",
+   "type": "confirmed incident",
+   "title": "Cyber-security incident disclosed to exchanges \u2014 \u20b992.5 crore heist probe",
+   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about \u20b992.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. Scope of any data breach is not established.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Incident confirmed by the bank's own filing; police probe alleges a \u20b992.5 crore fund diversion.",
+   "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
+   "sources": [],
+   "updated": "2026-12-25"
+  },
+  "boi-kenya-app-2026-12-19": {
+   "id": "boi-kenya-app-2026-12-19",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2026-12-19",
+   "date_label": "19 Dec 2026",
+   "actor": "not attributed (unauthorised access attempt)",
+   "type": "confirmed incident",
+   "title": "Kenya mobile app suspended after unauthorised access attempt",
+   "claim": "SEBI LODR Regulation 30 disclosure (19 Dec 2026): an unauthorised access attempt was detected on the bank's Kenya mobile app, hosted on third-party cloud infrastructure and connected to the bank's dedicated, separate IT infrastructure. The app was temporarily suspended, an investigation initiated, and Kenya CBS operations put on hold as a precaution; no material impact on domestic operations. Scope undisclosed.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Incident confirmed by the bank's own filing; scope undisclosed.",
+   "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
+   "sources": [],
+   "updated": "2026-12-20"
+  },
+  "kotak-cloud-2026-12-14": {
+   "id": "kotak-cloud-2026-12-14",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2026-12-14",
+   "date_label": "13\u201314 Dec 2026",
+   "actor": "Unknown",
+   "type": "cloud security incident",
+   "title": "Suspicious cloud activity triggers 19-hour suspension of UPI, net and mobile banking",
+   "claim": "Late on 13 Dec 2026 Kotak Mahindra Bank's monitoring detected suspicious activity in parts of its cloud infrastructure. It temporarily suspended net banking, mobile banking apps and UPI as a precaution; services were restored by the evening of 14 Dec after about 19 hours. In its 14 Dec exchange filing the bank said its assessment had identified no customer data compromise or financial loss.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed incident and precautionary outage; cause and any data impact not disclosed.",
+   "page": "https://www.psuconnect.in/bank-news/kotak-mahindra-bank-restores-net-banking-mobile-apps-and-upi-after-cloud-security-alert/69416",
+   "sources": [
+    "https://www.rediff.com/business/report/kotak-mahindra-bank-outage-from-suspicious-cloud-activity/20261214.htm",
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/kotak-mahindra-bank-suspends-banking-services-after-suspected-cyber-breach-restores-operations/articleshow/136730653.cms"
+   ],
+   "updated": "2026-12-25"
   },
   "kgb-kiosk-2026-12-09": {
    "id": "kgb-kiosk-2026-12-09",
@@ -62,6 +241,29 @@
    "level": "L1",
    "verdict": "Claim captured; host was down; no defacement evidence exists.",
    "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#kgb-kiosk-2026-12-09",
+   "sources": [],
+   "updated": "2026-12-10"
+  },
+  "sbi-deface-2026-12-07": {
+   "id": "sbi-deface-2026-12-07",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2026-12-07",
+   "date_label": "7\u20138 Dec 2026",
+   "actor": "Evil Markhors",
+   "type": "defacement",
+   "title": "Homepage defacement claim on home.sbi.bank.in \u2014 defacement verified",
+   "claim": "Evil Markhors claimed it defaced the bank's English homepage; SBI called the claim \"fake news\". A Wayback Machine capture (7 Dec 2026, 19:37:53 UTC) preserves a red-on-black page titled REDLINE \u2014 the defacement is verified. The normal site was restored by 9 Dec. Server-side access or data theft remains unevidenced.",
+   "status": "defacement-verified",
+   "status_label": "Defacement verified",
+   "level": "L1",
+   "verdict": "Defacement verified by archived capture; no evidence of data theft.",
+   "page": "https://cyber.cashlessconsumer.in/pages/sbi-evilmarkhors-deface.html",
+   "sources": [],
    "updated": "2026-12-10"
   },
   "kotakmedusa-2026-12-06": {
@@ -83,49 +285,82 @@
    "level": "L1",
    "verdict": "Claim captured on our bench; sample shape suggests an EXIM mailbox, not a bank database.",
    "page": "https://cyber.cashlessconsumer.in/pages/kotak-medusalocker.html",
+   "sources": [],
    "updated": "2026-12-08"
   },
-  "bom-disclosure-2026-12-19": {
-   "id": "bom-disclosure-2026-12-19",
+  "cubl-neft-2026-11-16": {
+   "id": "cubl-neft-2026-11-16",
    "banks": [
-    "bank-of-maharashtra"
+    "city-union-bank-limited"
    ],
    "apexes": [
-    "bankofmaharashtra.bank.in"
+    "cityunionbank.bank.in",
+    "cub.bank.in"
    ],
-   "date": "2026-12-19",
-   "date_label": "19 Dec 2026",
-   "actor": "not attributed (self-disclosure)",
-   "type": "confirmed incident",
-   "title": "Cyber-security incident disclosed to exchanges \u2014 three sentences, no scope",
-   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Scope not disclosed; data breach not established.",
+   "date": "2026-11-16",
+   "date_label": "16\u201318 Nov 2026",
+   "actor": "Unknown",
+   "type": "unauthorised transfer",
+   "title": "Unauthorised NEFT transfer from one account; gateway shut for that account",
+   "claim": "City Union Bank disclosed on 18 Nov 2026 that an unauthorised transfer went out through NEFT from a single customer account on 16 Nov. It shut the NEFT and RTGS gateway for that account, engaged external experts and started an investigation; the amount, cause and beneficiary were not disclosed. The bank said there was no material impact on operations or financials and core banking continued normally.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Incident confirmed by the bank's own filing; scope undisclosed.",
-   "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
-   "updated": "2026-12-19"
+   "verdict": "Bank-confirmed unauthorised transfer; amount and root cause undisclosed.",
+   "page": "https://bfsi.eletsonline.com/city-union-bank-neft-incident",
+   "sources": [
+    "https://www.freepressjournal.in/business/city-union-bank-shuts-neft-and-rtgs-gateways-unauthorised-transfer-prompts-probe",
+    "https://the420.in/city-union-bank-unauthorised-fund-transfer"
+   ],
+   "updated": "2026-12-25"
   },
-  "boi-kenya-app-2026-12-19": {
-   "id": "boi-kenya-app-2026-12-19",
+  "yes-banker-claim-2026-11-13": {
+   "id": "yes-banker-claim-2026-11-13",
    "banks": [
-    "bank-of-india"
+    "yes-bank-limited"
    ],
    "apexes": [
-    "bankofindia.bank.in"
+    "yes.bank.in"
    ],
-   "date": "2026-12-19",
-   "date_label": "19 Dec 2026",
-   "actor": "not attributed (unauthorised access attempt)",
-   "type": "confirmed incident",
-   "title": "Kenya mobile app suspended after unauthorised access attempt",
-   "claim": "SEBI LODR Regulation 30 disclosure (19 Dec 2026): an unauthorised access attempt was detected on the bank's Kenya mobile app, hosted on third-party cloud infrastructure and connected to the bank's dedicated, separate IT infrastructure. The app was temporarily suspended, an investigation initiated, and Kenya CBS operations put on hold as a precaution; no material impact on domestic operations. Scope undisclosed.",
-   "status": "bank-confirmed",
-   "status_label": "Bank-confirmed",
+   "date": "2026-11-13",
+   "date_label": "13 Nov 2026",
+   "actor": "None (media report)",
+   "type": "fraud claim",
+   "title": "The Banker alleges $3.4 million cyber fraud \u2014 Yes Bank denies, outlet retracts",
+   "claim": "The Banker (FT group) reported on 13 Nov 2026 that Yes Bank had lost about $3.4 million (\u20b932 crore) in a cyber fraud involving government accounts in late Oct 2026. Yes Bank denied any system compromise, impact on government accounts or financial loss, and clarified this to NSE on 17 Nov. The Banker retracted the article on 15 Nov 2026.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L1",
+   "verdict": "Report denied by the bank and retracted by the outlet; no evidence of an incident.",
+   "page": "https://www.cnbctv18.com/market/yes-bank-share-price-denies-cyber-fraud-report-says-no-government-accounts-affected-20033909.htm",
+   "sources": [
+    "https://kalkinemedia.com/in/news/announcements/yes-bank-denies-cyber-fraud-claims-following-retraction-by-the-banker"
+   ],
+   "updated": "2026-12-25"
+  },
+  "yes-sgfinserve-api-2026-11-03": {
+   "id": "yes-sgfinserve-api-2026-11-03",
+   "banks": [
+    "yes-bank-limited"
+   ],
+   "apexes": [
+    "yes.bank.in"
+   ],
+   "date": "2026-11-03",
+   "date_label": "3 Nov 2026",
+   "actor": "Unknown",
+   "type": "unauthorised transfers (API)",
+   "title": "\u20b95.10 crore moved via payment API from SG Finserve's Yes Bank accounts",
+   "claim": "SG Finserve told exchanges on 3 Nov 2026 that 15 unauthorised debit transactions totalling \u20b95.10 crore were executed through Yes Bank's payment API from two of its current accounts at the South Extension II branch, New Delhi. The company notified the cyber crime cell, RBI and CERT-In, froze beneficiary accounts and engaged an investigator. Yes Bank was not accused of a system breach; the cause is under investigation.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
    "level": "L4",
-   "verdict": "Incident confirmed by the bank's own filing; scope undisclosed.",
-   "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
-   "updated": "2026-12-20"
+   "verdict": "Victim company's exchange filing confirms the transfers; the bank's role and root cause are untested.",
+   "page": "https://ministryofcyberaffairs.com/news/indian-lender-sg-finserve-discloses-540-000-unauthorized-transfers-via-yes-bank-payment-api-0cdd0ea4-b2f0-4b9a-acd5-2e80b3525469",
+   "sources": [
+    "https://www.niftytrader.in/markets/yes-bank-cyber-fraud-claim-bank"
+   ],
+   "updated": "2026-12-25"
   },
   "aubank-2026-10-29": {
    "id": "aubank-2026-10-29",
@@ -146,6 +381,7 @@
    "level": "L1",
    "verdict": "Claim captured on our bench; bank acknowledged a possible SaaS-side leakage.",
    "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#aubank-2026-10-29",
+   "sources": [],
    "updated": "2026-10-31"
   },
   "sbi-darkweb-2026-10-16": {
@@ -167,6 +403,7 @@
    "level": "L4",
    "verdict": "Bank-confirmed subset within an unverified larger claim; source undetermined.",
    "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#sbi-2026-10-16",
+   "sources": [],
    "updated": "2026-10-31"
   },
   "cbisfms-2026-10-15": {
@@ -189,6 +426,7 @@
    "level": "L4",
    "verdict": "Transfers verified via police complaint and filings; the bank's own disclosures understated the incident.",
    "page": "https://cyber.cashlessconsumer.in/pages/cbi-sfms.html",
+   "sources": [],
    "updated": "2026-10-31"
   },
   "bob-triplex-2026-07-24": {
@@ -204,31 +442,267 @@
    "actor": "Triple X",
    "type": "breach",
    "title": "Triple X ransomware dump \u2014 verified at 1.07 TB",
-   "claim": "Triple X dumped 1.07 TB from India's second-largest PSU bank. We crawled the full public Tor dump and verified it at metadata level: 162,111 files, 16,474 directories, branch-level documents across 1,088+ branches. The largest verified dump against an Indian bank on our ledger.",
+   "claim": "Triple X dumped 1.07 TB from India's second-largest PSU bank. We crawled the full public Tor dump and verified it at metadata level: 162,111 files, 16,474 directories, branch-level documents across 1,088+ branches. The largest verified dump against an Indian bank on our ledger. The bank said a compromised employee email account gave unauthorised access to certain data and that its core banking systems were not accessed; it has not confirmed the full contents of the dump.",
    "status": "verified",
    "status_label": "Verified by our bench",
    "level": "L4",
    "verdict": "Dump verified by our metadata crawl (file names and paths only; no records reviewed).",
    "page": "https://cyber.cashlessconsumer.in/pages/bob-breach.html",
-   "updated": "2026-10-31"
+   "sources": [],
+   "updated": "2026-12-25"
+  },
+  "pnb-breachforums-claim-2026-05-05": {
+   "id": "pnb-breachforums-claim-2026-05-05",
+   "banks": [
+    "punjab-national-bank"
+   ],
+   "apexes": [
+    "pnb.bank.in"
+   ],
+   "date": "2026-05-05",
+   "date_label": "5 May 2026",
+   "actor": "momo78 (claimed)",
+   "type": "leak claim",
+   "title": "Breach-forum post claims 100,000 PNB records \u2014 unverified",
+   "claim": "A breach-forum user using the name momo78 posted a listing claiming access to a PNB-linked dataset of about 100,000 records with phone numbers, bank details and financial data. No official confirmation from the bank, no regulator statement and no independent sample verification; the source of the data is unknown.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified forum listing; no bank, regulator or sample verification.",
+   "page": "https://indianbreaches.com/breach/punjab-national-bank-5-may-2026",
+   "sources": [],
+   "updated": "2026-12-25"
+  },
+  "upguard-nach-leak-2025-08-26": {
+   "id": "upguard-nach-leak-2025-08-26",
+   "banks": [
+    "state-bank-of-india",
+    "bank-of-baroda",
+    "punjab-national-bank",
+    "hdfc-bank-limited",
+    "icici-bank-limited",
+    "axis-bank-limited",
+    "unity-small-finance-bank-limited"
+   ],
+   "apexes": [
+    "sbi.bank.in",
+    "bankofbaroda.bank.in",
+    "pnb.bank.in",
+    "hdfc.bank.in",
+    "icici.bank.in",
+    "axis.bank.in",
+    "unity.bank.in"
+   ],
+   "date": "2025-08-26",
+   "date_label": "Aug\u2013Sep 2025",
+   "actor": "None (cloud misconfiguration)",
+   "type": "data exposure (third-party)",
+   "title": "273,000 NACH transaction PDFs exposed on a public cloud bucket",
+   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Exposure documented by UpGuard; vendor misconfiguration, not a bank core-system breach.",
+   "page": "https://upguard.com/breaches/india-bank-transfers-data-leak",
+   "sources": [
+    "https://inc42.com/buzz/ipo-bound-aye-finance-says-nach-data-exposed-due-to-misconfiguration-by-vendor",
+    "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents"
+   ],
+   "updated": "2026-12-25"
+  },
+  "icici-rbi-cyber-penalty-2025-04-29": {
+   "id": "icici-rbi-cyber-penalty-2025-04-29",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2025-04-29",
+   "date_label": "29 Apr 2025",
+   "actor": "None (regulatory action)",
+   "type": "regulatory penalty",
+   "title": "RBI fines ICICI Bank \u20b997.80 lakh; charge includes late cyber-incident report",
+   "claim": "RBI order dated 29 Apr 2025 imposed a \u20b997.80 lakh penalty on ICICI Bank for non-compliance with the Cyber Security Framework in Banks, KYC directions and card-issuance rules. One sustained charge was failure to report a cyber security incident to RBI within the stipulated timeline; RBI did not publicly describe the underlying incident. The bank disclosed the order on 2 May 2025.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI and the bank's exchange notice; the underlying incident remains undisclosed.",
+   "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60358",
+   "sources": [
+    "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8d67449b-88f6-452f-9ee6-25365bb8c972.pdf"
+   ],
+   "updated": "2026-12-25"
+  },
+  "icici-bashe-claim-2025-01-22": {
+   "id": "icici-bashe-claim-2025-01-22",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2025-01-22",
+   "date_label": "22\u201324 Jan 2025",
+   "actor": "BASHE (APT73 / Eraleign)",
+   "type": "ransomware claim",
+   "title": "BASHE group claims ICICI database breach with 24 Jan ransom deadline",
+   "claim": "The BASHE ransomware group listed ICICI Bank on its Tor leak site, claiming a large customer database and setting a 24 Jan 2025 ransom deadline. ICICI Bank did not publicly confirm the claim; the specific data and record count were not independently verified.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Leak-site claim only; no bank, regulator or sample verification.",
+   "page": "https://cybersecuritynews.com/icici-bank-data-breach/",
+   "sources": [
+    "https://the420.in/bashe-hacking-group-claims-icici-bank-data-breach-ransom-deadline-jan-24-2025",
+    "https://hellobanker.in/icici-bank-data-leak-bashe-ransomware-group-claims-responsibility-for-data-breach"
+   ],
+   "updated": "2026-12-25"
+  },
+  "federal-bashe-claim-2024-12-19": {
+   "id": "federal-bashe-claim-2024-12-19",
+   "banks": [
+    "federal-bank-limited"
+   ],
+   "apexes": [
+    "federal.bank.in"
+   ],
+   "date": "2024-12-19",
+   "date_label": "19\u201327 Dec 2024",
+   "actor": "BASHE (APT73 / Eraleign)",
+   "type": "ransomware claim",
+   "title": "BASHE claims 637,895 Federal Bank records \u2014 analysts call it recycled data",
+   "claim": "BASHE listed Federal Bank and claimed 637,895 customer records, threatening publication after a 24 Dec ransom deadline. Threat-intelligence analyst FalconFeeds said the count and fields match a 2022 Everest ransomware leak from FedFina, a Federal Bank subsidiary, and that the group was reposting old data rather than showing a new breach. Federal Bank did not confirm a new breach.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Claim captured; independent analysts assess it as recycled subsidiary data, not a fresh bank breach.",
+   "page": "https://cyberpress.org/breached-federal-bank/",
+   "sources": [
+    "https://x.com/FalconFeedsio/status/1869755622910013927",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/ponad-600-tysiecy-rekordow-wycieklo-z-indyjskiego-banku"
+   ],
+   "updated": "2026-12-25"
+  },
+  "indusind-mule-heist-2024-07-19": {
+   "id": "indusind-mule-heist-2024-07-19",
+   "banks": [
+    "indusind-bank-limited"
+   ],
+   "apexes": [
+    "indusind.bank.in"
+   ],
+   "date": "2024-07-19",
+   "date_label": "19\u201326 Jul 2024",
+   "actor": "Unknown (branch manager suspected)",
+   "type": "cyber heist",
+   "title": "\u20b940 crore moved from customer accounts to mule accounts",
+   "claim": "IndusInd Bank flagged unauthorised transfers of about \u20b940 crore from customer accounts into mule accounts on 19 Jul 2024. Maharashtra Cyber froze and returned about \u20b932.89\u201333 crore within days; a Hyderabad branch manager was named as a suspect in media reports. The bank did not independently confirm the amount or cause.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police recoveries corroborate the transfers; an insider role is alleged, not finally established.",
+   "page": "https://inc42.com/buzz/indusind-banks-cyber-heist-inr-40-cr-sent-to-multiple-mule-accounts/",
+   "sources": [
+    "https://the420.in/indusind-bank-online-robbery-40-crore-rbi-investigation/"
+   ],
+   "updated": "2026-12-25"
+  },
+  "nainital-heist-2024-07-10": {
+   "id": "nainital-heist-2024-07-10",
+   "banks": [
+    "nainital-bank-limited"
+   ],
+   "apexes": [
+    "nainitalbank.bank.in"
+   ],
+   "date": "2024-07-10",
+   "date_label": "Jun\u2013Jul 2024",
+   "actor": "Unknown (four arrested in Aug 2024)",
+   "type": "cyber heist",
+   "title": "Hacked server login moves \u20b916.7 crore to 84 accounts",
+   "claim": "Nainital Bank's Noida branch told police that attackers breached a manager's login and moved about \u20b916.71 crore to 84 accounts between 17 and 21 June 2024; an FIR was registered on 10 July 2024. Noida police later arrested four people, including a Nigerian national, in connection with the fraud. The bank did not publicly disclose a data breach.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "FIR and arrests corroborate the unauthorised transfers; how the login was compromised is not fully public.",
+   "page": "https://www.indiatoday.in/technology/news/story/cyber-criminals-hack-into-server-of-noida-bank-steal-rs-671-crore-2567541-2024-07-16",
+   "sources": [
+    "https://indianexpress.com/article/cities/delhi/nigerian-national-4-cyber-fraudsters-noida-drew-off-16-crore-nainital-bank-9958093"
+   ],
+   "updated": "2026-12-25"
+  },
+  "icici-card-mapping-2024-04-25": {
+   "id": "icici-card-mapping-2024-04-25",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2024-04-25",
+   "date_label": "25 Apr 2024",
+   "actor": "None (application misconfiguration)",
+   "type": "data exposure",
+   "title": "17,000 new credit cards wrongly mapped to other users in iMobile Pay",
+   "claim": "ICICI Bank's digital channels erroneously mapped about 17,000 newly issued credit cards to the wrong users, so some customers saw other people's full card numbers, expiry dates and CVVs in iMobile Pay. The bank said the cards were about 0.1% of its portfolio, blocked them, issued replacements, and reported no misuse.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank confirmed the mis-mapping and card blocking; no misuse reported at the time.",
+   "page": "https://www.livemint.com/companies/news/icici-bank-imobile-glitch-online-portal-raises-alert-netizen-says-sensitive-card-information-visible-11714022513098.html",
+   "sources": [
+    "https://bfsi.economictimes.indiatimes.com/news/banking/credit-card-data-of-17k-icici-bank-users-exposed-bank-blocks-cards-assures-compensation/109599619"
+   ],
+   "updated": "2026-12-25"
   }
  },
  "by_apex": {
-  "sbi.bank.in": [
-   "sbi-deface-2026-12-07",
-   "sbi-darkweb-2026-10-16"
+  "bankofbaroda.bank.in": [
+   "bob-5tb-claim-2026-12-25",
+   "bob-triplex-2026-07-24",
+   "upguard-nach-leak-2025-08-26"
   ],
-  "kgb.bank.in": [
-   "kgb-kiosk-2026-12-09"
+  "csb.bank.in": [
+   "csb-unauthorised-tx-2026-12-24"
   ],
-  "kotak.bank.in": [
-   "kotakmedusa-2026-12-06"
+  "bankofindia.bank.in": [
+   "boi-universal-app-2026-12-24",
+   "boi-kenya-app-2026-12-19"
+  ],
+  "psb.bank.in": [
+   "punjab-sind-attempt-2026-12-22"
+  ],
+  "punjabandsind.bank.in": [
+   "punjab-sind-attempt-2026-12-22"
+  ],
+  "indianbank.bank.in": [
+   "indian-bank-bot-attack-2026-12-19"
   ],
   "bankofmaharashtra.bank.in": [
    "bom-disclosure-2026-12-19"
   ],
-  "bankofindia.bank.in": [
-   "boi-kenya-app-2026-12-19"
+  "kotak.bank.in": [
+   "kotak-cloud-2026-12-14",
+   "kotakmedusa-2026-12-06"
+  ],
+  "kgb.bank.in": [
+   "kgb-kiosk-2026-12-09"
+  ],
+  "sbi.bank.in": [
+   "sbi-deface-2026-12-07",
+   "sbi-darkweb-2026-10-16",
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "cityunionbank.bank.in": [
+   "cubl-neft-2026-11-16"
+  ],
+  "cub.bank.in": [
+   "cubl-neft-2026-11-16"
+  ],
+  "yes.bank.in": [
+   "yes-banker-claim-2026-11-13",
+   "yes-sgfinserve-api-2026-11-03"
   ],
   "au.bank.in": [
    "aubank-2026-10-29"
@@ -239,26 +713,75 @@
   "centralbank.bank.in": [
    "cbisfms-2026-10-15"
   ],
-  "bankofbaroda.bank.in": [
-   "bob-triplex-2026-07-24"
+  "pnb.bank.in": [
+   "pnb-breachforums-claim-2026-05-05",
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "hdfc.bank.in": [
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "icici.bank.in": [
+   "upguard-nach-leak-2025-08-26",
+   "icici-rbi-cyber-penalty-2025-04-29",
+   "icici-bashe-claim-2025-01-22",
+   "icici-card-mapping-2024-04-25"
+  ],
+  "axis.bank.in": [
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "unity.bank.in": [
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "federal.bank.in": [
+   "federal-bashe-claim-2024-12-19"
+  ],
+  "indusind.bank.in": [
+   "indusind-mule-heist-2024-07-19"
+  ],
+  "nainitalbank.bank.in": [
+   "nainital-heist-2024-07-10"
   ]
  },
  "by_bank": {
-  "state-bank-of-india": [
-   "sbi-deface-2026-12-07",
-   "sbi-darkweb-2026-10-16"
+  "bank-of-baroda": [
+   "bob-5tb-claim-2026-12-25",
+   "bob-triplex-2026-07-24",
+   "upguard-nach-leak-2025-08-26"
   ],
-  "kerala-grameena-bank": [
-   "kgb-kiosk-2026-12-09"
+  "csb-bank-limited": [
+   "csb-unauthorised-tx-2026-12-24"
   ],
-  "kotak-mahindra-bank-limited": [
-   "kotakmedusa-2026-12-06"
+  "bank-of-india": [
+   "boi-universal-app-2026-12-24",
+   "boi-kenya-app-2026-12-19"
+  ],
+  "punjab-sind-bank": [
+   "punjab-sind-attempt-2026-12-22"
+  ],
+  "indian-bank": [
+   "indian-bank-bot-attack-2026-12-19"
   ],
   "bank-of-maharashtra": [
    "bom-disclosure-2026-12-19"
   ],
-  "bank-of-india": [
-   "boi-kenya-app-2026-12-19"
+  "kotak-mahindra-bank-limited": [
+   "kotak-cloud-2026-12-14",
+   "kotakmedusa-2026-12-06"
+  ],
+  "kerala-grameena-bank": [
+   "kgb-kiosk-2026-12-09"
+  ],
+  "state-bank-of-india": [
+   "sbi-deface-2026-12-07",
+   "sbi-darkweb-2026-10-16",
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "city-union-bank-limited": [
+   "cubl-neft-2026-11-16"
+  ],
+  "yes-bank-limited": [
+   "yes-banker-claim-2026-11-13",
+   "yes-sgfinserve-api-2026-11-03"
   ],
   "au-small-finance-bank-limited": [
    "aubank-2026-10-29"
@@ -266,8 +789,33 @@
   "central-bank-of-india": [
    "cbisfms-2026-10-15"
   ],
-  "bank-of-baroda": [
-   "bob-triplex-2026-07-24"
+  "punjab-national-bank": [
+   "pnb-breachforums-claim-2026-05-05",
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "hdfc-bank-limited": [
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "icici-bank-limited": [
+   "upguard-nach-leak-2025-08-26",
+   "icici-rbi-cyber-penalty-2025-04-29",
+   "icici-bashe-claim-2025-01-22",
+   "icici-card-mapping-2024-04-25"
+  ],
+  "axis-bank-limited": [
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "unity-small-finance-bank-limited": [
+   "upguard-nach-leak-2025-08-26"
+  ],
+  "federal-bank-limited": [
+   "federal-bashe-claim-2024-12-19"
+  ],
+  "indusind-bank-limited": [
+   "indusind-mule-heist-2024-07-19"
+  ],
+  "nainital-bank-limited": [
+   "nainital-heist-2024-07-10"
   ]
  }
 }

@@ -138,7 +138,14 @@ def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, in
         ids = inc_by_bank.get(master_row.get("id") or "")
     recs = [inc_recs[i] for i in (ids or []) if i in inc_recs]
     if not recs:
-        return ""
+        return (
+            f'  <section class="kcard kincidents-card">\n'
+            f'    <h2>Cyber incidents (0)</h2>\n'
+            f'    <p class="knote">No cyber incidents recorded against this bank in the last 3 years '
+            f'(25 Dec 2023 – 25 Dec 2026). Absence of an entry is not proof of safety. '
+            f'<a href="incidents/{esc(d)}.html">Full incident page →</a></p>\n'
+            f'  </section>\n'
+        )
     rows = "".join(
         f'<li><span class="tldate">{esc(r.get("date_label") or r.get("date", ""))}</span>'
         f'<span>{esc(r.get("title", ""))} <span class="kp {inc_classes.get(r.get("status"), "warn")}">'
