@@ -43,6 +43,7 @@ fi
 python3 scripts/build_exports.py || log "WARNING: build_exports failed"
 python3 scripts/changes.py || log "WARNING: changes failed"
 python3 scripts/alerts.py || log "WARNING: alerts failed"
+python3 scripts/build_incidents.py || log "WARNING: build_incidents failed"
 python3 scripts/build_kundli.py || log "WARNING: build_kundli failed"
 python3 scripts/build_lookup.py || log "WARNING: build_lookup failed"
 python3 scripts/build_monthly.py || log "WARNING: build_monthly failed"

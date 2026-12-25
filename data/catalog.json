@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-25",
  "description": "Catalog of every file under data/: what produces it, how it moves, and what consumes it. Checked by scripts/check_catalog.py on every refresh and in CI.",
  "classes": {
   "static": "Reference data, changes only on a manual refresh. Safe to treat as fixed between refreshes.",
@@ -213,6 +213,28 @@
    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
    "consumer": "index.html Find your bank tab (assets/app.js)",
    "schema": "{schema,snapshot,banks:[{id,name,aliases,cat,catk,rbi,ifsc,branches,web,hosts,alive,apexes:[{d,h,a,s,dl,ht,created,reg,dnssec,dmarc,spf,dkim,mta,bimi,grade,hsts,test,exposed}]}]}"
+  },
+  {
+   "path": "incidents-source.json",
+   "class": "static",
+   "moves": false,
+   "role": "Hand-curated seed of bank cyber incidents (breach claims, defacements, extortion listings, bank-confirmed disclosures) with claim status and verification level per incident",
+   "source": "cyber.cashlessconsumer.in incident ledger + breachverify.cashlessconsumer.in claims + bench.duckdb incidents",
+   "producer": "hand-curated (edit this file to add incidents)",
+   "cadence": "manual, as incidents are verified",
+   "consumer": "scripts/build_incidents.py",
+   "schema": "{schema,updated,incidents:[{id,banks,apexes,date,date_label,actor,type,title,claim,status,level,verdict,page,updated}]}"
+  },
+  {
+   "path": "incidents.json",
+   "class": "derived",
+   "moves": true,
+   "role": "Normalised bank cyber-incident index: validated against data/lookup.json bank ids, grouped by apex and bank id, with claim-status labels/classes",
+   "source": "data/incidents-source.json validated against data/lookup.json",
+   "producer": "scripts/build_incidents.py",
+   "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+   "consumer": "scripts/build_kundli.py + assets/app.js (Bank Kundli cyber-incidents sections)",
+   "schema": "{schema,updated,snapshot,counts,status_labels,status_classes,incidents:{id:{id,banks,apexes,date,date_label,actor,type,title,claim,status,status_label,level,verdict,page,updated}},by_apex:{apex:[ids]},by_bank:{bank_id:[ids]}}"
   }
  ]
 }

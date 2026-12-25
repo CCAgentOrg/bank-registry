@@ -1,0 +1,273 @@
+{
+ "schema": 1,
+ "updated": "2026-12-25",
+ "snapshot": "2026-12-25",
+ "counts": {
+  "incidents": 9,
+  "banks": 8,
+  "apexes": 9
+ },
+ "status_labels": {
+  "verified": "Verified by our bench",
+  "defacement-verified": "Defacement verified",
+  "bank-confirmed": "Bank-confirmed",
+  "under-verification": "Under verification",
+  "claim-unverified": "Claim unverified"
+ },
+ "status_classes": {
+  "verified": "ok",
+  "defacement-verified": "ok",
+  "bank-confirmed": "ok",
+  "under-verification": "warn",
+  "claim-unverified": "bad"
+ },
+ "incidents": {
+  "sbi-deface-2026-12-07": {
+   "id": "sbi-deface-2026-12-07",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2026-12-07",
+   "date_label": "7\u20138 Dec 2026",
+   "actor": "Evil Markhors",
+   "type": "defacement",
+   "title": "Homepage defacement claim on home.sbi.bank.in \u2014 defacement verified",
+   "claim": "Evil Markhors claimed it defaced the bank's English homepage; SBI called the claim \"fake news\". A Wayback Machine capture (7 Dec 2026, 19:37:53 UTC) preserves a red-on-black page titled REDLINE \u2014 the defacement is verified. The normal site was restored by 9 Dec. Server-side access or data theft remains unevidenced.",
+   "status": "defacement-verified",
+   "status_label": "Defacement verified",
+   "level": "L1",
+   "verdict": "Defacement verified by archived capture; no evidence of data theft.",
+   "page": "https://cyber.cashlessconsumer.in/pages/sbi-evilmarkhors-deface.html",
+   "updated": "2026-12-10"
+  },
+  "kgb-kiosk-2026-12-09": {
+   "id": "kgb-kiosk-2026-12-09",
+   "banks": [
+    "kerala-grameena-bank"
+   ],
+   "apexes": [
+    "kgb.bank.in"
+   ],
+   "date": "2026-12-09",
+   "date_label": "9 Dec 2026",
+   "actor": "Evil Markhors",
+   "type": "defacement claim",
+   "title": "Kiosk subdomain hack claim \u2014 unverified",
+   "claim": "Evil Markhors claimed it also defaced the rural bank's kiosk subdomain; researcher Kingsly J reported the site down on 9 Dec. We confirmed kiosk.kgb.bank.in fails TCP 443/80 from both an Indian vantage and outside, while the bank's main site serves normally \u2014 but no archive capture of any defacement exists anywhere.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Claim captured; host was down; no defacement evidence exists.",
+   "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#kgb-kiosk-2026-12-09",
+   "updated": "2026-12-10"
+  },
+  "kotakmedusa-2026-12-06": {
+   "id": "kotakmedusa-2026-12-06",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2026-12-06",
+   "date_label": "6 Dec 2026",
+   "actor": "MeduzaLocker",
+   "type": "leak-claim",
+   "title": "MeduzaLocker lists \"Kotak\" \u2014 474 emails claimed",
+   "claim": "MeduzaLocker listed \"Kotak\" on its Tor leak site claiming 474 extracted emails from kotak.com \u2014 no ransom figure, no data size. The listing was read in demo mode (10 of 99 sheets); the visible sample is import/export compliance paperwork, not bank records. No bank, regulator or media confirmation as of 8 Dec. A separate 2023 Clop listing named kotaklife.com (Kotak Life insurance, a different regulated entity).",
+   "status": "under-verification",
+   "status_label": "Under verification",
+   "level": "L1",
+   "verdict": "Claim captured on our bench; sample shape suggests an EXIM mailbox, not a bank database.",
+   "page": "https://cyber.cashlessconsumer.in/pages/kotak-medusalocker.html",
+   "updated": "2026-12-08"
+  },
+  "bom-disclosure-2026-12-19": {
+   "id": "bom-disclosure-2026-12-19",
+   "banks": [
+    "bank-of-maharashtra"
+   ],
+   "apexes": [
+    "bankofmaharashtra.bank.in"
+   ],
+   "date": "2026-12-19",
+   "date_label": "19 Dec 2026",
+   "actor": "not attributed (self-disclosure)",
+   "type": "confirmed incident",
+   "title": "Cyber-security incident disclosed to exchanges \u2014 three sentences, no scope",
+   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Scope not disclosed; data breach not established.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Incident confirmed by the bank's own filing; scope undisclosed.",
+   "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
+   "updated": "2026-12-19"
+  },
+  "boi-kenya-app-2026-12-19": {
+   "id": "boi-kenya-app-2026-12-19",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2026-12-19",
+   "date_label": "19 Dec 2026",
+   "actor": "not attributed (unauthorised access attempt)",
+   "type": "confirmed incident",
+   "title": "Kenya mobile app suspended after unauthorised access attempt",
+   "claim": "SEBI LODR Regulation 30 disclosure (19 Dec 2026): an unauthorised access attempt was detected on the bank's Kenya mobile app, hosted on third-party cloud infrastructure and connected to the bank's dedicated, separate IT infrastructure. The app was temporarily suspended, an investigation initiated, and Kenya CBS operations put on hold as a precaution; no material impact on domestic operations. Scope undisclosed.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Incident confirmed by the bank's own filing; scope undisclosed.",
+   "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
+   "updated": "2026-12-20"
+  },
+  "aubank-2026-10-29": {
+   "id": "aubank-2026-10-29",
+   "banks": [
+    "au-small-finance-bank-limited"
+   ],
+   "apexes": [
+    "au.bank.in"
+   ],
+   "date": "2026-10-29",
+   "date_label": "29 Oct 2026",
+   "actor": "ScarlettGroup",
+   "type": "extortion claim",
+   "title": "Extortion listing with a 6\u20137-day publish countdown",
+   "claim": "ScarlettGroup listed the bank on its leak site with a 6\u20137-day publish countdown; the bank acknowledged possible data leakage from a Salesforce SaaS instance on 30 Oct.",
+   "status": "under-verification",
+   "status_label": "Under verification",
+   "level": "L1",
+   "verdict": "Claim captured on our bench; bank acknowledged a possible SaaS-side leakage.",
+   "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#aubank-2026-10-29",
+   "updated": "2026-10-31"
+  },
+  "sbi-darkweb-2026-10-16": {
+   "id": "sbi-darkweb-2026-10-16",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2026-10-16",
+   "date_label": "16\u201321 Oct 2026",
+   "actor": "Siriusim (claimed alias)",
+   "type": "breach claim",
+   "title": "Customer records surfaced on dark web \u2014 bank confirms 3,897 records with PII",
+   "claim": "Alerted by CERT-In, the Defence Cyber Agency and its threat-intel provider, SBI disclosed to exchanges on 21 Oct: 3,897 customer records with PII were found in a ~3.75-lakh-row dark-web set claimed by \"Siriusim\". Source undetermined; customers were not individually notified (the DPDP Act's notification duties are not yet in force).",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed subset within an unverified larger claim; source undetermined.",
+   "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#sbi-2026-10-16",
+   "updated": "2026-10-31"
+  },
+  "cbisfms-2026-10-15": {
+   "id": "cbisfms-2026-10-15",
+   "banks": [
+    "central-bank-of-india"
+   ],
+   "apexes": [
+    "cboi.bank.in",
+    "centralbank.bank.in"
+   ],
+   "date": "2026-10-15",
+   "date_label": "15\u201317 Oct 2026",
+   "actor": "unknown (FIR against unidentified persons)",
+   "type": "fraud",
+   "title": "187 unauthorised RTGS/SFMS transfers moved \u20b913.97 crore",
+   "claim": "187 unauthorised RTGS/SFMS transfers moved \u20b913.97 crore out of the bank's RBI settlement account at the Mumbai clearing house over 15\u201317 Oct. The bank initially called it a \"technical glitch\" in its exchange filings; an FIR was filed against unidentified persons; IFTAS denies any breach-vector claim.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Transfers verified via police complaint and filings; the bank's own disclosures understated the incident.",
+   "page": "https://cyber.cashlessconsumer.in/pages/cbi-sfms.html",
+   "updated": "2026-10-31"
+  },
+  "bob-triplex-2026-07-24": {
+   "id": "bob-triplex-2026-07-24",
+   "banks": [
+    "bank-of-baroda"
+   ],
+   "apexes": [
+    "bankofbaroda.bank.in"
+   ],
+   "date": "2026-07-24",
+   "date_label": "24 Jul 2026",
+   "actor": "Triple X",
+   "type": "breach",
+   "title": "Triple X ransomware dump \u2014 verified at 1.07 TB",
+   "claim": "Triple X dumped 1.07 TB from India's second-largest PSU bank. We crawled the full public Tor dump and verified it at metadata level: 162,111 files, 16,474 directories, branch-level documents across 1,088+ branches. The largest verified dump against an Indian bank on our ledger.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Dump verified by our metadata crawl (file names and paths only; no records reviewed).",
+   "page": "https://cyber.cashlessconsumer.in/pages/bob-breach.html",
+   "updated": "2026-10-31"
+  }
+ },
+ "by_apex": {
+  "sbi.bank.in": [
+   "sbi-deface-2026-12-07",
+   "sbi-darkweb-2026-10-16"
+  ],
+  "kgb.bank.in": [
+   "kgb-kiosk-2026-12-09"
+  ],
+  "kotak.bank.in": [
+   "kotakmedusa-2026-12-06"
+  ],
+  "bankofmaharashtra.bank.in": [
+   "bom-disclosure-2026-12-19"
+  ],
+  "bankofindia.bank.in": [
+   "boi-kenya-app-2026-12-19"
+  ],
+  "au.bank.in": [
+   "aubank-2026-10-29"
+  ],
+  "cboi.bank.in": [
+   "cbisfms-2026-10-15"
+  ],
+  "centralbank.bank.in": [
+   "cbisfms-2026-10-15"
+  ],
+  "bankofbaroda.bank.in": [
+   "bob-triplex-2026-07-24"
+  ]
+ },
+ "by_bank": {
+  "state-bank-of-india": [
+   "sbi-deface-2026-12-07",
+   "sbi-darkweb-2026-10-16"
+  ],
+  "kerala-grameena-bank": [
+   "kgb-kiosk-2026-12-09"
+  ],
+  "kotak-mahindra-bank-limited": [
+   "kotakmedusa-2026-12-06"
+  ],
+  "bank-of-maharashtra": [
+   "bom-disclosure-2026-12-19"
+  ],
+  "bank-of-india": [
+   "boi-kenya-app-2026-12-19"
+  ],
+  "au-small-finance-bank-limited": [
+   "aubank-2026-10-29"
+  ],
+  "central-bank-of-india": [
+   "cbisfms-2026-10-15"
+  ],
+  "bank-of-baroda": [
+   "bob-triplex-2026-07-24"
+  ]
+ }
+}

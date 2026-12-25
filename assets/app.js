@@ -14,6 +14,7 @@ const state = {
   probes: null,
   masterLoading: false,
   lookup: null, lookupLoading: false, bankQ: "", bankSel: null,
+  incidents: null, incidentsLoading: false,
   bankApex: null, browseLetter: "all", browseShown: 80, browseOthersShown: 20,
   mQ: "", mCat: "all", mSort: "branches-desc", mPage: 1, mExpanded: null,
   changes: null, states: null, alerts: null, sState: null,
@@ -165,7 +166,7 @@ function renderTabFromState() {
   if (state.tab === "census") { syncControls(); renderCensus(); }
   else if (state.tab === "states") renderStates();
   else if (state.tab === "master" && state.master) renderMaster();
-  else if (state.tab === "bank") { if (state.lookup) renderBankPanel(); else loadLookup(); }
+  else if (state.tab === "bank") { if (state.lookup) renderBankPanel(); else loadLookup(); loadIncidents(); }
 }
 
 function copyCurrentUrl(btn) {
@@ -452,7 +453,7 @@ function switchTab(name, push = true) {
   const strip = $("#stats-strip");
   if (strip) strip.hidden = name !== "overview";
   if (name === "master") loadMaster();
-  if (name === "bank") loadLookup();
+  if (name === "bank") { loadLookup(); loadIncidents(); }
   syncUrl(push);
 }
 
@@ -1471,6 +1472,39 @@ function loadLookup() {
     });
 }
 
+function loadIncidents() {
+  if (state.incidents || state.incidentsLoading) return;
+  state.incidentsLoading = true;
+  fetch("data/incidents.json")
+    .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then((d) => {
+      state.incidents = d;
+      state.incidentsLoading = false;
+      if (state.tab === "bank") renderBankPanel();
+    })
+    .catch(() => { state.incidentsLoading = false; });
+}
+
+function incidentKsecHtml(a, bankId) {
+  const inc = state.incidents;
+  if (!inc) return "";
+  const recs = inc.incidents || {};
+  let ids = (inc.by_apex || {})[a.d];
+  if (!ids && bankId) ids = (inc.by_bank || {})[bankId];
+  if (!ids || !ids.length) return "";
+  const cls = inc.status_classes || {};
+  const rows = ids.map((i) => recs[i]).filter(Boolean).map((r) =>
+    `<li><span class="tldate">${esc(r.date_label || r.date)}</span><span>${esc(r.title)} <span class="kp ${esc(cls[r.status] || "warn")}">${esc(r.status_label || r.status)}${r.level ? " · " + esc(r.level) : ""}</span></span></li>`
+  ).join("");
+  const first = recs[ids[0]] || {};
+  const linkApex = (first.apexes || [])[0] || a.d;
+  return `<div class="ksec">
+      <h3>Cyber incidents <span class="kcount-inline">${ids.length}</span></h3>
+      <ul class="ktimeline">${rows}</ul>
+      <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status. <a href="bank/incidents/${esc(linkApex)}.html">Full incident page →</a></p>
+    </div>`;
+}
+
 function searchLookup(q) {
   const L = state.lookup;
   if (!L) return [];
@@ -1909,6 +1943,7 @@ function kundliCard(a, opts = {}) {
       <div class="kpills">${pills}</div>
       <details class="kgloss"><summary>What do these checks mean?</summary><ul>${PILL_TIPS.map(([k, v]) => `<li><b>${esc(k)}</b> — ${esc(v)}</li>`).join("")}</ul></details>
     </div>
+    ${incidentKsecHtml(a, opts.bankId)}
     <div class="ksec">
       <h3>Facts</h3>
       <table class="kfacts">${factsHtml}</table>
@@ -2051,7 +2086,7 @@ function renderBankProfile() {
       <ul class="tchecks">${checkHtml}</ul>
     </div>` : ""}
     ${picker}
-    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, contact: b.contact }) : ""}</div>
+    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, contact: b.contact, bankId: b.id }) : ""}</div>
     ${apexes.length ? `<p class="card-sub kfootline"><a href="?tab=master">active-bank master</a></p>` : noApex}`;
   if (state._urlReady) syncUrl(false);
 }

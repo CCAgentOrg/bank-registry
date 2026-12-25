@@ -131,6 +131,32 @@ def contact_rows(c) -> tuple[str, str]:
     return rows, note
 
 
+def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, inc_classes):
+    """Short 'Cyber incidents' block for a kundli page; empty when the bank has none."""
+    ids = inc_by_apex.get(d)
+    if not ids and master_row:
+        ids = inc_by_bank.get(master_row.get("id") or "")
+    recs = [inc_recs[i] for i in (ids or []) if i in inc_recs]
+    if not recs:
+        return ""
+    rows = "".join(
+        f'<li><span class="tldate">{esc(r.get("date_label") or r.get("date", ""))}</span>'
+        f'<span>{esc(r.get("title", ""))} <span class="kp {inc_classes.get(r.get("status"), "warn")}">'
+        f'{esc(r.get("status_label") or r.get("status", ""))} · {esc(r.get("level", ""))}</span></span></li>'
+        for r in recs
+    )
+    link_apex = (recs[0].get("apexes") or [d])[0]
+    return (
+        f'  <section class="kcard kincidents-card">\n'
+        f'    <h2>Cyber incidents ({len(recs)})</h2>\n'
+        f'    <ul class="ktimeline">{rows}</ul>\n'
+        f'    <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status '
+        f'(bank-confirmed / verified by our bench / under verification / unverified claim). '
+        f'<a href="incidents/{esc(link_apex)}.html">Full incident page →</a></p>\n'
+        f'  </section>\n'
+    )
+
+
 def main() -> int:
     banks = load("banks.json", [])
     hosts = load("hosts.json", [])
@@ -156,6 +182,11 @@ def main() -> int:
         for a in b.get("apexes", []) or []:
             apex_master[a] = b
     contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
+    incidents = load("incidents.json", {}) or {}
+    inc_recs = incidents.get("incidents", {}) or {}
+    inc_by_apex = incidents.get("by_apex", {}) or {}
+    inc_by_bank = incidents.get("by_bank", {}) or {}
+    inc_classes = incidents.get("status_classes", {}) or {}
 
     by_apex = {}
     for h in hosts:
@@ -281,6 +312,7 @@ def main() -> int:
         )
         contact = contacts.get(m.get("id")) or {}
         contact_facts_html, contact_note_html = contact_rows(contact)
+        inc_html = incidents_section_html(d, m, inc_recs, inc_by_apex, inc_by_bank, inc_classes)
 
         timeline = []
         if b.get("created"):
@@ -346,7 +378,7 @@ def main() -> int:
     <details class="kgloss"><summary>What do these checks mean? (?)</summary><ul>{''.join(f'<li><b>{esc(k)}</b> — {esc(v)}</li>' for k, v in PILL_TIPS)}</ul></details>
     <p class="knote">Probes are read-only DNS/HTTP checks. Grade is the web-header grade (HSTS/CSP/XFO/XCTO/Referrer-Policy/Permissions-Policy).</p>
   </section>
-  <section class="kcard">
+{inc_html}  <section class="kcard">
     <h2>Facts</h2>
     <table class="kfacts">{facts_html}</table>
   </section>
@@ -369,14 +401,17 @@ def main() -> int:
         written += 1
 
     print(f"wrote {written} kundli pages → bank/")
-    build_index(banks, master, snapshot)
+    build_index(banks, master, snapshot, incidents)
     return 0
 
 
-def build_index(banks, master, snapshot):
+def build_index(banks, master, snapshot, incidents=None):
     """Write bank/index.html — an A–Z, searchable index of every bank and its kundli pages."""
     pages = {b.get("d") for b in banks if b.get("d")}
     master_banks = master.get("banks", []) if isinstance(master, dict) else []
+    incidents = incidents or {}
+    inc_recs = incidents.get("incidents", {}) or {}
+    inc_by_bank = incidents.get("by_bank", {}) or {}
     rows = []
     covered = set()
     for b in master_banks:
@@ -384,6 +419,10 @@ def build_index(banks, master, snapshot):
         if not apexes:
             continue
         covered.update(apexes)
+        inc_ids = inc_by_bank.get(b.get("id") or "") or []
+        inc_link = ""
+        if inc_ids and inc_ids[0] in inc_recs:
+            inc_link = f"incidents/{(inc_recs[inc_ids[0]].get('apexes') or apexes)[0]}.html"
         rows.append({
             "name": b.get("name") or apexes[0],
             "cat": b.get("category_label") or b.get("category") or "",
@@ -391,6 +430,8 @@ def build_index(banks, master, snapshot):
             "ifsc": b.get("ifsc_codes") or [],
             "aliases": b.get("aliases") or [],
             "apexes": apexes,
+            "inc_n": len(inc_ids),
+            "inc_link": inc_link,
         })
 
     def letter(name):
@@ -416,9 +457,11 @@ def build_index(banks, master, snapshot):
         rbi = ' <span class="krbi">RBI-listed</span>' if r["rbi"] else ""
         ifsc = f'<span class="kifsc">IFSC {esc(", ".join(r["ifsc"]))}</span>' if r["ifsc"] else ""
         apexes = "".join(f'<a class="kapexlink" href="{esc(a)}.html">{esc(a)}</a>' for a in r["apexes"])
+        inc = (f' <a class="kincbadge" href="{esc(r["inc_link"])}" title="Cyber incidents recorded for this bank">'
+               f'⚠ {r["inc_n"]} incident{"s" if r["inc_n"] != 1 else ""}</a>') if r.get("inc_n") else ""
         return (
             f'<li class="kbank" data-q="{esc(q)}" data-letter="{letter(r["name"])}">'
-            f'<div class="kbmain"><span class="kbname">{esc(r["name"])}</span>{rbi} {cat} {ifsc}</div>'
+            f'<div class="kbmain"><span class="kbname">{esc(r["name"])}</span>{rbi} {cat} {ifsc}{inc}</div>'
             f'<div class="kapex">{apexes}</div></li>'
         )
 

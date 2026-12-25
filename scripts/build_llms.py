@@ -95,7 +95,8 @@ def main():
     A(f"- [Birth & Death Registry]({BASE}/): consumer-facing audit portal — Overview dashboard (seven objective checks), Find your bank lookup (by name, IFSC code or .bank.in domain), Security checks, Email trust, Changes, About, plus detailed records: census explorer, active-bank master, timeline, death registry, states, trivia.")
     A(f"- [Find your bank]({BASE}/?tab=bank): consumer lookup — type a bank name, IFSC code or .bank.in domain to see plain-language results (email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files). Try `{BASE}/?tab=bank&q=HDFC`.")
     A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
-    A(f"- [Find your bank — Bank Kundli]({BASE}/?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per apex also exists at `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`); the static A–Z index is at `{BASE}/bank/`.")
+    A(f"- [Find your bank — Bank Kundli]({BASE}/?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, cyber incidents, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per apex also exists at `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`); the static A–Z index is at `{BASE}/bank/`.")
+    A(f"- [Cyber incidents per bank]({BASE}/bank/incidents/sbi.bank.in.html): one incident subpage per .bank.in apex of banks with recorded cyber incidents (breach claims, defacements, extortion listings, bank-confirmed disclosures), each with claim status and verification level. Linked from the Bank Kundli and the bank index.")
     A(f"- [Regulatory map]({BASE}/regulatory.html): each registry signal mapped to the RBI / CERT-In / SEBI obligation it bears on.")
     A(f"- [Monthly reports]({BASE}/monthly/): monthly births, deaths and first-seen report pages.")
     A("")
@@ -109,6 +110,8 @@ def main():
     A(f"- [data/changes.json]({BASE}/data/changes.json): rolling daily change feed (new hosts, deaths, revivals, new banks, expiring certs, grade drops).")
     A(f"- [data/ifsc_states.json]({BASE}/data/ifsc_states.json): state-level bank/branch coverage from razorpay/ifsc.")
     A(f"- [data/lookup.json]({BASE}/data/lookup.json): consumer lookup index — active banks with their .bank.in apexes, plain-language trust checks (DMARC, SPF, DKIM, DNSSEC, HTTPS, test hosts, exposed files, web grade) and standard contact details (website, email, support numbers).")
+    A(f"- [data/incidents-source.json]({BASE}/data/incidents-source.json): hand-curated seed of bank cyber incidents (breach claims, defacements, extortion listings, bank-confirmed disclosures) with claim status and verification level.")
+    A(f"- [data/incidents.json]({BASE}/data/incidents.json): normalised incident index grouped by bank and .bank.in apex, with claim-status labels (a leak-site listing is never treated as proof of breach).")
     A(f"- [data/contacts.json]({BASE}/data/contacts.json): bank contact directory — one record per active bank in standard form: website, emails[{{value,label,source}}], phones[{{value,label,source}}], status, fetched_at.")
     A(f"- [data/exports/banks.csv]({BASE}/data/exports/banks.csv) · [hosts.csv]({BASE}/data/exports/hosts.csv) · [reports.csv]({BASE}/data/exports/reports.csv) · [summary.csv]({BASE}/data/exports/summary.csv) · [contacts.csv]({BASE}/data/exports/contacts.csv): flat downloads.")
     A(f"- [data/badges/<apex>.json]({BASE}/data/badges/sbi.bank.in.json): shields.io endpoint badge per bank.")
@@ -316,6 +319,8 @@ __BANK_URLS__
         if p.name == "index.html":
             continue
         bank_urls.append(f"  <url><loc>{BASE}/bank/{p.name}</loc><lastmod>{snap}</lastmod></url>")
+    for p in sorted((ROOT / "bank" / "incidents").glob("*.html")) if (ROOT / "bank" / "incidents").exists() else []:
+        bank_urls.append(f"  <url><loc>{BASE}/bank/incidents/{p.name}</loc><lastmod>{snap}</lastmod></url>")
     for p in sorted((ROOT / "monthly").glob("2*.html")) if (ROOT / "monthly").exists() else []:
         bank_urls.append(f"  <url><loc>{BASE}/monthly/{p.name}</loc><lastmod>{snap}</lastmod><changefreq>monthly</changefreq></url>")
     sm = sm.replace("__BANK_URLS__", "\n".join(bank_urls))

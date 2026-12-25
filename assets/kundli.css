@@ -48,6 +48,13 @@ h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 5vw, 48
 .kp { font-family: var(--mono); font-size: 11px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
 .kp.ok { color: var(--green); border-color: rgba(28, 107, 61, 0.4); background: rgba(28, 107, 61, 0.07); }
 .kp.bad { color: var(--red); border-color: rgba(155, 44, 44, 0.35); background: rgba(155, 44, 44, 0.06); }
+.kp.warn { color: #8a6d1a; border-color: rgba(138, 109, 26, 0.4); background: rgba(138, 109, 26, 0.07); }
+.kincidents-card .ktimeline a { text-decoration: none; }
+.kincidents-card .ktimeline a:hover { text-decoration: underline; }
+.kincmore { font-size: 12.5px; margin: 8px 0 0; }
+.kincmore a { color: var(--navy); }
+.kincbadge { font-family: var(--mono); font-size: 10.5px; padding: 2px 8px; border-radius: 999px; border: 1px solid rgba(155, 44, 44, 0.35); color: var(--red); background: rgba(155, 44, 44, 0.05); text-decoration: none; white-space: nowrap; }
+.kincbadge:hover { background: rgba(155, 44, 44, 0.12); }
 .kfacts { width: 100%; border-collapse: collapse; font-size: 13px; }
 .kfacts th { text-align: left; width: 190px; padding: 5px 8px 5px 0; color: var(--muted); font-weight: 500; vertical-align: top; }
 .kfacts td { padding: 5px 0; border-bottom: 1px solid var(--line); word-break: break-word; }
