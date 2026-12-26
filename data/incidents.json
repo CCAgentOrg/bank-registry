@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 215,
-  "banks": 106,
-  "apexes": 122
+  "incidents": 217,
+  "banks": 108,
+  "apexes": 124
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -75,6 +75,32 @@
    "page": "https://www.theweek.in/wire-updates/national/2026/12/26/police-arrest-man-in-ludhiana-for-rs-90-lakh-fraud-in-hp-state-cooperative-bank.html",
    "sources": [
     "https://www.theweek.in/wire-updates/national/2026/12/26/police-arrest-man-in-ludhiana-for-rs-90-lakh-fraud-in-hp-state-cooperative-bank.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "bijnor-dccb-casino-spam-injection-2026-12-26": {
+   "id": "bijnor-dccb-casino-spam-injection-2026-12-26",
+   "banks": [
+    "zila-sahakari-bank-bijnor"
+   ],
+   "apexes": [
+    "dcbbijnor.bank.in"
+   ],
+   "date": "2026-12-26",
+   "date_label": "Injection date not establishable; spam text self-dates to 2026; observed live 26 Dec 2026 in two independent fetches",
+   "actor": "Unknown (casino SEO-spam injector; site built by Country Softech Pvt Ltd, managed by Anaysha Group)",
+   "type": "website SEO-spam injection",
+   "title": "Bank's own .bank.in site serving injected casino SEO spam (MEGA888/D2FUN)",
+   "claim": "The official website of Zila Sahakari Bank Bijnor, dcbbijnor.bank.in (the legacy dcbbijnor.org.in domain 301-redirects to it), was observed live on 26 Dec 2026 serving injected casino/gambling SEO spam: navigation menu items reading 'D2FUN \u26a1 Login MEGA888 APK Guide Latest Update 2026' and 'D2FUN MEGA888 Guide: Login, IOS Access, App Setup, and Download Info' sit inside the genuine site menus, and a keyword-stuffing block ('d2fun login free credit no deposit mega888 mega888 login online casino malaysia mega888 ios free credit...') repeats across the homepage HTML (24,453 bytes; 37 occurrences of 'mega888', 20 of 'd2fun' and 22 of 'casino' in a direct fetch, reproduced independently). Content injection into a bank-controlled .bank.in domain indicates the site, built by vendor Country Softech Pvt Ltd and managed by Anaysha Group, is compromised or its CMS is polluted. No bank statement, media report or regulator action was found, and the injection date cannot be established from public sources.",
+   "status": "defacement-verified",
+   "status_label": "Defacement verified",
+   "level": "L4",
+   "verdict": "Direct live observation of injected content on the bank's own domain, reproduced in two independent fetches; no attribution or clean-up yet.",
+   "page": "https://dcbbijnor.bank.in/",
+   "sources": [
+    "https://dcbbijnor.bank.in/",
+    "https://dcbbijnor.org.in/",
+    "https://dcbbijnor.bank.in/service.php?id=11"
    ],
    "updated": "2026-12-26"
   },
@@ -175,6 +201,32 @@
     "https://the420.in/rajasthan-cooperative-banks-cyberattack-farmers-affected",
     "https://www.thedailyjagran.com/india/news/rajasthan-cyberattack-enters-3rd-day-over-100-govt-websites-down-30-lakh-farmers-face-trouble-10341410",
     "https://www.newkerala.com/news/a/no-data-stolen-rajasthan-minister-confirms-unsuccessful-cyberattack-169.htm"
+   ],
+   "updated": "2026-12-26"
+  },
+  "panna-dccb-cbs-maker-checker-embezzlement-2026-12-23": {
+   "id": "panna-dccb-cbs-maker-checker-embezzlement-2026-12-23",
+   "banks": [
+    "jila-sahakari-kendriya-bank-mydt-panna"
+   ],
+   "apexes": [
+    "dccbpanna.bank.in"
+   ],
+   "date": "2026-12-23",
+   "date_label": "Embezzlement ran 2017-2023; arrest reported 23-25 Dec 2026",
+   "actor": "Insider: former chief clerk Pushpendra Singh Bundela, in collusion with a fellow accountant",
+   "type": "unauthorised transfers via core-banking maker/checker IDs",
+   "title": "Ex-clerk misused core-banking maker/checker IDs to embezzle Rs 1.85 crore over six years",
+   "claim": "Panna police arrested the former chief clerk of the Panna District Central Co-operative Bank's head office, Pushpendra Singh Bundela, on 23 Dec 2026 for embezzling Rs 1,85,09,028 between 2017 and 2023 by misusing the bank's core-banking maker and checker IDs and posting fake entries in the bank's BGL and Sundry Creditors accounts, transferring the money to accounts of his family members, relatives and acquaintances; he acted in collusion with a fellow accountant, and Rs 71.41 lakh of the embezzled amount was deposited back into the bank during departmental investigation. Insider misuse of core-banking transaction credentials rather than an external compromise; the investigation is ongoing and court outcome pending.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police arrest documented by national and regional press; maker/checker misuse stated by police; no conviction yet.",
+   "page": "https://www.indiatoday.in/amp/cities/other-cities/story/madhya-pradesh-panna-bank-fraud-former-clerk-arrested-rs-1-85-crore-embezzlement-routed-money-to-family-accounts-in-6-years-3068552-2026-12-25",
+   "sources": [
+    "https://www.indiatoday.in/amp/cities/other-cities/story/madhya-pradesh-panna-bank-fraud-former-clerk-arrested-rs-1-85-crore-embezzlement-routed-money-to-family-accounts-in-6-years-3068552-2026-12-25",
+    "https://newsable.asianetnews.com/india/mp-bank-scam-clerk-used-family-accounts-to-divert-over-rs-1-crore-in-6-years-articleshow-0e5qb12",
+    "https://navabharat.com?p=657638"
    ],
    "updated": "2026-12-26"
   },
@@ -5346,6 +5398,9 @@
    "hpscb-himpesa-90lakh-theft-2026-12",
    "hpscb-heist-2025-05-11"
   ],
+  "dcbbijnor.bank.in": [
+   "bijnor-dccb-casino-spam-injection-2026-12-26"
+  ],
   "bankofbaroda.bank.in": [
    "bob-5tb-claim-2026-12-25",
    "bob-digital-outage-2026-12-16",
@@ -5367,6 +5422,9 @@
   ],
   "rscb.bank.in": [
    "rscb-fig-ransomware-outage-2026-12-24"
+  ],
+  "dccbpanna.bank.in": [
+   "panna-dccb-cbs-maker-checker-embezzlement-2026-12-23"
   ],
   "psb.bank.in": [
    "punjab-sind-attempt-2026-12-22",
@@ -5857,6 +5915,9 @@
    "hpscb-himpesa-90lakh-theft-2026-12",
    "hpscb-heist-2025-05-11"
   ],
+  "zila-sahakari-bank-bijnor": [
+   "bijnor-dccb-casino-spam-injection-2026-12-26"
+  ],
   "bank-of-baroda": [
    "bob-5tb-claim-2026-12-25",
    "bob-digital-outage-2026-12-16",
@@ -5878,6 +5939,9 @@
   ],
   "the-rajasthan-state-co-operative-bank-ltd": [
    "rscb-fig-ransomware-outage-2026-12-24"
+  ],
+  "jila-sahakari-kendriya-bank-mydt-panna": [
+   "panna-dccb-cbs-maker-checker-embezzlement-2026-12-23"
   ],
   "punjab-sind-bank": [
    "punjab-sind-attempt-2026-12-22",
