@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 220,
-  "banks": 113,
-  "apexes": 129
+  "incidents": 221,
+  "banks": 114,
+  "apexes": 130
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -2760,6 +2760,33 @@
    "sources": [
     "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1919FD2CAEF3E6B64A13BF97F2197450F6F9.PDF",
     "https://www.fintechbiznews.com/lenders-banks/4-coop-banks-penalized-3"
+   ],
+   "updated": "2026-12-26"
+  },
+  "jalaun-dccb-unverified-leak-and-access-claims-2023-12-03": {
+   "id": "jalaun-dccb-unverified-leak-and-access-claims-2023-12-03",
+   "banks": [
+    "jalaun-district-co-operative-bank"
+   ],
+   "apexes": [
+    "jdcbl.bank.in"
+   ],
+   "date": "2023-12-03",
+   "date_label": "Alleged-leak alert dated 3 Dec 2023; Anonymous Algeria access claim early Dec 2023; same campaign window",
+   "actor": "Anonymous Algeria (claimed); unnamed source for the leak alert",
+   "type": "leak claim",
+   "title": "Unverified Dec 2023 claims: alleged database leak and hacktivist 'access to all bank accounts' claim",
+   "claim": "Two unverified claims from December 2023 attach to Jalaun District Co-operative Bank Ltd, Uttar Pradesh: (1) a breach-alert aggregator item dated 3 Dec 2023 stating the bank's database was 'allegedly leaked' - no data samples, record counts or victim confirmation were ever published; (2) the hacktivist group Anonymous Algeria claimed to have infiltrated the bank and 'acquired access to all bank accounts', amplified on LinkedIn by a CISA-certified security professional who noted the bank's admin login path was allegedly publicly exposed; the claim sits inside Anonymous Algeria's documented early-December 2023 campaign against multiple Indian portals. Neither claim was corroborated by any bank statement, RBI or CERT-In action, defacement, dark-web dump or mainstream coverage. The bank's June 2024 GeM tender (GEM/2024/B/5074907) for a cyber security/IS audit is circumstantially consistent with post-incident hardening but is not evidence of any incident.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Both claims from a single Dec 2023 campaign window; no evidence package, no bank or regulator confirmation; filed as claims, not incidents.",
+   "page": "https://sechub.in/view/2772030",
+   "sources": [
+    "https://sechub.in/view/2772030",
+    "https://unsafe.sh/go-203032.html",
+    "https://www.linkedin.com/posts/manish-rane_anonymous-algeria-has-effectively-infiltrated-activity-7137276615914336256-zfPJ",
+    "https://breached.company/cyber-war-update-end-of-november-beginning-of-december-2023"
    ],
    "updated": "2026-12-26"
   },
@@ -5877,6 +5904,9 @@
   "gpparsik.bank.in": [
    "gopinath-patil-rbi-penalty-2024-02-07"
   ],
+  "jdcbl.bank.in": [
+   "jalaun-dccb-unverified-leak-and-access-claims-2023-12-03"
+  ],
   "uco.bank.in": [
    "uco-imps-credits-2023-11-10"
   ],
@@ -6369,6 +6399,9 @@
   ],
   "gopinath-patil-parsik-janata-sahakari-bank": [
    "gopinath-patil-rbi-penalty-2024-02-07"
+  ],
+  "jalaun-district-co-operative-bank": [
+   "jalaun-dccb-unverified-leak-and-access-claims-2023-12-03"
   ],
   "uco-bank": [
    "uco-imps-credits-2023-11-10"
