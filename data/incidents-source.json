@@ -59,6 +59,31 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "bijnor-dccb-casino-spam-injection-2026-12-26",
+   "banks": [
+    "zila-sahakari-bank-bijnor"
+   ],
+   "apexes": [
+    "dcbbijnor.bank.in"
+   ],
+   "date": "2026-12-26",
+   "date_label": "Injection date not establishable; spam text self-dates to 2026; observed live 26 Dec 2026 in two independent fetches",
+   "actor": "Unknown (casino SEO-spam injector; site built by Country Softech Pvt Ltd, managed by Anaysha Group)",
+   "type": "website SEO-spam injection",
+   "title": "Bank's own .bank.in site serving injected casino SEO spam (MEGA888/D2FUN)",
+   "claim": "The official website of Zila Sahakari Bank Bijnor, dcbbijnor.bank.in (the legacy dcbbijnor.org.in domain 301-redirects to it), was observed live on 26 Dec 2026 serving injected casino/gambling SEO spam: navigation menu items reading 'D2FUN \u26a1 Login MEGA888 APK Guide Latest Update 2026' and 'D2FUN MEGA888 Guide: Login, IOS Access, App Setup, and Download Info' sit inside the genuine site menus, and a keyword-stuffing block ('d2fun login free credit no deposit mega888 mega888 login online casino malaysia mega888 ios free credit...') repeats across the homepage HTML (24,453 bytes; 37 occurrences of 'mega888', 20 of 'd2fun' and 22 of 'casino' in a direct fetch, reproduced independently). Content injection into a bank-controlled .bank.in domain indicates the site, built by vendor Country Softech Pvt Ltd and managed by Anaysha Group, is compromised or its CMS is polluted. No bank statement, media report or regulator action was found, and the injection date cannot be established from public sources.",
+   "status": "defacement-verified",
+   "level": "L4",
+   "verdict": "Direct live observation of injected content on the bank's own domain, reproduced in two independent fetches; no attribution or clean-up yet.",
+   "page": "https://dcbbijnor.bank.in/",
+   "sources": [
+    "https://dcbbijnor.bank.in/",
+    "https://dcbbijnor.org.in/",
+    "https://dcbbijnor.bank.in/service.php?id=11"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "bob-5tb-claim-2026-12-25",
    "banks": [
     "bank-of-baroda"
