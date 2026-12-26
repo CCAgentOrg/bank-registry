@@ -793,6 +793,29 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "kakinadatown-laravel-log-exposure-2026-08-18",
+   "banks": [
+    "the-kakinada-co-operative-town-bank-ltd"
+   ],
+   "apexes": [
+    "kakinadatown.bank.in"
+   ],
+   "date": "2026-08-18",
+   "date_label": "18 Aug 2026 (open through Nov 2026; HTML interstitial by 16 Dec 2026)",
+   "actor": "None (misconfigured web root)",
+   "type": "data exposure (misconfiguration)",
+   "title": "Laravel application log and composer manifests publicly readable at kakinadatown.bank.in",
+   "claim": "kakinadatown.bank.in served its Laravel application log unauthenticated at /storage/logs/laravel.log (about 4.4-4.96 MB, entries Nov 2025-Nov 2026) exposing SQL exceptions with full statements, userId session context, the cPanel DB name, hosting paths, and 3 unique private mobile numbers; /composer.json, /composer.lock and /package.json also disclosed exact framework/dependency versions. Found in a read-only .bank.in scan on 18 Aug 2026 and disclosed to CERT-In the same day; re-checked still open 28 Aug 2026 and independently re-verified 15 Nov 2026 from two vantages (US sandbox and Mumbai). A 16 Dec 2026 recheck shows the paths now return an HTML interstitial instead of log/manifest content - mitigation or WAF hiding only, origin removal unverified. No evidence of exploitation or customer fund loss.",
+   "status": "verified",
+   "level": "L4",
+   "verdict": "Exposure verified first-hand across three checks and two vantages; CERT-In notified; remediation unconfirmed.",
+   "page": "https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html",
+   "sources": [
+    "https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "kotak-securities-600k-claim-2026-08-02",
    "banks": [
     "kotak-mahindra-bank-limited"
@@ -3366,6 +3389,29 @@
     "https://securitydiscovery.com/jana-bank-data-leak",
     "https://www.bankinfosecurity.in/vendor-risk-management-urgent-issue-for-small-finance-banks-a-12922",
     "https://www.pymnts.com/news/b2b-payments/2019/jana-bank-kyc-data-breach"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "shikshak-it-act-43a-complaint-2019-04-20",
+   "banks": [
+    "shikshak-sahakari-bank"
+   ],
+   "apexes": [
+    "shikshak.bank.in"
+   ],
+   "date": "2019-04-20",
+   "date_label": "20 Apr 2019 (HC order 17 Oct 2022)",
+   "actor": "Unidentified (per bank's complaint)",
+   "type": "unauthorised access (complaint)",
+   "title": "Bank's IT Act 43(a) complaint of unauthorised computer access lay unheard 3.5 years until High Court order",
+   "claim": "Shikshak Sahakari Bank filed a complaint on 20 Apr 2019 before the Maharashtra IT Secretary (Adjudicating Officer) under Section 43(a) of the IT Act, 2000, alleging unauthorised access to a computer/computer system. The complaint lay unheard for about 3.5 years; on 17 Oct 2022 the Bombay High Court Nagpur bench (Writ Petition No. 5058/2021) ordered the Adjudicating Officer to decide it within three months. Reporting does not disclose the underlying fraud amount or which system was accessed, so the incident's scale is unverified.",
+   "status": "reported",
+   "level": "L4",
+   "verdict": "High Court order confirms the complaint; underlying incident detail not public.",
+   "page": "https://www.moneylife.in/article/bombay-hc-directs-it-secretary-to-decide-in-3-months-banks-complaint-pending-for-36-months/68651.html",
+   "sources": [
+    "https://www.moneylife.in/article/bombay-hc-directs-it-secretary-to-decide-in-3-months-banks-complaint-pending-for-36-months/68651.html"
    ],
    "updated": "2026-12-26"
   },
