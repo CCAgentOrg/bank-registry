@@ -1,0 +1,75 @@
+{
+  "tier": "T4",
+  "batch": 3,
+  "banks": [
+    {
+      "id": "ponnampet-town-co-operative-bank-limited",
+      "searches": [
+        "\"Ponnampet Town Co-operative Bank Limited\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Ponnampet Town Co-operative Bank Limited\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "shree-basaveshwar-urban-co-operative-bank",
+      "searches": [
+        "\"Shree Basaveshwar Urban Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Shree Basaveshwar Urban Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "shri-revanasiddeshwar-sahakari-bank-niyamit",
+      "searches": [
+        "\"Shri Revanasiddeshwar Sahakari Bank Niyamit\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Shri Revanasiddeshwar Sahakari Bank Niyamit\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "sri-basaveshwar-pattana-sahakari-bank",
+      "searches": [
+        "\"Sri Basaveshwar Pattana Sahakari Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Sri Basaveshwar Pattana Sahakari Bank\" RBI penalty cyber security",
+        "Karnataka high court BSNL compensation co-operative bank SIM swap fraud Rs 87 lakh duplicate SIM OTP"
+      ],
+      "incidents": [
+        {
+          "id": "sri-basaveshwar-pattana-sim-swap-otp-heist-2019-02-06",
+          "banks": [
+            "sri-basaveshwar-pattana-sahakari-bank"
+          ],
+          "apexes": [
+            "basaveshwara.bank.in",
+            "basaveshwarsindgi.bank.in"
+          ],
+          "date": "2019-02-06",
+          "date_label": "transfers 6-7 Feb 2019; Karnataka High Court liability ruling June 2026",
+          "actor": "external fraudsters (SIM-swap)",
+          "type": "SIM-swap OTP interception, unauthorised RTGS/NEFT transfers",
+          "title": "Rs 87.70 lakh siphoned via duplicate BSNL SIM on the bank's OTP number; Karnataka HC held BSNL liable for Rs 50.50 lakh with interest",
+          "claim": "Between 6 and 7 February 2019, seven unauthorised RTGS/NEFT transfers totalling Rs 87.70 lakh were made from the bank's current account with Canara Bank after a duplicate BSNL SIM for the bank's registered internet-banking OTP number was issued without identity verification, diverting OTPs to fraudsters. About Rs 30 lakh was reverse-credited and Rs 7.12 lakh recovered by police, leaving an unrecovered loss of Rs 50.50 lakh. In June 2026 the Karnataka High Court (Sri Basaveshwara Pattana Sahakara Bank Niyamitha v. Canara Bank) held BSNL liable for issuing the duplicate SIM without verification and ordered Rs 50.50 lakh compensation with 9% annual interest from the date of the fraud.",
+          "status": "verified",
+          "level": "L4",
+          "verdict": "Karnataka High Court judgment (June 2026) on the record, independently reported by ET Telecom, News9 and legal trackers; figures consistent across sources.",
+          "page": "https://telecom.economictimes.indiatimes.com/news/industry/karnataka-high-court-orders-bsnl-to-compensate-co-operative-bank-55-lakh-over-fraudulent-sim-incident/131576389",
+          "sources": [
+            "https://telecom.economictimes.indiatimes.com/news/industry/karnataka-high-court-orders-bsnl-to-compensate-co-operative-bank-55-lakh-over-fraudulent-sim-incident/131576389",
+            "https://www.news9live.com/technology/tech-news/bsnl-ordered-to-pay-rs-55-lakh-after-duplicate-sim-scam-leads-to-rs-87-lakh-bank-fraud-2978577",
+            "https://24law.in/story/karnataka-high-court-holds-bsnl-liable-for-sim-swap-fraud-directs-payment-of-50-5-lakh-to-co",
+            "https://lawstreet.co/judiciary/karnataka-hc-holds-bsnl-liable-for-sim-swap-fraud-orders-55-lakh-in-compensation-to-co-operative-bank"
+          ],
+          "updated": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "the-urban-co-operative-bank-limited-shikaripur",
+      "searches": [
+        "\"The Urban Co-operative Bank Limited Shikaripur\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"The Urban Co-operative Bank Limited Shikaripur\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    }
+  ]
+}
