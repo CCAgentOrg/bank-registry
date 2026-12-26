@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 94,
-  "banks": 36,
-  "apexes": 40
+  "incidents": 119,
+  "banks": 40,
+  "apexes": 44
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -30,6 +30,30 @@
   "claim-unverified": "bad"
  },
  "incidents": {
+  "kvb-dlite-suspension-2026-12-26": {
+   "id": "kvb-dlite-suspension-2026-12-26",
+   "banks": [
+    "karur-vysya-bank-limited"
+   ],
+   "apexes": [
+    "kvb.bank.in"
+   ],
+   "date": "2026-12-26",
+   "date_label": "26 December 2026",
+   "actor": "Unknown (suspicious IPs)",
+   "type": "suspected intrusion",
+   "title": "Karur Vysya Bank suspended its DLite mobile app after suspicious-IP activity; restored same day",
+   "claim": "Karur Vysya Bank disclosed via stock-exchange filing on 26 December 2026 that it detected a suspected security event on its KVB DLite mobile banking application originating from a few suspicious IP addresses. It blocked the IPs and temporarily suspended app services as a precaution; services were restored the same day with 'no material impact' reported and no other suspicious activity observed. Disclosed as a suspected event, not a confirmed breach.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-disclosed suspected event with precautionary suspension; no confirmed breach and no material impact reported.",
+   "page": "https://www.freepressjournal.in/business/karur-vysya-bank-restores-mobile-banking-services-after-suspected-cybersecurity-incident-says-no-material-impact-reported",
+   "sources": [
+    "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html"
+   ],
+   "updated": "2026-12-26"
+  },
   "bob-5tb-claim-2026-12-25": {
    "id": "bob-5tb-claim-2026-12-25",
    "banks": [
@@ -222,6 +246,30 @@
    "sources": [],
    "updated": "2026-12-20"
   },
+  "idbi-darkweb-cc-claim-2026-12-15": {
+   "id": "idbi-darkweb-cc-claim-2026-12-15",
+   "banks": [
+    "idbi-bank-limited"
+   ],
+   "apexes": [
+    "idbi.bank.in"
+   ],
+   "date": "2026-12-15",
+   "date_label": "14-15 December 2026",
+   "actor": "Unnamed forum seller (claimed)",
+   "type": "leak claim",
+   "title": "Seller claimed 160,000 IDBI Bank credit-card customer records on an underground forum",
+   "claim": "On 14-15 December 2026 a single account on an underground leak forum advertised claimed datasets of 160,000 IDBI Bank credit-card customers (names, emails, mobile numbers, timestamps) alongside same-day claims of 200,000 American Express and 210,000 Bank of Baroda records. Threat-intelligence monitoring assessed the listings as low-confidence, unverified claims with no confirmation that IDBI Bank was breached; no independent verification or bank/regulator response was found as of 26 December 2026.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified multi-target listing from a single forum account.",
+   "page": "https://x.com/DailyDarkWeb/status/2132957574412521880",
+   "sources": [
+    "https://hify.ai/radar/en/actor-offers-customer-data-from-amex-and-two-indian-banks"
+   ],
+   "updated": "2026-12-26"
+  },
   "kotak-cloud-2026-12-14": {
    "id": "kotak-cloud-2026-12-14",
    "banks": [
@@ -366,6 +414,28 @@
    ],
    "updated": "2026-12-25"
   },
+  "equitas-account-compromise-2026-11-12": {
+   "id": "equitas-account-compromise-2026-11-12",
+   "banks": [
+    "equitas-small-finance-bank-limited"
+   ],
+   "apexes": [
+    "equitas.bank.in"
+   ],
+   "date": "2026-11-12",
+   "date_label": "Week of ~9 November 2026",
+   "actor": "Unknown",
+   "type": "breach",
+   "title": "Equitas SFB acknowledged a cyber incident compromising some customer accounts (~Rs 10 crore value)",
+   "claim": "On its 12 November 2026 post-Q2 analyst call, Equitas Small Finance Bank management acknowledged that a few customer accounts had been compromised in a cyber incident that occurred earlier that week. The bank said affected customers were informed, it had acted immediately, followed RBI advisories, and seen no recurrence; the estimated value of the affected accounts is around Rs 10 crore. The number of accounts and the technical root cause were not disclosed, and no stock-exchange incident filing was found.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Management acknowledgment on a public analyst call; scope and root cause undisclosed, and the Rs 10 crore figure is affected-account value, not confirmed loss.",
+   "page": "https://www.moneycontrol.com/news/business/banks/equitas-small-finance-bank-rules-out-immediate-universal-banking-licence-application-amid-leadership-transition-14078463.html",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "pnb-haryana-panchayat-2026-11-09": {
    "id": "pnb-haryana-panchayat-2026-11-09",
    "banks": [
@@ -386,6 +456,30 @@
    "verdict": "Police-confirmed large-scale theft; one of the largest state-fund thefts reported at a bank's digital channel.",
    "page": "https://bfsi.eletsonline.com/haryana-panchayat-cyber-fraud-scam-what-we-know-so-far/",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "au-niyogin-payout-api-theft-2026-11-09": {
+   "id": "au-niyogin-payout-api-theft-2026-11-09",
+   "banks": [
+    "au-small-finance-bank-limited"
+   ],
+   "apexes": [
+    "au.bank.in"
+   ],
+   "date": "2026-11-09",
+   "date_label": "9 and 12 November 2026",
+   "actor": "Unknown (FIR registered)",
+   "type": "unauthorised transfers (API)",
+   "title": "About Rs 5.23 crore siphoned from Niyogin Fintech's AU Small Finance Bank account via the bank's payout APIs",
+   "claim": "21 unauthorised transactions on 9 and 12 November 2026 moved about Rs 5.23 crore out of listed fintech Niyogin Fintech's current account at AU Small Finance Bank through the bank's payout APIs (integrated with Niyogin's SOA/CBS layer), executed without any loan processing through the customer's systems; funds went to accounts across nine banks. Detected 25 November during reconciliation, NCRP complaint 26 November, FIR with Navi Mumbai Cyber Police 1 December, disclosure to RBI/CERT-In, and an exchange filing by Niyogin on 4 December 2026.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Company-disclosed and FIR-registered; the payout-API channel was the attack surface. Part of the same October-November 2026 API-abuse wave that drew the RBI whitelisting/maker-checker advisory.",
+   "page": "https://www.freepressjournal.in/mumbai/cyber-fraudsters-hack-fintech-firms-network-divert-523-crore-through-21-fake-transactions",
+   "sources": [
+    "https://www.tijorialerts.com/company-updates/niyogin-fintech-discloses-rs-523-crore-suspected-cyber-fraud-incident-220870"
+   ],
    "updated": "2026-12-26"
   },
   "yes-bank-gandhidham-otp-bypass-2026-11-05": {
@@ -694,6 +788,28 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "boi-darkweb-7m-claim-2026-05-20": {
+   "id": "boi-darkweb-7m-claim-2026-05-20",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2026-05-20",
+   "date_label": "20 May 2026",
+   "actor": "Unknown seller via DailyDarkWeb (claimed)",
+   "type": "leak claim",
+   "title": "Seller claimed exposure of ~7 million Bank of India customer records",
+   "claim": "Threat-intelligence monitoring account DailyDarkWeb reported (20 May 2026) a threat actor claiming exposure of approximately 7 million Indian banking customer records allegedly tied to Bank of India; the account itself flagged that authenticity had not been publicly verified. No bank confirmation or independent corroboration was found.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified listing; different scale (7M vs 61M) and date from the 2025 claim - possibly recycled data.",
+   "page": "https://x.com/DailyDarkWeb/status/2056952836001353743",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "pnb-breachforums-claim-2026-05-05": {
    "id": "pnb-breachforums-claim-2026-05-05",
    "banks": [
@@ -790,6 +906,60 @@
    ],
    "updated": "2026-12-26"
   },
+  "yes-bookmyforex-card-theft-2026-02-24": {
+   "id": "yes-bookmyforex-card-theft-2026-02-24",
+   "banks": [
+    "yes-bank-limited"
+   ],
+   "apexes": [
+    "yes.bank.in"
+   ],
+   "date": "2026-02-24",
+   "date_label": "24 February 2026",
+   "actor": "Unknown (card-data compromise under RBI probe)",
+   "type": "unauthorised transactions",
+   "title": "Rs 2.54 crore of unauthorised forex-card transactions hit Yes Bank BINs; RBI summoned bank officials",
+   "claim": "Between 3:30 and 8:30 AM IST on 24 February 2026, unauthorised e-commerce transactions on specific BINs of the Yes Bank-BookMyForex multi-currency prepaid forex card ran through 15 merchants in a Latin American country that does not mandate two-factor authentication: about Rs 2.54 crore (US$280,000) approved across about 5,000 customers, while 688 attempts (~Rs 90 lakh) were blocked. The bank disclosed to stock exchanges on 26 February, restricted e-commerce from that country and initiated chargebacks; Economic Times reported card numbers and CVVs were allegedly compromised and RBI summoned senior Yes Bank officials over root cause, data storage/encryption and failed cyber controls, while BookMyForex denied its systems were breached.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed via exchange disclosure; locus of the alleged CVV compromise (bank vs partner vs acquiring side) not publicly established and the RBI proceedings outcome was not published as of 26 December 2026.",
+   "page": "https://www.newindianexpress.com/business/2026/Feb/26/rbi-summons-yes-bank-officials-over-rs-254-crore-forex-card-breach",
+   "sources": [
+    "https://cfo.economictimes.indiatimes.com/news/governance-risk-compliance/rbi-summons-yes-bank-executives-over-forex-card-breach/128836558",
+    "https://the420.in/yes-bank-bookmyforex-data-breach-rbi-cvv-probe"
+   ],
+   "updated": "2026-12-26"
+  },
+  "au-idfc-haryana-govt-diversion-2026-02-01": {
+   "id": "au-idfc-haryana-govt-diversion-2026-02-01",
+   "banks": [
+    "au-small-finance-bank-limited",
+    "idfc-first-bank-limited"
+   ],
+   "apexes": [
+    "au.bank.in",
+    "idfcfirst.bank.in"
+   ],
+   "date": "2026-02-01",
+   "date_label": "February 2026",
+   "actor": "Conspirators incl. govt officials (Vigilance FIR; CBI chargesheet)",
+   "type": "unauthorised transactions",
+   "title": "Haryana de-empanelled AU SFB and IDFC First over alleged fraudulent government-account openings and diverted funds",
+   "claim": "In February 2026 Haryana's finance department de-empanelled AU Small Finance Bank (with IDFC First Bank) from all state-government business over the alleged fraudulent opening of government accounts at AU's Panchkula branch: about Rs 25 crore was parked in an AU account that received about Rs 47 crore more from IDFC First Bank via disputed cheques/debit notes carrying forged signatures, with transaction alerts routed to an unauthorised mobile number. The banks denied wrongdoing (AU statement, 18 Feb 2026); a Vigilance FIR alleges the bank supplied forged statements. CBI took over the probe (April 2026), raided premises (May 2026) and filed a chargesheet against 6 IAS officers and 13 others, alleging bank officers at IDFC First and AU SFB branches joined the conspiracy; CBI put the total fraud quantum at Rs 504 crore across 8 departments.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police/chargesheet-documented; banks contest wrongdoing and figures vary by source (Rs 47 cr at the AU account, Rs 590 cr IDFC disclosure, Rs 504 cr CBI total - evolving totals of one conspiracy case).",
+   "page": "https://www.au.bank.in/pdfs/press-release/2026/AU-Small-Finance-Bank-Clarifies-Media-Reports-Relating-to-Haryana-Government-De-Empanelment-Instructions.pdf",
+   "sources": [
+    "https://www.livemint.com/focus/au-small-finance-bank-denies-wrongdoing-after-haryana-bars-lender-from-govt-business-11771822781642.html",
+    "https://theprint.in/india/governance/rs-578-crore-for-housing-scheme-vanishes-from-haryana-govt-bank-accounts-back-in-24-hrs-what-fir-says/2862761",
+    "https://www.indiatoday.in/amp/india/story/rs-590-crore-haryana-funds-idfc-first-bank-scam-cbi-takes-over-probe-two-ias-officers-suspended-more-under-scanner-2893987-2026-04-09",
+    "https://bfsi.economictimes.indiatimes.com/news/banking/idfc-first-bank-scam-cbi-files-chargesheet-against-6-haryana-ias-officers-13-others/133711259"
+   ],
+   "updated": "2026-12-26"
+  },
   "indusind-mp-it-court-2025-12-04": {
    "id": "indusind-mp-it-court-2025-12-04",
    "banks": [
@@ -869,7 +1039,8 @@
     "hdfc-bank-limited",
     "icici-bank-limited",
     "axis-bank-limited",
-    "unity-small-finance-bank-limited"
+    "unity-small-finance-bank-limited",
+    "karur-vysya-bank-limited"
    ],
    "apexes": [
     "sbi.bank.in",
@@ -878,14 +1049,15 @@
     "hdfc.bank.in",
     "icici.bank.in",
     "axis.bank.in",
-    "unity.bank.in"
+    "unity.bank.in",
+    "kvb.bank.in"
    ],
    "date": "2025-08-26",
    "date_label": "Aug\u2013Sep 2025",
    "actor": "None (cloud misconfiguration)",
    "type": "data exposure (third-party)",
    "title": "273,000 NACH transaction PDFs exposed on a public cloud bucket",
-   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached.",
+   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached. Karur Vysya Bank appeared in UpGuard's 55K-file sample with 307 transaction-document mentions (0.56%), exposing unmasked account numbers, amounts and contact fields; the sample covered 38 Indian financial institutions in total.",
    "status": "reported",
    "status_label": "Reported (media / filings)",
    "level": "L4",
@@ -895,7 +1067,7 @@
     "https://inc42.com/buzz/ipo-bound-aye-finance-says-nach-data-exposed-due-to-misconfiguration-by-vendor",
     "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents"
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   "hdfc-brinztech-loan-claim-2025-08-20": {
    "id": "hdfc-brinztech-loan-claim-2025-08-20",
@@ -916,6 +1088,28 @@
    "level": "L1",
    "verdict": "Unverified sale claim; sample authenticity not established.",
    "page": "https://brinztech.com/breach-alerts/brinztech-alert-customer-loan-application-data-of-hdfc-bank-on-sale",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "boi-darkweb-61m-claim-2025-08-16": {
+   "id": "boi-darkweb-61m-claim-2025-08-16",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2025-08-16",
+   "date_label": "16 August 2025",
+   "actor": "Unnamed forum seller (claimed)",
+   "type": "leak claim",
+   "title": "Seller claimed a 61-million-record Bank of India database for sale",
+   "claim": "A threat actor posted a listing on a hacker forum claiming to sell a database containing 61 million records allegedly belonging to Bank of India, reported by threat-intelligence outlet Brinztech on 16 August 2025. No independent verification, provenance evidence, bank admission or regulator action has followed.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified listing.",
+   "page": "https://www.brinztech.com/breach-alerts/brinztech-alert-massive-61-million-record-database-of-bank-of-india-allegedly-on-sale/",
    "sources": [],
    "updated": "2026-12-26"
   },
@@ -1007,6 +1201,30 @@
    "verdict": "Hacktivist claim with check-host links only; impact unverified.",
    "page": "https://www.zerofox.com/intelligence/flash-report-rise-of-hacktivism-incidents-amid-india-pakistan-hostilities",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "idbi-rajasthan-hc-refund-2025-05-14": {
+   "id": "idbi-rajasthan-hc-refund-2025-05-14",
+   "banks": [
+    "idbi-bank-limited"
+   ],
+   "apexes": [
+    "idbi.bank.in"
+   ],
+   "date": "2025-05-14",
+   "date_label": "14 May 2025",
+   "actor": "Fraudsters via compromised SIM (court finding)",
+   "type": "unauthorised transfers",
+   "title": "Rajasthan High Court ordered IDBI Bank to refund Rs 58.93 lakh lost to unauthorised transfers",
+   "claim": "The Rajasthan High Court (Justice Anoop Kumar Dhand, S.B. Civil Writ Petition 14828/2023, judgment reported 14 May 2025) held IDBI Bank liable for Rs 58.93 lakh in unauthorised digital transfers from a customer's account in February 2022 (a compromised-SIM cyber fraud scenario), set aside the Banking Ombudsman order, directed full refund plus 6% interest from 13 December 2022, applied RBI's 6 July 2017 zero-liability circular, faulted the bank for not initiating chargeback/freezing of beneficiary accounts, and directed action against those selling customer data. The High Court dismissed the bank's appeal in November 2025.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Court-confirmed zero-liability outcome: complaint within 3 days meant the customer owed nothing and the bank bore the loss.",
+   "page": "https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-orders-idbi-bank-customer-money-refund-unauthorized-transaction-case-292106",
+   "sources": [
+    "https://www.outlookmoney.com/banking/cybercrime-complaint-in-3-days-means-zero-liability-for-victim-rajasthan-hc-orders-idbi-bank-to-refund-rs-58-lakh"
+   ],
    "updated": "2026-12-26"
   },
   "hpscb-heist-2025-05-11": {
@@ -1256,6 +1474,30 @@
    "verdict": "Police-confirmed insider fraud exploiting branch-process controls.",
    "page": "https://www.livemint.com/news/india/axis-bank-manager-3-others-held-for-siphoning-over-rs-12-crore-from-bengaluru-based-firm-11735468567074.html",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "dcb-ncdrc-email-theft-2024-11-19": {
+   "id": "dcb-ncdrc-email-theft-2024-11-19",
+   "banks": [
+    "dcb-bank-limited"
+   ],
+   "apexes": [
+    "dcb.bank.in"
+   ],
+   "date": "2024-11-19",
+   "date_label": "Judgment 19 November 2024",
+   "actor": "Fraudsters via a hacked email identity",
+   "type": "unauthorised transfers",
+   "title": "NCDRC upheld DCB Bank's liability for US$53,000 in withdrawals executed via a hacked email instruction",
+   "claim": "NCDRC (judgment dated 19 November 2024, on the bank's appeal) upheld DCB Bank's liability for two unauthorised withdrawals totalling US$53,000 from a customer's account in January-February 2015, executed via instructions from a fake/hacked email ID; the Maharashtra State Commission had held on 11 May 2023 that the bank failed its duty of due care and awarded Rs 1,00,000 compensation. The exposure arose from processing unverified email payment instructions through the bank's own email-instruction channel.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Court-confirmed liability on the bank's own email-instruction channel; not merely customer-side negligence.",
+   "page": "https://indiankanoon.org/doc/189998133/",
+   "sources": [
+    "https://www.livelaw.in/consumer-cases/ncdrc-ruling-bank-account-hacked-unauthorized-transaction-and-liability-of-banks-276250"
+   ],
    "updated": "2026-12-26"
   },
   "axis-atm-cctv-exposure-2024-11-01": {
@@ -1543,6 +1785,52 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "cub-sylhet-ddos-claim-2023-09-15": {
+   "id": "cub-sylhet-ddos-claim-2023-09-15",
+   "banks": [
+    "city-union-bank-limited"
+   ],
+   "apexes": [
+    "cityunionbank.bank.in"
+   ],
+   "date": "2023-09-15",
+   "date_label": "September 2023 (G20 window)",
+   "actor": "Sylhet Gang - SG (claimed)",
+   "type": "DDoS claim",
+   "title": "Hacktivist group claimed a DDoS attack on City Union Bank during the G20 summit",
+   "claim": "Hacktivist collective 'Sylhet Gang - SG' claimed on Telegram that it conducted a DDoS attack on City Union Bank (described as its '7th attack') as part of the OpIndia campaign around the 9-10 September 2023 G20 Summit, with the claim flagged by threat-intelligence platform Falcon Feeds; the claim remained unconfirmed and the bank's websites stayed accessible.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified hacktivist claim; target sites remained accessible.",
+   "page": "https://thecyberexpress.com/sylhet-gang-launches-dbgb-cyber-attack/",
+   "sources": [
+    "https://cybernoz.com/city-union-bank-dbgb-cyber-attacks-claimed-by-sylhet-gang/"
+   ],
+   "updated": "2026-12-26"
+  },
+  "yes-darkweb-db-claim-2023-08-17": {
+   "id": "yes-darkweb-db-claim-2023-08-17",
+   "banks": [
+    "yes-bank-limited"
+   ],
+   "apexes": [
+    "yes.bank.in"
+   ],
+   "date": "2023-08-17",
+   "date_label": "17 August 2023",
+   "actor": "'Cyb' via onniforums.com (claimed)",
+   "type": "leak claim",
+   "title": "Breach monitor reported a purported YESBank.in database on a dark-web forum",
+   "claim": "Breach-monitoring firm InsecureWeb reported detecting (17 August 2023) a purported compromise of a database associated with YESBank.in - a 55.4 MB dataset containing transaction reference numbers, order IDs, names, client IDs and UPI IDs - posted on the dark-web forum onniforums.com by an actor known as 'Cyb'. No bank confirmation or independent verification exists; the field mix suggests possible third-party transaction records of unclear provenance.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified monitor report with unclear provenance.",
+   "page": "https://insecureweb.com/yes-bank-security-breach-unveiling-a-compromised-financial-frontier",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "sbi-telegram-employee-dump-2023-07-08": {
    "id": "sbi-telegram-employee-dump-2023-07-08",
    "banks": [
@@ -1754,6 +2042,28 @@
    "sources": [
     "https://www.news18.com/news/business/rbi-imposes-rs-1-05-crore-fine-on-kotak-mahindra-bank-for-non-compliance-of-rules-5490073.html"
    ],
+   "updated": "2026-12-26"
+  },
+  "idbi-rbi-cyber-penalty-2022-04-07": {
+   "id": "idbi-rbi-cyber-penalty-2022-04-07",
+   "banks": [
+    "idbi-bank-limited"
+   ],
+   "apexes": [
+    "idbi.bank.in"
+   ],
+   "date": "2022-04-07",
+   "date_label": "7 April 2022",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined IDBI Bank Rs 90 lakh for Cyber Security Framework failures that led to unauthorised debits at two co-operative banks",
+   "claim": "RBI's order dated 7 April 2022 imposed an aggregate penalty of Rs 90 lakh on IDBI Bank for non-compliance with directions on 'Cyber Security Framework in Banks', fraud classification/reporting, and controls on the payment ecosystem between sponsor banks and corporate customers. The background included failure to implement holiday time restrictions and data access controls on corporate net banking, which resulted in unauthorised debit transactions in the accounts of two co-operative banks.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed, with documented customer harm (unauthorised debits) flowing from the control failures.",
+   "page": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=53546",
+   "sources": [],
    "updated": "2026-12-26"
   },
   "idfc-everest-claim-2022-03-07": {
@@ -1984,6 +2294,120 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "idbi-rbi-swift-penalty-2019-03-08": {
+   "id": "idbi-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "idbi-bank-limited"
+   ],
+   "apexes": [
+    "idbi.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 January / 25 February 2019",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined IDBI Bank Rs 1 crore in the 36-bank SWIFT controls action",
+   "claim": "RBI, by orders dated 31 January and 25 February 2019 (press release 8 March 2019), fined IDBI Bank Rs 1 crore for non-compliance with directions on time-bound implementation and strengthening of SWIFT-related operational controls (direct message creation in the SWIFT environment, STP between CBS and SWIFT, user controls), part of the post-PNB-fraud enforcement batch on 36 banks. The bank disclosed the penalty to stock exchanges on 2 March 2019.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; part of the sector-wide SWIFT enforcement sweep.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF",
+   "sources": [
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-imposes-penalties-on-idbi-dena-bank/articleshow/68234802.cms"
+   ],
+   "updated": "2026-12-26"
+  },
+  "indianbank-rbi-swift-penalty-2019-03-08": {
+   "id": "indianbank-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "indian-bank"
+   ],
+   "apexes": [
+    "indianbank.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 January / 25 February 2019",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Indian Bank Rs 4 crore in the 36-bank SWIFT controls action (top tier)",
+   "claim": "RBI imposed a Rs 4 crore penalty on Indian Bank among 36 banks penalised for non-compliance with directions on time-bound implementation and strengthening of SWIFT-related operational controls issued after the Bangladesh Bank SWIFT heist; orders in the batch were dated 31 January and 25 February 2019, and Indian Bank was named among the five banks fined the maximum Rs 4 crore each.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; maximum-tier penalty in the SWIFT batch.",
+   "page": "https://www.livemint.com/industry/banking/rbi-slaps-penalties-on-36-major-banks-for-non-compliance-in-swift-operations-1552063818245.html",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "kvb-rbi-swift-penalty-2019-03-08": {
+   "id": "kvb-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "karur-vysya-bank-limited"
+   ],
+   "apexes": [
+    "kvb.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 January / 25 February 2019",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Karur Vysya Bank Rs 1 crore in the 36-bank SWIFT controls action",
+   "claim": "RBI imposed a Rs 1 crore monetary penalty on Karur Vysya Bank (orders dated 31 January and 25 February 2019; press release 8 March 2019) as one of 36 banks penalised for non-compliance with RBI directions on time-bound implementation and strengthening of SWIFT-related operational controls - including SWIFT-CBS straight-through processing, segregation of CBS/SWIFT users, log reconciliation, additional approval layers and Nostro reconciliation.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; part of the sector-wide SWIFT enforcement sweep.",
+   "page": "https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=2894",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "dcb-rbi-swift-penalty-2019-03-08": {
+   "id": "dcb-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "dcb-bank-limited"
+   ],
+   "apexes": [
+    "dcb.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 January / 25 February 2019",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined DCB Bank Rs 2 crore in the 36-bank SWIFT controls action",
+   "claim": "RBI imposed a monetary penalty of Rs 2 crore on DCB Bank Ltd via order announced in a 8 March 2019 press release, for non-compliance with RBI directions on timely implementation and strengthening of SWIFT-related operational controls, as part of the batch penalty on 36 banks assessed after the 2016-18 SWIFT/CBS fraud episodes in Indian banking.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; part of the sector-wide SWIFT enforcement sweep.",
+   "page": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR214408032019.pdf"
+   ],
+   "updated": "2026-12-26"
+  },
+  "yes-rbi-swift-penalty-2019-03-05": {
+   "id": "yes-rbi-swift-penalty-2019-03-05",
+   "banks": [
+    "yes-bank-limited"
+   ],
+   "apexes": [
+    "yes.bank.in"
+   ],
+   "date": "2019-03-05",
+   "date_label": "March 2019",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Yes Bank Rs 1 crore in the SWIFT controls enforcement wave",
+   "claim": "RBI levied an aggregate penalty of Rs 1 crore on Yes Bank for non-compliance of regulatory directions observed during assessment of implementation of SWIFT-related operational controls, part of the post-PNB-fraud SWIFT enforcement wave; the bank disclosed the penalty in a BSE filing on 5 March 2019.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed.",
+   "page": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-slaps-rs-1-cr-fine-on-yes-bank-for-non-compliance-in-swift-operations/articleshow/68265572.cms",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "sbi-sbiquick-server-2019-01-30": {
    "id": "sbi-sbiquick-server-2019-01-30",
    "banks": [
@@ -2008,6 +2432,30 @@
    ],
    "updated": "2026-12-26"
   },
+  "indianbank-rbi-cyber-penalty-2018-11-30": {
+   "id": "indianbank-rbi-cyber-penalty-2018-11-30",
+   "banks": [
+    "indian-bank"
+   ],
+   "apexes": [
+    "indianbank.bank.in"
+   ],
+   "date": "2018-11-30",
+   "date_label": "Order 30 November 2018",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Indian Bank Rs 1 crore for Cyber Security Framework non-compliance",
+   "claim": "RBI, by order dated 30 November 2018 (press release 11 December 2018), imposed a Rs 1 crore monetary penalty on Indian Bank for contravention of the 'Cyber Security Framework in banks' circular dated 2 June 2016 and the Master Directions on Frauds - Classification and Reporting dated 1 July 2016.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed.",
+   "page": "https://rbi.org.in/commonman/English/scripts/PressReleases.aspx?Id=2811",
+   "sources": [
+    "https://economictimes.indiatimes.com/industry/banking/finance/rbi-slaps-rs-1-crore-fine-on-indian-bank-for-violating-cyber-security-norms/articleshow/67040803.cms"
+   ],
+   "updated": "2026-12-26"
+  },
   "icici-sec-20f-ddos-2018-03-31": {
    "id": "icici-sec-20f-ddos-2018-03-31",
    "banks": [
@@ -2029,6 +2477,31 @@
    "page": "https://www.sec.gov/Archives/edgar/data/1103838/000095010318009134/dp92171_20f.htm",
    "sources": [
     "https://www.sec.gov/Archives/edgar/data/1103838/000095010326014340/dp253614_6k.htm"
+   ],
+   "updated": "2026-12-26"
+  },
+  "cub-swift-heist-2018-02-18": {
+   "id": "cub-swift-heist-2018-02-18",
+   "banks": [
+    "city-union-bank-limited"
+   ],
+   "apexes": [
+    "cityunionbank.bank.in"
+   ],
+   "date": "2018-02-18",
+   "date_label": "6-18 February 2018",
+   "actor": "International cyber criminals",
+   "type": "cyber heist",
+   "title": "City Union Bank lost ~$2 million to a SWIFT cyber heist days after PNB's disclosure",
+   "claim": "International cyber criminals gained access to CUB's systems and pushed three fraudulent SWIFT remittances totalling nearly US$2 million (~Rs 12.8 crore), discovered during reconciliation on 7 February 2018; a US$500,000 transfer (via Standard Chartered New York to Dubai) and a EUR 300,000 transfer (via Standard Chartered Frankfurt to Turkey) were blocked, while US$1 million reached Zhejiang Rural Credit Cooperative Union in China via Bank of America New York. The bank disclosed to stock exchanges on 17-18 February 2018, said attackers disabled its SWIFT-connected printer on 6 February (a pattern similar to the 2016 Bangladesh Bank heist), recovered about 50% initially, and pursued recovery of the China transfer through diplomatic/legal channels; a government (PIB) statement noted only part of the US$2 million was recovered as of 28 February 2018.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed via exchange disclosure and official statement; India's second confirmed SWIFT heist within a week of PNB's disclosure.",
+   "page": "https://www.business-standard.com/article/reuters/city-union-bank-ceo-says-suffered-cyber-hack-via-swift-system-118021800273_1.html",
+   "sources": [
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/city-union-loses-2-million-in-cyberattack-retrieves-half/articleshow/62956557.cms",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1524686"
    ],
    "updated": "2026-12-26"
   },
@@ -2076,6 +2549,54 @@
    "verdict": "Threat-intel-documented card-data sale; bank denied breach, origin never established.",
    "page": "https://mas360.moneylife.in/technology/dark-web-sale-10000-pnb-card-details/2609.html",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "cub-server-hack-atm-theft-2017-12-01": {
+   "id": "cub-server-hack-atm-theft-2017-12-01",
+   "banks": [
+    "city-union-bank-limited"
+   ],
+   "apexes": [
+    "cityunionbank.bank.in"
+   ],
+   "date": "2017-12-01",
+   "date_label": "December 2017",
+   "actor": "Gang later linked to the Cosmos Bank heist crew",
+   "type": "cyber heist",
+   "title": "Hackers stole Rs 33.93 crore from City Union Bank via server hack and cloned cards",
+   "claim": "In December 2017 City Union Bank filed a police complaint in Chennai that unidentified persons hacked into the bank's server, stole data, and used it for fraudulent ATM withdrawals via cloned cards and money transfers, siphoning off Rs 33.93 crore; police registered two FIRs, one for international and one for domestic transactions. In September 2018 Pune Police said four of seven accused arrested in the Cosmos Bank malware heist appeared in CUB ATM CCTV footage, linking the same gang to the CUB case.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-complaint-documented; the figure and timing rest on police statements surfaced through the 2018 Cosmos-heist reporting rather than contemporaneous major-daily coverage.",
+   "page": "https://www.bankinfosecurity.com/seven-arrests-in-cosmos-bank-heist-a-11535",
+   "sources": [
+    "https://www.indiatimes.com/news/india/here-s-how-cyber-hackers-stole-rs-94-crore-from-cosmos-bank-and-rs-34-crore-from-city-union-bank-353383.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "yes-rbi-atm-reporting-penalty-2017-10-23": {
+   "id": "yes-rbi-atm-reporting-penalty-2017-10-23",
+   "banks": [
+    "yes-bank-limited"
+   ],
+   "apexes": [
+    "yes.bank.in"
+   ],
+   "date": "2017-10-23",
+   "date_label": "23 October 2017",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Yes Bank Rs 6 crore including for delayed reporting of the ATM security incident",
+   "claim": "RBI's order dated 23 October 2017 imposed Rs 6 crore on Yes Bank for non-compliance with IRAC norms and, with cyber nexus, delayed reporting of the information-security incident involving its ATMs - the ATM incident was not reported by the bank within the prescribed timeframe. A combined action; the cyber charge is the delayed breach reporting under RBI's incident-notification regime.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; a direct incident-reporting failure penalty, not just prudential norms.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR111646718CB47E5B4025AD4521C0BDD47191.PDF",
+   "sources": [
+    "https://www.medianama.com/2017/10/223-rbi-fines-yes-bank-failing-report-cyber-security-attack-atm-network"
+   ],
    "updated": "2026-12-26"
   },
   "sbi-odisha-atm-malware-2017-02-01": {
@@ -2128,20 +2649,24 @@
     "hdfc-bank-limited",
     "icici-bank-limited",
     "state-bank-of-india",
-    "axis-bank-limited"
+    "axis-bank-limited",
+    "yes-bank-limited",
+    "idbi-bank-limited"
    ],
    "apexes": [
     "hdfc.bank.in",
     "icici.bank.in",
     "sbi.bank.in",
-    "axis.bank.in"
+    "axis.bank.in",
+    "yes.bank.in",
+    "idbi.bank.in"
    ],
    "date": "2016-10-01",
    "date_label": "October 2016",
    "actor": "ATM malware at Hitachi Payment Services (compromised third-party processor)",
    "type": "breach",
    "title": "Hitachi Payment Services ATM malware compromised ~3.2 million debit cards across Indian banks",
-   "claim": "Malware on card processor Hitachi Payment Services' ATM switching infrastructure (compromise window 21 May - 11 July 2016, per the SISA forensic audit) enabled cloned-card fraud affecting roughly 3.2 million debit cards across about 19 banks. SBI, HDFC Bank, ICICI Bank, Axis Bank and Yes Bank were reported among the worst-affected issuers; 641 customers across banks had reported fraudulent transactions of about Rs 1.3 crore by late October 2016 (NPCI). Banks confirmed customer impact, blocked or reset cards and advised PIN changes; Hitachi later acknowledged the SISA audit findings.",
+   "claim": "Malware on card processor Hitachi Payment Services' ATM switching infrastructure (compromise window 21 May - 11 July 2016, per the SISA forensic audit) enabled cloned-card fraud affecting roughly 3.2 million debit cards across about 19 banks. SBI, HDFC Bank, ICICI Bank, Axis Bank and Yes Bank were reported among the worst-affected issuers; 641 customers across banks had reported fraudulent transactions of about Rs 1.3 crore by late October 2016 (NPCI). Banks confirmed customer impact, blocked or reset cards and advised PIN changes; Hitachi later acknowledged the SISA audit findings. Yes Bank's ATM/POS estate was the affected Hitachi-managed network (~90 ATMs/POS); Yes Bank's 9 November 2016 exchange clarification said there was no evidence of breach on its own ATMs, and IDBI Bank was among banks that replaced debit cards of several customers as a pre-emptive measure.",
    "status": "verified",
    "status_label": "Verified by our bench",
    "level": "L4",
@@ -2175,6 +2700,28 @@
    "sources": [
     "https://www.thehindu.com/business/Industry/No-loss-from-cyber-attack-says-Axis-Bank/article16075765.ece"
    ],
+   "updated": "2026-12-26"
+  },
+  "kvb-maharashtra-phishing-award-2015-01-01": {
+   "id": "kvb-maharashtra-phishing-award-2015-01-01",
+   "banks": [
+    "karur-vysya-bank-limited"
+   ],
+   "apexes": [
+    "kvb.bank.in"
+   ],
+   "date": "2015-01-01",
+   "date_label": "January 2015",
+   "actor": "Phishers via SIM-swap (state IT dept direction)",
+   "type": "regulatory action",
+   "title": "Maharashtra IT department directed Karur Vysya Bank and three others to compensate a phishing victim",
+   "claim": "In January 2015 Maharashtra's principal secretary (IT) directed Bank of Maharashtra, Andhra Bank, Karur Vysya Bank and Ideal Cellular to collectively pay Rs 25.12 lakh compensation to a Pune-based partnership firm for failing to provide basic due diligence and security after a phishing/SIM-swap fraud diverted its funds; Rs 12.12 lakh was withdrawn through KVB accounts at Meerut and could not be recovered.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Official government direction held the bank jointly liable for security/due-diligence failure; bank systems themselves were not shown compromised.",
+   "page": "https://mas360.moneylife.in/article/bank-account-hacked-here-is-how-to-get-justice/1499.html",
+   "sources": [],
    "updated": "2026-12-26"
   },
   "kotak-zsecure-claim-2013-07-19": {
@@ -2218,6 +2765,28 @@
    "level": "L4",
    "verdict": "Police-documented hardware/software design exploitation across multiple cases.",
    "page": "https://m.economictimes.com/tech/software/atm-machine-hacked-for-free-cash/articleshow/14419510.cms",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "indianbank-bd-hackers-2012-02-19": {
+   "id": "indianbank-bd-hackers-2012-02-19",
+   "banks": [
+    "indian-bank"
+   ],
+   "apexes": [
+    "indianbank.bank.in"
+   ],
+   "date": "2012-02-19",
+   "date_label": "19 February 2012",
+   "actor": "Bangladeshi hackers (claimed)",
+   "type": "DDoS / bot attack",
+   "title": "Bangladeshi hackers claimed taking down the Indian Bank website server (Feb 2012)",
+   "claim": "During the February 2012 India-Bangladesh hacker conflict, Bangladeshi hackers were reported to have taken down the server hosting the Indian Bank website (indianbank.in), with listed sites down at time of reporting; the affected set also included Indian Bank-sponsored regional rural banks (Pallavan Grama Bank, Saptagiri Grameena Bank, Puduvai Bharathiar Grama Bank), suggesting shared hosting.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Single security-blog source; no bank/regulator confirmation or corroborating mainstream coverage found.",
+   "page": "https://hackread.com/state-bank-of-mysore-indian-banks-server-crashed-by-bangladeshi-hackers",
    "sources": [],
    "updated": "2026-12-26"
   },
@@ -2268,9 +2837,40 @@
     "https://topnews.in/hackers-attack-sbi-s-website-2102152"
    ],
    "updated": "2026-12-26"
+  },
+  "boi-website-malware-2007-08-29": {
+   "id": "boi-website-malware-2007-08-29",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2007-08-29",
+   "date_label": "29 August - 4 September 2007",
+   "actor": "Russian Business Network (vendor attribution)",
+   "type": "website compromise",
+   "title": "Bank of India's website hacked and seeded with ~30 malware families (2007)",
+   "claim": "Bank of India's main website - then hosted by a US-based provider - was compromised overnight 29 August 2007 and seeded with roughly 30 malware families (22 exploits delivered via a malicious IFRAME on an unpatched Windows 2003 server) that silently redirected visitors to download Trojans, rootkits, a worm and password stealers, with stolen data uploaded to an FTP server in Russia. Security vendor Sunbelt Software attributed the attack to the Russian Business Network; the bank took the site offline 31 August and restored it 4 September 2007 after cleanup and a hosting-vendor change.",
+   "status": "defacement-verified",
+   "status_label": "Defacement verified",
+   "level": "L4",
+   "verdict": "Contemporaneously verified by multiple security vendors and press; restored after four days.",
+   "page": "https://www.computerworld.com/article/1583558/bank-of-india-site-hacked-serves-up-22-exploits.html",
+   "sources": [
+    "https://www.scworld.com/news/hijacked-bank-of-india-website-downloads-malware",
+    "https://www.infoworld.com/article/2332349/indian-bank-site-restored-after-malware-attack.html"
+   ],
+   "updated": "2026-12-26"
   }
  },
  "by_apex": {
+  "kvb.bank.in": [
+   "kvb-dlite-suspension-2026-12-26",
+   "upguard-nach-leak-2025-08-26",
+   "kvb-rbi-swift-penalty-2019-03-08",
+   "kvb-maharashtra-phishing-award-2015-01-01"
+  ],
   "bankofbaroda.bank.in": [
    "bob-5tb-claim-2026-12-25",
    "bob-triplex-2026-07-24",
@@ -2282,7 +2882,10 @@
   "bankofindia.bank.in": [
    "boi-universal-app-2026-12-24",
    "boi-uganda-app-2026-12-21",
-   "boi-kenya-app-2026-12-19"
+   "boi-kenya-app-2026-12-19",
+   "boi-darkweb-7m-claim-2026-05-20",
+   "boi-darkweb-61m-claim-2025-08-16",
+   "boi-website-malware-2007-08-29"
   ],
   "psb.bank.in": [
    "punjab-sind-attempt-2026-12-22"
@@ -2291,11 +2894,21 @@
    "punjab-sind-attempt-2026-12-22"
   ],
   "indianbank.bank.in": [
-   "indian-bank-bot-attack-2026-12-19"
+   "indian-bank-bot-attack-2026-12-19",
+   "indianbank-rbi-swift-penalty-2019-03-08",
+   "indianbank-rbi-cyber-penalty-2018-11-30",
+   "indianbank-bd-hackers-2012-02-19"
   ],
   "bankofmaharashtra.bank.in": [
    "bom-disclosure-2026-12-19",
    "bom-rbi-penalty-2024-08-08"
+  ],
+  "idbi.bank.in": [
+   "idbi-darkweb-cc-claim-2026-12-15",
+   "idbi-rajasthan-hc-refund-2025-05-14",
+   "idbi-rbi-cyber-penalty-2022-04-07",
+   "idbi-rbi-swift-penalty-2019-03-08",
+   "atm-malware-hitachi-2016-10-01"
   ],
   "kotak.bank.in": [
    "kotak-cloud-2026-12-14",
@@ -2323,7 +2936,10 @@
    "sbi-website-shutdown-2008-12-28"
   ],
   "cityunionbank.bank.in": [
-   "cubl-neft-2026-11-16"
+   "cubl-neft-2026-11-16",
+   "cub-sylhet-ddos-claim-2023-09-15",
+   "cub-swift-heist-2018-02-18",
+   "cub-server-hack-atm-theft-2017-12-01"
   ],
   "cub.bank.in": [
    "cubl-neft-2026-11-16"
@@ -2331,7 +2947,15 @@
   "yes.bank.in": [
    "yes-banker-claim-2026-11-13",
    "yes-bank-gandhidham-otp-bypass-2026-11-05",
-   "yes-sgfinserve-api-2026-11-03"
+   "yes-sgfinserve-api-2026-11-03",
+   "yes-bookmyforex-card-theft-2026-02-24",
+   "yes-darkweb-db-claim-2023-08-17",
+   "yes-rbi-swift-penalty-2019-03-05",
+   "yes-rbi-atm-reporting-penalty-2017-10-23",
+   "atm-malware-hitachi-2016-10-01"
+  ],
+  "equitas.bank.in": [
+   "equitas-account-compromise-2026-11-12"
   ],
   "pnb.bank.in": [
    "pnb-haryana-panchayat-2026-11-09",
@@ -2342,6 +2966,11 @@
    "pnb-rbi-swift-penalty-2019-03-25",
    "pnb-nirav-swift-heist-2018-02-14",
    "pnb-card-darkweb-2018-02-01"
+  ],
+  "au.bank.in": [
+   "au-niyogin-payout-api-theft-2026-11-09",
+   "aubank-2026-10-29",
+   "au-idfc-haryana-govt-diversion-2026-02-01"
   ],
   "hdfc.bank.in": [
    "hdfc-puducherry-salary-theft-2026-11-05",
@@ -2354,9 +2983,6 @@
    "hdfc-cyber-attack-exposure-2016-11-08",
    "atm-malware-hitachi-2016-10-01",
    "hdfc-zsecure-sqli-claim-2011-09-01"
-  ],
-  "au.bank.in": [
-   "aubank-2026-10-29"
   ],
   "indusind.bank.in": [
    "indusind-karnataka-callback-award-2026-10-22",
@@ -2406,6 +3032,12 @@
   "bhavnagar.bank.in": [
    "bhavnagar-dccb-cbs-hack-2026-03-08"
   ],
+  "idfcfirst.bank.in": [
+   "au-idfc-haryana-govt-diversion-2026-02-01",
+   "idfc-employee-db-claim-2023-04-21",
+   "idfc-everest-claim-2022-03-07",
+   "idfc-darkleaks-claim-2021-09-09"
+  ],
   "miecb.bank.in": [
    "makarpura-rbi-penalty-2025-09-22"
   ],
@@ -2445,6 +3077,10 @@
    "federal-everest-fedfina-2022-07-18",
    "federal-atm-reversal-2012-06-27"
   ],
+  "dcb.bank.in": [
+   "dcb-ncdrc-email-theft-2024-11-19",
+   "dcb-rbi-swift-penalty-2019-03-08"
+  ],
   "upscb.bank.in": [
    "upscb-heist-2024-10-15"
   ],
@@ -2456,14 +3092,15 @@
   ],
   "kangra.bank.in": [
    "kangra-ucb-cyber-penalty-2024-04-10"
-  ],
-  "idfcfirst.bank.in": [
-   "idfc-employee-db-claim-2023-04-21",
-   "idfc-everest-claim-2022-03-07",
-   "idfc-darkleaks-claim-2021-09-09"
   ]
  },
  "by_bank": {
+  "karur-vysya-bank-limited": [
+   "kvb-dlite-suspension-2026-12-26",
+   "upguard-nach-leak-2025-08-26",
+   "kvb-rbi-swift-penalty-2019-03-08",
+   "kvb-maharashtra-phishing-award-2015-01-01"
+  ],
   "bank-of-baroda": [
    "bob-5tb-claim-2026-12-25",
    "bob-triplex-2026-07-24",
@@ -2475,17 +3112,30 @@
   "bank-of-india": [
    "boi-universal-app-2026-12-24",
    "boi-uganda-app-2026-12-21",
-   "boi-kenya-app-2026-12-19"
+   "boi-kenya-app-2026-12-19",
+   "boi-darkweb-7m-claim-2026-05-20",
+   "boi-darkweb-61m-claim-2025-08-16",
+   "boi-website-malware-2007-08-29"
   ],
   "punjab-sind-bank": [
    "punjab-sind-attempt-2026-12-22"
   ],
   "indian-bank": [
-   "indian-bank-bot-attack-2026-12-19"
+   "indian-bank-bot-attack-2026-12-19",
+   "indianbank-rbi-swift-penalty-2019-03-08",
+   "indianbank-rbi-cyber-penalty-2018-11-30",
+   "indianbank-bd-hackers-2012-02-19"
   ],
   "bank-of-maharashtra": [
    "bom-disclosure-2026-12-19",
    "bom-rbi-penalty-2024-08-08"
+  ],
+  "idbi-bank-limited": [
+   "idbi-darkweb-cc-claim-2026-12-15",
+   "idbi-rajasthan-hc-refund-2025-05-14",
+   "idbi-rbi-cyber-penalty-2022-04-07",
+   "idbi-rbi-swift-penalty-2019-03-08",
+   "atm-malware-hitachi-2016-10-01"
   ],
   "kotak-mahindra-bank-limited": [
    "kotak-cloud-2026-12-14",
@@ -2513,12 +3163,23 @@
    "sbi-website-shutdown-2008-12-28"
   ],
   "city-union-bank-limited": [
-   "cubl-neft-2026-11-16"
+   "cubl-neft-2026-11-16",
+   "cub-sylhet-ddos-claim-2023-09-15",
+   "cub-swift-heist-2018-02-18",
+   "cub-server-hack-atm-theft-2017-12-01"
   ],
   "yes-bank-limited": [
    "yes-banker-claim-2026-11-13",
    "yes-bank-gandhidham-otp-bypass-2026-11-05",
-   "yes-sgfinserve-api-2026-11-03"
+   "yes-sgfinserve-api-2026-11-03",
+   "yes-bookmyforex-card-theft-2026-02-24",
+   "yes-darkweb-db-claim-2023-08-17",
+   "yes-rbi-swift-penalty-2019-03-05",
+   "yes-rbi-atm-reporting-penalty-2017-10-23",
+   "atm-malware-hitachi-2016-10-01"
+  ],
+  "equitas-small-finance-bank-limited": [
+   "equitas-account-compromise-2026-11-12"
   ],
   "punjab-national-bank": [
    "pnb-haryana-panchayat-2026-11-09",
@@ -2529,6 +3190,11 @@
    "pnb-rbi-swift-penalty-2019-03-25",
    "pnb-nirav-swift-heist-2018-02-14",
    "pnb-card-darkweb-2018-02-01"
+  ],
+  "au-small-finance-bank-limited": [
+   "au-niyogin-payout-api-theft-2026-11-09",
+   "aubank-2026-10-29",
+   "au-idfc-haryana-govt-diversion-2026-02-01"
   ],
   "hdfc-bank-limited": [
    "hdfc-puducherry-salary-theft-2026-11-05",
@@ -2541,9 +3207,6 @@
    "hdfc-cyber-attack-exposure-2016-11-08",
    "atm-malware-hitachi-2016-10-01",
    "hdfc-zsecure-sqli-claim-2011-09-01"
-  ],
-  "au-small-finance-bank-limited": [
-   "aubank-2026-10-29"
   ],
   "indusind-bank-limited": [
    "indusind-karnataka-callback-award-2026-10-22",
@@ -2590,6 +3253,12 @@
   "bhavnagar-district-co-operative-bank": [
    "bhavnagar-dccb-cbs-hack-2026-03-08"
   ],
+  "idfc-first-bank-limited": [
+   "au-idfc-haryana-govt-diversion-2026-02-01",
+   "idfc-employee-db-claim-2023-04-21",
+   "idfc-everest-claim-2022-03-07",
+   "idfc-darkleaks-claim-2021-09-09"
+  ],
   "makarpura-industrial-estate-co-operative-bank": [
    "makarpura-rbi-penalty-2025-09-22"
   ],
@@ -2626,6 +3295,10 @@
    "federal-everest-fedfina-2022-07-18",
    "federal-atm-reversal-2012-06-27"
   ],
+  "dcb-bank-limited": [
+   "dcb-ncdrc-email-theft-2024-11-19",
+   "dcb-rbi-swift-penalty-2019-03-08"
+  ],
   "uttar-pradesh-state-co-operative-bank-limited": [
    "upscb-heist-2024-10-15"
   ],
@@ -2637,11 +3310,6 @@
   ],
   "kangra-co-operative-bank": [
    "kangra-ucb-cyber-penalty-2024-04-10"
-  ],
-  "idfc-first-bank-limited": [
-   "idfc-employee-db-claim-2023-04-21",
-   "idfc-everest-claim-2022-03-07",
-   "idfc-darkleaks-claim-2021-09-09"
   ]
  },
  "bank_tickers": {
@@ -2685,6 +3353,16 @@
    "isin": "INE679A01013",
    "nse_name": "CSB Bank Limited"
   },
+  "dcb-bank-limited": {
+   "symbol": "DCBBANK",
+   "isin": "INE503A01015",
+   "nse_name": "DCB Bank Limited"
+  },
+  "equitas-small-finance-bank-limited": {
+   "symbol": "EQUITASBNK",
+   "isin": "INE063P01018",
+   "nse_name": "Equitas Small Finance Bank Limited"
+  },
   "federal-bank-limited": {
    "symbol": "FEDERALBNK",
    "isin": "INE171A01029",
@@ -2700,6 +3378,11 @@
    "isin": "INE090A01021",
    "nse_name": "ICICI Bank Limited"
   },
+  "idbi-bank-limited": {
+   "symbol": "IDBI",
+   "isin": "INE008A01015",
+   "nse_name": "IDBI Bank Limited"
+  },
   "idfc-first-bank-limited": {
    "symbol": "IDFCFIRSTB",
    "isin": "INE092T01019",
@@ -2714,6 +3397,11 @@
    "symbol": "INDUSINDBK",
    "isin": "INE095A01012",
    "nse_name": "IndusInd Bank Limited"
+  },
+  "karur-vysya-bank-limited": {
+   "symbol": "KARURVYSYA",
+   "isin": "INE036D01028",
+   "nse_name": "Karur Vysya Bank Limited"
   },
   "kotak-mahindra-bank-limited": {
    "symbol": "KOTAKBANK",
