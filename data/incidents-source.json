@@ -2072,7 +2072,8 @@
     "maharashtra-gramin-bank",
     "amreli-jilla-madhyastha-sahakari-bank",
     "ahmedabad-district-co-operative-bank",
-    "chikmagalur-district-central-co-operative-bank"
+    "chikmagalur-district-central-co-operative-bank",
+    "mehsana-district-central-co-operative-bank"
    ],
    "apexes": [
     "spcbl.bank.in",
@@ -2083,14 +2084,15 @@
     "mahagramin.bank.in",
     "ajms.bank.in",
     "theadc.bank.in",
-    "chikkamagalurudcc.bank.in"
+    "chikkamagalurudcc.bank.in",
+    "mdcc.bank.in"
    ],
    "date": "2024-07-31",
    "date_label": "31 Jul - 1 Aug 2024",
    "actor": "Unidentified ransomware operators on C-Edge Technologies",
    "type": "ransomware",
    "title": "Ransomware at shared tech provider C-Edge cut UPI/ATM/NEFT for about 300 co-op banks, including Surat People's",
-   "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank, The Meghalaya Co-operative Apex Bank and The West Bengal State Co-operative Bank were named in reporting as C-Edge clients affected by the isolation; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the banks' own systems were not reported compromised. Meghalaya Rural Bank is also recorded here: Inc42 documented it as a C-Edge client, though NPCI never published a per-bank affected list, so client-level impact rests on its client status. Mizoram Rural Bank's own communication confirmed its UPI/IMPS/ATM services were unavailable during the isolation. Maharashtra Gramin Bank is also recorded here: a documented C-Edge client (first RRB to go live on UPI via C-Edge, Dec 2023), though no source individually confirms its disruption. Amreli Jilla Madhyastha Sahakari Bank's chairman publicly confirmed its transactions were deducted but not credited during the outage (bank-confirmed). Ahmedabad District Co-operative Bank was named among affected clients and its CEO confirmed to the Economic Times that the software was shut down across India after the attack. Chikmagalur District Central Co-operative Bank is also recorded here: its official mobile-banking app on Google Play is published by C-Edge (CedgeTechno), making it a documented C-Edge client, though no source names the bank among the affected.",
+   "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank, The Meghalaya Co-operative Apex Bank and The West Bengal State Co-operative Bank were named in reporting as C-Edge clients affected by the isolation; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the banks' own systems were not reported compromised. Meghalaya Rural Bank is also recorded here: Inc42 documented it as a C-Edge client, though NPCI never published a per-bank affected list, so client-level impact rests on its client status. Mizoram Rural Bank's own communication confirmed its UPI/IMPS/ATM services were unavailable during the isolation. Maharashtra Gramin Bank is also recorded here: a documented C-Edge client (first RRB to go live on UPI via C-Edge, Dec 2023), though no source individually confirms its disruption. Amreli Jilla Madhyastha Sahakari Bank's chairman publicly confirmed its transactions were deducted but not credited during the outage (bank-confirmed). Ahmedabad District Co-operative Bank was named among affected clients and its CEO confirmed to the Economic Times that the software was shut down across India after the attack. Chikmagalur District Central Co-operative Bank is also recorded here: its official mobile-banking app on Google Play is published by C-Edge (CedgeTechno), making it a documented C-Edge client, though no source names the bank among the affected. Mehsana District Central Co-operative Bank is likewise a documented C-Edge client (its mobile-banking app on Google Play is published by CedgeTechno), and NCUI chairman Dileepbhai Sanghani publicly confirmed that 17 district co-operative banks in Gujarat using C-Edge were hit, but no source names Mehsana DCCB individually.",
    "status": "reported",
    "level": "L4",
    "verdict": "NPCI isolation and restoration confirmed by press; bank named as affected client; own systems not reported compromised.",
@@ -2102,7 +2104,8 @@
     "https://inc42.com/buzz/upi-services-impacted-as-ransomware-attack-hits-a-tech-service-provider-for-banks",
     "https://www.moneylife.in/article/ransomware-attack-on-cbs-provider-hits-over-200-cooperative-and-regional-rural-banks-npci-restores-connectivity/74804.html",
     "https://play.google.com/store/apps/details?id=com.mbanking.cdcc.cdcc",
-    "https://timesofindia.indiatimes.com/city/ahmedabad/ransomware-breach-at-c-edge-impacts-transactions-for-cooperative-banks/amp_articleshow/112180914.cms"
+    "https://timesofindia.indiatimes.com/city/ahmedabad/ransomware-breach-at-c-edge-impacts-transactions-for-cooperative-banks/amp_articleshow/112180914.cms",
+    "https://play.google.com/store/apps/details?id=com.mbanking.mdcc.mdcc"
    ],
    "updated": "2026-12-26"
   },
@@ -2440,6 +2443,30 @@
     "https://www.ransomware.live/id/cGJnYmFuay5jb21Aa2lsbHNlYw",
     "https://www.galaxywarden.com/blog/breach/pbgbank-com-killsec-2024-03",
     "https://www.breachsense.com/breaches/paschim-banga-gramin-bank-data-breach"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "cgb-insider-statement-leak-2024-02-11",
+   "banks": [
+    "chhattisgarh-gramin-bank"
+   ],
+   "apexes": [
+    "cgb.bank.in",
+    "crgb.bank.in"
+   ],
+   "date": "2024-02-11",
+   "date_label": "Statement period 30 Dec 2023 - 5 Jan 2024; complaints Jan-Feb 2024; reported 11 Feb 2024",
+   "actor": "Insider (unnamed bank employee)",
+   "type": "insider data exposure",
+   "title": "Employee extracted and circulated customers' account statements at the Baikunthpur branch",
+   "claim": "Four customers of Chhattisgarh Rajya Gramin Bank's Patna branch at Baikunthpur (Korea district, Chhattisgarh) complained that the statement details of their savings and loan accounts, for the period around 30 Dec 2023 - 5 Jan 2024, had been extracted by a bank employee and circulated virally on mobile phones. About a month after the complaints the bank had taken no action against the employee, the local report said. Insider-driven exposure through the bank's own systems; no external compromise reported. The bank was renamed Chhattisgarh Gramin Bank by a Government of India gazette dated 24 Oct 2025.",
+   "status": "reported",
+   "level": "L4",
+   "verdict": "Single regional Hindi-language newspaper report of customer complaints; no bank or regulator confirmation found.",
+   "page": "https://www.dailychhattisgarh.com/korea/206931/daily-chhattisgarh",
+   "sources": [
+    "https://www.dailychhattisgarh.com/korea/206931/daily-chhattisgarh"
    ],
    "updated": "2026-12-26"
   },
