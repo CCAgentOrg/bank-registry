@@ -1,0 +1,72 @@
+{
+  "tier": "T4",
+  "batch": 12,
+  "banks": [
+    {
+      "id": "sulaimani-co-operative-bank",
+      "searches": [
+        "\"Sulaimani Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Sulaimani Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "the-innespeta-co-operative-urban-bank-limited",
+      "searches": [
+        "\"The Innespeta Co-operative Urban Bank Limited\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"The Innespeta Co-operative Urban Bank Limited\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "vaijanath-appa-saraf-marathwada-nagari-sahakari-bank-ltd",
+      "searches": [
+        "\"Vaijanath Appa Saraf Marathwada Nagari Sahakari Bank Ltd\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Vaijanath Appa Saraf Marathwada Nagari Sahakari Bank Ltd\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "banaskantha-mercantile-co-operative-bank",
+      "searches": [
+        "\"Banaskantha Mercantile Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Banaskantha Mercantile Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "kolhapur-urban-co-operative-bank",
+      "searches": [
+        "\"Kolhapur Urban Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Kolhapur Urban Co-operative Bank\" RBI penalty cyber security",
+        "Kolhapur Urban Co-operative Bank hacked \"68 lakh\" digital payment money transferred accounts"
+      ],
+      "incidents": [
+        {
+          "id": "kolhapur-ucb-imps-e-net-heist-2019-04-19",
+          "banks": [
+            "kolhapur-urban-co-operative-bank"
+          ],
+          "apexes": [
+            "kucb.bank.in"
+          ],
+          "date": "2019-04-19",
+          "date_label": "transactions 19 Apr 2019 (Good Friday, bank holiday); FIR 21 Apr 2019; consumer-commission order 26 Aug 2026",
+          "actor": "external fraudsters",
+          "type": "unauthorised IMPS transfers via correspondent-bank E-Net platform",
+          "title": "34 unauthorised IMPS transfers totalling Rs 67.88 lakh pushed through the bank's HDFC E-Net accounts on a bank holiday",
+          "claim": "On 19 April 2019 (Good Friday, a bank holiday), 34 unauthorised IMPS transactions were pushed through Kolhapur Urban Co-operative Bank's two accounts held with HDFC Bank, operated via HDFC's E-Net internet-banking platform which the bank used for RTGS/NEFT; funds were credited to mule accounts across multiple banks. FIR No. 0254/2019 was registered at Shahupuri Police Station, Kolhapur on 21 April 2019. A consumer-disputes adjudication order (case DIT-2020/C.R.41/(05/2020), bank vs HDFC Bank & others, pronounced 26 Aug 2026) records Rs 1,90,000 recovered and Rs 65,98,041 unrecovered of about Rs 67.88 lakh total (court figure; contemporary press cited Rs 68-68.88 lakh across 34 accounts). The primary document is the consumer-commission order PDF hosted on a government s3waas.gov.in portal.",
+          "status": "verified",
+          "level": "L4",
+          "verdict": "Primary adjudication order (Aug 2026) on a government portal plus secondary press; figures reconciled across sources.",
+          "page": "https://cdnbbsr.s3waas.gov.in/s3ffedf5be3a86e2ee281d54cdc97bc1cf/uploads/2026/10/20261006770354310.pdf",
+          "sources": [
+            "https://cdnbbsr.s3waas.gov.in/s3ffedf5be3a86e2ee281d54cdc97bc1cf/uploads/2026/10/20261006770354310.pdf",
+            "https://inc42.com/features/how-maharashtras-cooperative-banks-are-fighting-back-against-hackers"
+          ],
+          "updated": "2026-12-26"
+        }
+      ]
+    }
+  ]
+}
