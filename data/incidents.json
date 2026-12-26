@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 222,
-  "banks": 115,
-  "apexes": 131
+  "incidents": 224,
+  "banks": 117,
+  "apexes": 133
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -101,6 +101,31 @@
     "https://dcbbijnor.bank.in/",
     "https://dcbbijnor.org.in/",
     "https://dcbbijnor.bank.in/service.php?id=11"
+   ],
+   "updated": "2026-12-26"
+  },
+  "bankuradccb-spam-link-injection-2026-12-26": {
+   "id": "bankuradccb-spam-link-injection-2026-12-26",
+   "banks": [
+    "bankura-district-central-co-operative-bank"
+   ],
+   "apexes": [
+    "bankuradccb.bank.in"
+   ],
+   "date": "2026-12-26",
+   "date_label": "observed live 26 Dec 2026 (first observation date)",
+   "actor": "Unknown (SEO-spam injector)",
+   "type": "website spam-link injection",
+   "title": "Hidden gambling spam link injected into Bankura DCCB homepage before the closing body tag",
+   "claim": "The homepage of Bankura District Central Co-operative Bank (bankuradccb.bank.in) carried a hidden search-engine-spam footer: a display:none block immediately before the closing body tag linking the text 'slot gacor' to espaciostransnacionales.xoc.uam.mx, a Mexican university subdomain widely abused for gambling SEO spam. Reproduced directly on the live page on 26 Dec 2026. This is content tampering of the bank's own website (SEO spam-link injection), not a full-page defacement; no customer-data exposure is indicated. The injection point - the bank's site or the template supplied by its developer (reported as Synergic Softek Solutions on the site's own footer) - is undetermined from public evidence; no bank or CERT-In statement exists.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Injection reproduced directly on the live bank homepage during this review; attribution and cause unestablished.",
+   "page": "https://bankuradccb.bank.in/",
+   "sources": [
+    "https://bankuradccb.bank.in/",
+    "https://bankuradccb.bank.in/index.html"
    ],
    "updated": "2026-12-26"
   },
@@ -1875,6 +1900,31 @@
    ],
    "updated": "2026-12-26"
   },
+  "kolhapur-dccb-warananagar-branch-embezzlement-2025-04-30": {
+   "id": "kolhapur-dccb-warananagar-branch-embezzlement-2025-04-30",
+   "banks": [
+    "kolhapur-district-central-co-operative-bank"
+   ],
+   "apexes": [
+    "kolhapurdccb.bank.in"
+   ],
+   "date": "2025-04-30",
+   "date_label": "arrests reported 30 Apr 2025; siphoning ran Jul 2021 - Aug 2024",
+   "actor": "insiders (branch employees)",
+   "type": "employee embezzlement via system credentials",
+   "title": "EOW arrested four Warananagar branch employees of Kolhapur DCCB for siphoning Rs 3.2 crore from depositors using staff user IDs and passwords",
+   "claim": "The Economic Offences Wing, Kolhapur police arrested four employees of the Warananagar branch of Kolhapur District Central Co-operative Bank for siphoning Rs 3.2 crore from depositors' accounts between July 2021 and August 2024; police said the accused used user identification numbers and passwords inside the bank's own system to make the transfers. A branch manager was absconding (per the report). An earlier internal inquiry at the same branch had put the loss at about Rs 2.86 crore, via forged signatures and dormant or fake accounts (Marathi daily Agrowon). Insider misuse of banking-system credentials rather than an external attack.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "TOI report of EOW arrests (30 Apr 2025) independently corroborated in part by Agrowon's report of the same branch's internal-inquiry embezzlement finding; bank/police primary records not yet public.",
+   "page": "https://timesofindia.indiatimes.com/city/kolhapur/4-kolhapur-district-cooperative-bank-employees-arrested-for-siphoning-rs-3-2-crore-from-depositors-accounts/articleshow/120773851.cms",
+   "sources": [
+    "https://timesofindia.indiatimes.com/city/kolhapur/4-kolhapur-district-cooperative-bank-employees-arrested-for-siphoning-rs-3-2-crore-from-depositors-accounts/articleshow/120773851.cms",
+    "https://agrowon.esakal.com/agro-special/2-crore-86-lakh-embezzlement-in-kolhapur-district-bank-employees-involved"
+   ],
+   "updated": "2026-12-26"
+  },
   "icici-rbi-cyber-penalty-2025-04-29": {
    "id": "icici-rbi-cyber-penalty-2025-04-29",
    "banks": [
@@ -2351,7 +2401,8 @@
     "amreli-jilla-madhyastha-sahakari-bank",
     "ahmedabad-district-co-operative-bank",
     "chikmagalur-district-central-co-operative-bank",
-    "mehsana-district-central-co-operative-bank"
+    "mehsana-district-central-co-operative-bank",
+    "bankura-district-central-co-operative-bank"
    ],
    "apexes": [
     "spcbl.bank.in",
@@ -2363,14 +2414,15 @@
     "ajms.bank.in",
     "theadc.bank.in",
     "chikkamagalurudcc.bank.in",
-    "mdcc.bank.in"
+    "mdcc.bank.in",
+    "bankuradccb.bank.in"
    ],
    "date": "2024-07-31",
    "date_label": "31 Jul - 1 Aug 2024",
    "actor": "Unidentified ransomware operators on C-Edge Technologies",
    "type": "ransomware",
    "title": "Ransomware at shared tech provider C-Edge cut UPI/ATM/NEFT for about 300 co-op banks, including Surat People's",
-   "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank, The Meghalaya Co-operative Apex Bank and The West Bengal State Co-operative Bank were named in reporting as C-Edge clients affected by the isolation; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the banks' own systems were not reported compromised. Meghalaya Rural Bank is also recorded here: Inc42 documented it as a C-Edge client, though NPCI never published a per-bank affected list, so client-level impact rests on its client status. Mizoram Rural Bank's own communication confirmed its UPI/IMPS/ATM services were unavailable during the isolation. Maharashtra Gramin Bank is also recorded here: a documented C-Edge client (first RRB to go live on UPI via C-Edge, Dec 2023), though no source individually confirms its disruption. Amreli Jilla Madhyastha Sahakari Bank's chairman publicly confirmed its transactions were deducted but not credited during the outage (bank-confirmed). Ahmedabad District Co-operative Bank was named among affected clients and its CEO confirmed to the Economic Times that the software was shut down across India after the attack. Chikmagalur District Central Co-operative Bank is also recorded here: its official mobile-banking app on Google Play is published by C-Edge (CedgeTechno), making it a documented C-Edge client, though no source names the bank among the affected. Mehsana District Central Co-operative Bank is likewise a documented C-Edge client (its mobile-banking app on Google Play is published by CedgeTechno), and NCUI chairman Dileepbhai Sanghani publicly confirmed that 17 district co-operative banks in Gujarat using C-Edge were hit, but no source names Mehsana DCCB individually.",
+   "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank, The Meghalaya Co-operative Apex Bank and The West Bengal State Co-operative Bank were named in reporting as C-Edge clients affected by the isolation; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the banks' own systems were not reported compromised. Meghalaya Rural Bank is also recorded here: Inc42 documented it as a C-Edge client, though NPCI never published a per-bank affected list, so client-level impact rests on its client status. Mizoram Rural Bank's own communication confirmed its UPI/IMPS/ATM services were unavailable during the isolation. Maharashtra Gramin Bank is also recorded here: a documented C-Edge client (first RRB to go live on UPI via C-Edge, Dec 2023), though no source individually confirms its disruption. Amreli Jilla Madhyastha Sahakari Bank's chairman publicly confirmed its transactions were deducted but not credited during the outage (bank-confirmed). Ahmedabad District Co-operative Bank was named among affected clients and its CEO confirmed to the Economic Times that the software was shut down across India after the attack. Chikmagalur District Central Co-operative Bank is also recorded here: its official mobile-banking app on Google Play is published by C-Edge (CedgeTechno), making it a documented C-Edge client, though no source names the bank among the affected. Mehsana District Central Co-operative Bank is likewise a documented C-Edge client (its mobile-banking app on Google Play is published by CedgeTechno), and NCUI chairman Dileepbhai Sanghani publicly confirmed that 17 district co-operative banks in Gujarat using C-Edge were hit, but no source names Mehsana DCCB individually. Bankura District Central Co-operative Bank is likewise a documented C-Edge client: its own website's 'Enjoy Internet Banking' button links to C-Edge's client portal at cedgeinb.in/BNKDCCB/, though no source names the bank among those affected by the July 2024 ransomware outage.",
    "status": "reported",
    "status_label": "Reported (media / filings)",
    "level": "L4",
@@ -2384,7 +2436,8 @@
     "https://www.moneylife.in/article/ransomware-attack-on-cbs-provider-hits-over-200-cooperative-and-regional-rural-banks-npci-restores-connectivity/74804.html",
     "https://play.google.com/store/apps/details?id=com.mbanking.cdcc.cdcc",
     "https://timesofindia.indiatimes.com/city/ahmedabad/ransomware-breach-at-c-edge-impacts-transactions-for-cooperative-banks/amp_articleshow/112180914.cms",
-    "https://play.google.com/store/apps/details?id=com.mbanking.mdcc.mdcc"
+    "https://play.google.com/store/apps/details?id=com.mbanking.mdcc.mdcc",
+    "https://bankuradccb.bank.in/"
    ],
    "updated": "2026-12-26"
   },
@@ -5538,6 +5591,10 @@
   "dcbbijnor.bank.in": [
    "bijnor-dccb-casino-spam-injection-2026-12-26"
   ],
+  "bankuradccb.bank.in": [
+   "bankuradccb-spam-link-injection-2026-12-26",
+   "surat-people-s-c-edge-ransomware-2024-07-31"
+  ],
   "bankofbaroda.bank.in": [
    "bob-5tb-claim-2026-12-25",
    "bob-digital-outage-2026-12-16",
@@ -5827,6 +5884,9 @@
   "chhaninagrik.bank.in": [
    "chhani-nagrik-rbi-penalty-2025-06-30"
   ],
+  "kolhapurdccb.bank.in": [
+   "kolhapur-dccb-warananagar-branch-embezzlement-2025-04-30"
+  ],
   "jkb.bank.in": [
    "jkb-pahalgam-attacks-foiled-2025-04-23",
    "jkb-rbi-swift-penalty-2023-06-22"
@@ -6075,6 +6135,10 @@
   ],
   "zila-sahakari-bank-bijnor": [
    "bijnor-dccb-casino-spam-injection-2026-12-26"
+  ],
+  "bankura-district-central-co-operative-bank": [
+   "bankuradccb-spam-link-injection-2026-12-26",
+   "surat-people-s-c-edge-ransomware-2024-07-31"
   ],
   "bank-of-baroda": [
    "bob-5tb-claim-2026-12-25",
@@ -6334,6 +6398,9 @@
   ],
   "shri-chhani-nagrik-sahakari-bank": [
    "chhani-nagrik-rbi-penalty-2025-06-30"
+  ],
+  "kolhapur-district-central-co-operative-bank": [
+   "kolhapur-dccb-warananagar-branch-embezzlement-2025-04-30"
   ],
   "jammu-kashmir-bank-limited": [
    "jkb-pahalgam-attacks-foiled-2025-04-23",
