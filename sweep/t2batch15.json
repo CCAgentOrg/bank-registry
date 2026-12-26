@@ -1,0 +1,82 @@
+{
+ "tier": "T2",
+ "batch": 15,
+ "banks": [
+  {
+   "id": "dombivli-nagari-sahakari-bank",
+   "searches": 13,
+   "incidents": [
+    {
+     "id": "dns-bank-server-hack-2022-03-12",
+     "banks": [
+      "dombivli-nagari-sahakari-bank"
+     ],
+     "apexes": [
+      "dns.bank.in"
+     ],
+     "date": "2022-03-12",
+     "date_label": "12 Mar 2022",
+     "actor": "Unidentified hackers accessing the bank's server",
+     "type": "cyber heist",
+     "title": "Server at Mahape data centre compromised; Rs 1.51 crore siphoned, attackers attempted over Rs 10 crore",
+     "claim": "Hackers gained unauthorised access to the bank's server at its Mahape data centre on 12 Mar 2022, tampered with data, and siphoned off Rs 1,51,96,854 (Rs 1.51 crore); reports say attackers attempted to move over Rs 10 crore before staff shut the server down. DNS Bank confirmed the cyberattack in an official statement saying customer deposits were unaffected and it temporarily suspended online banking. An FIR was registered at Manpada police station under IPC 420 and IT Act Section 65; the investigation moved to the cyber police; no arrests were reported at the time.",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "verdict": "Bank statement confirming the attack and IT-head police complaint; RBI's 2023 order ties its March 2022 IT exam to a cyber security incident.",
+     "page": "https://www.indiancooperative.com/banks/hackers-siphon-off-rs-1-51-cr-from-dns-bank/",
+     "sources": [
+      "https://www.indiancooperative.com/banks/hackers-siphon-off-rs-1-51-cr-from-dns-bank/",
+      "https://www.timesnownews.com/mumbai/thane-cyber-crooks-hack-bank-server-clean-out-over-rs-1-5-crore-probe-initiated-article-90291056",
+      "https://www.cnbctv18.com/personal-finance/cyber-fraudsters-hack-co-op-banks-server-siphon-off-over-rs-151-crore-12850972.htm",
+      "https://www.indiancooperative.com/co-op-news-snippets/money-of-depositors-safe-dns-banks-official-statement/"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "dns-bank-rbi-cyber-penalty-2023-06-12",
+     "banks": [
+      "dombivli-nagari-sahakari-bank"
+     ],
+     "apexes": [
+      "dns.bank.in"
+     ],
+     "date": "2023-06-12",
+     "date_label": "12 Jun 2023",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI Rs 50 lakh penalty for UCB cyber security framework failures tied to a cyber incident",
+     "claim": "RBI, by order dated 12 Jun 2023, imposed a Rs 50.00 lakh monetary penalty on Dombivli Nagari Sahakari Bank Ltd for non-compliance with the 'Basic Cyber Security Framework for UCBs' and 'Comprehensive Cyber Security Framework for UCBs - A Graded Approach' directions. RBI's IT examination and scrutiny in March 2022, conducted with reference to a cyber security incident, found the bank had failed to put in place mandated controls which led to the incident; penalty under Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the Banking Regulation Act, 1949. RBI's press release ties this to the March 2022 server hack.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI order PDF explicitly cites the UCB cyber security framework and a cyber security incident.",
+     "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR436C9504257C392481198CC667FAA0DBF70.PDF",
+     "sources": [
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR436C9504257C392481198CC667FAA0DBF70.PDF",
+      "https://www.moneylife.in/article/rbi-imposes-rs121-crore-penalty-on-3-cooperative-banks-for-violating-rules-on-cybersecurity-borrower-kyc/71142.html"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "jalgaon-janata-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "karad-urban-co-operative-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "pravara-sahakari-bank",
+   "searches": 11,
+   "incidents": []
+  },
+  {
+   "id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "searches": 11,
+   "incidents": []
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "tier": "T2",
+ "batch": 14,
+ "banks": [
+  {
+   "id": "ahmedabad-mercantile-co-operative-bank",
+   "searches": 11,
+   "incidents": []
+  },
+  {
+   "id": "mehsana-urban-co-operative-bank",
+   "searches": 14,
+   "incidents": [
+    {
+     "id": "mehsana-rbi-cyber-framework-penalty-2024-07-03",
+     "banks": [
+      "mehsana-urban-co-operative-bank"
+     ],
+     "apexes": [
+      "mehsana.bank.in",
+      "mucb.bank.in"
+     ],
+     "date": "2024-07-03",
+     "date_label": "3 Jul 2024",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI Rs 5.93 crore composite penalty included failure to implement UCB cyber security controls",
+     "claim": "By order dated 3 Jul 2024, RBI imposed a monetary penalty of Rs 5,93,30,000 (Rs 5.93 crore) on The Mehsana Urban Co-operative Bank Ltd, Gujarat, for non-compliance with several RBI directions, one sustained charge being failure to implement certain basic cyber security control measures and requirements under the 'Comprehensive Cyber Security Framework for Primary (Urban) Cooperative Banks (UCBs)'. The penalty was composite - it also covered loans/advances to directors and their relatives, IRACP (NPA classification), KYC and donations to a director-linked trust - based on RBI statutory inspection findings; no specific breach or fund loss was cited in the order, and the cyber portion cannot be amount-attributed.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI press release and order PDF; cyber control failure is one sustained charge in a composite penalty.",
+     "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58284",
+     "sources": [
+      "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58284",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR6870C2CB069EF7D471ABFFA7EA3B07DFB98.PDF",
+      "https://www.moneylife.in/article/rbi-slaps-rs598-crore-penalty-on-3-cooperative-banks-for-regulatory-violations/74651.html"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "apna-sahakari-bank",
+   "searches": 12,
+   "incidents": [
+    {
+     "id": "apna-sahakari-clerk-rtgs-neft-theft-2023-09-18",
+     "banks": [
+      "apna-sahakari-bank"
+     ],
+     "apexes": [
+      "apna.bank.in"
+     ],
+     "date": "2023-09-18",
+     "date_label": "18-19 Sep 2023 (reported May 2024)",
+     "actor": "Bank clerk misusing internal login credentials",
+     "type": "insider data leak / fraud",
+     "title": "Clerk used internal login to transfer Rs 1.51 crore via eight RTGS/NEFT transactions",
+     "claim": "A clerk at Apna Sahakari Bank's Parel-branch Central Processing Department allegedly misused his position to access the bank's internal login ID and password and transferred Rs 1.51 crore in eight RTGS/NEFT transactions on 18-19 Sep 2023 from a bank account into his own account and onward to a betting-app holder, reportedly to fund cryptocurrency trading. An FIR under IPC Sections 409/420 was registered at Kalachowkie police station, Mumbai, on the complaint of a bank administrative officer; reporting in May 2024 said the accused admitted the transfers and deposited Rs 30 lakh back in two instalments. Insider-credential misuse for unauthorised digital transfers; employee fraud rather than external intrusion.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Police FIR on bank complaint; insider credential misuse with an IT nexus.",
+     "page": "https://www.freepressjournal.in/mumbai/mumbai-news-clerk-booked-for-cheating-apna-sahakari-bank-of-151-crore-invests-in-cryptocurrency",
+     "sources": [
+      "https://www.freepressjournal.in/mumbai/mumbai-news-clerk-booked-for-cheating-apna-sahakari-bank-of-151-crore-invests-in-cryptocurrency"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "bassein-catholic-co-operative-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "citizen-credit-co-operative-bank",
+   "searches": 11,
+   "incidents": []
+  }
+ ]
+}

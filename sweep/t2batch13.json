@@ -1,0 +1,56 @@
+{
+ "tier": "T2",
+ "batch": 13,
+ "banks": [
+  {
+   "id": "nutan-nagarik-sahakari-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "thane-bharat-sahakari-bank",
+   "searches": 12,
+   "incidents": [
+    {
+     "id": "thane-bharat-rbi-penalty-2022-08-29",
+     "banks": [
+      "thane-bharat-sahakari-bank"
+     ],
+     "apexes": [
+      "tbsbl.bank.in"
+     ],
+     "date": "2022-08-29",
+     "date_label": "29 Aug 2022 (announced 5 Sep 2022)",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI Rs 15 lakh penalty over handling of unauthorised electronic banking transactions",
+     "claim": "RBI, by order dated 29 Aug 2022 (press-released 5 Sep 2022), imposed a Rs 15.00 lakh penalty on Thane Bharat Sahakari Bank Ltd for non-compliance with directions on 'Customer Protection - Limiting Liability of Customers of Co-operative Banks in Unauthorised Electronic Banking Transactions' (Section 47A(1)(c) read with Sections 46(4)(i) and 56, BR Act 1949). The charge concerns the bank's handling of unauthorised electronic transactions (customer liability/shadow-reversal), not a Cyber Security Framework citation.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI order PDF; same unauthorised-e-transaction direction family as other UCB entries (Chhani Nagrik, Prime Co-op).",
+     "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR820478700B51C004F99AE2679ECD00319B8.PDF",
+     "sources": [
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR820478700B51C004F99AE2679ECD00319B8.PDF",
+      "https://www.business-standard.com/article/finance/rbi-imposes-penalties-on-five-co-operative-banks-for-non-compliance-122090501181_1.html"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "janakalyan-sahakari-bank",
+   "searches": 11,
+   "incidents": []
+  },
+  {
+   "id": "kalupur-commercial-co-operative-bank",
+   "searches": 13,
+   "incidents": []
+  },
+  {
+   "id": "janalaxmi-co-operative-bank",
+   "searches": 11,
+   "incidents": []
+  }
+ ]
+}
