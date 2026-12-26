@@ -55,6 +55,11 @@ and `build_kundli.py` (incidents card zero-state). Adding a bank entry = that
 bank's public-record sweep done; re-sweep dates when material news suggests a recheck.
 
 ## Scope honesty
+## Progress
+
+- 2026-12-26: **T1 complete** — all 50 scheduled-commercial banks swept; ledger at 154 incidents across 54 banks when T1 closed.
+- 2026-12-26: T2 (141 foreign/UCB/co-op banks, 29 batches) started. Foreign-bank scoping rule: entries carry an India nexus (Indian entity, Indian operations/customers/data, or RBI/CERT-In action on the Indian entity); parent-group events at overseas parents/subsidiaries are excluded. T2 batches 1-3 curated in this commit.
+
 
 "Exhaustive" = exhaustive over the *public record* we can reach with web sources
 (news, regulator orders, exchange filings, claim trackers). Absence of an entry is

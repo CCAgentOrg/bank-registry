@@ -1,0 +1,183 @@
+{
+ "tier": "T2",
+ "batch": 2,
+ "banks": [
+  {
+   "id": "citibank-n-a",
+   "searches": 11,
+   "incidents": [
+    {
+     "id": "citi-mphasis-bpo-fraud-2005-04-01",
+     "banks": [
+      "citibank-n-a"
+     ],
+     "apexes": [
+      "citi.bank.in"
+     ],
+     "date": "2005-04-01",
+     "date_label": "April 2005 (fraud surfaced 2005)",
+     "actor": "MphasiS BPO insiders with external accomplices",
+     "type": "insider data leak / fraud",
+     "title": "Pune BPO (MphasiS) insiders socially engineered US Citibank customers; about USD 350,000 diverted",
+     "claim": "Employees of Citibank's Pune-based back-office provider MphasiS (MsourcE) socially engineered four US Citibank customers to obtain PINs and diverted roughly USD 350,000 (reported Rs 1.5-1.9 crore) into bogus accounts via electronic transfers; the Pune Cyber Crime Cell arrested 16-17 people in April 2005. Widely cited as India's first major BPO cyber-fraud case.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Police arrests documented by BBC and Indian legal scholarship; canonical India BPO insider-fraud case.",
+     "page": "https://news.bbc.co.uk/2/hi/business/4094894.stm",
+     "sources": [
+      "https://news.bbc.co.uk/2/hi/business/4094894.stm",
+      "https://blog.ipleaders.in/understanding-data-protection-under-cyber-laws-through-the-case-of-pune-citibank-mphasis-call-centre-fraud",
+      "https://cis-india.org/internet-governance/blog/demistifying-data-breaches-in-india"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "citi-rbi-swift-penalty-2019-03-08",
+     "banks": [
+      "citibank-n-a"
+     ],
+     "apexes": [
+      "citi.bank.in"
+     ],
+     "date": "2019-03-08",
+     "date_label": "8 Mar 2019 (orders 31 Jan and 25 Feb 2019)",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI penalty for non-compliance with SWIFT operational controls directions",
+     "claim": "RBI imposed a monetary penalty of Rs 40 million (Rs 4 crore) on Citibank N.A. by orders dated 31 Jan 2019 and 25 Feb 2019, announced 8 Mar 2019, for non-compliance with RBI directions on 'Time-bound implementation and strengthening of SWIFT-related operational controls' issued after the 2016 Bangladesh Bank SWIFT heist and the 2018 PNB fraud; Citibank N.A. was one of 36 banks penalised a combined Rs 71 crore. Sustained charges included failure to ensure direct creation of payment messages in the SWIFT environment and straight-through processing between core banking and SWIFT.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI press release and order PDF; part of the post-PNB 36-bank SWIFT-controls sweep.",
+     "page": "https://www.rbi.org.in/commonman/English/Scripts/PressReleases.aspx?Id=2894",
+     "sources": [
+      "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF",
+      "https://www.livemint.com/industry/banking/rbi-slaps-penalties-on-36-major-banks-for-non-compliance-in-swift-operations-1552063818245.html"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "citi-darkweb-india-sale-2020-11-01",
+     "banks": [
+      "citibank-n-a"
+     ],
+     "apexes": [
+      "citi.bank.in"
+     ],
+     "date": "2020-11-01",
+     "date_label": "Nov 2020 (date inferred from first Wayback capture, 16 Nov 2020)",
+     "actor": "Unnamed hacker claiming Citibank India customer data",
+     "type": "data sale claim",
+     "title": "Dark-web post claimed Citibank India customer data on sale (netbanking Rs 1,500, card-only Rs 750 per account)",
+     "claim": "Cybercrime outlet The420.in reported a Russian hacker was allegedly selling purported Citibank India customer data on dark-web forums - USD 1,500 per account with internet-banking access and USD 750 for card-only access, priced in crypto - based on a screenshot of a claimed transaction. Citibank never commented and no independent verification followed. The original article URL now 404s; the cited capture is archived.",
+     "status": "claim-unverified",
+     "level": "L1",
+     "verdict": "Seller assertion with a screenshot only; no sample verified, no bank confirmation.",
+     "page": "http://web.archive.org/web/20260607194700/https://the420.in/hackers-selling-citibank-customers-data-on-dark-web-cyber-expert/",
+     "sources": [
+      "http://web.archive.org/web/20260607194700/https://the420.in/hackers-selling-citibank-customers-data-on-dark-web-cyber-expert/"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "j-p-morgan-chase-bank-n-a",
+   "searches": 19,
+   "incidents": [
+    {
+     "id": "jpm-rbi-swift-penalty-2019-03-08",
+     "banks": [
+      "j-p-morgan-chase-bank-n-a"
+     ],
+     "apexes": [
+      "jpmorgan.bank.in"
+     ],
+     "date": "2019-03-08",
+     "date_label": "8 Mar 2019 (orders 31 Jan and 25 Feb 2019)",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI penalty for non-compliance with SWIFT operational controls directions",
+     "claim": "RBI imposed a monetary penalty of Rs 10 million (Rs 1 crore) on JP Morgan Chase Bank N.A. by orders dated 31 Jan 2019 and 25 Feb 2019, announced 8 Mar 2019, for non-compliance with RBI directions on 'Time-bound implementation and strengthening of SWIFT-related operational controls' issued after the 2016 Bangladesh Bank SWIFT heist and the 2018 PNB fraud; JP Morgan Chase Bank N.A. was one of 36 banks penalised a combined Rs 71 crore. Sustained charges included failure to ensure direct creation of payment messages in the SWIFT environment and straight-through processing between core banking and SWIFT.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI press release and order PDF; part of the post-PNB 36-bank SWIFT-controls sweep.",
+     "page": "https://www.rbi.org.in/commonperson/english/Scripts/PressReleases.aspx?Id=2894",
+     "sources": [
+      "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF",
+      "https://www.livemint.com/industry/banking/rbi-slaps-penalties-on-36-major-banks-for-non-compliance-in-swift-operations-1552063818245.html"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "sumitomo-mitsui-banking-corporation",
+   "searches": 15,
+   "incidents": []
+  },
+  {
+   "id": "mufg-bank-ltd",
+   "searches": 16,
+   "incidents": [
+    {
+     "id": "mufg-rbi-swift-penalty-2022-05-25",
+     "banks": [
+      "mufg-bank-ltd"
+     ],
+     "apexes": [
+      "mufg.bank.in"
+     ],
+     "date": "2022-05-25",
+     "date_label": "25 May 2022",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI Rs 45 lakh penalty for failing CBS-SWIFT straight-through processing deadlines",
+     "claim": "RBI imposed a Rs 45 lakh monetary penalty on MUFG Bank Ltd for non-compliance with the 'Time-bound implementation and strengthening of SWIFT-related operational controls' directions of 20 Feb 2018: the bank failed to implement straight-through processing between its core banking system and the SWIFT messaging system for transactions creating non-funded exposure by the 30 Apr 2018 deadline, and again by the 31 Jul 2021 deadline under RBI's 4 May 2021 direction. IT-controls nexus under the post-Bangladesh-Bank-heist SWIFT hardening regime; no fraud or loss alleged.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI order PDF; the only MUFG Bank Ltd RBI action with an IT-controls nexus.",
+     "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR27502079B9C31034C549EDF28D60BC10F2F.PDF",
+     "sources": [
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR27502079B9C31034C549EDF28D60BC10F2F.PDF",
+      "https://regoversight.com/actions/entities/mufg-bank-ltd"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "bnp-paribas",
+   "searches": 14,
+   "incidents": [
+    {
+     "id": "bnp-rbi-swift-penalty-2019-03-08",
+     "banks": [
+      "bnp-paribas"
+     ],
+     "apexes": [
+      "bnpparibas.bank.in",
+      "bnpparibasuat.bank.in"
+     ],
+     "date": "2019-03-08",
+     "date_label": "8 Mar 2019 (orders 31 Jan and 25 Feb 2019)",
+     "actor": "RBI",
+     "type": "regulatory penalty",
+     "title": "RBI penalty for non-compliance with SWIFT operational controls directions",
+     "claim": "RBI imposed a monetary penalty of Rs 30 million (Rs 3 crore) on BNP Paribas by orders dated 31 Jan 2019 and 25 Feb 2019, announced 8 Mar 2019, for non-compliance with RBI directions on 'Time-bound implementation and strengthening of SWIFT-related operational controls' issued after the 2016 Bangladesh Bank SWIFT heist and the 2018 PNB fraud; BNP Paribas was one of 36 banks penalised a combined Rs 71 crore. Sustained charges included failure to ensure direct creation of payment messages in the SWIFT environment and straight-through processing between core banking and SWIFT.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "RBI press release and order PDF; part of the post-PNB 36-bank SWIFT-controls sweep.",
+     "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+     "sources": [
+      "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+      "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF",
+      "https://www.livemint.com/industry/banking/rbi-slaps-penalties-on-36-major-banks-for-non-compliance-in-swift-operations-1552063818245.html"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}
