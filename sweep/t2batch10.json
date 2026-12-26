@@ -1,0 +1,110 @@
+{
+ "tier": "T2",
+ "batch": 10,
+ "banks": [
+  {
+   "id": "saraswat-co-operative-bank",
+   "searches": 14,
+   "incidents": []
+  },
+  {
+   "id": "nagpur-nagarik-sahakari-bank",
+   "searches": 11,
+   "incidents": []
+  },
+  {
+   "id": "surat-people-s-co-operative-bank",
+   "searches": 12,
+   "incidents": [
+    {
+     "id": "surat-people-s-c-edge-ransomware-2024-07-31",
+     "banks": [
+      "surat-people-s-co-operative-bank"
+     ],
+     "apexes": [
+      "spcbl.bank.in"
+     ],
+     "date": "2024-07-31",
+     "date_label": "31 Jul - 1 Aug 2024",
+     "actor": "Unidentified ransomware operators on C-Edge Technologies",
+     "type": "ransomware",
+     "title": "Ransomware at shared tech provider C-Edge cut UPI/ATM/NEFT for about 300 co-op banks, including Surat People's",
+     "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank was explicitly named among C-Edge's affected clients; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the bank's own systems were not reported compromised.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "NPCI isolation and restoration confirmed by press; bank named as affected client; own systems not reported compromised.",
+     "page": "https://economictimes.indiatimes.com/wealth/personal-finance-news/upi-imps-retail-payments-of-these-banks-temporarily-unavailable-due-to-ransomware-attack-on-tech-provider/articleshow/112173085.cms",
+     "sources": [
+      "https://economictimes.indiatimes.com/wealth/personal-finance-news/upi-imps-retail-payments-of-these-banks-temporarily-unavailable-due-to-ransomware-attack-on-tech-provider/articleshow/112173085.cms",
+      "https://www.indiancooperative.com/banks/ransomware-attack-disrupts-co-op-banking-200-banks-affected",
+      "https://timesofindia.indiatimes.com/city/surat/co-op-banks-digital-services-restored-after-cyber-attack/articleshow/112209093.cms"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "the-laxmi-urban-co-operative-bank-ltd-gajendragad",
+   "searches": 11,
+   "incidents": []
+  },
+  {
+   "id": "cosmos-co-operative-bank",
+   "searches": 15,
+   "incidents": [
+    {
+     "id": "cosmos-atm-switch-heist-2018-08-11",
+     "banks": [
+      "cosmos-co-operative-bank"
+     ],
+     "apexes": [
+      "cosmos.bank.in"
+     ],
+     "date": "2018-08-11",
+     "date_label": "11-13 Aug 2018",
+     "actor": "Unidentified attackers (UN Panel of Experts attributed to Lazarus-linked North Korean APT)",
+     "type": "cyber heist",
+     "title": "Malware on ATM switch server enabled Rs 94.42 crore heist via 28 countries and SWIFT",
+     "claim": "On 11-13 Aug 2018, malware on Cosmos Bank's ATM switch server at its Pune HQ created a proxy switch that approved fraudulent transactions, letting cloned Visa/RuPay debit cards siphon Rs 94.42 crore: Rs 80.5 crore via 14,849 ATM withdrawals in 28 countries plus Rs 2.5 crore domestically on Aug 11, and Rs 13.92 crore moved by SWIFT on Aug 13 to a Hong Kong entity. Card/account data of Visa and RuPay cards issued over about nine years was compromised; the core banking system and customer account balances were unaffected. A UN Security Council Panel of Experts report (March 2019) attributed the attack to a North Korean APT (Lazarus-linked); NPCI blamed the bank's own IT environment. A Pune court convicted 11 accused in April 2023 and Rs 5.72 crore of the Hong Kong funds was recovered. Loss figures vary slightly in early reporting (Rs 94.24 crore to Rs 98.66 crore overall per ETPrime).",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "verdict": "Bank-confirmed and court-concluded; loss total carried as Rs 94.42 crore with range noted.",
+     "page": "https://www.business-standard.com/article/news-ians/hackers-siphon-rs-94-crore-from-pune-s-cosmos-bank-via-atms-in-28-countries-118081401122_1.html",
+     "sources": [
+      "https://www.business-standard.com/article/news-ians/hackers-siphon-rs-94-crore-from-pune-s-cosmos-bank-via-atms-in-28-countries-118081401122_1.html",
+      "https://timesofindia.indiatimes.com/city/pune/cosmos-bank-data-from-9-years-compromised-in-rs-94-42cr-heist/articleshow/65456374.cms",
+      "https://in.investing.com/news/stock-market-news/indias-cosmos-bank-loses-135-mln-in-cyber-attack-1290321",
+      "https://www.ndtv.com/india-news/sanctions-hit-north-korea-stole-13-5-million-from-cosmos-bank-report-2014506",
+      "https://www.deccanherald.com/india/pune-court-convicts-11-accused-in-cosmos-bank-cyber-fraud-case-1212250.html"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "cosmos-website-rig-cerber-2017-03-20",
+     "banks": [
+      "cosmos-co-operative-bank"
+     ],
+     "apexes": [
+      "cosmos.bank.in"
+     ],
+     "date": "2017-03-20",
+     "date_label": "20 Mar 2017",
+     "actor": "Unidentified attackers (pseudo-Darkleech campaign)",
+     "type": "website compromise",
+     "title": "Bank website injected with iframe redirecting visitors to RIG exploit kit delivering Cerber ransomware",
+     "claim": "Quick Heal Threat Research found the Cosmos Bank website (cosmosbank.com) compromised in March 2017: an injected iframe on the index page redirected visitors to a RIG Exploit Kit landing page that exploited an Adobe Flash vulnerability to drop Cerber ransomware on visitors. Quick Heal reproduced the infection in its lab on 20 Mar 2017, notified the bank the same day, and later confirmed the site was cleaned. A compromise of the bank's web infrastructure used for malware distribution, not a defacement or a breach of banking systems.",
+     "status": "verified",
+     "level": "L4",
+     "verdict": "Security researcher reproduction and notification; no banking-system compromise.",
+     "page": "https://www.quickheal.com/blogs/cosmos-bank-website-compromised-rig-exploit-kit-drops-cerber-ransomware",
+     "sources": [
+      "https://www.quickheal.com/blogs/cosmos-bank-website-compromised-rig-exploit-kit-drops-cerber-ransomware",
+      "https://www.pwc.in/assets/pdfs/consulting/cyber-security/newsletter/pwc-weekly-security-report-edition-68.pdf",
+      "https://www.bwdisrupt.com/article/attention-users-cybersecurity-threats-via-indian-bank-website-detected-115166"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

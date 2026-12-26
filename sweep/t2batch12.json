@@ -1,0 +1,81 @@
+{
+ "tier": "T2",
+ "batch": 12,
+ "banks": [
+  {
+   "id": "bharati-sahakari-bank",
+   "searches": 14,
+   "incidents": [
+    {
+     "id": "bharati-atm-card-cloning-2020-12-17",
+     "banks": [
+      "bharati-sahakari-bank"
+     ],
+     "apexes": [
+      "bharati.bank.in"
+     ],
+     "date": "2020-12-17",
+     "date_label": "17 Dec 2020 - 1 Jan 2021 (surfaced Jul 2023)",
+     "actor": "Unidentified card-cloning operators",
+     "type": "theft (card cloning)",
+     "title": "439 debit cards cloned, 1,247 fraudulent ATM withdrawals; over Rs 1.08 crore siphoned",
+     "claim": "Between 17 Dec 2020 and 1 Jan 2021, unidentified persons cloned 439 debit cards and made 1,247 fraudulent ATM withdrawals across Bharati Sahakari Bank's ATM network, siphoning over Rs 1.08 crore in that window; total cloning losses across the episode exceeded Rs 1.8 crore (branches affected included Pune main, Akurdi, Dhayari, Solapur, Malkapur, Islampur, Kothrud, Warje and Hadapsar, plus Rs 6.2 lakh from Delhi). The fraud went unnoticed for about three years, surfaced in the bank's 2022 audit and RBI's August 2022 inspection, and the loss was borne by the bank (recovered via NPCI) with no customer loss; the bank made provisions and took disciplinary action against negligent staff. Pune police investigated; reported by Pune Mirror on 28 Jul 2023. No confirmation of a police FIR or court outcome was found beyond that report.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Bank audit and RBI inspection findings reported by Pune Mirror; single substantive source.",
+     "page": "https://punemirror.com/pune/crime/over-1-8-cr-looted-from-bharati-co-operative-bank-through-card-cloning/cid1690577811.htm",
+     "sources": [
+      "https://punemirror.com/pune/crime/over-1-8-cr-looted-from-bharati-co-operative-bank-through-card-cloning/cid1690577811.htm"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "nasik-merchants-co-operative-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "svc-co-operative-bank",
+   "searches": 13,
+   "incidents": [
+    {
+     "id": "svc-insider-data-theft-2019-12-01",
+     "banks": [
+      "svc-co-operative-bank"
+     ],
+     "apexes": [
+      "svc.bank.in",
+      "svcuat.bank.in"
+     ],
+     "date": "2019-12-01",
+     "date_label": "Dec 2019",
+     "actor": "Two current and one former employee",
+     "type": "insider data leak / fraud",
+     "title": "Insider data theft of 447 customers' records via the bank's ISMS; bank alleges Rs 29 crore deposit flight",
+     "claim": "SVC Bank filed a police case (Srinagar police, Thane) for criminal breach of trust and data leak against two current and one former employees who allegedly accessed accounts of 447 customers and some officials via the bank's Information Security Management System, created PDFs and emailed them to personal accounts. The bank's MD said the leak triggered premature deposit withdrawals causing losses of about Rs 29 crore; one employee claimed he accessed data to report irregularities to RBI. The Rs 29 crore figure is the bank's claimed reputational-loss estimate, not verified stolen funds.",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "verdict": "Bank-initiated police complaint and MD statement; no regulatory penalty or independent forensic confirmation on record.",
+     "page": "https://mumbaimirror.indiatimes.com/mumbai/other/breach-of-data-led-to-loss-of-rs-29-cr-says-top-co-op-bank/articleshow/72800070.html",
+     "sources": [
+      "https://mumbaimirror.indiatimes.com/mumbai/other/breach-of-data-led-to-loss-of-rs-29-cr-says-top-co-op-bank/articleshow/72800070.html",
+      "https://logix.in/blog/bank-data-breach"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "abhyudaya-co-operative-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "gopinath-patil-parsik-janata-sahakari-bank",
+   "searches": 12,
+   "incidents": []
+  }
+ ]
+}
