@@ -217,6 +217,7 @@ DATA CATALOG (data/)
   exports/*.csv [derived] — Flat CSV exports: banks.csv (one row per apex), hosts.csv (one row per host), reports.csv (tidy report metrics) (producer: scripts/build_exports.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
   lookup.json [derived] — Consumer bank lookup index: one record per active bank (master) with its .bank.in apexes and plain-language trust facts (hosts, DNSSEC, DMARC, SPF, DKIM, MTA-STS/BIMI, web grade, HSTS, public test hosts, exposed files) (producer: scripts/build_lookup.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
   incidents-source.json [static] — Hand-curated ledger of bank cyber incidents (breach/leak claims, ransomware, defacements, cyber heists, DDoS/bot outages, bank/regulator-confirmed disclosures, regulatory findings) for the last 3 years (25 Dec 2023 – 25 Dec 2026), each with claim status and claimbook verification level (producer: hand-curated (edit this file to add incidents); cadence: manual, as incidents are verified)
+  tickers.json [static] — NSE stock tickers (symbol + ISIN) for listed banks in the registry, matched to active-bank master ids; unlisted banks have no entry (producer: hand-curated mapping (edit this file to add/update listings); cadence: manual, when listings change)
   incidents.json [derived] — Normalised bank cyber-incident index: validated against data/lookup.json bank ids, grouped by apex and bank id, with claim-status labels/classes and the 3-year reporting window (producer: scripts/build_incidents.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
 
 DEFINITIONS

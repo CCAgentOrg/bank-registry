@@ -153,6 +153,7 @@ def main() -> int:
     out_banks = []
     claimed = set()
     contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
+    tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
 
     def compact_contact(c):
         if not isinstance(c, dict):
@@ -172,7 +173,7 @@ def main() -> int:
                 continue
             claimed.add(d)
             apexes.append(apex_record(d))
-        out_banks.append({
+        rec = {
             "id": b.get("id", ""),
             "name": b.get("name", ""),
             "aliases": b.get("aliases", []) or [],
@@ -186,7 +187,12 @@ def main() -> int:
             "alive": b.get("hosts_alive", 0) or 0,
             "contact": compact_contact(contacts.get(b.get("id", ""))),
             "apexes": apexes,
-        })
+        }
+        tk = tickers.get(b.get("id", ""))
+        if tk:
+            rec["ticker"] = tk.get("symbol", "")
+            rec["isin"] = tk.get("isin", "")
+        out_banks.append(rec)
 
     others = []
     for rec in banks:

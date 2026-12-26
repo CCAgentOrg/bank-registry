@@ -25,15 +25,15 @@
       "actor": "Mr_Raccoon (claimed)",
       "type": "leak claim",
       "title": "Hacker claims 5 TB Bank of Baroda leak — unverified and possibly recycled",
-      "claim": "A hacker using the name Mr_Raccoon claimed to hold 5 TB of Bank of Baroda data, including 1–3 lakh account-opening forms, ID photographs, loan records and customer-support data. A sample shared with the claim showed a matching branch code with account numbers, names, loan limits, balances and auditors' remarks dated April 2025. The bank has not confirmed the claim, and reporters noted the sample may be recycled from the July 2026 1 TB leak.",
+      "claim": "A hacker using the name Mr_Raccoon claimed to hold 5 TB of Bank of Baroda data, including 1–3 lakh account-opening forms, ID photographs, loan records and customer-support data. A sample shared with the claim showed a matching branch code with account numbers, names, loan limits, balances and auditors' remarks dated April 2025. The bank has not confirmed the claim, and reporters noted the sample may be recycled from the July 2026 1 TB leak. Bank of Baroda then issued a statement saying there was no evidence of any fresh incident and that the material pertained to the July 2026 incident.",
       "status": "claim-unverified",
       "level": "L1",
-      "verdict": "Claim captured; bank not confirmed; sample may be recycled from the July 2026 dump.",
+      "verdict": "Bank rejected the claim as recycled July 2026 material; no evidence of a fresh incident.",
       "page": "https://www.indiatoday.in/technology/news/story/after-rs-92-crore-bank-of-maharashtra-hack-bank-of-baroda-faces-alleged-5tb-data-leak-3068590-2026-12-25",
       "sources": [
         "https://english.mathrubhumi.com/technology/bank-of-baroda-data-breach-hacker-claims-5tb-of-customer-records-leaked-online-eiwfyy1v"
       ],
-      "updated": "2026-12-25"
+      "updated": "2026-12-26"
     },
     {
       "id": "csb-unauthorised-tx-2026-12-24",
@@ -303,6 +303,29 @@
       "updated": "2026-12-25"
     },
     {
+      "id": "yes-bank-gandhidham-otp-bypass-2026-11-05",
+      "banks": [
+        "yes-bank-limited"
+      ],
+      "apexes": [
+        "yes.bank.in"
+      ],
+      "date": "2026-11-05",
+      "date_label": "5–10 Nov 2026",
+      "actor": "Unknown (13 arrested)",
+      "type": "unauthorised transfers",
+      "title": "₹8.46 crore drained from a corporate CC/OD account without OTP alerts",
+      "claim": "Shree Marutinandan Logistics, a Gandhidham (Kutch) logistics firm, complained that about ₹8.46 crore left its Yes Bank current/overdraft account in roughly 209–211 unauthorised transactions within about two hours on 5 Nov 2026 without any OTP reaching the registered numbers. Kutch East Cyber Crime police filed an FIR on 5 Nov; Gujarat police arrested 13 people across several states and froze over ₹3.8 crore. Yes Bank was not accused of a system breach; how the transactions were authenticated is under investigation.",
+      "status": "reported",
+      "level": "L4",
+      "verdict": "Police FIR and arrests reported; the bank's role and root cause are not established.",
+      "page": "https://the420.in/gujarat-yes-bank-cyber-fraud-without-otp",
+      "sources": [
+        "https://timesofindia.indiatimes.com/city/rajkot/without-otp-8-4cr-siphoned-off-from-logistics-firms-account/articleshow/135645222.cms"
+      ],
+      "updated": "2026-12-26"
+    },
+    {
       "id": "yes-sgfinserve-api-2026-11-03",
       "banks": [
         "yes-bank-limited"
@@ -338,7 +361,7 @@
       "actor": "ScarlettGroup",
       "type": "extortion claim",
       "title": "ScarlettGroup extortion claim; bank probing potential leak on vehicle-loan SaaS platform",
-      "claim": "ScarlettGroup listed the bank on its leak site on 29 Oct 2026 claiming KYC, PAN/Aadhaar, credit reports, loan documents and CRM data, with a 6–7-day publish countdown. The bank told exchanges on 30 Oct it was investigating a potential data leak on a Salesforce-managed and hosted SaaS platform used to onboard vehicle-loan customers (about 28.5 lakh customers onboarded through it); on 2 Nov it said preliminary findings showed leakage of \"some\" data may have occurred, reported the matter to RBI and CERT-In, and said its own systems were unaffected. Salesforce said it found no vulnerability on its platform.",
+      "claim": "ScarlettGroup listed the bank on its leak site on 29 Oct 2026 claiming KYC, PAN/Aadhaar, credit reports, loan documents and CRM data, with a 6–7-day publish countdown. The bank told exchanges on 30 Oct it was investigating a potential data leak on a Salesforce-managed and hosted SaaS platform used to onboard vehicle-loan customers (about 28.5 lakh customers onboarded through it); on 2 Nov it said preliminary findings showed leakage of \"some\" data may have occurred, reported the matter to RBI and CERT-In, and said its own systems were unaffected. Salesforce said it found no vulnerability on its platform. On 5 Nov 2026 ScarlettGroup and forum sellers claimed a larger 1.2 TB dump with over 22 lakh live customer accounts and a 1 billion-record count for sale at $8,500; the bank and regulators have not confirmed the claim.",
       "status": "under-verification",
       "level": "L1",
       "verdict": "Bank confirmed a potential leak at a third-party vehicle-loan onboarding SaaS platform covering up to 28.5 lakh customers; whether data was taken remains unconfirmed.",
@@ -347,7 +370,8 @@
       "sources": [
         "https://playciso.com/blog/au-small-finance-bank-data-leak-scarlettgroup-salesforce",
         "https://www.shieldersoft.io/au-small-finance-bank-data-leak",
-        "https://www.multibagg.ai/market-pulse/articles/au-small-finance-bank-data-leak-announcement-cmw136afy005f31qlvc8f0bta"
+        "https://www.multibagg.ai/market-pulse/articles/au-small-finance-bank-data-leak-announcement-cmw136afy005f31qlvc8f0bta",
+        "https://www.digit.in/news/general/au-small-finance-bank-data-breach-row-deepens-over-22-lakh-customer-accounts-allegedly-put-up-for-sale.html"
       ]
     },
     {
@@ -384,12 +408,15 @@
       "actor": "unknown (FIR against unidentified persons)",
       "type": "fraud",
       "title": "187 unauthorised RTGS/SFMS transfers moved ₹13.97 crore",
-      "claim": "187 unauthorised RTGS/SFMS transfers moved ₹13.97 crore out of the bank's RBI settlement account at the Mumbai clearing house over 15–17 Oct. The bank initially called it a \"technical glitch\" in its exchange filings; an FIR was filed against unidentified persons; IFTAS denies any breach-vector claim.",
+      "claim": "187 unauthorised RTGS/SFMS transfers moved ₹13.97 crore out of the bank's RBI settlement account at the Mumbai clearing house over 15–17 Oct. The bank initially called it a \"technical glitch\" in its exchange filings; an FIR was filed against unidentified persons; IFTAS denies any breach-vector claim. On 2 Nov 2026 Maharashtra Cyber arrested a 49-year-old Mumbai resident who allegedly received ₹1 crore of the defrauded amount.",
       "status": "verified",
       "level": "L4",
       "verdict": "Transfers verified via police complaint and filings; the bank's own disclosures understated the incident.",
       "page": "https://cyber.cashlessconsumer.in/pages/cbi-sfms.html",
-      "updated": "2026-10-31"
+      "updated": "2026-12-26",
+      "sources": [
+        "https://www.mid-day.com/mumbai/mumbai-crime-news/article/rs-13-96-crore-banking-fraud-mumbai-man-held-by-maharashtra-cyber-over-rtgs-system-breach-23658165"
+      ]
     },
     {
       "id": "bob-triplex-2026-07-24",
@@ -431,6 +458,29 @@
       "page": "https://indianbreaches.com/breach/punjab-national-bank-5-may-2026",
       "sources": [],
       "updated": "2026-12-25"
+    },
+    {
+      "id": "ubi-rbi-penalty-2026-03-23",
+      "banks": [
+        "union-bank-of-india"
+      ],
+      "apexes": [
+        "ubi.bank.in"
+      ],
+      "date": "2026-03-23",
+      "date_label": "23 Mar 2026",
+      "actor": "None (regulatory penalty)",
+      "type": "regulatory penalty",
+      "title": "RBI fines Union Bank of India ₹95.40 lakh over unauthorised-transaction reversals",
+      "claim": "RBI order dated 23 Mar 2026 imposed a ₹95.40 lakh penalty on Union Bank of India for non-compliance with directions on 'Limiting Liability of Customers in Unauthorised Electronic Banking Transactions' and 'Automation of Income Recognition, Asset Classification and Provisioning processes'. RBI found the bank did not credit (shadow reverse) amounts involved in unauthorised electronic transactions to certain customers' accounts within 10 working days of the customer's notification, did not give customers 24x7 access to report unauthorised transactions through multiple channels, and used manual intervention in system-based asset classification for certain KCC accounts.",
+      "status": "regulator-confirmed",
+      "level": "L4",
+      "verdict": "Penalty confirmed by RBI; charges cover consumer redressal timelines for unauthorised electronic transactions.",
+      "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62454",
+      "sources": [
+        "https://www.ibtimes.co.in/rbi-imposes-rs-6-62-crore-penalty-14-banks-2026-check-full-list-banks-violations-909274"
+      ],
+      "updated": "2026-12-26"
     },
     {
       "id": "bharat-coop-cyber-reporting-penalty-2025-09-17",
@@ -490,6 +540,26 @@
       "updated": "2026-12-25"
     },
     {
+      "id": "pnb-ddos-claim-2025-05-16",
+      "banks": [
+        "punjab-national-bank"
+      ],
+      "apexes": [
+        "pnb.bank.in"
+      ],
+      "date": "2025-05-16",
+      "date_label": "16 May 2025",
+      "actor": "Dark Storm Team (claimed)",
+      "type": "DDoS claim",
+      "title": "Dark Storm Team claims DDoS on PNB website amid India–Pakistan tensions",
+      "claim": "On 16 May 2025 the pro-Palestine hacktivist group Dark Storm Team posted on Telegram claiming DDoS attacks on Indian government institutions and financial organisations, including Punjab National Bank's website, and shared check-host links. ZeroFox said the attacks likely took place but any impact was unlikely to be sustained or significant. No bank or regulator confirmation was found.",
+      "status": "claim-unverified",
+      "level": "L1",
+      "verdict": "Hacktivist claim with check-host links only; impact unverified.",
+      "page": "https://www.zerofox.com/intelligence/flash-report-rise-of-hacktivism-incidents-amid-india-pakistan-hostilities",
+      "updated": "2026-12-26"
+    },
+    {
       "id": "hpscb-heist-2025-05-11",
       "banks": [
         "the-himachal-pradesh-state-co-operative-bank-ltd"
@@ -537,6 +607,30 @@
         "https://www.bseindia.com/xml-data/corpfiling/AttachHis/8d67449b-88f6-452f-9ee6-25365bb8c972.pdf"
       ],
       "updated": "2026-12-25"
+    },
+    {
+      "id": "chandrapur-dccb-rtgs-heist-2025-02-07",
+      "banks": [
+        "chandrapur-district-central-co-operative-bank"
+      ],
+      "apexes": [
+        "chandrapurdccb.bank.in"
+      ],
+      "date": "2025-02-07",
+      "date_label": "7–10 Feb 2025",
+      "actor": "Unknown",
+      "type": "cyber heist",
+      "title": "₹3.70 crore moved through 33 fraudulent RTGS transactions",
+      "claim": "Chandrapur District Central Co-operative Bank (CDCCB) found 33 unauthorised RTGS transfers totalling about ₹3.70 crore on 7 and 10 Feb 2025, routed through Yes Bank's Nagpur branch (CDCCB's RTGS intermediary) to accounts in Delhi and Noida; intended recipients reported funds not credited. Police registered a case at Ramnagar police station under the BNS and the IT Act; ₹60.64 lakh was frozen and ₹71.34 lakh placed on hold (₹1.32 crore recovered/frozen in all). A later DGP-ordered probe put the untraced amount at ₹2.93 crore, and a local MLA alleged insider involvement, including the bank's chairman, CEO, IT chief and cyber-security vendor — allegations not established in court.",
+      "status": "reported",
+      "level": "L4",
+      "verdict": "Police case and recovery figures reported; insider allegations are unproven.",
+      "page": "https://timesofindia.indiatimes.com/city/nagpur/cyber-heist-at-chandrapur-dist-central-bank-rs3-70-crore-siphoned-off-police-recover-rs-1-32-crore/articleshow/118190058.cms",
+      "sources": [
+        "https://www.snsin.com/top-5-hacks-of-2025-what-every-businesses-must-learn",
+        "https://timesofindia.indiatimes.com/city/nagpur/dgp-orders-probe-into-rs2-90cr-cyber-fraud-at-cdcc-bank/articleshow/121421696.cms"
+      ],
+      "updated": "2026-12-26"
     },
     {
       "id": "icici-bashe-claim-2025-01-22",

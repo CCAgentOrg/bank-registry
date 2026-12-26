@@ -1685,7 +1685,7 @@ function renderBankResults() {
   const total = res.length + others.length;
   const bankRows = res.map((b) => `<button type="button" class="bank-row" data-bankid="${esc(b.id)}">
       <span class="bank-row-name">${esc(b.name)}</span>
-      <span class="bank-row-meta">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? " · IFSC " + esc(b.ifsc.join(", ")) : ""} · ${(b.apexes || []).length} .bank.in domain${(b.apexes || []).length === 1 ? "" : "s"}${(b.apexes || []).length ? "" : " · no .bank.in domain yet"}</span>
+      <span class="bank-row-meta">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${b.ticker ? " · NSE: " + esc(b.ticker) : ""}${(b.ifsc || []).length ? " · IFSC " + esc(b.ifsc.join(", ")) : ""} · ${(b.apexes || []).length} .bank.in domain${(b.apexes || []).length === 1 ? "" : "s"}${(b.apexes || []).length ? "" : " · no .bank.in domain yet"}</span>
     </button>`).join("");
   const otherRows = others.map((o) => `<button type="button" class="bank-row" data-open-apex="${esc(o.d)}">
       <span class="bank-row-name mono">${esc(o.d)}</span>
@@ -1748,7 +1748,7 @@ function setBankApex(d, scroll) {
   const a = b && (b.apexes || []).find((x) => x.d === d);
   const k = $("#bank-kundli");
   if (k && a && b) {
-    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, contact: b.contact });
+    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact });
     if (scroll) scrollToEl(k);
   }
 }
@@ -1899,6 +1899,7 @@ function kundliCard(a, opts = {}) {
     ["Active-bank master", bankName || "Not yet tied to a bank"],
     ["Category", opts.cat || a.cat || "—"],
     ["RBI listed", opts.rbi === undefined ? "—" : yesno(opts.rbi)],
+    ["Stock listing", opts.ticker ? `NSE: ${opts.ticker}${opts.isin ? " · ISIN " + opts.isin : ""}` : "Not listed on NSE"],
   ];
   const factsHtml = facts.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("");
   const tl = [];
@@ -2081,7 +2082,7 @@ function renderBankProfile() {
     <div class="card bank-head">
       <p class="ov-kicker">Bank profile · snapshot ${esc(L.snapshot || state.stats.snapshot)}</p>
       <h2>${esc(b.name)}</h2>
-      <p class="card-sub">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${(b.ifsc || []).length ? ` · IFSC <b class="mono">${esc(b.ifsc.join(", "))}</b>` : ""}${b.branches ? ` · ${fmt(b.branches)} branches` : ""}${webLinks ? ` · ${webLinks}` : ""}</p>
+      <p class="card-sub">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${b.ticker ? ` · NSE <b class="mono">${esc(b.ticker)}</b>` : ""}${(b.ifsc || []).length ? ` · IFSC <b class="mono">${esc(b.ifsc.join(", "))}</b>` : ""}${b.branches ? ` · ${fmt(b.branches)} branches` : ""}${webLinks ? ` · ${webLinks}` : ""}</p>
       <button type="button" class="linklike" id="bank-clear">← All banks</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this bank profile">🔗 Copy link</button>
     </div>
     ${apexes.length ? `
@@ -2091,7 +2092,7 @@ function renderBankProfile() {
       <ul class="tchecks">${checkHtml}</ul>
     </div>` : ""}
     ${picker}
-    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, contact: b.contact, bankId: b.id }) : ""}</div>
+    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact, bankId: b.id }) : ""}</div>
     ${apexes.length ? `<p class="card-sub kfootline"><a href="?tab=master">active-bank master</a></p>` : noApex}`;
   if (state._urlReady) syncUrl(false);
 }

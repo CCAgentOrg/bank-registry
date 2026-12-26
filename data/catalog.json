@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "description": "Catalog of every file under data/: what produces it, how it moves, and what consumes it. Checked by scripts/check_catalog.py on every refresh and in CI.",
  "classes": {
   "static": "Reference data, changes only on a manual refresh. Safe to treat as fixed between refreshes.",
@@ -112,10 +112,10 @@
    "path": "ifsc_dir.json",
    "class": "static",
    "moves": false,
-   "role": "IFSC bank-code directory: code -> {name, type, branches, sample} \u2014 razorpay/ifsc release + ifsc.razorpay.com names",
+   "role": "IFSC bank-code directory: code -> {name, type, branches, sample} — razorpay/ifsc release + ifsc.razorpay.com names",
    "source": "https://github.com/razorpay/ifsc release assets (IFSC-list.json, sublet.json, banks.json) + ifsc.razorpay.com",
    "producer": "scripts/fetch_ifsc.py",
-   "cadence": "manual \u2014 refresh when razorpay/ifsc makes a release (~2 min)",
+   "cadence": "manual — refresh when razorpay/ifsc makes a release (~2 min)",
    "consumer": "scripts/map_ifsc.py",
    "schema": "code -> {name, type, branches, sample}"
   },
@@ -126,7 +126,7 @@
    "role": "Apex -> IFSC bank identity match (code, name, type, branches, sample, score; threshold 0.7 on registrant-name match, 1,055 of 1,606 mapped)",
    "source": "data/ifsc_dir.json + WHOIS registrant names on apexes",
    "producer": "scripts/map_ifsc.py",
-   "cadence": "manual \u2014 re-run after fetch_ifsc.py or when registrants change",
+   "cadence": "manual — re-run after fetch_ifsc.py or when registrants change",
    "consumer": "scripts/build.py, scripts/reports.py",
    "schema": "apex -> {code, name, type, branches, sample, score}"
   },
@@ -134,10 +134,10 @@
    "path": "probes/*.json",
    "class": "probe",
    "moves": true,
-   "role": "Per-kind probe snapshots (dmarc, spf, caa, ipv6, mx, ns, securitytxt) \u2014 results keyed by apex + summary + vantage",
+   "role": "Per-kind probe snapshots (dmarc, spf, caa, ipv6, mx, ns, securitytxt) — results keyed by apex + summary + vantage",
    "source": "live DNS / HTTP; local sandbox or ocitwo (Mumbai) vantage",
    "producer": "scripts/bankprobe.py probe KIND --vantage local|ocitwo",
-   "cadence": "on demand / daily \u2014 refreshed via scripts/bankprobe.py",
+   "cadence": "on demand / daily — refreshed via scripts/bankprobe.py",
    "consumer": "scripts/reports.py (future), site Reports tab (future)",
    "schema": "probe, schema, generated_at, vantage, apex_count, summary, results"
   },
@@ -212,18 +212,29 @@
    "producer": "scripts/build_lookup.py",
    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
    "consumer": "index.html Find your bank tab (assets/app.js)",
-   "schema": "{schema,snapshot,banks:[{id,name,aliases,cat,catk,rbi,ifsc,branches,web,hosts,alive,apexes:[{d,h,a,s,dl,ht,created,reg,dnssec,dmarc,spf,dkim,mta,bimi,grade,hsts,test,exposed}]}]}"
+   "schema": "{schema,snapshot,banks:[{id,name,aliases,cat,catk,rbi,ifsc,branches,web,hosts,alive,ticker,isin,apexes:[{d,h,a,s,dl,ht,created,reg,dnssec,dmarc,spf,dkim,mta,bimi,grade,hsts,test,exposed}]}]}"
   },
   {
    "path": "incidents-source.json",
    "class": "static",
    "moves": false,
-   "role": "Hand-curated ledger of bank cyber incidents (breach/leak claims, ransomware, defacements, cyber heists, DDoS/bot outages, bank/regulator-confirmed disclosures, regulatory findings) for the last 3 years (25 Dec 2023 \u2013 25 Dec 2026), each with claim status and claimbook verification level",
-   "source": "cyber.cashlessconsumer.in incident ledger + breachverify.cashlessconsumer.in claims + bench.duckdb incidents + public reporting/regulator orders (Dec 2023 \u2013 Dec 2026 backfill)",
+   "role": "Hand-curated ledger of bank cyber incidents (breach/leak claims, ransomware, defacements, cyber heists, DDoS/bot outages, bank/regulator-confirmed disclosures, regulatory findings) for the last 3 years (25 Dec 2023 – 25 Dec 2026), each with claim status and claimbook verification level",
+   "source": "cyber.cashlessconsumer.in incident ledger + breachverify.cashlessconsumer.in claims + bench.duckdb incidents + public reporting/regulator orders (Dec 2023 – Dec 2026 backfill)",
    "producer": "hand-curated (edit this file to add incidents)",
    "cadence": "manual, as incidents are verified",
    "consumer": "scripts/build_incidents.py",
    "schema": "{schema,updated,incidents:[{id,banks,apexes,date,date_label,actor,type,title,claim,status,level,verdict,page,updated}]}"
+  },
+  {
+   "path": "tickers.json",
+   "class": "static",
+   "moves": false,
+   "role": "NSE stock tickers (symbol + ISIN) for listed banks in the registry, matched to active-bank master ids; unlisted banks have no entry",
+   "source": "NSE equity list (EQUITY_L.csv, nsearchives.nseindia.com/content/equities/EQUITY_L.csv), fetched 2026-12-26",
+   "producer": "hand-curated mapping (edit this file to add/update listings)",
+   "cadence": "manual, when listings change",
+   "consumer": "scripts/build_lookup.py, scripts/build_incidents.py, scripts/build_kundli.py, assets/app.js",
+   "schema": "{schema,source,as_of,exchange,tickers:{<bank_id>:{symbol,isin,nse_name}}}"
   },
   {
    "path": "incidents.json",

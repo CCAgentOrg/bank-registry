@@ -101,7 +101,7 @@ def validate(incidents, meta, statuses):
     return errs
 
 
-def incident_card(inc, bank_name):
+def incident_card(inc, bank_name, ticker=None):
     cls = STATUS_CLS.get(inc["status"], "warn")
     label = STATUS_LABEL.get(inc["status"], inc["status"])
     extra = [u for u in (inc.get("sources") or []) if u and u != inc["page"]]
@@ -109,6 +109,11 @@ def incident_card(inc, bank_name):
     if extra:
         links = " · ".join(f'<a href="{esc(u)}" rel="noopener">source {n}</a>' for n, u in enumerate(extra, 2))
         src_html = f" · {links}"
+    tk = ""
+    if ticker:
+        tk = f' · <span class="mono" title="Listed bank · NSE ticker">NSE: {esc(ticker.get("symbol", ""))}</span>'
+        if ticker.get("isin"):
+            tk += f' · <span class="mono">ISIN {esc(ticker.get("isin", ""))}</span>'
     return f"""  <article class="kcard kincident" id="{esc(inc["id"])}">
     <div class="kihead">
       <span class="kidate">{esc(inc.get("date_label") or inc["date"])}</span>
@@ -116,13 +121,14 @@ def incident_card(inc, bank_name):
       <span class="kcat">{esc(inc["type"])}</span>
     </div>
     <h2>{esc(inc["title"])}</h2>
-    <p class="kimeta">Actor: {esc(inc["actor"])} · Entity: {esc(bank_name)}</p>
+    <p class="kimeta">Actor: {esc(inc["actor"])} · Entity: {esc(bank_name)}{tk}</p>
     <p class="kiclaim">{esc(inc["claim"])}</p>
     <p class="knote"><b>Our verdict:</b> {esc(inc["verdict"])} · <a href="{esc(inc["page"])}" rel="noopener">Primary source →</a>{src_html}</p>
   </article>"""
 
 
-def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window):
+def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=None):
+    tickers = tickers or {}
     rows = []
     for bid, incs in rec_by_bank.items():
         if not incs:
@@ -132,11 +138,16 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window):
         primary = apexes[0] if apexes else ""
         name = m.get("name") or bid
         latest = max((i.get("date") or "") for i in incs)
-        rows.append((latest, name, len(incs), primary, incs))
+        rows.append((latest, name, len(incs), primary, incs, bid))
     rows.sort(key=lambda r: (r[0], r[1]), reverse=True)
     total_banks = len(meta)
     items = []
-    for latest, name, n, primary, incs in rows:
+    for latest, name, n, primary, incs, bid in rows:
+        tk = tickers.get(bid) or {}
+        tk_html = ""
+        if tk.get("symbol"):
+            tk_html = (f' · NSE: <span class="mono">{esc(tk["symbol"])}</span>'
+                       + (f' · ISIN <span class="mono">{esc(tk.get("isin", ""))}</span>' if tk.get("isin") else ""))
         links = "".join(
             f'<li><span class="tldate">{esc(i.get("date_label") or i["date"])}</span>'
             f'<span><a href="{esc(primary)}.html#{esc(i["id"])}">{esc(i["title"])}</a> '
@@ -147,7 +158,7 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window):
         items.append(
             f'<section class="kcard kincident">'
             f'<h2><a href="{esc(primary)}.html">{esc(name)}</a> <span class="count-pill">{n}</span></h2>'
-            f'<p class="kimeta">Latest recorded: {esc(latest)} · primary domain <span class="mono">{esc(primary)}</span></p>'
+            f'<p class="kimeta">Latest recorded: {esc(latest)} · primary domain <span class="mono">{esc(primary)}</span>{tk_html}</p>'
             f'<ul class="ktimeline">{links}</ul><p class="knote">'
             f'<a href="{esc(primary)}.html">Full incident page →</a></p></section>'
         )
@@ -195,15 +206,17 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window):
 """
 
 
-def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window):
+def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, tickers=None):
+    tickers = tickers or {}
     m = meta.get(bank_id, {}) if bank_id else {}
     name = m.get("name") or apex
+    tk = tickers.get(bank_id) if bank_id else None
     incs = (incidents.get(bank_id) or []) if bank_id else []
     n = len(incs)
     win_from = window.get("from") or "2023-12-25"
     win_to = window.get("to") or "2026-12-25"
     win_label = f"25 Dec 2023 – 25 Dec 2026" if (win_from == "2023-12-25" and win_to == "2026-12-25") else f"{win_from} – {win_to}"
-    cards = "".join(incident_card(i, name) for i in incs)
+    cards = "".join(incident_card(i, name, tk) for i in incs)
     updated = max((i.get("updated") or i.get("date") or "") for i in incs) if incs else seed_updated
     other_apexes = [a for a in m.get("apexes", []) if a != apex]
     cross = ""
@@ -219,7 +232,9 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window):
             f"{name} and its .bank.in domain {apex}, with our verification status. Part of the "
             f"bank.in Birth & Death Registry's Bank Kundli."
         )
-        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>) · last updated {esc(updated)}"
+        tk_sub = (f' · NSE: <span class="mono">{esc(tk.get("symbol", ""))}</span>'
+                  + (f' · ISIN <span class="mono">{esc(tk.get("isin", ""))}</span>' if tk.get("isin") else "")) if tk else ""
+        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>){tk_sub} · last updated {esc(updated)}"
         robots = "index,follow"
         body_cards = cards
     else:
@@ -337,6 +352,8 @@ def main() -> int:
 
     window = seed.get("window") or {"from": "2023-12-25", "to": "2026-12-25"}
     seed_updated = seed.get("updated") or str(date.today())
+    tickers_all = (load("data/tickers.json", {}) or {}).get("tickers", {}) or {}
+    bank_tickers = {bid: tickers_all[bid] for bid in sorted(by_bank) if bid in tickers_all}
     out = {
         "schema": 1,
         "updated": seed_updated,
@@ -348,6 +365,7 @@ def main() -> int:
         "incidents": incidents,
         "by_apex": by_apex,
         "by_bank": by_bank,
+        "bank_tickers": bank_tickers,
     }
     (ROOT / "data" / "incidents.json").write_text(json.dumps(out, indent=1) + "\n")
 
@@ -370,11 +388,11 @@ def main() -> int:
     written = 0
     for apex, bid in sorted(apex_to_bank.items()):
         (outdir / f"{apex}.html").write_text(
-            build_page(apex, bid, meta, rec_by_bank, snapshot, seed_updated, window)
+            build_page(apex, bid, meta, rec_by_bank, snapshot, seed_updated, window, tickers_all)
         )
         written += 1
     (outdir / "index.html").write_text(
-        _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window)
+        _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers_all)
     )
 
     expected = {f"{a}.html" for a in apex_to_bank} | {"index.html"}

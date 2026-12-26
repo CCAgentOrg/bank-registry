@@ -194,6 +194,7 @@ def main() -> int:
     inc_by_apex = incidents.get("by_apex", {}) or {}
     inc_by_bank = incidents.get("by_bank", {}) or {}
     inc_classes = incidents.get("status_classes", {}) or {}
+    tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
 
     by_apex = {}
     for h in hosts:
@@ -208,6 +209,7 @@ def main() -> int:
             continue
         hs = by_apex.get(d, [])
         m = apex_master.get(d) or {}
+        tk = tickers.get(m.get("id") or "") if m else None
         wb_apex = web.get(d) or {}
         wb_www = web.get("www." + d) or {}
         wb = wb_apex if (wb_apex.get("s") is not None) else wb_www
@@ -313,6 +315,7 @@ def main() -> int:
             ("Active-bank master", m.get("name") or "—"),
             ("Category", m.get("category_label") or m.get("category") or "—"),
             ("RBI listed", yn(m.get("rbi_listed")) if m else "—"),
+            ("Stock listing", (f"NSE: {tk.get('symbol')} · ISIN {tk.get('isin', '')}" if tk else "Not listed on NSE") if m else "—"),
         ]
         facts_html = "".join(
             f'<tr><th>{esc(k)}</th><td>{esc(v) if v not in (None, "") else "—"}</td></tr>' for k, v in facts
@@ -368,7 +371,7 @@ def main() -> int:
 <main class="kwrap">
   <p class="kicker">Bank Kundli</p>
   <h1>{esc(d)}</h1>
-  <p class="ksub">{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}</p>
+  <p class="ksub">{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}{(" · NSE: " + esc(tk.get("symbol", ""))) if tk else ""}</p>
   <div class="kgrid">{kpi_html}</div>
   <section class="kcard kcontact">
     <h2>Contact</h2>
@@ -419,6 +422,7 @@ def build_index(banks, master, snapshot, incidents=None):
     incidents = incidents or {}
     inc_recs = incidents.get("incidents", {}) or {}
     inc_by_bank = incidents.get("by_bank", {}) or {}
+    tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
     rows = []
     covered = set()
     for b in master_banks:
@@ -434,6 +438,7 @@ def build_index(banks, master, snapshot, incidents=None):
             "name": b.get("name") or apexes[0],
             "cat": b.get("category_label") or b.get("category") or "",
             "rbi": bool(b.get("rbi_listed")),
+            "ticker": (tickers.get(b.get("id") or "") or {}).get("symbol", ""),
             "ifsc": b.get("ifsc_codes") or [],
             "aliases": b.get("aliases") or [],
             "apexes": apexes,
@@ -459,16 +464,17 @@ def build_index(banks, master, snapshot, incidents=None):
                      key=lambda x: (x == "#", x))
 
     def bank_item(r):
-        q = " ".join([r["name"]] + list(r["aliases"]) + list(r["ifsc"]) + list(r["apexes"])).lower()
+        q = " ".join([r["name"]] + list(r["aliases"]) + list(r["ifsc"]) + list(r["apexes"]) + ([r["ticker"]] if r.get("ticker") else [])).lower()
         cat = f'<span class="kcat">{esc(r["cat"])}</span>' if r["cat"] else ""
         rbi = ' <span class="krbi">RBI-listed</span>' if r["rbi"] else ""
+        tkb = f' <span class="kcat mono" title="NSE stock ticker (listed bank)">NSE: {esc(r["ticker"])}</span>' if r.get("ticker") else ""
         ifsc = f'<span class="kifsc">IFSC {esc(", ".join(r["ifsc"]))}</span>' if r["ifsc"] else ""
         apexes = "".join(f'<a class="kapexlink" href="{esc(a)}.html">{esc(a)}</a>' for a in r["apexes"])
         inc = (f' <a class="kincbadge" href="{esc(r["inc_link"])}" title="Cyber incidents recorded for this bank">'
                f'⚠ {r["inc_n"]} incident{"s" if r["inc_n"] != 1 else ""}</a>') if r.get("inc_n") else ""
         return (
             f'<li class="kbank" data-q="{esc(q)}" data-letter="{letter(r["name"])}">'
-            f'<div class="kbmain"><span class="kbname">{esc(r["name"])}</span>{rbi} {cat} {ifsc}{inc}</div>'
+            f'<div class="kbmain"><span class="kbname">{esc(r["name"])}</span>{rbi}{tkb} {cat} {ifsc}{inc}</div>'
             f'<div class="kapex">{apexes}</div></li>'
         )
 
