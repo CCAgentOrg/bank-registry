@@ -501,6 +501,30 @@
    "updated": "2026-12-25"
   },
   {
+   "id": "pbgb-killsec-relist-claim-2026-11-13",
+   "banks": [
+    "west-bengal-gramin-bank"
+   ],
+   "apexes": [
+    "wbgb.bank.in"
+   ],
+   "date": "2026-11-13",
+   "date_label": "13 Nov 2026",
+   "actor": "Killsec ransomware group",
+   "type": "leak-site claim",
+   "title": "Killsec re-listed the legacy Paschim Banga Gramin Bank domain claiming a data leak, EUR 10,000 demand",
+   "claim": "Killsec re-listed pbgbank.com on its leak site (reported 13 Nov 2026), again claiming a data leak of Paschim Banga Gramin Bank and demanding EUR 10,000 to withhold publication. By then PBGB was the legacy domain of the amalgamated West Bengal Gramin Bank (amalgamation 1 May 2025), so the claim post-dates the merger and targets the legacy entity. No independent confirmation, bank statement or CERT-In/RBI action was found.",
+   "status": "claim-unverified",
+   "level": "L1",
+   "verdict": "Repeat leak-site claim against a legacy domain; unverified.",
+   "page": "https://siberpol.com/killsec-ransomware-group-lists-pbgbank-com-on-its-leak-site",
+   "sources": [
+    "https://siberpol.com/killsec-ransomware-group-lists-pbgbank-com-on-its-leak-site",
+    "https://recentbreaches.com/company/pbgbank-com"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "equitas-account-compromise-2026-11-12",
    "banks": [
     "equitas-small-finance-bank-limited"
@@ -2039,19 +2063,21 @@
    "banks": [
     "surat-people-s-co-operative-bank",
     "the-meghalaya-co-operative-apex-bank-ltd",
-    "the-west-bengal-state-co-operative-bank-ltd"
+    "the-west-bengal-state-co-operative-bank-ltd",
+    "meghalaya-rural-bank"
    ],
    "apexes": [
     "spcbl.bank.in",
     "megcab.bank.in",
-    "wbstcb.bank.in"
+    "wbstcb.bank.in",
+    "meghalayaruralbank.bank.in"
    ],
    "date": "2024-07-31",
    "date_label": "31 Jul - 1 Aug 2024",
    "actor": "Unidentified ransomware operators on C-Edge Technologies",
    "type": "ransomware",
    "title": "Ransomware at shared tech provider C-Edge cut UPI/ATM/NEFT for about 300 co-op banks, including Surat People's",
-   "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank, The Meghalaya Co-operative Apex Bank and The West Bengal State Co-operative Bank were named in reporting as C-Edge clients affected by the isolation; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the banks' own systems were not reported compromised.",
+   "claim": "A ransomware attack on C-Edge Technologies Ltd (a TCS-SBI joint-venture technology service provider for co-operative banks) triggered NPCI to isolate C-Edge from retail payment systems on 31 Jul 2024, cutting UPI/ATM/NEFT/RTGS services for roughly 300 co-operative banks and regional rural banks for about two days. Surat People's Co-operative Bank, The Meghalaya Co-operative Apex Bank and The West Bengal State Co-operative Bank were named in reporting as C-Edge clients affected by the isolation; Surat co-op banks reported cheque-clearing backlogs and customer panic. NPCI restored connectivity on 1 Aug 2024 after an independent forensic audit confirmed impact was confined to C-Edge's data centre, with no compromise of the banks' own infrastructure or reported customer fund losses. A supply-chain event: the banks' own systems were not reported compromised. Meghalaya Rural Bank is also recorded here: Inc42 documented it as a C-Edge client, though NPCI never published a per-bank affected list, so client-level impact rests on its client status.",
    "status": "reported",
    "level": "L4",
    "verdict": "NPCI isolation and restoration confirmed by press; bank named as affected client; own systems not reported compromised.",
@@ -2350,6 +2376,32 @@
    "page": "https://www.moneycontrol.com/news/business/personal-finance/axis-bank-credit-card-fiasco-customers-hit-by-fraudulent-international-transactions-must-act-quickly-to-protect-themselves-12530271.html",
    "sources": [
     "https://www.livemint.com/money/personal-finance/how-some-axis-bank-credit-cards-became-fraud-targets-11712055614965.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "pbgb-killsec-claim-2024-03-21",
+   "banks": [
+    "west-bengal-gramin-bank"
+   ],
+   "apexes": [
+    "wbgb.bank.in"
+   ],
+   "date": "2024-03-21",
+   "date_label": "21 Mar 2024",
+   "actor": "Killsec ransomware group",
+   "type": "leak-site claim",
+   "title": "Killsec listed predecessor Paschim Banga Gramin Bank claiming internal-file breach with EUR 10,000 ransom demand",
+   "claim": "The Killsec ransomware group listed Paschim Banga Gramin Bank (pbgbank.com) on its leak site on 21 Mar 2024, claiming a breach of internal files (branch data, chairman desk, PBGB Business Dashboard, policies, seniority lists) and demanding EUR 10,000 (about Rs 9 lakh) to withhold publication; a sample was published. No bank or regulator confirmation of the breach was found; breach trackers record the claim as unverified. PBGB was amalgamated into West Bengal Gramin Bank on 1 May 2025.",
+   "status": "claim-unverified",
+   "level": "L1",
+   "verdict": "Leak-site listing with a claimed sample; no independent confirmation - a leak-site listing is not evidence of breach.",
+   "page": "https://www.ransomware.live/id/cGJnYmFuay5jb21Aa2lsbHNlYw",
+   "sources": [
+    "https://hackmanac.com/news/hacks-of-today-22-23-24-25-03-2024",
+    "https://www.ransomware.live/id/cGJnYmFuay5jb21Aa2lsbHNlYw",
+    "https://www.galaxywarden.com/blog/breach/pbgbank-com-killsec-2024-03",
+    "https://www.breachsense.com/breaches/paschim-banga-gramin-bank-data-breach"
    ],
    "updated": "2026-12-26"
   },
