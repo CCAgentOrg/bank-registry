@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 148,
-  "banks": 51,
-  "apexes": 56
+  "incidents": 154,
+  "banks": 54,
+  "apexes": 59
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -245,6 +245,32 @@
    "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
    "sources": [],
    "updated": "2026-12-20"
+  },
+  "jio-pb-vendor-imps-heist-2026-12-19": {
+   "id": "jio-pb-vendor-imps-heist-2026-12-19",
+   "banks": [
+    "jio-payments-bank-limited"
+   ],
+   "apexes": [
+    "jiopayments.bank.in"
+   ],
+   "date": "2026-12-19",
+   "date_label": "19 Dec 2026 (FIR 24 Dec 2026)",
+   "actor": "Unidentified attackers via hacked vendor system",
+   "type": "theft (unauthorised IMPS transfers)",
+   "title": "Rs 3.63 crore siphoned from virtual accounts in 17 minutes via hacked vendor system",
+   "claim": "Fraudsters siphoned Rs 3.63 crore (Rs 3,63,03,000) from Jio Payments Bank virtual accounts of service-provider agents via 110 unauthorised IMPS transfers in 17 minutes (2:48-3:05 PM) on 19 Dec 2026. Attackers hacked the computer system of vendor EpikInDiFi Software & Solutions Pvt Ltd, whose system was connected to the bank's network; the bank's fraud team attempted to stop the transfers but they continued until the vendor system was shut down. An FIR was registered on 24 Dec 2026 at Navi Mumbai Cyber Police on the bank nodal officer's complaint under the IT Act and BNS; police froze Rs 68 lakh in mule accounts, with early mule accounts traced to Baramulla (J&K) and Rajasthan. No bank or vendor public statement as of 26 Dec 2026; reports differ on 110 vs 111 transactions and on whether only the vendor system or the bank's system was also breached.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police FIR on the bank's own complaint; vendor-side compromise with network access to the bank, cause not officially attributed.",
+   "page": "https://bfsi.economictimes.indiatimes.com/articles/jio-payments-bank-cyberattack-fraudsters-siphon-rs-3-63-crore-in-110-unauthorised-transactions/137056505",
+   "sources": [
+    "https://bfsi.economictimes.indiatimes.com/articles/jio-payments-bank-cyberattack-fraudsters-siphon-rs-3-63-crore-in-110-unauthorised-transactions/137056505",
+    "https://www.amarujala.com/india-news/bank-of-maharashtra-jio-payments-bank-outsource-company-hacking-transactions-fraud-news-updates-2026-12-26",
+    "https://insight.tmcnet.com/insight/police-freeze-68-lakh-in-363-crore-jio-payments-bank-fraud-33b71a"
+   ],
+   "updated": "2026-12-26"
   },
   "bob-digital-outage-2026-12-16": {
    "id": "bob-digital-outage-2026-12-16",
@@ -864,6 +890,31 @@
    "sources": [],
    "updated": "2026-12-25"
   },
+  "jio-pb-darkweb-claim-2026-06-03": {
+   "id": "jio-pb-darkweb-claim-2026-06-03",
+   "banks": [
+    "jio-payments-bank-limited"
+   ],
+   "apexes": [
+    "jiopayments.bank.in"
+   ],
+   "date": "2026-06-03",
+   "date_label": "3 Jun 2026",
+   "actor": "Unnamed threat actor (Dark Web Intelligence report)",
+   "type": "data sale claim",
+   "title": "Dark-web post claimed a customer database of 6,000+ records for sale",
+   "claim": "Threat-intel account Dark Web Intelligence (@DailyDarkWeb) reported on X (3 Jun 2026) that a threat actor claimed to be selling a Jio Payments Bank database of 6,000+ customer records (name, mobile, email, account number, IFSC and address fields shown in listing screenshots). No source, compromise date, access method or dataset proof was provided; no bank admission, regulator action or independent validation has followed. One aggregator outlet inflated the figure to '600,000 records' from the same posts; 6,000+ is the primary claimed figure.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Threat-intel social report only; no bank confirmation or independent verification.",
+   "page": "https://x.com/DailyDarkWeb/status/2062199388806541626",
+   "sources": [
+    "https://x.com/DailyDarkWeb/status/2062199388806541626",
+    "https://x.com/DailyDarkWeb/status/2062185106291269776"
+   ],
+   "updated": "2026-12-26"
+  },
   "cbi-darkweb-contact-claim-2026-05-24": {
    "id": "cbi-darkweb-contact-claim-2026-05-24",
    "banks": [
@@ -929,6 +980,31 @@
    "page": "https://indianbreaches.com/breach/punjab-national-bank-5-may-2026",
    "sources": [],
    "updated": "2026-12-25"
+  },
+  "jio-pb-deepfake-ekyc-2026-04-29": {
+   "id": "jio-pb-deepfake-ekyc-2026-04-29",
+   "banks": [
+    "jio-payments-bank-limited"
+   ],
+   "apexes": [
+    "jiopayments.bank.in"
+   ],
+   "date": "2026-04-29",
+   "date_label": "Apr-May 2026",
+   "actor": "Deepfake e-KYC fraud gang (arrested by Ahmedabad Police Cyber Crime Branch)",
+   "type": "e-KYC onboarding bypass",
+   "title": "Gemini-generated deepfake videos bypassed Aadhaar liveness; fraudulent loan via Jio PB account",
+   "claim": "Ahmedabad Police Cyber Crime Branch arrested four men (seven total by 8 May 2026) for using Google Gemini-generated deepfake 'blink' videos to bypass Aadhaar face-liveness checks at Common Service Centres and rerouting OTPs by changing the Aadhaar-linked mobile number of a businessman. e-KYC account-opening attempts across three banks succeeded at Jio Payments Bank, through which a Rs 25,000 fraudulent loan was taken; police flagged 'serious loopholes' to the Aadhaar authority. The technical nexus is the defeat of the bank's e-KYC onboarding controls; the identity spoofing itself occurred via Aadhaar/CSC systems.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police case with arrests; onboarding-control defeat documented, though the spoofing toolchain sat on the Aadhaar/CSC side.",
+   "page": "https://www.indiatoday.in/india/story/aadhaar-fraud-ahmedabad-police-arrest-four-ai-deepfake-video-biometric-bypass-loan-2903506-2026-04-29",
+   "sources": [
+    "https://www.indiatoday.in/india/story/aadhaar-fraud-ahmedabad-police-arrest-four-ai-deepfake-video-biometric-bypass-loan-2903506-2026-04-29",
+    "https://www.news9live.com/india/ahmedabad-ai-fraud-gang-uses-deepfakes-to-hack-aadhaar-take-loan-without-otp-2966384/amp"
+   ],
+   "updated": "2026-12-26"
   },
   "bob-simswap-hc-refund-2026-04-28": {
    "id": "bob-simswap-hc-refund-2026-04-28",
@@ -1928,16 +2004,17 @@
    "actor": "Unknown (four arrested in Aug 2024)",
    "type": "cyber heist",
    "title": "Hacked server login moves \u20b916.7 crore to 84 accounts",
-   "claim": "Nainital Bank's Noida branch told police that attackers breached a manager's login and moved about \u20b916.71 crore to 84 accounts between 17 and 21 June 2024; an FIR was registered on 10 July 2024. Noida police later arrested four people, including a Nigerian national, in connection with the fraud. The bank did not publicly disclose a data breach.",
-   "status": "reported",
-   "status_label": "Reported (media / filings)",
+   "claim": "Nainital Bank's Noida branch told police that attackers breached a manager's login and moved about \u20b916.71 crore to 84 accounts between 17 and 21 June 2024; an FIR was registered on 10 July 2024. Noida police later arrested four people, including a Nigerian national, in connection with the fraud. The bank did not publicly disclose a data breach. The bank's own audited H1/Dec-2024 financials later confirmed a 'cyber-attack in RTGS channel' siphoning Rs 16.02 crore from the bank's RBI current account between 16-20 June 2024 (bank figure vs police figure Rs 16.71 crore), with a 75% provision made; police froze about Rs 4.10 crore, recovered ~Rs 69 lakh initially, and arrested Harsh Bansal (Aug 2024) and four more accused including a Nigerian national (Apr 2025).",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "FIR and arrests corroborate the unauthorised transfers; how the login was compromised is not fully public.",
+   "verdict": "Bank-confirmed via audited financials (Rs 16.02 crore, 75% provisioned); FIR and arrests corroborate the transfers.",
    "page": "https://www.indiatoday.in/technology/news/story/cyber-criminals-hack-into-server-of-noida-bank-steal-rs-671-crore-2567541-2024-07-16",
    "sources": [
-    "https://indianexpress.com/article/cities/delhi/nigerian-national-4-cyber-fraudsters-noida-drew-off-16-crore-nainital-bank-9958093"
+    "https://indianexpress.com/article/cities/delhi/nigerian-national-4-cyber-fraudsters-noida-drew-off-16-crore-nainital-bank-9958093",
+    "https://www.nainitalbank.bank.in"
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
   },
   "canara-x-handle-2024-06-22": {
    "id": "canara-x-handle-2024-06-22",
@@ -2276,6 +2353,31 @@
     "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR3337CA0054C7AE74FFB978CBA5B1F84A82F.PDF",
     "https://www.business-standard.com/finance/news/rbi-imposes-rs-2-2-crore-penalty-on-indian-overseas-bank-for-non-compliance-123060200972_1.html",
     "https://www.moneycontrol.com/news/business/rbi-imposes-rs-2-20-cr-penalty-on-indian-overseas-bank-for-rule-violations-10734951.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "nainital-ddos-claim-2023-05-22": {
+   "id": "nainital-ddos-claim-2023-05-22",
+   "banks": [
+    "nainital-bank-limited"
+   ],
+   "apexes": [
+    "nainitalbank.bank.in"
+   ],
+   "date": "2023-05-22",
+   "date_label": "May 2023 (CloudSEK report 22 May 2023)",
+   "actor": "Team Insane PK (claimed)",
+   "type": "DDoS claim",
+   "title": "Pakistan-linked hacktivist group listed the bank among 44 claimed #OpIndia DDoS targets",
+   "claim": "Pakistan-linked hacktivist group Team Insane PK claimed a DDoS attack on 44 Indian banking/finance websites under #OpIndia, listing nainitalbank.co.in among targets and marking it as down at the time of CloudSEK's 22 May 2023 report (actor rated D6, 'not usually reliable'). No bank statement or independent confirmation of the attack exists; downtime attribution is unproven.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified hacktivist claim by an actor rated unreliable by threat-intel scoring.",
+   "page": "https://www.cloudsek.com/threatintelligence/team-insane-pk-claims-ddos-attack-on-44-indian-banking-and-finance-websites",
+   "sources": [
+    "https://www.cloudsek.com/threatintelligence/team-insane-pk-claims-ddos-attack-on-44-indian-banking-and-finance-websites",
+    "https://www.radware.com/cyberpedia/ddos-attacks/hacktivist-group-team-insane-pk"
    ],
    "updated": "2026-12-26"
   },
@@ -2797,6 +2899,31 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "esaf-vendor-hack-claim-2020-01-01": {
+   "id": "esaf-vendor-hack-claim-2020-01-01",
+   "banks": [
+    "esaf-small-finance-bank-limited"
+   ],
+   "apexes": [
+    "esaf.bank.in"
+   ],
+   "date": "2020-01-01",
+   "date_label": "2020 (reported ~Aug 2021)",
+   "actor": "'SERGEANT Phre4k' group (claimed)",
+   "type": "data breach claim (vendor server)",
+   "title": "Group claimed to have hacked a vendor server and dumped customer data on pastebin",
+   "claim": "Information Security Media Group (BankInfoSecurity) reported in 2021 that customer data of Thrissur-based ESAF (then ESAF Microfinance/Small Finance Bank) was allegedly hacked by the group SERGEANT Phre4k, which accessed a third-party vendor platform, gained control of ESAF's network by logging into the vendor's server, and exfiltrated customer data that was posted on pastebin.com. The claim is attributed to an unnamed threat researcher; no record count, no bank admission, no regulator action and no independent confirmation were found. ESAF's FY2019-20 sustainability report states no customer data-loss incidents in the period, and a 2026 ESG rating rationale cites a zero data-breach record.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Single trade-press report citing an unnamed researcher; contradicted by the bank's own ESG disclosures.",
+   "page": "https://www.bankinfosecurity.in/vendor-risk-management-urgent-issue-for-small-finance-banks-a-12922",
+   "sources": [
+    "https://www.bankinfosecurity.in/vendor-risk-management-urgent-issue-for-small-finance-banks-a-12922",
+    "https://www.bankinfosecurity.asia/vendor-risk-management-urgent-issue-for-small-finance-banks-a-12922"
+   ],
+   "updated": "2026-12-26"
+  },
   "ubi-rbi-cyber-penalty-2019-07-09": {
    "id": "ubi-rbi-cyber-penalty-2019-07-09",
    "banks": [
@@ -2820,6 +2947,32 @@
     "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR153DB3A8DDCC84A4E07A37C58D2E0158332.PDF",
     "https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=3025",
     "https://www.thehindubusinessline.com/money-and-banking/rbi-imposes-rs-10-lakh-penalty-on-union-bank-of-india/article28443142.ece"
+   ],
+   "updated": "2026-12-26"
+  },
+  "jana-cash-elasticsearch-2019-05-26": {
+   "id": "jana-cash-elasticsearch-2019-05-26",
+   "banks": [
+    "jana-small-finance-bank-limited"
+   ],
+   "apexes": [
+    "jana.bank.in"
+   ],
+   "date": "2019-05-26",
+   "date_label": "26-28 May 2019",
+   "actor": "None (unsecured vendor-hosted database)",
+   "type": "data exposure (misconfiguration)",
+   "title": "2.6 million records with KYC documents exposed in vendor-hosted Jana Cash Elasticsearch server",
+   "claim": "Security researcher Jeremiah Fowler (Security Discovery) found a non-password-protected Elasticsearch database on 26 May 2019 tied to the bank's discontinued Jana Cash wallet business, exposing ~2.6 million records including KYC documents (Aadhaar, Voter ID, driving licence, PAN, passport), wallet IDs, usernames, emails, transaction data, internal records and network details (IPs, ports, pathways, storage info); access was restricted on 28 May 2019 after responsible disclosure. The bank confirmed the server was vendor-hosted, held data of erstwhile Janalakshmi Financial Services loaded on a test server, and was shut down and purged after notification; the CIO told ISMG the vendor had used the data for testing and the wallet business was exited in 2018. Duration of exposure and any third-party access were never established, and no regulator action was publicly documented.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank confirmed the vendor-hosted exposure and remediation; exposure window and third-party access unknown.",
+   "page": "https://securitydiscovery.com/jana-bank-data-leak",
+   "sources": [
+    "https://securitydiscovery.com/jana-bank-data-leak",
+    "https://www.bankinfosecurity.in/vendor-risk-management-urgent-issue-for-small-finance-banks-a-12922",
+    "https://www.pymnts.com/news/b2b-payments/2019/jana-bank-kyc-data-breach"
    ],
    "updated": "2026-12-26"
   },
@@ -3628,6 +3781,11 @@
    "bom-disclosure-2026-12-19",
    "bom-rbi-penalty-2024-08-08"
   ],
+  "jiopayments.bank.in": [
+   "jio-pb-vendor-imps-heist-2026-12-19",
+   "jio-pb-darkweb-claim-2026-06-03",
+   "jio-pb-deepfake-ekyc-2026-04-29"
+  ],
   "idbi.bank.in": [
    "idbi-darkweb-cc-claim-2026-12-15",
    "idbi-rajasthan-hc-refund-2025-05-14",
@@ -3847,7 +4005,8 @@
    "upscb-heist-2024-10-15"
   ],
   "nainitalbank.bank.in": [
-   "nainital-heist-2024-07-10"
+   "nainital-heist-2024-07-10",
+   "nainital-ddos-claim-2023-05-22"
   ],
   "sutex.bank.in": [
    "sutex-rbi-penalty-2024-04-26"
@@ -3869,6 +4028,12 @@
   ],
   "dbs.bank.in": [
    "dbs-route-mobile-otp-claim-2021-04-01"
+  ],
+  "esaf.bank.in": [
+   "esaf-vendor-hack-claim-2020-01-01"
+  ],
+  "jana.bank.in": [
+   "jana-cash-elasticsearch-2019-05-26"
   ]
  },
  "by_bank": {
@@ -3910,6 +4075,11 @@
   "bank-of-maharashtra": [
    "bom-disclosure-2026-12-19",
    "bom-rbi-penalty-2024-08-08"
+  ],
+  "jio-payments-bank-limited": [
+   "jio-pb-vendor-imps-heist-2026-12-19",
+   "jio-pb-darkweb-claim-2026-06-03",
+   "jio-pb-deepfake-ekyc-2026-04-29"
   ],
   "idbi-bank-limited": [
    "idbi-darkweb-cc-claim-2026-12-15",
@@ -4119,7 +4289,8 @@
    "upscb-heist-2024-10-15"
   ],
   "nainital-bank-limited": [
-   "nainital-heist-2024-07-10"
+   "nainital-heist-2024-07-10",
+   "nainital-ddos-claim-2023-05-22"
   ],
   "sutex-co-operative-bank": [
    "sutex-rbi-penalty-2024-04-26"
@@ -4141,6 +4312,12 @@
   ],
   "dbs-bank-india-limited": [
    "dbs-route-mobile-otp-claim-2021-04-01"
+  ],
+  "esaf-small-finance-bank-limited": [
+   "esaf-vendor-hack-claim-2020-01-01"
+  ],
+  "jana-small-finance-bank-limited": [
+   "jana-cash-elasticsearch-2019-05-26"
   ]
  },
  "bank_tickers": {
@@ -4204,6 +4381,11 @@
    "isin": "INE063P01018",
    "nse_name": "Equitas Small Finance Bank Limited"
   },
+  "esaf-small-finance-bank-limited": {
+   "symbol": "ESAFSFB",
+   "isin": "INE818W01011",
+   "nse_name": "ESAF Small Finance Bank Limited"
+  },
   "federal-bank-limited": {
    "symbol": "FEDERALBNK",
    "isin": "INE171A01029",
@@ -4253,6 +4435,11 @@
    "symbol": "J&KBANK",
    "isin": "INE168A01041",
    "nse_name": "The Jammu & Kashmir Bank Limited"
+  },
+  "jana-small-finance-bank-limited": {
+   "symbol": "JSFB",
+   "isin": "INE953L01027",
+   "nse_name": "Jana Small Finance Bank Limited"
   },
   "karnataka-bank-limited": {
    "symbol": "KTKBANK",

@@ -1,0 +1,52 @@
+{
+ "tier": "T1",
+ "batch": 10,
+ "banks": [
+  {
+   "id": "nainital-bank-limited",
+   "searches": 14,
+   "incidents": [
+    {
+     "id": "nainital-ddos-claim-2023-05-22",
+     "banks": ["nainital-bank-limited"],
+     "apexes": ["nainitalbank.bank.in"],
+     "date": "2023-05-22",
+     "date_label": "May 2023 (CloudSEK report 22 May 2023)",
+     "actor": "Team Insane PK (claimed)",
+     "type": "DDoS claim",
+     "title": "Pakistan-linked hacktivist group listed the bank among 44 claimed #OpIndia DDoS targets",
+     "claim": "Pakistan-linked hacktivist group Team Insane PK claimed a DDoS attack on 44 Indian banking/finance websites under #OpIndia, listing nainitalbank.co.in among targets and marking it as down at the time of CloudSEK's 22 May 2023 report (actor rated D6, 'not usually reliable'). No bank statement or independent confirmation of the attack exists; downtime attribution is unproven.",
+     "status": "claim-unverified",
+     "level": "L1",
+     "verdict": "Unverified hacktivist claim by an actor rated unreliable by threat-intel scoring.",
+     "page": "https://www.cloudsek.com/threatintelligence/team-insane-pk-claims-ddos-attack-on-44-indian-banking-and-finance-websites",
+     "sources": [
+      "https://www.cloudsek.com/threatintelligence/team-insane-pk-claims-ddos-attack-on-44-indian-banking-and-finance-websites",
+      "https://www.radware.com/cyberpedia/ddos-attacks/hacktivist-group-team-insane-pk"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "utkarsh-small-finance-bank-limited",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "capital-small-finance-bank-limited",
+   "searches": 18,
+   "incidents": []
+  },
+  {
+   "id": "dhanlaxmi-bank-limited",
+   "searches": 14,
+   "incidents": []
+  },
+  {
+   "id": "shivalik-small-finance-bank-limited",
+   "searches": 13,
+   "incidents": []
+  }
+ ]
+}
