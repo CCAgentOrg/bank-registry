@@ -58,7 +58,7 @@ bank's public-record sweep done; re-sweep dates when material news suggests a re
 ## Progress
 
 - 2026-12-26: **T1 complete** — all 50 scheduled-commercial banks swept; ledger at 154 incidents across 54 banks when T1 closed.
-- 2026-12-26: T2 (141 foreign/UCB/co-op banks, 29 batches) started. Foreign-bank scoping rule: entries carry an India nexus (Indian entity, Indian operations/customers/data, or RBI/CERT-In action on the Indian entity); parent-group events at overseas parents/subsidiaries are excluded. T2 batches 1-3 curated in this commit.
+- 2026-12-26: **T2 complete** — all 141 foreign / scheduled UCB / state co-op banks swept across 29 batches. Foreign-bank scoping rule: entries carry an India nexus (Indian entity, Indian operations/customers/data, or RBI/CERT-In action on the Indian entity); parent-group events at overseas parents/subsidiaries are excluded. Ledger at 202 incidents across 90 banks; 191 banks swept in total (50 T1 + 141 T2). Also fixed: AP Mahesh apex override (apmahesh.bank.in reassigned APMC via master/overrides.json), UPSCB heist date corrected to 2022-10-15, C-Edge July 2024 entry extended to the named client banks (Surat People's, Meghalaya Apex, West Bengal StCB). Next: T3 (332 DCCB + 28 RRB), T4 (~1,056 non-scheduled UCBs, light).
 
 
 "Exhaustive" = exhaustive over the *public record* we can reach with web sources
