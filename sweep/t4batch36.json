@@ -1,0 +1,73 @@
+{
+  "tier": "T4",
+  "batch": 36,
+  "banks": [
+    {
+      "id": "kurmanchal-nagar-sahakari-bank",
+      "searches": [
+        "\"Kurmanchal Nagar Sahakari Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Kurmanchal Nagar Sahakari Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "ludhiana-central-co-operative-bank",
+      "searches": [
+        "\"Ludhiana Central Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Ludhiana Central Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "makarpura-industrial-estate-co-operative-bank",
+      "searches": [
+        "\"Makarpura Industrial Estate Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Makarpura Industrial Estate Co-operative Bank\" RBI penalty cyber security",
+        "\"Makarpura Industrial Estate Co-operative Bank\" RBI penalty July 2024 director credit facilities cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "manjeri-co-operative-urban-bank",
+      "searches": [
+        "\"Manjeri Co-operative Urban Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Manjeri Co-operative Urban Bank\" RBI penalty cyber security"
+      ],
+      "incidents": [
+        {
+          "id": "manjeri-ucb-mobile-app-compromise-penalty-2023-09-29",
+          "banks": [
+            "manjeri-co-operative-urban-bank"
+          ],
+          "apexes": [
+            "mcu.bank.in"
+          ],
+          "date": "2023-09-29",
+          "date_label": "RBI order dated 29 Sep 2023; RBI press release 2023-2024/1172 published 25 Oct 2023",
+          "actor": "unidentified fraudsters compromising the bank's mobile banking application; RBI penalised the bank",
+          "type": "mobile-banking application compromise + regulatory penalty for cyber-security non-compliance",
+          "title": "RBI penalised the bank after its mobile banking application was compromised by fraudsters",
+          "claim": "RBI, by order dated 29 September 2023, imposed a monetary penalty of Rs 10,000 (ten thousand only) on The Manjeri Co-operative Urban Bank Ltd., Manjeri, Malappuram District, Kerala, for non-compliance with RBI's directions on 'Customer Protection - Limiting Liability of Customers of Cooperative Banks in Unauthorised Electronic Banking Transactions' and with the Basic and Comprehensive Cyber Security Frameworks for Primary (Urban) Co-operative Banks, exercised under Section 47-A(1)(c) read with Sections 46(4)(i) and 56 of the Banking Regulation Act, 1949. The press release records that the action was consequent to a cyber security incident in which the mobile banking application of the bank was compromised by fraudsters, and a subsequent Information Technology Examination conducted by RBI which revealed, inter alia, several lapses in the bank's cyber security framework. No loss amounts, incident dates or affected-customer counts are stated in the primary source.",
+          "status": "regulator-confirmed",
+          "level": "L4",
+          "verdict": "Primary source is RBI's own press release (2023-2024/1172), text verified via India-vantage fetch in this session; penalty amount and grounds taken verbatim from the regulator.",
+          "page": "https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=3508",
+          "sources": [
+            "https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=3508",
+            "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1172293275E730B54E01B02876D02C7C9CCB.PDF",
+            "https://www.moneylife.in/article/rbi-imposes-rs260-lakh-penalties-on-3-cooperative-banks-for-not-following-rules-and-regulations/72396.html"
+          ],
+          "updated": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "mansa-nagarik-sahakari-bank",
+      "searches": [
+        "\"Mansa Nagarik Sahakari Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Mansa Nagarik Sahakari Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    }
+  ]
+}
