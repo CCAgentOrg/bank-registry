@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>rbl.bank.in — Cyber incidents (none recorded)</title>
-<meta name="description" content="No cyber incidents recorded against RBL Bank Limited and its .bank.in domain rbl.bank.in in the public record swept by the bank.in Birth &amp; Death Registry (not yet deep-swept). Part of the Bank Kundli.">
+<title>rbl.bank.in — Cyber incidents (2)</title>
+<meta name="description" content="Cyber incidents (breach claims, defacements, confirmed disclosures) recorded against RBL Bank Limited and its .bank.in domain rbl.bank.in, with our verification status. Part of the bank.in Birth &amp; Death Registry's Bank Kundli.">
 <link rel="canonical" href="https://bankregistry.cashlessconsumer.in/bank/incidents/rbl.bank.in.html">
 <meta property="og:title" content="RBL Bank Limited — Cyber incidents">
-<meta property="og:description" content="No cyber incidents recorded against RBL Bank Limited and its .bank.in domain rbl.bank.in in the public record swept by the bank.in Birth &amp; Death Registry (not yet deep-swept). Part of the Bank Kundli.">
+<meta property="og:description" content="Cyber incidents (breach claims, defacements, confirmed disclosures) recorded against RBL Bank Limited and its .bank.in domain rbl.bank.in, with our verification status. Part of the bank.in Birth &amp; Death Registry's Bank Kundli.">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/bank/incidents/rbl.bank.in.html">
 <meta property="og:type" content="website">
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="index,follow">
 <link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="https://bankregistry.cashlessconsumer.in/llms.txt">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
 <link rel="stylesheet" href="../../assets/kundli.css">
@@ -24,13 +24,28 @@
 <main class="kwrap">
   <p class="kicker">Bank Kundli · Cyber incidents</p>
   <h1>RBL Bank Limited</h1>
-  <p class="ksub">No cyber incidents recorded · not yet deep-swept · domain <a href="../rbl.bank.in.html">rbl.bank.in</a> (its <a href="../rbl.bank.in.html">Bank Kundli</a>) · checked 2026-12-26</p>
-  <section class="kcard kempty">
-    <h2>No cyber incidents recorded</h2>
-    <p class="kiclaim">We found no publicly reported cyber incident tied to RBL Bank Limited and its .bank.in domain rbl.bank.in in the public record: regulator orders, news reporting, breach-claim trackers and exchange filings (not yet deep-swept). Absence of an entry records what was publicly reported and verified — it is not proof that no incident occurred.</p>
-    <p class="knote">Check the <a href="../rbl.bank.in.html">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a>.</p>
-  </section>
-
+  <p class="ksub">2 recorded incidents · domain <a href="../rbl.bank.in.html">rbl.bank.in</a> (its <a href="../rbl.bank.in.html">Bank Kundli</a>) · NSE: <span class="mono">RBLBANK</span> · ISIN <span class="mono">INE976G01028</span> · deep public-record sweep completed 2026-12-26 (14 search rounds) · last updated 2026-12-26</p>
+  <article class="kcard kincident" id="rbl-phpinfo-exposure-2026-08-18">
+    <div class="kihead">
+      <span class="kidate">18 August 2026</span>
+      <span class="kp ok">Verified by our bench · L4</span>
+      <span class="kcat">data exposure</span>
+    </div>
+    <h2>phpinfo() page exposed on an rbl.bank.in host; reported to CERT-In and fixed within 10 days</h2>
+    <p class="kimeta">Actor: N/A (misconfiguration; found by our scan) · Entity: RBL Bank Limited · <span class="mono" title="Listed bank · NSE ticker">NSE: RBLBANK</span> · <span class="mono">ISIN INE976G01028</span></p>
+    <p class="kiclaim">A phpinfo() page was exposed on a host in the rbl.bank.in namespace, discovered on 18 August 2026 during a read-only scan of 1,393 .bank.in hostnames and reported to CERT-In the same day as part of a 9-entity expanded disclosure (registered under CERTIn-26992926). By 19 August the path returned a WAF denial; a 28 August re-check confirmed origin-level removal (HTTP 404), one of three confirmed-fixed entities. phpinfo() output discloses server configuration, paths and environment detail but no customer records; no credential values were logged.</p>
+    <p class="knote"><b>Our verdict:</b> Independently observed and re-verified twice by this registry's own scan; fixed and confirmed at origin. · <a href="https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html" rel="noopener">Primary source →</a></p>
+  </article>  <article class="kcard kincident" id="rbl-app-cross-card-display-2025-08-01">
+    <div class="kihead">
+      <span class="kidate">August 2025</span>
+      <span class="kp bad">Claim unverified · L1</span>
+      <span class="kcat">data exposure</span>
+    </div>
+    <h2>Customer reported RBL Bank app displaying another customer's full debit-card details</h2>
+    <p class="kimeta">Actor: N/A (application defect report) · Entity: RBL Bank Limited · <span class="mono" title="Listed bank · NSE ticker">NSE: RBLBANK</span> · <span class="mono">ISIN INE976G01028</span></p>
+    <p class="kiclaim">A customer publicly reported that the RBL Bank mobile app's debit-card section displayed another customer's debit card number, expiry date and CVV (a cross-customer data-display failure), and posted the account on LinkedIn with the bank's visible reply asking them to raise a service ticket (SM-1891751). Single named firsthand account; no bank confirmation, regulator action, or independent verification has been published.</p>
+    <p class="knote"><b>Our verdict:</b> Single firsthand report with the bank's own visible reply; if true, a serious session/data-segregation defect. Unverified. · <a href="https://www.linkedin.com/posts/shashidhara-puttaiah-a95693b0_privacy-cybersecurity-bankingsecurity-activity-7360624431305539584-Jwz9" rel="noopener">Primary source →</a></p>
+  </article>
   <section class="kcard">
     <h2>What this page tracks</h2>
     <p class="kiclaim">Public cyber incidents tied to this bank across the public record, all years: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, incidents the bank itself disclosed and regulatory findings. Every row carries a claim-status pill — bank-confirmed, regulator-confirmed, verified by our bench, reported, under verification, or unverified claim — and links to the source. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>

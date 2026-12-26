@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 119,
-  "banks": 40,
-  "apexes": 44
+  "incidents": 132,
+  "banks": 45,
+  "apexes": 50
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -245,6 +245,31 @@
    "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-india-kenya-app.html",
    "sources": [],
    "updated": "2026-12-20"
+  },
+  "bob-digital-outage-2026-12-16": {
+   "id": "bob-digital-outage-2026-12-16",
+   "banks": [
+    "bank-of-baroda"
+   ],
+   "apexes": [
+    "bankofbaroda.bank.in"
+   ],
+   "date": "2026-12-16",
+   "date_label": "From ~16 December 2026",
+   "actor": "Unknown (cause never disclosed)",
+   "type": "DDoS / bot attack",
+   "title": "Multi-day disruption of BoB net banking and bob World app; cause undisclosed",
+   "claim": "Multi-day disruption of Bank of Baroda's net banking and the bob World mobile app began around 16 December 2026, with Downdetector logging 151 reports on 17 December and some customers reporting 24-48+ hours of lost access; the bank acknowledged the disruption on X and urged alternative channels. No cause was ever disclosed and no statement confirms or rules out a cyberattack or DDoS; the outage occurred amid a December 2026 wave of incidents at Indian banks (Kotak Mahindra cloud incident 14 December, Indian Bank bot-traffic suspension, Bank of India suspension 24 December).",
+   "status": "under-verification",
+   "status_label": "Under verification",
+   "level": "L4",
+   "verdict": "The disruption itself is bank-acknowledged; cyber attribution is neither confirmed nor excluded. Recorded amid the December 2026 disclosure wave.",
+   "page": "https://www.indiatoday.in/technology/news/story/bank-of-baroda-users-report-outage-say-netbanking-and-other-services-down-for-24-hours-3063105-2026-12-17",
+   "sources": [
+    "https://inc42.com/buzz/now-bank-of-baroda-users-face-net-banking-app-glitches",
+    "https://www.freepressjournal.in/tech/bank-of-baroda-outage-customers-report-netbanking-issues-lender-advises-users-to-switch-to-alternative-banking-channels"
+   ],
+   "updated": "2026-12-26"
   },
   "idbi-darkweb-cc-claim-2026-12-15": {
    "id": "idbi-darkweb-cc-claim-2026-12-15",
@@ -698,6 +723,28 @@
    ],
    "updated": "2026-12-26"
   },
+  "rbl-phpinfo-exposure-2026-08-18": {
+   "id": "rbl-phpinfo-exposure-2026-08-18",
+   "banks": [
+    "rbl-bank-limited"
+   ],
+   "apexes": [
+    "rbl.bank.in"
+   ],
+   "date": "2026-08-18",
+   "date_label": "18 August 2026",
+   "actor": "N/A (misconfiguration; found by our scan)",
+   "type": "data exposure",
+   "title": "phpinfo() page exposed on an rbl.bank.in host; reported to CERT-In and fixed within 10 days",
+   "claim": "A phpinfo() page was exposed on a host in the rbl.bank.in namespace, discovered on 18 August 2026 during a read-only scan of 1,393 .bank.in hostnames and reported to CERT-In the same day as part of a 9-entity expanded disclosure (registered under CERTIn-26992926). By 19 August the path returned a WAF denial; a 28 August re-check confirmed origin-level removal (HTTP 404), one of three confirmed-fixed entities. phpinfo() output discloses server configuration, paths and environment detail but no customer records; no credential values were logged.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Independently observed and re-verified twice by this registry's own scan; fixed and confirmed at origin.",
+   "page": "https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "kotak-securities-600k-claim-2026-08-02": {
    "id": "kotak-securities-600k-claim-2026-08-02",
    "banks": [
@@ -831,6 +878,31 @@
    "page": "https://indianbreaches.com/breach/punjab-national-bank-5-may-2026",
    "sources": [],
    "updated": "2026-12-25"
+  },
+  "bob-simswap-hc-refund-2026-04-28": {
+   "id": "bob-simswap-hc-refund-2026-04-28",
+   "banks": [
+    "bank-of-baroda"
+   ],
+   "apexes": [
+    "bankofbaroda.bank.in"
+   ],
+   "date": "2026-04-28",
+   "date_label": "28 April 2026",
+   "actor": "Fraudsters via SIM swap (court finding)",
+   "type": "unauthorised transfers",
+   "title": "Bombay High Court ordered Bank of Baroda to refund Rs 1.24 crore lost to a SIM-swap transfer",
+   "claim": "The Bombay High Court (PNP Polytex Pvt Ltd v RBI, decided 28 April 2026) directed Bank of Baroda to refund Rs 1.24 crore plus 6% interest within eight weeks for an unauthorised SIM-swap online transfer of Rs 1.24 crore from the customer's current accounts on 13 January 2020, holding the customer entitled to RBI's zero-liability protection; Rs 47.8 lakh had been frozen earlier. The court rejected the bank's defence that its security protocols were followed and placed the negligence burden on the bank.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Court-confirmed zero-liability outcome; the burden of proving customer negligence lay with the bank and failed.",
+   "page": "https://indiankanoon.org/doc/12184940",
+   "sources": [
+    "https://www.hindustantimes.com/cities/mumbai-news/hc-tells-bob-to-refund-1-24-crore-in-sim-swap-fraud-affirms-zero-liability-for-customer-101777834243188-amp.html",
+    "https://lawbeat.in/news-updates/bombay-hc-upholds-rbis-zero-liability-framework-in-cyber-fraud-case-against-bank-of-baroda-1589416"
+   ],
+   "updated": "2026-12-26"
   },
   "axis-insider-data-theft-2026-04-01": {
    "id": "axis-insider-data-theft-2026-04-01",
@@ -1040,7 +1112,8 @@
     "icici-bank-limited",
     "axis-bank-limited",
     "unity-small-finance-bank-limited",
-    "karur-vysya-bank-limited"
+    "karur-vysya-bank-limited",
+    "canara-bank"
    ],
    "apexes": [
     "sbi.bank.in",
@@ -1050,14 +1123,15 @@
     "icici.bank.in",
     "axis.bank.in",
     "unity.bank.in",
-    "kvb.bank.in"
+    "kvb.bank.in",
+    "canarabank.bank.in"
    ],
    "date": "2025-08-26",
    "date_label": "Aug\u2013Sep 2025",
    "actor": "None (cloud misconfiguration)",
    "type": "data exposure (third-party)",
    "title": "273,000 NACH transaction PDFs exposed on a public cloud bucket",
-   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached. Karur Vysya Bank appeared in UpGuard's 55K-file sample with 307 transaction-document mentions (0.56%), exposing unmasked account numbers, amounts and contact fields; the sample covered 38 Indian financial institutions in total.",
+   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached. Karur Vysya Bank appeared in UpGuard's 55K-file sample with 307 transaction-document mentions (0.56%), exposing unmasked account numbers, amounts and contact fields; the sample covered 38 Indian financial institutions in total. Canara Bank was among the institutions named in coverage of the bucket's contents.",
    "status": "reported",
    "status_label": "Reported (media / filings)",
    "level": "L4",
@@ -1132,6 +1206,28 @@
    "level": "L4",
    "verdict": "Penalty confirmed by RBI; cyber-security framework breach is among the cited directions.",
    "page": "https://www.fintechbiznews.com/govtregulators/rbi-penalizes-4-coop-banks-1-hfc-fine-rs7-lakh",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "rbl-app-cross-card-display-2025-08-01": {
+   "id": "rbl-app-cross-card-display-2025-08-01",
+   "banks": [
+    "rbl-bank-limited"
+   ],
+   "apexes": [
+    "rblbank.bank.in"
+   ],
+   "date": "2025-08-01",
+   "date_label": "August 2025",
+   "actor": "N/A (application defect report)",
+   "type": "data exposure",
+   "title": "Customer reported RBL Bank app displaying another customer's full debit-card details",
+   "claim": "A customer publicly reported that the RBL Bank mobile app's debit-card section displayed another customer's debit card number, expiry date and CVV (a cross-customer data-display failure), and posted the account on LinkedIn with the bank's visible reply asking them to raise a service ticket (SM-1891751). Single named firsthand account; no bank confirmation, regulator action, or independent verification has been published.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Single firsthand report with the bank's own visible reply; if true, a serious session/data-segregation defect. Unverified.",
+   "page": "https://www.linkedin.com/posts/shashidhara-puttaiah-a95693b0_privacy-cybersecurity-bankingsecurity-activity-7360624431305539584-Jwz9",
    "sources": [],
    "updated": "2026-12-26"
   },
@@ -1278,6 +1374,30 @@
    ],
    "updated": "2026-12-25"
   },
+  "jkb-pahalgam-attacks-foiled-2025-04-23": {
+   "id": "jkb-pahalgam-attacks-foiled-2025-04-23",
+   "banks": [
+    "jammu-kashmir-bank-limited"
+   ],
+   "apexes": [
+    "jkb.bank.in"
+   ],
+   "date": "2025-04-23",
+   "date_label": "From 23 April 2025",
+   "actor": "Attackers from Pakistan 'and beyond' (per bank CEO)",
+   "type": "attempted attacks",
+   "title": "J&K Bank said it foiled a series of post-Pahalgam cyberattacks on its website",
+   "claim": "MD & CEO Amitava Chatterjee (PTI interview, 28 July 2025) said the bank's website was subjected to a series of cyberattacks from Pakistan 'and beyond' beginning within a day of the 22 April 2025 Pahalgam terror attack, with preventive steps taken from 23 April; the bank said all attacks were foiled with no disruption to applications. Disclosed as a statement, not an exchange filing; no outage or defacement occurred.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-claimed successful defence of attempted attacks; no disruption or compromise resulted, so recorded as attempted attacks foiled.",
+   "page": "https://www.tribuneindia.com/news/j-k/jk-banks-security-system-foiled-all-cyberattacks-post-pahalgam-ceo",
+   "sources": [
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/jk-banks-cybersecurity-foils-post-terror-cyberattacks-says-ceo/122953147"
+   ],
+   "updated": "2026-12-26"
+  },
   "ddw-multibank-13m-claim-2025-03-27": {
    "id": "ddw-multibank-13m-claim-2025-03-27",
    "banks": [
@@ -1326,6 +1446,31 @@
    "verdict": "Unverified listing from a serial repackager.",
    "page": "https://crawler.darkeye.io/breach/database-world-roc-icici-bank-etoll-fastag-databaserar-2993dc78de86",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "karnatakabank-upi-global-recon-2025-02-17": {
+   "id": "karnatakabank-upi-global-recon-2025-02-17",
+   "banks": [
+    "karnataka-bank-limited"
+   ],
+   "apexes": [
+    "karnatakabank.bank.in"
+   ],
+   "date": "2025-02-17",
+   "date_label": "17 February 2025",
+   "actor": "Unknown (reconciliation-process deficiency)",
+   "type": "unauthorised transactions",
+   "title": "Karnataka Bank disclosed suspicious cross-border UPI Global transactions costing Rs 18.57 crore",
+   "claim": "In a Regulation 30 (SEBI LODR) NSE filing on 17 February 2025, Karnataka Bank disclosed suspicious cross-border UPI Global transactions caused by deficiencies in its reconciliation process, with estimated impact of Rs 18.87 crore and estimated loss of Rs 18.57 crore (net of immediate recovery); the matter was reported to RBI the same day. A follow-up filing of 16 April 2025 recorded the appointment of external forensic auditors Pipara & Co. LLP on the direction of its board and RBI, while stating there was no impact on operations or customer servicing.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed via exchange filings; a reconciliation-control failure exploited through cross-border UPI Global, with a board/RBI-directed forensic audit.",
+   "page": "https://nsearchives.nseindia.com/corporate/KTKBANK_17022025210017_FEReport1S.pdf",
+   "sources": [
+    "https://m.economictimes.com/industry/banking/finance/banking/karnataka-bank-urges-rbi-for-reversal-of-suspicious-cross-border-upi-transaction-of-rs-18-87-cr/articleshow/118336365.cms",
+    "https://www.ndtvprofit.com/business/karnataka-bank-appoints-forensic-auditors-to-review-suspicious-global-upi-transactions-9865868"
+   ],
    "updated": "2026-12-26"
   },
   "chandrapur-dccb-rtgs-heist-2025-02-07": {
@@ -1640,6 +1785,30 @@
    ],
    "updated": "2026-12-25"
   },
+  "canara-x-handle-2024-06-22": {
+   "id": "canara-x-handle-2024-06-22",
+   "banks": [
+    "canara-bank"
+   ],
+   "apexes": [
+    "canarabank.bank.in"
+   ],
+   "date": "2024-06-22",
+   "date_label": "Around 22 June 2024",
+   "actor": "Unknown (handle hijacker)",
+   "type": "account takeover",
+   "title": "Canara Bank's official X handle compromised and renamed 'ether.fi'",
+   "claim": "Canara Bank's official X (Twitter) handle (@canarabank, about 2.55 lakh followers) was compromised around 22 June 2024 and the username was changed to 'ether.fi'; the bank publicly acknowledged the compromise, investigated with X, and a bank official confirmed the incident was reported to CERT-In. It followed a similar compromise of Axis Bank's support handle days earlier.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed account takeover of its public channel; no customer-data impact reported.",
+   "page": "https://www.ndtv.com/india-news/canara-bank-says-x-handle-compromised-hacker-changes-username-5952073",
+   "sources": [
+    "https://www.moneycontrol.com/news/business/canara-bank-social-media-handle-hacked-12754412.html"
+   ],
+   "updated": "2026-12-26"
+  },
   "sutex-rbi-penalty-2024-04-26": {
    "id": "sutex-rbi-penalty-2024-04-26",
    "banks": [
@@ -1853,6 +2022,28 @@
    "sources": [
     "https://www.businesstoday.in/technology/news/story/12000-sbi-employees-sensitive-data-leaked-on-telegram-channels-389239-2023-07-11"
    ],
+   "updated": "2026-12-26"
+  },
+  "jkb-rbi-swift-penalty-2023-06-22": {
+   "id": "jkb-rbi-swift-penalty-2023-06-22",
+   "banks": [
+    "jammu-kashmir-bank-limited"
+   ],
+   "apexes": [
+    "jkb.bank.in"
+   ],
+   "date": "2023-06-22",
+   "date_label": "22 June 2023",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined J&K Bank Rs 2.5 crore, including for SWIFT operational-controls non-compliance",
+   "claim": "RBI's order dated 22 June 2023 imposed Rs 2.5 crore on Jammu and Kashmir Bank Ltd for non-compliance with directions including 'Time-bound implementation and strengthening of SWIFT-related operational controls' - the IT-security nexus component - alongside non-cyber charges on CRILC large-exposure reporting and Loans & Advances. Grounded in RBI's Statutory Inspection for Supervisory Evaluation (ISE 2021) with reference to financials as on 31 March 2021.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; composite order where only the SWIFT-controls component carries the IT-security nexus.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR458DF65ED25E5754C73892014DD292C3DAB.PDF",
+   "sources": [],
    "updated": "2026-12-26"
   },
   "federal-breachforums-sample-2023-05-01": {
@@ -2158,6 +2349,30 @@
    ],
    "updated": "2026-12-26"
   },
+  "dbs-route-mobile-otp-claim-2021-04-01": {
+   "id": "dbs-route-mobile-otp-claim-2021-04-01",
+   "banks": [
+    "dbs-bank-india-limited"
+   ],
+   "apexes": [
+    "dbs.bank.in"
+   ],
+   "date": "2021-04-01",
+   "date_label": "April 2021",
+   "actor": "Unnamed hacker (claimed)",
+   "type": "data exposure (third-party)",
+   "title": "Hacker claimed vendor Route Mobile leak included DBS Bank India OTP/transaction messages",
+   "claim": "A hacker allegedly compromised servers of cloud-communications vendor Route Mobile and claimed to be selling customer data of its clients; leaked samples reportedly included DBS Bank India customer banking transaction messages and one-time passwords (mobile numbers, transfer amounts, OTPs). DBS Bank India publicly denied any compromise of its own systems, saying leaked authentication messages were short-lived and unusable without customer credentials; Route Mobile said it found no evidence of customer-data impact and hired a third-party auditor. No independent confirmation of the leak ever emerged.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified vendor-side claim; the bank denied its own systems were affected and no leak material was ever validated.",
+   "page": "https://www.freepressjournal.in/business/data-leak-route-mobile-investigating-claims-data-of-tata-communications-bharti-airtel-and-dbs-bank-allegedly-leaked",
+   "sources": [
+    "https://ciso.economictimes.indiatimes.com/news/dbs-bank-says-its-system-not-compromised-leaked-messages-dont-have-sensitive-info/82079878"
+   ],
+   "updated": "2026-12-26"
+  },
   "hdfc-rbi-digital-curbs-2020-12-02": {
    "id": "hdfc-rbi-digital-curbs-2020-12-02",
    "banks": [
@@ -2180,6 +2395,28 @@
    "sources": [
     "https://www.livemint.com/companies/news/hdfc-bank-tells-rbi-there-was-no-cyberattack-on-2-december-11579355726943.html"
    ],
+   "updated": "2026-12-26"
+  },
+  "canara-atm-software-tamper-2020-09-27": {
+   "id": "canara-atm-software-tamper-2020-09-27",
+   "banks": [
+    "canara-bank"
+   ],
+   "apexes": [
+    "canarabank.bank.in"
+   ],
+   "date": "2020-09-27",
+   "date_label": "27 September - 6 October 2020",
+   "actor": "Unknown (probe opened)",
+   "type": "cyber heist",
+   "title": "Rs 8.1 lakh withdrawn at a Canara Bank ATM in Ahmedabad with suspected software tampering",
+   "claim": "Between 27 September and 6 October 2020, unknown persons used three credit cards 81 times at a Canara Bank ATM in Ahmedabad to withdraw Rs 8.1 lakh; the cards had no linked account records, and the bank suspected its ATM software had been interfered with. The branch manager lodged a complaint with the Ahmedabad Cyber Crime Cell, which opened a probe (reported February 2021).",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-complaint-documented; suspected ATM software tampering, outcome of the probe not found in later reporting.",
+   "page": "https://indianexpress.com/article/cities/ahmedabad/probe-begins-into-rs-8-1-lakh-fraud-on-canara-bank-7188779",
+   "sources": [],
    "updated": "2026-12-26"
   },
   "cyble-darkweb-banking-2020-08-15": {
@@ -2386,6 +2623,30 @@
    ],
    "updated": "2026-12-26"
   },
+  "karnatakabank-rbi-swift-penalty-2019-03-08": {
+   "id": "karnatakabank-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "karnataka-bank-limited"
+   ],
+   "apexes": [
+    "karnatakabank.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 January / 25 February 2019",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Karnataka Bank Rs 4 crore (top tier) in the 36-bank SWIFT controls action",
+   "claim": "RBI imposed Rs 4 crore on Karnataka Bank Ltd by orders dated 31 January and 25 February 2019 (press release 2018-2019/2144 of 8 March 2019) for non-compliance with directions on time-bound implementation and strengthening of SWIFT-related operational controls - the bank had delayed implementation of four SWIFT controls. One of 36 banks penalised in the post-PNB-fraud enforcement wave and among the five fined the maximum Rs 4 crore; the bank disclosed the Rs 40 million aggregate penalty to BSE on 4 March 2019.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; maximum-tier penalty in the SWIFT batch.",
+   "page": "https://www.moneylife.in/article/rbi-levies-rs-4crore-fine-on-karnataka-bank-for-delayed-info-on-swift-controls/56512.html",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF"
+   ],
+   "updated": "2026-12-26"
+  },
   "yes-rbi-swift-penalty-2019-03-05": {
    "id": "yes-rbi-swift-penalty-2019-03-05",
    "banks": [
@@ -2453,6 +2714,30 @@
    "page": "https://rbi.org.in/commonman/English/scripts/PressReleases.aspx?Id=2811",
    "sources": [
     "https://economictimes.indiatimes.com/industry/banking/finance/rbi-slaps-rs-1-crore-fine-on-indian-bank-for-violating-cyber-security-norms/articleshow/67040803.cms"
+   ],
+   "updated": "2026-12-26"
+  },
+  "canara-atm-skimming-2018-08-01": {
+   "id": "canara-atm-skimming-2018-08-01",
+   "banks": [
+    "canara-bank"
+   ],
+   "apexes": [
+    "canarabank.bank.in"
+   ],
+   "date": "2018-08-01",
+   "date_label": "Early August 2018",
+   "actor": "Romanian nationals (arrested)",
+   "type": "fraud",
+   "title": "ATM skimming of 300+ cardholders (~Rs 20 lakh) attributed to Canara Bank on secondary sources",
+   "claim": "A mid-2018 ATM attack was widely attributed to Canara Bank in secondary coverage: attackers holding details of 300+ debit-card users skimmed about Rs 20 lakh from roughly 50 accounts, with individual withdrawals of Rs 10,000-40,000; suspects were arrested in New Delhi in early August 2018. Caveat: contemporaneous Reuters reporting (4 August 2018) documents the New Delhi arrests of Romanian nationals with 300+ cardholders' data and about Rs 3 million taken in Kolkata, but does not name Canara Bank - the bank attribution rests on secondary sources.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "The arrests and skimming pattern are documented; the Canara Bank attribution itself is not confirmed by contemporaneous primary reporting.",
+   "page": "https://the420.in/10-major-cyber-attacks-on-indian-companies-that-are-eye-openers-check-the-full-list-here",
+   "sources": [
+    "https://in.investing.com/news/world-news/two-romanian-men-arrested-in-india-for-alleged-hacking-of-atm-accounts-1277273"
    ],
    "updated": "2026-12-26"
   },
@@ -2702,6 +2987,28 @@
    ],
    "updated": "2026-12-26"
   },
+  "canara-defacement-pak-2016-08-02": {
+   "id": "canara-defacement-pak-2016-08-02",
+   "banks": [
+    "canara-bank"
+   ],
+   "apexes": [
+    "canarabank.bank.in"
+   ],
+   "date": "2016-08-02",
+   "date_label": "2 August 2016",
+   "actor": "'Faisal' (Pakistan-based hacker)",
+   "type": "defacement",
+   "title": "Pakistan-based hacker defaced Canara Bank's website and tried to block e-payment services",
+   "claim": "A Pakistan-based hacker using the alias 'Faisal' defaced Canara Bank's website on 2 August 2016, inserting a malicious page and attempting to block some e-payment services. The bank isolated the server, diverted traffic to a standby server, filed an FIR with the cybercrime police, and reported no data loss.",
+   "status": "defacement-verified",
+   "status_label": "Defacement verified",
+   "level": "L4",
+   "verdict": "Contemporaneously reported defacement with bank response documented.",
+   "page": "https://m.economictimes.com/industry/banking/finance/banking/pakistan-hacker-defaced-canara-bank-site-tried-to-block-e-payments/articleshow/53645104.cms",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "kvb-maharashtra-phishing-award-2015-01-01": {
    "id": "kvb-maharashtra-phishing-award-2015-01-01",
    "banks": [
@@ -2873,7 +3180,9 @@
   ],
   "bankofbaroda.bank.in": [
    "bob-5tb-claim-2026-12-25",
+   "bob-digital-outage-2026-12-16",
    "bob-triplex-2026-07-24",
+   "bob-simswap-hc-refund-2026-04-28",
    "upguard-nach-leak-2025-08-26"
   ],
   "csb.bank.in": [
@@ -3012,6 +3321,9 @@
    "icici-sec-20f-ddos-2018-03-31",
    "atm-malware-hitachi-2016-10-01"
   ],
+  "rbl.bank.in": [
+   "rbl-phpinfo-exposure-2026-08-18"
+  ],
   "axis.bank.in": [
    "axis-insider-data-theft-2026-04-01",
    "upguard-nach-leak-2025-08-26",
@@ -3050,8 +3362,18 @@
   "unity.bank.in": [
    "upguard-nach-leak-2025-08-26"
   ],
+  "canarabank.bank.in": [
+   "upguard-nach-leak-2025-08-26",
+   "canara-x-handle-2024-06-22",
+   "canara-atm-software-tamper-2020-09-27",
+   "canara-atm-skimming-2018-08-01",
+   "canara-defacement-pak-2016-08-02"
+  ],
   "kasaragodtown.bank.in": [
    "kasaragod-town-rbi-penalty-2025-08-07"
+  ],
+  "rblbank.bank.in": [
+   "rbl-app-cross-card-display-2025-08-01"
   ],
   "smriti.bank.in": [
    "smriti-nagrik-rbi-penalty-2025-07-23"
@@ -3061,6 +3383,14 @@
   ],
   "hpscb.bank.in": [
    "hpscb-heist-2025-05-11"
+  ],
+  "jkb.bank.in": [
+   "jkb-pahalgam-attacks-foiled-2025-04-23",
+   "jkb-rbi-swift-penalty-2023-06-22"
+  ],
+  "karnatakabank.bank.in": [
+   "karnatakabank-upi-global-recon-2025-02-17",
+   "karnatakabank-rbi-swift-penalty-2019-03-08"
   ],
   "chandrapurdccb.bank.in": [
    "chandrapur-dccb-rtgs-heist-2025-02-07"
@@ -3092,6 +3422,9 @@
   ],
   "kangra.bank.in": [
    "kangra-ucb-cyber-penalty-2024-04-10"
+  ],
+  "dbs.bank.in": [
+   "dbs-route-mobile-otp-claim-2021-04-01"
   ]
  },
  "by_bank": {
@@ -3103,7 +3436,9 @@
   ],
   "bank-of-baroda": [
    "bob-5tb-claim-2026-12-25",
+   "bob-digital-outage-2026-12-16",
    "bob-triplex-2026-07-24",
+   "bob-simswap-hc-refund-2026-04-28",
    "upguard-nach-leak-2025-08-26"
   ],
   "csb-bank-limited": [
@@ -3233,6 +3568,10 @@
    "icici-sec-20f-ddos-2018-03-31",
    "atm-malware-hitachi-2016-10-01"
   ],
+  "rbl-bank-limited": [
+   "rbl-phpinfo-exposure-2026-08-18",
+   "rbl-app-cross-card-display-2025-08-01"
+  ],
   "axis-bank-limited": [
    "axis-insider-data-theft-2026-04-01",
    "upguard-nach-leak-2025-08-26",
@@ -3268,6 +3607,13 @@
   "unity-small-finance-bank-limited": [
    "upguard-nach-leak-2025-08-26"
   ],
+  "canara-bank": [
+   "upguard-nach-leak-2025-08-26",
+   "canara-x-handle-2024-06-22",
+   "canara-atm-software-tamper-2020-09-27",
+   "canara-atm-skimming-2018-08-01",
+   "canara-defacement-pak-2016-08-02"
+  ],
   "kasaragod-co-operative-town-bank-no-970": [
    "kasaragod-town-rbi-penalty-2025-08-07"
   ],
@@ -3279,6 +3625,14 @@
   ],
   "the-himachal-pradesh-state-co-operative-bank-ltd": [
    "hpscb-heist-2025-05-11"
+  ],
+  "jammu-kashmir-bank-limited": [
+   "jkb-pahalgam-attacks-foiled-2025-04-23",
+   "jkb-rbi-swift-penalty-2023-06-22"
+  ],
+  "karnataka-bank-limited": [
+   "karnatakabank-upi-global-recon-2025-02-17",
+   "karnatakabank-rbi-swift-penalty-2019-03-08"
   ],
   "chandrapur-district-central-co-operative-bank": [
    "chandrapur-dccb-rtgs-heist-2025-02-07"
@@ -3310,6 +3664,9 @@
   ],
   "kangra-co-operative-bank": [
    "kangra-ucb-cyber-penalty-2024-04-10"
+  ],
+  "dbs-bank-india-limited": [
+   "dbs-route-mobile-otp-claim-2021-04-01"
   ]
  },
  "bank_tickers": {
@@ -3337,6 +3694,11 @@
    "symbol": "MAHABANK",
    "isin": "INE457A01014",
    "nse_name": "Bank of Maharashtra"
+  },
+  "canara-bank": {
+   "symbol": "CANBK",
+   "isin": "INE476A01022",
+   "nse_name": "Canara Bank"
   },
   "central-bank-of-india": {
    "symbol": "CENTRALBK",
@@ -3398,6 +3760,16 @@
    "isin": "INE095A01012",
    "nse_name": "IndusInd Bank Limited"
   },
+  "jammu-kashmir-bank-limited": {
+   "symbol": "J&KBANK",
+   "isin": "INE168A01041",
+   "nse_name": "The Jammu & Kashmir Bank Limited"
+  },
+  "karnataka-bank-limited": {
+   "symbol": "KTKBANK",
+   "isin": "INE614B01018",
+   "nse_name": "The Karnataka Bank Limited"
+  },
   "karur-vysya-bank-limited": {
    "symbol": "KARURVYSYA",
    "isin": "INE036D01028",
@@ -3417,6 +3789,11 @@
    "symbol": "PSB",
    "isin": "INE608A01012",
    "nse_name": "Punjab & Sind Bank"
+  },
+  "rbl-bank-limited": {
+   "symbol": "RBLBANK",
+   "isin": "INE976G01028",
+   "nse_name": "RBL Bank Limited"
   },
   "state-bank-of-india": {
    "symbol": "SBIN",
