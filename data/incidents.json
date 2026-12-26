@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 217,
-  "banks": 108,
-  "apexes": 124
+  "incidents": 219,
+  "banks": 112,
+  "apexes": 128
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -277,6 +277,36 @@
    "sources": [
     "https://www.psuconnect.in/bank-news/bank-of-india-flags-mobile-app-breach-attempt-in-uganda-are-domestic-ops-safe/69799",
     "https://cxojunction.com/news/bank-of-india-reports-second-cyber-incident-in-three-days-as-overseas-banking-security-comes-under-focus"
+   ],
+   "updated": "2026-12-26"
+  },
+  "rajasthan-cbs-one-rupee-test-transactions-2026-12-21": {
+   "id": "rajasthan-cbs-one-rupee-test-transactions-2026-12-21",
+   "banks": [
+    "ajmer-central-co-operative-bank",
+    "central-co-operative-bank-bikaner",
+    "baran-kendriya-sahakari-bank-baran"
+   ],
+   "apexes": [
+    "ajmerccb.bank.in",
+    "dccbbikaner.bank.in",
+    "baranccb.bank.in"
+   ],
+   "date": "2026-12-21",
+   "date_label": "Transactions occurred Mon-Tue of the week before 24 Dec 2026 reporting; exact dates not disclosed",
+   "actor": "Unknown",
+   "type": "unauthorised test transactions in shared core-banking system",
+   "title": "Re 1 debit and credit transactions pushed through three Rajasthan DCCBs' shared TCS-hosted CBS",
+   "claim": "Suspected attackers executed successful unauthorised Re 1 debit and Re 1 credit transactions at two branches each of Bikaner, Ajmer and Baran central co-operative banks (six branches in all) in the week before 24 Dec 2026, apparently testing access to the core banking system. All three banks run their CBS on TCS infrastructure with the state Financial Inclusion Gateway, under the central control of Rajasthan State Co-operative Bank (the Jaipur-based apex bank). No financial loss was reported; initial investigation reportedly indicates the transactions were security probes of the banking system rather than fund theft. The three banks' managements reported the activity to the apex bank and to TCS; neither has publicly commented. Reporting is by First India News (named reporter) and Hindi cooperative-sector press citing unnamed official sources; no bank, apex-bank, TCS or CERT-In confirmation yet. Rajasthan DCCBs' shared-apex CBS architecture means the exposure is a state-stack concern, not three isolated incidents.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Named-reporter press coverage of a confirmed-transaction probe; no bank, apex, vendor or regulator confirmation yet; investigation ongoing.",
+   "page": "https://firstindianews.com/news/rajasthan-cooperative-banks-cyber-attack-rs-1-transactions-six-bank-branches-targeted-1798180326",
+   "sources": [
+    "https://firstindianews.com/news/rajasthan-cooperative-banks-cyber-attack-rs-1-transactions-six-bank-branches-targeted-1798180326",
+    "https://mukhpatra.in/cyberattacks-on-three-cooperative-banks-in-rajasthan",
+    "https://x.com/1stIndiaNews/status/2136341897836957857"
    ],
    "updated": "2026-12-26"
   },
@@ -1888,6 +1918,33 @@
    "verdict": "Unverified listing from a serial repackager.",
    "page": "https://crawler.darkeye.io/breach/database-world-roc-icici-bank-etoll-fastag-databaserar-2993dc78de86",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "karimnagar-dccb-domain-spam-injection-2025-02-27": {
+   "id": "karimnagar-dccb-domain-spam-injection-2025-02-27",
+   "banks": [
+    "karimnagar-district-co-operative-central-bank"
+   ],
+   "apexes": [
+    "karimnagardccb.bank.in"
+   ],
+   "date": "2025-02-27",
+   "date_label": "Earliest indexed spam post 27 Feb 2025; spam posts indexed Feb-Apr 2025; injection date and cause (hosting compromise vs post-lapse domain activity) unestablished; domain now serves a parked lander",
+   "actor": "Unknown (SEO-spam injector)",
+   "type": "website SEO-spam injection",
+   "title": "SEO-spam posts served on the bank's own former official domain karimnagardccb.org",
+   "claim": "Spam posts - German ghostwriting promotion (27 Feb 2025) and French online-casino promotion (29 Apr 2025) - were indexed on karimnagardccb.org, the bank's own former official website domain, rendered inside the bank's genuine Mavensoft-developed WordPress theme with the bank's own menus (Cyber Security, RTGS-NEFT, UPI, PACS), footer and Sikhwadi head-office contact details. The bank itself had listed karimnagardccb.org as its website (Facebook post, Nov 2024) and used the krmrdccb.org mail domain. No customer-data exposure was evidenced. By 26 Dec 2026 the spam URLs return 404 within the bank's theme, the domain serves a parked lander, and whether this was a compromise of the bank's hosting or activity after domain lapse is not established; the bank now operates on karimnagardccb.bank.in.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Spam URLs under the bank's own domain and theme confirmed via search-index captures in two independent reviews; content since removed (404); cause and attribution unestablished.",
+   "page": "https://karimnagardccb.org/2025/04/29/ce-qui-est-juste-a-propos-de-meilleurs-casinos-en-ligne-francais",
+   "sources": [
+    "https://karimnagardccb.org/2025/02/27/was-konnte-ghostwriting-osterreich-tun-um-sie-zum-wechsel-zu-bewegen",
+    "https://karimnagardccb.org/2025/04/29/ce-qui-est-juste-a-propos-de-meilleurs-casinos-en-ligne-francais",
+    "https://karimnagardccb.org/2026-nissan-navara-2",
+    "https://www.facebook.com/KarimnagarDistrictCoopCentralBankLtd/posts/address-the-karimnagar-districtcooperative-central-banksikhwadi-opp-i-town-polic/1112142664252973"
+   ],
    "updated": "2026-12-26"
   },
   "karnatakabank-upi-global-recon-2025-02-17": {
@@ -5433,6 +5490,15 @@
   "punjabandsind.bank.in": [
    "punjab-sind-attempt-2026-12-22"
   ],
+  "ajmerccb.bank.in": [
+   "rajasthan-cbs-one-rupee-test-transactions-2026-12-21"
+  ],
+  "dccbbikaner.bank.in": [
+   "rajasthan-cbs-one-rupee-test-transactions-2026-12-21"
+  ],
+  "baranccb.bank.in": [
+   "rajasthan-cbs-one-rupee-test-transactions-2026-12-21"
+  ],
   "indianbank.bank.in": [
    "indian-bank-bot-attack-2026-12-19",
    "indianbank-rbi-swift-penalty-2019-03-08",
@@ -5678,6 +5744,9 @@
   "jkb.bank.in": [
    "jkb-pahalgam-attacks-foiled-2025-04-23",
    "jkb-rbi-swift-penalty-2023-06-22"
+  ],
+  "karimnagardccb.bank.in": [
+   "karimnagar-dccb-domain-spam-injection-2025-02-27"
   ],
   "karnatakabank.bank.in": [
    "karnatakabank-upi-global-recon-2025-02-17",
@@ -5947,6 +6016,15 @@
    "punjab-sind-attempt-2026-12-22",
    "psb-rbi-cyber-penalty-2021-07-02"
   ],
+  "ajmer-central-co-operative-bank": [
+   "rajasthan-cbs-one-rupee-test-transactions-2026-12-21"
+  ],
+  "central-co-operative-bank-bikaner": [
+   "rajasthan-cbs-one-rupee-test-transactions-2026-12-21"
+  ],
+  "baran-kendriya-sahakari-bank-baran": [
+   "rajasthan-cbs-one-rupee-test-transactions-2026-12-21"
+  ],
   "indian-bank": [
    "indian-bank-bot-attack-2026-12-19",
    "indianbank-rbi-swift-penalty-2019-03-08",
@@ -6165,6 +6243,9 @@
   "jammu-kashmir-bank-limited": [
    "jkb-pahalgam-attacks-foiled-2025-04-23",
    "jkb-rbi-swift-penalty-2023-06-22"
+  ],
+  "karimnagar-district-co-operative-central-bank": [
+   "karimnagar-dccb-domain-spam-injection-2025-02-27"
   ],
   "karnataka-bank-limited": [
    "karnatakabank-upi-global-recon-2025-02-17",
