@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-25",
  "counts": {
-  "incidents": 36,
-  "banks": 27,
-  "apexes": 31
+  "incidents": 45,
+  "banks": 35,
+  "apexes": 39
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -127,6 +127,31 @@
     "https://www.kalkine.co.in/article/announcements/punjab-sind-bank-nsepsb-what-did-it-disclose-about-a-cyber-security-incident"
    ],
    "updated": "2026-12-25"
+  },
+  "boi-uganda-app-2026-12-21": {
+   "id": "boi-uganda-app-2026-12-21",
+   "banks": [
+    "bank-of-india"
+   ],
+   "apexes": [
+    "bankofindia.bank.in"
+   ],
+   "date": "2026-12-21",
+   "date_label": "21 Dec 2026",
+   "actor": "Unknown",
+   "type": "attempted intrusion",
+   "title": "Uganda subsidiary's mobile app hit by unauthorised access attempt \u2014 DMZ suspended",
+   "claim": "Bank of India's 21 Dec 2026 exchange filing (ref HO:IRC:SVM:2026-27:333) reported an unauthorised access attempt on the mobile application of its wholly owned subsidiary Bank of India (Uganda) Limited. The bank temporarily suspended the Uganda mobile banking DMZ and began examining system logs; it said domestic operations, financial performance and business continuity were unaffected. The filing came two days after a similar attempt on its Kenya mobile app.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed attempted access; scope and whether any data was reached are undisclosed.",
+   "page": "https://www.businesstoday.in/industry/banks/story/bank-of-india-flags-another-security-incident-suspends-uganda-mobile-banking-dmz-574842-2026-12-21",
+   "sources": [
+    "https://www.psuconnect.in/bank-news/bank-of-india-flags-mobile-app-breach-attempt-in-uganda-are-domestic-ops-safe/69799",
+    "https://cxojunction.com/news/bank-of-india-reports-second-cyber-incident-in-three-days-as-overseas-banking-security-comes-under-focus"
+   ],
+   "updated": "2026-12-26"
   },
   "indian-bank-bot-attack-2026-12-19": {
    "id": "indian-bank-bot-attack-2026-12-19",
@@ -528,6 +553,57 @@
    ],
    "updated": "2026-12-26"
   },
+  "bhavnagar-dccb-cbs-hack-2026-03-08": {
+   "id": "bhavnagar-dccb-cbs-hack-2026-03-08",
+   "banks": [
+    "bhavnagar-district-co-operative-bank"
+   ],
+   "apexes": [
+    "bhavnagar.bank.in"
+   ],
+   "date": "2026-03-08",
+   "date_label": "8\u20139 Mar 2026",
+   "actor": "Unknown (syndicate dubbed Solar Spider; 4 arrested, later reports say 10)",
+   "type": "cyber heist",
+   "title": "Core-banking software flaw used to create \u20b97.34 crore of fake balances",
+   "claim": "On Sunday 8 Mar 2026, while the bank was closed, attackers exploited a flaw in the bank's core banking software: they took four dormant accounts, changed their registered mobile numbers, inflated balances to \u20b91\u20132 crore each (about \u20b97.35 crore in all) and pushed roughly 1,170 NEFT transfers through four branches (Sidsar, Subhashnagar, Bharatnagar and Talaja). Staff saw the abnormal volume around 10am on 9 Mar and shut the system. Gujarat CID's Cyber Centre of Excellence arrested four people in April 2026 (total later reported at 10) and said \u20b92.04 crore was frozen; police suspect the same software flaw affected 14\u201315 other banks and link the case to a syndicate they call Solar Spider.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police FIR, arrests and CID statements confirm the fraud; the software fault and wider 14\u201315 bank exposure are allegations under investigation.",
+   "page": "https://deshgujarat.com/2026/03/11/bhavnagar-district-cooperative-bank-suspends-operations-after-rs-7-crore-cyber-fraud",
+   "sources": [
+    "https://www.indiancooperative.com/co-op-news-snippets/rs-7-34-cr-cyberfraud-at-bhavnagar-co-op-bank-4-arrested",
+    "https://www.ahmedabadmirror.com/rs-734-cr-bhavnagar-co-op-bank-hacking-case-police-arrest-three-more/81917561.html",
+    "https://ministryofcyberaffairs.com/news/cooperative-bank-hacking-case-gujarat-police-makes-several-arrests-3606be6b-ec3c-4769-bb6c-711b623ab374"
+   ],
+   "updated": "2026-12-26"
+  },
+  "makarpura-rbi-penalty-2025-09-22": {
+   "id": "makarpura-rbi-penalty-2025-09-22",
+   "banks": [
+    "makarpura-industrial-estate-co-operative-bank"
+   ],
+   "apexes": [
+    "miecb.bank.in"
+   ],
+   "date": "2025-09-22",
+   "date_label": "22 Sep 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Makarpura Industrial Estate Co-operative Bank \u20b92 lakh for cyber-control and KYC lapses",
+   "claim": "RBI order dated 22 Sep 2025 (announced 25 Sep 2025) imposed a \u20b92 lakh penalty on Makarpura Industrial Estate Co-operative Bank Ltd., Vadodara, for non-compliance with KYC directions and the Basic and Comprehensive Cyber Security Frameworks for UCBs. RBI found the bank failed to carry out periodic risk-categorisation reviews of certain accounts every six months and failed to implement certain cyber security controls.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; one of a run of UCB penalties for cyber-framework and KYC breaches.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1171C57E04A6144E4215B72EB14AAA9054AE.PDF",
+   "sources": [
+    "https://www.rbi.org.in/commonman/Upload/English/PressRelease/PDFs/PR1171EN25092025.pdf",
+    "https://deshgujarat.com/2025/09/26/rbi-imposes-%E2%82%B92-lakh-penalty-on-cooperative-bank-in-vadodara"
+   ],
+   "updated": "2026-12-26"
+  },
   "bharat-coop-cyber-reporting-penalty-2025-09-17": {
    "id": "bharat-coop-cyber-reporting-penalty-2025-09-17",
    "banks": [
@@ -587,6 +663,74 @@
     "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents"
    ],
    "updated": "2026-12-25"
+  },
+  "kasaragod-town-rbi-penalty-2025-08-07": {
+   "id": "kasaragod-town-rbi-penalty-2025-08-07",
+   "banks": [
+    "kasaragod-co-operative-town-bank-no-970"
+   ],
+   "apexes": [
+    "kasaragodtown.bank.in"
+   ],
+   "date": "2025-08-07",
+   "date_label": "7 Aug 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Kasaragod Co-operative Town Bank \u20b91 lakh over exposure and cyber-framework lapses",
+   "claim": "RBI order dated 7 Aug 2025 imposed a \u20b91 lakh penalty on The Kasaragod Co-operative Town Bank Limited, Kasaragod, Kerala, for non-compliance with directions on exposure limits for UCBs and the Comprehensive and Basic Cyber Security Frameworks for UCBs. RBI's release did not detail the individual cyber-security charges.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; cyber-security framework breach is among the cited directions.",
+   "page": "https://www.fintechbiznews.com/govtregulators/rbi-penalizes-4-coop-banks-1-hfc-fine-rs7-lakh",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "smriti-nagrik-rbi-penalty-2025-07-23": {
+   "id": "smriti-nagrik-rbi-penalty-2025-07-23",
+   "banks": [
+    "smriti-nagrik-sahakari-bank"
+   ],
+   "apexes": [
+    "smriti.bank.in"
+   ],
+   "date": "2025-07-23",
+   "date_label": "23 Jul 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Smriti Nagrik Sahakari Bank \u20b92.50 lakh for cyber-control and KYC lapses",
+   "claim": "RBI order dated 23 Jul 2025 (announced 28 Jul 2025) imposed a \u20b92.50 lakh penalty on Smriti Nagrik Sahakari Bank Maryadit, Mandsaur (Madhya Pradesh), for failing to implement certain cyber security controls under the Comprehensive Cyber Security Framework for UCBs and to carry out periodic KYC updation of certain customers.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; cyber-control and KYC failures cited.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR79508FEF6CC46924416857FE4F2B040DCED.PDF",
+   "sources": [
+    "https://www.fintechbiznews.com/govtregulators/rbi-penalizes-2-coop-banks-fine-rs35-lakh"
+   ],
+   "updated": "2026-12-26"
+  },
+  "chhani-nagrik-rbi-penalty-2025-06-30": {
+   "id": "chhani-nagrik-rbi-penalty-2025-06-30",
+   "banks": [
+    "shri-chhani-nagrik-sahakari-bank"
+   ],
+   "apexes": [
+    "chhaninagrik.bank.in"
+   ],
+   "date": "2025-06-30",
+   "date_label": "30 Jun 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Shri Chhani Nagrik Sahakari Bank \u20b94 lakh over unauthorised-transaction reporting and cyber controls",
+   "claim": "RBI order dated 30 Jun 2025 (announced 3 Jul 2025) imposed a \u20b94 lakh penalty on Shree Chhani Nagarik Sahakari Bank Limited, Vadodara, for non-compliance with KYC directions, 'Customer Protection \u2013 Limiting Liability of Customers of Co-operative Banks in Unauthorised Electronic Banking Transactions', and the cyber security frameworks for UCBs. Sustained charges: no periodic risk-categorisation review of certain accounts, no 24x7 multi-channel access for customers to report unauthorised electronic banking transactions, and failure to implement certain cyber security controls.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; charges cover consumer reporting channels for unauthorised transactions and cyber controls.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR646D78AAF63499D4C5B8584EAB1EE1E5F62.PDF",
+   "sources": [],
+   "updated": "2026-12-26"
   },
   "pnb-ddos-claim-2025-05-16": {
    "id": "pnb-ddos-claim-2025-05-16",
@@ -736,6 +880,30 @@
    ],
    "updated": "2026-12-26"
   },
+  "prime-coop-rbi-penalty-2024-12-26": {
+   "id": "prime-coop-rbi-penalty-2024-12-26",
+   "banks": [
+    "prime-co-operative-bank"
+   ],
+   "apexes": [
+    "prime.bank.in"
+   ],
+   "date": "2024-12-26",
+   "date_label": "26 Dec 2024",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Prime Co-operative Bank \u20b94 lakh over unauthorised-transaction reporting and cyber controls",
+   "claim": "RBI order dated 26 Dec 2024 (announced 30 Dec 2024) imposed a \u20b94 lakh penalty on The Prime Co-operative Bank Ltd., Surat, for non-compliance with 'Customer Protection \u2013 Limiting Liability of Customers of Co-operative Banks in Unauthorised Electronic Banking Transactions' and the cyber security frameworks for UCBs. RBI found the bank did not provide SMS, email and toll-free facilities for reporting unauthorised electronic banking transactions, did not enable an instant response option to alerts in FY 2022-23, and did not implement certain cyber security controls.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; charges cover consumer reporting channels for unauthorised transactions and cyber controls.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1814523D1CA7500C4392AFF45F964B103EE4.PDF",
+   "sources": [
+    "https://www.rbi.org.in/commonman/english/Scripts/PressReleases.aspx?Id=3709"
+   ],
+   "updated": "2026-12-26"
+  },
   "federal-bashe-claim-2024-12-19": {
    "id": "federal-bashe-claim-2024-12-19",
    "banks": [
@@ -760,6 +928,30 @@
     "https://cyberdefence24.pl/cyberbezpieczenstwo/ponad-600-tysiecy-rekordow-wycieklo-z-indyjskiego-banku"
    ],
    "updated": "2026-12-25"
+  },
+  "upscb-heist-2024-10-15": {
+   "id": "upscb-heist-2024-10-15",
+   "banks": [
+    "uttar-pradesh-state-co-operative-bank-limited"
+   ],
+   "apexes": [
+    "upscb.bank.in"
+   ],
+   "date": "2024-10-15",
+   "date_label": "15\u201316 Oct 2024",
+   "actor": "Unknown (five arrested, including two state government employees)",
+   "type": "cyber heist",
+   "title": "Server hack and RTGS transfers \u2014 police probe \u20b9146 crore fraud",
+   "claim": "An FIR filed on 16 Oct 2024 by the bank's assistant general manager at Lucknow's cyber crime police station alleged \u20b9146 crore moved through RTGS from seven accounts of district cooperative banks opened unauthorisedly. Investigators said the server at the bank's Hazratganj, Lucknow office was hacked, with the user IDs and passwords of the manager and cashier used; funds went to accounts in ICICI and HDFC banks. UP STF arrested five people including two state government employees. Reports conflict on how much actually left: an RBI alert on the abnormal volume led the bank to freeze or return part of the transfers, while the FIR's \u20b9146 crore figure was the alleged attempted amount.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police FIR and arrests establish a server breach and alleged transfer attempt; the exact loss and recovery are unconfirmed.",
+   "page": "https://www.hindustantimes.com/cities/lucknow-news/2-up-govt-employees-among-5-held-for-cheating-bank-of-rs-146-cr-101667322321593.html",
+   "sources": [
+    "https://www.indiancooperative.com/co-op-news-snippets/cyber-heist-foiled-at-up-cooperative-bank"
+   ],
+   "updated": "2026-12-26"
   },
   "bom-rbi-penalty-2024-08-08": {
    "id": "bom-rbi-penalty-2024-08-08",
@@ -832,6 +1024,31 @@
     "https://indianexpress.com/article/cities/delhi/nigerian-national-4-cyber-fraudsters-noida-drew-off-16-crore-nainital-bank-9958093"
    ],
    "updated": "2026-12-25"
+  },
+  "sutex-rbi-penalty-2024-04-26": {
+   "id": "sutex-rbi-penalty-2024-04-26",
+   "banks": [
+    "sutex-co-operative-bank"
+   ],
+   "apexes": [
+    "sutex.bank.in"
+   ],
+   "date": "2024-04-26",
+   "date_label": "26 Apr 2024",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Sutex Co-operative Bank \u20b95 lakh; mobile app VA/PT not done on time",
+   "claim": "RBI order dated 26 Apr 2024 (announced 16 May 2024) imposed a \u20b95 lakh penalty on The Sutex Co-operative Bank Ltd., Surat, for non-compliance with the Comprehensive Cyber Security Framework for UCBs and rules on penal charges for inoperative accounts. RBI found the bank did not conduct vulnerability assessment (VA) and penetration testing (PT) of its internet-facing mobile application at the prescribed periodicity and levied penal charges for minimum-balance non-maintenance in inoperative accounts.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the cyber charge is failure to perform periodic VA/PT of the mobile app.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR316THESUTEXC9EB726068134CD0B2768228E1E2B622.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR316ENG16052024.pdf",
+    "https://www.moneycontrol.com/news/business/rbi-imposes-monetary-penalty-on-2-co-operative-banks-for-rule-violations-2-12724205.html"
+   ],
+   "updated": "2026-12-26"
   },
   "icici-card-mapping-2024-04-25": {
    "id": "icici-card-mapping-2024-04-25",
@@ -919,6 +1136,7 @@
   ],
   "bankofindia.bank.in": [
    "boi-universal-app-2026-12-24",
+   "boi-uganda-app-2026-12-21",
    "boi-kenya-app-2026-12-19"
   ],
   "psb.bank.in": [
@@ -975,6 +1193,12 @@
   "ubi.bank.in": [
    "ubi-rbi-penalty-2026-03-23"
   ],
+  "bhavnagar.bank.in": [
+   "bhavnagar-dccb-cbs-hack-2026-03-08"
+  ],
+  "miecb.bank.in": [
+   "makarpura-rbi-penalty-2025-09-22"
+  ],
   "bharat.bank.in": [
    "bharat-coop-cyber-reporting-penalty-2025-09-17"
   ],
@@ -996,6 +1220,15 @@
   "unity.bank.in": [
    "upguard-nach-leak-2025-08-26"
   ],
+  "kasaragodtown.bank.in": [
+   "kasaragod-town-rbi-penalty-2025-08-07"
+  ],
+  "smriti.bank.in": [
+   "smriti-nagrik-rbi-penalty-2025-07-23"
+  ],
+  "chhaninagrik.bank.in": [
+   "chhani-nagrik-rbi-penalty-2025-06-30"
+  ],
   "hpscb.bank.in": [
    "hpscb-heist-2025-05-11"
   ],
@@ -1005,14 +1238,23 @@
   "bellarydcc.bank.in": [
    "bellary-dccb-rtgs-heist-2025-01-10"
   ],
+  "prime.bank.in": [
+   "prime-coop-rbi-penalty-2024-12-26"
+  ],
   "federal.bank.in": [
    "federal-bashe-claim-2024-12-19"
+  ],
+  "upscb.bank.in": [
+   "upscb-heist-2024-10-15"
   ],
   "indusind.bank.in": [
    "indusind-mule-heist-2024-07-19"
   ],
   "nainitalbank.bank.in": [
    "nainital-heist-2024-07-10"
+  ],
+  "sutex.bank.in": [
+   "sutex-rbi-penalty-2024-04-26"
   ],
   "kangra.bank.in": [
    "kangra-ucb-cyber-penalty-2024-04-10"
@@ -1029,6 +1271,7 @@
   ],
   "bank-of-india": [
    "boi-universal-app-2026-12-24",
+   "boi-uganda-app-2026-12-21",
    "boi-kenya-app-2026-12-19"
   ],
   "punjab-sind-bank": [
@@ -1076,6 +1319,12 @@
   "union-bank-of-india": [
    "ubi-rbi-penalty-2026-03-23"
   ],
+  "bhavnagar-district-co-operative-bank": [
+   "bhavnagar-dccb-cbs-hack-2026-03-08"
+  ],
+  "makarpura-industrial-estate-co-operative-bank": [
+   "makarpura-rbi-penalty-2025-09-22"
+  ],
   "bharat-co-operative-bank": [
    "bharat-coop-cyber-reporting-penalty-2025-09-17"
   ],
@@ -1094,6 +1343,15 @@
   "unity-small-finance-bank-limited": [
    "upguard-nach-leak-2025-08-26"
   ],
+  "kasaragod-co-operative-town-bank-no-970": [
+   "kasaragod-town-rbi-penalty-2025-08-07"
+  ],
+  "smriti-nagrik-sahakari-bank": [
+   "smriti-nagrik-rbi-penalty-2025-07-23"
+  ],
+  "shri-chhani-nagrik-sahakari-bank": [
+   "chhani-nagrik-rbi-penalty-2025-06-30"
+  ],
   "the-himachal-pradesh-state-co-operative-bank-ltd": [
    "hpscb-heist-2025-05-11"
   ],
@@ -1103,14 +1361,23 @@
   "bellary-district-co-operative-central-bank": [
    "bellary-dccb-rtgs-heist-2025-01-10"
   ],
+  "prime-co-operative-bank": [
+   "prime-coop-rbi-penalty-2024-12-26"
+  ],
   "federal-bank-limited": [
    "federal-bashe-claim-2024-12-19"
+  ],
+  "uttar-pradesh-state-co-operative-bank-limited": [
+   "upscb-heist-2024-10-15"
   ],
   "indusind-bank-limited": [
    "indusind-mule-heist-2024-07-19"
   ],
   "nainital-bank-limited": [
    "nainital-heist-2024-07-10"
+  ],
+  "sutex-co-operative-bank": [
+   "sutex-rbi-penalty-2024-04-26"
   ],
   "kangra-co-operative-bank": [
    "kangra-ucb-cyber-penalty-2024-04-10"
