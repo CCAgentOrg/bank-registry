@@ -2,5 +2,41 @@
  "schema": 1,
  "updated": "2026-12-26",
  "description": "Per-bank deep public-record sweep state (docs/deep-research.md): which banks have had an exhaustive all-time sweep for cyber incidents and cyber-nexus penalties, when, at what depth, and how many findings it added to the ledger. Consumed by build_incidents.py (clean-page status) and build_kundli.py (incidents card zero-state).",
- "banks": {}
+ "banks": {
+  "hdfc-bank-limited": {
+   "swept": "2026-12-26",
+   "tier": "T1",
+   "batch": 1,
+   "searches": 20,
+   "findings": 9
+  },
+  "icici-bank-limited": {
+   "swept": "2026-12-26",
+   "tier": "T1",
+   "batch": 1,
+   "searches": 19,
+   "findings": 6
+  },
+  "state-bank-of-india": {
+   "swept": "2026-12-26",
+   "tier": "T1",
+   "batch": 1,
+   "searches": 20,
+   "findings": 5
+  },
+  "axis-bank-limited": {
+   "swept": "2026-12-26",
+   "tier": "T1",
+   "batch": 1,
+   "searches": 26,
+   "findings": 9
+  },
+  "kotak-mahindra-bank-limited": {
+   "swept": "2026-12-26",
+   "tier": "T1",
+   "batch": 1,
+   "searches": 14,
+   "findings": 4
+  }
+ }
 }

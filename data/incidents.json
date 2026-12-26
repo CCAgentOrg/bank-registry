@@ -7,7 +7,7 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 45,
+  "incidents": 78,
   "banks": 35,
   "apexes": 39
  },
@@ -304,14 +304,17 @@
    "actor": "MeduzaLocker",
    "type": "leak-claim",
    "title": "MeduzaLocker lists \"Kotak\" \u2014 474 emails claimed",
-   "claim": "MeduzaLocker listed \"Kotak\" on its Tor leak site claiming 474 extracted emails from kotak.com \u2014 no ransom figure, no data size. The listing was read in demo mode (10 of 99 sheets); the visible sample is import/export compliance paperwork, not bank records. No bank, regulator or media confirmation as of 8 Dec. A separate 2023 Clop listing named kotaklife.com (Kotak Life insurance, a different regulated entity).",
+   "claim": "MeduzaLocker listed \"Kotak\" on its Tor leak site claiming 474 extracted emails from kotak.com \u2014 no ransom figure, no data size. The listing was read in demo mode (10 of 99 sheets); the visible sample is import/export compliance paperwork, not bank records. No bank, regulator or media confirmation as of 8 Dec. A separate 2023 Clop listing named kotaklife.com (Kotak Life insurance, a different regulated entity). On 9 Dec 2026 the actor Bavacai re-listed 'Kotak' on its leak site with figures identical to the MeduzaLocker listing (474 emails, kotak.com) - assessed as the same underlying claim re-listed by a different brand.",
    "status": "under-verification",
    "status_label": "Under verification",
    "level": "L1",
-   "verdict": "Claim captured on our bench; sample shape suggests an EXIM mailbox, not a bank database.",
+   "verdict": "Claim captured on our bench; sample shape suggests an EXIM mailbox, not a bank database. Bavacai's 9 Dec 2026 re-listing repeats the identical figures, reinforcing the single-claim reading.",
    "page": "https://cyber.cashlessconsumer.in/pages/kotak-medusalocker.html",
-   "sources": [],
-   "updated": "2026-12-08"
+   "sources": [
+    "https://dexpose.io/bavacai-strikes-kotak/",
+    "https://galaxywarden.com/blog/breach/kotak-bavacai-2026-12"
+   ],
+   "updated": "2026-12-26"
   },
   "cubl-neft-2026-11-16": {
    "id": "cubl-neft-2026-11-16",
@@ -384,6 +387,30 @@
    "page": "https://the420.in/gujarat-yes-bank-cyber-fraud-without-otp",
    "sources": [
     "https://timesofindia.indiatimes.com/city/rajkot/without-otp-8-4cr-siphoned-off-from-logistics-firms-account/articleshow/135645222.cms"
+   ],
+   "updated": "2026-12-26"
+  },
+  "hdfc-puducherry-salary-theft-2026-11-05": {
+   "id": "hdfc-puducherry-salary-theft-2026-11-05",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2026-11-05",
+   "date_label": "Early November 2026",
+   "actor": "Arrested gang (police case)",
+   "type": "unauthorised transfers",
+   "title": "About Rs 8.84 crore of salary funds drained from Puducherry dental college's HDFC Bank account",
+   "claim": "About Rs 8.84 crore of salary funds was drained from the Puducherry Government Dental College's account with HDFC Bank within hours through unauthorised transfers in early November 2026; a cyber-crime case was registered, the bank's technical team collected system logs (17 November), about Rs 2.66-4 crore was frozen or recovered, and about a dozen arrests were reported through 18 December 2026.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-confirmed unauthorised transfers; investigation focused on how transfer credentials/limits were compromised. Recovery partial.",
+   "page": "https://www.thehindu.com/news/cities/puducherry/rs-884-crore-drained-from-dental-college-hdfc-bank-account/article71711614.ece",
+   "sources": [
+    "https://www.livemint.com/news/india/puducherry-dental-college-hdfc-bank-fraud-rs-8-84-crore-salary-funds-11797674377954.html"
    ],
    "updated": "2026-12-26"
   },
@@ -485,6 +512,100 @@
    ],
    "updated": "2026-12-26"
   },
+  "hdfc-tn-rural-sna-theft-2026-10-12": {
+   "id": "hdfc-tn-rural-sna-theft-2026-10-12",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2026-10-12",
+   "date_label": "12-30 October 2026",
+   "actor": "Unknown (police investigation; arrests reported)",
+   "type": "unauthorised transfers",
+   "title": "Rs 22.3 crore siphoned from Tamil Nadu rural-development single nodal account held at HDFC Bank",
+   "claim": "Rs 22,30,04,879 was siphoned from the Tamil Nadu Directorate of Rural Development and Panchayat Raj single nodal account at HDFC Bank's CIT Nagar (Chennai) branch through 46 unauthorised debits (12-30 October 2026), made using block-development-office maker/checker credentials through a third-party portal (squareuplive.com/rdprd) built by Lead Winner Corp, with funds laundered through mule accounts. TN police registered cases and made arrests; recovery efforts continued.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-confirmed theft via compromised government-side credentials on a third-party payment portal; the bank's core systems were not reported breached. We had independently archived the squareuplive portal earlier in 2026.",
+   "page": "https://www.thehindu.com/news/national/tamil-nadu/rural-development-department-funds-siphoned-off-via-single-nodal-account/article71686118.ece",
+   "sources": [
+    "https://www.etvbharat.com/en/!state/tamil-nadu/rs-223-crore-rural-development-funds-siphoned-off-from-hdfc-bank-account-enn26112300236"
+   ],
+   "updated": "2026-12-26"
+  },
+  "icici-nbfc-api-theft-2026-10-08": {
+   "id": "icici-nbfc-api-theft-2026-10-08",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2026-10-08",
+   "date_label": "8-9 October 2026",
+   "actor": "Attackers (police complaint; unnamed)",
+   "type": "unauthorised transfers (API)",
+   "title": "Attackers abused an NBFC disbursal API link to ICICI Bank, stealing about Rs 17 crore",
+   "claim": "Per a police complaint reviewed by Reuters, attackers compromised the API link used to send loan-disbursal instructions to ICICI Bank and triggered over 700 unauthorised instant transfers from the accounts of two Mumbai-based NBFCs on 8-9 October 2026, stealing about US$2 million (~Rs 17 crore). ICICI Bank's internal servers were reported not directly breached and the bank did not immediately comment. CERT-In issued advisory CIAD-2026-0046 (9 October 2026) on payment/disbursement-API abuse, and RBI ordered beneficiary whitelisting and maker-checker controls on bank-NBFC API links (3 November 2026; deadlines 3 December 2026 and 3 February 2027).",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-complaint-documented API abuse; regulator follow-up (RBI advisory) confirms sector-wide concern. Bank systems not directly breached.",
+   "page": "https://bfsi.economictimes.indiatimes.com/articles/cybersecurity-becomes-a-balance-sheet-risk-for-lenders-as-breaches-rise/135378116",
+   "sources": [
+    "https://www.fortuneindia.com/business-news/banks-data-breaches-india-in-constant-state-of-digital-pandemic-new-vaccine-needed-regularly-say-experts/170292"
+   ],
+   "updated": "2026-12-26"
+  },
+  "kotak-securities-600k-claim-2026-08-02": {
+   "id": "kotak-securities-600k-claim-2026-08-02",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2026-08-02",
+   "date_label": "2 August 2026",
+   "actor": "Unnamed forum seller (claimed)",
+   "type": "leak claim",
+   "title": "Seller advertised purported Kotak Securities client database (~600,000 records)",
+   "claim": "A threat actor advertised an alleged Kotak Securities (the bank's broking subsidiary) client database of about 600,000 records - names, email addresses, phone numbers, account types, dates of birth - for sale on a cybercrime forum, flagged by DailyDarkWeb on 2 August 2026. No public confirmation from Kotak Securities and no independent validation; authenticity, origin and age of the data remain unverified.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified claim against the group's broking subsidiary.",
+   "page": "https://x.com/DailyDarkWeb/status/2083898077665001979",
+   "sources": [
+    "https://undercodenews.com/someone-claims-kotak-securities-suffered-a-data-breach-raising-fresh-questions-about-indias-financial-cybersecurity-video"
+   ],
+   "updated": "2026-12-26"
+  },
+  "sbi-gujarat-atm-insider-2026-08-01": {
+   "id": "sbi-gujarat-atm-insider-2026-08-01",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2026-08-01",
+   "date_label": "August 2026",
+   "actor": "Bank cash officer (arrested; bail denied)",
+   "type": "fraud",
+   "title": "SBI cash officer used admin credentials to manipulate ATM balances, siphoning Rs 1.93 crore",
+   "claim": "The Gujarat High Court (August 2026) denied bail to an SBI cash officer accused of siphoning Rs 1.93 crore by using administrative credentials to manipulate ATM and cash-deposit-machine displayed balances, withdrawing cash from the Rajpipla currency chest while systems continued to show the required minimum balance; the court cited CCTV, phone-location and financial trails.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Court-recorded insider misuse of administrative credentials over ATM system records.",
+   "page": "https://indianexpress.com/article/legal-news/gujarat-hc-sbi-cash-officer-bail-rs-1-93-crore-atm-case-10839584",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "bob-triplex-2026-07-24": {
    "id": "bob-triplex-2026-07-24",
    "banks": [
@@ -528,6 +649,30 @@
    "page": "https://indianbreaches.com/breach/punjab-national-bank-5-may-2026",
    "sources": [],
    "updated": "2026-12-25"
+  },
+  "axis-insider-data-theft-2026-04-01": {
+   "id": "axis-insider-data-theft-2026-04-01",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2026-04-01",
+   "date_label": "April 2026",
+   "actor": "Former bank staff (arrested)",
+   "type": "fraud",
+   "title": "Former Axis Bank staff used system access to steal customer data and take a fraudulent loan",
+   "claim": "Gurugram cyber police arrested a former Axis Bank sales executive (left the bank around November 2025) and an RBL Bank deputy manager who allegedly used access to Axis's banking system to extract data on accounts carrying pre-approved loan offers, changed a customer's registered mobile number and took a Rs 4.74 lakh fraudulent loan; the customer's Rs 12,585 first EMI was debited in December 2025.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-confirmed insider system misuse; spans staff of two banks.",
+   "page": "https://indianexpress.com/article/cities/delhi/how-bank-staff-orchestrated-a-rs-4-74-lakh-pre-approved-loan-fraud-in-gurgaon-10659696",
+   "sources": [
+    "https://timesofindia.indiatimes.com/city/gurgaon/two-brothers-hack-into-bank-account-in-gurgaon-take-rs-5l-loan-after-changing-phone-number/articleshow/130563837.cms"
+   ],
+   "updated": "2026-12-26"
   },
   "ubi-rbi-penalty-2026-03-23": {
    "id": "ubi-rbi-penalty-2026-03-23",
@@ -663,6 +808,28 @@
     "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents"
    ],
    "updated": "2026-12-25"
+  },
+  "hdfc-brinztech-loan-claim-2025-08-20": {
+   "id": "hdfc-brinztech-loan-claim-2025-08-20",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2025-08-20",
+   "date_label": "20 August 2025",
+   "actor": "Unnamed hacker-forum seller (claimed)",
+   "type": "leak claim",
+   "title": "Threat actor offered purported HDFC Bank customer loan-application data for sale",
+   "claim": "Brinztech reported (20 August 2025) a threat actor selling 'Customer Loan Application Data of HDFC Bank' on a hacker forum with a sample provided. No bank confirmation or independent corroboration was found; distinct from the 26 August 2025 exposure of 273,000 NACH transaction PDFs on a public cloud bucket (separate ledger entry).",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified sale claim; sample authenticity not established.",
+   "page": "https://brinztech.com/breach-alerts/brinztech-alert-customer-loan-application-data-of-hdfc-bank-on-sale",
+   "sources": [],
+   "updated": "2026-12-26"
   },
   "kasaragod-town-rbi-penalty-2025-08-07": {
    "id": "kasaragod-town-rbi-penalty-2025-08-07",
@@ -805,6 +972,56 @@
    ],
    "updated": "2026-12-25"
   },
+  "ddw-multibank-13m-claim-2025-03-27": {
+   "id": "ddw-multibank-13m-claim-2025-03-27",
+   "banks": [
+    "state-bank-of-india",
+    "hdfc-bank-limited",
+    "icici-bank-limited",
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "sbi.bank.in",
+    "hdfc.bank.in",
+    "icici.bank.in",
+    "kotak.bank.in"
+   ],
+   "date": "2025-03-27",
+   "date_label": "27 March 2025",
+   "actor": "Unnamed dark-web seller (claimed)",
+   "type": "leak claim",
+   "title": "Dark-web sale claim: purported 13-million-record Indian bank-user dataset naming SBI, HDFC, ICICI and Kotak",
+   "claim": "A dark-web forum post reported on 27 March 2025 offered a purported 11.2 GB CSV dataset of over 13 million Indian bank users (account numbers, names, IFSC codes, phone numbers, emails) for US$10,000 with a 6,000-line sample, naming SBI, HDFC Bank, ICICI Bank and Kotak Mahindra Bank among the institutions. The aggregation was undated and unverified; no bank confirmed a breach.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified multi-bank aggregation claim; no bank confirmation and no evidence tying the data to any specific bank breach.",
+   "page": "https://dailydarkweb.net/alleged-data-breach-exposes-over-13m-indian-bank-users",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "icici-fastag-db-claim-2025-03-26": {
+   "id": "icici-fastag-db-claim-2025-03-26",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2025-03-26",
+   "date_label": "26 March 2025",
+   "actor": "Database World ROC (claimed)",
+   "type": "leak claim",
+   "title": "Dark-web listing offered purported ICICI Bank FASTag database",
+   "claim": "Dark-web leak aggregator Dark Eye indexed a 26 March 2025 listing by the actor 'Database World ROC' advertising an 'Icici Bank eToll-Fastag Database.rar'. No record counts, samples or independent verification exist; the seller is a known repackager of low-credibility aggregated dumps.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified listing from a serial repackager.",
+   "page": "https://crawler.darkeye.io/breach/database-world-roc-icici-bank-etoll-fastag-databaserar-2993dc78de86",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "chandrapur-dccb-rtgs-heist-2025-02-07": {
    "id": "chandrapur-dccb-rtgs-heist-2025-02-07",
    "banks": [
@@ -917,17 +1134,85 @@
    "actor": "BASHE (APT73 / Eraleign)",
    "type": "ransomware claim",
    "title": "BASHE claims 637,895 Federal Bank records \u2014 analysts call it recycled data",
-   "claim": "BASHE listed Federal Bank and claimed 637,895 customer records, threatening publication after a 24 Dec ransom deadline. Threat-intelligence analyst FalconFeeds said the count and fields match a 2022 Everest ransomware leak from FedFina, a Federal Bank subsidiary, and that the group was reposting old data rather than showing a new breach. Federal Bank did not confirm a new breach.",
+   "claim": "BASHE listed Federal Bank and claimed 637,895 customer records, threatening publication after a 24 Dec ransom deadline. Threat-intelligence analyst FalconFeeds said the count and fields match a 2022 Everest ransomware leak from FedFina, a Federal Bank subsidiary, and that the group was reposting old data rather than showing a new breach. Federal Bank did not confirm a new breach. The data was re-listed in June 2026 under the 'UNDERCODE' brand with an identical record count (~637,895) - further confirming the recycled lineage of the 2022 Fedfina service-provider set.",
    "status": "claim-unverified",
    "status_label": "Claim unverified",
    "level": "L1",
-   "verdict": "Claim captured; independent analysts assess it as recycled subsidiary data, not a fresh bank breach.",
+   "verdict": "Claim captured; independent analysts assess it as recycled subsidiary data, not a fresh bank breach. Identical June 2026 re-listing under the UNDERCODE brand confirms the recycled lineage.",
    "page": "https://cyberpress.org/breached-federal-bank/",
    "sources": [
-    "https://x.com/FalconFeedsio/status/1869755622910013927",
-    "https://cyberdefence24.pl/cyberbezpieczenstwo/ponad-600-tysiecy-rekordow-wycieklo-z-indyjskiego-banku"
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/ponad-600-tysiecy-rekordow-wycieklo-z-indyjskiego-banku",
+    "https://www.breachhistory.com/federal-bank",
+    "https://www.linkedin.com/posts/undercode-news_undercode-news-activity-7471056662859190272-KZJy",
+    "https://x.com/FalconFeedsio/status/1869755622910013927"
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-26"
+  },
+  "axis-cred-siphoning-2024-12-01": {
+   "id": "axis-cred-siphoning-2024-12-01",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2024-12-01",
+   "date_label": "29 October - 11 November 2024",
+   "actor": "Bank relationship manager + 3 others (arrested)",
+   "type": "unauthorised transfers",
+   "title": "Axis Bank staff siphoned Rs 12.2 crore from CRED operator's accounts",
+   "claim": "An Axis Bank relationship manager and three others were arrested in Rajkot for siphoning Rs 12.2 crore (of an attempted Rs 15.2 crore) from two accounts of Dreamplug Paytech Solutions, the Bengaluru operator of CRED, between 29 October and 11 November 2024. The fraud used branch-level manipulation of account details via requests at Axis branches in Surat (22 July and 12 October 2024) that bypassed security controls.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-confirmed insider fraud exploiting branch-process controls.",
+   "page": "https://www.livemint.com/news/india/axis-bank-manager-3-others-held-for-siphoning-over-rs-12-crore-from-bengaluru-based-firm-11735468567074.html",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "axis-atm-cctv-exposure-2024-11-01": {
+   "id": "axis-atm-cctv-exposure-2024-11-01",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2024-11-01",
+   "date_label": "November 2024",
+   "actor": "Third-party surveillance vendor (exposed server)",
+   "type": "data exposure (third-party)",
+   "title": "Open server exposed live ATM CCTV feeds from Axis Bank locations",
+   "claim": "An open directory on a third-party surveillance vendor's server exposed live CCTV feeds from multiple Axis Bank ATM locations, with recordings spanning August 2023 to October 2024; the vendor was identified as VueLOGIX (Kochi). An independent researcher disclosed directly to the bank and reported the exposure was secured after the report; no public bank statement was found.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Researcher-documented third-party exposure of bank-camera footage; bank response not public.",
+   "page": "https://medium.com/coinmonks/atm-cctv-live-feed-exposed-axis-bank-open-instance-d92c094784c0",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "axis-darkweb-citywise-2024-11-01": {
+   "id": "axis-darkweb-citywise-2024-11-01",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2024-11-01",
+   "date_label": "November 2024",
+   "actor": "Unknown seller (claimed)",
+   "type": "leak claim",
+   "title": "Dark-web listing offered city-wise Axis Bank customer data (2024)",
+   "claim": "The researcher who found the ATM CCTV exposure also documented a dark-web leak offering Axis Bank customer data organised city-wise, with files dated 2015 and modified January 2024. No independent verification of origin or authenticity; bank response not documented.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified listing observed during the CCTV investigation.",
+   "page": "https://medium.com/coinmonks/atm-cctv-live-feed-exposed-axis-bank-open-instance-d92c094784c0",
+   "sources": [],
+   "updated": "2026-12-26"
   },
   "upscb-heist-2024-10-15": {
    "id": "upscb-heist-2024-10-15",
@@ -1123,6 +1408,506 @@
     "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR131255C00EE290A4C4AB830FBBA99F4CA3D.PDF"
    ],
    "updated": "2026-12-26"
+  },
+  "axis-credit-card-fraud-wave-2024-03-26": {
+   "id": "axis-credit-card-fraud-wave-2024-03-26",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2024-03-26",
+   "date_label": "March 2024",
+   "actor": "Malicious merchants (bank attribution)",
+   "type": "fraud",
+   "title": "Axis Bank confirmed wave of unauthorised international transactions on credit cards",
+   "claim": "A wave of unauthorised international e-commerce transactions hit Axis Bank credit cards even where customers had disabled international usage (reported March 2024); Axis confirmed the unauthorised transactions, attributed them to 'malicious merchants', denied any breach of its own systems, said it had informed RBI, and reimbursed affected amounts while replacing cards.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed unauthorised transactions; root cause placed with merchants, not the bank's systems.",
+   "page": "https://www.moneycontrol.com/news/business/personal-finance/axis-bank-credit-card-fiasco-customers-hit-by-fraudulent-international-transactions-must-act-quickly-to-protect-themselves-12530271.html",
+   "sources": [
+    "https://www.livemint.com/money/personal-finance/how-some-axis-bank-credit-cards-became-fraud-targets-11712055614965.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "kotak-darkweb-claim-2023-11-23": {
+   "id": "kotak-darkweb-claim-2023-11-23",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2023-11-23",
+   "date_label": "23 November 2023",
+   "actor": "Unknown seller via DailyDarkWeb (claimed)",
+   "type": "leak claim",
+   "title": "Dark-web listing claimed Kotak Mahindra Bank data for sale (Nov 2023)",
+   "claim": "Dark-web intelligence account DailyDarkWeb reported that data allegedly belonging to Kotak Mahindra Bank was on sale on the dark web (post dated 23 November 2023). No record counts, seller identity, or bank/regulator confirmation were given and no independent verification was found.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified listing.",
+   "page": "https://twitter.com/DailyDarkWeb/status/1727779051723534546",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "sbi-telegram-employee-dump-2023-07-08": {
+   "id": "sbi-telegram-employee-dump-2023-07-08",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2023-07-08",
+   "date_label": "8 July 2023",
+   "actor": "Telegram channel @sbi_data",
+   "type": "data exposure",
+   "title": "Telegram channel leaked personal data of 12,000+ SBI employees; broader customer-data claim unverified",
+   "claim": "On 8 July 2023 a Telegram channel ('SBI Employee Data Dump') published personal data of over 12,000 SBI employees - names, addresses, phone numbers, PAN and account numbers, photo IDs and passbook screenshots - which spread to other channels and leak forums. The same threat actor claimed access to financial details of millions of customers, posting balance/transaction screenshots on leak forums; that broader customer-data claim was never independently verified and the bank did not confirm a systems compromise.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Employee-data leak documented by multiple outlets; the customer-data portion remains an unverified claim.",
+   "page": "https://www.indiatoday.in/india/story/telegram-channels-leak-data-of-12-thousand-sbi-employees-ignored-some-red-flag-2405024-2023-07-11",
+   "sources": [
+    "https://www.businesstoday.in/technology/news/story/12000-sbi-employees-sensitive-data-leaked-on-telegram-channels-389239-2023-07-11"
+   ],
+   "updated": "2026-12-26"
+  },
+  "icici-digitalocean-bucket-2023-04-21": {
+   "id": "icici-digitalocean-bucket-2023-04-21",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2023-04-21",
+   "date_label": "20-21 April 2023",
+   "actor": "Publicly accessible cloud bucket (found by Cybernews)",
+   "type": "data exposure (third-party)",
+   "title": "Misconfigured DigitalOcean bucket exposed over 3.6 million ICICI Bank files; bank called the report baseless",
+   "claim": "Cybernews researchers found a misconfigured, publicly accessible DigitalOcean bucket holding over 3.6 million ICICI Bank files - bank statements, completed KYC forms, passports, ID cards, PANs, contact details and employee CVs - discovered 1 February 2023 and published 20-21 April 2023; public access was restricted 30 March 2023 after researcher and CERT-In notification. ICICI Bank denied any data breach, calling the report 'baseless and mischievous' on its Q4 FY23 earnings call.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Exposure verified by independent researchers with file inventories; bank denied breach and attributed hosting to third parties. Consumers' KYC documents were among the exposed files.",
+   "page": "https://securityaffairs.com/145094/uncategorized/icici-bank-data-leak.html",
+   "sources": [
+    "https://www.teiss.co.uk/news/indias-icici-bank-allegedly-leaked-36m-data-records-via-misconfigured-server-12077"
+   ],
+   "updated": "2026-12-26"
+  },
+  "hdfc-hdb-kernelware-leak-2023-03-08": {
+   "id": "hdfc-hdb-kernelware-leak-2023-03-08",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2023-03-08",
+   "date_label": "6-8 March 2023",
+   "actor": "Kernelware (claimed)",
+   "type": "data exposure (third-party)",
+   "title": "Kernelware leaked ~7.5 GB of group-entity HDB Financial Services customer data; bank denied its own systems were breached",
+   "claim": "Around 6-8 March 2023 the actor 'Kernelware' released roughly 7.5 GB (reported ~72-73 lakh records) of HDB Financial Services - the HDFC group NBFC - loan-origination data free on BreachForums, covering May 2022-March 2023 records. HDB confirmed a cybersecurity-related incident under investigation; HDFC Bank denied any breach of its own systems and later told Reuters the exposure occurred at a service provider.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Group-entity incident: HDB confirmed an incident; the bank itself denied breach. Recorded against the group for consumer visibility.",
+   "page": "https://www.business-standard.com/finance/news/hdfc-bank-denies-hdb-financial-serv-data-leak-says-systems-not-breached-123030700569_1.html",
+   "sources": [
+    "https://web.archive.org/web/20230712063707/https://hackread.com/hackers-india-hdfc-bank-data-leak/",
+    "https://www.healthcareinfosecurity.in/hdfc-bank-investigates-alleged-73-million-record-leak-a-21393"
+   ],
+   "updated": "2026-12-26"
+  },
+  "axis-clop-claim-2023-03-01": {
+   "id": "axis-clop-claim-2023-03-01",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2023-03-01",
+   "date_label": "March 2023",
+   "actor": "CL0P ransomware group (claimed)",
+   "type": "ransomware claim",
+   "title": "CL0P listed axisbank.com among claimed victims (March 2023)",
+   "claim": "The CL0P ransomware group listed axisbank.com among claimed victims (reported March 2023), asserting exfiltration of internal files. No independent confirmation and no bank acknowledgment.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified ransomware claim.",
+   "page": "https://www.breachsense.com/breaches/axis-bank-data-breach",
+   "sources": [
+    "https://recentbreaches.com/breach/axisbank-com-clop-2023-03"
+   ],
+   "updated": "2026-12-26"
+  },
+  "icici-cibil-unauthenticated-2022-10-31": {
+   "id": "icici-cibil-unauthenticated-2022-10-31",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2022-10-31",
+   "date_label": "31 October 2022",
+   "actor": "Independent researcher (disclosure)",
+   "type": "data exposure",
+   "title": "ICICI Bank servers served customer CIBIL credit reports over unauthenticated sequential URLs",
+   "claim": "A security researcher (identified 16 April 2022, published 31 October 2022) showed that ICICI Bank's servers served customer CIBIL credit reports over unauthenticated, sequentially-numbered URLs generated through the iMobile app, allowing scripted bulk download of complete reports containing personal information. The bank did not publicly confirm, deny or quantify the exposure.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Technically demonstrated by a named researcher with a public write-up; bank response was silence - exposure unquantified.",
+   "page": "https://kausrini.github.io/2022-10-31-icicibank-servers-expose-credit-reports",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "kotak-rbi-shadow-reversal-2022-07-04": {
+   "id": "kotak-rbi-shadow-reversal-2022-07-04",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2022-07-04",
+   "date_label": "Order 29 June 2022",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Kotak Mahindra Bank Rs 1.05 crore for failing to shadow-reverse unauthorised transactions",
+   "claim": "RBI's order dated 29 June 2022 (press release 4 July 2022) imposed Rs 1.05 crore on Kotak Mahindra Bank for non-compliance including the 'Customer Protection - Limiting Liability of Customers in Unauthorised Electronic Banking Transactions' direction: the bank failed to shadow-reverse amounts involved in unauthorised electronic transactions to customers within 10 working days in certain cases. The penalty was composite with other directions.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; a direct consumer-protection failure on unauthorised-transaction liability.",
+   "page": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=53971",
+   "sources": [
+    "https://www.news18.com/news/business/rbi-imposes-rs-1-05-crore-fine-on-kotak-mahindra-bank-for-non-compliance-of-rules-5490073.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "axis-rbi-cyber-penalty-2021-07-28": {
+   "id": "axis-rbi-cyber-penalty-2021-07-28",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2021-07-28",
+   "date_label": "27-28 July 2021",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI fined Axis Bank Rs 5 crore for Cyber Security Framework and related failures",
+   "claim": "RBI imposed a Rs 5 crore monetary penalty on Axis Bank (27 July 2021) for non-compliance with directions including 'Cyber Security Framework in Banks' (2 June 2016) and 'Strengthening the Controls of Payment Ecosystem between Sponsor Banks and SCBs/UCBs as a Corporate Customer', along with financial-inclusion and fraud-classification failures. The basis included RBI IT examination reports for 2017, 2018 and 2019 and a fraud-classification assessment.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed; among the largest RBI cyber-framework penalties on an Indian bank.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR60178AA276ABAAF40F5A0448525B8929155.PDF",
+   "sources": [
+    "https://www.livemint.com/industry/banking/rbi-imposes-5-cr-penalty-on-axis-bank-for-contravention-of-certain-provisions-11627482577685.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "hdfc-rbi-digital-curbs-2020-12-02": {
+   "id": "hdfc-rbi-digital-curbs-2020-12-02",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2020-12-02",
+   "date_label": "2 December 2020",
+   "actor": "RBI",
+   "type": "regulatory action",
+   "title": "RBI barred HDFC Bank's Digital 2.0 launches and new credit-card sourcing over IT resilience failures",
+   "claim": "RBI ordered HDFC Bank (disclosed 2 December 2020) to temporarily stop new digital-business launches and new credit-card sourcing after repeated outages (November 2018, December 2019 and a 21 November 2020 primary data-centre power failure), citing deficiencies in IT governance and resilience. The bank disclosed the order via exchange filing; the curbs were lifted in March 2022 after remediation and an external IT audit. Non-monetary action.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed (RBI order, disclosed by the bank); root causes were outage/resilience and IT-governance failures, not a data breach.",
+   "page": "https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-asks-hdfc-bank-to-stop-launching-digital-businesses-credit-card-sourcing/articleshow/90168421.cms",
+   "sources": [
+    "https://www.livemint.com/companies/news/hdfc-bank-tells-rbi-there-was-no-cyberattack-on-2-december-11579355726943.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "cyble-darkweb-banking-2020-08-15": {
+   "id": "cyble-darkweb-banking-2020-08-15",
+   "banks": [
+    "icici-bank-limited",
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in",
+    "axis.bank.in"
+   ],
+   "date": "2020-08-15",
+   "date_label": "August 2020",
+   "actor": "Dark-web circulation (Cyble Research)",
+   "type": "data exposure",
+   "title": "Cyble reported 369,000+ Indian banking records on the dark web, including ICICI (338,888) and Axis (30,416) records",
+   "claim": "Threat-intelligence firm Cyble reported (August 2020) 369,304 alleged Indian banking customer records circulating on the dark web, including 338,888 records allegedly of ICICI Bank customers and 30,416 of Axis Bank users (names, dates of birth, mobile numbers and similar fields), and said it verified sampled records as legitimate by calling listed individuals. Cyble stated it found no evidence either bank itself was breached; the origin of the dataset remains unclear.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Threat-intel-verified circulation with sampled-call verification; breach vector never established and neither bank was connected to a confirmed intrusion.",
+   "page": "https://cyble.com/blog/305k-indian-citizens-banking-records-leaked-on-darkweb",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "axis-acl-vendor-leak-2020-03-20": {
+   "id": "axis-acl-vendor-leak-2020-03-20",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2020-03-20",
+   "date_label": "March 2020",
+   "actor": "Vendor employee (arrested)",
+   "type": "data exposure (third-party)",
+   "title": "Axis Bank notification-vendor employee sold customer data; fraud withdrawals followed",
+   "claim": "Gurgaon police reported that an employee of ACL Mobile Ltd - Axis Bank's Noida-based third-party vendor for transaction notifications - photographed account-holder data from screens and sold it to a fraud gang (Rs 2.5 lakh per month), enabling unauthorised withdrawals from customer accounts; the vendor employee and three accomplices were arrested. Axis suspended the vendor and said its systems were not breached.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police-confirmed insider sale at a third-party vendor; the bank's own systems were not implicated.",
+   "page": "https://timesofindia.indiatimes.com/city/gurgaon/axis-bank-fraud-trail-leads-to-outsourcing-firm-staff/articleshow/74720703.cms",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "sbi-sbiquick-server-2019-01-30": {
+   "id": "sbi-sbiquick-server-2019-01-30",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2019-01-30",
+   "date_label": "30 January 2019",
+   "actor": "Unsecured server (reported by TechCrunch)",
+   "type": "data exposure",
+   "title": "Unprotected SBI server exposed SBI Quick SMS records with balances and account details",
+   "claim": "An unprotected, password-less SBI server in a Mumbai data centre exposed two months of SBI Quick SMS records - mobile numbers, partial account numbers, account balances and recent transactions - potentially affecting millions of customers; some three million messages were sent on one day alone. Reported by TechCrunch on 30 January 2019 after an anonymous researcher's tip; the bank secured the server and confirmed the fix to Reuters.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Exposure documented with concrete data fields; bank fixed and acknowledged the fix but never quantified affected customers.",
+   "page": "https://techcrunch.com/2019/01/30/state-bank-india-data-leak/",
+   "sources": [
+    "https://timesofindia.indiatimes.com/business/india-business/sbi-risks-customer-information-holds-text-messages-in-unsecured-server/articleshow/67782082.cms"
+   ],
+   "updated": "2026-12-26"
+  },
+  "icici-sec-20f-ddos-2018-03-31": {
+   "id": "icici-sec-20f-ddos-2018-03-31",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2018-03-31",
+   "date_label": "FY2018 (SEC filing)",
+   "actor": "Unspecified attackers",
+   "type": "DDoS / bot attack",
+   "title": "ICICI Bank disclosed a DDoS attack on its main portal in its FY2018 SEC Form 20-F",
+   "claim": "ICICI Bank's FY2018 Form 20-F disclosed that it 'experienced a distributed denial of services attack' intended to disrupt customer access to its main portal, stating that monitoring and mitigating controls detected and responded; the filing gave no date, scale or downtime figures. The bank's September 2026 Form 6-K repeats the language, reporting attempted phishing, credential harvesting and DDoS in FY2026 with no material cyber-security incident.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed via SEC filings; scale never disclosed.",
+   "page": "https://www.sec.gov/Archives/edgar/data/1103838/000095010318009134/dp92171_20f.htm",
+   "sources": [
+    "https://www.sec.gov/Archives/edgar/data/1103838/000095010326014340/dp253614_6k.htm"
+   ],
+   "updated": "2026-12-26"
+  },
+  "sbi-odisha-atm-malware-2017-02-01": {
+   "id": "sbi-odisha-atm-malware-2017-02-01",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2017-02-01",
+   "date_label": "February 2017",
+   "actor": "Unknown (physical malware infection suspected)",
+   "type": "cyber heist",
+   "title": "SBI ATM in Odisha dispensed cash without a card; malware suspected on outdated machines",
+   "claim": "An SBI ATM in Odisha dispensed cash without any card being inserted (reported February 2017); SBI ordered a forensic audit amid suspicion of malware loaded on machines running outdated software, likely via a physical USB-attached infection. About 10 cash dispensers of various banks across Odisha, Jharkhand and Uttar Pradesh showed similar remote-controlled behaviour.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Credible contemporary reporting; forensic outcome not publicly disclosed.",
+   "page": "https://m.economictimes.com/industry/banking/finance/banking/sbi-atm-in-odisha-spews-out-cash-automatically-bank-suspects-malware-attacks/articleshow/58072863.cms",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "hdfc-cyber-attack-exposure-2016-11-08": {
+   "id": "hdfc-cyber-attack-exposure-2016-11-08",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2016-11-08",
+   "date_label": "8 November 2016",
+   "actor": "Unspecified attackers",
+   "type": "unauthorised transactions",
+   "title": "HDFC Bank disclosed Rs 1.7 crore cyber-attack exposure across 29 customer accounts",
+   "claim": "In a stock-exchange clarification carried by Reuters (8 November 2016), HDFC Bank said its exposure from a cyber-attack incident was Rs 1.7 crore across 29 customer accounts, that the amount was covered by insurance, that affected customers were immediately compensated and that a forensic investigation was being initiated. The bank did not publicly link the incident to the contemporaneous Hitachi ATM-malware episode.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed via exchange clarification; relationship to the October 2016 ATM-malware compromise was never publicly established.",
+   "page": "https://in.investing.com/news/stock-market-news/brief-hdfc-bank-says-exposure-owing-to-cyber-attack-incident-was-17-mln-rupees-79678",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "atm-malware-hitachi-2016-10-01": {
+   "id": "atm-malware-hitachi-2016-10-01",
+   "banks": [
+    "hdfc-bank-limited",
+    "icici-bank-limited",
+    "state-bank-of-india",
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in",
+    "icici.bank.in",
+    "sbi.bank.in",
+    "axis.bank.in"
+   ],
+   "date": "2016-10-01",
+   "date_label": "October 2016",
+   "actor": "ATM malware at Hitachi Payment Services (compromised third-party processor)",
+   "type": "breach",
+   "title": "Hitachi Payment Services ATM malware compromised ~3.2 million debit cards across Indian banks",
+   "claim": "Malware on card processor Hitachi Payment Services' ATM switching infrastructure (compromise window 21 May - 11 July 2016, per the SISA forensic audit) enabled cloned-card fraud affecting roughly 3.2 million debit cards across about 19 banks. SBI, HDFC Bank, ICICI Bank, Axis Bank and Yes Bank were reported among the worst-affected issuers; 641 customers across banks had reported fraudulent transactions of about Rs 1.3 crore by late October 2016 (NPCI). Banks confirmed customer impact, blocked or reset cards and advised PIN changes; Hitachi later acknowledged the SISA audit findings.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Confirmed by the SISA forensic audit commissioned after the episode and acknowledged by Hitachi Payment Services. Per-bank impact varied: HDFC Bank separately disclosed Rs 1.7 crore exposure across 29 accounts (Nov 2016); Axis confirmed an intrusion and forced PIN resets; ICICI Bank told exchanges the compromise lay outside its own ATMs.",
+   "page": "https://m.economictimes.com/news/finance/banking/malware-attack-on-atms-32-lakh-debit-cards-of-indian-banks-may-have-been-compromised/articleshow/54945561.cms",
+   "sources": [
+    "https://www.livemint.com/Industry/jVF2Aw72w0DcBsUGseV0UP/Malware-caused-Indias-biggest-debit-card-fraud-Audit-repor.html",
+    "https://en.wikipedia.org/wiki/2016_Indian_bank_data_breach"
+   ],
+   "updated": "2026-12-26"
+  },
+  "axis-server-intrusion-2016-10-01": {
+   "id": "axis-server-intrusion-2016-10-01",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2016-10-01",
+   "date_label": "September-October 2016",
+   "actor": "Offshore attacker (non-Indian IP)",
+   "type": "breach",
+   "title": "Axis Bank confirmed server intrusion detected during a Kaspersky investigation (2016)",
+   "claim": "Kaspersky Lab researchers detected unauthorised offshore logins into Axis Bank servers during an unrelated investigation (September 2016); the bank confirmed an intrusion from a non-Indian IP address, filed a preliminary report with RBI and engaged EY to assess the extent. Axis publicly stated no monetary loss or fund transfers were identified; the extent of any data access was never publicly established.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed intrusion; impact never fully quantified publicly.",
+   "page": "https://m.economictimes.com/industry/banking/finance/banking/axis-bank-yet-to-figure-out-extent-of-server-breach-damage-if-any/articleshow/54927032.cms",
+   "sources": [
+    "https://www.thehindu.com/business/Industry/No-loss-from-cyber-attack-says-Axis-Bank/article16075765.ece"
+   ],
+   "updated": "2026-12-26"
+  },
+  "kotak-zsecure-claim-2013-07-19": {
+   "id": "kotak-zsecure-claim-2013-07-19",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2013-07-19",
+   "date_label": "19 July 2013",
+   "actor": "zSecure (claimed)",
+   "type": "breach claim",
+   "title": "Researcher reported Kotak portal source-code disclosure exposing database credentials (2013)",
+   "claim": "Researcher group zSecure (published on DataReign, 19 July 2013) reported a source-code disclosure vulnerability on the Kotak Mahindra Bank web portal, with screenshots allegedly showing leakage of the database host name, user, password and database name, and said two reports to the bank went unanswered; the blog was later updated to say the bank fixed the issue.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Single researcher-blog source, later marked fixed; no independent confirmation.",
+   "page": "https://datareign.com/kotak-mahindra-bank-portal-vulnerable-to-hacking",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
+  "hdfc-zsecure-sqli-claim-2011-09-01": {
+   "id": "hdfc-zsecure-sqli-claim-2011-09-01",
+   "banks": [
+    "hdfc-bank-limited"
+   ],
+   "apexes": [
+    "hdfc.bank.in"
+   ],
+   "date": "2011-09-01",
+   "date_label": "September 2011",
+   "actor": "zSecure (claimed)",
+   "type": "breach claim",
+   "title": "Researcher claimed SQL-injection flaws on HDFC Bank website endangered customer data (2011)",
+   "claim": "Security firm zSecure claimed in September 2011 that SQL-injection flaws it had reported on the HDFC Bank website in July 2011 endangered customer data; the bank said the issue was fixed and the vulnerable file removed. No independent confirmation that customer data was compromised.",
+   "status": "claim-unverified",
+   "status_label": "Claim unverified",
+   "level": "L1",
+   "verdict": "Unverified researcher claim; single contemporaneous outlet plus the researcher's own posts.",
+   "page": "https://www.firstpost.com/business/biztech/ethical-hackers-claim-hdfc-bank-website-hacked-customer-database-affected-1884781.html",
+   "sources": [
+    "https://groups.google.com/g/null-co-in/c/ukbb2A0fv_0"
+   ],
+   "updated": "2026-12-26"
+  },
+  "sbi-website-shutdown-2008-12-28": {
+   "id": "sbi-website-shutdown-2008-12-28",
+   "banks": [
+    "state-bank-of-india"
+   ],
+   "apexes": [
+    "sbi.bank.in"
+   ],
+   "date": "2008-12-28",
+   "date_label": "Late December 2008",
+   "actor": "Overseas hackers (attempted intrusion)",
+   "type": "DDoS / bot attack",
+   "title": "SBI shut corporate websites after attempted overseas hack (December 2008)",
+   "claim": "In late December 2008 SBI shut its corporate websites (sbi.co.in / statebankofindia.com) after overseas hackers attempted to break in; pages were blocked and unusually high traffic was observed. Internet banking (onlinesbi) stayed operational and the bank said no data loss or customer impact was found.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Contemporary reporting; bank said no customer impact.",
+   "page": "https://www.cgisecurity.com/2008/12/state-bank-of-india-shuts-down-website-after-hackers-break-in.html",
+   "sources": [
+    "https://topnews.in/hackers-attack-sbi-s-website-2102152"
+   ],
+   "updated": "2026-12-26"
   }
  },
  "by_apex": {
@@ -1155,7 +1940,12 @@
   "kotak.bank.in": [
    "kotak-cloud-2026-12-14",
    "kotakmedusa-2026-12-06",
-   "kotak-rbi-action-2024-04-24"
+   "kotak-securities-600k-claim-2026-08-02",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "kotak-rbi-action-2024-04-24",
+   "kotak-darkweb-claim-2023-11-23",
+   "kotak-rbi-shadow-reversal-2022-07-04",
+   "kotak-zsecure-claim-2013-07-19"
   ],
   "kgb.bank.in": [
    "kgb-kiosk-2026-12-09"
@@ -1163,7 +1953,14 @@
   "sbi.bank.in": [
    "sbi-deface-2026-12-07",
    "sbi-darkweb-2026-10-16",
-   "upguard-nach-leak-2025-08-26"
+   "sbi-gujarat-atm-insider-2026-08-01",
+   "upguard-nach-leak-2025-08-26",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "sbi-telegram-employee-dump-2023-07-08",
+   "sbi-sbiquick-server-2019-01-30",
+   "sbi-odisha-atm-malware-2017-02-01",
+   "atm-malware-hitachi-2016-10-01",
+   "sbi-website-shutdown-2008-12-28"
   ],
   "cityunionbank.bank.in": [
    "cubl-neft-2026-11-16"
@@ -1176,6 +1973,18 @@
    "yes-bank-gandhidham-otp-bypass-2026-11-05",
    "yes-sgfinserve-api-2026-11-03"
   ],
+  "hdfc.bank.in": [
+   "hdfc-puducherry-salary-theft-2026-11-05",
+   "hdfc-tn-rural-sna-theft-2026-10-12",
+   "upguard-nach-leak-2025-08-26",
+   "hdfc-brinztech-loan-claim-2025-08-20",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "hdfc-hdb-kernelware-leak-2023-03-08",
+   "hdfc-rbi-digital-curbs-2020-12-02",
+   "hdfc-cyber-attack-exposure-2016-11-08",
+   "atm-malware-hitachi-2016-10-01",
+   "hdfc-zsecure-sqli-claim-2011-09-01"
+  ],
   "au.bank.in": [
    "aubank-2026-10-29"
   ],
@@ -1185,10 +1994,38 @@
   "centralbank.bank.in": [
    "cbisfms-2026-10-15"
   ],
+  "icici.bank.in": [
+   "icici-nbfc-api-theft-2026-10-08",
+   "upguard-nach-leak-2025-08-26",
+   "icici-rbi-cyber-penalty-2025-04-29",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "icici-fastag-db-claim-2025-03-26",
+   "icici-bashe-claim-2025-01-22",
+   "icici-card-mapping-2024-04-25",
+   "icici-digitalocean-bucket-2023-04-21",
+   "icici-cibil-unauthenticated-2022-10-31",
+   "cyble-darkweb-banking-2020-08-15",
+   "icici-sec-20f-ddos-2018-03-31",
+   "atm-malware-hitachi-2016-10-01"
+  ],
   "pnb.bank.in": [
    "pnb-breachforums-claim-2026-05-05",
    "upguard-nach-leak-2025-08-26",
    "pnb-ddos-claim-2025-05-16"
+  ],
+  "axis.bank.in": [
+   "axis-insider-data-theft-2026-04-01",
+   "upguard-nach-leak-2025-08-26",
+   "axis-cred-siphoning-2024-12-01",
+   "axis-atm-cctv-exposure-2024-11-01",
+   "axis-darkweb-citywise-2024-11-01",
+   "axis-credit-card-fraud-wave-2024-03-26",
+   "axis-clop-claim-2023-03-01",
+   "axis-rbi-cyber-penalty-2021-07-28",
+   "cyble-darkweb-banking-2020-08-15",
+   "axis-acl-vendor-leak-2020-03-20",
+   "atm-malware-hitachi-2016-10-01",
+   "axis-server-intrusion-2016-10-01"
   ],
   "ubi.bank.in": [
    "ubi-rbi-penalty-2026-03-23"
@@ -1204,18 +2041,6 @@
   ],
   "bharatbank.bank.in": [
    "bharat-coop-cyber-reporting-penalty-2025-09-17"
-  ],
-  "hdfc.bank.in": [
-   "upguard-nach-leak-2025-08-26"
-  ],
-  "icici.bank.in": [
-   "upguard-nach-leak-2025-08-26",
-   "icici-rbi-cyber-penalty-2025-04-29",
-   "icici-bashe-claim-2025-01-22",
-   "icici-card-mapping-2024-04-25"
-  ],
-  "axis.bank.in": [
-   "upguard-nach-leak-2025-08-26"
   ],
   "unity.bank.in": [
    "upguard-nach-leak-2025-08-26"
@@ -1287,7 +2112,12 @@
   "kotak-mahindra-bank-limited": [
    "kotak-cloud-2026-12-14",
    "kotakmedusa-2026-12-06",
-   "kotak-rbi-action-2024-04-24"
+   "kotak-securities-600k-claim-2026-08-02",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "kotak-rbi-action-2024-04-24",
+   "kotak-darkweb-claim-2023-11-23",
+   "kotak-rbi-shadow-reversal-2022-07-04",
+   "kotak-zsecure-claim-2013-07-19"
   ],
   "kerala-grameena-bank": [
    "kgb-kiosk-2026-12-09"
@@ -1295,7 +2125,14 @@
   "state-bank-of-india": [
    "sbi-deface-2026-12-07",
    "sbi-darkweb-2026-10-16",
-   "upguard-nach-leak-2025-08-26"
+   "sbi-gujarat-atm-insider-2026-08-01",
+   "upguard-nach-leak-2025-08-26",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "sbi-telegram-employee-dump-2023-07-08",
+   "sbi-sbiquick-server-2019-01-30",
+   "sbi-odisha-atm-malware-2017-02-01",
+   "atm-malware-hitachi-2016-10-01",
+   "sbi-website-shutdown-2008-12-28"
   ],
   "city-union-bank-limited": [
    "cubl-neft-2026-11-16"
@@ -1305,16 +2142,56 @@
    "yes-bank-gandhidham-otp-bypass-2026-11-05",
    "yes-sgfinserve-api-2026-11-03"
   ],
+  "hdfc-bank-limited": [
+   "hdfc-puducherry-salary-theft-2026-11-05",
+   "hdfc-tn-rural-sna-theft-2026-10-12",
+   "upguard-nach-leak-2025-08-26",
+   "hdfc-brinztech-loan-claim-2025-08-20",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "hdfc-hdb-kernelware-leak-2023-03-08",
+   "hdfc-rbi-digital-curbs-2020-12-02",
+   "hdfc-cyber-attack-exposure-2016-11-08",
+   "atm-malware-hitachi-2016-10-01",
+   "hdfc-zsecure-sqli-claim-2011-09-01"
+  ],
   "au-small-finance-bank-limited": [
    "aubank-2026-10-29"
   ],
   "central-bank-of-india": [
    "cbisfms-2026-10-15"
   ],
+  "icici-bank-limited": [
+   "icici-nbfc-api-theft-2026-10-08",
+   "upguard-nach-leak-2025-08-26",
+   "icici-rbi-cyber-penalty-2025-04-29",
+   "ddw-multibank-13m-claim-2025-03-27",
+   "icici-fastag-db-claim-2025-03-26",
+   "icici-bashe-claim-2025-01-22",
+   "icici-card-mapping-2024-04-25",
+   "icici-digitalocean-bucket-2023-04-21",
+   "icici-cibil-unauthenticated-2022-10-31",
+   "cyble-darkweb-banking-2020-08-15",
+   "icici-sec-20f-ddos-2018-03-31",
+   "atm-malware-hitachi-2016-10-01"
+  ],
   "punjab-national-bank": [
    "pnb-breachforums-claim-2026-05-05",
    "upguard-nach-leak-2025-08-26",
    "pnb-ddos-claim-2025-05-16"
+  ],
+  "axis-bank-limited": [
+   "axis-insider-data-theft-2026-04-01",
+   "upguard-nach-leak-2025-08-26",
+   "axis-cred-siphoning-2024-12-01",
+   "axis-atm-cctv-exposure-2024-11-01",
+   "axis-darkweb-citywise-2024-11-01",
+   "axis-credit-card-fraud-wave-2024-03-26",
+   "axis-clop-claim-2023-03-01",
+   "axis-rbi-cyber-penalty-2021-07-28",
+   "cyble-darkweb-banking-2020-08-15",
+   "axis-acl-vendor-leak-2020-03-20",
+   "atm-malware-hitachi-2016-10-01",
+   "axis-server-intrusion-2016-10-01"
   ],
   "union-bank-of-india": [
    "ubi-rbi-penalty-2026-03-23"
@@ -1327,18 +2204,6 @@
   ],
   "bharat-co-operative-bank": [
    "bharat-coop-cyber-reporting-penalty-2025-09-17"
-  ],
-  "hdfc-bank-limited": [
-   "upguard-nach-leak-2025-08-26"
-  ],
-  "icici-bank-limited": [
-   "upguard-nach-leak-2025-08-26",
-   "icici-rbi-cyber-penalty-2025-04-29",
-   "icici-bashe-claim-2025-01-22",
-   "icici-card-mapping-2024-04-25"
-  ],
-  "axis-bank-limited": [
-   "upguard-nach-leak-2025-08-26"
   ],
   "unity-small-finance-bank-limited": [
    "upguard-nach-leak-2025-08-26"
