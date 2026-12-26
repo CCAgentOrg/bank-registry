@@ -1,0 +1,117 @@
+{
+  "tier": "T3",
+  "batch": 28,
+  "banks": [
+    {
+      "id": "jodhpur-central-co-operative-bank",
+      "searches": [
+        "\"Jodhpur Central Co-operative Bank\" RBI penalty cyber security",
+        "\"Jodhpur Central Co-operative Bank\" data breach OR data leak",
+        "\"Jodhpur Central Co-operative Bank\" hack OR defaced OR ransomware OR malware",
+        "\"Jodhpur Central Co-operative Bank\" cyber fraud crore RBI penalty",
+        "\"Jodhpur\" co-operative bank hacking OR \"cyber attack\" OR \"online fraud\" crore police",
+        "\"Jodhpur Central Co-operative Bank\" ATM OR \"core banking\" fraud OR embezzlement OR cyber",
+        "\"\u091c\u094b\u0927\u092a\u0941\u0930 \u0915\u0947\u0902\u0926\u094d\u0930\u0940\u092f \u0938\u0939\u0915\u093e\u0930\u0940 \u092c\u0948\u0902\u0915\" OR \"\u091c\u094b\u0927\u092a\u0941\u0930 \u0938\u0947\u0902\u091f\u094d\u0930\u0932 \u0915\u094b-\u0911\u092a\u0930\u0947\u091f\u093f\u0935 \u092c\u0948\u0902\u0915\" \u0939\u0948\u0915 OR \u0938\u093e\u0907\u092c\u0930 OR \u0921\u093f\u091c\u093f\u091f\u0932 \u092b\u094d\u0930\u0949\u0921",
+        "\"Jodhpur Central Co-operative Bank\" penalty OR NABARD OR inspection RBI",
+        "\"Jodhpur Central Co-operative Bank\" breach OR leak OR defaced site:breachhistory.com OR site:haveibeenpwned.com OR site:twitter.com",
+        "\"ccbjodhpur\" OR \"Central Co-operative Bank Jodhpur\" cyber incident OR hacking OR \"data stolen\""
+      ],
+      "incidents": []
+    },
+    {
+      "id": "kachchh-district-central-co-operative-bank",
+      "searches": [
+        "\"Kachchh District Central Co-operative Bank\" RBI penalty cyber security",
+        "\"Kachchh District Central Co-operative Bank\" data breach OR data leak",
+        "\"Kachchh District Central Co-operative Bank\" hack OR defaced OR ransomware OR malware",
+        "\"Kachchh District Central Co-operative Bank\" cyber fraud crore RBI penalty",
+        "\"Kachchh\" OR \"Kutch\" district central co-operative bank cyber attack OR hack Bhuj",
+        "\"thekachchhdccb\" OR \"Kachchh District Central Co-operative Bank\" ransomware OR \"dark web\" OR leaked database",
+        "\"Kachchh District Central\" co-operative bank ATM OR UPI OR \"net banking\" fraud crore news",
+        "\"Kachchh District Central Co-operative Bank\" \"cyber security framework\" penalty RBI order",
+        "\"Kutch District Central Co-operative Bank\" OR \"KDCC bank\" Bhuj cyber OR hacking OR defacement",
+        "\"thekachchhdccb\" hack OR defaced OR \"co-operative bank\" Bhuj website hacked",
+        "\"Kachchh District Central Co-operative Bank\" fraud OR cheating OR \"Rs\" crore FIR cyber police"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "karimnagar-district-co-operative-central-bank",
+      "searches": [
+        "\"Karimnagar District Co-operative Central Bank\" RBI penalty cyber security",
+        "\"Karimnagar District Co-operative Central Bank\" data breach OR data leak",
+        "\"Karimnagar District Co-operative Central Bank\" hack OR defaced OR ransomware OR malware",
+        "\"Karimnagar District Co-operative Central Bank\" cyber fraud crore RBI penalty",
+        "\"Karimnagar\" co-operative bank ransomware attack OR \"dark web\" claim leak",
+        "\"KDCC Bank\" OR \"Karimnagar DCCB\" cyber attack OR server compromise OR core banking fraud",
+        "\"Karimnagar District\" co-operative bank ATM OR UPI OR netbanking fraud lakh police",
+        "\"karimnagardccb\" OR \"Karimnagar District Cooperative Central Bank\" website defaced OR down OR hacked",
+        "Karimnagar co-operative bank employees fraud crore computer OR core banking OR misappropriation",
+        "\"karimnagardccb.org\" OR \"krmrdccb\" spam OR hacked OR casino OR ghostwriting",
+        "\"Karimnagar\" cooperative bank data leaked OR database sale hacker forum telegram"
+      ],
+      "incidents": [
+        {
+          "id": "karimnagar-dccb-domain-spam-injection-2025-02-27",
+          "banks": [
+            "karimnagar-district-co-operative-central-bank"
+          ],
+          "apexes": [
+            "karimnagardccb.bank.in"
+          ],
+          "date": "2025-02-27",
+          "date_label": "Earliest indexed spam post 27 Feb 2025; spam posts indexed Feb-Apr 2025; injection date and cause (hosting compromise vs post-lapse domain activity) unestablished; domain now serves a parked lander",
+          "actor": "Unknown (SEO-spam injector)",
+          "type": "website SEO-spam injection",
+          "title": "SEO-spam posts served on the bank's own former official domain karimnagardccb.org",
+          "claim": "Spam posts - German ghostwriting promotion (27 Feb 2025) and French online-casino promotion (29 Apr 2025) - were indexed on karimnagardccb.org, the bank's own former official website domain, rendered inside the bank's genuine Mavensoft-developed WordPress theme with the bank's own menus (Cyber Security, RTGS-NEFT, UPI, PACS), footer and Sikhwadi head-office contact details. The bank itself had listed karimnagardccb.org as its website (Facebook post, Nov 2024) and used the krmrdccb.org mail domain. No customer-data exposure was evidenced. By 26 Dec 2026 the spam URLs return 404 within the bank's theme, the domain serves a parked lander, and whether this was a compromise of the bank's hosting or activity after domain lapse is not established; the bank now operates on karimnagardccb.bank.in.",
+          "status": "verified",
+          "level": "L4",
+          "verdict": "Spam URLs under the bank's own domain and theme confirmed via search-index captures in two independent reviews; content since removed (404); cause and attribution unestablished.",
+          "page": "https://karimnagardccb.org/2025/04/29/ce-qui-est-juste-a-propos-de-meilleurs-casinos-en-ligne-francais",
+          "sources": [
+            "https://karimnagardccb.org/2025/02/27/was-konnte-ghostwriting-osterreich-tun-um-sie-zum-wechsel-zu-bewegen",
+            "https://karimnagardccb.org/2025/04/29/ce-qui-est-juste-a-propos-de-meilleurs-casinos-en-ligne-francais",
+            "https://karimnagardccb.org/2026-nissan-navara-2",
+            "https://www.facebook.com/KarimnagarDistrictCoopCentralBankLtd/posts/address-the-karimnagar-districtcooperative-central-banksikhwadi-opp-i-town-polic/1112142664252973"
+          ],
+          "updated": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "krishna-district-co-operative-bank",
+      "searches": [
+        "\"Krishna District Co-operative Bank\" RBI penalty cyber security",
+        "\"Krishna District Co-operative Bank\" data breach OR data leak",
+        "\"Krishna District Co-operative Bank\" hack OR defaced OR ransomware OR malware",
+        "\"Krishna District Cooperative Central Bank\" cyber OR hacking OR ransomware crore",
+        "\"Krishna DCCB\" OR \"Krishna District Co-operative Central Bank\" RBI penalty information technology",
+        "\"Krishna District Co-operative Bank\" ATM malware OR core banking OR SWIFT OR unauthorised transactions",
+        "\"Krishna District Cooperative Central Bank\" fraud OR scam OR money withdrawn online banking",
+        "site:rbi.org.in \"Krishna District Cooperative Central Bank\"",
+        "\"KDCCB\" cyber OR hack OR breach OR ransomware",
+        "\"Krishna District Cooperative Central Bank\" C-Edge OR \"unauthorised\" OR \"cheating\" digital transaction Vijayawada",
+        "\"Krishna District Co-operative Central Bank\" defaced website OR \"cyber attack\" OR \"data stolen\" Andhra Pradesh"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "madurai-district-central-co-operative-bank",
+      "searches": [
+        "\"Madurai District Central Co-operative Bank\" RBI penalty cyber security site:rbi.org.in",
+        "\"Madurai District Central Co-operative Bank\" data breach OR data leak OR hack",
+        "\"Madurai District Central Co-operative Bank\" hack OR defaced OR ransomware OR malware OR cyber attack",
+        "\"Madurai District Central Co-operative Bank\" cyber fraud crore OR embezzlement OR ATM OR net banking",
+        "\"Madurai District Central Co-operative Bank\" RBI penalty OR monetary penalty",
+        "\"Madurai District Central Coop Bank\" OR \"Madurai DCC bank\" ATM malware OR unauthorised transfers OR server hacked",
+        "\"Madurai District Central Cooperative Bank\" C-Edge ransomware OR cyber OR hacked news",
+        "\"Madurai District Central Co-operative Bank\" NABARD penalty OR licence OR directions site:rbi.org.in OR site:nabard.org",
+        "Madurai cooperative bank hacked OR cyberattack OR \"data leak\" site:thehindu.com OR site:timesofindia.indiatimes.com OR site:newindianexpress.com",
+        "web_research: \"Madurai District Central Co-operative Bank\" cyber security incident breach penalty",
+        "\"Madurai District Central Co-operative Bank\" OR maduraidccb leak OR dark web OR exposed database OR defacement"
+      ],
+      "incidents": []
+    }
+  ]
+}

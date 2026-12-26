@@ -253,6 +253,35 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "rajasthan-cbs-one-rupee-test-transactions-2026-12-21",
+   "banks": [
+    "ajmer-central-co-operative-bank",
+    "central-co-operative-bank-bikaner",
+    "baran-kendriya-sahakari-bank-baran"
+   ],
+   "apexes": [
+    "ajmerccb.bank.in",
+    "dccbbikaner.bank.in",
+    "baranccb.bank.in"
+   ],
+   "date": "2026-12-21",
+   "date_label": "Transactions occurred Mon-Tue of the week before 24 Dec 2026 reporting; exact dates not disclosed",
+   "actor": "Unknown",
+   "type": "unauthorised test transactions in shared core-banking system",
+   "title": "Re 1 debit and credit transactions pushed through three Rajasthan DCCBs' shared TCS-hosted CBS",
+   "claim": "Suspected attackers executed successful unauthorised Re 1 debit and Re 1 credit transactions at two branches each of Bikaner, Ajmer and Baran central co-operative banks (six branches in all) in the week before 24 Dec 2026, apparently testing access to the core banking system. All three banks run their CBS on TCS infrastructure with the state Financial Inclusion Gateway, under the central control of Rajasthan State Co-operative Bank (the Jaipur-based apex bank). No financial loss was reported; initial investigation reportedly indicates the transactions were security probes of the banking system rather than fund theft. The three banks' managements reported the activity to the apex bank and to TCS; neither has publicly commented. Reporting is by First India News (named reporter) and Hindi cooperative-sector press citing unnamed official sources; no bank, apex-bank, TCS or CERT-In confirmation yet. Rajasthan DCCBs' shared-apex CBS architecture means the exposure is a state-stack concern, not three isolated incidents.",
+   "status": "reported",
+   "level": "L4",
+   "verdict": "Named-reporter press coverage of a confirmed-transaction probe; no bank, apex, vendor or regulator confirmation yet; investigation ongoing.",
+   "page": "https://firstindianews.com/news/rajasthan-cooperative-banks-cyber-attack-rs-1-transactions-six-bank-branches-targeted-1798180326",
+   "sources": [
+    "https://firstindianews.com/news/rajasthan-cooperative-banks-cyber-attack-rs-1-transactions-six-bank-branches-targeted-1798180326",
+    "https://mukhpatra.in/cyberattacks-on-three-cooperative-banks-in-rajasthan",
+    "https://x.com/1stIndiaNews/status/2136341897836957857"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "indian-bank-bot-attack-2026-12-19",
    "banks": [
     "indian-bank"
