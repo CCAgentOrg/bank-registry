@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 174,
-  "banks": 65,
-  "apexes": 71
+  "incidents": 175,
+  "banks": 66,
+  "apexes": 72
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -2090,6 +2090,32 @@
    "page": "https://www.ndtv.com/india-news/canara-bank-says-x-handle-compromised-hacker-changes-username-5952073",
    "sources": [
     "https://www.moneycontrol.com/news/business/canara-bank-social-media-handle-hacked-12754412.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  "sonali-rbi-cyber-penalty-2024-06-10": {
+   "id": "sonali-rbi-cyber-penalty-2024-06-10",
+   "banks": [
+    "sonali-bank-plc"
+   ],
+   "apexes": [
+    "sonali.bank.in"
+   ],
+   "date": "2024-06-10",
+   "date_label": "10 Jun 2024",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI Rs 96.40 lakh penalty citing SWIFT controls and missing risk-alerting software",
+   "claim": "RBI, by order dated 10 Jun 2024, imposed a monetary penalty of Rs 96.40 lakh on Sonali Bank PLC (India Operation, Kolkata/Siliguri) for contravention of Section 15(1) of the Credit Information Companies (Regulation) Act 2005 and non-compliance with RBI directions on CIC membership, KYC Directions 2016, and time-bound implementation and strengthening of SWIFT-related operational controls. The cyber/IT nexus rests on two sustained charges from the 2022 statutory inspection and a subsequent IT examination: failure to implement mandated SWIFT-related operational controls within stipulated timelines, and failure to put in use robust software to alert on transactions inconsistent with customer risk categorisation. The CIC and KYC portions are outside the cyber scope; the SWIFT-controls charge is the qualifying element.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "RBI order PDF; mixed penalty - the SWIFT-controls and risk-alerting-software charges carry the cyber nexus.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR508SONALIBANKPLC53F2B8C06D794D0188A0FBDF3E13A54B.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR508SONALIBANKPLC53F2B8C06D794D0188A0FBDF3E13A54B.PDF",
+    "https://www.moneylife.in/article/rbi-imposes-rs9640-lakh-penalty-on-bangladeshs-sonali-bank-for-noncompliance/74418.html",
+    "https://regoversight.com/actions/entities/sonali-bank-plc"
    ],
    "updated": "2026-12-26"
   },
@@ -4548,6 +4574,9 @@
    "nainital-heist-2024-07-10",
    "nainital-ddos-claim-2023-05-22"
   ],
+  "sonali.bank.in": [
+   "sonali-rbi-cyber-penalty-2024-06-10"
+  ],
   "sutex.bank.in": [
    "sutex-rbi-penalty-2024-04-26"
   ],
@@ -4874,6 +4903,9 @@
   "nainital-bank-limited": [
    "nainital-heist-2024-07-10",
    "nainital-ddos-claim-2023-05-22"
+  ],
+  "sonali-bank-plc": [
+   "sonali-rbi-cyber-penalty-2024-06-10"
   ],
   "sutex-co-operative-bank": [
    "sutex-rbi-penalty-2024-04-26"
