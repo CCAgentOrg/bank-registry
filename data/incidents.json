@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 188,
-  "banks": 77,
-  "apexes": 85
+  "incidents": 190,
+  "banks": 78,
+  "apexes": 86
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -2561,6 +2561,31 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "dns-bank-rbi-cyber-penalty-2023-06-12": {
+   "id": "dns-bank-rbi-cyber-penalty-2023-06-12",
+   "banks": [
+    "dombivli-nagari-sahakari-bank"
+   ],
+   "apexes": [
+    "dns.bank.in"
+   ],
+   "date": "2023-06-12",
+   "date_label": "12 Jun 2023",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI Rs 50 lakh penalty for UCB cyber security framework failures tied to a cyber incident",
+   "claim": "RBI, by order dated 12 Jun 2023, imposed a Rs 50.00 lakh monetary penalty on Dombivli Nagari Sahakari Bank Ltd for non-compliance with the 'Basic Cyber Security Framework for UCBs' and 'Comprehensive Cyber Security Framework for UCBs - A Graded Approach' directions. RBI's IT examination and scrutiny in March 2022, conducted with reference to a cyber security incident, found the bank had failed to put in place mandated controls which led to the incident; penalty under Section 47A(1)(c) read with Sections 46(4)(i) and 56 of the Banking Regulation Act, 1949. RBI's press release ties this to the March 2022 server hack.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "RBI order PDF explicitly cites the UCB cyber security framework and a cyber security incident.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR436C9504257C392481198CC667FAA0DBF70.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR436C9504257C392481198CC667FAA0DBF70.PDF",
+    "https://www.moneylife.in/article/rbi-imposes-rs121-crore-penalty-on-3-cooperative-banks-for-violating-rules-on-cybersecurity-borrower-kyc/71142.html"
+   ],
+   "updated": "2026-12-26"
+  },
   "iob-rbi-penalty-atm-mitm-2023-05-29": {
    "id": "iob-rbi-penalty-atm-mitm-2023-05-29",
    "banks": [
@@ -2924,6 +2949,33 @@
    "verdict": "Regulator-confirmed, with documented customer harm (unauthorised debits) flowing from the control failures.",
    "page": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=53546",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "dns-bank-server-hack-2022-03-12": {
+   "id": "dns-bank-server-hack-2022-03-12",
+   "banks": [
+    "dombivli-nagari-sahakari-bank"
+   ],
+   "apexes": [
+    "dns.bank.in"
+   ],
+   "date": "2022-03-12",
+   "date_label": "12 Mar 2022",
+   "actor": "Unidentified hackers accessing the bank's server",
+   "type": "cyber heist",
+   "title": "Server at Mahape data centre compromised; Rs 1.51 crore siphoned, attackers attempted over Rs 10 crore",
+   "claim": "Hackers gained unauthorised access to the bank's server at its Mahape data centre on 12 Mar 2022, tampered with data, and siphoned off Rs 1,51,96,854 (Rs 1.51 crore); reports say attackers attempted to move over Rs 10 crore before staff shut the server down. DNS Bank confirmed the cyberattack in an official statement saying customer deposits were unaffected and it temporarily suspended online banking. An FIR was registered at Manpada police station under IPC 420 and IT Act Section 65; the investigation moved to the cyber police; no arrests were reported at the time.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank statement confirming the attack and IT-head police complaint; RBI's 2023 order ties its March 2022 IT exam to a cyber security incident.",
+   "page": "https://www.indiancooperative.com/banks/hackers-siphon-off-rs-1-51-cr-from-dns-bank/",
+   "sources": [
+    "https://www.indiancooperative.com/banks/hackers-siphon-off-rs-1-51-cr-from-dns-bank/",
+    "https://www.timesnownews.com/mumbai/thane-cyber-crooks-hack-bank-server-clean-out-over-rs-1-5-crore-probe-initiated-article-90291056",
+    "https://www.cnbctv18.com/personal-finance/cyber-fraudsters-hack-co-op-banks-server-siphon-off-over-rs-151-crore-12850972.htm",
+    "https://www.indiancooperative.com/co-op-news-snippets/money-of-depositors-safe-dns-banks-official-statement/"
+   ],
    "updated": "2026-12-26"
   },
   "idfc-everest-claim-2022-03-07": {
@@ -4950,6 +5002,10 @@
    "amex-rbi-data-localisation-restriction-2021-04-23",
    "amex-india-mongodb-exposure-2018-10-23"
   ],
+  "dns.bank.in": [
+   "dns-bank-rbi-cyber-penalty-2023-06-12",
+   "dns-bank-server-hack-2022-03-12"
+  ],
   "iob.bank.in": [
    "iob-rbi-penalty-atm-mitm-2023-05-29",
    "iob-rbi-penalty-atm-cloning-2022-06-24"
@@ -5317,6 +5373,10 @@
    "amex-apac-payroll-employee-leak-2023-08-25",
    "amex-rbi-data-localisation-restriction-2021-04-23",
    "amex-india-mongodb-exposure-2018-10-23"
+  ],
+  "dombivli-nagari-sahakari-bank": [
+   "dns-bank-rbi-cyber-penalty-2023-06-12",
+   "dns-bank-server-hack-2022-03-12"
   ],
   "indian-overseas-bank": [
    "iob-rbi-penalty-atm-mitm-2023-05-29",
