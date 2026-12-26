@@ -1,0 +1,82 @@
+{
+ "tier": "T3",
+ "batch": 2,
+ "banks": [
+  {
+   "id": "tamil-nadu-grama-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "meghalaya-rural-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "puducherry-grama-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "hooghly-district-central-co-operative-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "west-bengal-gramin-bank",
+   "searches": 8,
+   "incidents": [
+    {
+     "id": "pbgb-killsec-claim-2024-03-21",
+     "banks": [
+      "west-bengal-gramin-bank"
+     ],
+     "apexes": [
+      "wbgb.bank.in"
+     ],
+     "date": "2024-03-21",
+     "date_label": "21 Mar 2024",
+     "actor": "Killsec ransomware group",
+     "type": "leak-site claim",
+     "title": "Killsec listed predecessor Paschim Banga Gramin Bank claiming internal-file breach with EUR 10,000 ransom demand",
+     "claim": "The Killsec ransomware group listed Paschim Banga Gramin Bank (pbgbank.com) on its leak site on 21 Mar 2024, claiming a breach of internal files (branch data, chairman desk, PBGB Business Dashboard, policies, seniority lists) and demanding EUR 10,000 (about Rs 9 lakh) to withhold publication; a sample was published. No bank or regulator confirmation of the breach was found; breach trackers record the claim as unverified. PBGB was amalgamated into West Bengal Gramin Bank on 1 May 2025.",
+     "status": "claim-unverified",
+     "level": "L1",
+     "verdict": "Leak-site listing with a claimed sample; no independent confirmation - a leak-site listing is not evidence of breach.",
+     "page": "https://www.ransomware.live/id/cGJnYmFuay5jb21Aa2lsbHNlYw",
+     "sources": [
+      "https://hackmanac.com/news/hacks-of-today-22-23-24-25-03-2024",
+      "https://www.ransomware.live/id/cGJnYmFuay5jb21Aa2lsbHNlYw",
+      "https://www.galaxywarden.com/blog/breach/pbgbank-com-killsec-2024-03",
+      "https://www.breachsense.com/breaches/paschim-banga-gramin-bank-data-breach"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "pbgb-killsec-relist-claim-2026-11-13",
+     "banks": [
+      "west-bengal-gramin-bank"
+     ],
+     "apexes": [
+      "wbgb.bank.in"
+     ],
+     "date": "2026-11-13",
+     "date_label": "13 Nov 2026",
+     "actor": "Killsec ransomware group",
+     "type": "leak-site claim",
+     "title": "Killsec re-listed the legacy Paschim Banga Gramin Bank domain claiming a data leak, EUR 10,000 demand",
+     "claim": "Killsec re-listed pbgbank.com on its leak site (reported 13 Nov 2026), again claiming a data leak of Paschim Banga Gramin Bank and demanding EUR 10,000 to withhold publication. By then PBGB was the legacy domain of the amalgamated West Bengal Gramin Bank (amalgamation 1 May 2025), so the claim post-dates the merger and targets the legacy entity. No independent confirmation, bank statement or CERT-In/RBI action was found.",
+     "status": "claim-unverified",
+     "level": "L1",
+     "verdict": "Repeat leak-site claim against a legacy domain; unverified.",
+     "page": "https://siberpol.com/killsec-ransomware-group-lists-pbgbank-com-on-its-leak-site",
+     "sources": [
+      "https://siberpol.com/killsec-ransomware-group-lists-pbgbank-com-on-its-leak-site",
+      "https://recentbreaches.com/company/pbgbank-com"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

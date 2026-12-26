@@ -1345,6 +1345,33 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "nach-mandate-s3-leak-2025-08-26",
+   "banks": [
+    "haryana-gramin-bank"
+   ],
+   "apexes": [
+    "hgb.bank.in",
+    "shgb.bank.in",
+    "shgbuat.bank.in"
+   ],
+   "date": "2025-08-26",
+   "date_label": "found 26 Aug 2025, secured 4 Sep 2025, disclosed 24-26 Sep 2025",
+   "actor": "Nupay, a NACH-management fintech vendor (owner of the exposed bucket; claimed 'limited test records', disputed by UpGuard)",
+   "type": "data exposure",
+   "title": "Public S3 bucket with 273,160 NACH mandate PDFs exposed customer details; Haryana Gramin Bank documents among 38 institutions in UpGuard's sample",
+   "claim": "UpGuard discovered a publicly accessible Amazon S3 bucket on 26 Aug 2025 containing 273,160 NACH mandate transaction PDFs (210 GB), with files dated from 10 Apr 2025 onward and about 3,000 added daily until the bucket was secured on 4 Sep 2025 after CERT-In escalation. In UpGuard's 55,000-file sample, Sarva Haryana Gramin Bank appeared among 38 financial institutions with 618 transaction-document mentions (1.12% of the sample), exposing unredacted bank account numbers, transaction amounts and, in many files, names, phone numbers and email addresses. NPCI denied the data came from its systems on 23 Sep 2025; on 26 Sep 2025 fintech vendor Nupay told TechCrunch the bucket was its own, attributing the exposure to a 'configuration gap' and claiming most files were dummy test records - a claim UpGuard disputed after finding mostly genuine documents. No public acknowledgement or customer notification was issued; the bank itself has not confirmed the exposure. The same bucket exposed documents of at least 38 institutions, so this is a shared third-party exposure rather than a bank-specific breach.",
+   "status": "reported",
+   "level": "L4",
+   "verdict": "Security-firm disclosure with named media coverage; bank named only in the sample analysis, not individually confirmed by the bank.",
+   "page": "https://upguard.com/breaches/india-bank-transfers-data-leak",
+   "sources": [
+    "https://upguard.com/breaches/india-bank-transfers-data-leak",
+    "https://techcrunch.com/2025/09/26/thousands-of-indian-bank-transfer-records-found-online",
+    "https://inc42.com/buzz/ipo-bound-aye-finance-says-nach-data-exposed-due-to-misconfiguration-by-vendor"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "hdfc-brinztech-loan-claim-2025-08-20",
    "banks": [
     "hdfc-bank-limited"
@@ -1847,6 +1874,31 @@
     "https://www.breachhistory.com/federal-bank",
     "https://www.linkedin.com/posts/undercode-news_undercode-news-activity-7471056662859190272-KZJy",
     "https://x.com/FalconFeedsio/status/1869755622910013927"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "tripura-website-expect-us-claim-2024-12-06",
+   "banks": [
+    "tripura-gramin-bank"
+   ],
+   "apexes": [
+    "tgbuat.bank.in",
+    "tripuragramin.bank.in"
+   ],
+   "date": "2024-12-06",
+   "date_label": "6 Dec 2024",
+   "actor": "Unidentified attackers (claim reported by dark-web news aggregator Daily Dark Web)",
+   "type": "website outage (claimed)",
+   "title": "Dark-web news aggregator reported the bank's website taken offline in a suspected cyberattack with an 'Expect us' message; unverified",
+   "claim": "Daily Dark Web reported on 6 Dec 2024 that the official website tripuragraminbank.org was taken offline in a suspected cyberattack, with server-unresponsive errors and a cryptic 'Expect us' message attributed to the perpetrators. No bank statement, CERT-In action or mainstream news corroboration was found. Wayback Machine holds healthy 200-status snapshots on 9 Nov 2024 and 20 Dec 2024, neither confirming nor refuting a brief outage around 6 Dec 2024. No data theft was claimed.",
+   "status": "claim-unverified",
+   "level": "L1",
+   "verdict": "Single-source claim from a dark-web news aggregator; outage uncorroborated by archives or any official statement.",
+   "page": "https://dailydarkweb.net/tripura-gramin-bank-website-reportedly-taken-offline-in-suspected-cyberattack",
+   "sources": [
+    "https://dailydarkweb.net/tripura-gramin-bank-website-reportedly-taken-offline-in-suspected-cyberattack",
+    "http://web.archive.org/web/20241220020843/https://www.tripuragraminbank.org/"
    ],
    "updated": "2026-12-26"
   },
@@ -4700,6 +4752,32 @@
    "sources": [
     "https://www.scworld.com/news/hijacked-bank-of-india-website-downloads-malware",
     "https://www.infoworld.com/article/2332349/indian-bank-site-restored-after-malware-attack.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "kvgb-sindagi-shared-password-fraud-2007-08-24",
+   "banks": [
+    "karnataka-grameena-bank"
+   ],
+   "apexes": [
+    "karnatakagb.bank.in",
+    "pragathicoop.bank.in"
+   ],
+   "date": "2007-08-24",
+   "date_label": "withdrawals before 24 Aug 2007 (charge sheet 24 Aug 2007; enquiry findings 29 Nov 2008)",
+   "actor": "Insiders: clerk-cum-cashier A.R. Kulkarni executed the withdrawals; branch manager A.V. Kulkarni had shared his user-ID password and allegedly entered and authorised the transactions",
+   "type": "insider credential misuse",
+   "title": "Rs 66.50 lakh fraudulent withdrawals at KVGB's Sindagi branch via the branch computerised system, enabled by the manager's shared password",
+   "claim": "Fraudulent withdrawals of about Rs 66.50 lakh were made at Karnataka Vikas Grameena Bank's Sindagi branch through the branch's computerised system. A clerk-cum-cashier executed the transactions, which the branch manager allegedly entered and authorised after revealing his user-ID password to the employee. A disciplinary charge sheet dated 24 Aug 2007 led to enquiry findings dated 29 Nov 2008, the manager's compulsory retirement (5 Mar 2009) with recovery, and the Karnataka High Court (A.V. Kulkarni v. Karnataka Vikas Grameena Bank, WP 84077/2009, judgment 18 Dec 2015) recorded the facts and upheld the disciplinary outcome. Recorded as an insider credential-misuse case with an IT nexus; KVGB is a predecessor of today's Karnataka Grameena Bank (formed 1 May 2025).",
+   "status": "verified",
+   "level": "L4",
+   "verdict": "Facts recorded in a Karnataka High Court judgment; disciplinary outcome upheld.",
+   "page": "https://www.casemine.com/judgement/in/56e0ef0e607dba38965eefbb",
+   "sources": [
+    "https://www.casemine.com/judgement/in/56e0ef0e607dba38965eefbb",
+    "https://www.legitquest.com/case/av-kulkarni-v-karnataka-vikas-grameena-bank/1A2092",
+    "https://courtkutchehry.com/judgments/av-kulkarni-appellant-hash-karnataka-vikas-grameena-bank-respondent"
    ],
    "updated": "2026-12-26"
   },

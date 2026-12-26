@@ -1,0 +1,151 @@
+{
+ "tier": "T3",
+ "batch": 3,
+ "banks": [
+  {
+   "id": "punjab-gramin-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "andhra-pradesh-grameena-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "bihar-gramin-bank",
+   "searches": 8,
+   "incidents": [
+    {
+     "id": "opicarus-bihar-gramin-ddos-2016-05-12",
+     "banks": [
+      "bihar-gramin-bank"
+     ],
+     "apexes": [
+      "bgb.bank.in"
+     ],
+     "date": "2016-05-12",
+     "date_label": "12-13 May 2016",
+     "actor": "Ghost Squad Hackers (Anonymous-affiliated), as part of Operation Icarus",
+     "type": "ddos",
+     "title": "Then-Bihar Gramin Bank website briefly knocked offline during Anonymous' Operation Icarus along with central banks",
+     "claim": "On 12-13 May 2016, during the Anonymous-affiliated Operation Icarus campaign, the website of the then Bihar Gramin Bank (Begusarai; merged into Dakshin Bihar Gramin Bank in 2019 and into today's Bihar Gramin Bank in 2025) appeared to have been taken offline for a brief period alongside the Bank of England, Bank of Korea, Central Bank of Myanmar, Central Bank of Lao and the Federal Reserve Bank of Boston. The outage was reported by IBTimes UK, which observed the takedowns; the attackers claimed them on Twitter. No data compromise was reported and the outage was brief.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Journalist-observed outage during a documented hacktivist campaign; attribution rests on the attackers' own claims.",
+     "page": "http://www.ibtimes.co.uk/opicarus-anonymous-shuts-down-bank-england-12-more-international-banks-1559859",
+     "sources": [
+      "http://www.ibtimes.co.uk/opicarus-anonymous-shuts-down-bank-england-12-more-international-banks-1559859"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "sylhet-gang-dbgb-ddos-claim-2023-09-10",
+     "banks": [
+      "bihar-gramin-bank"
+     ],
+     "apexes": [
+      "bgb.bank.in"
+     ],
+     "date": "2023-09-10",
+     "date_label": "around 9-10 Sep 2023 (G20 weekend)",
+     "actor": "'Sylhet Gang - SG' hacktivist collective",
+     "type": "ddos claim",
+     "title": "Sylhet Gang claimed an attack on predecessor Dakshin Bihar Gramin Bank around the G20 summit; site stayed accessible",
+     "claim": "Around 9-10 Sep 2023, during the G20 summit, the hacktivist collective 'Sylhet Gang - SG' claimed on Telegram that it had attacked Dakshin Bihar Gramin Bank (predecessor of today's Bihar Gramin Bank), posting Checkhost links as purported proof. The DBGB website remained accessible and no bank confirmation, service disruption or impact was ever reported.",
+     "status": "claim-unverified",
+     "level": "L1",
+     "verdict": "Claim with no observed impact; site remained up.",
+     "page": "https://thecyberexpress.com/sylhet-gang-launches-dbgb-cyber-attack",
+     "sources": [
+      "https://thecyberexpress.com/sylhet-gang-launches-dbgb-cyber-attack"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "ubgb-cbs-wrongful-credit-glitch-2021-09-17",
+     "banks": [
+      "bihar-gramin-bank"
+     ],
+     "apexes": [
+      "bgb.bank.in"
+     ],
+     "date": "2021-09-17",
+     "date_label": "Sep 2021",
+     "actor": "No external attacker - core-banking software malfunction",
+     "type": "core-banking glitch",
+     "title": "Core-banking software glitch displayed crores of wrongful credits in Uttar Bihar Gramin Bank accounts; one recipient spent Rs 5.5 crore",
+     "claim": "In Sep 2021, a core-banking software error at predecessor Uttar Bihar Gramin Bank erroneously displayed credits of about Rs 905 crore and Rs 62 crore in two minor beneficiaries' accounts in Katihar and Rs 52 crore in a Muzaffarpur account; the bank said actual balances were tiny and the entries were corrected. In the same week, a Khagaria resident was jailed after spending Rs 5.5 crore erroneously transferred into his account and refusing to return it. Included as a core-banking-integrity event with real unauthorised-credit exposure; not an external attack.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Bank acknowledged the glitch; media documented the wrongful credits and the spending case.",
+     "page": "https://www.ndtv.com/india-news/bihar-boys-rs-900-crore-surprise-not-a-first-for-this-rural-bank-2544845",
+     "sources": [
+      "https://www.ndtv.com/india-news/bihar-boys-rs-900-crore-surprise-not-a-first-for-this-rural-bank-2544845"
+     ],
+     "updated": "2026-12-26"
+    },
+    {
+     "id": "dbgb-nawada-aeps-fraud-2024-04-01",
+     "banks": [
+      "bihar-gramin-bank"
+     ],
+     "apexes": [
+      "bgb.bank.in"
+     ],
+     "date": "2024-04-01",
+     "date_label": "FIR Apr 2024; AEPS withdrawals 2017-2020",
+     "actor": "Unidentified operators of customer service points (under investigation; FIR at Nawada cyber police station)",
+     "type": "aeps fraud",
+     "title": "About Rs 10.42 lakh withdrawn via AEPS from 86 Dakshin Bihar Gramin Bank accounts after unknown Aadhaar numbers were linked to them",
+     "claim": "Investigation found that between 2017 and 2020 about Rs 10,41,906 was illegally withdrawn via Aadhaar-enabled payment system transactions from 86 accounts at predecessor Dakshin Bihar Gramin Bank's Bakshoti branch in Nawada, after four Aadhaar numbers not belonging to the account holders were linked to the accounts. An FIR was registered at the Nawada cyber police station in Apr 2024 and the bank's customer service points were under investigation. No bank penalty was reported.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Police FIR and reported investigation; channel-integrity fraud at the bank's CSP network.",
+     "page": "https://www.livehindustan.com/bihar/nawada/story-10-41-lakh-withdrawn-from-86-bank-accounts-by-changing-aadhaar-number-9727102.html",
+     "sources": [
+      "https://www.livehindustan.com/bihar/nawada/story-10-41-lakh-withdrawn-from-86-bank-accounts-by-changing-aadhaar-number-9727102.html"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "mizoram-rural-bank",
+   "searches": 8,
+   "incidents": []
+  },
+  {
+   "id": "assam-gramin-bank",
+   "searches": 8,
+   "incidents": [
+    {
+     "id": "agvb-lahorijan-finacle-heist-2020-12-01",
+     "banks": [
+      "assam-gramin-bank"
+     ],
+     "apexes": [
+      "agvb.bank.in",
+      "agvbuat.bank.in"
+     ],
+     "date": "2020-12-01",
+     "date_label": "Dec 2020 - Apr 2021 (CBI chargesheet 29 Apr 2024; ED PMLA complaint 19 May 2026)",
+     "actor": "Then branch head of the Lahorijan branch (Karbi Anglong) in conspiracy with a private person",
+     "type": "core-banking misuse",
+     "title": "Rs 7.28 crore misappropriated from Assam Gramin Vikash Bank's Lahorijan branch via unauthorised Finacle transactions; CBI chargesheet and ED PMLA case",
+     "claim": "Between Dec 2020 and Apr 2021, the then branch head of Assam Gramin Vikash Bank's Lahorijan branch (Karbi Anglong), in conspiracy with a private person, misappropriated Rs 7.28 crore from the branch's Adjustment Clearing Account through 20 unauthorised transactions executed by misusing Finacle core-banking software credentials, without supporting vouchers or customer instructions. The FIR (Khatkhati police station) was taken over by CBI ACB Shillong, which filed a chargesheet on 29 Apr 2024; the Enforcement Directorate filed a PMLA prosecution complaint on 19 May 2026 before the Special PMLA Court, Guwahati, alleging the proceeds were layered through fictitious accounts, SHG/society accounts and fabricated term deposits. Regulator-confirmed via the ED's own press release. The bank was renamed Assam Gramin Bank in Oct 2025.",
+     "status": "regulator-confirmed",
+     "level": "L4",
+     "verdict": "CBI chargesheet and ED PMLA complaint on record; confirmed by ED press release.",
+     "page": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/a5970ea7-547f-4aaa-89c1-138cf37324b3_Press%20Release%20-%20Dibyajyoti%20Kalita_PC-1952026.pdf",
+     "sources": [
+      "https://www.enforcementdirectorate.gov.in/media/press-release-documents/a5970ea7-547f-4aaa-89c1-138cf37324b3_Press%20Release%20-%20Dibyajyoti%20Kalita_PC-1952026.pdf",
+      "https://www.lokmattimes.com/national/assam-ed-files-pmla-complaint-in-gramin-vikash-bank-fraud-case",
+      "https://pratidintime.com/latest-assam-news-breaking-news-assam/ed-files-case-over-rs-728-crore-bank-fraud-in-assam-bank-branch-11854125"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}
