@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 225,
-  "banks": 119,
-  "apexes": 134
+  "incidents": 226,
+  "banks": 120,
+  "apexes": 136
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -4786,6 +4786,34 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "sri-basaveshwar-pattana-sim-swap-otp-heist-2019-02-06": {
+   "id": "sri-basaveshwar-pattana-sim-swap-otp-heist-2019-02-06",
+   "banks": [
+    "sri-basaveshwar-pattana-sahakari-bank"
+   ],
+   "apexes": [
+    "basaveshwara.bank.in",
+    "basaveshwarsindgi.bank.in"
+   ],
+   "date": "2019-02-06",
+   "date_label": "transfers 6-7 Feb 2019; Karnataka High Court liability ruling June 2026",
+   "actor": "external fraudsters (SIM-swap)",
+   "type": "SIM-swap OTP interception, unauthorised RTGS/NEFT transfers",
+   "title": "Rs 87.70 lakh siphoned via duplicate BSNL SIM on the bank's OTP number; Karnataka HC held BSNL liable for Rs 50.50 lakh with interest",
+   "claim": "Between 6 and 7 February 2019, seven unauthorised RTGS/NEFT transfers totalling Rs 87.70 lakh were made from the bank's current account with Canara Bank after a duplicate BSNL SIM for the bank's registered internet-banking OTP number was issued without identity verification, diverting OTPs to fraudsters. About Rs 30 lakh was reverse-credited and Rs 7.12 lakh recovered by police, leaving an unrecovered loss of Rs 50.50 lakh. In June 2026 the Karnataka High Court (Sri Basaveshwara Pattana Sahakara Bank Niyamitha v. Canara Bank) held BSNL liable for issuing the duplicate SIM without verification and ordered Rs 50.50 lakh compensation with 9% annual interest from the date of the fraud.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Karnataka High Court judgment (June 2026) on the record, independently reported by ET Telecom, News9 and legal trackers; figures consistent across sources.",
+   "page": "https://telecom.economictimes.indiatimes.com/news/industry/karnataka-high-court-orders-bsnl-to-compensate-co-operative-bank-55-lakh-over-fraudulent-sim-incident/131576389",
+   "sources": [
+    "https://telecom.economictimes.indiatimes.com/news/industry/karnataka-high-court-orders-bsnl-to-compensate-co-operative-bank-55-lakh-over-fraudulent-sim-incident/131576389",
+    "https://www.news9live.com/technology/tech-news/bsnl-ordered-to-pay-rs-55-lakh-after-duplicate-sim-scam-leads-to-rs-87-lakh-bank-fraud-2978577",
+    "https://24law.in/story/karnataka-high-court-holds-bsnl-liable-for-sim-swap-fraud-directs-payment-of-50-5-lakh-to-co",
+    "https://lawstreet.co/judiciary/karnataka-hc-holds-bsnl-liable-for-sim-swap-fraud-orders-55-lakh-in-compensation-to-co-operative-bank"
+   ],
+   "updated": "2026-12-26"
+  },
   "sbi-sbiquick-server-2019-01-30": {
    "id": "sbi-sbiquick-server-2019-01-30",
    "banks": [
@@ -6137,6 +6165,12 @@
   "barclays.bank.in": [
    "barclays-rbi-swift-penalty-2019-03-08"
   ],
+  "basaveshwara.bank.in": [
+   "sri-basaveshwar-pattana-sim-swap-otp-heist-2019-02-06"
+  ],
+  "basaveshwarsindgi.bank.in": [
+   "sri-basaveshwar-pattana-sim-swap-otp-heist-2019-02-06"
+  ],
   "cosmos.bank.in": [
    "cosmos-atm-switch-heist-2018-08-11",
    "cosmos-website-rig-cerber-2017-03-20"
@@ -6638,6 +6672,9 @@
   ],
   "barclays-bank-plc": [
    "barclays-rbi-swift-penalty-2019-03-08"
+  ],
+  "sri-basaveshwar-pattana-sahakari-bank": [
+   "sri-basaveshwar-pattana-sim-swap-otp-heist-2019-02-06"
   ],
   "cosmos-co-operative-bank": [
    "cosmos-atm-switch-heist-2018-08-11",
