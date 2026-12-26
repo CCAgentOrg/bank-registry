@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 227,
-  "banks": 121,
-  "apexes": 137
+  "incidents": 228,
+  "banks": 122,
+  "apexes": 138
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -4025,6 +4025,32 @@
    ],
    "updated": "2026-12-26"
   },
+  "nav-jeevan-egregor-ransomware-2020-12-14": {
+   "id": "nav-jeevan-egregor-ransomware-2020-12-14",
+   "banks": [
+    "nav-jeevan-co-operative-bank"
+   ],
+   "apexes": [
+    "navjeevan.bank.in"
+   ],
+   "date": "2020-12-14",
+   "date_label": "iTWire report published 14 Dec 2020; Egregor leak listing surfaced days earlier in Dec 2020",
+   "actor": "Egregor ransomware group",
+   "type": "ransomware claim with dark-web leak listing",
+   "title": "Egregor ransomware claimed the Ulhasnagar co-operative bank and leaked one ~230MB zip on its dark-web leak site; bank silent",
+   "claim": "ITWire reported (14 Dec 2020, security section) that Nav Jeevan Co-operative Bank, Ulhasnagar (part of the Mumbai metropolitan region; set up 1985), had 'taken a hit' from the Egregor ransomware, and that the gang had leaked one file on the dark web \u2014 a zip archive of about 230MB. The bank was contacted for comment and did not respond; a second bank named in the same report (IDFC First Bank) denied it was attacked. The ransomware-intelligence platform Comparitech carries the incident as Dec 2020, group Egregor, confirmation level 'third_party_reported', with no figures disclosed (records affected, ransom demanded/paid, data stolen all not disclosed). The claim originates from the gang's own leak listing as relayed by press; the bank itself neither confirmed nor denied in available reporting.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Gang leak-site claim reported by established IT press (iTWire, verified in this session by direct fetch) plus aggregator corroboration (Comparitech, incident JSON fetched); bank did not respond to press queries; no independent confirmation of exfiltration from the bank's own systems.",
+   "page": "https://itwire.com/security/two-indian-banks-affected-by-windows-ransomware-attacks.html",
+   "sources": [
+    "https://itwire.com/security/two-indian-banks-affected-by-windows-ransomware-attacks.html",
+    "https://ransomware.comparitech.com/incidents/nav-jeevan-co-operative-bank-2020-12",
+    "https://ransomware.comparitech.com/data/incidents/nav-jeevan-co-operative-bank-2020-12.json"
+   ],
+   "updated": "2026-12-26"
+  },
   "hdfc-rbi-digital-curbs-2020-12-02": {
    "id": "hdfc-rbi-digital-curbs-2020-12-02",
    "banks": [
@@ -6141,6 +6167,9 @@
   "bharati.bank.in": [
    "bharati-atm-card-cloning-2020-12-17"
   ],
+  "navjeevan.bank.in": [
+   "nav-jeevan-egregor-ransomware-2020-12-14"
+  ],
   "agvb.bank.in": [
    "agvb-lahorijan-finacle-heist-2020-12-01"
   ],
@@ -6657,6 +6686,9 @@
   ],
   "bharati-sahakari-bank": [
    "bharati-atm-card-cloning-2020-12-17"
+  ],
+  "nav-jeevan-co-operative-bank": [
+   "nav-jeevan-egregor-ransomware-2020-12-14"
   ],
   "assam-gramin-bank": [
    "agvb-lahorijan-finacle-heist-2020-12-01"
