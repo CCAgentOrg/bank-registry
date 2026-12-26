@@ -1,3325 +1,3325 @@
 {
- "schema": 1,
- "note": "Human/agent review decisions applied by scripts/build_master.py. Written by the Review -> PR page (review.html) and scripts/review_submit.py. Keys: apex_assignments {apex: ifsc_bank_code}, apex_flags {apex: 'ignored'}, bank_ifsc {rbi_slug: [code,...]}, ifsc_merges {src_code: dst_code}, ifsc_flags {code: 'legacy'|'nonbank'|'active'}.",
- "bank_ifsc": {
-  "csb-bank-limited": [
-   "CSBK"
-  ],
-  "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd": [
-   "DBSS"
-  ],
-  "slice-small-finance-bank-limited": [
-   "NESF"
-  ],
-  "west-bengal-gramin-bank": [
-   "BGVX"
-  ],
-  "odisha-grameen-bank": [
-   "ODGB"
-  ],
-  "tamil-nadu-grama-bank": [
-   "PABX"
-  ],
-  "ctbc-bank-co-ltd": [
-   "CTCB"
-  ],
-  "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a": [
-   "RABO"
+  "schema": 1,
+  "note": "Human/agent review decisions applied by scripts/build_master.py. Written by the Review -> PR page (review.html) and scripts/review_submit.py. Keys: apex_assignments {apex: ifsc_bank_code}, apex_flags {apex: 'ignored'}, bank_ifsc {rbi_slug: [code,...]}, ifsc_merges {src_code: dst_code}, ifsc_flags {code: 'legacy'|'nonbank'|'active'}.",
+  "bank_ifsc": {
+    "csb-bank-limited": [
+      "CSBK"
+    ],
+    "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd": [
+      "DBSS"
+    ],
+    "slice-small-finance-bank-limited": [
+      "NESF"
+    ],
+    "west-bengal-gramin-bank": [
+      "BGVX"
+    ],
+    "odisha-grameen-bank": [
+      "ODGB"
+    ],
+    "tamil-nadu-grama-bank": [
+      "PABX"
+    ],
+    "ctbc-bank-co-ltd": [
+      "CTCB"
+    ],
+    "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a": [
+      "RABO"
+    ]
+  },
+  "apex_assignments": {
+    "apmahesh.bank.in": "APMC",
+    "aprs.bank.in": "REBX",
+    "ashtapeoples.bank.in": "ASHX",
+    "azpss.bank.in": "PSSX",
+    "azsb.bank.in": "AZSX",
+    "azsbl.bank.in": "ALIX",
+    "bagalkotedcc.bank.in": "BODX",
+    "banashankari.bank.in": "SBMX",
+    "bankofamerica.bank.in": "BOFA",
+    "baranccb.bank.in": "BKSX",
+    "basava.bank.in": "BLGX",
+    "basaveshwara.bank.in": "SBPS",
+    "bbkindia.bank.in": "BBKM",
+    "bbussb.bank.in": "BBUX",
+    "bccbbhuj.bank.in": "BHCX",
+    "becharajinagrik.bank.in": "TBNS",
+    "belagavibasaveshwar.bank.in": "BLGX",
+    "betulnsb.bank.in": "BNBX",
+    "bgscoop.bank.in": "BGUX",
+    "bhadran.bank.in": "TBHX",
+    "bhagininivedita.bank.in": "BNSB",
+    "bharat.bank.in": "BCBM",
+    "bharatbank.bank.in": "BCBM",
+    "bharuchdccb.bank.in": "BRUX",
+    "bhavana.bank.in": "BRCX",
+    "bhuj.bank.in": "BHJX",
+    "bkbanktalikoti.bank.in": "BKCX",
+    "bnsb.bank.in": "BRSX",
+    "bnsbmbhind.bank.in": "BDNX",
+    "cbecitycoop.bank.in": "COCX",
+    "cbscoop.bank.in": "SBKX",
+    "ccbdausa.bank.in": "DKSX",
+    "ccbjhalawar.bank.in": "JKEX",
+    "ccbjhunjhunu.bank.in": "JHUX",
+    "ccbl.bank.in": "CCBX",
+    "ccbsikar.bank.in": "SIBX",
+    "chaitanya.bank.in": "CMSV",
+    "chandrapurdccb.bank.in": "CPDX",
+    "chhaninagrik.bank.in": "SCNX",
+    "citi.bank.in": "CITI",
+    "citizencredit.bank.in": "CCBL",
+    "cosmos.bank.in": "COSB",
+    "cucbl.bank.in": "CTUX",
+    "czsb.bank.in": "CHAX",
+    "dac.bank.in": "ACKX",
+    "dahanujanata.bank.in": "JANX",
+    "dcbbijnor.bank.in": "ZSBX",
+    "dcbgkp.bank.in": "ZSBG",
+    "dcbharidwar.bank.in": "ZSHX",
+    "dcbkanpur.bank.in": "ZSKX",
+    "dcblucknow.bank.in": "ZISX",
+    "dcbmainpuri.bank.in": "DCMX",
+    "dcbmathura.bank.in": "ZBSX",
+    "dcbmau.bank.in": "ZSAX",
+    "dcbmirzapur.bank.in": "ZIMX",
+    "dcbpilibhit.bank.in": "DCPX",
+    "dcbpithoragarh.bank.in": "PITX",
+    "dcbpratapgarh.bank.in": "DTPX",
+    "dcbrampur.bank.in": "RZSX",
+    "dcbshahjahanpur.bank.in": "DCSX",
+    "dcbunnao.bank.in": "ZILX",
+    "dcbuttarkashi.bank.in": "UTZX",
+    "dccbdamoh.bank.in": "JIDX",
+    "dccbsamastipur.bank.in": "STDX",
+    "dccbsatna.bank.in": "JSTX",
+    "dccbsehore.bank.in": "JSEX",
+    "deogiri.bank.in": "DEOB",
+    "deutsche.bank.in": "DEUT",
+    "ducbl.bank.in": "DAUX",
+    "elurudccb.bank.in": "DCDX",
+    "eucbletah.bank.in": "EUCX",
+    "faridabaddccb.bank.in": "FRIX",
+    "fatehgarhccb.bank.in": "FSCX",
+    "gadurban.bank.in": "GADX",
+    "gcbank.bank.in": "SHGX",
+    "gksbsgnr.bank.in": "GKNX",
+    "gnsb.bank.in": "GOSX",
+    "gpcb.bank.in": "GPCX",
+    "gpparsik.bank.in": "PJSB",
+    "hdcbmahoba.bank.in": "HAMX",
+    "jalandharccb.bank.in": "JCCX",
+    "jdcbl.bank.in": "JDCX",
+    "jnsbwm.bank.in": "JLWX",
+    "jpbank.bank.in": "JMPX",
+    "jpmorgan.bank.in": "CHAS",
+    "jskbdatia.bank.in": "JMDX",
+    "jskbguna.bank.in": "JIGX",
+    "jskbjhabua.bank.in": "JJHX",
+    "jtshreemahesh.bank.in": "MCOX",
+    "jusb.bank.in": "JUSX",
+    "kadapadccb.bank.in": "TDBX",
+    "kcdccb.bank.in": "KRCX",
+    "khedapeoples.bank.in": "KHDX",
+    "kmns.bank.in": "KKMX",
+    "kms.bank.in": "CJMX",
+    "madheshwari.bank.in": "MUDX",
+    "mahilabankjhabua.bank.in": "LMNX",
+    "mahilabanknsk.bank.in": "NJMX",
+    "mashreq.bank.in": "MSHQ",
+    "mcb.bank.in": "MUBL",
+    "mdpawar.bank.in": "MDPX",
+    "medakdccb.bank.in": "MEDX",
+    "mnb.bank.in": "MNSX",
+    "mnsbl.bank.in": "SMNX",
+    "mogaccb.bank.in": "MOGX",
+    "mona.bank.in": "TMSX",
+    "nelloredccb.bank.in": "PSRX",
+    "nilgirisccb.bank.in": "NDCX",
+    "nns.bank.in": "NGSB",
+    "nsbraipur.bank.in": "NSRX",
+    "odishabank.bank.in": "ODGB",
+    "odpc.bank.in": "PCOX",
+    "ogb.bank.in": "ODGB",
+    "pcbdholka.bank.in": "PCOX",
+    "prakasamdccb.bank.in": "TPDX",
+    "punemerchants.bank.in": "PNMX",
+    "punepeoples.bank.in": "PPBX",
+    "rangareddy.bank.in": "RNGX",
+    "rukminippur.bank.in": "RUKX",
+    "sanmitramahila.bank.in": "SAIX",
+    "sasnagarccb.bank.in": "SASX",
+    "sbcub.bank.in": "SBCX",
+    "sber.bank.in": "SABR",
+    "sbk.bank.in": "SKUX",
+    "secunderabad.bank.in": "SOBX",
+    "sgmcbl.bank.in": "TSMX",
+    "shahu.bank.in": "CRUB",
+    "shriyashwant.bank.in": "YCBX",
+    "shubhlakshmi.bank.in": "SBLX",
+    "sjsb.bank.in": "SJSB",
+    "smriti.bank.in": "SMNB",
+    "smsgdg.bank.in": "SMSX",
+    "solapursocial.bank.in": "SSLX",
+    "spcbl.bank.in": "SPCB",
+    "srikakulamdccb.bank.in": "TSDX",
+    "ssb.bank.in": "SVOX",
+    "ssss.bank.in": "SSOX",
+    "stc.bank.in": "TYCX",
+    "sundarlalsawji.bank.in": "SSWX",
+    "sutex.bank.in": "SUTB",
+    "tccbl.bank.in": "TCCX",
+    "tnsc.bank.in": "TNSC",
+    "tumkurdccb.bank.in": "TDBX",
+    "tvcbltd.bank.in": "VSSX",
+    "tvmalaidccb.bank.in": "TDBX",
+    "vijaypurdcc.bank.in": "TDBX",
+    "wuc.bank.in": "WRCX",
+    "zsbbly.bank.in": "ZIBX",
+    "zsbjhansi.bank.in": "ZSJX",
+    "zsblagra.bank.in": "AGDX",
+    "zsblghaziabad.bank.in": "ZSBL",
+    "chikkamagalurudcc.bank.in": "CIDX",
+    "belagavidccb.bank.in": "BELX",
+    "pccbank.bank.in": "PUDX",
+    "pimco.bank.in": "PMCX",
+    "pimcobank.bank.in": "PMCX",
+    "shriganesh.bank.in": "SHGX",
+    "scc.bank.in": "SVCX",
+    "dcbraebareli.bank.in": "DTCX",
+    "kranti.bank.in": "KRTX",
+    "samta.bank.in": "SAMX",
+    "yeshwantlatur.bank.in": "YNSX",
+    "vs.bank.in": "VYAX",
+    "balusseryurban.bank.in": "TBUX",
+    "bscbl.bank.in": "BSCX",
+    "lonawla.bank.in": "LONX",
+    "omco.bank.in": "OMCX",
+    "neelkanth.bank.in": "NILX",
+    "jskbnarmadapuram.bank.in": "JHSX",
+    "jsbdharashiv.bank.in": "OSMX",
+    "dccbraisen.bank.in": "JKRX",
+    "jskbkhandwa.bank.in": "JIKX",
+    "zsblbulandshahr.bank.in": "ZBBX",
+    "khedadccb.bank.in": "KARX",
+    "khordhacc.bank.in": "KHTX",
+    "pdp.bank.in": "APSX"
+  },
+  "apex_flags": {
+    "ajack.bank.in": "ignored",
+    "api.bank.in": "ignored",
+    "b.bank.in": "ignored",
+    "corp.bank.in": "ignored",
+    "emailg.bank.in": "ignored",
+    "gov.bank.in": "ignored",
+    "internal.bank.in": "ignored",
+    "issmco.bank.in": "ignored",
+    "ml2.bank.in": "ignored",
+    "nieccbsl.bank.in": "ignored",
+    "payout.bank.in": "ignored",
+    "www.bank.in": "ignored"
+  },
+  "ifsc_merges": {
+    "FINF": "AUBL",
+    "FSFB": "AUBL",
+    "APGB": "APGX",
+    "CGGX": "APGX",
+    "SPBX": "APGX",
+    "EDBX": "XJKG",
+    "NJGX": "MADX",
+    "SUBX": "BUGX",
+    "PURX": "BUGX",
+    "SAGX": "BGGX",
+    "WKGX": "MAHG",
+    "PKGB": "KVGB",
+    "PGBX": "KVGB",
+    "MBGX": "UBGX",
+    "PASX": "BGVX",
+    "UKGX": "BGVX",
+    "UGBX": "ODGB"
+  },
+  "ifsc_flags": {
+    "ALLA": "legacy",
+    "ANDB": "legacy",
+    "CORP": "legacy",
+    "BKDN": "legacy",
+    "ORBC": "legacy",
+    "SYNB": "legacy",
+    "UTBI": "legacy",
+    "VIJB": "legacy",
+    "LAVB": "legacy",
+    "DOHB": "legacy",
+    "OIBA": "legacy",
+    "RBIN": "nonbank",
+    "RBIP": "nonbank",
+    "RBIS": "nonbank",
+    "GPOX": "nonbank"
+  },
+  "new_banks": [
+    {
+      "id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
+      "name": "Abhivriddhi Mahila Sahakar Bank N Gulbarga",
+      "category": "ucb-o",
+      "apexes": [
+        "abhivriddhi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "appasaheb-birnale-sahakari-bank-ltd",
+      "name": "Appasaheb Birnale Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "absbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-anantnag-central-co-operative-bank-limited",
+      "name": "The Anantnag Central Co-operative Bank Limited",
+      "category": "dccb",
+      "apexes": [
+        "accbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-arcot-co-operative-urban-bank-ltd",
+      "name": "The Arcot Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "actcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "alibag-co-operative-urban-bank-ltd",
+      "name": "Alibag Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "acubl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "adhyapaka-urban-co-operative-bank-limited",
+      "name": "Adhyapaka Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "adhyapakaurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-accountant-general-s-office-employees-co-operative-bank-limited",
+      "name": "The Accountant General's Office Employees Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "agoec.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-alnavar-urban-co-operative-bank-ltd",
+      "name": "The Alnavar Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "alnavar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "alleppey-urban-co-operative-bank-ltd",
+      "name": "Alleppey Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "alpyurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-amalner-co-operative-urban-bank-ltd",
+      "name": "The Amalner Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "amalnerurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "american-express-banking-corporation",
+      "name": "American Express Banking Corporation",
+      "category": "foreign",
+      "apexes": [
+        "americanexpress.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-ammapet-urban-co-operative-bank-limited",
+      "name": "The Ammapet Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "ammapetucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-anand-nagari-sahakari-bank-ltd",
+      "name": "Shri Anand Nagari Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "anandbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sree-anjaneya-co-operative-bank-ltd",
+      "name": "Sree Anjaneya Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "anjaneya.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-anantapuramu-co-operative-urban-bank-ltd",
+      "name": "The Anantapuramu Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "atpcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-attur-town-co-operative-bank",
+      "name": "The Attur Town Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "atturtcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "au-small-finance-bank-limited",
+      "name": "Au Small Finance Bank Limited",
+      "category": "sfb",
+      "apexes": [
+        "ausmallfinance.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-arya-vaishya-co-operative-bank-ltd",
+      "name": "The Arya Vaishya Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "avcbankltd.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-avva-co-operative-urban-bank-ltd",
+      "name": "The Avva Co-operative Urban Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "avva.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "babara-nagarik-sahakari-bank-ltd",
+      "name": "Babara Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "babranagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "bagalkot-district-central-co-operative-bank",
+      "name": "Bagalkot District Central Co-operative Bank",
+      "category": "dccb",
+      "apexes": [
+        "bagalkotdcc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bailhongal-merchants-co-operative-bank-ltd",
+      "name": "The Bailhongal Merchants Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "bailhongalmerchants.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bailhongal-urban-co-operative-bank-ltd",
+      "name": "The Bailhongal Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "bailhongalurbancoop.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bapatla-co-operative-urban-bank-limited",
+      "name": "The Bapatla Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "bapatlacub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bardoli-nagrik-sahakari-bank-ltd",
+      "name": "The Bardoli Nagrik Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "bardolinagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-baria-nagarik-sahakari-bank-limited",
+      "name": "Shri Baria Nagarik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "bariabnsb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "basaveshwar-sahakar-bank-niyamit-jamkhandi",
+      "name": "Basaveshwar Sahakar Bank Niyamit, Jamkhandi",
+      "category": "ucb-o",
+      "apexes": [
+        "basaveshwarbankjkd.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "basoda-nagrik-sahakari-bank-mydt-ganjbasoda",
+      "name": "Basoda Nagrik Sahakari Bank Mydt, Ganjbasoda",
+      "category": "ucb-o",
+      "apexes": [
+        "basodanagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "basti-zila-sahakari-bank-ltd",
+      "name": "Basti Zila Sahakari Bank Ltd",
+      "category": "dccb",
+      "apexes": [
+        "bastidcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-batlagundu-co-operative-urban-bank-limited",
+      "name": "The Batlagundu Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "batlagunducoopurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "bhausaheb-birajdar-urban-co-operative-bank-ltd-omerga",
+      "name": "Bhausaheb Birajdar Urban Co-operative Bank Ltd, Omerga",
+      "category": "ucb-o",
+      "apexes": [
+        "bbucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-babasaheb-deshmukh-sahakari-bank-ltd",
+      "name": "The Babasaheb Deshmukh Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "bds.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bedkihal-urban-co-operative-bank-ltd",
+      "name": "The Bedkihal Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "bedkihal.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bengaluru-district-central-co-operative-bank-ltd",
+      "name": "The Bengaluru District Central Co-operative Bank Ltd",
+      "category": "dccb",
+      "apexes": [
+        "bengalurudcc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-berhampore-cooperative-central-bank-ltd",
+      "name": "The Berhampore Cooperative Central Bank Ltd",
+      "category": "dccb",
+      "apexes": [
+        "berhampurccb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-berhampur-co-operative-urban-bank-ltd",
+      "name": "The Berhampur Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "berhampurucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "big-kancheepuram-cooperative-town-bank-ltd",
+      "name": "Big Kancheepuram Cooperative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "bkct.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "bilaspur-nagrik-sahakari-bank-limited",
+      "name": "Bilaspur Nagrik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "bnsblbsp.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "bharathiya-sahakara-bank-niyamitha-chamarajanagar",
+      "name": "Bharathiya Sahakara Bank Niyamitha Chamarajanagar",
+      "category": "other",
+      "apexes": [
+        "bsbn.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bundi-urban-co-operative-bank-limited",
+      "name": "The Bundi Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "bundiucbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-chittoor-co-operative-town-bank-limited",
+      "name": "The Chittoor Co-operative Town Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "cct.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-changanacherry-co-operative-urban-bank-limited",
+      "name": "The Changanacherry Co-operative Urban Bank Limited",
+      "category": "ucb-s",
+      "apexes": [
+        "ccurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sree-chaitanya-co-operative-bank-limited",
+      "name": "Sree Chaitanya Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "chaitanyacoopbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-chandwad-merchants-co-operative-bank-ltd",
+      "name": "The Chandwad Merchants Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "chamco.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-chanasma-nagarik-sahakari-bank-ltd",
+      "name": "The Chanasma Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "chanasmang.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-chandgad-urban-co-operative-bank-ltd",
+      "name": "The Chandgad Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "chandgadurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-chhapi-nagrik-sahakari-bank-ltd",
+      "name": "The Chhapi Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "cnsblchhapi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-coastal-urban-co-operative-bank-ltd",
+      "name": "The Coastal Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "coastalurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-chengalpattu-co-operative-urban-bank-limited",
+      "name": "The Chengalpattu Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "cpturban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "csb-bank-limited",
+      "name": "CSB Bank Limited",
+      "category": "private",
+      "apexes": [
+        "csb.bank.in",
+        "csbuat.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ctbc-bank-co-ltd",
+      "name": "CTBC Bank Co., Ltd",
+      "category": "foreign",
+      "apexes": [
+        "ctbcbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "cumbum-co-operative-town-bank-ltd",
+      "name": "Cumbum Co-operative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "cumbum.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "dayalbagh-mahila-co-operative-bank-ltd",
+      "name": "Dayalbagh Mahila Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "dbmahilabank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "dbs-bank-india-limited",
+      "name": "DBS Bank India Limited",
+      "category": "private",
+      "apexes": [
+        "dbs.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "district-co-operative-bank-limited-ayodhya",
+      "name": "District Co-operative Bank Limited Ayodhya",
+      "category": "dccb",
+      "apexes": [
+        "dcbayodhya.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "zila-sahakari-bank-ltd-ballia",
+      "name": "Zila Sahakari Bank Ltd. Ballia",
+      "category": "dccb",
+      "apexes": [
+        "dcbballia.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "dcb-bank-limited",
+      "name": "DCB Bank Limited",
+      "category": "private",
+      "apexes": [
+        "dcbbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "budaun-zila-sahkari-bank-ltd",
+      "name": "Budaun Zila Sahkari Bank Ltd",
+      "category": "dccb",
+      "apexes": [
+        "dcbbudaun.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "fatehpur-district-co-operative-bank",
+      "name": "Fatehpur District Co-operative Bank",
+      "category": "dccb",
+      "apexes": [
+        "dcbfatehpur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "district-co-operative-bank-limited-jaunpur",
+      "name": "District Co-operative Bank Limited Jaunpur",
+      "category": "dccb",
+      "apexes": [
+        "dcbjaunpur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "zila-sahakari-bank-ltd-siddharthnagar",
+      "name": "Zila Sahakari Bank Ltd Siddharthnagar",
+      "category": "dccb",
+      "apexes": [
+        "dcbsiddharthngr.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sultanpur-zila-sahakari-bank-ltd",
+      "name": "Sultanpur Zila Sahakari Bank Ltd",
+      "category": "dccb",
+      "apexes": [
+        "dcbsultanpur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "zila-sahakari-bank-limited-varanasi",
+      "name": "Zila Sahakari Bank Limited Varanasi",
+      "category": "dccb",
+      "apexes": [
+        "dcbvaranasi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "zila-sahakari-bank-limited-azamgarh",
+      "name": "Zila Sahakari Bank Limited Azamgarh",
+      "category": "dccb",
+      "apexes": [
+        "dccbazamgarh.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-daman-and-diu-state-co-operative-bank-ltd",
+      "name": "The Daman and Diu State Co-operative Bank Ltd",
+      "category": "scb",
+      "apexes": [
+        "ddscbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-deola-merchants-co-operative-bank-ltd",
+      "name": "The Deola Merchants Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "demco.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "desaiganj-nagari-co-op-bank-maryadit",
+      "name": "Desaiganj Nagari Co-op Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "desaiganjnagari.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-devgad-urban-co-operative-bank-ltd",
+      "name": "The Devgad Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "devgadurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "devi-gayatri-co-operative-urban-bank-limited",
+      "name": "Devi Gayatri Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "devigayatri.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-dharmaj-peoples-co-operative-bank-ltd",
+      "name": "The Dharmaj Peoples Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "dharmaj.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "dharmapuri-town-cooperative-bank",
+      "name": "Dharmapuri Town Cooperative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "dharmapuritcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-dharmavaram-cooperative-town-bank-ltd",
+      "name": "The Dharmavaram Cooperative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "dharmavaram.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
+      "name": "The Davangere Harihar Urban Sahakara Bank Niyamitha",
+      "category": "ucb-s",
+      "apexes": [
+        "dhusbn.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "doha-bank-q-p-s-c",
+      "name": "Doha Bank Q.P.S.C",
+      "category": "foreign",
+      "apexes": [
+        "dohabank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-dadasaheb-ramrao-patil-co-operative-bank-limited",
+      "name": "The Dadasaheb Ramrao Patil Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "drpcbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-davangere-urban-cooperative-bank-ltd",
+      "name": "The Davangere Urban Cooperative Bank Ltd",
+      "category": "ucb-s",
+      "apexes": [
+        "duc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-eluri-cooperative-urban-bank-ltd",
+      "name": "The Eluri Cooperative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "eluri.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "eastern-and-north-east-frontier-railway-cooperative-bank-ltd",
+      "name": "Eastern and North East Frontier Railway Cooperative Bank Ltd",
+      "category": "other",
+      "apexes": [
+        "enfrcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-gajanan-lokseva-sahakari-bank-maryadit",
+      "name": "Shri Gajanan Lokseva Sahakari Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "gajanan.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-ganapathi-urban-co-operative-bank",
+      "name": "Sri Ganapathi Urban Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "ganapathi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "gautam-sahakari-bank-ltd",
+      "name": "Gautam Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "gautam.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-gavisiddheshwara-urban-co-operative-bank-limited",
+      "name": "Shree Gavisiddheshwara Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "gavisiddheshwar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-godhra-city-co-operative-bank-ltd",
+      "name": "The Godhra City Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "gccb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-gobichettipalayam-co-operative-urban-bank-limited",
+      "name": "The Gobichettipalayam Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "gcubgobi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-gandhi-gunj-co-operative-bank",
+      "name": "The Gandhi Gunj Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "ggcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "godavari-laxmi-co-operative-bank-limited",
+      "name": "Godavari Laxmi Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "godavarilaxmi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-gokarnanath-co-operative-bank-ltd",
+      "name": "Sri Gokarnanath Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "gokarnanath.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-gooty-co-operative-town-bank-ltd",
+      "name": "The Gooty Co-operative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "gooty.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "gs-mahanagar-co-operative-bank-ltd",
+      "name": "GS Mahanagar Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "gsmahanagar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "guruvayur-co-operative-urban-bank",
+      "name": "Guruvayur Co-operative Urban Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "guruvayururban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ghoghamba-vibhag-nagrik-sahakari-bank",
+      "name": "Ghoghamba Vibhag Nagrik Sahakari Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "gvns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-harij-nagarik-sahakari-bank-ltd",
+      "name": "The Harij Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "harijnagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-haveri-urban-co-operative-bank-ltd",
+      "name": "The Haveri Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "haveriurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-hindu-co-operative-bank-ltd-pathankot",
+      "name": "The Hindu Co-operative Bank Ltd., Pathankot",
+      "category": "ucb-s",
+      "apexes": [
+        "hcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-hotel-industrialists-co-operative-bank-ltd",
+      "name": "The Hotel Industrialists' Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "hicb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-hindusthan-co-operative-bank-ltd",
+      "name": "The Hindusthan Co-operative Bank Ltd.",
+      "category": "ucb-s",
+      "apexes": [
+        "hindusthan.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-honavar-urban-co-operative-bank-limited",
+      "name": "The Honavar Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "huc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-hukkeri-urban-co-op-bank-limited",
+      "name": "The Hukkeri Urban Co-op Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "hukkeriurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ilayankudi-co-operative-urban-bank-limited",
+      "name": "Ilayankudi Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "icubr27.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "indira-mahila-sahakari-bank-ltd",
+      "name": "Indira Mahila Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "ims.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "indrayani-co-operative-bank-ltd",
+      "name": "Indrayani Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "indrayani.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-innespeta-co-operative-urban-bank-limited",
+      "name": "The Innespeta Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "innespeta.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-idar-nagarik-sahakari-bank-limited",
+      "name": "The Idar Nagarik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "insb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-islampur-urban-co-op-bank-ltd",
+      "name": "The Islampur Urban Co-op Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "islampururban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jamkhandi-urban-co-operative-bank-ltd",
+      "name": "Jamkhandi Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "jamkhandiurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-janta-sahakari-bank-ltd",
+      "name": "Shri Janta Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "janatahalol.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jankalyan-cooperative-bank-limited",
+      "name": "Jankalyan Cooperative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "jankalyancoop.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jankalyan-urban-co-operative-bank-ltd-kalamb",
+      "name": "Jankalyan Urban Co-operative Bank Ltd., Kalamb",
+      "category": "ucb-o",
+      "apexes": [
+        "jankalyankalamb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jath-urban-co-operative-bank-ltd-jath",
+      "name": "Jath Urban Co-operative Bank Ltd., Jath",
+      "category": "ucb-o",
+      "apexes": [
+        "jathurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jijau-commercial-co-operative-bank-ltd-amravati",
+      "name": "Jijau Commercial Co-operative Bank Ltd., Amravati",
+      "category": "ucb-o",
+      "apexes": [
+        "jijaubank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jai-kalimata-mahila-urban-co-operative-bank-ltd-basmath",
+      "name": "Jai Kalimata Mahila Urban Co-operative Bank Ltd., Basmath",
+      "category": "ucb-o",
+      "apexes": [
+        "jkm.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jabalpur-mahila-nagrik-sahakari-bank-maryadit",
+      "name": "Jabalpur Mahila Nagrik Sahakari Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "jmnsbm.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "janta-sahakari-bank-ltd-gondia",
+      "name": "Janta Sahakari Bank Ltd, Gondia",
+      "category": "ucb-o",
+      "apexes": [
+        "jsblgondia.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "janata-sahakari-bank-ltd-satara",
+      "name": "Janata Sahakari Bank Ltd, Satara",
+      "category": "ucb-s",
+      "apexes": [
+        "jsbsatara.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jai-tuljabhavani-urban-co-operative-bank-ltd",
+      "name": "Jai Tuljabhavani Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "jtbucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-jawhar-urban-co-operative-bank-limited",
+      "name": "The Jawhar Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "juc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-jhalod-urban-co-operative-bank-ltd",
+      "name": "The Jhalod Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "jucobl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "kadamba-mahila-sahakari-bank-niyamita",
+      "name": "Kadamba Mahila Sahakari Bank Niyamita",
+      "category": "ucb-o",
+      "apexes": [
+        "kadamba.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kakinada-co-operative-town-bank-ltd",
+      "name": "The Kakinada Co-operative Town Bank Ltd.",
+      "category": "ucb-s",
+      "apexes": [
+        "kakinadatown.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "karunagappally-taluk-urban-co-operative-bank-ltd",
+      "name": "Karunagappally Taluk Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "karunagappallyucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kaujalagi-urban-co-operative-credit-bank-ltd",
+      "name": "The Kaujalagi Urban Co-operative Credit Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "kaujalagiurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kaveripattinam-co-op-town-bank-ltd-no-5918",
+      "name": "The Kaveripattinam Co-op Town Bank Ltd. No. 5918",
+      "category": "ucb-o",
+      "apexes": [
+        "kaveripattinamtown.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kendrapara-urban-co-operative-bank-ltd",
+      "name": "The Kendrapara Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "kendraparaucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-khanapur-co-operative-bank-ltd",
+      "name": "The Khanapur Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "khanapur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kheralu-nagarik-sahakari-bank-ltd",
+      "name": "The Kheralu Nagarik Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "kheralunsbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "kittur-channamma-mahila-sahakari-bank-niyamit",
+      "name": "Kittur Channamma Mahila Sahakari Bank Niyamit",
+      "category": "ucb-o",
+      "apexes": [
+        "kitturchanammamahila.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "kutch-mercantile-co-operative-bank-ltd",
+      "name": "Kutch Mercantile Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "kmc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "koilkuntla-co-operative-bank-limited",
+      "name": "Koilkuntla Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "koilkuntlacoop.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "kovvur-cooperative-urban-bank-ltd",
+      "name": "Kovvur Cooperative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "kovvurcoopurban.bank.in",
+        "747644-kovvurcoopurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "koyana-nagrik-sahakari-bank",
+      "name": "Koyana Nagrik Sahakari Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "koyana.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "khatra-peoples-co-operative-bank-limited",
+      "name": "Khatra Peoples Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "kpc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "krishna-sahakari-bank-rethare-bk",
+      "name": "Krishna Sahakari Bank Rethare Bk",
+      "category": "ucb-o",
+      "apexes": [
+        "krishna.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "krishna-pattana-sahakar-bank-niyamitha",
+      "name": "Krishna Pattana Sahakar Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "krishnabankshahapur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "krishna-urban-co-op-bank-ltd-kaij",
+      "name": "Krishna Urban Co Op Bank Ltd Kaij",
+      "category": "ucb-o",
+      "apexes": [
+        "krishnaurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "kottarakkara-co-operative-urban-bank-ltd",
+      "name": "Kottarakkara Co-operative Urban Bank Ltd",
+      "category": "ucb-s",
+      "apexes": [
+        "ktrcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kunbi-sahakari-bank-ltd",
+      "name": "The Kunbi Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "kunbi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "lala-urban-co-op-bank-ltd-narayangaon",
+      "name": "Lala Urban Co-op Bank Ltd, Narayangaon",
+      "category": "ucb-o",
+      "apexes": [
+        "lalaurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-laxmi-urban-co-operative-bank-ltd-gajendragad",
+      "name": "The Laxmi Urban Co-operative Bank Ltd, Gajendragad",
+      "category": "ucb-s",
+      "apexes": [
+        "laxmi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "laxmi-sahakari-bank-niyamit",
+      "name": "Laxmi Sahakari Bank Niyamit",
+      "category": "ucb-o",
+      "apexes": [
+        "laxmisahakari.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "lic-of-india-staff-co-operative-urban-bank-ltd",
+      "name": "LIC of India Staff Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "liccobanktvm.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-limbasi-urban-co-operative-bank-ltd",
+      "name": "The Limbasi Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "limbasi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-limdi-urban-co-op-bank-ltd",
+      "name": "The Limdi Urban Co-op Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "limdiurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "lodra-nagrik-sahakari-bank-ltd",
+      "name": "Lodra Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "lns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-lakhwad-nagrik-sahakari-bank",
+      "name": "The Lakhwad Nagrik Sahakari Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "lnsb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "maharashtra-mantralaya-and-allied-offices-co-op-bank-ltd",
+      "name": "Maharashtra Mantralaya and Allied Offices Co-op. Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "macobank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-madurantakam-co-operative-urban-bank-limited",
+      "name": "The Madurantakam Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "madurantakamcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "maharashtra-nagari-sahakari-bank-ltd",
+      "name": "Maharashtra Nagari Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "maharashtranagari.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mallapur-urban-co-operative-bank-ltd",
+      "name": "The Mallapur Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "mallapur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-malpur-nagrik-sahakari-bank-ltd",
+      "name": "The Malpur Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "malpurnsbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-malegaon-merchants-co-operative-bank-ltd",
+      "name": "The Malegaon Merchants Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "mamco.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mandal-nagrik-sahakari-bank",
+      "name": "Mandal Nagrik Sahakari Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "mandal.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mandvi-nagrik-sahakari-bank-ltd",
+      "name": "The Mandvi Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "mandvins.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "maninagar-co-operative-bank-ltd",
+      "name": "Maninagar Co-operative Bank Ltd",
+      "category": "ucb-s",
+      "apexes": [
+        "maninagar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "manjra-mahila-urban-co-operative-bank-ltd",
+      "name": "Manjra Mahila Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "manjramahilauc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "markandeya-nagari-sahakari-bank-limited",
+      "name": "Markandeya Nagari Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "markandeybank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mettupalayam-cooperative-urban-bank-limited",
+      "name": "The Mettupalayam Cooperative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "mettupalayamcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-shantappanna-miraji-urban-co-operative-bank-ltd-chikodi",
+      "name": "Shri Shantappanna Miraji Urban Co-operative Bank Ltd Chikodi",
+      "category": "ucb-o",
+      "apexes": [
+        "miraji.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mehsana-jilla-panchayat-karmchari-co-operative-bank-ltd",
+      "name": "The Mehsana Jilla Panchayat Karmchari Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "mjpk.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mumbai-mahanagarpalika-shikshan-vibhag-sahakari-bank-ltd",
+      "name": "The Mumbai Mahanagarpalika Shikshan Vibhag Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "mmsvs.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mahishmati-nagarik-sahakari-bank-ltd",
+      "name": "Mahishmati Nagarik Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "mnsbankmandla.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mohal-urban-cooperative-bank-ltd",
+      "name": "Mohal Urban Cooperative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "moholurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-morbi-nagarik-sahakari-bank-ltd",
+      "name": "Shree Morbi Nagarik Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "morbinagarik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mount-nagrik-sahakari-bank-limited",
+      "name": "Mount Nagrik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "mount.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "madhya-pradesh-gramin-bank",
+      "name": "Madhya Pradesh Gramin Bank",
+      "category": "rrb",
+      "apexes": [
+        "mpgb.bank.in",
+        "mpgbuat.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mamasaheb-pawar-satyavijay-co-op-bank-ltd-kundal",
+      "name": "Mamasaheb Pawar Satyavijay Co-op Bank Ltd., Kundal",
+      "category": "ucb-o",
+      "apexes": [
+        "mpsc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-muvattupuzha-urban-co-operative-bank-ltd",
+      "name": "The Muvattupuzha Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "muc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mudalagi-co-operative-bank-ltd-mudalagi",
+      "name": "The Mudalagi Co-operative Bank Ltd., Mudalagi",
+      "category": "ucb-o",
+      "apexes": [
+        "mudalagi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mudgal-urban-co-operative-bank-ltd",
+      "name": "Mudgal Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "mudgal.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mula-sahakari-bank-ltd-sonai",
+      "name": "Mula Sahakari Bank Ltd., Sonai",
+      "category": "ucb-o",
+      "apexes": [
+        "mula.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "mysore-zilla-mahila-sahakara-bank-niyamitha",
+      "name": "Mysore Zilla Mahila Sahakara Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "mysoremahila.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "nagarik-samabay-bank-ltd",
+      "name": "Nagarik Samabay Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "nagarik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-nagpur-district-central-co-operative-bank-limited",
+      "name": "The Nagpur District Central Co-operative Bank Limited",
+      "category": "dccb",
+      "apexes": [
+        "nagpurdcc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-nandurbar-merchants-co-op-bank-ltd",
+      "name": "The Nandurbar Merchants Co-op Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "nandurbarmerchants.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "natwest-markets-plc",
+      "name": "NatWest Markets Plc",
+      "category": "foreign",
+      "apexes": [
+        "natwestmarkets.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-new-agra-urban-co-operative-bank-ltd",
+      "name": "The New Agra Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "naucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "navsarjan-industrial-co-operative-bank-ltd",
+      "name": "Navsarjan Industrial Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "navsarjanind.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-nemmara-co-operative-urban-bank-ltd",
+      "name": "The Nemmara Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "ncub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "nedumangad-co-operative-urban-bank-ltd",
+      "name": "Nedumangad Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "nddcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "nellai-nagar-co-operative-urban-bank-ltd",
+      "name": "Nellai Nagar Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "nellainagarcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "narayanaguru-urban-co-operative-bank-ltd",
+      "name": "Narayanaguru Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "nguc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-nicholson-co-operative-town-bank-ltd",
+      "name": "The Nicholson Co-operative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "nicholsontown.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-niphad-urban-co-operative-bank-limited",
+      "name": "The Niphad Urban Co-operative Bank Limited",
+      "category": "ucb-s",
+      "apexes": [
+        "niphadurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-nizamabad-district-co-operative-central-bank-ltd",
+      "name": "The Nizamabad District Co-operative Central Bank Ltd.",
+      "category": "dccb",
+      "apexes": [
+        "nizamabaddccb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "nonghyup-bank",
+      "name": "NongHyup Bank",
+      "category": "foreign",
+      "apexes": [
+        "nonghyup.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-ode-urban-co-operative-bank-limited",
+      "name": "The Ode Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "odeurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-omalur-urban-co-operative-bank-limited",
+      "name": "The Omalur Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "omalurucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "padmavathi-co-operative-urban-bank-limited",
+      "name": "Padmavathi Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "padmavathi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-palamoor-co-operative-urban-bank-limited",
+      "name": "The Palamoor Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "palamoor.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "pala-urban-co-operative-bank-limited",
+      "name": "Pala Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "palaurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-palghat-co-operative-urban-bank-ltd",
+      "name": "The Palghat Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "palghaturban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-pandharpur-merchants-co-operative-bank-ltd",
+      "name": "The Pandharpur Merchants Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "pandharpurmerchants.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "panvel-co-operative-urban-bank-ltd",
+      "name": "Panvel Co-operative Urban Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "panvelurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-parshwanatha-sahakara-bank-niyamitha",
+      "name": "Sri Parshwanatha Sahakara Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "parshwanatha.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "porbandar-commercial-co-operative-bank-ltd",
+      "name": "Porbandar Commercial Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "pccb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-payyanur-co-operative-town-bank-ltd",
+      "name": "The Payyanur Co-operative Town Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "pctb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "dr-panjabrao-deshmukh-urban-co-operative-bank-ltd-amravati",
+      "name": "Dr Panjabrao Deshmukh Urban Co-operative Bank Ltd., Amravati",
+      "category": "ucb-o",
+      "apexes": [
+        "pduc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-pij-peoples-co-operative-bank",
+      "name": "The Pij Peoples Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "pijpeoples.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-pioneer-urban-co-operative-bank-limited",
+      "name": "The Pioneer Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "pioneer.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "pune-municipal-corporation-servants-co-operative-urban-bank-ltd",
+      "name": "Pune Municipal Corporation Servants Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "pmcs.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "priyadarshani-mahila-nagari-sahakari-bank-ltd-beed",
+      "name": "Priyadarshani Mahila Nagari Sahakari Bank Ltd, Beed",
+      "category": "ucb-o",
+      "apexes": [
+        "pmnsb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-patdi-nagrik-sahakari-bank-ltd",
+      "name": "The Patdi Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "pns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-ponani-co-operative-urban-bank-ltd",
+      "name": "The Ponani Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "ponaniurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ponnampet-town-co-operative-bank-limited",
+      "name": "Ponnampet Town Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "ponnampettownbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-postal-and-rms-employees-co-operative-bank-ltd",
+      "name": "The Postal and RMS Employees Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "postalrms.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "prakasapuram-co-operative-bank-limited",
+      "name": "Prakasapuram Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "prakascub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "priyadarshini-mahila-urban-sahakari-bank-niyamitha-haveri",
+      "name": "Priyadarshini Mahila Urban Sahakari Bank Niyamitha Haveri",
+      "category": "ucb-o",
+      "apexes": [
+        "priyadarshinihaveri.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-puducherry-state-co-operative-bank-ltd",
+      "name": "The Puducherry State Co-operative Bank Ltd",
+      "category": "scb",
+      "apexes": [
+        "psc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-puttur-co-operative-town-bank-ltd",
+      "name": "The Puttur Co-operative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "putturtownbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "porbandar-vibhagiya-nagarik-sahakari-bank-ltd",
+      "name": "Porbandar Vibhagiya Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "pvns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-raddi-sahakara-bank-niyamitha-dharwad",
+      "name": "The Raddi Sahakara Bank Niyamitha, Dharwad",
+      "category": "ucb-o",
+      "apexes": [
+        "raddibank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "rahimatpur-sahakari-bank-ltd",
+      "name": "Rahimatpur Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "rahimatpur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-ap-raja-rajeswari-mahila-co-operative-urban-bank-ltd",
+      "name": "The AP Raja Rajeswari Mahila Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "rajarajeswaribank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "raje-vikramsinh-ghatge-co-operative-bank-ltd-kagal",
+      "name": "Raje Vikramsinh Ghatge Co-operative Bank Ltd, Kagal",
+      "category": "ucb-o",
+      "apexes": [
+        "raje.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "rajmata-urban-co-operative-bank-ltd-mangalwedha",
+      "name": "Rajmata Urban Co-operative Bank Ltd, Mangalwedha",
+      "category": "ucb-o",
+      "apexes": [
+        "rajmata.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-rajula-nagarik-sahakari-bank-ltd",
+      "name": "The Rajula Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "rajulanagarik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "rameshwar-co-operative-bank-limited",
+      "name": "Rameshwar Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "rameshwar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-randheja-commercial-co-operative-bank-ltd",
+      "name": "The Randheja Commercial Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "randheja.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "raver-peoples-co-operative-bank-ltd",
+      "name": "Raver Peoples Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "raverpeoples.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-rayat-sevak-co-operative-bank-ltd-satara",
+      "name": "The Rayat Sevak Co-operative Bank Ltd, Satara",
+      "category": "ucb-o",
+      "apexes": [
+        "rayatsevak.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "rbl-bank-limited",
+      "name": "RBL Bank Limited",
+      "category": "private",
+      "apexes": [
+        "rblbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-revdanda-co-operative-urban-bank-ltd",
+      "name": "The Revdanda Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "rcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-repalle-co-operative-bank-limited",
+      "name": "The Repalle Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "repalle.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ranaghat-peoples-co-operative-bank-limited",
+      "name": "Ranaghat Peoples Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "rpb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "railway-shramik-sahakari-bank-ltd-bikaner",
+      "name": "Railway Shramik Sahakari Bank Ltd, Bikaner",
+      "category": "ucb-o",
+      "apexes": [
+        "rssbbikaner.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ramanagaram-urban-co-operative-bank-ltd",
+      "name": "Ramanagaram Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "ruc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sadalga-urban-souharda-sahakari-bank-niyamit",
+      "name": "Sadalga Urban Souharda Sahakari Bank Niyamit",
+      "category": "ucb-o",
+      "apexes": [
+        "sadalgaurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sahyadri-mahila-urban-co-operative-bank-ltd",
+      "name": "Sahyadri Mahila Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sahyadrimahila.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sai-baba-janta-sahakari-bank-ltd",
+      "name": "Sai Baba Janta Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "saibabajanta.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sanawad-nagrik-sahakari-bank-maryadit",
+      "name": "Sanawad Nagrik Sahakari Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "sanawadnagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sangli-district-primary-teachers-co-operative-bank-ltd",
+      "name": "Sangli District Primary Teachers Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sangliptb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sangola-urban-co-operative-bank-ltd",
+      "name": "Sangola Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sangolaurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-sankari-co-operative-urban-bank-limited",
+      "name": "The Sankari Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "sankaricub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-savarkundla-nagarik-sahakari-bank-limited",
+      "name": "Shree Savarkundla Nagarik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "savarkundlanagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-savli-nagrik-sahakari-bank-limited",
+      "name": "Shree Savli Nagrik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "savlinagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-bharathi-co-operative-urban-bank-limited",
+      "name": "Sri Bharathi Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "sbb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-bhailalbhai-contractor-smarak-co-op-bank-ltd",
+      "name": "Shree Bhailalbhai Contractor Smarak Co-op Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sbcscobl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "siddheshwar-sahakari-bank-ltd",
+      "name": "Siddheshwar Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "sbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-bagasara-nagrik-sahakari-bank-ltd",
+      "name": "Shri Bagasara Nagrik Sahakari Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "sbns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sbpp-co-operative-bank-limited",
+      "name": "SBPP Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "sbpp.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "scdcc-bank-ltd",
+      "name": "SCDCC Bank Ltd.",
+      "category": "dccb",
+      "apexes": [
+        "scdcc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-chatrapati-shivaji-maharaj-sahakari-bank-niyamith",
+      "name": "Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith",
+      "category": "ucb-o",
+      "apexes": [
+        "scsms.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-seetharaghava-souharda-sahakara-bank-niyamitha",
+      "name": "Sri Seetharaghava Souharda Sahakara Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "seethabank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "seven-hills-co-operative-urban-bank-ltd",
+      "name": "Seven Hills Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sevenhills.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-gajanan-nagari-sahakari-bank-limited",
+      "name": "Shri Gajanan Nagari Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "sgnsblbeed.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-sharan-veereshawar-sahakari-bank-niyamit",
+      "name": "Shri Sharan VeereshaWar Sahakari Bank Niyamit",
+      "category": "ucb-o",
+      "apexes": [
+        "sharanveereshwar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-shevapet-urban-co-operative-bank-ltd",
+      "name": "The Shevapet Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shevapeturbancoop.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-shiddeshwar-co-operative-bank-ltd",
+      "name": "Shri Shiddeshwar Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shiddeshwar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shiva-sahakari-bank-niyamitha-tarikere",
+      "name": "Shiva Sahakari Bank Niyamitha, Tarikere",
+      "category": "ucb-o",
+      "apexes": [
+        "shivatarikere.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-shivayogi-murughendra-swami-urban-co-operative-bank-ltd",
+      "name": "Shri Shivayogi Murughendra Swami Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shivayogi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-shiveshwar-nagari-sahakari-bank-ltd",
+      "name": "Shree Shiveshwar Nagari Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shiveshwar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shramik-nagrik-sahakari-bank-ltd-indore",
+      "name": "Shramik Nagrik Sahakari Bank Ltd, Indore",
+      "category": "ucb-o",
+      "apexes": [
+        "shramiknagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-gajanan-urban-co-operative-bank-ltd",
+      "name": "Shree Gajanan Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shreegajananucbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shreeji-bhatia-co-operative-bank-limited",
+      "name": "Shreeji Bhatia Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "shreejibhatia.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-tukaram-co-operative-bank-ltd",
+      "name": "Shree Tukaram Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shreetukaram.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-gajanan-maharaj-urban-co-operative-bank-ltd",
+      "name": "Shri Gajanan Maharaj Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shrigajananmaharaj.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-siddeshwar-co-operative-bank-ltd",
+      "name": "Shri Siddeshwar Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "shrisiddeshwar.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "siddaganga-urban-co-operative-bank-ltd",
+      "name": "Siddaganga Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "siddagangaurbancoop.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-sinor-nagrik-sahakari-bank-ltd",
+      "name": "The Sinor Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sinornagrik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "slice-small-finance-bank-limited",
+      "name": "slice Small Finance Bank Limited",
+      "category": "sfb",
+      "apexes": [
+        "slice.bank.in",
+        "uat-slice.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+      "name": "Sahakarmaharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd",
+      "category": "ucb-s",
+      "apexes": [
+        "smbt.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-mahabaleshwar-co-operative-bank-ltd",
+      "name": "Shree Mahabaleshwar Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "smcgokarna.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-mahayogi-lakshmamma-co-operative-bank-ltd",
+      "name": "Shree Mahayogi Lakshmamma Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "smlc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-subramanianagar-co-operative-urban-bank-limited",
+      "name": "The Subramanianagar Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "snagarcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-shahada-peoples-co-op-bank-ltd",
+      "name": "The Shahada Peoples Co-op Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "spc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sree-bhyraveshwara-sahakara-bank-niyamitha",
+      "name": "Sree Bhyraveshwara Sahakara Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "sreebhyravabank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-harihareshwara-urban-co-operative-bank-limited",
+      "name": "Shri Harihareshwara Urban Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "sreeharihareshwara.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sreenivasa-padmavathi-co-operative-urban-bank-limited",
+      "name": "Sreenivasa Padmavathi Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "sreenivasapadmavathi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-ambabhavani-urban-co-op-bank-ltd",
+      "name": "Sri Ambabhavani Urban Co-op Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "sriambabhavaniucbdvg.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-bharathi-co-operative-bank-ltd",
+      "name": "Sri Bharathi Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sribharathibank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+      "name": "Sri Lakshmi Mahila Sahakara Bank Niyamitha",
+      "category": "ucb-s",
+      "apexes": [
+        "srilakshmimahila.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "srimatha-mahila-sahakari-bank-niyamitha",
+      "name": "Srimatha Mahila Sahakari Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "srimathamahila.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-satya-sai-nagrik-sahakari-bank-maryadit",
+      "name": "Sri Satya Sai Nagrik Sahakari Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "srisatyasai.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sri-sharadamba-mahila-co-op-urban-bank-limited",
+      "name": "Sri Sharadamba Mahila Co-op Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "srisharadamba.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shri-revanasiddeshwar-sahakari-bank-niyamit",
+      "name": "Shri Revanasiddeshwar Sahakari Bank Niyamit",
+      "category": "ucb-o",
+      "apexes": [
+        "srsbankindi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shalini-sahakari-bank-ltd",
+      "name": "Shalini Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "ssbbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shiva-sahakari-bank-niyamitha",
+      "name": "Shiva Sahakari Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "ssbd.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "sardar-singh-nagrik-sahakari-bank-maryadit",
+      "name": "Sardar Singh Nagrik Sahakari Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "ssns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "stambhadri-co-operative-urban-bank-limited",
+      "name": "Stambhadri Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "stambhadri.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "standard-urban-co-op-bank-aurangabad-limited",
+      "name": "Standard Urban Co-op Bank (Aurangabad) Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "standardurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-santrampur-urban-co-op-bank-ltd",
+      "name": "The Santrampur Urban Co-op Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "sucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-virpur-urban-sahakari-bank-ltd",
+      "name": "Shree Virpur Urban Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "svusbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "swami-vivekanand-sahakari-bank",
+      "name": "Swami Vivekanand Sahakari Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "swamivivekanand.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "swarnabharathi-sahakara-bank-niyamitha",
+      "name": "Swarnabharathi Sahakara Bank Niyamitha",
+      "category": "other",
+      "apexes": [
+        "swarnabharathi.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "tadpatri-co-operative-town-bank-ltd",
+      "name": "Tadpatri Co-operative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tadpatri.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "tamil-nadu-grama-bank",
+      "name": "Tamil Nadu Grama Bank",
+      "category": "rrb",
+      "apexes": [
+        "tamilnadugrama.bank.in",
+        "tngb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-bodoli-urban-co-operative-bank-ltd",
+      "name": "The Bodoli Urban Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tbucobl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-charada-nagarik-sahakari-bank-limited",
+      "name": "The Charada Nagarik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "tcns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-tenali-co-operative-urban-bank-limited",
+      "name": "The Tenali Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "tcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "tarapur-co-op-urban-bank-limited",
+      "name": "Tarapur Co-op Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "tcubl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-trivandrum-co-operative-urban-bank-limited",
+      "name": "The Trivandrum Co-operative Urban Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "tcubltd.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "teachers-co-operative-bank-ltd",
+      "name": "Teachers Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "teachers.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-thiruvalla-east-co-operative-bank-ltd",
+      "name": "The Thiruvalla East Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tecb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-eluru-co-operative-urban-bank-ltd",
+      "name": "The Eluru Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tecubank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "tellicherry-co-operative-urban-bank-ltd",
+      "name": "Tellicherry Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tellicherryucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-karmala-urban-co-operative-bank-ltd",
+      "name": "The Karmala Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "thekucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "thiruvalluvar-town-co-operative-bank-ltd",
+      "name": "Thiruvalluvar Town Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "thiruvalluvartcb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "thodupuzha-urban-co-operative-bank-ltd",
+      "name": "Thodupuzha Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "thodupuzhaurbanbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-tiruchengode-co-operative-urban-bank-ltd",
+      "name": "The Tiruchengode Co-operative Urban Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "tiruchengodecub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "tirumala-co-operative-urban-bank-ltd",
+      "name": "Tirumala Co-operative Urban Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "tirumala.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-tirupattur-urban-co-operative-bank-ltd",
+      "name": "The Tirupattur Urban Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "tirupatturucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-tiruvallur-co-operative-urban-bank-ltd",
+      "name": "The Tiruvallur Co-operative Urban Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "tiruvallurcub.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-kapadwanj-peoples-co-operative-bank-ltd",
+      "name": "The Kapadwanj Peoples Co-operative Bank Ltd.",
+      "category": "ucb-o",
+      "apexes": [
+        "tkpcbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "muslim-co-operative-bank",
+      "name": "Muslim Co-operative Bank",
+      "category": "ucb-s",
+      "apexes": [
+        "tmcbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-mysore-merchants-co-operative-bank-limited",
+      "name": "The Mysore Merchants Co-operative Bank Limited",
+      "category": "ucb-s",
+      "apexes": [
+        "tmmcbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-talod-nagrik-sahakari-bank-ltd",
+      "name": "The Talod Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tns.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "shree-talaja-nagrik-sahakari-bank-ltd",
+      "name": "Shree Talaja Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tnsbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "tavaragera-pattana-souharda-sahakara-bank-niyamitha",
+      "name": "Tavaragera Pattana Souharda Sahakara Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "tpssbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ttc-cooperative-bank-limited",
+      "name": "TTC Cooperative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "ttc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-thiruvalla-urban-co-op-bank-ltd-no-477",
+      "name": "The Thiruvalla Urban Co-op Bank Ltd No.477",
+      "category": "ucb-o",
+      "apexes": [
+        "tucbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-uttarsanda-peoples-co-operative-bank-ltd",
+      "name": "The Uttarsanda Peoples Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "tupc.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ubs-ag",
+      "name": "UBS AG",
+      "category": "foreign",
+      "apexes": [
+        "ubs.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-udupi-co-operative-town-bank-limited",
+      "name": "The Udupi Co-operative Town Bank Limited",
+      "category": "ucb-s",
+      "apexes": [
+        "udupitown.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "udyam-vikas-sahakari-bank-ltd-pune",
+      "name": "Udyam Vikas Sahakari Bank Ltd Pune",
+      "category": "ucb-o",
+      "apexes": [
+        "udyam.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ujjain-nagrik-sahakari-bank-maryadit",
+      "name": "Ujjain Nagrik Sahakari Bank Maryadit",
+      "category": "ucb-o",
+      "apexes": [
+        "unsbujn.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "up-postal-primary-cooperative-bank-limited",
+      "name": "UP Postal Primary Cooperative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "upppcbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "ujjain-paraspar-sahakari-bank-mydt",
+      "name": "Ujjain Paraspar Sahakari Bank Mydt",
+      "category": "ucb-o",
+      "apexes": [
+        "upsbl.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-urban-co-operative-bank-limited-shikaripur",
+      "name": "The Urban Co-operative Bank Limited Shikaripur",
+      "category": "ucb-o",
+      "apexes": [
+        "urbanbankshikaripur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "taliparamba-co-operative-urban-bank-ltd",
+      "name": "Taliparamba Co-operative Urban Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "urbanbanktaliparamba.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vadnagar-nagarik-sahakari-bank-ltd",
+      "name": "Vadnagar Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "vadnagarnagarik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vaijanath-appa-saraf-marathwada-nagari-sahakari-bank-ltd",
+      "name": "Vaijanath Appa Saraf Marathwada Nagari Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "vaijanath.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-vaikom-urban-co-operative-bank",
+      "name": "The Vaikom Urban Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "vaikomucb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vishwakarma-sahakara-bank-ltd",
+      "name": "Vishwakarma Sahakara Bank Ltd",
+      "category": "ucb-s",
+      "apexes": [
+        "vico.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vidyanand-co-operative-bank",
+      "name": "Vidyanand Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "vidyanand.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vijaypur-sahakari-bank-niyamit",
+      "name": "Vijaypur Sahakari Bank Niyamit",
+      "category": "ucb-o",
+      "apexes": [
+        "vijaypur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vikas-urban-cooperative-bank-niyamitha",
+      "name": "Vikas Urban Cooperative Bank Niyamitha",
+      "category": "ucb-o",
+      "apexes": [
+        "vikasurban.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-vejalpur-nagrik-sahakari-bank-ltd",
+      "name": "The Vejalpur Nagrik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "vnsb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-vijapur-nagarik-sahakari-bank-ltd",
+      "name": "The Vijapur Nagarik Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "vnsbank.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "jsc-vtb-bank",
+      "name": "JSC VTB Bank",
+      "category": "foreign",
+      "apexes": [
+        "vtb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-vepar-udhyog-vikas-sahakari-bank-ltd-jhalod",
+      "name": "The Vepar Udhyog Vikas Sahakari Bank Ltd, Jhalod",
+      "category": "ucb-o",
+      "apexes": [
+        "vuvs.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "vyavasayik-evam-audyogik-sahakari-bank-limited",
+      "name": "Vyavasayik Evam Audyogik Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "vyavasayik.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-wardha-district-central-co-operative-bank-ltd",
+      "name": "The Wardha District Central Co-operative Bank Ltd",
+      "category": "dccb",
+      "apexes": [
+        "wardhadccb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-wardha-dist-ashirwad-mahila-nagari-sahakari-bank-ltd",
+      "name": "The Wardha Dist Ashirwad Mahila Nagari Sahakari Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "wdamnsb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "wardha-nagari-sahakari-adhikosh-bank-mydt-wardha",
+      "name": "Wardha Nagari Sahakari Adhikosh Bank Mydt, Wardha",
+      "category": "ucb-o",
+      "apexes": [
+        "wnsb.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "yadrav-co-operative-bank-limited",
+      "name": "Yadrav Co-operative Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "yadrav.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-yemmiganur-co-operative-town-bank-ltd",
+      "name": "The Yemmiganur Co-operative Town Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "yctbygr.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-yeola-merchant-co-operative-bank",
+      "name": "The Yeola Merchant Co-operative Bank",
+      "category": "ucb-o",
+      "apexes": [
+        "yeolamerchant.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "youth-development-co-operative-bank-ltd",
+      "name": "Youth Development Co-operative Bank Ltd",
+      "category": "ucb-o",
+      "apexes": [
+        "youth.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "the-amravati-zilla-parishad-shikshak-sahakari-bank-limited",
+      "name": "The Amravati Zilla Parishad Shikshak Sahakari Bank Limited",
+      "category": "ucb-o",
+      "apexes": [
+        "zpshikshakbankamt.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "zila-sahakari-bank-ltd-ghazipur",
+      "name": "Zila Sahakari Bank Ltd Ghazipur",
+      "category": "dccb",
+      "apexes": [
+        "zsblghazipur.bank.in"
+      ],
+      "ifsc_codes": []
+    },
+    {
+      "id": "zila-sahakari-bank-meerut",
+      "name": "Zila Sahakari Bank Meerut",
+      "category": "dccb",
+      "apexes": [
+        "zsblmeerut.bank.in"
+      ],
+      "ifsc_codes": []
+    }
   ]
- },
- "apex_assignments": {
-  "apmahesh.bank.in": "APMC",
-  "aprs.bank.in": "REBX",
-  "ashtapeoples.bank.in": "ASHX",
-  "azpss.bank.in": "PSSX",
-  "azsb.bank.in": "AZSX",
-  "azsbl.bank.in": "ALIX",
-  "bagalkotedcc.bank.in": "BODX",
-  "banashankari.bank.in": "SBMX",
-  "bankofamerica.bank.in": "BOFA",
-  "baranccb.bank.in": "BKSX",
-  "basava.bank.in": "BLGX",
-  "basaveshwara.bank.in": "SBPS",
-  "bbkindia.bank.in": "BBKM",
-  "bbussb.bank.in": "BBUX",
-  "bccbbhuj.bank.in": "BHCX",
-  "becharajinagrik.bank.in": "TBNS",
-  "belagavibasaveshwar.bank.in": "BLGX",
-  "betulnsb.bank.in": "BNBX",
-  "bgscoop.bank.in": "BGUX",
-  "bhadran.bank.in": "TBHX",
-  "bhagininivedita.bank.in": "BNSB",
-  "bharat.bank.in": "BCBM",
-  "bharatbank.bank.in": "BCBM",
-  "bharuchdccb.bank.in": "BRUX",
-  "bhavana.bank.in": "BRCX",
-  "bhuj.bank.in": "BHJX",
-  "bkbanktalikoti.bank.in": "BKCX",
-  "bnsb.bank.in": "BRSX",
-  "bnsbmbhind.bank.in": "BDNX",
-  "cbecitycoop.bank.in": "COCX",
-  "cbscoop.bank.in": "SBKX",
-  "ccbdausa.bank.in": "DKSX",
-  "ccbjhalawar.bank.in": "JKEX",
-  "ccbjhunjhunu.bank.in": "JHUX",
-  "ccbl.bank.in": "CCBX",
-  "ccbsikar.bank.in": "SIBX",
-  "chaitanya.bank.in": "CMSV",
-  "chandrapurdccb.bank.in": "CPDX",
-  "chhaninagrik.bank.in": "SCNX",
-  "citi.bank.in": "CITI",
-  "citizencredit.bank.in": "CCBL",
-  "cosmos.bank.in": "COSB",
-  "cucbl.bank.in": "CTUX",
-  "czsb.bank.in": "CHAX",
-  "dac.bank.in": "ACKX",
-  "dahanujanata.bank.in": "JANX",
-  "dcbbijnor.bank.in": "ZSBX",
-  "dcbgkp.bank.in": "ZSBG",
-  "dcbharidwar.bank.in": "ZSHX",
-  "dcbkanpur.bank.in": "ZSKX",
-  "dcblucknow.bank.in": "ZISX",
-  "dcbmainpuri.bank.in": "DCMX",
-  "dcbmathura.bank.in": "ZBSX",
-  "dcbmau.bank.in": "ZSAX",
-  "dcbmirzapur.bank.in": "ZIMX",
-  "dcbpilibhit.bank.in": "DCPX",
-  "dcbpithoragarh.bank.in": "PITX",
-  "dcbpratapgarh.bank.in": "DTPX",
-  "dcbrampur.bank.in": "RZSX",
-  "dcbshahjahanpur.bank.in": "DCSX",
-  "dcbunnao.bank.in": "ZILX",
-  "dcbuttarkashi.bank.in": "UTZX",
-  "dccbdamoh.bank.in": "JIDX",
-  "dccbsamastipur.bank.in": "STDX",
-  "dccbsatna.bank.in": "JSTX",
-  "dccbsehore.bank.in": "JSEX",
-  "deogiri.bank.in": "DEOB",
-  "deutsche.bank.in": "DEUT",
-  "ducbl.bank.in": "DAUX",
-  "elurudccb.bank.in": "TDBX",
-  "eucbletah.bank.in": "EUCX",
-  "faridabaddccb.bank.in": "FRIX",
-  "fatehgarhccb.bank.in": "FSCX",
-  "gadurban.bank.in": "GADX",
-  "gcbank.bank.in": "SHGX",
-  "gksbsgnr.bank.in": "GKNX",
-  "gnsb.bank.in": "GOSX",
-  "gpcb.bank.in": "GPCX",
-  "gpparsik.bank.in": "PJSB",
-  "hdcbmahoba.bank.in": "HAMX",
-  "jalandharccb.bank.in": "JCCX",
-  "jdcbl.bank.in": "JDCX",
-  "jnsbwm.bank.in": "JLWX",
-  "jpbank.bank.in": "JMPX",
-  "jpmorgan.bank.in": "CHAS",
-  "jskbdatia.bank.in": "JMDX",
-  "jskbguna.bank.in": "JIGX",
-  "jskbjhabua.bank.in": "JJHX",
-  "jtshreemahesh.bank.in": "MCOX",
-  "jusb.bank.in": "JUSX",
-  "kadapadccb.bank.in": "TDBX",
-  "kcdccb.bank.in": "KRCX",
-  "khedapeoples.bank.in": "KHDX",
-  "kmns.bank.in": "KKMX",
-  "kms.bank.in": "CJMX",
-  "madheshwari.bank.in": "MUDX",
-  "mahilabankjhabua.bank.in": "LMNX",
-  "mahilabanknsk.bank.in": "NJMX",
-  "mashreq.bank.in": "MSHQ",
-  "mcb.bank.in": "MUBL",
-  "mdpawar.bank.in": "MDPX",
-  "medakdccb.bank.in": "MEDX",
-  "mnb.bank.in": "MNSX",
-  "mnsbl.bank.in": "SMNX",
-  "mogaccb.bank.in": "MOGX",
-  "mona.bank.in": "TMSX",
-  "nelloredccb.bank.in": "PSRX",
-  "nilgirisccb.bank.in": "NDCX",
-  "nns.bank.in": "NGSB",
-  "nsbraipur.bank.in": "NSRX",
-  "odishabank.bank.in": "ODGB",
-  "odpc.bank.in": "PCOX",
-  "ogb.bank.in": "ODGB",
-  "pcbdholka.bank.in": "PCOX",
-  "prakasamdccb.bank.in": "TPDX",
-  "punemerchants.bank.in": "PNMX",
-  "punepeoples.bank.in": "PPBX",
-  "rangareddy.bank.in": "RNGX",
-  "rukminippur.bank.in": "RUKX",
-  "sanmitramahila.bank.in": "SAIX",
-  "sasnagarccb.bank.in": "SASX",
-  "sbcub.bank.in": "SBCX",
-  "sber.bank.in": "SABR",
-  "sbk.bank.in": "SKUX",
-  "secunderabad.bank.in": "SOBX",
-  "sgmcbl.bank.in": "TSMX",
-  "shahu.bank.in": "CRUB",
-  "shriyashwant.bank.in": "YCBX",
-  "shubhlakshmi.bank.in": "SBLX",
-  "sjsb.bank.in": "SJSB",
-  "smriti.bank.in": "SMNB",
-  "smsgdg.bank.in": "SMSX",
-  "solapursocial.bank.in": "SSLX",
-  "spcbl.bank.in": "SPCB",
-  "srikakulamdccb.bank.in": "TSDX",
-  "ssb.bank.in": "SVOX",
-  "ssss.bank.in": "SSOX",
-  "stc.bank.in": "TYCX",
-  "sundarlalsawji.bank.in": "SSWX",
-  "sutex.bank.in": "SUTB",
-  "tccbl.bank.in": "TCCX",
-  "tnsc.bank.in": "TNSC",
-  "tumkurdccb.bank.in": "TDBX",
-  "tvcbltd.bank.in": "VSSX",
-  "tvmalaidccb.bank.in": "TDBX",
-  "vijaypurdcc.bank.in": "TDBX",
-  "wuc.bank.in": "WRCX",
-  "zsbbly.bank.in": "ZIBX",
-  "zsbjhansi.bank.in": "ZSJX",
-  "zsblagra.bank.in": "AGDX",
-  "zsblghaziabad.bank.in": "ZSBL",
-  "chikkamagalurudcc.bank.in": "CIDX",
-  "belagavidccb.bank.in": "BELX",
-  "pccbank.bank.in": "PUDX",
-  "pimco.bank.in": "PMCX",
-  "pimcobank.bank.in": "PMCX",
-  "shriganesh.bank.in": "SHGX",
-  "scc.bank.in": "SVCX",
-  "dcbraebareli.bank.in": "DTCX",
-  "kranti.bank.in": "KRTX",
-  "samta.bank.in": "SAMX",
-  "yeshwantlatur.bank.in": "YNSX",
-  "vs.bank.in": "VYAX",
-  "balusseryurban.bank.in": "TBUX",
-  "bscbl.bank.in": "BSCX",
-  "lonawla.bank.in": "LONX",
-  "omco.bank.in": "OMCX",
-  "neelkanth.bank.in": "NILX",
-  "jskbnarmadapuram.bank.in": "JHSX",
-  "jsbdharashiv.bank.in": "OSMX",
-  "dccbraisen.bank.in": "JKRX",
-  "jskbkhandwa.bank.in": "JIKX",
-  "zsblbulandshahr.bank.in": "ZBBX",
-  "khedadccb.bank.in": "KARX",
-  "khordhacc.bank.in": "KHTX",
-  "pdp.bank.in": "APSX"
- },
- "apex_flags": {
-  "ajack.bank.in": "ignored",
-  "api.bank.in": "ignored",
-  "b.bank.in": "ignored",
-  "corp.bank.in": "ignored",
-  "emailg.bank.in": "ignored",
-  "gov.bank.in": "ignored",
-  "internal.bank.in": "ignored",
-  "issmco.bank.in": "ignored",
-  "ml2.bank.in": "ignored",
-  "nieccbsl.bank.in": "ignored",
-  "payout.bank.in": "ignored",
-  "www.bank.in": "ignored"
- },
- "ifsc_merges": {
-  "FINF": "AUBL",
-  "FSFB": "AUBL",
-  "APGB": "APGX",
-  "CGGX": "APGX",
-  "SPBX": "APGX",
-  "EDBX": "XJKG",
-  "NJGX": "MADX",
-  "SUBX": "BUGX",
-  "PURX": "BUGX",
-  "SAGX": "BGGX",
-  "WKGX": "MAHG",
-  "PKGB": "KVGB",
-  "PGBX": "KVGB",
-  "MBGX": "UBGX",
-  "PASX": "BGVX",
-  "UKGX": "BGVX",
-  "UGBX": "ODGB"
- },
- "ifsc_flags": {
-  "ALLA": "legacy",
-  "ANDB": "legacy",
-  "CORP": "legacy",
-  "BKDN": "legacy",
-  "ORBC": "legacy",
-  "SYNB": "legacy",
-  "UTBI": "legacy",
-  "VIJB": "legacy",
-  "LAVB": "legacy",
-  "DOHB": "legacy",
-  "OIBA": "legacy",
-  "RBIN": "nonbank",
-  "RBIP": "nonbank",
-  "RBIS": "nonbank",
-  "GPOX": "nonbank"
- },
- "new_banks": [
-  {
-   "id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
-   "name": "Abhivriddhi Mahila Sahakar Bank N Gulbarga",
-   "category": "ucb-o",
-   "apexes": [
-    "abhivriddhi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "appasaheb-birnale-sahakari-bank-ltd",
-   "name": "Appasaheb Birnale Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "absbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-anantnag-central-co-operative-bank-limited",
-   "name": "The Anantnag Central Co-operative Bank Limited",
-   "category": "dccb",
-   "apexes": [
-    "accbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-arcot-co-operative-urban-bank-ltd",
-   "name": "The Arcot Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "actcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "alibag-co-operative-urban-bank-ltd",
-   "name": "Alibag Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "acubl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "adhyapaka-urban-co-operative-bank-limited",
-   "name": "Adhyapaka Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "adhyapakaurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-accountant-general-s-office-employees-co-operative-bank-limited",
-   "name": "The Accountant General's Office Employees Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "agoec.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-alnavar-urban-co-operative-bank-ltd",
-   "name": "The Alnavar Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "alnavar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "alleppey-urban-co-operative-bank-ltd",
-   "name": "Alleppey Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "alpyurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-amalner-co-operative-urban-bank-ltd",
-   "name": "The Amalner Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "amalnerurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "american-express-banking-corporation",
-   "name": "American Express Banking Corporation",
-   "category": "foreign",
-   "apexes": [
-    "americanexpress.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-ammapet-urban-co-operative-bank-limited",
-   "name": "The Ammapet Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "ammapetucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-anand-nagari-sahakari-bank-ltd",
-   "name": "Shri Anand Nagari Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "anandbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sree-anjaneya-co-operative-bank-ltd",
-   "name": "Sree Anjaneya Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "anjaneya.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-anantapuramu-co-operative-urban-bank-ltd",
-   "name": "The Anantapuramu Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "atpcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-attur-town-co-operative-bank",
-   "name": "The Attur Town Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "atturtcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "au-small-finance-bank-limited",
-   "name": "Au Small Finance Bank Limited",
-   "category": "sfb",
-   "apexes": [
-    "ausmallfinance.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-arya-vaishya-co-operative-bank-ltd",
-   "name": "The Arya Vaishya Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "avcbankltd.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-avva-co-operative-urban-bank-ltd",
-   "name": "The Avva Co-operative Urban Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "avva.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "babara-nagarik-sahakari-bank-ltd",
-   "name": "Babara Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "babranagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "bagalkot-district-central-co-operative-bank",
-   "name": "Bagalkot District Central Co-operative Bank",
-   "category": "dccb",
-   "apexes": [
-    "bagalkotdcc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bailhongal-merchants-co-operative-bank-ltd",
-   "name": "The Bailhongal Merchants Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "bailhongalmerchants.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bailhongal-urban-co-operative-bank-ltd",
-   "name": "The Bailhongal Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "bailhongalurbancoop.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bapatla-co-operative-urban-bank-limited",
-   "name": "The Bapatla Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "bapatlacub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bardoli-nagrik-sahakari-bank-ltd",
-   "name": "The Bardoli Nagrik Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "bardolinagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-baria-nagarik-sahakari-bank-limited",
-   "name": "Shri Baria Nagarik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "bariabnsb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "basaveshwar-sahakar-bank-niyamit-jamkhandi",
-   "name": "Basaveshwar Sahakar Bank Niyamit, Jamkhandi",
-   "category": "ucb-o",
-   "apexes": [
-    "basaveshwarbankjkd.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "basoda-nagrik-sahakari-bank-mydt-ganjbasoda",
-   "name": "Basoda Nagrik Sahakari Bank Mydt, Ganjbasoda",
-   "category": "ucb-o",
-   "apexes": [
-    "basodanagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "basti-zila-sahakari-bank-ltd",
-   "name": "Basti Zila Sahakari Bank Ltd",
-   "category": "dccb",
-   "apexes": [
-    "bastidcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-batlagundu-co-operative-urban-bank-limited",
-   "name": "The Batlagundu Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "batlagunducoopurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "bhausaheb-birajdar-urban-co-operative-bank-ltd-omerga",
-   "name": "Bhausaheb Birajdar Urban Co-operative Bank Ltd, Omerga",
-   "category": "ucb-o",
-   "apexes": [
-    "bbucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-babasaheb-deshmukh-sahakari-bank-ltd",
-   "name": "The Babasaheb Deshmukh Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "bds.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bedkihal-urban-co-operative-bank-ltd",
-   "name": "The Bedkihal Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "bedkihal.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bengaluru-district-central-co-operative-bank-ltd",
-   "name": "The Bengaluru District Central Co-operative Bank Ltd",
-   "category": "dccb",
-   "apexes": [
-    "bengalurudcc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-berhampore-cooperative-central-bank-ltd",
-   "name": "The Berhampore Cooperative Central Bank Ltd",
-   "category": "dccb",
-   "apexes": [
-    "berhampurccb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-berhampur-co-operative-urban-bank-ltd",
-   "name": "The Berhampur Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "berhampurucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "big-kancheepuram-cooperative-town-bank-ltd",
-   "name": "Big Kancheepuram Cooperative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "bkct.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "bilaspur-nagrik-sahakari-bank-limited",
-   "name": "Bilaspur Nagrik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "bnsblbsp.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "bharathiya-sahakara-bank-niyamitha-chamarajanagar",
-   "name": "Bharathiya Sahakara Bank Niyamitha Chamarajanagar",
-   "category": "other",
-   "apexes": [
-    "bsbn.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bundi-urban-co-operative-bank-limited",
-   "name": "The Bundi Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "bundiucbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-chittoor-co-operative-town-bank-limited",
-   "name": "The Chittoor Co-operative Town Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "cct.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-changanacherry-co-operative-urban-bank-limited",
-   "name": "The Changanacherry Co-operative Urban Bank Limited",
-   "category": "ucb-s",
-   "apexes": [
-    "ccurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sree-chaitanya-co-operative-bank-limited",
-   "name": "Sree Chaitanya Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "chaitanyacoopbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-chandwad-merchants-co-operative-bank-ltd",
-   "name": "The Chandwad Merchants Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "chamco.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-chanasma-nagarik-sahakari-bank-ltd",
-   "name": "The Chanasma Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "chanasmang.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-chandgad-urban-co-operative-bank-ltd",
-   "name": "The Chandgad Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "chandgadurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-chhapi-nagrik-sahakari-bank-ltd",
-   "name": "The Chhapi Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "cnsblchhapi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-coastal-urban-co-operative-bank-ltd",
-   "name": "The Coastal Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "coastalurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-chengalpattu-co-operative-urban-bank-limited",
-   "name": "The Chengalpattu Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "cpturban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "csb-bank-limited",
-   "name": "CSB Bank Limited",
-   "category": "private",
-   "apexes": [
-    "csb.bank.in",
-    "csbuat.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ctbc-bank-co-ltd",
-   "name": "CTBC Bank Co., Ltd",
-   "category": "foreign",
-   "apexes": [
-    "ctbcbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "cumbum-co-operative-town-bank-ltd",
-   "name": "Cumbum Co-operative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "cumbum.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "dayalbagh-mahila-co-operative-bank-ltd",
-   "name": "Dayalbagh Mahila Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "dbmahilabank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "dbs-bank-india-limited",
-   "name": "DBS Bank India Limited",
-   "category": "private",
-   "apexes": [
-    "dbs.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "district-co-operative-bank-limited-ayodhya",
-   "name": "District Co-operative Bank Limited Ayodhya",
-   "category": "dccb",
-   "apexes": [
-    "dcbayodhya.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "zila-sahakari-bank-ltd-ballia",
-   "name": "Zila Sahakari Bank Ltd. Ballia",
-   "category": "dccb",
-   "apexes": [
-    "dcbballia.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "dcb-bank-limited",
-   "name": "DCB Bank Limited",
-   "category": "private",
-   "apexes": [
-    "dcbbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "budaun-zila-sahkari-bank-ltd",
-   "name": "Budaun Zila Sahkari Bank Ltd",
-   "category": "dccb",
-   "apexes": [
-    "dcbbudaun.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "fatehpur-district-co-operative-bank",
-   "name": "Fatehpur District Co-operative Bank",
-   "category": "dccb",
-   "apexes": [
-    "dcbfatehpur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "district-co-operative-bank-limited-jaunpur",
-   "name": "District Co-operative Bank Limited Jaunpur",
-   "category": "dccb",
-   "apexes": [
-    "dcbjaunpur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "zila-sahakari-bank-ltd-siddharthnagar",
-   "name": "Zila Sahakari Bank Ltd Siddharthnagar",
-   "category": "dccb",
-   "apexes": [
-    "dcbsiddharthngr.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sultanpur-zila-sahakari-bank-ltd",
-   "name": "Sultanpur Zila Sahakari Bank Ltd",
-   "category": "dccb",
-   "apexes": [
-    "dcbsultanpur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "zila-sahakari-bank-limited-varanasi",
-   "name": "Zila Sahakari Bank Limited Varanasi",
-   "category": "dccb",
-   "apexes": [
-    "dcbvaranasi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "zila-sahakari-bank-limited-azamgarh",
-   "name": "Zila Sahakari Bank Limited Azamgarh",
-   "category": "dccb",
-   "apexes": [
-    "dccbazamgarh.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-daman-and-diu-state-co-operative-bank-ltd",
-   "name": "The Daman and Diu State Co-operative Bank Ltd",
-   "category": "scb",
-   "apexes": [
-    "ddscbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-deola-merchants-co-operative-bank-ltd",
-   "name": "The Deola Merchants Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "demco.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "desaiganj-nagari-co-op-bank-maryadit",
-   "name": "Desaiganj Nagari Co-op Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "desaiganjnagari.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-devgad-urban-co-operative-bank-ltd",
-   "name": "The Devgad Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "devgadurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "devi-gayatri-co-operative-urban-bank-limited",
-   "name": "Devi Gayatri Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "devigayatri.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-dharmaj-peoples-co-operative-bank-ltd",
-   "name": "The Dharmaj Peoples Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "dharmaj.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "dharmapuri-town-cooperative-bank",
-   "name": "Dharmapuri Town Cooperative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "dharmapuritcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-dharmavaram-cooperative-town-bank-ltd",
-   "name": "The Dharmavaram Cooperative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "dharmavaram.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
-   "name": "The Davangere Harihar Urban Sahakara Bank Niyamitha",
-   "category": "ucb-s",
-   "apexes": [
-    "dhusbn.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "doha-bank-q-p-s-c",
-   "name": "Doha Bank Q.P.S.C",
-   "category": "foreign",
-   "apexes": [
-    "dohabank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-dadasaheb-ramrao-patil-co-operative-bank-limited",
-   "name": "The Dadasaheb Ramrao Patil Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "drpcbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-davangere-urban-cooperative-bank-ltd",
-   "name": "The Davangere Urban Cooperative Bank Ltd",
-   "category": "ucb-s",
-   "apexes": [
-    "duc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-eluri-cooperative-urban-bank-ltd",
-   "name": "The Eluri Cooperative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "eluri.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "eastern-and-north-east-frontier-railway-cooperative-bank-ltd",
-   "name": "Eastern and North East Frontier Railway Cooperative Bank Ltd",
-   "category": "other",
-   "apexes": [
-    "enfrcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-gajanan-lokseva-sahakari-bank-maryadit",
-   "name": "Shri Gajanan Lokseva Sahakari Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "gajanan.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-ganapathi-urban-co-operative-bank",
-   "name": "Sri Ganapathi Urban Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "ganapathi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "gautam-sahakari-bank-ltd",
-   "name": "Gautam Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "gautam.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-gavisiddheshwara-urban-co-operative-bank-limited",
-   "name": "Shree Gavisiddheshwara Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "gavisiddheshwar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-godhra-city-co-operative-bank-ltd",
-   "name": "The Godhra City Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "gccb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-gobichettipalayam-co-operative-urban-bank-limited",
-   "name": "The Gobichettipalayam Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "gcubgobi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-gandhi-gunj-co-operative-bank",
-   "name": "The Gandhi Gunj Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "ggcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "godavari-laxmi-co-operative-bank-limited",
-   "name": "Godavari Laxmi Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "godavarilaxmi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-gokarnanath-co-operative-bank-ltd",
-   "name": "Sri Gokarnanath Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "gokarnanath.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-gooty-co-operative-town-bank-ltd",
-   "name": "The Gooty Co-operative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "gooty.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "gs-mahanagar-co-operative-bank-ltd",
-   "name": "GS Mahanagar Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "gsmahanagar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "guruvayur-co-operative-urban-bank",
-   "name": "Guruvayur Co-operative Urban Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "guruvayururban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ghoghamba-vibhag-nagrik-sahakari-bank",
-   "name": "Ghoghamba Vibhag Nagrik Sahakari Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "gvns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-harij-nagarik-sahakari-bank-ltd",
-   "name": "The Harij Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "harijnagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-haveri-urban-co-operative-bank-ltd",
-   "name": "The Haveri Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "haveriurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-hindu-co-operative-bank-ltd-pathankot",
-   "name": "The Hindu Co-operative Bank Ltd., Pathankot",
-   "category": "ucb-s",
-   "apexes": [
-    "hcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-hotel-industrialists-co-operative-bank-ltd",
-   "name": "The Hotel Industrialists' Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "hicb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-hindusthan-co-operative-bank-ltd",
-   "name": "The Hindusthan Co-operative Bank Ltd.",
-   "category": "ucb-s",
-   "apexes": [
-    "hindusthan.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-honavar-urban-co-operative-bank-limited",
-   "name": "The Honavar Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "huc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-hukkeri-urban-co-op-bank-limited",
-   "name": "The Hukkeri Urban Co-op Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "hukkeriurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ilayankudi-co-operative-urban-bank-limited",
-   "name": "Ilayankudi Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "icubr27.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "indira-mahila-sahakari-bank-ltd",
-   "name": "Indira Mahila Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "ims.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "indrayani-co-operative-bank-ltd",
-   "name": "Indrayani Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "indrayani.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-innespeta-co-operative-urban-bank-limited",
-   "name": "The Innespeta Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "innespeta.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-idar-nagarik-sahakari-bank-limited",
-   "name": "The Idar Nagarik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "insb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-islampur-urban-co-op-bank-ltd",
-   "name": "The Islampur Urban Co-op Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "islampururban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jamkhandi-urban-co-operative-bank-ltd",
-   "name": "Jamkhandi Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "jamkhandiurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-janta-sahakari-bank-ltd",
-   "name": "Shri Janta Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "janatahalol.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jankalyan-cooperative-bank-limited",
-   "name": "Jankalyan Cooperative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "jankalyancoop.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jankalyan-urban-co-operative-bank-ltd-kalamb",
-   "name": "Jankalyan Urban Co-operative Bank Ltd., Kalamb",
-   "category": "ucb-o",
-   "apexes": [
-    "jankalyankalamb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jath-urban-co-operative-bank-ltd-jath",
-   "name": "Jath Urban Co-operative Bank Ltd., Jath",
-   "category": "ucb-o",
-   "apexes": [
-    "jathurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jijau-commercial-co-operative-bank-ltd-amravati",
-   "name": "Jijau Commercial Co-operative Bank Ltd., Amravati",
-   "category": "ucb-o",
-   "apexes": [
-    "jijaubank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jai-kalimata-mahila-urban-co-operative-bank-ltd-basmath",
-   "name": "Jai Kalimata Mahila Urban Co-operative Bank Ltd., Basmath",
-   "category": "ucb-o",
-   "apexes": [
-    "jkm.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jabalpur-mahila-nagrik-sahakari-bank-maryadit",
-   "name": "Jabalpur Mahila Nagrik Sahakari Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "jmnsbm.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "janta-sahakari-bank-ltd-gondia",
-   "name": "Janta Sahakari Bank Ltd, Gondia",
-   "category": "ucb-o",
-   "apexes": [
-    "jsblgondia.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "janata-sahakari-bank-ltd-satara",
-   "name": "Janata Sahakari Bank Ltd, Satara",
-   "category": "ucb-s",
-   "apexes": [
-    "jsbsatara.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jai-tuljabhavani-urban-co-operative-bank-ltd",
-   "name": "Jai Tuljabhavani Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "jtbucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-jawhar-urban-co-operative-bank-limited",
-   "name": "The Jawhar Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "juc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-jhalod-urban-co-operative-bank-ltd",
-   "name": "The Jhalod Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "jucobl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "kadamba-mahila-sahakari-bank-niyamita",
-   "name": "Kadamba Mahila Sahakari Bank Niyamita",
-   "category": "ucb-o",
-   "apexes": [
-    "kadamba.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kakinada-co-operative-town-bank-ltd",
-   "name": "The Kakinada Co-operative Town Bank Ltd.",
-   "category": "ucb-s",
-   "apexes": [
-    "kakinadatown.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "karunagappally-taluk-urban-co-operative-bank-ltd",
-   "name": "Karunagappally Taluk Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "karunagappallyucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kaujalagi-urban-co-operative-credit-bank-ltd",
-   "name": "The Kaujalagi Urban Co-operative Credit Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "kaujalagiurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kaveripattinam-co-op-town-bank-ltd-no-5918",
-   "name": "The Kaveripattinam Co-op Town Bank Ltd. No. 5918",
-   "category": "ucb-o",
-   "apexes": [
-    "kaveripattinamtown.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kendrapara-urban-co-operative-bank-ltd",
-   "name": "The Kendrapara Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "kendraparaucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-khanapur-co-operative-bank-ltd",
-   "name": "The Khanapur Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "khanapur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kheralu-nagarik-sahakari-bank-ltd",
-   "name": "The Kheralu Nagarik Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "kheralunsbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "kittur-channamma-mahila-sahakari-bank-niyamit",
-   "name": "Kittur Channamma Mahila Sahakari Bank Niyamit",
-   "category": "ucb-o",
-   "apexes": [
-    "kitturchanammamahila.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "kutch-mercantile-co-operative-bank-ltd",
-   "name": "Kutch Mercantile Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "kmc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "koilkuntla-co-operative-bank-limited",
-   "name": "Koilkuntla Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "koilkuntlacoop.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "kovvur-cooperative-urban-bank-ltd",
-   "name": "Kovvur Cooperative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "kovvurcoopurban.bank.in",
-    "747644-kovvurcoopurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "koyana-nagrik-sahakari-bank",
-   "name": "Koyana Nagrik Sahakari Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "koyana.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "khatra-peoples-co-operative-bank-limited",
-   "name": "Khatra Peoples Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "kpc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "krishna-sahakari-bank-rethare-bk",
-   "name": "Krishna Sahakari Bank Rethare Bk",
-   "category": "ucb-o",
-   "apexes": [
-    "krishna.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "krishna-pattana-sahakar-bank-niyamitha",
-   "name": "Krishna Pattana Sahakar Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "krishnabankshahapur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "krishna-urban-co-op-bank-ltd-kaij",
-   "name": "Krishna Urban Co Op Bank Ltd Kaij",
-   "category": "ucb-o",
-   "apexes": [
-    "krishnaurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "kottarakkara-co-operative-urban-bank-ltd",
-   "name": "Kottarakkara Co-operative Urban Bank Ltd",
-   "category": "ucb-s",
-   "apexes": [
-    "ktrcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kunbi-sahakari-bank-ltd",
-   "name": "The Kunbi Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "kunbi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "lala-urban-co-op-bank-ltd-narayangaon",
-   "name": "Lala Urban Co-op Bank Ltd, Narayangaon",
-   "category": "ucb-o",
-   "apexes": [
-    "lalaurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-laxmi-urban-co-operative-bank-ltd-gajendragad",
-   "name": "The Laxmi Urban Co-operative Bank Ltd, Gajendragad",
-   "category": "ucb-s",
-   "apexes": [
-    "laxmi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "laxmi-sahakari-bank-niyamit",
-   "name": "Laxmi Sahakari Bank Niyamit",
-   "category": "ucb-o",
-   "apexes": [
-    "laxmisahakari.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "lic-of-india-staff-co-operative-urban-bank-ltd",
-   "name": "LIC of India Staff Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "liccobanktvm.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-limbasi-urban-co-operative-bank-ltd",
-   "name": "The Limbasi Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "limbasi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-limdi-urban-co-op-bank-ltd",
-   "name": "The Limdi Urban Co-op Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "limdiurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "lodra-nagrik-sahakari-bank-ltd",
-   "name": "Lodra Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "lns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-lakhwad-nagrik-sahakari-bank",
-   "name": "The Lakhwad Nagrik Sahakari Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "lnsb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "maharashtra-mantralaya-and-allied-offices-co-op-bank-ltd",
-   "name": "Maharashtra Mantralaya and Allied Offices Co-op. Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "macobank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-madurantakam-co-operative-urban-bank-limited",
-   "name": "The Madurantakam Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "madurantakamcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "maharashtra-nagari-sahakari-bank-ltd",
-   "name": "Maharashtra Nagari Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "maharashtranagari.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mallapur-urban-co-operative-bank-ltd",
-   "name": "The Mallapur Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "mallapur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-malpur-nagrik-sahakari-bank-ltd",
-   "name": "The Malpur Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "malpurnsbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-malegaon-merchants-co-operative-bank-ltd",
-   "name": "The Malegaon Merchants Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "mamco.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mandal-nagrik-sahakari-bank",
-   "name": "Mandal Nagrik Sahakari Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "mandal.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mandvi-nagrik-sahakari-bank-ltd",
-   "name": "The Mandvi Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "mandvins.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "maninagar-co-operative-bank-ltd",
-   "name": "Maninagar Co-operative Bank Ltd",
-   "category": "ucb-s",
-   "apexes": [
-    "maninagar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "manjra-mahila-urban-co-operative-bank-ltd",
-   "name": "Manjra Mahila Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "manjramahilauc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "markandeya-nagari-sahakari-bank-limited",
-   "name": "Markandeya Nagari Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "markandeybank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mettupalayam-cooperative-urban-bank-limited",
-   "name": "The Mettupalayam Cooperative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "mettupalayamcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-shantappanna-miraji-urban-co-operative-bank-ltd-chikodi",
-   "name": "Shri Shantappanna Miraji Urban Co-operative Bank Ltd Chikodi",
-   "category": "ucb-o",
-   "apexes": [
-    "miraji.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mehsana-jilla-panchayat-karmchari-co-operative-bank-ltd",
-   "name": "The Mehsana Jilla Panchayat Karmchari Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "mjpk.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mumbai-mahanagarpalika-shikshan-vibhag-sahakari-bank-ltd",
-   "name": "The Mumbai Mahanagarpalika Shikshan Vibhag Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "mmsvs.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mahishmati-nagarik-sahakari-bank-ltd",
-   "name": "Mahishmati Nagarik Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "mnsbankmandla.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mohal-urban-cooperative-bank-ltd",
-   "name": "Mohal Urban Cooperative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "moholurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-morbi-nagarik-sahakari-bank-ltd",
-   "name": "Shree Morbi Nagarik Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "morbinagarik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mount-nagrik-sahakari-bank-limited",
-   "name": "Mount Nagrik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "mount.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "madhya-pradesh-gramin-bank",
-   "name": "Madhya Pradesh Gramin Bank",
-   "category": "rrb",
-   "apexes": [
-    "mpgb.bank.in",
-    "mpgbuat.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mamasaheb-pawar-satyavijay-co-op-bank-ltd-kundal",
-   "name": "Mamasaheb Pawar Satyavijay Co-op Bank Ltd., Kundal",
-   "category": "ucb-o",
-   "apexes": [
-    "mpsc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-muvattupuzha-urban-co-operative-bank-ltd",
-   "name": "The Muvattupuzha Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "muc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mudalagi-co-operative-bank-ltd-mudalagi",
-   "name": "The Mudalagi Co-operative Bank Ltd., Mudalagi",
-   "category": "ucb-o",
-   "apexes": [
-    "mudalagi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mudgal-urban-co-operative-bank-ltd",
-   "name": "Mudgal Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "mudgal.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mula-sahakari-bank-ltd-sonai",
-   "name": "Mula Sahakari Bank Ltd., Sonai",
-   "category": "ucb-o",
-   "apexes": [
-    "mula.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "mysore-zilla-mahila-sahakara-bank-niyamitha",
-   "name": "Mysore Zilla Mahila Sahakara Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "mysoremahila.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "nagarik-samabay-bank-ltd",
-   "name": "Nagarik Samabay Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "nagarik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-nagpur-district-central-co-operative-bank-limited",
-   "name": "The Nagpur District Central Co-operative Bank Limited",
-   "category": "dccb",
-   "apexes": [
-    "nagpurdcc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-nandurbar-merchants-co-op-bank-ltd",
-   "name": "The Nandurbar Merchants Co-op Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "nandurbarmerchants.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "natwest-markets-plc",
-   "name": "NatWest Markets Plc",
-   "category": "foreign",
-   "apexes": [
-    "natwestmarkets.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-new-agra-urban-co-operative-bank-ltd",
-   "name": "The New Agra Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "naucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "navsarjan-industrial-co-operative-bank-ltd",
-   "name": "Navsarjan Industrial Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "navsarjanind.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-nemmara-co-operative-urban-bank-ltd",
-   "name": "The Nemmara Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "ncub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "nedumangad-co-operative-urban-bank-ltd",
-   "name": "Nedumangad Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "nddcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "nellai-nagar-co-operative-urban-bank-ltd",
-   "name": "Nellai Nagar Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "nellainagarcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "narayanaguru-urban-co-operative-bank-ltd",
-   "name": "Narayanaguru Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "nguc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-nicholson-co-operative-town-bank-ltd",
-   "name": "The Nicholson Co-operative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "nicholsontown.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-niphad-urban-co-operative-bank-limited",
-   "name": "The Niphad Urban Co-operative Bank Limited",
-   "category": "ucb-s",
-   "apexes": [
-    "niphadurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-nizamabad-district-co-operative-central-bank-ltd",
-   "name": "The Nizamabad District Co-operative Central Bank Ltd.",
-   "category": "dccb",
-   "apexes": [
-    "nizamabaddccb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "nonghyup-bank",
-   "name": "NongHyup Bank",
-   "category": "foreign",
-   "apexes": [
-    "nonghyup.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-ode-urban-co-operative-bank-limited",
-   "name": "The Ode Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "odeurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-omalur-urban-co-operative-bank-limited",
-   "name": "The Omalur Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "omalurucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "padmavathi-co-operative-urban-bank-limited",
-   "name": "Padmavathi Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "padmavathi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-palamoor-co-operative-urban-bank-limited",
-   "name": "The Palamoor Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "palamoor.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "pala-urban-co-operative-bank-limited",
-   "name": "Pala Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "palaurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-palghat-co-operative-urban-bank-ltd",
-   "name": "The Palghat Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "palghaturban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-pandharpur-merchants-co-operative-bank-ltd",
-   "name": "The Pandharpur Merchants Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "pandharpurmerchants.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "panvel-co-operative-urban-bank-ltd",
-   "name": "Panvel Co-operative Urban Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "panvelurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-parshwanatha-sahakara-bank-niyamitha",
-   "name": "Sri Parshwanatha Sahakara Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "parshwanatha.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "porbandar-commercial-co-operative-bank-ltd",
-   "name": "Porbandar Commercial Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "pccb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-payyanur-co-operative-town-bank-ltd",
-   "name": "The Payyanur Co-operative Town Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "pctb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "dr-panjabrao-deshmukh-urban-co-operative-bank-ltd-amravati",
-   "name": "Dr Panjabrao Deshmukh Urban Co-operative Bank Ltd., Amravati",
-   "category": "ucb-o",
-   "apexes": [
-    "pduc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-pij-peoples-co-operative-bank",
-   "name": "The Pij Peoples Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "pijpeoples.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-pioneer-urban-co-operative-bank-limited",
-   "name": "The Pioneer Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "pioneer.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "pune-municipal-corporation-servants-co-operative-urban-bank-ltd",
-   "name": "Pune Municipal Corporation Servants Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "pmcs.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "priyadarshani-mahila-nagari-sahakari-bank-ltd-beed",
-   "name": "Priyadarshani Mahila Nagari Sahakari Bank Ltd, Beed",
-   "category": "ucb-o",
-   "apexes": [
-    "pmnsb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-patdi-nagrik-sahakari-bank-ltd",
-   "name": "The Patdi Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "pns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-ponani-co-operative-urban-bank-ltd",
-   "name": "The Ponani Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "ponaniurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ponnampet-town-co-operative-bank-limited",
-   "name": "Ponnampet Town Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "ponnampettownbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-postal-and-rms-employees-co-operative-bank-ltd",
-   "name": "The Postal and RMS Employees Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "postalrms.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "prakasapuram-co-operative-bank-limited",
-   "name": "Prakasapuram Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "prakascub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "priyadarshini-mahila-urban-sahakari-bank-niyamitha-haveri",
-   "name": "Priyadarshini Mahila Urban Sahakari Bank Niyamitha Haveri",
-   "category": "ucb-o",
-   "apexes": [
-    "priyadarshinihaveri.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-puducherry-state-co-operative-bank-ltd",
-   "name": "The Puducherry State Co-operative Bank Ltd",
-   "category": "scb",
-   "apexes": [
-    "psc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-puttur-co-operative-town-bank-ltd",
-   "name": "The Puttur Co-operative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "putturtownbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "porbandar-vibhagiya-nagarik-sahakari-bank-ltd",
-   "name": "Porbandar Vibhagiya Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "pvns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-raddi-sahakara-bank-niyamitha-dharwad",
-   "name": "The Raddi Sahakara Bank Niyamitha, Dharwad",
-   "category": "ucb-o",
-   "apexes": [
-    "raddibank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "rahimatpur-sahakari-bank-ltd",
-   "name": "Rahimatpur Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "rahimatpur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-ap-raja-rajeswari-mahila-co-operative-urban-bank-ltd",
-   "name": "The AP Raja Rajeswari Mahila Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "rajarajeswaribank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "raje-vikramsinh-ghatge-co-operative-bank-ltd-kagal",
-   "name": "Raje Vikramsinh Ghatge Co-operative Bank Ltd, Kagal",
-   "category": "ucb-o",
-   "apexes": [
-    "raje.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "rajmata-urban-co-operative-bank-ltd-mangalwedha",
-   "name": "Rajmata Urban Co-operative Bank Ltd, Mangalwedha",
-   "category": "ucb-o",
-   "apexes": [
-    "rajmata.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-rajula-nagarik-sahakari-bank-ltd",
-   "name": "The Rajula Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "rajulanagarik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "rameshwar-co-operative-bank-limited",
-   "name": "Rameshwar Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "rameshwar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-randheja-commercial-co-operative-bank-ltd",
-   "name": "The Randheja Commercial Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "randheja.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "raver-peoples-co-operative-bank-ltd",
-   "name": "Raver Peoples Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "raverpeoples.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-rayat-sevak-co-operative-bank-ltd-satara",
-   "name": "The Rayat Sevak Co-operative Bank Ltd, Satara",
-   "category": "ucb-o",
-   "apexes": [
-    "rayatsevak.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "rbl-bank-limited",
-   "name": "RBL Bank Limited",
-   "category": "private",
-   "apexes": [
-    "rblbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-revdanda-co-operative-urban-bank-ltd",
-   "name": "The Revdanda Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "rcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-repalle-co-operative-bank-limited",
-   "name": "The Repalle Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "repalle.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ranaghat-peoples-co-operative-bank-limited",
-   "name": "Ranaghat Peoples Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "rpb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "railway-shramik-sahakari-bank-ltd-bikaner",
-   "name": "Railway Shramik Sahakari Bank Ltd, Bikaner",
-   "category": "ucb-o",
-   "apexes": [
-    "rssbbikaner.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ramanagaram-urban-co-operative-bank-ltd",
-   "name": "Ramanagaram Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "ruc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sadalga-urban-souharda-sahakari-bank-niyamit",
-   "name": "Sadalga Urban Souharda Sahakari Bank Niyamit",
-   "category": "ucb-o",
-   "apexes": [
-    "sadalgaurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sahyadri-mahila-urban-co-operative-bank-ltd",
-   "name": "Sahyadri Mahila Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sahyadrimahila.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sai-baba-janta-sahakari-bank-ltd",
-   "name": "Sai Baba Janta Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "saibabajanta.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sanawad-nagrik-sahakari-bank-maryadit",
-   "name": "Sanawad Nagrik Sahakari Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "sanawadnagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sangli-district-primary-teachers-co-operative-bank-ltd",
-   "name": "Sangli District Primary Teachers Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sangliptb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sangola-urban-co-operative-bank-ltd",
-   "name": "Sangola Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sangolaurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-sankari-co-operative-urban-bank-limited",
-   "name": "The Sankari Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "sankaricub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-savarkundla-nagarik-sahakari-bank-limited",
-   "name": "Shree Savarkundla Nagarik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "savarkundlanagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-savli-nagrik-sahakari-bank-limited",
-   "name": "Shree Savli Nagrik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "savlinagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-bharathi-co-operative-urban-bank-limited",
-   "name": "Sri Bharathi Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "sbb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-bhailalbhai-contractor-smarak-co-op-bank-ltd",
-   "name": "Shree Bhailalbhai Contractor Smarak Co-op Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sbcscobl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "siddheshwar-sahakari-bank-ltd",
-   "name": "Siddheshwar Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "sbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-bagasara-nagrik-sahakari-bank-ltd",
-   "name": "Shri Bagasara Nagrik Sahakari Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "sbns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sbpp-co-operative-bank-limited",
-   "name": "SBPP Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "sbpp.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "scdcc-bank-ltd",
-   "name": "SCDCC Bank Ltd.",
-   "category": "dccb",
-   "apexes": [
-    "scdcc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-chatrapati-shivaji-maharaj-sahakari-bank-niyamith",
-   "name": "Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith",
-   "category": "ucb-o",
-   "apexes": [
-    "scsms.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-seetharaghava-souharda-sahakara-bank-niyamitha",
-   "name": "Sri Seetharaghava Souharda Sahakara Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "seethabank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "seven-hills-co-operative-urban-bank-ltd",
-   "name": "Seven Hills Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sevenhills.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-gajanan-nagari-sahakari-bank-limited",
-   "name": "Shri Gajanan Nagari Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "sgnsblbeed.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-sharan-veereshawar-sahakari-bank-niyamit",
-   "name": "Shri Sharan VeereshaWar Sahakari Bank Niyamit",
-   "category": "ucb-o",
-   "apexes": [
-    "sharanveereshwar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-shevapet-urban-co-operative-bank-ltd",
-   "name": "The Shevapet Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shevapeturbancoop.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-shiddeshwar-co-operative-bank-ltd",
-   "name": "Shri Shiddeshwar Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shiddeshwar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shiva-sahakari-bank-niyamitha-tarikere",
-   "name": "Shiva Sahakari Bank Niyamitha, Tarikere",
-   "category": "ucb-o",
-   "apexes": [
-    "shivatarikere.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-shivayogi-murughendra-swami-urban-co-operative-bank-ltd",
-   "name": "Shri Shivayogi Murughendra Swami Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shivayogi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-shiveshwar-nagari-sahakari-bank-ltd",
-   "name": "Shree Shiveshwar Nagari Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shiveshwar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shramik-nagrik-sahakari-bank-ltd-indore",
-   "name": "Shramik Nagrik Sahakari Bank Ltd, Indore",
-   "category": "ucb-o",
-   "apexes": [
-    "shramiknagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-gajanan-urban-co-operative-bank-ltd",
-   "name": "Shree Gajanan Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shreegajananucbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shreeji-bhatia-co-operative-bank-limited",
-   "name": "Shreeji Bhatia Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "shreejibhatia.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-tukaram-co-operative-bank-ltd",
-   "name": "Shree Tukaram Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shreetukaram.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-gajanan-maharaj-urban-co-operative-bank-ltd",
-   "name": "Shri Gajanan Maharaj Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shrigajananmaharaj.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-siddeshwar-co-operative-bank-ltd",
-   "name": "Shri Siddeshwar Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "shrisiddeshwar.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "siddaganga-urban-co-operative-bank-ltd",
-   "name": "Siddaganga Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "siddagangaurbancoop.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-sinor-nagrik-sahakari-bank-ltd",
-   "name": "The Sinor Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sinornagrik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "slice-small-finance-bank-limited",
-   "name": "slice Small Finance Bank Limited",
-   "category": "sfb",
-   "apexes": [
-    "slice.bank.in",
-    "uat-slice.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
-   "name": "Sahakarmaharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd",
-   "category": "ucb-s",
-   "apexes": [
-    "smbt.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-mahabaleshwar-co-operative-bank-ltd",
-   "name": "Shree Mahabaleshwar Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "smcgokarna.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-mahayogi-lakshmamma-co-operative-bank-ltd",
-   "name": "Shree Mahayogi Lakshmamma Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "smlc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-subramanianagar-co-operative-urban-bank-limited",
-   "name": "The Subramanianagar Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "snagarcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-shahada-peoples-co-op-bank-ltd",
-   "name": "The Shahada Peoples Co-op Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "spc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sree-bhyraveshwara-sahakara-bank-niyamitha",
-   "name": "Sree Bhyraveshwara Sahakara Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "sreebhyravabank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-harihareshwara-urban-co-operative-bank-limited",
-   "name": "Shri Harihareshwara Urban Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "sreeharihareshwara.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sreenivasa-padmavathi-co-operative-urban-bank-limited",
-   "name": "Sreenivasa Padmavathi Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "sreenivasapadmavathi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-ambabhavani-urban-co-op-bank-ltd",
-   "name": "Sri Ambabhavani Urban Co-op Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "sriambabhavaniucbdvg.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-bharathi-co-operative-bank-ltd",
-   "name": "Sri Bharathi Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sribharathibank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
-   "name": "Sri Lakshmi Mahila Sahakara Bank Niyamitha",
-   "category": "ucb-s",
-   "apexes": [
-    "srilakshmimahila.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "srimatha-mahila-sahakari-bank-niyamitha",
-   "name": "Srimatha Mahila Sahakari Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "srimathamahila.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-satya-sai-nagrik-sahakari-bank-maryadit",
-   "name": "Sri Satya Sai Nagrik Sahakari Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "srisatyasai.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sri-sharadamba-mahila-co-op-urban-bank-limited",
-   "name": "Sri Sharadamba Mahila Co-op Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "srisharadamba.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shri-revanasiddeshwar-sahakari-bank-niyamit",
-   "name": "Shri Revanasiddeshwar Sahakari Bank Niyamit",
-   "category": "ucb-o",
-   "apexes": [
-    "srsbankindi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shalini-sahakari-bank-ltd",
-   "name": "Shalini Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "ssbbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shiva-sahakari-bank-niyamitha",
-   "name": "Shiva Sahakari Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "ssbd.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "sardar-singh-nagrik-sahakari-bank-maryadit",
-   "name": "Sardar Singh Nagrik Sahakari Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "ssns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "stambhadri-co-operative-urban-bank-limited",
-   "name": "Stambhadri Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "stambhadri.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "standard-urban-co-op-bank-aurangabad-limited",
-   "name": "Standard Urban Co-op Bank (Aurangabad) Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "standardurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-santrampur-urban-co-op-bank-ltd",
-   "name": "The Santrampur Urban Co-op Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "sucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-virpur-urban-sahakari-bank-ltd",
-   "name": "Shree Virpur Urban Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "svusbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "swami-vivekanand-sahakari-bank",
-   "name": "Swami Vivekanand Sahakari Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "swamivivekanand.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "swarnabharathi-sahakara-bank-niyamitha",
-   "name": "Swarnabharathi Sahakara Bank Niyamitha",
-   "category": "other",
-   "apexes": [
-    "swarnabharathi.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "tadpatri-co-operative-town-bank-ltd",
-   "name": "Tadpatri Co-operative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tadpatri.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "tamil-nadu-grama-bank",
-   "name": "Tamil Nadu Grama Bank",
-   "category": "rrb",
-   "apexes": [
-    "tamilnadugrama.bank.in",
-    "tngb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-bodoli-urban-co-operative-bank-ltd",
-   "name": "The Bodoli Urban Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tbucobl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-charada-nagarik-sahakari-bank-limited",
-   "name": "The Charada Nagarik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "tcns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-tenali-co-operative-urban-bank-limited",
-   "name": "The Tenali Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "tcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "tarapur-co-op-urban-bank-limited",
-   "name": "Tarapur Co-op Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "tcubl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-trivandrum-co-operative-urban-bank-limited",
-   "name": "The Trivandrum Co-operative Urban Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "tcubltd.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "teachers-co-operative-bank-ltd",
-   "name": "Teachers Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "teachers.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-thiruvalla-east-co-operative-bank-ltd",
-   "name": "The Thiruvalla East Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tecb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-eluru-co-operative-urban-bank-ltd",
-   "name": "The Eluru Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tecubank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "tellicherry-co-operative-urban-bank-ltd",
-   "name": "Tellicherry Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tellicherryucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-karmala-urban-co-operative-bank-ltd",
-   "name": "The Karmala Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "thekucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "thiruvalluvar-town-co-operative-bank-ltd",
-   "name": "Thiruvalluvar Town Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "thiruvalluvartcb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "thodupuzha-urban-co-operative-bank-ltd",
-   "name": "Thodupuzha Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "thodupuzhaurbanbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-tiruchengode-co-operative-urban-bank-ltd",
-   "name": "The Tiruchengode Co-operative Urban Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "tiruchengodecub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "tirumala-co-operative-urban-bank-ltd",
-   "name": "Tirumala Co-operative Urban Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "tirumala.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-tirupattur-urban-co-operative-bank-ltd",
-   "name": "The Tirupattur Urban Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "tirupatturucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-tiruvallur-co-operative-urban-bank-ltd",
-   "name": "The Tiruvallur Co-operative Urban Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "tiruvallurcub.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-kapadwanj-peoples-co-operative-bank-ltd",
-   "name": "The Kapadwanj Peoples Co-operative Bank Ltd.",
-   "category": "ucb-o",
-   "apexes": [
-    "tkpcbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "muslim-co-operative-bank",
-   "name": "Muslim Co-operative Bank",
-   "category": "ucb-s",
-   "apexes": [
-    "tmcbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-mysore-merchants-co-operative-bank-limited",
-   "name": "The Mysore Merchants Co-operative Bank Limited",
-   "category": "ucb-s",
-   "apexes": [
-    "tmmcbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-talod-nagrik-sahakari-bank-ltd",
-   "name": "The Talod Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tns.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "shree-talaja-nagrik-sahakari-bank-ltd",
-   "name": "Shree Talaja Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tnsbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "tavaragera-pattana-souharda-sahakara-bank-niyamitha",
-   "name": "Tavaragera Pattana Souharda Sahakara Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "tpssbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ttc-cooperative-bank-limited",
-   "name": "TTC Cooperative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "ttc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-thiruvalla-urban-co-op-bank-ltd-no-477",
-   "name": "The Thiruvalla Urban Co-op Bank Ltd No.477",
-   "category": "ucb-o",
-   "apexes": [
-    "tucbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-uttarsanda-peoples-co-operative-bank-ltd",
-   "name": "The Uttarsanda Peoples Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "tupc.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ubs-ag",
-   "name": "UBS AG",
-   "category": "foreign",
-   "apexes": [
-    "ubs.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-udupi-co-operative-town-bank-limited",
-   "name": "The Udupi Co-operative Town Bank Limited",
-   "category": "ucb-s",
-   "apexes": [
-    "udupitown.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "udyam-vikas-sahakari-bank-ltd-pune",
-   "name": "Udyam Vikas Sahakari Bank Ltd Pune",
-   "category": "ucb-o",
-   "apexes": [
-    "udyam.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ujjain-nagrik-sahakari-bank-maryadit",
-   "name": "Ujjain Nagrik Sahakari Bank Maryadit",
-   "category": "ucb-o",
-   "apexes": [
-    "unsbujn.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "up-postal-primary-cooperative-bank-limited",
-   "name": "UP Postal Primary Cooperative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "upppcbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "ujjain-paraspar-sahakari-bank-mydt",
-   "name": "Ujjain Paraspar Sahakari Bank Mydt",
-   "category": "ucb-o",
-   "apexes": [
-    "upsbl.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-urban-co-operative-bank-limited-shikaripur",
-   "name": "The Urban Co-operative Bank Limited Shikaripur",
-   "category": "ucb-o",
-   "apexes": [
-    "urbanbankshikaripur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "taliparamba-co-operative-urban-bank-ltd",
-   "name": "Taliparamba Co-operative Urban Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "urbanbanktaliparamba.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vadnagar-nagarik-sahakari-bank-ltd",
-   "name": "Vadnagar Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "vadnagarnagarik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vaijanath-appa-saraf-marathwada-nagari-sahakari-bank-ltd",
-   "name": "Vaijanath Appa Saraf Marathwada Nagari Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "vaijanath.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-vaikom-urban-co-operative-bank",
-   "name": "The Vaikom Urban Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "vaikomucb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vishwakarma-sahakara-bank-ltd",
-   "name": "Vishwakarma Sahakara Bank Ltd",
-   "category": "ucb-s",
-   "apexes": [
-    "vico.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vidyanand-co-operative-bank",
-   "name": "Vidyanand Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "vidyanand.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vijaypur-sahakari-bank-niyamit",
-   "name": "Vijaypur Sahakari Bank Niyamit",
-   "category": "ucb-o",
-   "apexes": [
-    "vijaypur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vikas-urban-cooperative-bank-niyamitha",
-   "name": "Vikas Urban Cooperative Bank Niyamitha",
-   "category": "ucb-o",
-   "apexes": [
-    "vikasurban.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-vejalpur-nagrik-sahakari-bank-ltd",
-   "name": "The Vejalpur Nagrik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "vnsb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-vijapur-nagarik-sahakari-bank-ltd",
-   "name": "The Vijapur Nagarik Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "vnsbank.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "jsc-vtb-bank",
-   "name": "JSC VTB Bank",
-   "category": "foreign",
-   "apexes": [
-    "vtb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-vepar-udhyog-vikas-sahakari-bank-ltd-jhalod",
-   "name": "The Vepar Udhyog Vikas Sahakari Bank Ltd, Jhalod",
-   "category": "ucb-o",
-   "apexes": [
-    "vuvs.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "vyavasayik-evam-audyogik-sahakari-bank-limited",
-   "name": "Vyavasayik Evam Audyogik Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "vyavasayik.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-wardha-district-central-co-operative-bank-ltd",
-   "name": "The Wardha District Central Co-operative Bank Ltd",
-   "category": "dccb",
-   "apexes": [
-    "wardhadccb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-wardha-dist-ashirwad-mahila-nagari-sahakari-bank-ltd",
-   "name": "The Wardha Dist Ashirwad Mahila Nagari Sahakari Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "wdamnsb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "wardha-nagari-sahakari-adhikosh-bank-mydt-wardha",
-   "name": "Wardha Nagari Sahakari Adhikosh Bank Mydt, Wardha",
-   "category": "ucb-o",
-   "apexes": [
-    "wnsb.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "yadrav-co-operative-bank-limited",
-   "name": "Yadrav Co-operative Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "yadrav.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-yemmiganur-co-operative-town-bank-ltd",
-   "name": "The Yemmiganur Co-operative Town Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "yctbygr.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-yeola-merchant-co-operative-bank",
-   "name": "The Yeola Merchant Co-operative Bank",
-   "category": "ucb-o",
-   "apexes": [
-    "yeolamerchant.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "youth-development-co-operative-bank-ltd",
-   "name": "Youth Development Co-operative Bank Ltd",
-   "category": "ucb-o",
-   "apexes": [
-    "youth.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "the-amravati-zilla-parishad-shikshak-sahakari-bank-limited",
-   "name": "The Amravati Zilla Parishad Shikshak Sahakari Bank Limited",
-   "category": "ucb-o",
-   "apexes": [
-    "zpshikshakbankamt.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "zila-sahakari-bank-ltd-ghazipur",
-   "name": "Zila Sahakari Bank Ltd Ghazipur",
-   "category": "dccb",
-   "apexes": [
-    "zsblghazipur.bank.in"
-   ],
-   "ifsc_codes": []
-  },
-  {
-   "id": "zila-sahakari-bank-meerut",
-   "name": "Zila Sahakari Bank Meerut",
-   "category": "dccb",
-   "apexes": [
-    "zsblmeerut.bank.in"
-   ],
-   "ifsc_codes": []
-  }
- ]
 }
