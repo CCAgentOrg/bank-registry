@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 219,
-  "banks": 112,
-  "apexes": 128
+  "incidents": 220,
+  "banks": 113,
+  "apexes": 129
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -572,6 +572,33 @@
     "https://www.straitstimes.com/business/standard-chartered-suffers-extended-online-bank-outage-after-cyberattacks",
     "https://www.business-standard.com/world-news/standard-chartered-digital-banking-outage-cybersecurity-maintenance-services-126120600338_1.html",
     "https://www.indiatoday.in/technology/news/story/standard-chartered-outage-internet-banking-in-india-down-for-over-24-hours-3055612-2026-12-07"
+   ],
+   "updated": "2026-12-26"
+  },
+  "yavatmal-dccb-fake-loan-cbs-embezzlement-2026-12-05": {
+   "id": "yavatmal-dccb-fake-loan-cbs-embezzlement-2026-12-05",
+   "banks": [
+    "yavatmal-district-central-co-operative-bank"
+   ],
+   "apexes": [
+    "yavatmaldcc.bank.in"
+   ],
+   "date": "2026-12-05",
+   "date_label": "Fraud ran Apr 2017 - Mar 2024; FIR registered 5 Dec 2026; arrests 6 Dec 2026",
+   "actor": "Insiders: nine current/former employees of the Jamb Bazar branch (eight arrested by EOW, one absconding)",
+   "type": "unauthorised fake loan accounts via computerised loan system",
+   "title": "Nine branch employees booked for Rs 6.89 crore fake-loan embezzlement via the bank's computerised loan system",
+   "claim": "An FIR registered on 5 Dec 2026 at Pusad Rural Police Station by the manager of Yavatmal District Central Co-operative Bank's Jamb Bazar branch alleges that nine current and former branch employees misused the bank's computerised loan system to create fake loan accounts and record loans without actual cash deposits, diverting Rs 6,89,28,690 between Apr 2017 and Mar 2024. The Maharashtra Economic Offences Wing arrested eight accused on 6 Dec 2026; one remains absconding; four contract staff were dismissed and five regular staff suspended. The IT nexus is insider misuse of the bank's own core/loan-system records (fake accounts and false entries) rather than an external compromise; investigation with the EOW is ongoing and no conviction has occurred.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "FIR and EOW arrests documented by Marathi regional press (Esakal verified in this session: branch, Rs 6,89,28,690, fake loans/false entries, nine accused); investigation ongoing.",
+   "page": "https://www.esakal.com/vidarbha/yavatmal-district-bank-jamb-bazar-branch-6-89-crore-fraud-nine-accused-vss03",
+   "sources": [
+    "https://www.esakal.com/vidarbha/yavatmal-district-bank-jamb-bazar-branch-6-89-crore-fraud-nine-accused-vss03",
+    "https://sarkarnama.esakal.com/maharashtra/eight-employees-arrested-over-yavatmal-district-central-cooperative-bank-jamb-bazar-branch-fraud-case-as11",
+    "https://www.navarashtra.com/crime/yavatmal-dcc-bank-jamb-bazar-branch-6-89-crore-fraud-pusad-rural-police-8-arrested-1-absconding-sn",
+    "https://www.deshonnati.com/apale-shahar/yavatmal-bank-scam/266123"
    ],
    "updated": "2026-12-26"
   },
@@ -5558,6 +5585,9 @@
    "scb-rbi-swift-penalty-2019-03-08",
    "scb-atm-malware-reissue-2016-10-20"
   ],
+  "yavatmaldcc.bank.in": [
+   "yavatmal-dccb-fake-loan-cbs-embezzlement-2026-12-05"
+  ],
   "cityunionbank.bank.in": [
    "cubl-neft-2026-11-16",
    "cub-sylhet-ddos-claim-2023-09-15",
@@ -6077,6 +6107,9 @@
    "scb-rbi-cyber-penalty-2021-10-18",
    "scb-rbi-swift-penalty-2019-03-08",
    "scb-atm-malware-reissue-2016-10-20"
+  ],
+  "yavatmal-district-central-co-operative-bank": [
+   "yavatmal-dccb-fake-loan-cbs-embezzlement-2026-12-05"
   ],
   "city-union-bank-limited": [
    "cubl-neft-2026-11-16",
