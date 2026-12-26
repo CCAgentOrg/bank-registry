@@ -1371,19 +1371,22 @@
   {
    "id": "nach-mandate-s3-leak-2025-08-26",
    "banks": [
-    "haryana-gramin-bank"
+    "haryana-gramin-bank",
+    "rajasthan-gramin-bank"
    ],
    "apexes": [
     "hgb.bank.in",
     "shgb.bank.in",
-    "shgbuat.bank.in"
+    "shgbuat.bank.in",
+    "rgb.bank.in",
+    "rgbuat.bank.in"
    ],
    "date": "2025-08-26",
    "date_label": "found 26 Aug 2025, secured 4 Sep 2025, disclosed 24-26 Sep 2025",
    "actor": "Nupay, a NACH-management fintech vendor (owner of the exposed bucket; claimed 'limited test records', disputed by UpGuard)",
    "type": "data exposure",
-   "title": "Public S3 bucket with 273,160 NACH mandate PDFs exposed customer details; Haryana Gramin Bank documents among 38 institutions in UpGuard's sample",
-   "claim": "UpGuard discovered a publicly accessible Amazon S3 bucket on 26 Aug 2025 containing 273,160 NACH mandate transaction PDFs (210 GB), with files dated from 10 Apr 2025 onward and about 3,000 added daily until the bucket was secured on 4 Sep 2025 after CERT-In escalation. In UpGuard's 55,000-file sample, Sarva Haryana Gramin Bank appeared among 38 financial institutions with 618 transaction-document mentions (1.12% of the sample), exposing unredacted bank account numbers, transaction amounts and, in many files, names, phone numbers and email addresses. NPCI denied the data came from its systems on 23 Sep 2025; on 26 Sep 2025 fintech vendor Nupay told TechCrunch the bucket was its own, attributing the exposure to a 'configuration gap' and claiming most files were dummy test records - a claim UpGuard disputed after finding mostly genuine documents. No public acknowledgement or customer notification was issued; the bank itself has not confirmed the exposure. The same bucket exposed documents of at least 38 institutions, so this is a shared third-party exposure rather than a bank-specific breach.",
+   "title": "Public S3 bucket with 273,160 NACH mandate PDFs exposed customer details; Haryana Gramin Bank and Rajasthan Gramin Bank (predecessor) documents among 38 institutions in UpGuard's sample",
+   "claim": "UpGuard discovered a publicly accessible Amazon S3 bucket on 26 Aug 2025 containing 273,160 NACH mandate transaction PDFs (210 GB), with files dated from 10 Apr 2025 onward and about 3,000 added daily until the bucket was secured on 4 Sep 2025 after CERT-In escalation. In UpGuard's 55,000-file sample, Sarva Haryana Gramin Bank appeared among 38 financial institutions with 618 transaction-document mentions (1.12% of the sample), exposing unredacted bank account numbers, transaction amounts and, in many files, names, phone numbers and email addresses. NPCI denied the data came from its systems on 23 Sep 2025; on 26 Sep 2025 fintech vendor Nupay told TechCrunch the bucket was its own, attributing the exposure to a 'configuration gap' and claiming most files were dummy test records - a claim UpGuard disputed after finding mostly genuine documents. No public acknowledgement or customer notification was issued; the bank itself has not confirmed the exposure. The same bucket exposed documents of at least 38 institutions, so this is a shared third-party exposure rather than a bank-specific breach. Erstwhile Baroda Rajasthan Kshetriya Gramin Bank, a predecessor of today's Rajasthan Gramin Bank (amalgamated 1 May 2025), appeared 461 times (0.84%) in UpGuard's 55,000-file sample, exposing the same unredacted account numbers, amounts and contact fields.",
    "status": "reported",
    "level": "L4",
    "verdict": "Security-firm disclosure with named media coverage; bank named only in the sample analysis, not individually confirmed by the bank.",
@@ -4826,6 +4829,30 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "rgb-cbi-mundawar-cbs-userid-fraud-2013-05-31",
+   "banks": [
+    "rajasthan-gramin-bank"
+   ],
+   "apexes": [
+    "rgb.bank.in",
+    "rgbuat.bank.in"
+   ],
+   "date": "2013-05-31",
+   "date_label": "CBI case registered 31 May 2013 (fraud period 2010-12); chargesheet 29 May 2015; conviction 3 May 2019",
+   "actor": "Insiders: then Branch Manager and then Office Assistant, Mundawar branch",
+   "type": "unauthorised transfers via core-banking user IDs",
+   "title": "Branch staff used their core-banking user IDs to divert funds into a fictitious account at Mundawar branch",
+   "claim": "CBI registered a case on 31 May 2013 against the then Branch Manager Rajesh Garg and then Office Assistant Rohitashva of Rajasthan Gramin Bank (now Baroda Rajasthan Kshetriya Gramin Bank), Mundawar branch, District Alwar. During 2010-12 the two, while working as public servants, conspired to create a fictitious/benami account using their user IDs at the branch, diverted funds of the bank and its account holders into it, then withdrew cash and transferred part of the amount to an account belonging to the manager's family. A loss of Rs 5,68,795.50 was caused to the bank. A chargesheet was filed on 29 May 2015, and on 3 May 2019 the Special CBI Court, Jaipur convicted both to 10 years' simple imprisonment with a Rs 2.50 lakh fine each and ordered recovery of the misappropriated amount. Insider misuse of core-banking credentials, not an external intrusion, recorded for the core-banking access-control nexus.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "CBI case registration, chargesheet and conviction all documented in CBI's own press release.",
+   "page": "https://cbi.gov.in/press-detail/MjIyOA==",
+   "sources": [
+    "https://cbi.gov.in/press-detail/MjIyOA=="
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "federal-atm-reversal-2012-06-27",
    "banks": [
     "federal-bank-limited"
@@ -4887,6 +4914,29 @@
    "page": "https://www.firstpost.com/business/biztech/ethical-hackers-claim-hdfc-bank-website-hacked-customer-database-affected-1884781.html",
    "sources": [
     "https://groups.google.com/g/null-co-in/c/ukbb2A0fv_0"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "upgb-ballia-etawah-defacement-2011-02-01",
+   "banks": [
+    "uttar-pradesh-gramin-bank"
+   ],
+   "apexes": [
+    "upgb.bank.in"
+   ],
+   "date": "2011-02-01",
+   "date_label": "February 2011 (reported 3 Feb 2011); exact defacement day not reported",
+   "actor": "Self-declared Pakistani hacker (unidentified)",
+   "type": "website defacement",
+   "title": "Ballia-Etawah Gramin Bank website defaced overnight; case handed to UP ATS",
+   "claim": "The website of Ballia-Etawah Gramin Bank, then a Central Bank of India-sponsored regional rural bank, was defaced overnight with a message attributed to a self-declared Pakistani hacker ('The bank's site has been hacked ... This is just a trailer ... I'll show you a perfect film'), followed by text inviting Indian hackers. Ballia police, led by district SP Ram Swaroop, confirmed the defacement and transferred the cyber-crime case to the Uttar Pradesh Anti-Terrorist Squad in Varanasi, citing suspected involvement of hackers based in Pakistan. Lineage into today's bank: Ballia-Etawah Gramin Bank merged into Purvanchal Bank (2013-14), was amalgamated into Baroda UP Bank (1 Jan 2020), and now forms part of Uttar Pradesh Gramin Bank (1 May 2025).",
+   "status": "reported",
+   "level": "L4",
+   "verdict": "Police-confirmed defacement reported by security press the next day; the original defaced page was not preserved in available sources.",
+   "page": "https://thehackernews.com/2011/02/uttar-pradesh-ats-to-investigate.html",
+   "sources": [
+    "https://thehackernews.com/2011/02/uttar-pradesh-ats-to-investigate.html"
    ],
    "updated": "2026-12-26"
   },
