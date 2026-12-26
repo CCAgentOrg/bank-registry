@@ -2194,6 +2194,30 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "amex-apac-payroll-employee-leak-2023-08-25",
+   "banks": [
+    "american-express-banking-corporation"
+   ],
+   "apexes": [
+    "americanexpress.bank.in"
+   ],
+   "date": "2023-08-25",
+   "date_label": "25 Aug 2023 (surfaced publicly)",
+   "actor": "Former Amex employee based in India, via access to a third-party payroll provider",
+   "type": "data exposure (third-party)",
+   "title": "Former India-based employee accessed APAC employee data via third-party payroll provider",
+   "claim": "American Express confirmed a former employee based in India gained access to Asia-Pacific employee data - reportedly names, addresses, bank details, payment histories and tax file numbers - through access to a third-party payroll provider; the incident surfaced publicly via an Instagram post on 25 Aug 2023. Amex said only certain colleagues were affected, that no card member data or bank-payment data was accessed, and that local regulatory authorities were notified. Affected headcount and the full field list were not disclosed.",
+   "status": "bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed insider-origin exposure with an India-based actor; scope limited to employee data per the bank.",
+   "page": "https://www.cyberdaily.au/commercial/9478-american-express-confirms-data-leak-of-apac-employee-details",
+   "sources": [
+    "https://www.cyberdaily.au/commercial/9478-american-express-confirms-data-leak-of-apac-employee-details",
+    "https://www.teiss.co.uk/news/american-express-admits-apac-employees-data-leak-blames-a-third-party-payroll-service-12776"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "yes-darkweb-db-claim-2023-08-17",
    "banks": [
     "yes-bank-limited"
@@ -2718,6 +2742,32 @@
    "sources": [
     "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR24752E569DF0CF84E94A45DEC5145D31E63.PDF",
     "https://ciso.economictimes.indiatimes.com/news/rbi-imposes-penalty-on-city-union-bank-3-other-lenders/82820665"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "amex-rbi-data-localisation-restriction-2021-04-23",
+   "banks": [
+    "american-express-banking-corporation"
+   ],
+   "apexes": [
+    "americanexpress.bank.in"
+   ],
+   "date": "2021-04-23",
+   "date_label": "23 Apr 2021 (restriction from 1 May 2021; lifted 24 Aug 2022)",
+   "actor": "RBI",
+   "type": "regulatory action",
+   "title": "RBI barred onboarding of new domestic card customers for non-compliance with payment-data storage rules",
+   "claim": "RBI, by order dated 23 Apr 2021 under Section 17 of the Payment and Settlement Systems Act, barred American Express Banking Corp from onboarding new domestic customers onto its card network from 1 May 2021 for non-compliance with the 6 Apr 2018 circular on Storage of Payment System Data; a non-monetary supervisory action on data-localisation governance. Restrictions were lifted 24 Aug 2022 after demonstrated compliance. Reported impact: about 1.5 lakh onboardings lost; Amex India cards-in-force fell from 1.51 million (Apr 2021) to 1.36 million (Jun 2022). Included as a data-governance enforcement action rather than a monetary cyber penalty.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "RBI press releases for the restriction and the lifting; the bank's principal RBI data-security enforcement.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR106F2E1CB426D38455C84E720A4E3198C01.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR106F2E1CB426D38455C84E720A4E3198C01.PDF",
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR75532DC7088C22549B7AECE0819069DD9A7.PDF",
+    "https://www.medianama.com/2022/08/223-rbi-lifts-restrictions-amex-credit-cards-india-4",
+    "https://bfsi.economictimes.indiatimes.com/news/banking/rbi-lifts-ban-from-amex-after-15-months-allows-to-onboard-new-customers/93764575"
    ],
    "updated": "2026-12-26"
   },
@@ -3330,6 +3380,31 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "bofa-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "bank-of-america-national-association"
+   ],
+   "apexes": [
+    "bankofamerica.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "8 Mar 2019 (orders 31 Jan and 25 Feb 2019)",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI penalty for non-compliance with SWIFT operational controls directions",
+   "claim": "RBI imposed a monetary penalty of Rs 10 million (Rs 1 crore) on Bank of America N.A. by orders dated 31 Jan 2019 and 25 Feb 2019, announced 8 Mar 2019, for non-compliance with RBI directions on 'Time-bound implementation and strengthening of SWIFT-related operational controls' issued after the 2016 Bangladesh Bank SWIFT heist and the 2018 PNB fraud; Bank of America N.A. was one of 36 banks penalised a combined Rs 71 crore. Sustained charges included failure to ensure direct creation of payment messages in the SWIFT environment and straight-through processing between core banking and SWIFT.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "RBI press release and order PDF; part of the post-PNB 36-bank SWIFT-controls sweep.",
+   "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+   "sources": [
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=46502",
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF",
+    "https://www.livemint.com/industry/banking/rbi-slaps-penalties-on-36-major-banks-for-non-compliance-in-swift-operations-1552063818245.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "yes-rbi-swift-penalty-2019-03-05",
    "banks": [
     "yes-bank-limited"
@@ -3393,6 +3468,32 @@
    "page": "https://rbi.org.in/commonman/English/scripts/PressReleases.aspx?Id=2811",
    "sources": [
     "https://economictimes.indiatimes.com/industry/banking/finance/rbi-slaps-rs-1-crore-fine-on-indian-bank-for-violating-cyber-security-norms/articleshow/67040803.cms"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "amex-india-mongodb-exposure-2018-10-23",
+   "banks": [
+    "american-express-banking-corporation"
+   ],
+   "apexes": [
+    "americanexpress.bank.in"
+   ],
+   "date": "2018-10-23",
+   "date_label": "23 Oct 2018 (exposed from about 20 Oct 2018)",
+   "actor": "Misconfigured unsecured MongoDB server (assessed as run by a subcontractor)",
+   "type": "data exposure (misconfiguration)",
+   "title": "Unsecured MongoDB tied to americanexpressindia.co.in exposed 689k plaintext records and 2.3M encrypted records",
+   "claim": "An unprotected MongoDB server tied to the americanexpressindia.co.in domain exposed 689,272 plaintext records (names, phone numbers, email addresses, card-type fields) and 2,332,115 encrypted records containing names, addresses, Aadhaar numbers, PAN numbers and phone numbers; files linked from the database on Amex India's own website held plaintext PAN numbers and mobile numbers for hundreds of thousands more. Discovered 23 Oct 2018 by researcher Bob Diachenko (with Hacken) via Shodan/BinaryEdge and indexed from about 20 Oct 2018 (about five days exposed). Amex India took the server down on notification but said it found no evidence of unauthorised access; the researcher assessed the database was run by a subcontractor doing SEO/lead generation.",
+   "status": "verified",
+   "level": "L4",
+   "verdict": "Exposure independently verified by the researcher and major security press; unauthorised access never established and bank denied it.",
+   "page": "https://www.zdnet.com/article/data-of-nearly-700000-amex-india-customers-exposed-via-unsecured-mongodb-server",
+   "sources": [
+    "https://www.zdnet.com/article/data-of-nearly-700000-amex-india-customers-exposed-via-unsecured-mongodb-server",
+    "https://securityaffairs.com/77815/data-breach/amex-india-data-leak.html",
+    "https://hackenproof.com/blog/american-express-india-mongodb-exposure",
+    "https://thenextweb.com/news/amex-blunder-left-thousands-of-indian-customers-personal-info-unsecured"
    ],
    "updated": "2026-12-26"
   },
