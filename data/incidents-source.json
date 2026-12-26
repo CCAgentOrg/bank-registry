@@ -1043,7 +1043,9 @@
     "axis-bank-limited",
     "unity-small-finance-bank-limited",
     "karur-vysya-bank-limited",
-    "canara-bank"
+    "canara-bank",
+    "union-bank-of-india",
+    "bandhan-bank-limited"
    ],
    "apexes": [
     "sbi.bank.in",
@@ -1054,21 +1056,48 @@
     "axis.bank.in",
     "unity.bank.in",
     "kvb.bank.in",
-    "canarabank.bank.in"
+    "canarabank.bank.in",
+    "ubi.bank.in",
+    "bandhan.bank.in"
    ],
    "date": "2025-08-26",
    "date_label": "Aug\u2013Sep 2025",
    "actor": "None (cloud misconfiguration)",
    "type": "data exposure (third-party)",
    "title": "273,000 NACH transaction PDFs exposed on a public cloud bucket",
-   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached. Karur Vysya Bank appeared in UpGuard's 55K-file sample with 307 transaction-document mentions (0.56%), exposing unmasked account numbers, amounts and contact fields; the sample covered 38 Indian financial institutions in total. Canara Bank was among the institutions named in coverage of the bucket's contents.",
+   "claim": "UpGuard found a public Amazon S3 bucket holding 273,160 NACH transaction PDFs (210 GB) with account numbers, amounts and often names, phone numbers and emails; the bucket was secured on 4 Sep 2025. UpGuard sampled about 55,000 files across 38 banks and financial institutions: Aye Finance appeared in ~60%, SBI 24.2%, BoB 11.1% and PNB 10.6%; ICICI, HDFC, Axis and Unity SFB were also named in coverage. Nupay, an integration partner, said a misconfigured bucket caused the exposure; the banks' own systems were not shown to be breached. Karur Vysya Bank appeared in UpGuard's 55K-file sample with 307 transaction-document mentions (0.56%), exposing unmasked account numbers, amounts and contact fields; the sample covered 38 Indian financial institutions in total. Canara Bank was among the institutions named in coverage of the bucket's contents. Union Bank of India was named among the most-affected organisations alongside Aye Finance, SBI, Bank of Baroda and PNB; Bandhan Bank appeared 540 times (0.98%) in UpGuard's 55,000-file sample.",
    "status": "reported",
    "level": "L4",
    "verdict": "Exposure documented by UpGuard; vendor misconfiguration, not a bank core-system breach.",
    "page": "https://upguard.com/breaches/india-bank-transfers-data-leak",
    "sources": [
     "https://inc42.com/buzz/ipo-bound-aye-finance-says-nach-data-exposed-due-to-misconfiguration-by-vendor",
-    "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents"
+    "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents",
+    "https://www.upguard.com/labs/data-leaks/india-bank-transfers-data-leak"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "bandhan-rbi-penalty-audit-trails-2025-08-26",
+   "banks": [
+    "bandhan-bank-limited"
+   ],
+   "apexes": [
+    "bandhan.bank.in"
+   ],
+   "date": "2025-08-26",
+   "date_label": "26 Aug 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Bandhan Bank Rs 44.70 lakh over data changes without audit trails",
+   "claim": "RBI order dated 26 Aug 2025 imposed Rs 44.70 lakh on Bandhan Bank Ltd for contravention of s.10(1)(b)(ii) of the Banking Regulation Act and non-compliance with directions on 'Automation of Income Recognition, Asset Classification and Provisioning processes in banks' (statutory inspection with reference to financials as on 31 Mar 2024). Sustained charges included back-end manual intervention on data of certain accounts without capturing audit trails/access logs with specific user details - the IT-control nexus - plus payment of commission-based remuneration to certain employees. The cited directions were IRACP-automation, not the Cyber Security Framework.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the IT-control charge is missing audit trails/access logs for back-end data changes.",
+   "page": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61121",
+   "sources": [
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=61121",
+    "https://www.business-standard.com/finance/news/rbi-imposes-penalty-of-44-70-lakh-on-bandhan-bank-over-regulatory-lapses-125082901267_1.html"
    ],
    "updated": "2026-12-26"
   },
@@ -1112,6 +1141,30 @@
    "verdict": "Unverified listing.",
    "page": "https://www.brinztech.com/breach-alerts/brinztech-alert-massive-61-million-record-database-of-bank-of-india-allegedly-on-sale/",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "bandhan-insider-cbs-leak-2025-08-11",
+   "banks": [
+    "bandhan-bank-limited"
+   ],
+   "apexes": [
+    "bandhan.bank.in"
+   ],
+   "date": "2025-08-11",
+   "date_label": "Arrests 11-22 Aug 2025 (FIR registered 23 Jul 2025)",
+   "actor": "Five Bandhan Bank employees with an external fraud ring",
+   "type": "insider data leak / fraud",
+   "title": "Five employees arrested for CBS data leaks tied to Rs 2.47 crore KYC-impersonation fraud",
+   "claim": "West Bengal Cyber Crime Wing (Bidhannagar Cyber PS Case No. 84/25, registered 23 Jul 2025 after a Bandhan Bank complaint) arrested five Bandhan Bank employees between 11 and 22 Aug 2025 for misusing core-banking-system access to leak customer data to fraudsters who impersonated bank managers via fake WhatsApp calls, SMS and forged logos under the pretext of incomplete KYC. Police linked the ring to ~124 NCRP complaints and Rs 2.47 crore of customer fraud across West Bengal and Jharkhand, and seized mobiles, a laptop, CBS logs and employee access records. The bank cooperated with the probe.",
+   "status": "reported",
+   "level": "L4",
+   "verdict": "Police case built on the bank's own complaint; insider misuse of CBS access, not an external intrusion.",
+   "page": "https://www.telegraphindia.com/west-bengal/five-bandhan-bank-staff-held-in-rs-2-47-crore-cyber-fraud-spanning-bengal-jharkhand-prnt/cid/2119452",
+   "sources": [
+    "https://www.telegraphindia.com/west-bengal/five-bandhan-bank-staff-held-in-rs-2-47-crore-cyber-fraud-spanning-bengal-jharkhand-prnt/cid/2119452",
+    "https://www.bhaskarenglish.in/local/west-bengal/news/cyber-crime-wing-busts-bandhan-bank-insider-fraud-five-employees-arrested-in-data-leak-scam-worth-2-47-crore-135737295.html"
+   ],
    "updated": "2026-12-26"
   },
   {
@@ -1410,6 +1463,29 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "ubi-breachforums-employee-claim-2025-02-01",
+   "banks": [
+    "union-bank-of-india"
+   ],
+   "apexes": [
+    "ubi.bank.in"
+   ],
+   "date": "2025-02-01",
+   "date_label": "Feb 2025",
+   "actor": "'Black_Devil' on BreachForums (reported by AhnLab ASEC)",
+   "type": "data sale claim",
+   "title": "BreachForums seller advertised data of 2,001 employees with a sample",
+   "claim": "AhnLab ASEC reported that threat actor 'Black_Devil' advertised on BreachForums the sale of personal data of 2,001 Union Bank of India employees - names, employee IDs, emails, addresses, contacts and financial information - posting a sample and claiming it was only a small portion of the dataset. No bank confirmation or independent verification was reported.",
+   "status": "claim-unverified",
+   "level": "L1",
+   "verdict": "Vendor threat-intel report only; no bank confirmation or independent verification.",
+   "page": "https://asec.ahnlab.com/en/86831",
+   "sources": [
+    "https://asec.ahnlab.com/en/86831"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "icici-bashe-claim-2025-01-22",
    "banks": [
     "icici-bank-limited"
@@ -1612,6 +1688,29 @@
    "page": "https://www.hindustantimes.com/cities/lucknow-news/2-up-govt-employees-among-5-held-for-cheating-bank-of-rs-146-cr-101667322321593.html",
    "sources": [
     "https://www.indiancooperative.com/co-op-news-snippets/cyber-heist-foiled-at-up-cooperative-bank"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "ubi-darkweb-employee-db-2024-09-01",
+   "banks": [
+    "union-bank-of-india"
+   ],
+   "apexes": [
+    "ubi.bank.in"
+   ],
+   "date": "2024-09-01",
+   "date_label": "Sep 2024",
+   "actor": "Unnamed dark-web seller (SOCRadar monitoring)",
+   "type": "data sale claim",
+   "title": "Dark-web post offered an alleged employee database of 14,515 staff records",
+   "claim": "SOCRadar's dark-web monitoring reported a threat-actor sale post claiming an alleged Union Bank of India employee database with records of 14,515 employees - serial numbers, names, designations, places of posting, mobile numbers and emails. No independent verification or bank confirmation was reported.",
+   "status": "claim-unverified",
+   "level": "L1",
+   "verdict": "Vendor monitoring report only; dataset provenance and authenticity unverified.",
+   "page": "https://socradar.io/citrix-rdp-access-jenkins-exploit-and-major-database-leak-of-union-bank-of-india",
+   "sources": [
+    "https://socradar.io/citrix-rdp-access-jenkins-exploit-and-major-database-leak-of-union-bank-of-india"
    ],
    "updated": "2026-12-26"
   },
@@ -1935,6 +2034,31 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "iob-rbi-penalty-atm-mitm-2023-05-29",
+   "banks": [
+    "indian-overseas-bank"
+   ],
+   "apexes": [
+    "iob.bank.in"
+   ],
+   "date": "2023-05-29",
+   "date_label": "29 May 2023 (announced 2 Jun 2023)",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Indian Overseas Bank Rs 2.20 crore over ATM MiTM and end-to-end encryption lapse",
+   "claim": "RBI order dated 29 May 2023 imposed Rs 2.20 crore on Indian Overseas Bank for, inter alia, non-compliance with RBI's advisory on 'Man in the Middle (MiTM) Attacks in ATMs' and failure to implement ATM control measures for end-to-end encryption between the ATM terminal/PC and the ATM switch within prescribed timelines (ISE 2021, financial position as on 31 Mar 2021).",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; a direct ATM-channel security-control enforcement action.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR3337CA0054C7AE74FFB978CBA5B1F84A82F.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR3337CA0054C7AE74FFB978CBA5B1F84A82F.PDF",
+    "https://www.business-standard.com/finance/news/rbi-imposes-rs-2-2-crore-penalty-on-indian-overseas-bank-for-non-compliance-123060200972_1.html",
+    "https://www.moneycontrol.com/news/business/rbi-imposes-rs-2-20-cr-penalty-on-indian-overseas-bank-for-rule-violations-10734951.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "federal-breachforums-sample-2023-05-01",
    "banks": [
     "federal-bank-limited"
@@ -2116,6 +2240,31 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "iob-rbi-penalty-atm-cloning-2022-06-24",
+   "banks": [
+    "indian-overseas-bank"
+   ],
+   "apexes": [
+    "iob.bank.in"
+   ],
+   "date": "2022-06-24",
+   "date_label": "24 Jun 2022",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Indian Overseas Bank Rs 57.50 lakh over unreported ATM card-cloning frauds",
+   "claim": "RBI order dated 24 Jun 2022 imposed Rs 57.50 lakh on Indian Overseas Bank for non-compliance with directions including failure to report certain ATM card-cloning/skimming frauds to RBI within three weeks of detection (statutory inspection with reference to financial position as on 31 Mar 2020). The same order covered non-cyber items (CRILC reporting, external benchmark lending); the card-cloning reporting failure carries the cyber nexus. The underlying cloning incidents were never publicly detailed by RBI or the bank.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the charge is delayed reporting of ATM card-cloning frauds, an incident-reporting failure.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR424136942006C6244048BC63EA584EC458A.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR424136942006C6244048BC63EA584EC458A.PDF",
+    "https://www.livemint.com/companies/news/rbi-imposes-monetary-penalty-on-indian-overseas-bank-for-noncompliance-11656086001555.html",
+    "https://www.moneylife.in/article/rbi-imposes-penalty-on-indian-overseas-bank-for-noncompliance/67608.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
    "id": "idbi-rbi-cyber-penalty-2022-04-07",
    "banks": [
     "idbi-bank-limited"
@@ -2221,6 +2370,31 @@
    "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR60178AA276ABAAF40F5A0448525B8929155.PDF",
    "sources": [
     "https://www.livemint.com/industry/banking/rbi-imposes-5-cr-penalty-on-axis-bank-for-contravention-of-certain-provisions-11627482577685.html"
+   ],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "psb-rbi-cyber-penalty-2021-07-02",
+   "banks": [
+    "punjab-sind-bank"
+   ],
+   "apexes": [
+    "psb.bank.in"
+   ],
+   "date": "2021-07-02",
+   "date_label": "2 Jul 2021",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Punjab & Sind Bank Rs 25 lakh for Cyber Security Framework non-compliance",
+   "claim": "RBI order dated 2 Jul 2021 imposed Rs 25 lakh on Punjab & Sind Bank for non-compliance with the 'Cyber Security Framework in Banks' directions dated 2 Jun 2016 (BR Act s.47A(1)(c), 46(4)(i), 51(1)). The bank had reported cyber incidents to RBI on 16 and 20 May 2020; RBI's examination of the incident reports and the forensic-analysis report found non-compliance with the framework. RBI did not publicly describe the technical nature of the May 2020 incidents.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the underlying May 2020 incidents are known only through the penalty order.",
+   "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=51848",
+   "sources": [
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=51848",
+    "https://www.moneylife.in/article/rbi-imposes-rs-25-lakh-penalty-on-punjab-and-sind-bank/64462.html",
+    "https://www.businesstoday.in/industry/banks/story/rbi-imposes-rs-25-lakh-penalty-on-punjab-and-sind-bank-300378-2021-07-03"
    ],
    "updated": "2026-12-26"
   },
@@ -2354,6 +2528,31 @@
    "verdict": "Police-confirmed insider sale at a third-party vendor; the bank's own systems were not implicated.",
    "page": "https://timesofindia.indiatimes.com/city/gurgaon/axis-bank-fraud-trail-leads-to-outsourcing-firm-staff/articleshow/74720703.cms",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "ubi-rbi-cyber-penalty-2019-07-09",
+   "banks": [
+    "union-bank-of-india"
+   ],
+   "apexes": [
+    "ubi.bank.in"
+   ],
+   "date": "2019-07-09",
+   "date_label": "9 Jul 2019",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Union Bank of India Rs 10 lakh over cyber security framework deficiencies",
+   "claim": "RBI imposed a monetary penalty of Rs 10 lakh on Union Bank of India for non-compliance with its directions on the Cyber Security Framework in banks. The examination was triggered by reports of seven fraudulent SWIFT messages worth $171 million generated through the bank's system in 2016, which revealed several deficiencies in the bank's cyber security framework.",
+   "status": "regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI and tied directly to the 2016 SWIFT incident's control failures.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR153DB3A8DDCC84A4E07A37C58D2E0158332.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR153DB3A8DDCC84A4E07A37C58D2E0158332.PDF",
+    "https://www.rbi.org.in/commonman/english/scripts/PressReleases.aspx?Id=3025",
+    "https://www.thehindubusinessline.com/money-and-banking/rbi-imposes-rs-10-lakh-penalty-on-union-bank-of-india/article28443142.ece"
+   ],
    "updated": "2026-12-26"
   },
   {
@@ -2854,6 +3053,32 @@
    "verdict": "Contemporaneously reported defacement with bank response documented.",
    "page": "https://m.economictimes.com/industry/banking/finance/banking/pakistan-hacker-defaced-canara-bank-site-tried-to-block-e-payments/articleshow/53645104.cms",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "ubi-swift-heist-2016-07-20",
+   "banks": [
+    "union-bank-of-india"
+   ],
+   "apexes": [
+    "ubi.bank.in"
+   ],
+   "date": "2016-07-20",
+   "date_label": "20 Jul 2016 (disclosed to exchanges 22 Jul 2016)",
+   "actor": "Phishing-driven malware operators (not fully attributed publicly)",
+   "type": "SWIFT heist (attempted)",
+   "title": "Phishing malware stole SWIFT codes; $171 million in fraudulent nostro transfers, recovered",
+   "claim": "A phishing email opened on 20 Jul 2016 posing as an RBI communication delivered malware that stole the bank's SWIFT access codes; seven fraudulent SWIFT messages totalling US$171 million (~Rs 1,200 crore) were generated against the bank's USD nostro accounts held at Citibank and JPMorgan Chase New York, routed onward to banks in Cambodia, Thailand, Taiwan, Hong Kong and Australia. The bank traced the money trail and blocked/recovered the funds within days, reporting no loss; it disclosed the 'attempted cyber incidence in USD nostro account' to stock exchanges on 22 Jul 2016, with CERT-In, RBI and EY involved. CBI took over the probe from Mumbai Police in 2018. The bank's initial police complaint pegged the attempted amount at $30.01 million while the FIR recorded $171 million.",
+   "status": "bank-confirmed",
+   "level": "L4",
+   "verdict": "Confirmed by the bank's own exchange disclosure and press release; funds blocked and recovered, no loss reported.",
+   "page": "https://in.investing.com/news/stock-market-news/brief-union-bank-of-india-reports-attempted-cyber-incidence-in-usd-nostro-account-66935",
+   "sources": [
+    "https://in.investing.com/news/stock-market-news/brief-union-bank-of-india-reports-attempted-cyber-incidence-in-usd-nostro-account-66935",
+    "https://www.thehindu.com/news/national/hacked-how-171-mn-stolen-from-union-bank-was-recovered/article18063938.ece",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1524686",
+    "https://timesofindia.indiatimes.com/business/india-business/cbi-takes-over-probe-in-union-bank-of-india-hacking-and-transfer-of-171-million/articleshow/65845617.cms"
+   ],
    "updated": "2026-12-26"
   },
   {
