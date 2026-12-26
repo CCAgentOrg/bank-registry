@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 194,
-  "banks": 82,
-  "apexes": 90
+  "incidents": 196,
+  "banks": 83,
+  "apexes": 91
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -2634,6 +2634,31 @@
    ],
    "updated": "2026-12-26"
   },
+  "ap-mahesh-rbi-cyber-penalty-2023-06-12": {
+   "id": "ap-mahesh-rbi-cyber-penalty-2023-06-12",
+   "banks": [
+    "a-p-mahesh-co-operative-urban-bank"
+   ],
+   "apexes": [
+    "apmahesh.bank.in"
+   ],
+   "date": "2023-06-12",
+   "date_label": "12 Jun 2023 (announced 19 Jun 2023)",
+   "actor": "RBI",
+   "type": "regulatory penalty",
+   "title": "RBI Rs 65 lakh penalty under UCB cyber security frameworks - first cyber-framework penalty on an Indian bank",
+   "claim": "RBI, by order dated 12 Jun 2023 (press release 19 Jun 2023), imposed a Rs 65.00 lakh monetary penalty on the bank for non-compliance with the 'Basic Cyber Security Framework for Primary (Urban) Cooperative Banks', the 'Comprehensive Cyber Security Framework for Primary (Urban) Cooperative Banks - A Graded Approach', and 'Internet Banking Facility for Customers of Cooperative Banks' directions - the first such cyber-framework penalty on any Indian bank. RBI's IT examination found the bank lacked mandated controls (no valid firewall licence, no IDS/IPS, no anti-phishing tooling, about 10 master admins with shared credentials, no VPN/network segmentation) that led to the January 2022 Rs 12.48 crore theft.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "RBI press release; cyber-framework charges tied to the Jan 2022 theft.",
+   "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55885",
+   "sources": [
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55885",
+    "https://www.medianama.com/2023/07/223-rbi-fine-ap-mahesh-bank-cybersecurity-practices"
+   ],
+   "updated": "2026-12-26"
+  },
   "iob-rbi-penalty-atm-mitm-2023-05-29": {
    "id": "iob-rbi-penalty-atm-mitm-2023-05-29",
    "banks": [
@@ -3070,6 +3095,33 @@
    "verdict": "Unverified ransomware claim with no data ever shown.",
    "page": "https://www.ransomware.live/id/SURGQyBGSVJTVCBCYW5rQGV2ZXJlc3Q=",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "ap-mahesh-core-banking-server-hack-2022-01-24": {
+   "id": "ap-mahesh-core-banking-server-hack-2022-01-24",
+   "banks": [
+    "a-p-mahesh-co-operative-urban-bank"
+   ],
+   "apexes": [
+    "apmahesh.bank.in"
+   ],
+   "date": "2022-01-24",
+   "date_label": "24-25 Jan 2022",
+   "actor": "Phishing-borne RAT; mule network (multiple arrests including foreign nationals)",
+   "type": "cyber heist",
+   "title": "Phished employees gave core-banking network access; Rs 12.48 crore siphoned via ~100+ mule accounts",
+   "claim": "Hackers phished bank employees (RAT in malicious emails sent Nov 2021), gained full access to the core-banking network and on 24-25 Jan 2022 siphoned Rs 12.48 crore (early police reports cited Rs 12.9 crore) from the bank's chest account into about 100-128 mule accounts across multiple states, with cash withdrawn at 938 ATMs across India. The bank itself reported the incident to Hyderabad Cyber Crime police (Cr.No.118/2022, IT Act sec 43/66/66C/66D and IPC 419/420); police froze about Rs 3 crore and arrested multiple perpetrators including foreign nationals and over 20 mule-account holders.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-initiated FIR and Hyderabad Police press note; amount discrepancy between Rs 12.9 crore early reports and Rs 12.48 crore settled figure.",
+   "page": "https://hyderabadpolice.gov.in/assets/news/2023/07july/01072023.pdf",
+   "sources": [
+    "https://hyderabadpolice.gov.in/assets/news/2023/07july/01072023.pdf",
+    "https://www.thehindu.com/news/national/telangana/ap-mahesh-co-operative-urban-bank-ltd-penalised-for-lapses-leading-to-loss-of-1248-crore/article67031608.ece",
+    "https://www.thenewsminute.com/telangana/rs-12-cr-swindled-hyderabad-based-co-op-bank-after-alleged-hack-servers-160207",
+    "https://www.theregister.com/security/2022/04/05/bank-that-lacked-basic-security-suffers-predictable-fate/1440362"
+   ],
    "updated": "2026-12-26"
   },
   "pnb-cyberx9-server-2021-11-21": {
@@ -5108,6 +5160,10 @@
    "dns-bank-rbi-cyber-penalty-2023-06-12",
    "dns-bank-server-hack-2022-03-12"
   ],
+  "apmahesh.bank.in": [
+   "ap-mahesh-rbi-cyber-penalty-2023-06-12",
+   "ap-mahesh-core-banking-server-hack-2022-01-24"
+  ],
   "iob.bank.in": [
    "iob-rbi-penalty-atm-mitm-2023-05-29",
    "iob-rbi-penalty-atm-cloning-2022-06-24"
@@ -5491,6 +5547,10 @@
   "dombivli-nagari-sahakari-bank": [
    "dns-bank-rbi-cyber-penalty-2023-06-12",
    "dns-bank-server-hack-2022-03-12"
+  ],
+  "a-p-mahesh-co-operative-urban-bank": [
+   "ap-mahesh-rbi-cyber-penalty-2023-06-12",
+   "ap-mahesh-core-banking-server-hack-2022-01-24"
   ],
   "indian-overseas-bank": [
    "iob-rbi-penalty-atm-mitm-2023-05-29",
