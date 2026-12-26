@@ -1,0 +1,61 @@
+# Deep research sweep — exhaustive per-bank cyber record
+
+Status: **ACTIVE** (started 2026-12-26). Supersedes the 3-year-window framing of the
+incident ledger: the ledger is now an all-time public record, built tier by tier.
+
+## Goal
+
+Every bank in `data/lookup.json` (1,610 active) gets an exhaustive historical public
+record of: data breaches and exposures, defacements, DDoS/bot outages, cyber heists
+and unauthorised transfers, ransomware/leak/extortion claims, and RBI enforcement
+penalties with a cyber/IT-security nexus — any year, each with claim status,
+verification level and sources. Banks with nothing found get an explicit, dated
+"swept clean" fact instead of silence.
+
+## Tiers
+
+| Tier | Population | Depth | Batches (5 banks/commit) |
+|---|---|---|---|
+| T1 | 50 scheduled-commercial banks (12 PSB + 22 private + 11 SFB + 5 payments) | deep, 5–8 searches/bank | 10 |
+| T2 | 44 foreign banks + 63 scheduled UCBs (ucb-s) + 34 state co-op banks | deep | ~29 |
+| T3 | 332 DCCBs + 28 RRBs | standard, 3–4 searches/bank | ~72 |
+| T4 | ~1,056 non-scheduled UCBs + labs/other | light, 2 searches/bank | ~212 |
+
+## Method
+
+1. One research agent per bank (parallel, 5 per batch): web searches covering
+   RBI enforcement (`site:rbi.org.in <bank> penalty`), breach/ransomware/defacement
+   reporting, leak-claim trackers, and exchange disclosures for listed banks.
+   Returns strict JSON: findings with `tag/date/category/status/summary/sources`,
+   PII-free, plus the list of searches run.
+2. Curator (main session) reviews every finding: drops out-of-scope items
+   (KYC/AML/lending penalties, non-cyber fraud), dedupes against the ledger,
+   fixes dates and levels, writes seed entries.
+3. `sweep/merge_batch.py` merges the batch into `data/incidents-source.json`
+   (re-sorted by date desc) and updates `data/sweep-state.json`.
+4. Rebuild: `build_tickers` → `build_incidents` → `build_kundli` → `build_lookup`
+   → `build_llms` → `check_catalog`. Commit (`incidents: sweep T<n> batch <k> —
+   <banks>`) and `git push origin HEAD:main`. Verify live.
+
+## Claim-status rules (unchanged, binding)
+
+- Statuses: `bank-confirmed | regulator-confirmed | verified | reported |
+  defacement-verified | under-verification | claim-unverified`.
+- Levels: L4 for bank/regulator-confirmed and credibly reported events; L1 for
+  leak-site-only claims. A leak-site listing is never proof of a breach.
+- Penalties included only with a cyber/IT nexus (Cyber Security Framework,
+  incident reporting, VA/PT, IT governance). Pure KYC/lending/deposit penalties out.
+- PII-free summaries only. Sources required for every entry (`page` + `sources`).
+
+## Sweep state
+
+`data/sweep-state.json` — `{updated, banks: {<bank id>: {swept, tier, batch,
+searches, findings}}}`. Consumed by `build_incidents.py` (clean-page status line)
+and `build_kundli.py` (incidents card zero-state). Adding a bank entry = that
+bank's public-record sweep done; re-sweep dates when material news suggests a recheck.
+
+## Scope honesty
+
+"Exhaustive" = exhaustive over the *public record* we can reach with web sources
+(news, regulator orders, exchange filings, claim trackers). Absence of an entry is
+not proof that no incident occurred; swept-clean pages say so explicitly.

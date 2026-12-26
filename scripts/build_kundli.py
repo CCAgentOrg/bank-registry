@@ -131,18 +131,23 @@ def contact_rows(c) -> tuple[str, str]:
     return rows, note
 
 
-def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, inc_classes):
+def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep=None):
     """Short 'Cyber incidents' block for a kundli page; empty when the bank has none."""
     ids = inc_by_apex.get(d)
     if not ids and master_row:
         ids = inc_by_bank.get(master_row.get("id") or "")
     recs = [inc_recs[i] for i in (ids or []) if i in inc_recs]
     if not recs:
+        sw = (sweep or {}).get("banks", {}).get(master_row.get("id") or "") if master_row else None
+        status = (
+            f"deep public-record sweep completed {esc(sw.get('swept', ''))} ({esc(str(sw.get('searches', '?')))} search rounds)"
+            if sw else "not yet deep-swept"
+        )
         return (
             f'  <section class="kcard kincidents-card">\n'
             f'    <h2>Cyber incidents (0)</h2>\n'
-            f'    <p class="knote">No cyber incidents recorded against this bank in the last 3 years '
-            f'(25 Dec 2023 – 25 Dec 2026). Absence of an entry is not proof of safety. '
+            f'    <p class="knote">No cyber incidents recorded against this bank in the public record '
+            f'({status}). Absence of an entry is not proof of safety. '
             f'<a href="incidents/{esc(d)}.html">Full incident page →</a></p>\n'
             f'  </section>\n'
         )
@@ -194,6 +199,7 @@ def main() -> int:
     inc_by_apex = incidents.get("by_apex", {}) or {}
     inc_by_bank = incidents.get("by_bank", {}) or {}
     inc_classes = incidents.get("status_classes", {}) or {}
+    sweep = load("sweep-state.json", {}) or {}
     tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
 
     by_apex = {}
@@ -322,7 +328,7 @@ def main() -> int:
         )
         contact = contacts.get(m.get("id")) or {}
         contact_facts_html, contact_note_html = contact_rows(contact)
-        inc_html = incidents_section_html(d, m, inc_recs, inc_by_apex, inc_by_bank, inc_classes)
+        inc_html = incidents_section_html(d, m, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep)
 
         timeline = []
         if b.get("created"):

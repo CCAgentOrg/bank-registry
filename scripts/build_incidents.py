@@ -127,7 +127,7 @@ def incident_card(inc, bank_name, ticker=None):
   </article>"""
 
 
-def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=None):
+def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=None, sweep_state=None):
     tickers = tickers or {}
     rows = []
     for bid, incs in rec_by_bank.items():
@@ -165,7 +165,7 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
     body = "".join(items) if items else '<p class="kiclaim">No bank cyber incidents recorded yet.</p>'
     canonical = f"{BASE}/bank/incidents/"
     desc = ("Cyber incidents recorded against Indian banks: breach claims, ransomware, defacements, "
-            "cyber heists, confirmed disclosures and regulatory findings of the last three years, each with claim status and verification level.")
+            "cyber heists, confirmed disclosures and regulatory findings in the all-time public record, each with claim status and verification level.")
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -190,7 +190,7 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
 <main class="kwrap">
   <p class="kicker">Bank Kundli · Cyber incidents</p>
   <h1>Cyber incidents per bank</h1>
-  <p class="ksub">{len(rows)} of {total_banks} active banks have a recorded cyber incident in the last 3 years (25 Dec 2023 – 25 Dec 2026). Every bank has its own incident subpage — banks with no recorded incident are listed as clean for the window. Ledger updated {esc(seed_updated)}.</p>
+  <p class="ksub">{len(rows)} of {total_banks} active banks have a recorded cyber incident in the public record. Every bank has its own incident subpage — banks with no recorded incident carry their deep-sweep status. Ledger updated {esc(seed_updated)}.</p>
   {body}
   <section class="kcard">
     <h2>What this index tracks</h2>
@@ -206,16 +206,19 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
 """
 
 
-def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, tickers=None):
+def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, tickers=None, sweep_state=None):
     tickers = tickers or {}
     m = meta.get(bank_id, {}) if bank_id else {}
     name = m.get("name") or apex
     tk = tickers.get(bank_id) if bank_id else None
     incs = (incidents.get(bank_id) or []) if bank_id else []
     n = len(incs)
-    win_from = window.get("from") or "2023-12-25"
-    win_to = window.get("to") or "2026-12-25"
-    win_label = f"25 Dec 2023 – 25 Dec 2026" if (win_from == "2023-12-25" and win_to == "2026-12-25") else f"{win_from} – {win_to}"
+    sweep = ((sweep_state or {}).get("banks") or {}).get(bank_id or "") if bank_id else None
+    sweep_note = ""
+    if sweep:
+        sweep_note = f"deep public-record sweep completed {esc(sweep.get('swept', ''))} ({esc(str(sweep.get('searches', '?')))} search rounds)"
+    elif not incs:
+        sweep_note = "not yet deep-swept"
     cards = "".join(incident_card(i, name, tk) for i in incs)
     updated = max((i.get("updated") or i.get("date") or "") for i in incs) if incs else seed_updated
     other_apexes = [a for a in m.get("apexes", []) if a != apex]
@@ -234,20 +237,22 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
         )
         tk_sub = (f' · NSE: <span class="mono">{esc(tk.get("symbol", ""))}</span>'
                   + (f' · ISIN <span class="mono">{esc(tk.get("isin", ""))}</span>' if tk.get("isin") else "")) if tk else ""
-        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>){tk_sub} · last updated {esc(updated)}"
+        sw = f" · {sweep_note}" if sweep else ""
+        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>){tk_sub}{sw} · last updated {esc(updated)}"
         robots = "index,follow"
         body_cards = cards
     else:
-        title = f"{apex} — Cyber incidents (none in last 3 years)"
+        title = f"{apex} — Cyber incidents (none recorded)"
         desc = (
-            f"No cyber incidents recorded against {name} and its .bank.in domain {apex} in the last "
-            f"three years ({win_label}). Part of the bank.in Birth & Death Registry's Bank Kundli."
+            f"No cyber incidents recorded against {name} and its .bank.in domain {apex} in the "
+            f"public record swept by the bank.in Birth & Death Registry ({sweep_note}). "
+            f"Part of the Bank Kundli."
         )
-        sub = f"No cyber incidents recorded in the last 3 years ({win_label}) · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>) · checked {esc(updated)}"
+        sub = f"No cyber incidents recorded · {sweep_note} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>) · checked {esc(updated)}"
         robots = "noindex,follow"
         body_cards = f"""  <section class="kcard kempty">
     <h2>No cyber incidents recorded</h2>
-    <p class="kiclaim">We found no publicly reported cyber incident tied to {esc(name)} and its .bank.in domain {esc(apex)} in the last three years ({esc(win_label)}). Absence of an entry records what was publicly reported and verified — it is not proof that no incident occurred.</p>
+    <p class="kiclaim">We found no publicly reported cyber incident tied to {esc(name)} and its .bank.in domain {esc(apex)} in the public record: regulator orders, news reporting, breach-claim trackers and exchange filings ({esc(sweep_note)}). Absence of an entry records what was publicly reported and verified — it is not proof that no incident occurred.</p>
     <p class="knote">Check the <a href="../{esc(apex)}.html">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a>.</p>
   </section>
 """
@@ -290,7 +295,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
 {body_cards}
   <section class="kcard">
     <h2>What this page tracks</h2>
-    <p class="kiclaim">Public cyber incidents tied to this bank in the last 3 years: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, incidents the bank itself disclosed and regulatory findings. Every row carries a claim-status pill — bank-confirmed, regulator-confirmed, verified by our bench, reported, under verification, or unverified claim — and links to the source. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>
+    <p class="kiclaim">Public cyber incidents tied to this bank across the public record, all years: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, incidents the bank itself disclosed and regulatory findings. Every row carries a claim-status pill — bank-confirmed, regulator-confirmed, verified by our bench, reported, under verification, or unverified claim — and links to the source. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>
     <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   {cross}
@@ -353,6 +358,7 @@ def main() -> int:
     window = seed.get("window") or {"from": "2023-12-25", "to": "2026-12-25"}
     seed_updated = seed.get("updated") or str(date.today())
     tickers_all = (load("data/tickers.json", {}) or {}).get("tickers", {}) or {}
+    sweep_state = load("data/sweep-state.json", {}) or {}
     bank_tickers = {bid: tickers_all[bid] for bid in sorted(by_bank) if bid in tickers_all}
     out = {
         "schema": 1,
@@ -388,11 +394,11 @@ def main() -> int:
     written = 0
     for apex, bid in sorted(apex_to_bank.items()):
         (outdir / f"{apex}.html").write_text(
-            build_page(apex, bid, meta, rec_by_bank, snapshot, seed_updated, window, tickers_all)
+            build_page(apex, bid, meta, rec_by_bank, snapshot, seed_updated, window, tickers_all, sweep_state)
         )
         written += 1
     (outdir / "index.html").write_text(
-        _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers_all)
+        _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers_all, sweep_state)
     )
 
     expected = {f"{a}.html" for a in apex_to_bank} | {"index.html"}
