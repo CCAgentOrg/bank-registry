@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 141,
-  "banks": 47,
-  "apexes": 52
+  "incidents": 148,
+  "banks": 51,
+  "apexes": 56
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -461,6 +461,32 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "fino-app-theft-2026-11-10": {
+   "id": "fino-app-theft-2026-11-10",
+   "banks": [
+    "fino-payments-bank-limited"
+   ],
+   "apexes": [
+    "fino.bank.in"
+   ],
+   "date": "2026-11-10",
+   "date_label": "10-15 Nov 2026",
+   "actor": "Unidentified fraudsters (activity traced to two IP addresses)",
+   "type": "theft (app abuse)",
+   "title": "Rs 1.74 crore pushed out of 215 accounts via FinoPay app flaw; Rs 1.56 crore refunded",
+   "claim": "Fraudsters exploited a technical flaw in the bank's FinoPay mobile app to make unauthorised transfers, moving about Rs 1.74 crore out of 215 customer accounts into 322 internal accounts between 10 and 15 Nov 2026; Rs 1,56,91,000 was pushed out to other banks via 523 transactions and ~Rs 18 lakh remaining internally was frozen. The bank's anti-fraud unit flagged the activity on 14 Nov 2026, refunded Rs 1.56 crore to all 215 customers on 17 Nov, filed complaints on the National Cyber Crime Reporting Portal on 20 Nov covering all 523 transactions, and reported to RBI, CERT-In, MHA and the RBI DAKSH portal. Navi Mumbai Cyber Police registered a case on 21 Nov 2026 under BNS sections 318(4)/61(2)/3(5) and IT Act provisions. No arrests were reported as of late November 2026, and no BSE/NSE disclosure specific to this incident was located.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police case and bank refunds documented in reporting; status rests on police-complaint coverage, not an exchange filing.",
+   "page": "https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-156-crore-diverted-from-215-bank-customers-through-523-transactions-money-refunded",
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/navi-mumbai-cyber-fraud-156-crore-diverted-from-215-bank-customers-through-523-transactions-money-refunded",
+    "https://bfsi.eletsonline.com/fino-payments-bank-app-fraud",
+    "https://marathi.freepressjournal.in/navi-mumbai/navi-mumbai-fino-payments-bank-cyber-fraud-1-56-crore-stolen-from-215-customer-accounts-through-finopay-mobile-app-glitch"
+   ],
+   "updated": "2026-12-26"
+  },
   "pnb-haryana-panchayat-2026-11-09": {
    "id": "pnb-haryana-panchayat-2026-11-09",
    "banks": [
@@ -743,6 +769,31 @@
    "verdict": "Independently observed and re-verified twice by this registry's own scan; fixed and confirmed at origin.",
    "page": "https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html",
    "sources": [],
+   "updated": "2026-12-26"
+  },
+  "nsdlpb-env-exposure-2026-08-18": {
+   "id": "nsdlpb-env-exposure-2026-08-18",
+   "banks": [
+    "nsdl-payments-bank-limited"
+   ],
+   "apexes": [
+    "nsdlpayments.bank.in"
+   ],
+   "date": "2026-08-18",
+   "date_label": "18 Aug 2026 (blocked by 21 Aug 2026)",
+   "actor": "None (misconfigured web root)",
+   "type": "data exposure (misconfiguration)",
+   "title": "Production Laravel .env file publicly readable at nsdlpayments.bank.in/.env",
+   "claim": "A read-only scan found the bank's production Laravel .env file publicly accessible (HTTP 200, 540 bytes, application/octet-stream) at nsdlpayments.bank.in/.env and www.nsdlpayments.bank.in/.env with APP_ENV=prod, exposing a Google API key, a 128-character secret key and a public/private key pair (LOCATE_US_* keys). No PII or database dump was present in the file. Reported to CERT-In on 18 Aug 2026; CERT-In confirmed on 21 Aug 2026 that the files were no longer accessible; a later recheck showed the WAF returning 403 with no dotenv served (origin removal unconfirmed). No evidence of exploitation, confirmed hack, financial loss or RBI enforcement action was reported.",
+   "status": "verified",
+   "status_label": "Verified by our bench",
+   "level": "L4",
+   "verdict": "Exposure verified first-hand and fixed after CERT-In escalation; no evidence of exploitation.",
+   "page": "https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html",
+   "sources": [
+    "https://cyber.cashlessconsumer.in/pages/cert-in-dotenv.html",
+    "https://nsdlpayments.bank.in/privacy_policy.php"
+   ],
    "updated": "2026-12-26"
   },
   "kotak-securities-600k-claim-2026-08-02": {
@@ -2057,6 +2108,33 @@
    "sources": [],
    "updated": "2026-12-26"
   },
+  "uco-imps-credits-2023-11-10": {
+   "id": "uco-imps-credits-2023-11-10",
+   "banks": [
+    "uco-bank"
+   ],
+   "apexes": [
+    "uco.bank.in"
+   ],
+   "date": "2023-11-10",
+   "date_label": "10-13 Nov 2023 (disclosed via exchanges 15-16 Nov 2023)",
+   "actor": "Suspected unauthorised production change by vendor support engineers (per CBI FIR)",
+   "type": "unauthorised credits (IMPS)",
+   "title": "Rs 820 crore credited to ~41,000 accounts in failed-transaction IMPS batch; Rs 649 crore recovered",
+   "claim": "Between 10 and 13 Nov 2023, UCO Bank's IMPS inward channel credited about Rs 820 crore to ~41,000 of its account holders across 853,049 transactions (initiated by ~14,000 senders at seven private banks) even though the originating banks had marked the transactions as failed. The bank disclosed the incident through NSE/BSE filings on 15-16 Nov 2023, took IMPS offline and blocked recipient accounts, and reported retaining/recovering ~Rs 649 crore (~79%), with ~Rs 171 crore initially outstanding (~Rs 88 crore still unrecovered per later reporting). CBI's FIR (21 Nov 2023) alleged that two support engineers of app-maintenance contractor LCode Technologies made an unauthorised change to the IMPS port number on the production server (Connect24 system), causing credits without corresponding debits; CBI searched 13 locations (Dec 2023) and 67 locations (Mar 2024). The bank called it an internal technical issue and did not rule out a cyberattack; the FIR describes suspected unauthorised system changes, not an established external cyberattack.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Event confirmed by the bank's own exchange filings; cause contested between human error and cyberattack, with a CBI FIR alleging an unauthorised vendor production change.",
+   "page": "https://cbi.gov.in/press-detail/NjAwMQ==",
+   "sources": [
+    "https://cbi.gov.in/press-detail/NjAwMQ==",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1983018&lang=2&reg=48",
+    "https://www.thehindubusinessline.com/money-and-banking/cbi-raids-67-locations-in-uco-banks-imps-transaction-fraud/article67925706.ece",
+    "https://indianexpress.com/article/business/banking-and-finance/uco-bank-recovers-money-erroneously-credited-to-customers-9029162"
+   ],
+   "updated": "2026-12-26"
+  },
   "cub-sylhet-ddos-claim-2023-09-15": {
    "id": "cub-sylhet-ddos-claim-2023-09-15",
    "banks": [
@@ -2078,6 +2156,32 @@
    "page": "https://thecyberexpress.com/sylhet-gang-launches-dbgb-cyber-attack/",
    "sources": [
     "https://cybernoz.com/city-union-bank-dbgb-cyber-attacks-claimed-by-sylhet-gang/"
+   ],
+   "updated": "2026-12-26"
+  },
+  "tmb-nach-9000cr-credit-2023-09-09": {
+   "id": "tmb-nach-9000cr-credit-2023-09-09",
+   "banks": [
+    "tamilnad-mercantile-bank-limited"
+   ],
+   "apexes": [
+    "tmb.bank.in"
+   ],
+   "date": "2023-09-09",
+   "date_label": "9 Sep 2023",
+   "actor": "None (internal processing error)",
+   "type": "unauthorised credit (processing error)",
+   "title": "Rs 9,000 crore erroneously credited to one savings account via NACH file error; reversed in 30 minutes",
+   "claim": "An erroneous credit of Rs 9,000 crore - roughly one-sixth of the bank's then Rs 53,000-crore balance sheet - landed in a Chennai cab driver's savings account. The bank attributed it to a NACH file from NPCI with invalid 16-digit (instead of 15-digit) account numbers and the amount field prefixed with the digit '9' during manual file processing before upload to the core banking system. The entry was reversed within about 30 minutes; Rs 21,000 the beneficiary had withdrawn was recovered, with the bank stating there was no financial loss. MD & CEO S. Krishnan resigned on 28 Sep 2023, days after the incident; the bank subsequently removed the manual 'human-in-the-middle' step between clearing houses and the CBS. An internal processing failure, not an external intrusion, but an unauthorised digital transfer with a clear core-banking nexus.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed operational error with full recovery; recorded for the core-banking control failure, not as a hack.",
+   "page": "https://www.moneycontrol.com/news/business/entire-rs-9000-cr-erroneously-transferred-to-an-account-recovered-bank-charting-course-to-prevent-repeats-md-ceo-12107711.html",
+   "sources": [
+    "https://www.moneycontrol.com/news/business/entire-rs-9000-cr-erroneously-transferred-to-an-account-recovered-bank-charting-course-to-prevent-repeats-md-ceo-12107711.html",
+    "https://www.businesstoday.in/industry/banks/story/tamilnad-mercantile-bank-md-resigns-days-after-rs-9000-cr-mistakenly-credited-to-cab-drivers-account-400191-2023-09-29",
+    "https://economictimes.indiatimes.com/news/new-updates/chennai-cabbies-astonishing-9000-crore-windfall-bank-blunder-creates-an-overnight-millionaire/articleshow/103832110.cms"
    ],
    "updated": "2026-12-26"
   },
@@ -2530,6 +2634,31 @@
    ],
    "updated": "2026-12-26"
   },
+  "tmb-rbi-cyber-penalty-2021-05-20": {
+   "id": "tmb-rbi-cyber-penalty-2021-05-20",
+   "banks": [
+    "tamilnad-mercantile-bank-limited"
+   ],
+   "apexes": [
+    "tmb.bank.in"
+   ],
+   "date": "2021-05-20",
+   "date_label": "20 May 2021",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Tamilnad Mercantile Bank Rs 1 crore for Cyber Security Framework non-compliance",
+   "claim": "RBI order dated 20 May 2021 imposed Rs 1 crore on Tamilnad Mercantile Bank for non-compliance with the 'Cyber Security Framework in Banks' directions of 2 Jun 2016 (BR Act s.47A(1)(c) read with 46(4)(i)). The action followed the bank reporting 'a few cyber incidents' to RBI in October 2019; examination of those incident reports revealed non-compliance with the framework. The nature of the October 2019 incidents was never publicly detailed.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the triggering 2019 incidents are known only through the order.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR24752E569DF0CF84E94A45DEC5145D31E63.PDF",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR24752E569DF0CF84E94A45DEC5145D31E63.PDF",
+    "https://ciso.economictimes.indiatimes.com/news/rbi-imposes-penalty-on-city-union-bank-3-other-lenders/82820665"
+   ],
+   "updated": "2026-12-26"
+  },
   "dbs-route-mobile-otp-claim-2021-04-01": {
    "id": "dbs-route-mobile-otp-claim-2021-04-01",
    "banks": [
@@ -2851,6 +2980,57 @@
    "page": "https://www.moneylife.in/article/rbi-levies-rs-4crore-fine-on-karnataka-bank-for-delayed-info-on-swift-controls/56512.html",
    "sources": [
     "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF"
+   ],
+   "updated": "2026-12-26"
+  },
+  "csb-rbi-swift-penalty-2019-03-08": {
+   "id": "csb-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "csb-bank-limited"
+   ],
+   "apexes": [
+    "csb.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 Jan & 25 Feb 2019, announced 8 Mar 2019",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fined Catholic Syrian Bank Rs 4 crore in the 36-bank SWIFT-controls action (joint-highest tier)",
+   "claim": "RBI, by orders dated 31 Jan and 25 Feb 2019 (announced in a press release dated 8 Mar 2019), imposed Rs 4 crore on The Catholic Syrian Bank Limited - the joint-highest tier among 36 banks fined a combined Rs 71 crore - for failure to adhere to RBI's 20 Feb 2018 directions on 'time-bound implementation and strengthening of SWIFT-related operational controls'. Sustained deficiencies included non-compliance on direct creation of payment messages in the SWIFT environment, straight-through processing between CBS and SWIFT, segregation of users between the CBS and SWIFT environments, independent reconciliation of SWIFT logs with CBS entries, additional approval layers for large payment messages, and T+1/T+5 nostro reconciliation. The bank was renamed CSB Bank Limited with effect from 10 Jun 2019.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the SWIFT-controls directive followed the PNB/Cosmos heist wave.",
+   "page": "https://www.rbi.org.in/commonperson/english/Scripts/PressReleases.aspx?Id=2894",
+   "sources": [
+    "https://www.rbi.org.in/commonperson/english/Scripts/PressReleases.aspx?Id=2894",
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2144ADBCF66B376743DA9BA52C5B3A36651A.PDF",
+    "https://auto.economictimes.indiatimes.com/news/industry/rbi-slaps-penalty-on-36-banks-for-swift-non-compliance/68337378"
+   ],
+   "updated": "2026-12-26"
+  },
+  "tmb-rbi-swift-penalty-2019-03-08": {
+   "id": "tmb-rbi-swift-penalty-2019-03-08",
+   "banks": [
+    "tamilnad-mercantile-bank-limited"
+   ],
+   "apexes": [
+    "tmb.bank.in"
+   ],
+   "date": "2019-03-08",
+   "date_label": "Orders 31 Jan & 25 Feb 2019, announced 8 Mar 2019",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fined Tamilnad Mercantile Bank Rs 1 crore in the 36-bank SWIFT-controls action",
+   "claim": "RBI imposed Rs 1 crore on Tamilnad Mercantile Bank by orders dated 31 Jan and 25 Feb 2019 in the batch action on 36 banks for non-compliance with directions on SWIFT-related operational controls - including straight-through processing between CBS and SWIFT and independent daily reconciliation of SWIFT logs with CBS entries. The bank's own IPO DRHP describes the contravention as independent daily reconciliation norms on the SWIFT platform.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI and acknowledged in the bank's IPO DRHP.",
+   "page": "https://www.rbi.org.in/commonperson/english/Scripts/PressReleases.aspx?Id=2894",
+   "sources": [
+    "https://www.rbi.org.in/commonperson/english/Scripts/PressReleases.aspx?Id=2894",
+    "https://www.ndtvprofit.com/business/tamilnad-mercantile-bank-ipo-prospectus-lays-bare-history-of-governance-lapses-10866624"
    ],
    "updated": "2026-12-26"
   },
@@ -3420,7 +3600,8 @@
    "upguard-nach-leak-2025-08-26"
   ],
   "csb.bank.in": [
-   "csb-unauthorised-tx-2026-12-24"
+   "csb-unauthorised-tx-2026-12-24",
+   "csb-rbi-swift-penalty-2019-03-08"
   ],
   "bankofindia.bank.in": [
    "boi-universal-app-2026-12-24",
@@ -3501,6 +3682,9 @@
   "equitas.bank.in": [
    "equitas-account-compromise-2026-11-12"
   ],
+  "fino.bank.in": [
+   "fino-app-theft-2026-11-10"
+  ],
   "pnb.bank.in": [
    "pnb-haryana-panchayat-2026-11-09",
    "pnb-breachforums-claim-2026-05-05",
@@ -3558,6 +3742,9 @@
   ],
   "rbl.bank.in": [
    "rbl-phpinfo-exposure-2026-08-18"
+  ],
+  "nsdlpayments.bank.in": [
+   "nsdlpb-env-exposure-2026-08-18"
   ],
   "axis.bank.in": [
    "axis-insider-data-theft-2026-04-01",
@@ -3668,6 +3855,14 @@
   "kangra.bank.in": [
    "kangra-ucb-cyber-penalty-2024-04-10"
   ],
+  "uco.bank.in": [
+   "uco-imps-credits-2023-11-10"
+  ],
+  "tmb.bank.in": [
+   "tmb-nach-9000cr-credit-2023-09-09",
+   "tmb-rbi-cyber-penalty-2021-05-20",
+   "tmb-rbi-swift-penalty-2019-03-08"
+  ],
   "iob.bank.in": [
    "iob-rbi-penalty-atm-mitm-2023-05-29",
    "iob-rbi-penalty-atm-cloning-2022-06-24"
@@ -3691,7 +3886,8 @@
    "upguard-nach-leak-2025-08-26"
   ],
   "csb-bank-limited": [
-   "csb-unauthorised-tx-2026-12-24"
+   "csb-unauthorised-tx-2026-12-24",
+   "csb-rbi-swift-penalty-2019-03-08"
   ],
   "bank-of-india": [
    "boi-universal-app-2026-12-24",
@@ -3766,6 +3962,9 @@
   "equitas-small-finance-bank-limited": [
    "equitas-account-compromise-2026-11-12"
   ],
+  "fino-payments-bank-limited": [
+   "fino-app-theft-2026-11-10"
+  ],
   "punjab-national-bank": [
    "pnb-haryana-panchayat-2026-11-09",
    "pnb-breachforums-claim-2026-05-05",
@@ -3821,6 +4020,9 @@
   "rbl-bank-limited": [
    "rbl-phpinfo-exposure-2026-08-18",
    "rbl-app-cross-card-display-2025-08-01"
+  ],
+  "nsdl-payments-bank-limited": [
+   "nsdlpb-env-exposure-2026-08-18"
   ],
   "axis-bank-limited": [
    "axis-insider-data-theft-2026-04-01",
@@ -3925,6 +4127,14 @@
   "kangra-co-operative-bank": [
    "kangra-ucb-cyber-penalty-2024-04-10"
   ],
+  "uco-bank": [
+   "uco-imps-credits-2023-11-10"
+  ],
+  "tamilnad-mercantile-bank-limited": [
+   "tmb-nach-9000cr-credit-2023-09-09",
+   "tmb-rbi-cyber-penalty-2021-05-20",
+   "tmb-rbi-swift-penalty-2019-03-08"
+  ],
   "indian-overseas-bank": [
    "iob-rbi-penalty-atm-mitm-2023-05-29",
    "iob-rbi-penalty-atm-cloning-2022-06-24"
@@ -3998,6 +4208,11 @@
    "symbol": "FEDERALBNK",
    "isin": "INE171A01029",
    "nse_name": "The Federal Bank  Limited"
+  },
+  "fino-payments-bank-limited": {
+   "symbol": "FINOPB",
+   "isin": "INE02NC01014",
+   "nse_name": "Fino Payments Bank Limited"
   },
   "hdfc-bank-limited": {
    "symbol": "HDFCBANK",
@@ -4073,6 +4288,16 @@
    "symbol": "SBIN",
    "isin": "INE062A01020",
    "nse_name": "State Bank of India"
+  },
+  "tamilnad-mercantile-bank-limited": {
+   "symbol": "TMB",
+   "isin": "INE668A01016",
+   "nse_name": "Tamilnad Mercantile Bank Limited"
+  },
+  "uco-bank": {
+   "symbol": "UCOBANK",
+   "isin": "INE691A01018",
+   "nse_name": "UCO Bank"
   },
   "union-bank-of-india": {
    "symbol": "UNIONBANK",
