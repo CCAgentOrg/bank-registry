@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "window": {
   "from": "2023-12-25",
   "to": "2026-12-25"
  },
  "snapshot": "2026-12-25",
  "counts": {
-  "incidents": 26,
-  "banks": 21,
-  "apexes": 24
+  "incidents": 32,
+  "banks": 25,
+  "apexes": 29
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -371,18 +371,22 @@
     "au.bank.in"
    ],
    "date": "2026-10-29",
-   "date_label": "29 Oct 2026",
+   "date_label": "29 Oct \u2013 2 Nov 2026",
    "actor": "ScarlettGroup",
    "type": "extortion claim",
-   "title": "Extortion listing with a 6\u20137-day publish countdown",
-   "claim": "ScarlettGroup listed the bank on its leak site with a 6\u20137-day publish countdown; the bank acknowledged possible data leakage from a Salesforce SaaS instance on 30 Oct.",
+   "title": "ScarlettGroup extortion claim; bank probing potential leak on vehicle-loan SaaS platform",
+   "claim": "ScarlettGroup listed the bank on its leak site on 29 Oct 2026 claiming KYC, PAN/Aadhaar, credit reports, loan documents and CRM data, with a 6\u20137-day publish countdown. The bank told exchanges on 30 Oct it was investigating a potential data leak on a Salesforce-managed and hosted SaaS platform used to onboard vehicle-loan customers (about 28.5 lakh customers onboarded through it); on 2 Nov it said preliminary findings showed leakage of \"some\" data may have occurred, reported the matter to RBI and CERT-In, and said its own systems were unaffected. Salesforce said it found no vulnerability on its platform.",
    "status": "under-verification",
    "status_label": "Under verification",
    "level": "L1",
-   "verdict": "Claim captured on our bench; bank acknowledged a possible SaaS-side leakage.",
-   "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#aubank-2026-10-29",
-   "sources": [],
-   "updated": "2026-10-31"
+   "verdict": "Bank confirmed a potential leak at a third-party vehicle-loan onboarding SaaS platform covering up to 28.5 lakh customers; whether data was taken remains unconfirmed.",
+   "page": "https://bfsi.eletsonline.com/au-small-finance-bank-data-leak",
+   "sources": [
+    "https://playciso.com/blog/au-small-finance-bank-data-leak-scarlettgroup-salesforce",
+    "https://www.shieldersoft.io/au-small-finance-bank-data-leak",
+    "https://www.multibagg.ai/market-pulse/articles/au-small-finance-bank-data-leak-announcement-cmw136afy005f31qlvc8f0bta"
+   ],
+   "updated": "2026-12-26"
   },
   "sbi-darkweb-2026-10-16": {
    "id": "sbi-darkweb-2026-10-16",
@@ -473,6 +477,29 @@
    "sources": [],
    "updated": "2026-12-25"
   },
+  "bharat-coop-cyber-reporting-penalty-2025-09-17": {
+   "id": "bharat-coop-cyber-reporting-penalty-2025-09-17",
+   "banks": [
+    "bharat-co-operative-bank"
+   ],
+   "apexes": [
+    "bharat.bank.in",
+    "bharatbank.bank.in"
+   ],
+   "date": "2025-09-17",
+   "date_label": "17 Sep 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Bharat Co-operative Bank \u20b93.75 lakh for not reporting IT downtime",
+   "claim": "RBI order dated 17 Sep 2025 (announced 18 Sep 2025) imposed a \u20b93.75 lakh penalty on Bharat Co-operative Bank (Mumbai) Limited for non-compliance with directions on 'Reporting of Unusual Cyber Security Incidents'. RBI said the bank did not report incidents such as unplanned downtime that led to significant customer service disruption because its IT systems were unavailable. The dates and scale of the outages were not disclosed.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; the underlying outages and their dates were not disclosed.",
+   "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61239",
+   "sources": [],
+   "updated": "2026-12-26"
+  },
   "upguard-nach-leak-2025-08-26": {
    "id": "upguard-nach-leak-2025-08-26",
    "banks": [
@@ -509,6 +536,33 @@
     "https://techresearchonline.com/news/india-bank-data-breach-exposed-thousands-of-documents"
    ],
    "updated": "2026-12-25"
+  },
+  "hpscb-heist-2025-05-11": {
+   "id": "hpscb-heist-2025-05-11",
+   "banks": [
+    "the-himachal-pradesh-state-co-operative-bank-ltd"
+   ],
+   "apexes": [
+    "hpscb.bank.in"
+   ],
+   "date": "2025-05-11",
+   "date_label": "11\u201314 May 2025",
+   "actor": "Unknown (four arrested in June 2025)",
+   "type": "cyber heist",
+   "title": "\u20b911.55 crore moved via NEFT/RTGS after a customer's phone was compromised",
+   "claim": "On 11\u201312 May 2025 fraudsters used a compromised customer phone (Hatli branch, Chamba) and the bank's HimPaisa mobile/internet banking to push \u20b911.55 crore in unauthorised NEFT/RTGS transfers to 20 accounts. The fraud surfaced on 14 May when the bank received the RBI transaction report after a 13 May holiday. The bank's CISO filed a zero FIR at Shimla Sadar; the case moved to the cyber police with CERT-In assistance. MD Shravan Manta said customer deposits were safe and the transferred funds were frozen; four arrests were reported in June 2025.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police FIR, the bank's MD and CERT-In involvement confirm the heist; full recovery is not publicly confirmed.",
+   "page": "https://www.etvbharat.com/en/!state/himachal-pradesh-state-cooperative-bank-server-hacked-crores-transferred-enn25051702367",
+   "sources": [
+    "https://indianexpress.com/article/cities/chandigarh/fraudsters-cell-phone-himachal-co-op-bank-steal-rs-11-55-crore-10013364",
+    "https://www.indiatoday.in/india/story/himachal-pradesh-bank-account-hackers-steal-rs-115-crore-cert-central-agency-probe-2727542-2025-05-20",
+    "https://www.indiancooperative.com/co-op-news-snippets/himachal-stcb-md-assures-customers-after-rs-11-5cr-cyber-fraud",
+    "https://www.thereportingtimes.com/four-arrested-in-%E2%82%B911-55-crore-cyber-fraud-targeting-hp-co-operative-bank"
+   ],
+   "updated": "2026-12-26"
   },
   "icici-rbi-cyber-penalty-2025-04-29": {
    "id": "icici-rbi-cyber-penalty-2025-04-29",
@@ -559,6 +613,31 @@
    ],
    "updated": "2026-12-25"
   },
+  "bellary-dccb-rtgs-heist-2025-01-10": {
+   "id": "bellary-dccb-rtgs-heist-2025-01-10",
+   "banks": [
+    "bellary-district-co-operative-central-bank"
+   ],
+   "apexes": [
+    "bellarydcc.bank.in"
+   ],
+   "date": "2025-01-10",
+   "date_label": "10\u201313 Jan 2025",
+   "actor": "Unknown",
+   "type": "cyber heist",
+   "title": "XML tampering diverts \u20b92.34 crore of RTGS/NEFT transfers to 25 accounts",
+   "claim": "On 10 Jan 2025, during a routine transfer from Ballari District Co-operative Central (BDCC) Bank to IDBI Bank, attackers altered account numbers and IFSC codes in the payment XML while beneficiary names stayed the same, diverting about \u20b92.34 crore to 25 accounts in northern states. Branches reported non-credit on 10 Jan and the fraud was confirmed on 13 Jan. The bank suspended RTGS/NEFT and filed a complaint at Hosapete Town police station; the case moved to the Ballari CEN police station with an FIR under the IT Act and BNS.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Police FIR reported by multiple outlets; recovery and arrests not publicly reported.",
+   "page": "https://www.indiatoday.in/india/karnataka/story/digital-bank-heist-rs-23cr-stolen-from-bdcc-bank-vijayanagara-ballari-2669399-2025-01-24",
+   "sources": [
+    "https://the420.in/cybercriminals-steal-rs-2-34-crore-via-rtgs-neft-hack-from-bank-divert-funds-to-25-fake-accounts",
+    "https://newskarnataka.com/ballary/cyber-attack-steals-%E2%82%B92-34-crore-from-karnataka-bank-via-rtgs-neft-vulnerability/24012025"
+   ],
+   "updated": "2026-12-26"
+  },
   "federal-bashe-claim-2024-12-19": {
    "id": "federal-bashe-claim-2024-12-19",
    "banks": [
@@ -583,6 +662,30 @@
     "https://cyberdefence24.pl/cyberbezpieczenstwo/ponad-600-tysiecy-rekordow-wycieklo-z-indyjskiego-banku"
    ],
    "updated": "2026-12-25"
+  },
+  "bom-rbi-penalty-2024-08-08": {
+   "id": "bom-rbi-penalty-2024-08-08",
+   "banks": [
+    "bank-of-maharashtra"
+   ],
+   "apexes": [
+    "bankofmaharashtra.bank.in"
+   ],
+   "date": "2024-08-08",
+   "date_label": "8 Aug 2024",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Bank of Maharashtra \u20b91.27 crore; cyber-framework charge among findings",
+   "claim": "RBI order dated 8 Aug 2024 (announced 16 Aug 2024) imposed a penalty of \u20b91.27 crore (\u20b91,27,20,000) on Bank of Maharashtra for non-compliance with directions on 'Loan System for Delivery of Bank Credit', 'Cyber Security Framework in Banks' and 'Know Your Customer', following the ISE 2023 inspection and a May 2023 IT examination. RBI's release lists the directions breached but does not detail the cyber-security charge.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed by RBI; a cyber-security framework breach is among the cited directions.",
+   "page": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR9177D4375F42907416DA30A1B7B20F19B67.PDF",
+   "sources": [
+    "https://money.rediff.com/news/market/rbi-fines-bom-hinduja-leyland-poonawalla-fincorp-for-violations/14379820240816"
+   ],
+   "updated": "2026-12-26"
   },
   "indusind-mule-heist-2024-07-19": {
    "id": "indusind-mule-heist-2024-07-19",
@@ -655,6 +758,56 @@
     "https://bfsi.economictimes.indiatimes.com/news/banking/credit-card-data-of-17k-icici-bank-users-exposed-bank-blocks-cards-assures-compensation/109599619"
    ],
    "updated": "2026-12-25"
+  },
+  "kotak-rbi-action-2024-04-24": {
+   "id": "kotak-rbi-action-2024-04-24",
+   "banks": [
+    "kotak-mahindra-bank-limited"
+   ],
+   "apexes": [
+    "kotak.bank.in"
+   ],
+   "date": "2024-04-24",
+   "date_label": "24 Apr 2024 \u2013 12 Feb 2025",
+   "actor": "None (regulatory action)",
+   "type": "regulatory action",
+   "title": "RBI bars new online onboarding and fresh credit cards over IT deficiencies",
+   "claim": "RBI order under s.35A (24 Apr 2024) directed Kotak Mahindra Bank to stop onboarding new customers through online and mobile banking channels and to stop issuing fresh credit cards with immediate effect. RBI cited IT examination findings for 2022 and 2023: deficiencies in IT inventory, patch and change management, user access management, vendor risk management, data security and data-leak prevention, and business continuity/DR; two consecutive years of deficient IT Risk and Information Security Governance; unsatisfactory corrective action plans; and frequent outages, including a 15 Apr 2024 disruption. Existing customers were unaffected. RBI lifted the restrictions on 12 Feb 2025 after remedial measures and an external audit.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Regulator-confirmed supervisory action over IT governance, security and resilience failures; restrictions lifted after remediation and external audit.",
+   "page": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=57769",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR172C67A06D91783486B9E897DE57DAA3491.PDF",
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR21397402EF767E3E4E37837C2E6A23D03622.PDF",
+    "https://www.etvbharat.com/en/!business/rbi-bars-kotak-mahindra-bank-from-issuing-fresh-credit-cards-onboarding-new-customers-through-its-online-and-mobile-banking-channels-enn24042404743"
+   ],
+   "updated": "2026-12-26"
+  },
+  "kangra-ucb-cyber-penalty-2024-04-10": {
+   "id": "kangra-ucb-cyber-penalty-2024-04-10",
+   "banks": [
+    "kangra-co-operative-bank"
+   ],
+   "apexes": [
+    "kangra.bank.in"
+   ],
+   "date": "2024-04-10",
+   "date_label": "10 Apr 2024",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty",
+   "title": "RBI fines Kangra Co-operative Bank \u20b95 lakh after a reported cyber security incident",
+   "claim": "RBI order dated 10 Apr 2024 (announced 18 Apr 2024) imposed a \u20b95 lakh penalty on The Kangra Co-operative Bank Ltd., New Delhi, for not putting in place mandated controls under the Basic and Comprehensive Cyber Security Frameworks for UCBs. RBI said its IT examination was complemented by CSIRT-Fin/CERT-In findings and a CERT-In-empanelled auditor, with reference to a cyber security incident reported by the bank. RBI did not describe the incident.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Penalty confirmed; RBI links the finding to a cyber security incident the bank reported, details undisclosed.",
+   "page": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=57728&fn=2766",
+   "sources": [
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR131255C00EE290A4C4AB830FBBA99F4CA3D.PDF"
+   ],
+   "updated": "2026-12-26"
   }
  },
  "by_apex": {
@@ -680,11 +833,13 @@
    "indian-bank-bot-attack-2026-12-19"
   ],
   "bankofmaharashtra.bank.in": [
-   "bom-disclosure-2026-12-19"
+   "bom-disclosure-2026-12-19",
+   "bom-rbi-penalty-2024-08-08"
   ],
   "kotak.bank.in": [
    "kotak-cloud-2026-12-14",
-   "kotakmedusa-2026-12-06"
+   "kotakmedusa-2026-12-06",
+   "kotak-rbi-action-2024-04-24"
   ],
   "kgb.bank.in": [
    "kgb-kiosk-2026-12-09"
@@ -717,6 +872,12 @@
    "pnb-breachforums-claim-2026-05-05",
    "upguard-nach-leak-2025-08-26"
   ],
+  "bharat.bank.in": [
+   "bharat-coop-cyber-reporting-penalty-2025-09-17"
+  ],
+  "bharatbank.bank.in": [
+   "bharat-coop-cyber-reporting-penalty-2025-09-17"
+  ],
   "hdfc.bank.in": [
    "upguard-nach-leak-2025-08-26"
   ],
@@ -732,6 +893,12 @@
   "unity.bank.in": [
    "upguard-nach-leak-2025-08-26"
   ],
+  "hpscb.bank.in": [
+   "hpscb-heist-2025-05-11"
+  ],
+  "bellarydcc.bank.in": [
+   "bellary-dccb-rtgs-heist-2025-01-10"
+  ],
   "federal.bank.in": [
    "federal-bashe-claim-2024-12-19"
   ],
@@ -740,6 +907,9 @@
   ],
   "nainitalbank.bank.in": [
    "nainital-heist-2024-07-10"
+  ],
+  "kangra.bank.in": [
+   "kangra-ucb-cyber-penalty-2024-04-10"
   ]
  },
  "by_bank": {
@@ -762,11 +932,13 @@
    "indian-bank-bot-attack-2026-12-19"
   ],
   "bank-of-maharashtra": [
-   "bom-disclosure-2026-12-19"
+   "bom-disclosure-2026-12-19",
+   "bom-rbi-penalty-2024-08-08"
   ],
   "kotak-mahindra-bank-limited": [
    "kotak-cloud-2026-12-14",
-   "kotakmedusa-2026-12-06"
+   "kotakmedusa-2026-12-06",
+   "kotak-rbi-action-2024-04-24"
   ],
   "kerala-grameena-bank": [
    "kgb-kiosk-2026-12-09"
@@ -793,6 +965,9 @@
    "pnb-breachforums-claim-2026-05-05",
    "upguard-nach-leak-2025-08-26"
   ],
+  "bharat-co-operative-bank": [
+   "bharat-coop-cyber-reporting-penalty-2025-09-17"
+  ],
   "hdfc-bank-limited": [
    "upguard-nach-leak-2025-08-26"
   ],
@@ -808,6 +983,12 @@
   "unity-small-finance-bank-limited": [
    "upguard-nach-leak-2025-08-26"
   ],
+  "the-himachal-pradesh-state-co-operative-bank-ltd": [
+   "hpscb-heist-2025-05-11"
+  ],
+  "bellary-district-co-operative-central-bank": [
+   "bellary-dccb-rtgs-heist-2025-01-10"
+  ],
   "federal-bank-limited": [
    "federal-bashe-claim-2024-12-19"
   ],
@@ -816,6 +997,9 @@
   ],
   "nainital-bank-limited": [
    "nainital-heist-2024-07-10"
+  ],
+  "kangra-co-operative-bank": [
+   "kangra-ucb-cyber-penalty-2024-04-10"
   ]
  }
 }
