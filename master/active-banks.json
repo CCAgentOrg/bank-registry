@@ -150,7 +150,7 @@
 "kotak.bank.in"
 ],
 "hosts": 626,
-"hosts_alive": 238,
+"hosts_alive": 237,
 "first_seen": "2025-08-19",
 "status": "active",
 "rbi_name": "Kotak Mahindra Bank Limited"
@@ -178,8 +178,8 @@
 "https://www.indusind.bank.in/",
 "indusind.bank.in"
 ],
-"hosts": 550,
-"hosts_alive": 191,
+"hosts": 554,
+"hosts_alive": 192,
 "first_seen": "2025-07-21",
 "status": "active",
 "rbi_name": "IndusInd Bank Limited"
@@ -214,7 +214,7 @@
 "idfcfirst.bank.in"
 ],
 "hosts": 411,
-"hosts_alive": 245,
+"hosts_alive": 243,
 "first_seen": "2025-09-24",
 "status": "active",
 "rbi_name": "IDFC FIRST Bank Limited"
@@ -687,7 +687,7 @@
 "suryoday.bank.in"
 ],
 "hosts": 172,
-"hosts_alive": 60,
+"hosts_alive": 59,
 "first_seen": "2025-10-13",
 "status": "active",
 "rbi_name": "Suryoday Small Finance Bank Limited"
@@ -717,7 +717,7 @@
 "ujjivansfb.bank.in"
 ],
 "hosts": 150,
-"hosts_alive": 53,
+"hosts_alive": 52,
 "first_seen": "2025-09-01",
 "status": "active",
 "rbi_name": "Ujjivan Small Finance Bank Limited"
@@ -969,8 +969,8 @@
 "https://www.bandhan.bank.in/",
 "bandhan.bank.in"
 ],
-"hosts": 92,
-"hosts_alive": 37,
+"hosts": 94,
+"hosts_alive": 39,
 "first_seen": "2025-10-21",
 "status": "active",
 "rbi_name": "Bandhan Bank Limited"
@@ -1001,8 +1001,8 @@
 "https://www.unionbankonline.bank.in/",
 "unionbankonline.bank.in"
 ],
-"hosts": 90,
-"hosts_alive": 67,
+"hosts": 91,
+"hosts_alive": 68,
 "first_seen": "2025-08-08",
 "status": "active",
 "rbi_name": "Union Bank of India"
@@ -1176,7 +1176,7 @@
 "bankofmaharashtra.bank.in"
 ],
 "hosts": 72,
-"hosts_alive": 43,
+"hosts_alive": 44,
 "first_seen": "2025-10-16",
 "status": "active",
 "rbi_name": "Bank of Maharashtra"
@@ -1737,6 +1737,33 @@
 "status": "active"
 },
 {
+"id": "jana-small-finance-bank-limited",
+"name": "Jana Small finance Bank Limited",
+"aliases": [
+"Jana Small Finance Bank"
+],
+"category": "sfb",
+"category_label": "Small Finance Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"JSFB"
+],
+"ifsc_branches": 819,
+"ifsc_states": {},
+"apexes": [
+"jana.bank.in"
+],
+"websites": [
+"https://www.jana.bank.in/",
+"jana.bank.in"
+],
+"hosts": 30,
+"hosts_alive": 22,
+"first_seen": "2025-08-14",
+"status": "active",
+"rbi_name": "Jana Small finance Bank Limited"
+},
+{
 "id": "west-bengal-gramin-bank",
 "name": "West Bengal Gramin Bank",
 "aliases": [
@@ -1764,33 +1791,6 @@
 "first_seen": "2025-09-18",
 "status": "active",
 "rbi_name": "West Bengal Gramin Bank"
-},
-{
-"id": "jana-small-finance-bank-limited",
-"name": "Jana Small finance Bank Limited",
-"aliases": [
-"Jana Small Finance Bank"
-],
-"category": "sfb",
-"category_label": "Small Finance Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"JSFB"
-],
-"ifsc_branches": 819,
-"ifsc_states": {},
-"apexes": [
-"jana.bank.in"
-],
-"websites": [
-"https://www.jana.bank.in/",
-"jana.bank.in"
-],
-"hosts": 29,
-"hosts_alive": 21,
-"first_seen": "2025-08-14",
-"status": "active",
-"rbi_name": "Jana Small finance Bank Limited"
 },
 {
 "id": "punjab-gramin-bank",
@@ -2258,7 +2258,7 @@
 "ippbonline.bank.in"
 ],
 "hosts": 21,
-"hosts_alive": 6,
+"hosts_alive": 7,
 "first_seen": "2025-09-02",
 "status": "active",
 "rbi_name": "India Post Payments Bank Limited"
@@ -3704,7 +3704,7 @@
 "shivalik.bank.in"
 ],
 "hosts": 13,
-"hosts_alive": 7,
+"hosts_alive": 6,
 "first_seen": "2025-10-17",
 "status": "active",
 "rbi_name": "Shivalik Small Finance Bank Limited"
@@ -5062,6 +5062,29 @@
 "hosts": 10,
 "hosts_alive": 5,
 "first_seen": "2025-10-06",
+"status": "active"
+},
+{
+"id": "thane-bharat-sahakari-bank",
+"name": "Thane Bharat Sahakari Bank",
+"aliases": [
+"THANE BHARAT SAHAKARI BANK LTD"
+],
+"category": "ucb-s",
+"category_label": "Scheduled Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"TBSB"
+],
+"ifsc_branches": 33,
+"ifsc_states": {},
+"apexes": [
+"tbsbl.bank.in"
+],
+"websites": [],
+"hosts": 10,
+"hosts_alive": 8,
+"first_seen": "2025-08-12",
 "status": "active"
 },
 {
@@ -7140,29 +7163,6 @@
 "status": "active"
 },
 {
-"id": "thane-bharat-sahakari-bank",
-"name": "Thane Bharat Sahakari Bank",
-"aliases": [
-"THANE BHARAT SAHAKARI BANK LTD"
-],
-"category": "ucb-s",
-"category_label": "Scheduled Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"TBSB"
-],
-"ifsc_branches": 33,
-"ifsc_states": {},
-"apexes": [
-"tbsbl.bank.in"
-],
-"websites": [],
-"hosts": 7,
-"hosts_alive": 5,
-"first_seen": "2025-08-12",
-"status": "active"
-},
-{
 "id": "the-bailhongal-urban-co-operative-bank-ltd",
 "name": "The Bailhongal Urban Co-operative Bank Ltd",
 "aliases": [],
@@ -8691,6 +8691,29 @@
 "status": "active"
 },
 {
+"id": "akhand-anand-co-op-bank",
+"name": "Akhand Anand Co.op Bank",
+"aliases": [
+"AKHAND ANAND COOPERATIVE BANK LTD"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"AACX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"akhandanand.bank.in"
+],
+"websites": [],
+"hosts": 5,
+"hosts_alive": 3,
+"first_seen": "2025-10-01",
+"status": "active"
+},
+{
 "id": "akola-district-central-co-operative-bank",
 "name": "Akola District Central Co-operative Bank",
 "aliases": [
@@ -9638,7 +9661,7 @@
 ],
 "websites": [],
 "hosts": 5,
-"hosts_alive": 4,
+"hosts_alive": 5,
 "first_seen": "2026-01-01",
 "status": "active"
 },
@@ -11188,29 +11211,6 @@
 "status": "active"
 },
 {
-"id": "akhand-anand-co-op-bank",
-"name": "Akhand Anand Co.op Bank",
-"aliases": [
-"AKHAND ANAND COOPERATIVE BANK LTD"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"AACX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"akhandanand.bank.in"
-],
-"websites": [],
-"hosts": 4,
-"hosts_alive": 3,
-"first_seen": "2025-10-01",
-"status": "active"
-},
-{
 "id": "akola-janata-commercial-co-operative-bank",
 "name": "Akola Janata Commercial Co-operative Bank",
 "aliases": [
@@ -11577,7 +11577,7 @@
 ],
 "websites": [],
 "hosts": 4,
-"hosts_alive": 3,
+"hosts_alive": 4,
 "first_seen": "2025-10-14",
 "status": "active"
 },
@@ -12842,7 +12842,7 @@
 ],
 "websites": [],
 "hosts": 4,
-"hosts_alive": 4,
+"hosts_alive": 3,
 "first_seen": "2026-03-04",
 "status": "active"
 },
@@ -13404,6 +13404,29 @@
 "hosts": 4,
 "hosts_alive": 3,
 "first_seen": "2025-10-10",
+"status": "active"
+},
+{
+"id": "tamluk-ghatal-central-co-operative-bank",
+"name": "Tamluk-ghatal Central Co-operative Bank",
+"aliases": [
+"TAMLUK GHATAL CENTRAL CO OPERATIVE BANK LIMITED"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"TGCX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"tgccb.bank.in"
+],
+"websites": [],
+"hosts": 4,
+"hosts_alive": 3,
+"first_seen": "2025-11-03",
 "status": "active"
 },
 {
@@ -18420,6 +18443,29 @@
 "status": "active"
 },
 {
+"id": "raiganj-central-co-operative-bank",
+"name": "Raiganj Central Co-operative Bank",
+"aliases": [
+"RAIGANJ CENTRAL COOPERATIVE BANK LTD"
+],
+"category": "dccb",
+"category_label": "District Central Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"RJCX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"rccbltd.bank.in"
+],
+"websites": [],
+"hosts": 3,
+"hosts_alive": 3,
+"first_seen": "2025-12-16",
+"status": "active"
+},
+{
 "id": "raj-laxmi-mahila-urban-co-operative-bank-jaipur",
 "name": "Raj Laxmi Mahila Urban Co-operative Bank Jaipur",
 "aliases": [
@@ -18666,6 +18712,29 @@
 "hosts": 3,
 "hosts_alive": 3,
 "first_seen": "2026-04-23",
+"status": "active"
+},
+{
+"id": "sabarkantha-district-central-co-operative-bank",
+"name": "Sabarkantha District Central Co-operative Bank",
+"aliases": [
+"THE SABARKANTHA DISTRICT CENTRAL COOPERATIVE BANK LIMITED"
+],
+"category": "dccb",
+"category_label": "District Central Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"SADX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"skdccb.bank.in"
+],
+"websites": [],
+"hosts": 3,
+"hosts_alive": 3,
+"first_seen": "2025-09-12",
 "status": "active"
 },
 {
@@ -19602,29 +19671,6 @@
 "status": "active"
 },
 {
-"id": "tamluk-ghatal-central-co-operative-bank",
-"name": "Tamluk-ghatal Central Co-operative Bank",
-"aliases": [
-"TAMLUK GHATAL CENTRAL CO OPERATIVE BANK LIMITED"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"TGCX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"tgccb.bank.in"
-],
-"websites": [],
-"hosts": 3,
-"hosts_alive": 2,
-"first_seen": "2025-11-03",
-"status": "active"
-},
-{
 "id": "tellicherry-co-operative-urban-bank-ltd",
 "name": "Tellicherry Co-operative Urban Bank Ltd",
 "aliases": [],
@@ -19928,7 +19974,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 2,
+"hosts_alive": 3,
 "first_seen": "2026-03-26",
 "status": "active"
 },
@@ -21201,7 +21247,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 2,
+"hosts_alive": 1,
 "first_seen": "2026-03-16",
 "status": "active"
 },
@@ -25284,29 +25330,6 @@
 "status": "active"
 },
 {
-"id": "raiganj-central-co-operative-bank",
-"name": "Raiganj Central Co-operative Bank",
-"aliases": [
-"RAIGANJ CENTRAL COOPERATIVE BANK LTD"
-],
-"category": "dccb",
-"category_label": "District Central Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"RJCX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"rccbltd.bank.in"
-],
-"websites": [],
-"hosts": 2,
-"hosts_alive": 2,
-"first_seen": "2025-12-16",
-"status": "active"
-},
-{
 "id": "railway-employees-co-operative-banking-society",
 "name": "Railway Employees Co-operative Banking Society",
 "aliases": [
@@ -25538,29 +25561,6 @@
 "hosts": 2,
 "hosts_alive": 2,
 "first_seen": "2026-08-27",
-"status": "active"
-},
-{
-"id": "sabarkantha-district-central-co-operative-bank",
-"name": "Sabarkantha District Central Co-operative Bank",
-"aliases": [
-"THE SABARKANTHA DISTRICT CENTRAL COOPERATIVE BANK LIMITED"
-],
-"category": "dccb",
-"category_label": "District Central Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"SADX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"skdccb.bank.in"
-],
-"websites": [],
-"hosts": 2,
-"hosts_alive": 2,
-"first_seen": "2025-09-12",
 "status": "active"
 },
 {
@@ -29236,7 +29236,7 @@
 ],
 "websites": [],
 "hosts": 1,
-"hosts_alive": 0,
+"hosts_alive": 1,
 "first_seen": "2025-11-11",
 "status": "active"
 },
@@ -30598,7 +30598,7 @@
 ],
 "websites": [],
 "hosts": 1,
-"hosts_alive": 0,
+"hosts_alive": 1,
 "first_seen": "2025-10-30",
 "status": "active"
 },

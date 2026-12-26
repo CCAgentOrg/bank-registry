@@ -2,14 +2,14 @@
 
 > Daily census of India's .bank.in namespace — every apex bank and every host, alive or gone — with WHOIS birth dates, DNSSEC signing, lifecycle status (alive/silent/dead), registrant, IFSC bank identity, and consumer/regulatory hygiene reports. Published by CashlessConsumer.
 
-Snapshot: 2026-12-25. 18,472 hosts across 1,616 apex banks (1,581 registered, 1,575 delegated, 267 DNSSEC-signed). Alive: 10,615 · Silent: 7,666 · Dead: 191. Sites: https://bankregistry.cashlessconsumer.in/
+Snapshot: 2026-12-26. 18,487 hosts across 1,616 apex banks (1,581 registered, 1,575 delegated, 267 DNSSEC-signed). Alive: 10,625 · Silent: 7,668 · Dead: 194. Sites: https://bankregistry.cashlessconsumer.in/
 
 ## Key findings (current snapshot)
 
-- Public test/UAT estates: 2,016 hosts resolving in public DNS across 125 banks.
+- Public test/UAT estates: 2,013 hosts resolving in public DNS across 125 banks.
 - HTTPS gap: 1,007 hosts across 235 banks resolve but do not serve HTTPS (of 4,588 hosts probed).
 - DNSSEC gap: 267 of 1,581 registered .bank.in zones are signed (16.9%).
-- Default hosting hostnames: 868 hosts across 436 banks match default hosting prefixes (cPanel, webmail, autodiscover, etc.).
+- Default hosting hostnames: 867 hosts across 436 banks match default hosting prefixes (cPanel, webmail, autodiscover, etc.).
 - IFSC identity: 1,231 apex banks mapped to 1,054 IFSC bank codes covering 175,759 branch records (razorpay/ifsc).
 - Active-bank master: 1,610 active banks (157 RBI-listed, 1,283 with IFSC, 1,391 with a .bank.in apex).
 - Oldest .bank.in registration: pnbuat.bank.in (2025-06-25).
