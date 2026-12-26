@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 221,
-  "banks": 114,
-  "apexes": 130
+  "incidents": 222,
+  "banks": 115,
+  "apexes": 131
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -1216,6 +1216,32 @@
    "page": "https://indianbreaches.com/breach/punjab-national-bank-5-may-2026",
    "sources": [],
    "updated": "2026-12-25"
+  },
+  "ujjain-dccb-khachrod-branch-hardware-theft-2026-05-03": {
+   "id": "ujjain-dccb-khachrod-branch-hardware-theft-2026-05-03",
+   "banks": [
+    "jila-sahakari-kendriya-bank-mydt-ujjain"
+   ],
+   "apexes": [
+    "dccbujn.bank.in"
+   ],
+   "date": "2026-05-03",
+   "date_label": "Burglary in the intervening night of 3-4 May 2026; follow-up reporting on network/server equipment in subsequent days",
+   "actor": "Unidentified intruders",
+   "type": "theft of data-bearing IT equipment from branch",
+   "title": "Khachrod branch burglary took data CPU, CCTV DVR and server/network equipment while leaving Rs 85 lakh in lockers untouched",
+   "claim": "During the intervening night of Sunday-Monday (3-4 May 2026), unidentified intruders broke into the District Co-operative Central Bank's Khachrod branch (Ujjain district, MP): they cut CCTV camera cables, damaged computer-system cabling and stole a CPU containing the branch's important digital data along with the CCTV DVR, while lockers holding about Rs 85 lakh were left untouched; a follow-up reported the bank's network/server equipment was also taken. Khachrod police, with cyber-team assistance, investigated; reporting noted the cash-avoiding, digital-system-only targeting raised suspicion of a planned scheme - a data-theft vector rather than a routine cash burglary. No public confirmation of what data the stolen CPU held or any resulting data misuse was found.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Burglary, CCTV destruction and server-equipment theft corroborated by Naidunia (verified in this session); CPU/DVR-with-data details from NDTV India and News18 Hindi (both blocked to this sandbox, cross-reported by the research agent); police investigation with cyber team; no confirmation of data misuse.",
+   "page": "https://naidunia.com/madhya-pradesh/ujjain-attempt-to-steal-from-district-cooperative-central-bank-in-ujjain-attempt-to-break-the-wall-of-the-locker-room-8437277",
+   "sources": [
+    "https://ndtv.in/madhya-pradesh-chhattisgarh/ujjain-cooperative-bank-strange-theft-data-stolen-85-lakh-left-cctv-dvr-missing-police-investigation-11449134",
+    "https://hindi.news18.com/news/madhya-pradesh/ujjain-khachrod-district-cooperative-bank-cpu-theft-case-police-probe-on-local18-10445639.html",
+    "https://naidunia.com/madhya-pradesh/ujjain-attempt-to-steal-from-district-cooperative-central-bank-in-ujjain-attempt-to-break-the-wall-of-the-locker-room-8437277"
+   ],
+   "updated": "2026-12-26"
   },
   "greater-bombay-cdsl-cyber-audit-penalty-2026-05-01": {
    "id": "greater-bombay-cdsl-cyber-audit-penalty-2026-05-01",
@@ -5708,6 +5734,9 @@
   "kakinadatown.bank.in": [
    "kakinadatown-laravel-log-exposure-2026-08-18"
   ],
+  "dccbujn.bank.in": [
+   "ujjain-dccb-khachrod-branch-hardware-theft-2026-05-03"
+  ],
   "greaterbank.bank.in": [
    "greater-bombay-cdsl-cyber-audit-penalty-2026-05-01"
   ],
@@ -6228,6 +6257,9 @@
   ],
   "the-kakinada-co-operative-town-bank-ltd": [
    "kakinadatown-laravel-log-exposure-2026-08-18"
+  ],
+  "jila-sahakari-kendriya-bank-mydt-ujjain": [
+   "ujjain-dccb-khachrod-branch-hardware-theft-2026-05-03"
   ],
   "greater-bombay-co-operative-bank": [
    "greater-bombay-cdsl-cyber-audit-penalty-2026-05-01"
