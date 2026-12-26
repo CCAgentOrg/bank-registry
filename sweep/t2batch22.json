@@ -1,0 +1,57 @@
+{
+ "tier": "T2",
+ "batch": 22,
+ "banks": [
+  {
+   "id": "new-india-co-operative-bank",
+   "searches": 13,
+   "incidents": []
+  },
+  {
+   "id": "sardar-bhiladwala-pardi-people-s-co-operative-bank",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "searches": 11,
+   "incidents": []
+  },
+  {
+   "id": "the-karnataka-state-co-operative-apex-bank-ltd",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "searches": 13,
+   "incidents": [
+    {
+     "id": "tnsc-keylogger-heist-2022-11-18",
+     "banks": [
+      "the-tamil-nadu-state-apex-co-operative-bank-ltd"
+     ],
+     "apexes": [
+      "tnsc.bank.in"
+     ],
+     "date": "2022-11-18",
+     "date_label": "18 Nov 2022 (arrests Jan 2023)",
+     "actor": "Phishing-borne keylogger on bank computers; mule network",
+     "type": "cyber heist",
+     "title": "Keylogger installed via phishing email on TNSC Bank computers; Rs 2.61 crore siphoned via 41 transfers",
+     "claim": "A phishing mail sent to TNSC Bank head-office staff at Mannadi, Chennai on 18 Nov 2022 installed keylogger software on bank computers; attackers captured net-banking credentials and siphoned Rs 2.61 crore via about 41 unauthorised transfers into 32 mule accounts. Greater Chennai Police Cyber Crime Wing arrested two Nigerian nationals in Delhi in January 2023; police recovered Rs 1.05 crore via notices to 15 banks (one early report cited Rs 1.5 crore retrieved). Stolen amount also reported as Rs 2.5 crore in some headline coverage; one report adds a 'Sweet32' TLS attack narrative on the bank server - treated as one event.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Police arrests and recovery reported by The Hindu and other outlets; loss figure varies across reports (Rs 2.5-2.61 crore).",
+     "page": "https://www.thehindu.com/news/cities/chennai/police-crack-case-of-online-theft-from-tnsc-bank-arrest-two-nigerian-nationals-based-in-delhi/article66370361.ece",
+     "sources": [
+      "https://www.thehindu.com/news/cities/chennai/police-crack-case-of-online-theft-from-tnsc-bank-arrest-two-nigerian-nationals-based-in-delhi/article66370361.ece",
+      "https://www.etvbharat.com/english/national/bharat/cooperative-bank-server-hacking-two-nigerians-arrested-in-delhi/na20230113140711273273385",
+      "https://www.timesnownews.com/crime/nigerian-cybercriminals-arrested-in-delhi-by-tamil-nadu-police-after-phishing-attack-on-bank-details-article-96960925"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

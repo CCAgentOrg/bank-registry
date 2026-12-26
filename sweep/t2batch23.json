@@ -1,0 +1,84 @@
+{
+ "tier": "T2",
+ "batch": 23,
+ "banks": [
+  {
+   "id": "the-bihar-state-co-operative-bank-ltd",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "gujarat-state-co-operative-bank-ltd",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "the-andhra-pradesh-state-co-operative-bank-ltd",
+   "searches": 12,
+   "incidents": []
+  },
+  {
+   "id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "searches": 13,
+   "incidents": [
+    {
+     "id": "tgcab-core-account-intrusion-2021-07-09",
+     "banks": [
+      "the-telangana-state-cooperative-apex-bank-ltd"
+     ],
+     "apexes": [
+      "tgcab.bank.in",
+      "tgcabuat.bank.in"
+     ],
+     "date": "2021-07-09",
+     "date_label": "9 Jul 2021 (public Mar-Apr 2022)",
+     "actor": "Unidentified attackers (police described African/Nigerian nationals)",
+     "type": "cyber heist",
+     "title": "Unauthorised network access moved core-account funds via IMPS on a non-working day",
+     "claim": "In July 2021, perpetrators (police described them as African/Nigerian nationals) gained unauthorised access to the bank's network and moved funds from its core account to customer accounts at the Secunderabad and Chandanagar branches via IMPS on 9 Jul 2021 (a non-working day), executing the transfers before the bank detected the fraud; the bank's Deputy General Manager filed the police complaint. Reported loss figures conflict: Rs 1.29 crore (New Indian Express, Mar 2022) vs Rs 1.96 crore (Times of India, cited by MediaNama, Apr 2022). Hyderabad police linked the same intrusion software used against TSCAB to the January 2022 AP Mahesh Co-operative Urban Bank server hack (Rs 12.48 crore), and froze about Rs 3 crore across banks in the related investigation.",
+     "status": "reported",
+     "level": "L4",
+     "verdict": "Police statements via TOI/NIE/MediaNama; no FIR text or RBI order located; loss figure conflicts (Rs 1.29 cr vs 1.96 cr).",
+     "page": "https://www.medianama.com/2022/04/223-nigerian-hackers-hyderabad-bank-crores-rupees",
+     "sources": [
+      "https://www.medianama.com/2022/04/223-nigerian-hackers-hyderabad-bank-crores-rupees",
+      "https://www.newindianexpress.com/states/telangana/2022/Mar/30/23-account-holders-held-in-mahesh-bank-fraud-2436085.html",
+      "https://timesofindia.indiatimes.com/city/hyderabad/crooks-used-hi-tech-tools-to-hack-mahesh-bank-server/articleshow/89167478.cms"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "id": "the-chhattisgarh-rajya-sahakari-bank-maryadit",
+   "searches": 12,
+   "incidents": [
+    {
+     "id": "cgapex-c-edge-ransomware-outage-2024-07-31",
+     "banks": [
+      "the-chhattisgarh-rajya-sahakari-bank-maryadit"
+     ],
+     "apexes": [
+      "cgapex.bank.in"
+     ],
+     "date": "2024-07-31",
+     "date_label": "31 Jul - 1 Aug 2024",
+     "actor": "Unidentified ransomware operators on C-Edge Technologies",
+     "type": "ransomware",
+     "title": "C-Edge ransomware isolation likely disrupted the bank, whose CBS and ATM switch run on C-Edge (inferred)",
+     "claim": "The bank's core banking solution and ATM switch run on TCS/C-Edge Technologies (stated in the bank's own tender documents). C-Edge suffered a RansomEXX ransomware attack and NPCI temporarily isolated it from retail payment systems on 31 Jul 2024, cutting ATM, UPI, IMPS and NEFT services for roughly 300 cooperative and regional rural banks until connectivity was restored after a forensic review around 1 Aug 2024. Reporting does not name individual affected banks, so the bank's own outage is inferred from its documented C-Edge dependence rather than independently confirmed.",
+     "status": "under-verification",
+     "level": "L1",
+     "verdict": "Inferred from documented C-Edge dependence; no source names the bank among the ~300 affected.",
+     "page": "https://www.bizzbuzz.news/industry/banks/npci-re-establishes-connectivity-with-c-edge-after-ransomware-attack-1332805",
+     "sources": [
+      "https://www.bizzbuzz.news/industry/banks/npci-re-establishes-connectivity-with-c-edge-after-ransomware-attack-1332805",
+      "https://www.thedailystar.net/business/global-economy/news/ransomware-attack-forces-hundreds-small-indian-banks-offline-3666926",
+      "https://www.cgapexbank.com/cgapexadmin/uploaded/tender/DOC1644927552217.9.pdf"
+     ],
+     "updated": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}
