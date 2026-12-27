@@ -2,18 +2,18 @@
 
 Static GitHub Pages site: **https://bankregistry.cashlessconsumer.in/** — the `.bank.in` Birth & Death Registry (every Indian bank's `.bank.in` apex, host estate, trust checks, contacts, and all-time public cyber-incident record).
 
-- Repo `CCAgentOrg/bank-registry`, branch `main`, Pages root. Deploy lag after push ≈ 100 s — verify live only after waiting.
-- **Work only in the active worktree** (`.../bank-registry-wt` under the conversation workspace). `/home/workspace/Projects/bank-registry` may be stale.
-- Push flow: `git fetch origin main && git rebase origin/main && git push origin HEAD:main` (HEAD may be detached; always push `HEAD:main`).
+- Repo `CCAgentOrg/bank-registry`, branch `main`, Pages root (`CNAME` → `bankregistry.cashlessconsumer.in`). Deploy lag after push ≈ 100 s — verify live only after waiting.
+- Work in the session's checkout; check `git status` / `git rev-parse --short HEAD` first. There may be stale `bank-registry-wt` worktrees elsewhere — don't assume one is current or switch to it.
+- Push flow: `git fetch origin main && git rebase origin/main && git push origin HEAD:main` (local branch may not be `main`, HEAD may be detached; always push `HEAD:main`).
 - Daily refresh: `scripts/refresh.sh` and `.github/workflows/refresh.yml` (04:00 UTC); also invoked from `../bank-in-domains/scripts/zo_refresh.sh` at 08:00 IST. Snapshot date is dynamic (`date.today()` in `build.py`).
-- **`scripts/refresh.sh` is destructive**: starts with `git fetch origin main && git reset --hard origin/main`, hardcodes paths and commits/pushes. Never run with uncommitted work; run individual scripts instead.
-- **Manual-only builders**: `refresh.sh`/GHA do not run `fetch_ifsc.py`, `map_ifsc.py`, `build_contacts.py`, or `build_legal.py`. After master changes, re-run contacts/legal, then `build_lookup.py` → `build_kundli.py` → `build_exports.py` → `build_llms.py`.
-- **Catalog gate / no tests**: any added/removed `data/` file needs a `data/catalog.json` entry (`scripts/check_catalog.py` fails otherwise). No test suite exists; verify by rebuilding affected artifacts, `check_catalog.py`, and `node --check assets/app.js`.
+- **`scripts/refresh.sh` is destructive**: starts with `git fetch origin main && git reset --hard origin/main`, hardcodes `/home/workspace/Projects/...` paths, and commits/pushes. Never run with uncommitted work; run individual scripts instead.
+- **Manual-only builders**: `refresh.sh`/GHA do not run `fetch_ifsc.py`, `map_ifsc.py`, `build_contacts.py`, or `build_legal.py`. After master changes run `build_master.py`, then `build_contacts.py`/`build_legal.py` if the active-bank set or sites changed, then `build_lookup.py` → `build_incidents.py` → `build_kundli.py` → `build_exports.py` → `build_llms.py`. (`build_incidents.py` validates ids/apexes against `lookup.json`, so lookup must be rebuilt first when master/apex mapping changed.)
+- **Catalog gate / no tests**: any added/removed `data/` file needs a `data/catalog.json` entry (`scripts/check_catalog.py` fails otherwise). No test suite or package manifest exists; verify by rebuilding affected artifacts, `check_catalog.py`, and `node --check assets/app.js`. Python scripts are stdlib-only except `requests` in `build_contacts.py`, `webprobe.py`, `exposed.py`.
 
 ## Current state (2026-12-27)
 
-- Snapshot **2026-12-27**: 18,494 hosts across **1,616 apex banks** (1,581 registered); 10,617 alive / 198 dead / 7,679 silent.
-- `data/lookup.json`: **1,610 active banks** + 43 unmatched `others` apexes. Master register: 1,291 active banks (157 RBI-listed).
+- Snapshot **2026-12-27** (counts move daily; trust `data/stats.json`): 18,494 hosts across **1,616 apex banks** (1,581 registered); 10,617 alive / 198 dead / 7,679 silent.
+- `data/lookup.json`: **1,610 active banks** + 43 unmatched `others` apexes. Master register (`master/active-banks.json`): **1,610 active banks** (157 RBI-listed; 1,574 apexes assigned).
 - **Cyber-incident ledger: 235 incidents across 128 banks / 142 apexes** (all-time public record; `docs/deep-research.md` is the running log).
 - **Deep-research sweep COMPLETE (T1–T4)**: all 1,610 banks swept (50 T1 + 141 T2 + 360 T3 + 1,059 T4), 212 T4 batches. Remaining work is follow-ups only — see `## Open items`.
 
@@ -23,7 +23,7 @@ Static GitHub Pages site: **https://bankregistry.cashlessconsumer.in/** — the 
 
 No-dependency frontend; fetches JSON at load (`data/stats.json`, `lookup.json`, `banks.json`, `hosts.json`, `reports.json`, `changes.json`, `ifsc_states.json`, `alerts.json`, `incidents.json`, `data/probes/{dmarc,spf,dkim,mail}.json`).
 
-- Primary tabs: **Overview** (default) · **Find your bank** · **Security checks** (`reports`) · **Email trust** · **Changes** · **About**; right-side links: **Cyber incidents** (`bank/incidents/timeline.html`), **RBI rules** (`regulatory.html`).
+- Primary tabs: **Overview** (default) · **Find your bank** · **Security checks** (`reports`) · **Email trust** · **Changes** · **About**; right-side links: **Cyber incidents** (`bank/incidents/timeline.html`), **RBI rules** (`regulatory.html`), **Monthly** (`monthly/`), **Review → PR** (`review.html`).
 - Sub-tabs (Detailed records): Census explorer · Active-bank master · Timeline · Death registry · States · Trivia.
 - Overview: hero, **"Who are you?" persona paths** (`.ov-paths`: Bank customer → `?tab=bank`; Journalist · researcher → timeline; Policymaker · regulator → `regulatory.html`; Data · developer → `?tab=about`), seven objective cards, **Latest cyber incidents pulse** (`#ov-latest`, `renderOverviewLatest()` — newest 6 incidents; populated by `loadIncidents()`), and links to monthly/review.
 - Find your bank: renders the Bank Kundli inline from `data/lookup.json` (contact, legal & listing, life record, trust signals, facts, estate hosts). **"In plain English" verdict card** (`renderBankProfile()`): counts of red flags/warnings, plain-language list (uses each check's plain-language `issue` label, not the check title), links to incident page/timeline/About; classes `bank-verdict v-bad|v-warn|v-ok`; status-coloured `.count-pill.ok|.warn|.bad`. Incident blocks via `incidentKsecHtml`. Kundli has two renderers: `assets/app.js` uses compact shapes from `lookup.json`; `scripts/build_kundli.py` renders static pages from `data/contacts.json`/`data/legal.json` — update `build_lookup.py` compaction, both renderers, and `build_exports.py` when adding fields. Static estate `<table class="khosts">` is wrapped in `.ktable-wrap` (keyboard-focusable scroll region, swipe hint under 640px) so wide tables never cause page overflow; `.kfacts` labels narrow to 84px on mobile.
@@ -82,12 +82,8 @@ Binding editorial rules:
 
 ## Deep-research sweep (COMPLETE)
 
-- Tiers: T1 50 scheduled commercial; T2 141 foreign + scheduled UCB + state co-op; T3 360 DCCB/RRB; T4 1,059 non-scheduled UCB/LAB (light 2-search pass). All complete 2026-12-27; log in `docs/deep-research.md`.
-- Method: research agent per bank (5/bank batch), web searches for RBI penalties/breach/ransomware/defacement/leak claims/exchange filings → strict JSON findings; curator (main session) triages, dedupes, fixes dates/levels, writes seed entries; merge with `python3 scripts/sweep_merge.py <batch.json>`; rebuild chain; commit per 5-bank batch (docs entry appended to `docs/deep-research.md`); push; verify live.
-- Runner lives in the conversation workspace `sweep/run_batch.py <manifest> <start> <end> [--light]`; outputs `sweep/research/t4b<NNN>-<bank_id>.json` (parse `resp.output` string between `{` and last `}`). Batch manifests `sweep/t4batch<N>.json` shape `{tier, batch, banks:[{id, searches:[...], incidents:[seeds]}]}`.
-- Rate limits: 429s hit wave tails — split into 3+3, delete malformed files, cooldown 90–380 s, re-run (runner skips existing output files). A malformed file may be an extra brace — delete and rerun that single item.
-- `NOHUP` pitfall: `cd X && nohup … &` backgrounds the whole chain — use absolute paths for all follow-up checks.
-- State notes live in the conversation workspace `sweep/SWEEP-STATE.md` (finalised: all tiers complete).
+- Tiers completed 2026-12-27: T1 50 scheduled commercial; T2 141 foreign + scheduled UCB + state co-op; T3 360 DCCB/RRB; T4 1,059 non-scheduled UCB/LAB (212 batches; light 2-search pass). All 1,610 banks swept; `docs/deep-research.md` is the authoritative running log and scope/claim-status record.
+- The sweep runner/manifests/state lived in the original conversation workspace, not in this repo. Do not rerun a sweep for a follow-up: curate new entries into `data/incidents-source.json` and merge via `python3 scripts/sweep_merge.py <batch.json>`, then rebuild the chain.
 
 ## Scripts
 
@@ -105,24 +101,26 @@ Binding editorial rules:
 - `scripts/review_submit.py DECISIONS.json [--pr]` — merge decisions into `master/overrides.json`, rebuild master, optional branch/commit/PR.
 - `scripts/research_unmapped.py run --limit N` / `apply [--dry-run]` — TokenRouter research agent for queued apexes → `master/overrides.json`, audit `master/research-log.json`.
 - `scripts/sweep_merge.py <batch.json>` — merge a curated sweep batch into `data/incidents-source.json` + `data/sweep-state.json`.
-- `scripts/refresh.sh` — daily pipeline: upstream → history → death recheck → rbi list → build → reports → master → ifsc_states → exports → changes → alerts → incidents → kundli → monthly → llms → catalog → commit/push.
+- `scripts/refresh.sh` — daily pipeline (order matters): upstream → history → death recheck → RBI list → build → reports → master → ifsc_states → exports → changes → alerts → incidents → kundli → lookup → monthly → llms → catalog → commit/push.
 - `scripts/check_catalog.py` — catalog validation (`--list` prints table); runs in refresh.sh + GHA.
 
 ## Build & verification workflow
 
 ```bash
-python3 scripts/build_legal.py           # after master/legal-seed.json or master/gstin-registry.json edits
+python3 scripts/build_master.py            # after master/overrides.json edits
+python3 scripts/build_contacts.py          # manual; when active-bank set/sites change
+python3 scripts/build_legal.py             # manual; after legal-seed.json or gstin-registry.json edits
+python3 scripts/build_lookup.py            # first if bank ids/apexes changed
 python3 scripts/build_incidents.py
 python3 scripts/build_kundli.py
-python3 scripts/build_lookup.py
 python3 scripts/build_exports.py
 python3 scripts/build_llms.py
-python3 scripts/check_catalog.py          # must print "catalog check OK"
+python3 scripts/check_catalog.py           # must print "catalog check OK"
 node --check assets/app.js                 # JS syntax gate
-bash scripts/refresh.sh                    # full daily refresh (only when needed)
+bash scripts/refresh.sh                    # full daily refresh (destructive; only when needed)
 ```
 
-- Local preview: `python3 -m http.server 8127 --bind 127.0.0.1` from worktree root.
+- Local preview: `python3 -m http.server 8127 --bind 127.0.0.1` from the repo root.
 - Screenshots: `agent-browser open <url>`, `agent-browser screenshot <ABS path> --full` (flag is `--full`, never `--full-page`; options order matters; always an absolute output path inside the conversation workspace).
 - Live verify after push: wait ≈100 s, fetch `https://bankregistry.cashlessconsumer.in/...` to confirm deploy.
 - Review at desktop width (1280) and mobile (`.khead nav.knav` wraps to full-width row under 640px). Check mobile page overflow with `document.documentElement.scrollWidth === clientWidth`; run `agent-browser a11y --json` on overview, a SPA bank profile, a static `bank/<apex>.html`, timeline, `regulatory.html`, `review.html` — expect 0 violations. `data/changes.json` days are newest-first; `renderOverview()` reads `days[0]` and `renderChanges()` displays in file order.
@@ -132,7 +130,7 @@ bash scripts/refresh.sh                    # full daily refresh (only when neede
 - Status codes: `a` alive, `s` silent, `d` dead. Host flags bitmask `fl`: 1 our probe DNS, 2 upstream live, 4 our HTTPS, 8 verified dead, 16 in our ledger.
 - IFSC search: `^[a-z]{4}0[a-z0-9]{6}$` reduced to 4-letter bank prefix, matched against `ic`/`ifn`/domain/registrant/hosts.
 - Do not blank the homepage or overwrite live routes; static pages are regenerated, never hand-edit `bank/`, `monthly/`, `llms*`, `sitemap.xml`.
-- Root workspace AGENTS.md is a routing index only — detail stays here.
+- Workspace `/home/workspace/AGENTS.md` is a routing index only — repo detail stays here.
 - Any change to page structure should be reflected in `README.md` (what it shows / permalinks) and this file.
 - Do not push without first `git fetch origin main && git rebase origin/main`; resolve conflicts by rebuilding.
 
