@@ -1,7 +1,7 @@
 bank.in Birth & Death Registry — full digest
 ==============================================
 
-Snapshot: 2026-12-26
+Snapshot: 2026-12-27
 Site: https://bankregistry.cashlessconsumer.in/
 Publisher: CashlessConsumer (https://cashlessconsumer.in/)
 Source repo: https://github.com/CCAgentOrg/bank-registry
@@ -11,13 +11,13 @@ TOTALS
   registered: 1,581
   delegated: 1,575
   DNSSEC-signed: 267 (16.9% of registered)
-  hosts: 18,487
-  alive: 10,625
-  silent: 7,668
-  dead: 194
+  hosts: 18,494
+  alive: 10,617
+  silent: 7,679
+  dead: 198
   https: 3,581
   our_dns: 4,588
-  up_live: 10,447
+  up_live: 10,441
 
 REPORTS
   DNSSEC: 267/1,581 signed (16.9%)
@@ -45,13 +45,13 @@ REPORTS
     hsbc.bank.in — 86 hosts (Foreign)
     sc.bank.in — 83 hosts (Foreign)
     unionbankofindia.bank.in — 73 hosts (PSB)
-  Test/UAT estates: 2,013 hosts across 125 banks
+  Test/UAT estates: 2,012 hosts across 125 banks
   Top banks:
     hdfcuat.bank.in: 218
     axis.bank.in: 162
     icici.bank.in: 155
     sbiuat.bank.in: 131
-    idfcfirst.bank.in: 106
+    idfcfirst.bank.in: 105
     yesuat.bank.in: 94
     indianbankuat.bank.in: 90
     pnbuat.bank.in: 85
@@ -73,10 +73,10 @@ REPORTS
     canarabank.bank.in: 25
     idbi.bank.in: 21
     federal.bank.in: 21
-  Default hosting hostnames: 867 hosts across 436 banks
+  Default hosting hostnames: 866 hosts across 436 banks
   Top prefixes:
     mail: 409
-    webmail: 142
+    webmail: 141
     cpanel: 66
     webdisk: 54
     cpcontacts: 51
@@ -107,7 +107,7 @@ REPORTS
     icici.bank.in (Private, 1076 hosts): 155 test hosts; 54 no HTTPS; 1 default hostnames
     axis.bank.in (Private, 671 hosts): no DNSSEC; 162 test hosts; 73 no HTTPS
     indusind.bank.in (Private, 554 hosts): no DNSSEC; 39 test hosts; 16 no HTTPS
-    idfcfirst.bank.in (Private, 395 hosts): 106 test hosts; 10 no HTTPS; 1 default hostnames
+    idfcfirst.bank.in (Private, 395 hosts): 105 test hosts; 10 no HTTPS; 1 default hostnames
     idbi.bank.in (Private, 350 hosts): 25 test hosts; 21 no HTTPS; 1 default hostnames
     centralbank.bank.in (PSB, 274 hosts): 30 test hosts; 1 no HTTPS; 1 default hostnames
     deutsche.bank.in (Foreign, 182 hosts): no DNSSEC; 45 test hosts; 1 no HTTPS
@@ -140,7 +140,7 @@ TRIVIA
   longest_hostname: {"d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in", "n": 57}
   median_hosts_per_bank: 3
   single_host_banks: 220
-  silent_banks: 91
+  silent_banks: 92
   in_zone_ns: 1575
   known_created: 1579
   known_created_missing: 2
