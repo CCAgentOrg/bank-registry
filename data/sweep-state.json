@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "description": "Per-bank deep public-record sweep state (docs/deep-research.md): which banks have had an exhaustive all-time sweep for cyber incidents and cyber-nexus penalties, when, at what depth, and how many findings it added to the ledger. Consumed by build_incidents.py (clean-page status) and build_kundli.py (incidents card zero-state).",
  "banks": {
   "hdfc-bank-limited": {
@@ -13178,6 +13178,57 @@
     "\"Urban Co-operative Bank Rourkela\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
     "\"Urban Co-operative Bank Rourkela\" RBI penalty cyber security",
     "follow-up fetch: moneylife.in Rs1.21 crore 3-co-op-banks article (via Wayback, page 403 on direct fetch)"
+   ],
+   "findings": 0
+  },
+  "urban-co-operative-bank-saharanpur": {
+   "swept": "2026-12-27",
+   "tier": "T4",
+   "batch": 97,
+   "searches": [
+    "\"Urban Co-operative Bank Saharanpur\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+    "\"Urban Co-operative Bank Saharanpur\" RBI penalty cyber security"
+   ],
+   "findings": 0
+  },
+  "vaish-co-operative-adarsh-bank": {
+   "swept": "2026-12-27",
+   "tier": "T4",
+   "batch": 97,
+   "searches": [
+    "\"Vaish Co-operative Adarsh Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+    "\"Vaish Co-operative Adarsh Bank\" RBI penalty cyber security"
+   ],
+   "findings": 0
+  },
+  "valmiki-urban-co-operative-bank": {
+   "swept": "2026-12-27",
+   "tier": "T4",
+   "batch": 97,
+   "searches": [
+    "\"Valmiki Urban Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+    "\"Valmiki Urban Co-operative Bank\" RBI penalty cyber security"
+   ],
+   "findings": 0
+  },
+  "vardhaman-mahila-co-operative-urban-bank": {
+   "swept": "2026-12-27",
+   "tier": "T4",
+   "batch": 97,
+   "searches": [
+    "\"Vardhaman (mahila) Co-operative Urban Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+    "\"Vardhaman (mahila) Co-operative Urban Bank\" RBI penalty cyber security"
+   ],
+   "findings": 0
+  },
+  "vijay-commercial-co-operative-bank": {
+   "swept": "2026-12-27",
+   "tier": "T4",
+   "batch": 97,
+   "searches": [
+    "\"Vijay Commercial Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+    "\"Vijay Commercial Co-operative Bank\" RBI penalty cyber security",
+    "\"Vijay Commercial Co-operative Bank\" Rajkot \"unauthorised electronic banking\" OR \"cyber security framework\" RBI"
    ],
    "findings": 0
   }
