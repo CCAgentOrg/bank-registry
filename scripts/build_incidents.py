@@ -18,6 +18,7 @@ refresh.sh / .github/workflows/refresh.yml: before build_kundli.py (which
 embeds a short incidents section in every affected kundli page).
 """
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -187,6 +188,7 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
 <body>
 <header class="khead">
   <a href="../../">← bank.in Birth &amp; Death Registry</a>
+  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap">
@@ -242,8 +244,10 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
     for y in year_order:
         lis = []
         for date_, iid, inc, first_link, bank_links, cls, label in years[y]:
+            plain = re.sub(r"<[^>]+>", "", " / ".join(bank_links))
+            blob = f'{inc["title"]} {inc["type"]} {plain} {date_}'.lower()
             lis.append(
-                f'<li>'
+                f'<li data-s="{cls}" data-t="{esc(blob)}">'
                 f'<span class="tldate">{esc(date_)}</span>'
                 f'<span class="tltxt">'
                 f'<a href="{first_link}">{esc(inc["title"])}</a> '
@@ -258,7 +262,7 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
             f'  <ul class="ktimeline">{"".join(lis)}</ul>\n'
             f'</section>'
         )
-    body = "\n".join(sections) if sections else '<section class="kcard"><p class="kiclaim">No incidents recorded yet.</p></section>'
+    body = ("<div id=\"tl-body\">\n" + "\n".join(sections) + "\n</div>") if sections else '<p class="kiclaim">No incidents recorded yet.</p>'
     n = len(entries)
     n_banks = len(by_bank)
     canonical = f"{BASE}/bank/incidents/timeline.html"
@@ -293,23 +297,57 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
 <body>
 <header class="khead">
   <a href="../../">← bank.in Birth &amp; Death Registry</a>
+  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
-<main class="kwrap">
+<main class="kwrap" id="main">
   <p class="kicker">Bank Kundli · Cyber incidents · Timeline</p>
   <h1>Cyber incidents timeline</h1>
   <p class="ksub">{n} recorded incidents across {n_banks} banks, newest first · all-time public record · ledger updated {esc(seed_updated)}. <a href="./">Browse by bank</a> · <a href="../">Bank kundli index</a>.</p>
-  <p class="tl-years">Jump to year: {nav}</p>
+  <div class="tl-filters" role="search">
+    <label class="sr-only" for="tl-q">Filter incidents by bank, title or type</label>
+    <input id="tl-q" type="search" autocomplete="off" spellcheck="false" placeholder="Filter by bank, title or type…">
+    <label class="sr-only" for="tl-st">Filter by claim status</label>
+    <select id="tl-st">
+      <option value="">All claim statuses</option>
+      <option value="ok">Verified / confirmed (green)</option>
+      <option value="warn">Reported (amber)</option>
+      <option value="bad">Unverified claim (red)</option>
+    </select>
+    <span class="tl-count-out" id="tl-count-out" role="status">Showing {n} of {n} incidents</span>
+  </div>
+  <p class="tl-years">Jump to year: {nav} · <a class="tl-backtop" href="#main">↑ top</a></p>
   {body}
   <section class="kcard">
     <h2>What this timeline tracks</h2>
     <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data. Absence of an entry records what the public record shows — it is not proof that no incident occurred.</p>
     <p class="knote">Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="../">bank kundli pages</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a></p>
+  <p class="kfoot"><a href="#main">↑ Back to top</a> · Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
+<script>
+(function () {{
+  var q = document.getElementById("tl-q"), st = document.getElementById("tl-st"), out = document.getElementById("tl-count-out");
+  var body = document.getElementById("tl-body");
+  if (!q || !st || !body) return;
+  var rows = Array.prototype.slice.call(body.querySelectorAll("li[data-s]"));
+  var secs = Array.prototype.slice.call(body.querySelectorAll("section.kcard"));
+  function apply() {{
+    var needle = (q.value || "").trim().toLowerCase(), want = st.value || "", shown = 0;
+    rows.forEach(function (li) {{
+      var ok = (!want || li.getAttribute("data-s") === want) && (!needle || (li.getAttribute("data-t") || "").indexOf(needle) !== -1);
+      li.hidden = !ok;
+      if (ok) shown++;
+    }});
+    secs.forEach(function (sec) {{ sec.hidden = !sec.querySelector("li[data-s]:not([hidden])"); }});
+    if (out) out.textContent = "Showing " + shown + " of " + rows.length + " incidents";
+  }}
+  q.addEventListener("input", apply);
+  st.addEventListener("change", apply);
+}})();
+</script>
 </body>
 </html>
 """
@@ -395,6 +433,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
 <body>
 <header class="khead">
   <a href="../../">← bank.in Birth &amp; Death Registry</a>
+  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap">

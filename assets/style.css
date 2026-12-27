@@ -766,3 +766,26 @@ tr.on td { background: #f1ead8; }
 .klbl { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-left: 5px; }
 .kcontact-sec .kfacts td a { text-decoration: none; }
 .kcontact-sec .kfacts td a:hover { text-decoration: underline; }
+
+/* ---- Browsing-persona paths, skip link, overview incident pulse (2026-12-27) ---- */
+.skip-link { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 8px 14px; z-index: 1000; font-weight: 600; }
+.skip-link:focus { left: 8px; top: 8px; }
+.ov-paths { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 4px 0 18px; }
+.ov-path { display: flex; flex-direction: column; gap: 4px; background: var(--paper); border: 1.5px solid var(--ink); border-radius: 10px; padding: 14px 16px; text-decoration: none; color: var(--ink); box-shadow: 2px 2px 0 rgba(29,26,19,0.08); transition: transform .12s ease, box-shadow .12s ease; }
+.ov-path:hover { transform: translateY(-1px); box-shadow: 3px 4px 0 rgba(29,26,19,0.12); }
+.ov-path-k { font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--red); }
+.ov-path-h { font-family: var(--serif); font-size: 21px; line-height: 1.1; }
+.ov-path-d { font-size: 12.5px; color: #45402f; flex: 1; }
+.ov-path-go { font-size: 12.5px; font-weight: 600; color: var(--navy); margin-top: 4px; }
+.ov-path:hover .ov-path-go { text-decoration: underline; }
+.ov-latest h3 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin: 0; }
+.ov-latest-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+.ov-latest-links { font-size: 12.5px; font-weight: 600; }
+.bank-verdict { border-left: 6px solid var(--muted); }
+.bank-verdict.v-bad { border-left-color: var(--red); }
+.bank-verdict.v-warn { border-left-color: var(--amber); }
+.bank-verdict.v-ok { border-left-color: var(--green); }
+.bank-verdict h2 { font-size: 24px; }
+.verdict-actions { font-size: 13px; font-weight: 600; margin: 6px 0; }
+.verdict-actions a { color: var(--navy); }
+@media (max-width: 640px) { .ov-paths { grid-template-columns: 1fr 1fr; gap: 8px; } .ov-path { padding: 10px 12px; } .ov-path-h { font-size: 17px; } .ov-path-d { font-size: 11.5px; } }

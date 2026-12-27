@@ -148,7 +148,8 @@ def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, in
             f'    <h2>Cyber incidents (0)</h2>\n'
             f'    <p class="knote">No cyber incidents recorded against this bank in the public record '
             f'({status}). Absence of an entry is not proof of safety. '
-            f'<a href="incidents/{esc(d)}.html">Full incident page →</a></p>\n'
+            f'<a href="incidents/{esc(d)}.html">Full incident page →</a> · '
+            f'<a href="incidents/timeline.html">All incidents timeline →</a></p>\n'
             f'  </section>\n'
         )
     rows = "".join(
@@ -164,7 +165,8 @@ def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, in
         f'    <ul class="ktimeline">{rows}</ul>\n'
         f'    <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status '
         f'(bank-confirmed / verified by our bench / under verification / unverified claim). '
-        f'<a href="incidents/{esc(link_apex)}.html">Full incident page →</a></p>\n'
+        f'<a href="incidents/{esc(link_apex)}.html">Full incident page →</a> · '
+        f'<a href="incidents/timeline.html">All incidents timeline →</a></p>\n'
         f'  </section>\n'
     )
 
@@ -372,6 +374,7 @@ def main() -> int:
 <body>
 <header class="khead">
   <a href="../">← bank.in Birth &amp; Death Registry</a>
+  <nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap">
@@ -615,6 +618,7 @@ def build_index(banks, master, snapshot, incidents=None):
 <body>
 <header class="khead">
   <a href="../">← bank.in Birth &amp; Death Registry</a>
+  <nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap kindex">

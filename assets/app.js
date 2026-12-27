@@ -398,6 +398,33 @@ function renderOverview() {
       <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-ovq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
     </div>
 
+    <section class="ov-paths" aria-label="Start by who you are">
+      <a class="ov-path" href="?tab=bank">
+        <span class="ov-path-k">Bank customer</span>
+        <span class="ov-path-h">Check your bank</span>
+        <span class="ov-path-d">Plain-language results for your bank's .bank.in domains — email spoofing, DNSSEC, HTTPS, test portals, exposed files — plus its recorded cyber incidents.</span>
+        <span class="ov-path-go">Find your bank →</span>
+      </a>
+      <a class="ov-path" href="bank/incidents/timeline.html">
+        <span class="ov-path-k">Journalist · researcher</span>
+        <span class="ov-path-h">Cyber incidents timeline</span>
+        <span class="ov-path-d">Every recorded cyber incident against Indian banks, newest first by year, with claim status and source. Plus the census explorer, daily changes and reports.</span>
+        <span class="ov-path-go">Open the timeline →</span>
+      </a>
+      <a class="ov-path" href="regulatory.html">
+        <span class="ov-path-k">Policymaker · regulator</span>
+        <span class="ov-path-h">RBI rules vs what the data shows</span>
+        <span class="ov-path-d">Each registry signal mapped to the RBI / CERT-In obligation it bears on, with monthly reports and the active-bank master register.</span>
+        <span class="ov-path-go">Read the rules map →</span>
+      </a>
+      <a class="ov-path" href="?tab=about">
+        <span class="ov-path-k">Data · developer</span>
+        <span class="ov-path-h">Open data &amp; exports</span>
+        <span class="ov-path-d">JSON and CSV datasets, the active-bank master, llms.txt for AI assistants, and the method behind every number.</span>
+        <span class="ov-path-go">Browse data &amp; method →</span>
+      </a>
+    </section>
+
     <div class="ov-sec-head">
       <h2>Today's audit at a glance</h2>
       <p>Seven <b>objective</b> questions a bank customer can ask. Tap the <span class="qhelp qstatic" aria-hidden="true">?</span> on any check for a plain-language explanation, or drill into the evidence.</p>
@@ -415,8 +442,12 @@ function renderOverview() {
         ${quick.map(([tt, l]) => `<button type="button" class="chip" data-goto="${tt}">${esc(l)}</button>`).join("")}
       </div>
       <p class="card-sub" style="margin-top:10px">New here? Read <a href="?tab=about">how this works and why</a>, or the <a href="regulatory.html">RBI rules map</a>.</p>
-    </div>`;
+    </div>
+
+    <section class="card ov-latest" id="ov-latest" aria-live="polite"></section>`;
   const p = $("#panel-overview");
+  renderOverviewLatest();
+  loadIncidents();
   p.querySelectorAll("[data-goto]").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.goto)));
   const form = $("#ov-search-form");
   if (form) form.addEventListener("submit", (e) => {
@@ -1201,6 +1232,17 @@ function renderAbout() {
         <li><b>Reports</b> — DNSSEC gap by institution type, public test/UAT estates, HTTPS gap, default hosting hostnames (cPanel, webmail, autodiscover…), hygiene scoreboard, DNS hygiene (DNSSEC chain, CAA, IPv6, nameserver providers, dangling CNAMEs), web &amp; TLS hygiene (headers, HSTS, certificates, trackers), exposed files, bank-type comparison, hall of fame / shame.</li>
         <li><b>Email trust</b> — DMARC policy map (who is spoofable today), SPF strictness, DKIM selector discovery, MTA-STS / TLS-RPT / DANE / BIMI, dormant apex lockdown.</li>
         <li><b>Trivia</b> — oldest and newest banks, biggest estate, longest hostname, default-panel silhouettes, unregistered ghosts.</li>
+        <li><b>Cyber incidents</b> — a hand-curated, all-time ledger of public cyber incidents against Indian banks (breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, regulator-confirmed cyber penalties). Browse <a href="bank/incidents/">by bank</a> or read the <a href="bank/incidents/timeline.html">chronological timeline</a>; every row carries a claim status and verification level, and a leak-site listing is never treated as proof of a breach.</li>
+      </ul>
+    </div>
+
+    <div class="card about" id="data">
+      <h2>Data &amp; downloads</h2>
+      <p class="card-sub">Everything on this site is open data, refreshed daily; each file is rebuilt with the registry.</p>
+      <ul>
+        <li><b>CSV exports</b> — <a href="data/exports/banks.csv">banks.csv</a> · <a href="data/exports/hosts.csv">hosts.csv</a> · <a href="data/exports/reports.csv">reports.csv</a> · <a href="data/exports/summary.csv">summary.csv</a> · <a href="data/exports/contacts.csv">contacts.csv</a></li>
+        <li><b>JSON datasets</b> — <a href="data/incidents.json">incidents.json</a> · <a href="data/lookup.json">lookup.json</a> · <a href="data/banks.json">banks.json</a> · <a href="data/stats.json">stats.json</a> · <a href="master/active-banks.json">active-banks.json</a></li>
+        <li><b>For machines</b> — <a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap.xml</a></li>
       </ul>
     </div>
 
@@ -1481,8 +1523,38 @@ function loadIncidents() {
       state.incidents = d;
       state.incidentsLoading = false;
       if (state.tab === "bank") renderBankPanel();
+      renderOverviewLatest();
     })
     .catch(() => { state.incidentsLoading = false; });
+}
+
+function renderOverviewLatest() {
+  const box = $("#ov-latest");
+  if (!box) return;
+  const inc = state.incidents;
+  if (!inc) {
+    box.innerHTML = `<h3>Latest cyber incidents</h3><p class="card-sub">Loading the latest recorded incidents…</p>`;
+    return;
+  }
+  const recs = inc.incidents || {};
+  const rows = Object.values(recs)
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.id).localeCompare(String(a.id)))
+    .slice(0, 6);
+  const cls = inc.status_classes || {};
+  const counts = inc.counts || {};
+  const items = rows.map((r) => {
+    const apex = (r.apexes || [])[0];
+    const href = apex ? `bank/incidents/${encodeURIComponent(apex)}.html#${encodeURIComponent(r.id)}` : r.page;
+    return `<li><span class="tldate">${esc(r.date)}</span><span><a href="${esc(href)}">${esc(r.title)}</a> <span class="kp ${esc(cls[r.status] || "warn")}">${esc(r.status_label || r.status)}${r.level ? " · " + esc(r.level) : ""}</span></span></li>`;
+  }).join("");
+  box.innerHTML = `
+    <div class="ov-latest-head">
+      <h3>Latest cyber incidents</h3>
+      <span class="ov-latest-links"><a href="bank/incidents/timeline.html">Full timeline →</a> · <a href="bank/incidents/">By bank →</a></span>
+    </div>
+    <p class="card-sub">${fmt(counts.incidents || Object.keys(recs).length)} recorded incidents across ${fmt(counts.banks || 0)} banks in the all-time public record — the newest six are below. Every row carries our claim status and links to the bank's incident page or primary source.</p>
+    <ul class="ktimeline">${items || `<li><span>No incidents recorded yet.</span></li>`}</ul>
+    <p class="knote">A leak-site listing is never proof of a breach. <a href="bank/incidents/">Browse all banks with incidents</a> · <a href="bank/incidents/timeline.html">Open the chronological timeline →</a></p>`;
 }
 
 function incidentKsecHtml(a, bankId) {
@@ -2045,6 +2117,20 @@ function renderBankProfile() {
     });
   }
   const sym = { ok: "✓", warn: "!", bad: "✗", na: "·" };
+  const badChecks = checks.filter((c) => c.st === "bad");
+  const warnChecks = checks.filter((c) => c.st === "warn");
+  const okChecks = checks.filter((c) => c.st === "ok");
+  const verdictHtml = apexes.length ? `
+    <div class="card bank-verdict ${badChecks.length ? "v-bad" : warnChecks.length ? "v-warn" : "v-ok"}">
+      <h2>In plain English <span class="count-pill">${okChecks.length} of ${checks.length} checks pass</span></h2>
+      <p class="card-sub">${badChecks.length
+        ? `<b>${badChecks.length} red flag${badChecks.length === 1 ? "" : "s"}</b> on this bank's public .bank.in presence: ${badChecks.map((c) => `<b>${esc(c.title)}</b>`).join(", ")}.${warnChecks.length ? ` ${warnChecks.length} more item${warnChecks.length === 1 ? "" : "s"} could be stronger.` : ""}`
+        : warnChecks.length
+          ? `No red flags found; <b>${warnChecks.length} item${warnChecks.length === 1 ? "" : "s"} could be stronger</b>: ${warnChecks.map((c) => `<b>${esc(c.title)}</b>`).join(", ")}.`
+          : `All ${checks.length} public checks passed — no red flags found on its .bank.in presence today.`}</p>
+      <p class="verdict-actions">${sel ? `<a href="bank/incidents/${esc(sel)}.html">Cyber incidents page →</a> · ` : ""}<a href="bank/incidents/timeline.html">All-banks incident timeline →</a> · <a href="?tab=about">What these checks mean &amp; method →</a></p>
+      <p class="knote">Observations of public DNS and HTTPS records only — not a security audit, and not a statement that the bank is unsafe. Absence of an incident entry is not proof of safety.</p>
+    </div>` : "";
   const checkHtml = checks.map((c) => `
     <li class="tcheck ${c.st}">
       <span class="tstate" aria-hidden="true">${sym[c.st]}</span>
@@ -2085,6 +2171,7 @@ function renderBankProfile() {
       <p class="card-sub">${esc(b.cat)}${b.rbi ? " · RBI-listed" : ""}${b.ticker ? ` · NSE <b class="mono">${esc(b.ticker)}</b>` : ""}${(b.ifsc || []).length ? ` · IFSC <b class="mono">${esc(b.ifsc.join(", "))}</b>` : ""}${b.branches ? ` · ${fmt(b.branches)} branches` : ""}${webLinks ? ` · ${webLinks}` : ""}</p>
       <button type="button" class="linklike" id="bank-clear">← All banks</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this bank profile">🔗 Copy link</button>
     </div>
+    ${verdictHtml}
     ${apexes.length ? `
     <div class="card">
       <h2>What we check <span class="count-pill">${checks.filter((c) => c.st === "ok").length} of ${checks.length} good</span></h2>

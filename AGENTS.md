@@ -1,76 +1,142 @@
-# bank-registry
+# bank-registry — agent notes
 
-Static GitHub Pages site: **https://bankregistry.cashlessconsumer.in/** (repo `CCAgentOrg/bank-registry`, branch `main`, Pages root).
+Static GitHub Pages site: **https://bankregistry.cashlessconsumer.in/** — the `.bank.in` Birth & Death Registry (every Indian bank's `.bank.in` apex, host estate, trust checks, contacts, and all-time public cyber-incident record).
 
-Birth & death census of India's `.bank.in` namespace, rebuilt daily (snapshot date in `data/stats.json`; currently ~18,125 hosts across ~1,609 apex banks). Daily refresh: `scripts/refresh.sh`, also invoked from `../bank-in-domains/scripts/zo_refresh.sh` after the bank-in-domains push (08:00 IST automation).
+- Repo `CCAgentOrg/bank-registry`, branch `main`, Pages root. Deploy lag after push ≈ 100 s — verify live only after waiting.
+- **Work only in the active worktree** (`.../bank-registry-wt` under the conversation workspace). `/home/workspace/Projects/bank-registry` may be stale.
+- Push flow: `git fetch origin main && git rebase origin/main && git push origin HEAD:main` (HEAD may be detached; always push `HEAD:main`).
+- Daily refresh: `scripts/refresh.sh` and `.github/workflows/refresh.yml` (04:00 UTC); also invoked from `../bank-in-domains/scripts/zo_refresh.sh` at 08:00 IST. Snapshot date is dynamic (`date.today()` in `build.py`).
 
-## Layout
+## Current state (2026-12-27)
 
-- `index.html` — shell with primary objective tabs (Overview dashboard · Find your bank · Security checks · Email trust · Changes · About) plus a Detailed records row (Census · Active banks · Timeline · Death registry · States · Trivia); links to `review.html`, `regulatory.html`, `monthly/`. Every technical check has a `?` help popover (glossary in `assets/app.js` `HELP`; kundli pages carry a `title` tooltip + glossary `<details>`)
-- `assets/style.css`, `assets/app.js` — no-dependency frontend; fetches JSON at load (`data/stats.json`, `banks.json`, `hosts.json`, `reports.json`, `changes.json`, `ifsc_states.json`, `alerts.json`, `data/probes/{dmarc,spf,dkim,mail}.json`, `data/lookup.json`). Find your bank tab renders the Bank Kundli inline from `data/lookup.json` (life record, trust signals, facts, estate hosts from `state.byBank`) with A–Z letter browse + search over active banks and `others`; no separate kundli index link in nav. Permalink state in the query string (`?tab=bank&bank=<id>&apex=<apex>`, `?tab=bank&apex=<apex>`, `?tab=bank&q=`, `?tab=census&view=&q=&status=&sort=&page=&expanded=`, `?tab=states&state=`, `?tab=master&mq=&mcat=&msort=&mpage=&mexpanded=`) via `parseBankRegistryUrl`/`applyUrlState`/`syncUrl`, with popstate support and 🔗 Copy link buttons (`data-copyurl`)
-- `assets/kundli.css` — style for per-bank Kundli pages (incl. `.kp.warn` status pill + `.kincbadge` incident badge)
-- `bank/<apex>.html` + `scripts/build_kundli.py` — static standalone Bank Kundli page per apex (Contact block — website, email, support numbers; life record, trust signals, cyber incidents when present, IFSC identity, facts, estate table); `bank/index.html` is a generated static A–Z searchable index (master banks → kundli links + incident badge links + unmatched apexes). The primary UI is the inline kundli in the Find your bank tab (`incidentKsecHtml` + `loadIncidents()` in `assets/app.js`); these pages are the permalink/SEO copies and sitemap targets.
-- `bank/incidents/<apex>.html` + `bank/incidents/index.html` + `bank/incidents/timeline.html` + `scripts/build_incidents.py` — cyber-incident subpage for EVERY .bank.in apex (1616 pages; bank apexes + unmatched others) plus the incidents-by-bank index and a cross-bank chronological `timeline.html` (all incident rows newest first, grouped by year, year jump-nav; empty-apex banks link to primary source): banks with recorded incidents (ALL-TIME public record per `docs/deep-research.md`) list them with claim status (bank-confirmed / regulator-confirmed / verified by our bench / defacement verified / reported / under verification / claim unverified) and claimbook level (L0–L4); banks with none get an explicit clean page showing their deep-sweep status (`noindex,follow`, excluded from sitemap). Seed: `data/incidents-source.json` (hand-curated — edit to add incidents; includes `status_keys`); build_incidents validates bank ids/apexes against `data/lookup.json`, writes `data/incidents.json` (index grouped by bank/apex, counts, status classes) and the pages + index + `timeline.html`, deleting stale ones. Runs BEFORE build_kundli.py in refresh order.
-- `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` + `scripts/build_monthly.py` — monthly reports (births, discoveries, change events)
-- `regulatory.html` — regulatory mapping (RBI `.bank.in` circular, RBI 2026 cybersecurity directions, CERT-In 2022 directions) with RTI hooks; live numbers from `data/reports.json`
-- `review.html` + `assets/review.js` — Review → PR page: browse `master/review-queue.json`, decide (ignore apex, flag legacy/nonbank/active, create bank), decisions in localStorage, Raise PR via fine-grained GitHub token or download `decisions.json`
-- `scripts/review_submit.py DECISIONS.json [--pr]` — merges decisions into `master/overrides.json`, rebuilds master, optionally branch/commit/push/`gh pr create`
-- `scripts/research_unmapped.py run --limit N` / `apply [--dry-run]` — TokenRouter research agent maps queued apexes (`apex_review`/`apex_unmatched`) to IFSC candidates or flags new banks; decisions validate against `data/ifsc_dir.json`, write `master/overrides.json`, audit trail in `master/research-log.json` (state in gitignored `cache/research_results.json`)
-- `master/` — active-bank master register (goal, schema, sources in `master/README.md`): `active-banks.json/csv`, `banks-index.json`, `legacy.json`, `review-queue.json`, `summary.json`; `overrides.json` is the only hand-edited file. Queue 2026-12-16: 512 apex_review + 39 apex_unmatched + 8 rbi_bank_unmatched + 1 ifsc_orphan; 1,291 active banks (157 RBI-listed)
-- `data/tickers.json` — NSE stock tickers (symbol + ISIN) for the 41 listed banks in the registry, keyed by active-bank master id (source: NSE EQUITY_L.csv); read by `build_lookup.py` (adds `ticker`/`isin`), `build_incidents.py`, `build_kundli.py` and `assets/app.js` (ticker pills on incident pages/index, kundli facts and bank index; unlisted banks show "Not listed on NSE")
-- `data/contacts.json` — standard bank contact directory (one record per active bank: `website`, `emails[{value,label,source}]`, `phones[{value,label,source}]`, `sources`, `fetched_at`, `status`); harvested read-only from the bank's own website by `scripts/build_contacts.py`
-- `data/incidents-source.json` — hand-curated all-time incident ledger seed (static; grown by the deep-research sweep, 45 incidents across 35 banks at sweep start 2026-12-26); `data/sweep-state.json` — per-bank sweep state (swept date/tier/batch/searches/findings) driving clean-page and kundli sweep-status lines; `data/incidents.json` — derived incident index validated against lookup bank ids, grouped `by_bank`/`by_apex` with claim-status labels/classes. Claim-status transparency is a hard rule: leak-site listing ≠ proof of breach; never upgrade a status without published evidence (CyberOpsec ethics). Backfill sources: public reporting Dec 2023–Dec 2026, exchange filings, RBI orders, UpGuard/breach trackers.
-- `data/hosts.json`, `data/banks.json`, `data/stats.json`, `data/reports.json` — core built artifacts (committed; abbreviated keys — host `{d,a,s,f,t,c,fl}`, bank `{d,reg,del,sig,created,first,ourfirst,h,a,dl,s,ht,nsc,inz,regr,ic,ifn,ift,ifb,ifs}`)
-- `data/ifsc_dir.json` — IFSC bank directory: code → {name, type, sample, branches} (razorpay/ifsc v2.0.62 + ifsc.razorpay.com name lookup); `data/ifsc_map.json` — apex → IFSC identity (threshold 0.7, 1,055/1,606 matched)
-- `data/ifsc_states.json` — state-level IFSC coverage (42 states, 183,208 branches; from razorpay/ifsc IFSC.csv + ifsc_dir/ifsc_map)
-- `data/probes/` — probe outputs: `dmarc`, `spf`, `dkim`, `mail`, `dnssec`, `caa`, `mx`, `ns`, `ipv6`, `securitytxt`, `cname` (bankprobe.py) + `web.json` (webprobe.py), `exposed.json` (exposed.py), `benchmark.json` (benchmarks.py), `cname-hosts.json`
-- `data/changes.json` — daily change feed (rolling 60 days: new_hosts, deaths, revived, new_banks, cert_expiring, grade_drops)
-- `data/alerts.json` — automated signals (exposed_path, admin_hostname, cert_expiring, grade_drop, new_bank, new_host)
-- `data/exports/{banks,hosts,reports,summary,contacts}.csv` — flat downloads; `data/badges/<apex>.json` — shields.io endpoint badge per bank
-- `data/catalog.json` + `scripts/check_catalog.py` — manifest of every `data/` file (static/upstream/derived/probe, producer, cadence); check runs in refresh.sh + GHA
-- `data/upstream/` — raw captn3m0/bank.in files (domains.csv, hostnames.txt, hostnames-live.txt, domains.txt) + `rbi-banklist.json`
-- `cache/` — regenerated intermediates (gitignored): `lifecycle.json`, `dead_verify.json`, `ifsc_review.json`, `IFSC.csv` (35 MB, razorpay/ifsc)
+- Snapshot **2026-12-27**: 18,494 hosts across **1,616 apex banks** (1,581 registered); 10,617 alive / 198 dead / 7,679 silent.
+- `data/lookup.json`: **1,610 active banks** + 43 unmatched `others` apexes. Master register: 1,291 active banks (157 RBI-listed).
+- **Cyber-incident ledger: 235 incidents across 128 banks / 142 apexes** (all-time public record; `docs/deep-research.md` is the running log).
+- **Deep-research sweep COMPLETE (T1–T4)**: all 1,610 banks swept (50 T1 + 141 T2 + 360 T3 + 1,059 T4), 212 T4 batches. Remaining work is follow-ups only — see `## Open items`.
+
+## Layout & architecture
+
+### SPA (`index.html` + `assets/app.js` + `assets/style.css`)
+
+No-dependency frontend; fetches JSON at load (`data/stats.json`, `lookup.json`, `banks.json`, `hosts.json`, `reports.json`, `changes.json`, `ifsc_states.json`, `alerts.json`, `incidents.json`, `data/probes/{dmarc,spf,dkim,mail}.json`).
+
+- Primary tabs: **Overview** (default) · **Find your bank** · **Security checks** (`reports`) · **Email trust** · **Changes** · **About**; right-side links: **Cyber incidents** (`bank/incidents/timeline.html`), **RBI rules** (`regulatory.html`).
+- Sub-tabs (Detailed records): Census explorer · Active-bank master · Timeline · Death registry · States · Trivia.
+- Overview: hero, **"Who are you?" persona paths** (`.ov-paths`: Bank customer → `?tab=bank`; Journalist · researcher → timeline; Policymaker · regulator → `regulatory.html`; Data · developer → `?tab=about`), seven objective cards, **Latest cyber incidents pulse** (`#ov-latest`, `renderOverviewLatest()` — newest 6 incidents; populated by `loadIncidents()`), and links to monthly/review.
+- Find your bank: renders the Bank Kundli inline from `data/lookup.json` (life record, trust signals, facts, estate hosts). **"In plain English" verdict card** (`renderBankProfile()`): counts of red flags/warnings, plain-language list, links to incident page/timeline/About; classes `bank-verdict v-bad|v-warn|v-ok`. Incident blocks via `incidentKsecHtml`.
+- About: includes **Cyber incidents** bullet and **Data & downloads** card (`#data`) linking CSV exports, JSON datasets, `llms.txt`, `sitemap.xml`.
+- Accessibility/browsing conventions: `<a class="skip-link" href="#main">` at top of `index.html`, `<main id="main">`; `aria-live="polite"` on overview latest block; `.sr-only` utility in `kundli.css`; every technical check has a `?` help popover (`HELP` in `app.js`).
+- Permalink state in query string via `parseBankRegistryUrl`/`applyUrlState`/`syncUrl` + popstate + 🔗 Copy link buttons (`data-copyurl`): `?tab=bank&bank=<id>&apex=`, `?tab=bank&q=`, `?tab=census&view=&q=&status=&sort=&page=&expanded=`, `?tab=states&state=`, `?tab=master&mq=&mcat=&msort=&mpage=&mexpanded=`.
+
+### Static pages (generated)
+
+- `bank/<apex>.html` + `bank/index.html` — `scripts/build_kundli.py`. Standalone Bank Kundli per apex (Contact block, life record, trust signals, cyber incidents when present, IFSC identity, facts, estate, ticker). `bank/index.html` is a static A–Z searchable index with incident badges.
+- `bank/incidents/<apex>.html` + `bank/incidents/index.html` + `bank/incidents/timeline.html` — `scripts/build_incidents.py`. A subpage for EVERY apex (1,616): banks with incidents list them with status + level; banks with none get an explicit swept-clean page (`noindex,follow`, not in sitemap). `index.html` is the by-bank incident index. `timeline.html` is the cross-bank chronological timeline (all 235 entries, newest first, grouped by year, "Jump to year" nav, client-side `#tl-q` search + `#tl-st` status filter + `#tl-count-out` count, back-to-top). Empty-apex banks link to the primary source instead of a bank page.
+- All three builders emit a shared top nav `<nav class="knav" aria-label="Site">` — Find your bank · Incidents timeline · RBI rules (relative paths vary per depth: `../`, `../../`, `./` within `bank/incidents/`).
+- `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` — `scripts/build_monthly.py`; same `.khead` + `.knav` header.
+- `regulatory.html` — regulatory mapping (RBI `.bank.in` circular, RBI 2026 cybersecurity directions, CERT-In 2022 directions) with RTI hooks; masthead links to Find your bank + incidents timeline. Live numbers from `data/reports.json`.
+- `review.html` + `assets/review.js` — Review → PR page for `master/review-queue.json` (localStorage decisions; GitHub token PR or `decisions.json` download); masthead links to incidents timeline.
+- `assets/kundli.css` — styles shared by kundli/incidents/monthly pages, including `.khead nav.knav`, `.tl-filters`, `.ktimeline`/`.tldate`/`.tltxt`, `.sr-only`, `.kp.warn`, `.kincbadge`.
+- `llms.txt`, `llms-full.txt`, `sitemap.xml` — `scripts/build_llms.py` (sitemap includes `bank/incidents/timeline.html`).
+
+### Other top-level files
+
+- `master/` — active-bank master register (schema, sources in `master/README.md`): `active-banks.json/csv`, `banks-index.json`, `legacy.json`, `review-queue.json`, `summary.json`; `overrides.json` is the only hand-edited file.
+- `docs/deep-research.md` — running sweep log, tier table, method, claim-status rules, progress entries, scope honesty.
+- `assets/review.js`, `robots.txt`, `.nojekyll` as present.
+
+## Data files (`data/`)
+
+- `stats.json`, `banks.json`, `hosts.json`, `reports.json` — core built artifacts. Abbreviated host keys `{d,a,s,f,t,c,fl}`; bank keys `{d,reg,del,sig,created,first,ourfirst,h,a,dl,s,ht,nsc,inz,regr,ic,ifn,ift,ifb,ifs}`.
+- `lookup.json` — schema 3: active banks (full kundli fields + compact `contact` block) + `others` (43 unmatched apexes).
+- `incidents-source.json` — hand-curated seed. Dict `{schema, updated, description, status_keys, incidents, window}`; `incidents` list of seed entries (edit this to add incidents). `sweep_merge.py` maintains it.
+- `incidents.json` — derived (`build_incidents.py`). Dict `{schema, updated, window:{from,to}, snapshot, counts:{incidents, banks, apexes}, status_labels, status_classes, incidents:{<id>: record}, by_apex, by_bank, bank_tickers}`. Record keys: `id, banks[], apexes[], date, date_label, actor, type, title, claim, status, status_label, level, verdict, page, sources[], updated`. `apexes` may be `[]` (bank has no confirmed `.bank.in` domain).
+- `sweep-state.json` — `{schema, updated, description, banks:{<bank id>:{swept, tier, batch, searches, findings}}}`; consumed by `build_incidents.py` (clean-page line) and `build_kundli.py` (zero-state). An entry means the bank's public-record sweep is done.
+- `tickers.json` — NSE symbol + ISIN for the 41 listed banks keyed by master id; used by `build_lookup`, `build_incidents`, `build_kundli`, `app.js`.
+- `contacts.json` — one record per active bank (`website`, `emails[{value,label,source}]`, `phones[...]`, `sources`, `fetched_at`, `status`); from `scripts/build_contacts.py`.
+- `ifsc_dir.json`, `ifsc_map.json`, `ifsc_states.json` — IFSC directory, apex→IFSC identity (threshold 0.7), state coverage (42 states, 183,208 branches).
+- `probes/` — `dmarc`, `spf`, `dkim`, `mail`, `dnssec`, `caa`, `mx`, `ns`, `ipv6`, `securitytxt`, `cname` (bankprobe.py), `web.json` (webprobe.py), `exposed.json` (exposed.py), `benchmark.json`, `cname-hosts.json`.
+- `changes.json` (rolling 60 days), `alerts.json`, `exports/{banks,hosts,reports,summary,contacts}.csv`, `badges/<apex>.json` (shields.io endpoint).
+- `catalog.json` + `scripts/check_catalog.py` — every `data/` file classified static/upstream/derived/probe with producer/cadence; runs in refresh.sh + GHA.
+- `upstream/` — raw captn3m0/bank.in files + `rbi-banklist.json`. `cache/` — gitignored intermediates (`lifecycle.json`, `dead_verify.json`, `ifsc_review.json`, `IFSC.csv`).
+
+## Cyber-incident ledger — schema & editorial bar
+
+Claim statuses (`status` → label, UI class): `verified` → "Verified by our bench" (ok) · `defacement-verified` → "Defacement verified" (ok) · `bank-confirmed` → "Bank-confirmed" (ok) · `regulator-confirmed` → "Regulator-confirmed" (ok) · `reported` → "Reported (media / filings)" (warn) · `under-verification` → "Under verification" (warn) · `claim-unverified` → "Claim unverified" (bad). Levels: **L4** for bank/regulator-confirmed, bench-verified, defacement-verified, and credibly reported events; **L1** for leak-site-only/aggregator-only claims.
+
+Binding editorial rules:
+
+- Leak-site listing ≠ proof of breach; never upgrade a status without published evidence. A claim from an aggregator/monitor without samples/press/bank/regulator corroboration is below the bar (e.g. Kurla Nagrik Telegram claim, Virudhunagar malware-feed blacklist).
+- Every entry needs `page` (primary source URL) plus `sources[]`. Single-source regional press is acceptable as `reported` L4 only when directly fetched and verified; otherwise drop or mark `under-verification`/`claim-unverified` accordingly.
+- **RBI penalty bar**: a penalty enters only when the order cites a cyber-security-framework violation (Basic/Comprehensive CSF, incident reporting, VA/PT, IT governance) OR actual unauthorised e-transactions are documented. SMS-Reply-channel-only, KYC, audit, deposit/lending penalties are dropped (precedents: Progressive Mercantile, Ranuj Nagrik, Chanasma Nagrik, Panchsheel Mercantile, Textile Traders, Co-operative Bank of Rajkot).
+- Comparitech rule: never file on a Comparitech listing alone — fetch its `/data/incidents/<slug>.json` and chase the underlying press article (iTWire-class); file `reported` L4 only when the press source verifies by direct fetch (Nav Jeevan precedent).
+- Foreign banks: India-nexus only (Indian entity, Indian operations/customers/data, or RBI/CERT-In action on the Indian entity); parent-group overseas events excluded.
+- Shared-apex infrastructure (e.g. Rajasthan State Co-operative Bank's FIG/Gateway affecting 29 DCCBs) is filed at apex-bank level, not copied to each member bank without per-bank evidence.
+- PII-free: use "Rs" not `₹`; no customer/employee names, account numbers, or amounts that identify individuals. Aggregators publish aggregates only.
+- `window` remains the "public record" window label; `page` of an incident may be external if the bank has no apex. Dates: `YYYY-MM-DD`, `date_label` human-readable. Sort seed incidents date desc.
+- Exposed-path / vulnerability findings: follow CyberOpsec/Narasimha disclosure rules; publish aggregates only.
+
+## Deep-research sweep (COMPLETE)
+
+- Tiers: T1 50 scheduled commercial; T2 141 foreign + scheduled UCB + state co-op; T3 360 DCCB/RRB; T4 1,059 non-scheduled UCB/LAB (light 2-search pass). All complete 2026-12-27; log in `docs/deep-research.md`.
+- Method: research agent per bank (5/bank batch), web searches for RBI penalties/breach/ransomware/defacement/leak claims/exchange filings → strict JSON findings; curator (main session) triages, dedupes, fixes dates/levels, writes seed entries; merge with `python3 scripts/sweep_merge.py <batch.json>`; rebuild chain; commit per 5-bank batch (docs entry appended to `docs/deep-research.md`); push; verify live.
+- Runner lives in the conversation workspace `sweep/run_batch.py <manifest> <start> <end> [--light]`; outputs `sweep/research/t4b<NNN>-<bank_id>.json` (parse `resp.output` string between `{` and last `}`). Batch manifests `sweep/t4batch<N>.json` shape `{tier, batch, banks:[{id, searches:[...], incidents:[seeds]}]}`.
+- Rate limits: 429s hit wave tails — split into 3+3, delete malformed files, cooldown 90–380 s, re-run (runner skips existing output files). A malformed file may be an extra brace — delete and rerun that single item.
+- `NOHUP` pitfall: `cd X && nohup … &` backgrounds the whole chain — use absolute paths for all follow-up checks.
+- State notes live in the conversation workspace `sweep/SWEEP-STATE.md` (finalised: all tiers complete).
 
 ## Scripts
 
-- `scripts/build.py` — builds `hosts.json`, `banks.json`, `stats.json` from upstream files + bank-in-domains master CSV + cache/
-- `scripts/reports.py` — builds `data/reports.json` (DNSSEC gap, test/UAT estates, HTTPS gap, default hosting hostnames, hygiene scoreboard, email trust dmarc/spf/dkim/mail/dormant, dnssec_probe, caa, ipv6, ns, cname, securitytxt, web, exposed, comparison, hall_of_fame/shame, benchmark); section logic lives in `scripts/probe_reports.py`
-- `scripts/build_lookup.py` — builds `data/lookup.json` (schema 3: active banks + their `.bank.in` apexes with full kundli fields — life dates, trust checks, IFSC identity/states, host counts, and a compact `contact` block — plus `others` = 544 unmatched apexes; only `.bank.in` apexes, non-.bank.in master websites skipped)
-- `scripts/build_master.py` — rebuilds `master/` (IFSC groups, RBI bank matching under same-category constraint, apexes/hosts/ifsc_states, legacy split, review queue, overrides)
-- `scripts/fetch_rbi_banklist.py` — parses RBI List of Banks in India → `data/upstream/rbi-banklist.json`
-- `scripts/fetch_ifsc.py` / `scripts/map_ifsc.py` — IFSC directory download (/ cache) and apex↔IFSC matching
-- `scripts/build_ifsc_states.py` — IFSC.csv STATE aggregation → `data/ifsc_states.json` (skipped if cache/IFSC.csv missing)
-- `scripts/fetch_upstream.py` — refresh captn3m0/bank.in snapshots → `data/upstream/`
-- `scripts/extract_history.py` — recomputes `cache/lifecycle.json` from bank-in-domains git history
-- `scripts/recheck_deaths.py` — DNS re-check of suspect deaths → `cache/dead_verify.json` (dead only on NXDOMAIN or NOERROR-without-address, AAAA-checked)
-- `scripts/build_llms.py` — regenerates `llms.txt`, `llms-full.txt`, `sitemap.xml` (incl. bank/, monthly/, regulatory.html)
-- `scripts/changes.py` — diffs today's data against git HEAD → appends/replaces today's entry in `data/changes.json`
-- `scripts/alerts.py` — reads changes.json + probes → `data/alerts.json`
-- `scripts/build_exports.py` — CSV exports + shields.io badges
-- `scripts/build_contacts.py` — read-only crawl of each active bank's public website → `data/contacts.json` (standard website/email/support-number record for every bank; `--refresh`, `--limit`, `--only`, `--max-age-days`, `--from-cache`)
-- `scripts/build_incidents.py` — incident seed → `data/incidents.json` + `bank/incidents/<apex>.html` + `index.html` + `timeline.html` (validates against `data/lookup.json`; run before build_kundli.py)
-- `scripts/build_kundli.py` — per-bank pages → `bank/` (includes the Contact block from `data/contacts.json` and the incidents section from `data/incidents.json`; bank/index.html carries incident badge links)
-- `scripts/build_monthly.py` — monthly report pages → `monthly/`
-- `scripts/bankprobe.py` — probe CLI: `probe KIND` (dmarc, spf, dkim, mail, dnssec, caa, mx, ns, ipv6, securitytxt, cname; `--vantage local|ocitwo`) → `data/probes/<kind>.json`; `pr --branch --title --path` opens a PR via gh; `catalog` checks the catalog
-- `scripts/webprobe.py` — HTTP/TLS estate probe over alive hosts → `data/probes/web.json` (headers grade, HSTS, redirect, cert expiry/issuer/chain/SAN, TLS version, cookies, trackers, server/CDN); `scripts/exposed.py` → `exposed.json` (well-known path checks, GET only); `scripts/benchmarks.py` → `benchmark.json` (control groups: banks_main, gov_in)
-- `scripts/refresh.sh` — daily rebuild entrypoint: upstream → history → death recheck → rbi list → build → reports → master → ifsc_states → exports → changes → alerts → incidents → kundli → monthly → llms → catalog → commit/push
-- `.github/workflows/refresh.yml` — daily auto-refresh (04:00 UTC), same pipeline
-- `scripts/check_catalog.py` — catalog validation (`--list` prints table)
+- `scripts/build.py` — builds `hosts.json`, `banks.json`, `stats.json` from upstream + bank-in-domains master CSV + cache/.
+- `scripts/reports.py` + `scripts/probe_reports.py` — `data/reports.json` (DNSSEC gap, test/UAT estates, HTTPS gap, hosting, hygiene scoreboard, DMARC/SPF/DKIM/mail/dormant, probes, comparison, hall of fame/shame, benchmark).
+- `scripts/build_master.py` — `master/` (IFSC groups, RBI bank matching, legacy split, review queue, overrides).
+- `scripts/build_lookup.py` — `data/lookup.json`.
+- `scripts/build_incidents.py` — seed → `data/incidents.json` + `bank/incidents/<apex>.html` + `index.html` + `timeline.html`; validates bank ids/apexes against lookup; deletes stale pages. Run BEFORE `build_kundli.py`.
+- `scripts/build_kundli.py` — `bank/<apex>.html` + `bank/index.html`.
+- `scripts/build_monthly.py` — `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html`.
+- `scripts/build_llms.py` — `llms.txt`, `llms-full.txt`, `sitemap.xml`.
+- `scripts/build_exports.py`, `build_contacts.py`, `build_ifsc_states.py`, `changes.py`, `alerts.py`.
+- `scripts/fetch_upstream.py`, `fetch_rbi_banklist.py`, `fetch_ifsc.py`, `map_ifsc.py`, `extract_history.py`, `recheck_deaths.py`.
+- `scripts/bankprobe.py` — probe CLI (`probe KIND [--vantage local|ocitwo]`, `pr`, `catalog`); `webprobe.py`, `exposed.py`, `benchmarks.py` — estate-scale probes.
+- `scripts/review_submit.py DECISIONS.json [--pr]` — merge decisions into `master/overrides.json`, rebuild master, optional branch/commit/PR.
+- `scripts/research_unmapped.py run --limit N` / `apply [--dry-run]` — TokenRouter research agent for queued apexes → `master/overrides.json`, audit `master/research-log.json`.
+- `scripts/sweep_merge.py <batch.json>` — merge a curated sweep batch into `data/incidents-source.json` + `data/sweep-state.json`.
+- `scripts/refresh.sh` — daily pipeline: upstream → history → death recheck → rbi list → build → reports → master → ifsc_states → exports → changes → alerts → incidents → kundli → monthly → llms → catalog → commit/push.
+- `scripts/check_catalog.py` — catalog validation (`--list` prints table); runs in refresh.sh + GHA.
 
-## Rebuild
+## Build & verification workflow
 
 ```bash
-python3 scripts/fetch_ifsc.py   # optional: refresh IFSC directory (network, ~2 min)
-python3 scripts/map_ifsc.py     # re-match apexes → IFSC identity
-python3 scripts/build.py        # needs ../bank-in-domains/data/bank_domains_status.csv
-bash scripts/refresh.sh         # full daily pipeline + commit/push
+python3 scripts/build_incidents.py
+python3 scripts/build_kundli.py
+python3 scripts/build_lookup.py
+python3 scripts/build_llms.py
+python3 scripts/check_catalog.py          # must print "catalog check OK"
+node --check assets/app.js                 # JS syntax gate
+bash scripts/refresh.sh                    # full daily refresh (only when needed)
 ```
 
-Preview locally: `python3 -m http.server 8127` from project root. Snapshot date is dynamic (`date.today()`).
+- Local preview: `python3 -m http.server 8127 --bind 127.0.0.1` from worktree root.
+- Screenshots: `agent-browser open <url>`, `agent-browser screenshot <ABS path> --full` (flag is `--full`, never `--full-page`; options order matters; always an absolute output path inside the conversation workspace).
+- Live verify after push: wait ≈100 s, fetch `https://bankregistry.cashlessconsumer.in/...` to confirm deploy.
+- Review at desktop width (1280) and mobile (`.khead nav.knav` wraps to full-width row under 640px).
 
-## Conventions
+## Conventions & guardrails
 
-- Status codes: `a` alive, `s` silent, `d` dead (see README definitions).
-- Host flags bitmask `fl`: 1 our probe DNS, 2 upstream live, 4 our HTTPS, 8 verified dead, 16 in our ledger.
-- IFSC search: a query matching `^[a-z]{4}0[a-z0-9]{6}$` is reduced to its 4-letter bank prefix and matched against `ic`/`ifn`/domain/registrant/hosts.
-- Disclose exposed-path hits via CyberOpsec/Narasimha rules — publish aggregates only.
+- Status codes: `a` alive, `s` silent, `d` dead. Host flags bitmask `fl`: 1 our probe DNS, 2 upstream live, 4 our HTTPS, 8 verified dead, 16 in our ledger.
+- IFSC search: `^[a-z]{4}0[a-z0-9]{6}$` reduced to 4-letter bank prefix, matched against `ic`/`ifn`/domain/registrant/hosts.
+- Do not blank the homepage or overwrite live routes; static pages are regenerated, never hand-edit `bank/`, `monthly/`, `llms*`, `sitemap.xml`.
+- Root workspace AGENTS.md is a routing index only — detail stays here.
+- Any change to page structure should be reflected in `README.md` (what it shows / permalinks) and this file.
+- Do not push without first `git fetch origin main && git rebase origin/main`; resolve conflicts by rebuilding.
+
+## Open items (post-sweep follow-ups)
+
+- **Wardha Nagari Sahakari Adhikosh Bank** — fresh Maharashtra IT adjudicating officer order after TDSAT remand (order 29 May 2026; TDSAT set aside the Feb 2025 Yes Bank reimbursement order); watch for the new order and update `wardha-...` entry.
+- **Gudivada Co-operative Urban Bank** — Global Secret Group Sep 2026 ransomware listing (41.3 GB / 125,988 files claim): verify target domain maps to the bank before filing (watch-list trap flagged repeatedly).
+- **Rajasthan State Co-operative Bank (RSCB)** — check whether its T2 sweep captured the Dec 2026 Financial Inclusion Gateway shutdown affecting 29 co-op banks / ~30 lakh farmers; patch if not (shared-apex item).
+- **jskbraipur.bank.in** — live pages showed `TEST_NEWS_INJECTION`/test-SQL strings in indexed content: Narasimha A0/A1 passive check before any claim.
+- **NACH S3-leak entry** — could attach the T1 banks named in press (SBI, BoB, Axis, HDFC, PNB, Unity SFB, Muthoot) after per-bank verification.
+- **Bijnor DCCB** (`dcbbijnor.bank.in`) — SEO-spam injection: re-check in later pass.
+- **C-Edge Jul 2024 entry** — currently 12 documented client banks; can be extended when new documented clients are found.
+- **ocitwo vantage** — needed for India-blocked fetches (cbi.gov.in, some regional sites, Akamai-blocked Hindi news).
