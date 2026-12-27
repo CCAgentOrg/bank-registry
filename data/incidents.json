@@ -3,13 +3,13 @@
  "updated": "2026-12-27",
  "window": {
   "from": "2023-12-25",
-  "to": "2026-12-25"
+  "to": "2026-12-27"
  },
  "snapshot": "2026-12-27",
  "counts": {
-  "incidents": 235,
-  "banks": 128,
-  "apexes": 142
+  "incidents": 238,
+  "banks": 129,
+  "apexes": 143
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -30,6 +30,85 @@
   "claim-unverified": "bad"
  },
  "incidents": {
+  "saraswat-cyber-outage-2026-12-27": {
+   "id": "saraswat-cyber-outage-2026-12-27",
+   "banks": [
+    "saraswat-co-operative-bank"
+   ],
+   "apexes": [
+    "saraswat.bank.in"
+   ],
+   "date": "2026-12-27",
+   "date_label": "27 Dec 2026",
+   "actor": "Not attributed",
+   "type": "outage (security-related)",
+   "title": "Cyber incident: mobile, internet banking and website put on hold; no customer account impact reported",
+   "claim": "Saraswat Co-operative Bank posted a public notice on X on 27 Dec 2026 that its website and retail and corporate mobile and internet banking had been put on hold because of a cyber incident. The bank said no customer account was impacted, that it was taking steps to safeguard its channels and would restore services shortly. Press coverage confirmed the suspension; the bank did not disclose the nature, cause, scope or duration of the incident, and no restoration update had been posted as of 27 Dec.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed precautionary suspension after a cyber incident; no customer account impact reported, nature and scope undisclosed.",
+   "page": "https://x.com/SaraswatBank/status/2137081784768901266",
+   "sources": [
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms",
+    "https://www.businesstoday.in/industry/banks/story/no-customer-account-is-impacted-mumbai-based-saraswat-bank-suspends-digital-services-after-cyber-incident-575804-2026-12-27"
+   ],
+   "updated": "2026-12-27"
+  },
+  "axis-bank-cyber-incident-2026-12-27": {
+   "id": "axis-bank-cyber-incident-2026-12-27",
+   "banks": [
+    "axis-bank-limited"
+   ],
+   "apexes": [
+    "axis.bank.in"
+   ],
+   "date": "2026-12-27",
+   "date_label": "27 Dec 2026",
+   "actor": "Not attributed",
+   "type": "confirmed incident",
+   "title": "Exchange filing discloses cyber-security incident; banking, digital and payment services reported uninterrupted",
+   "claim": "Axis Bank's Regulation 30 filing dated 27 Dec 2026 disclosed that the bank had detected a cyber-security incident and promptly initiated necessary precautionary and remedial measures. It said a detailed assessment was underway and that, based on its preliminary assessment, there was no impact on operations or business continuity; all banking, digital and payment services were unimpacted and continuing uninterruptedly. The filing did not disclose the nature, cause, timing or scope of the incident.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed disclosure; preliminary assessment reported no operational impact and no service disruption; scope undisclosed.",
+   "page": "https://nsearchives.nseindia.in/corporate/AXISBANK1_27122026224335_SEIntimation_CyberSecurityIncidentSigned.pdf",
+   "sources": [
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/axis-bank-detects-cyber-security-incident-banking-services-remain-unaffected/articleshow/137089791.cms",
+    "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+    "https://bseindia.com/xml-data/corpfiling/AttachLive/d8d4f451-fe46-419e-be5c-f4378e637033.pdf"
+   ],
+   "updated": "2026-12-27"
+  },
+  "upgb-cyber-maintenance-2026-12-27": {
+   "id": "upgb-cyber-maintenance-2026-12-27",
+   "banks": [
+    "uttar-pradesh-gramin-bank"
+   ],
+   "apexes": [
+    "upgb.bank.in"
+   ],
+   "date": "2026-12-27",
+   "date_label": "27 Dec 2026",
+   "actor": "Not attributed",
+   "type": "outage (security-related)",
+   "title": "Digital services under maintenance after reported cyber attack; bank replies conflict with 'scheduled maintenance' report",
+   "claim": "In replies to customers on X on 27 Dec 2026, Uttar Pradesh Gramin Bank said its digital services were under maintenance after \"the cyber attack\", to ensure customer data security and safe banking operations, and did not give a restoration time; reports said the bank had no separate public notice at the time. Mathrubhumi reported that the bank attributed the mobile-banking outage to scheduled maintenance and said UPI and debit-card services were functioning normally. The bank has not issued a formal disclosure confirming a cyber incident, its nature or scope; no data or fund loss is established.",
+   "status": "under-verification",
+   "status_label": "Under verification",
+   "level": "L4",
+   "verdict": "Official X replies refer to maintenance after a cyber attack, while another report quotes scheduled maintenance; bank has not formally confirmed an incident or its scope.",
+   "page": "https://x.com/upgbankindia/status/2137107144487178721",
+   "sources": [
+    "https://x.com/upgbankindia/status/2137108241368989877",
+    "https://x.com/upgbankindia/status/2137107570955579657",
+    "https://bsc.news/news/uttar-pradesh-gramin-bank-cyberattack",
+    "https://cybersixt.com/originals/up-gramin-saraswat-bank-cyberattack",
+    "https://english.mathrubhumi.com/news/india/up-gramin-bank-mobile-banking-services-outage-cyberattack-krj3ihl3"
+   ],
+   "updated": "2026-12-27"
+  },
   "kvb-dlite-suspension-2026-12-26": {
    "id": "kvb-dlite-suspension-2026-12-26",
    "banks": [
@@ -142,16 +221,17 @@
    "actor": "Mr_Raccoon (claimed)",
    "type": "leak claim",
    "title": "Hacker claims 5 TB Bank of Baroda leak \u2014 unverified and possibly recycled",
-   "claim": "A hacker using the name Mr_Raccoon claimed to hold 5 TB of Bank of Baroda data, including 1\u20133 lakh account-opening forms, ID photographs, loan records and customer-support data. A sample shared with the claim showed a matching branch code with account numbers, names, loan limits, balances and auditors' remarks dated April 2025. The bank has not confirmed the claim, and reporters noted the sample may be recycled from the July 2026 1 TB leak. Bank of Baroda then issued a statement saying there was no evidence of any fresh incident and that the material pertained to the July 2026 incident.",
+   "claim": "A hacker using the name Mr_Raccoon claimed to hold 5 TB of Bank of Baroda data, including 1\u20133 lakh account-opening forms, ID photographs, loan records and customer-support data. A sample shared with the claim showed a matching branch code with account numbers, names, loan limits, balances and auditors' remarks dated April 2025. The bank has not confirmed the claim, and reporters noted the sample may be recycled from the July 2026 1 TB leak. In a 25 Dec 2026 exchange filing, Bank of Baroda said there was no evidence of any fresh incident and that the material pertained to the earlier incident reported in July 2026, which it had already addressed with remedial and preventive measures.",
    "status": "claim-unverified",
    "status_label": "Claim unverified",
    "level": "L1",
-   "verdict": "Bank rejected the claim as recycled July 2026 material; no evidence of a fresh incident.",
+   "verdict": "Bank rejected the claim as recycled July 2026 material in an exchange filing; no evidence of a fresh incident.",
    "page": "https://www.indiatoday.in/technology/news/story/after-rs-92-crore-bank-of-maharashtra-hack-bank-of-baroda-faces-alleged-5tb-data-leak-3068590-2026-12-25",
    "sources": [
-    "https://english.mathrubhumi.com/technology/bank-of-baroda-data-breach-hacker-claims-5tb-of-customer-records-leaked-online-eiwfyy1v"
+    "https://english.mathrubhumi.com/technology/bank-of-baroda-data-breach-hacker-claims-5tb-of-customer-records-leaked-online-eiwfyy1v",
+    "https://nsearchives.nseindia.in/corporate/BANKBARODA_25122026214556_SE251226.pdf"
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-27"
   },
   "csb-unauthorised-tx-2026-12-24": {
    "id": "csb-unauthorised-tx-2026-12-24",
@@ -186,21 +266,24 @@
     "bankofindia.bank.in"
    ],
    "date": "2026-12-24",
-   "date_label": "24 Dec 2026",
+   "date_label": "24\u201327 Dec 2026",
    "actor": "Unknown",
    "type": "credential compromise (attempted)",
-   "title": "Fund transfers, new beneficiaries and QR payments suspended after Universal Application incident",
-   "claim": "Bank of India's 24 Dec 2026 exchange filing said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA) and that credentials of a few customers were suspected to have been compromised. As a precaution it suspended fund transfers, beneficiary additions and QR payments across retail internet, retail mobile and corporate internet banking; account viewing continued. The bank reported no material impact or money loss; a detailed assessment is underway. This is separate from the 19 Dec Kenya mobile-app disclosure.",
+   "title": "Fund transfers and new beneficiaries remain suspended after Universal Application incident",
+   "claim": "Bank of India's 24 Dec 2026 exchange filing said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA) and that credentials of a few customers were suspected to have been compromised. As a precaution it suspended fund transfers and beneficiary additions across retail internet, retail mobile and corporate internet banking; press reports said Omni Retail Internet Banking and Omni Biz Corporate Internet Banking were unavailable until further notice, the Omni Neo app was limited to account viewing, and QR payments were suspended. The bank reported no material impact or money loss and said a detailed assessment was underway. On 25 Dec the bank's notice said fund transfers and payee additions on internet and mobile banking remained paused while all other services were working normally; tracker checks found no announcement of restored transfers through 27 Dec. This is separate from the 19 Dec Kenya mobile-app disclosure.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Bank-confirmed attempted incident and precautionary channel shutdown; affected-customer count undisclosed.",
-   "page": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
+   "verdict": "Bank-confirmed attempted incident and continuing precautionary suspension of transfers and payee additions; no restoration date announced and affected-customer count undisclosed.",
+   "page": "https://nsearchives.nseindia.com/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf",
    "sources": [
-    "https://abhs.in/blog/bank-of-india-cyber-incident-digital-transfers-suspended-december-2026",
-    "https://ysk.hk/en/news/2643/bank-of-india-official-detects-an-attempted-cyber-incident-and-suspends-fund-transfers-and-beneficiary-additions-on-retail-and-corporate-internet-banking-the-disclosure-says-creden"
+    "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
+    "https://www.indiatoday.in/technology/news/story/bank-of-india-suspends-online-transfers-qr-payments-after-cyberattack-attempt-full-story-in-5-points-3068739-2026-12-25",
+    "https://www.thetechbag.com/blog/bank-of-india-online-transfers-stopped-cyber-attempt",
+    "https://isitahack.com/incidents/2026-12-bank-of-india-online-transfer-suspension.html",
+    "https://x.com/BankofIndia_IN/status/2136861932586242146"
    ],
-   "updated": "2026-12-25"
+   "updated": "2026-12-27"
   },
   "rscb-fig-ransomware-outage-2026-12-24": {
    "id": "rscb-fig-ransomware-outage-2026-12-24",
@@ -211,23 +294,24 @@
     "rscb.bank.in"
    ],
    "date": "2026-12-24",
-   "date_label": "24 Dec 2026 (ongoing as of 26 Dec 2026)",
+   "date_label": "24 Dec 2026 (partial restoration reported 26 Dec)",
    "actor": "Suspected ransomware/extortion actors at Bhamashah State Data Centre",
    "type": "ransomware",
    "title": "Suspected ransomware at shared state data centre shut RSCB-run Financial Inclusion Gateway; 29 co-op banks disrupted",
-   "claim": "A suspected ransomware/extortion attack detected 24 Dec 2026 at the Bhamashah State Data Centre included security breaches at three Rajasthan district central co-operative banks whose TCS core-banking system and Financial Inclusion Gateway (FIG) central servers are controlled by the Rajasthan State Co-operative Bank (Apex Bank). The FIG was shut down on DoIT&C advice, disrupting online banking at all 29 co-operative banks including Apex Bank: crop-loan disbursement/repayment, biometric verification, UPI and QR payments were suspended, affecting about 30 lakh farmers and about 10,000 co-operative societies for 3+ days. Rajasthan's IT minister stated the attack on state cyber infrastructure was unsuccessful and no data was stolen; whether RSCB's own systems were directly breached or only its shared infrastructure disabled remains under investigation. Event ongoing as of 26 Dec 2026.",
+   "claim": "A suspected ransomware/extortion attack detected 24 Dec 2026 at the Bhamashah State Data Centre included security breaches at three Rajasthan district central co-operative banks whose TCS core-banking system and Financial Inclusion Gateway (FIG) central servers are controlled by the Rajasthan State Co-operative Bank (Apex Bank). The FIG was shut down on DoIT&C advice, disrupting online banking at all 29 co-operative banks including Apex Bank: crop-loan disbursement/repayment, biometric verification, UPI and QR payments were suspended, affecting about 30 lakh farmers and about 10,000 co-operative societies for 3+ days. Rajasthan's IT minister stated the attack on state cyber infrastructure was unsuccessful and no data was stolen; whether RSCB's own systems were directly breached or only its shared infrastructure disabled remains under investigation. By 26 Dec the Rajasthan DoIT&C said more than 60% of government digital services had been restored, with 300+ of about 700 government websites and applications running; CERT-In was analysing logs and NIC was security-checking remaining sites, with no full-restoration timeline announced. The New Indian Express reported an estimated Rs 150 crore revenue loss from property-registration delays, and the FIG disruption continued as of 26 Dec.",
    "status": "reported",
    "status_label": "Reported (media / filings)",
    "level": "L4",
-   "verdict": "Multiple outlets reporting ministry and DoIT&C statements; RSCB/TCS gave no public comment; direct breach of RSCB unestablished.",
+   "verdict": "Multiple outlets reporting ministry and DoIT&C statements; DoIT&C reported over 60% restoration by 26 Dec; RSCB/TCS gave no public comment; direct breach of RSCB unestablished.",
    "page": "https://www.newindianexpress.com/states/rajasthan/2026/Dec/26/cyberattack-keeps-rajasthan-govt-websites-down-for-third-day-30-lakh-farmers-affected",
    "sources": [
     "https://www.newindianexpress.com/states/rajasthan/2026/Dec/26/cyberattack-keeps-rajasthan-govt-websites-down-for-third-day-30-lakh-farmers-affected",
     "https://the420.in/rajasthan-cooperative-banks-cyberattack-farmers-affected",
     "https://www.thedailyjagran.com/india/news/rajasthan-cyberattack-enters-3rd-day-over-100-govt-websites-down-30-lakh-farmers-face-trouble-10341410",
-    "https://www.newkerala.com/news/a/no-data-stolen-rajasthan-minister-confirms-unsuccessful-cyberattack-169.htm"
+    "https://www.newkerala.com/news/a/no-data-stolen-rajasthan-minister-confirms-unsuccessful-cyberattack-169.htm",
+    "https://egov.eletsonline.com/2026/12/rajasthan-ransomware-govt-websites/"
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-27"
   },
   "panna-dccb-cbs-maker-checker-embezzlement-2026-12-23": {
    "id": "panna-dccb-cbs-maker-checker-embezzlement-2026-12-23",
@@ -369,18 +453,21 @@
     "bankofmaharashtra.bank.in"
    ],
    "date": "2026-12-19",
-   "date_label": "14\u201319 Dec 2026",
+   "date_label": "14\u201327 Dec 2026",
    "actor": "not attributed (self-disclosure)",
    "type": "confirmed incident",
-   "title": "Cyber-security incident disclosed to exchanges \u2014 \u20b992.5 crore heist probe",
-   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about \u20b992.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. Scope of any data breach is not established.",
+   "title": "Cyber-security incident disclosed to exchanges; Rs 92.5 crore heist probe leads to first arrests",
+   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about Rs 92.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. By 20 Dec the bank had restored Rs 86.14 crore to the Mukhya Mantri Gram Sadak Yojana account and Rs 3.92 crore to the BCCI, both of which confirmed no loss. On 27 Dec Pune police arrested a couple in the case \u2014 reported as the first arrests \u2014 and seized cash, bank cards and other items; an FIR had been registered after a complaint by the bank's CGM (IT). Scope of any data breach is not established.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Incident confirmed by the bank's own filing; police probe alleges a \u20b992.5 crore fund diversion.",
+   "verdict": "Incident confirmed by the bank's own filing; police allege a Rs 92.5 crore fund diversion, of which Rs 90.06 crore was restored, with two arrests on 27 Dec.",
    "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
-   "sources": [],
-   "updated": "2026-12-25"
+   "sources": [
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-restores-rs-90-crore-siphoned-off-in-cyber-fraud-state-govt-and-bcci-suffer-no-loss/articleshow/136897704.cms",
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece/amp"
+   ],
+   "updated": "2026-12-27"
   },
   "boi-kenya-app-2026-12-19": {
    "id": "boi-kenya-app-2026-12-19",
@@ -926,18 +1013,20 @@
     "sbi.bank.in"
    ],
    "date": "2026-10-16",
-   "date_label": "16\u201321 Oct 2026",
+   "date_label": "16 Oct \u2013 11 Dec 2026",
    "actor": "Siriusim (claimed alias)",
    "type": "breach claim",
-   "title": "Customer records surfaced on dark web \u2014 bank confirms 3,897 records with PII",
-   "claim": "Alerted by CERT-In, the Defence Cyber Agency and its threat-intel provider, SBI disclosed to exchanges on 21 Oct: 3,897 customer records with PII were found in a ~3.75-lakh-row dark-web set claimed by \"Siriusim\". Source undetermined; customers were not individually notified (the DPDP Act's notification duties are not yet in force).",
+   "title": "Customer records surfaced on dark web \u2014 bank confirms 3,897 records with PII; suspect arrested 11 Dec",
+   "claim": "Alerted by CERT-In, the Defence Cyber Agency and its threat-intel provider, SBI disclosed to exchanges on 21 Oct: 3,897 customer records with PII were found in a ~3.75-lakh-row dark-web set claimed by \"Siriusim\". Source undetermined; customers were not individually notified (the DPDP Act's notification duties are not yet in force). On 11 Dec 2026 Maharashtra Cyber announced the arrest of a suspect from Aluva, Kerala, alleged to have sold about 3.75 lakh stolen records, including data of around 3,500 SBI customers, on the dark web and Telegram; an FIR had been registered on 11 Nov at Belapur. Reports said the breach occurred between 9 and 15 Oct and surfaced on 16 Oct.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Bank-confirmed subset within an unverified larger claim; source undetermined.",
+   "verdict": "Bank-confirmed subset within an unverified larger claim; source initially undetermined; Maharashtra Cyber announced an arrest on 11 Dec 2026.",
    "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#sbi-2026-10-16",
-   "sources": [],
-   "updated": "2026-10-31"
+   "sources": [
+    "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece"
+   ],
+   "updated": "2026-12-27"
   },
   "cbisfms-2026-10-15": {
    "id": "cbisfms-2026-10-15",
@@ -5858,6 +5947,28 @@
   }
  },
  "by_apex": {
+  "saraswat.bank.in": [
+   "saraswat-cyber-outage-2026-12-27"
+  ],
+  "axis.bank.in": [
+   "axis-bank-cyber-incident-2026-12-27",
+   "axis-insider-data-theft-2026-04-01",
+   "upguard-nach-leak-2025-08-26",
+   "axis-cred-siphoning-2024-12-01",
+   "axis-atm-cctv-exposure-2024-11-01",
+   "axis-darkweb-citywise-2024-11-01",
+   "axis-credit-card-fraud-wave-2024-03-26",
+   "axis-clop-claim-2023-03-01",
+   "axis-rbi-cyber-penalty-2021-07-28",
+   "cyble-darkweb-banking-2020-08-15",
+   "axis-acl-vendor-leak-2020-03-20",
+   "atm-malware-hitachi-2016-10-01",
+   "axis-server-intrusion-2016-10-01"
+  ],
+  "upgb.bank.in": [
+   "upgb-cyber-maintenance-2026-12-27",
+   "upgb-ballia-etawah-defacement-2011-02-01"
+  ],
   "kvb.bank.in": [
    "kvb-dlite-suspension-2026-12-26",
    "upguard-nach-leak-2025-08-26",
@@ -6076,20 +6187,6 @@
   ],
   "greaterbank.bank.in": [
    "greater-bombay-cdsl-cyber-audit-penalty-2026-05-01"
-  ],
-  "axis.bank.in": [
-   "axis-insider-data-theft-2026-04-01",
-   "upguard-nach-leak-2025-08-26",
-   "axis-cred-siphoning-2024-12-01",
-   "axis-atm-cctv-exposure-2024-11-01",
-   "axis-darkweb-citywise-2024-11-01",
-   "axis-credit-card-fraud-wave-2024-03-26",
-   "axis-clop-claim-2023-03-01",
-   "axis-rbi-cyber-penalty-2021-07-28",
-   "cyble-darkweb-banking-2020-08-15",
-   "axis-acl-vendor-leak-2020-03-20",
-   "atm-malware-hitachi-2016-10-01",
-   "axis-server-intrusion-2016-10-01"
   ],
   "ubi.bank.in": [
    "ubi-rbi-penalty-2026-03-23",
@@ -6420,9 +6517,6 @@
   "townbankhoskote.bank.in": [
    "town-coop-bank-hoskote-email-challan-fraud-2018-02-26"
   ],
-  "upgb.bank.in": [
-   "upgb-ballia-etawah-defacement-2011-02-01"
-  ],
   "karnatakagb.bank.in": [
    "kvgb-sindagi-shared-password-fraud-2007-08-24"
   ],
@@ -6431,6 +6525,28 @@
   ]
  },
  "by_bank": {
+  "saraswat-co-operative-bank": [
+   "saraswat-cyber-outage-2026-12-27"
+  ],
+  "axis-bank-limited": [
+   "axis-bank-cyber-incident-2026-12-27",
+   "axis-insider-data-theft-2026-04-01",
+   "upguard-nach-leak-2025-08-26",
+   "axis-cred-siphoning-2024-12-01",
+   "axis-atm-cctv-exposure-2024-11-01",
+   "axis-darkweb-citywise-2024-11-01",
+   "axis-credit-card-fraud-wave-2024-03-26",
+   "axis-clop-claim-2023-03-01",
+   "axis-rbi-cyber-penalty-2021-07-28",
+   "cyble-darkweb-banking-2020-08-15",
+   "axis-acl-vendor-leak-2020-03-20",
+   "atm-malware-hitachi-2016-10-01",
+   "axis-server-intrusion-2016-10-01"
+  ],
+  "uttar-pradesh-gramin-bank": [
+   "upgb-cyber-maintenance-2026-12-27",
+   "upgb-ballia-etawah-defacement-2011-02-01"
+  ],
   "karur-vysya-bank-limited": [
    "kvb-dlite-suspension-2026-12-26",
    "upguard-nach-leak-2025-08-26",
@@ -6635,20 +6751,6 @@
   ],
   "greater-bombay-co-operative-bank": [
    "greater-bombay-cdsl-cyber-audit-penalty-2026-05-01"
-  ],
-  "axis-bank-limited": [
-   "axis-insider-data-theft-2026-04-01",
-   "upguard-nach-leak-2025-08-26",
-   "axis-cred-siphoning-2024-12-01",
-   "axis-atm-cctv-exposure-2024-11-01",
-   "axis-darkweb-citywise-2024-11-01",
-   "axis-credit-card-fraud-wave-2024-03-26",
-   "axis-clop-claim-2023-03-01",
-   "axis-rbi-cyber-penalty-2021-07-28",
-   "cyble-darkweb-banking-2020-08-15",
-   "axis-acl-vendor-leak-2020-03-20",
-   "atm-malware-hitachi-2016-10-01",
-   "axis-server-intrusion-2016-10-01"
   ],
   "union-bank-of-india": [
    "ubi-rbi-penalty-2026-03-23",
@@ -6949,9 +7051,6 @@
   ],
   "town-co-operative-bank-hoskote": [
    "town-coop-bank-hoskote-email-challan-fraud-2018-02-26"
-  ],
-  "uttar-pradesh-gramin-bank": [
-   "upgb-ballia-etawah-defacement-2011-02-01"
   ],
   "karnataka-grameena-bank": [
    "kvgb-sindagi-shared-password-fraud-2007-08-24"
