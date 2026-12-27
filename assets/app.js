@@ -1494,7 +1494,7 @@ function incidentKsecHtml(a, bankId) {
   if (!ids || !ids.length) {
     return `<div class="ksec">
       <h3>Cyber incidents <span class="kcount-inline">0</span></h3>
-      <p class="knote">No cyber incidents recorded against this bank in the last 3 years (25 Dec 2023 – 25 Dec 2026). Absence of an entry is not proof of safety. <a href="bank/incidents/${esc(a.d)}.html">Full incident page →</a></p>
+      <p class="knote">No cyber incidents recorded against this bank in the public record. Absence of an entry is not proof of safety. <a href="bank/incidents/${esc(a.d)}.html">Full incident page →</a> · <a href="bank/incidents/timeline.html">All incidents timeline →</a></p>
     </div>`;
   }
   const cls = inc.status_classes || {};
@@ -1506,7 +1506,7 @@ function incidentKsecHtml(a, bankId) {
   return `<div class="ksec">
       <h3>Cyber incidents <span class="kcount-inline">${ids.length}</span></h3>
       <ul class="ktimeline">${rows}</ul>
-      <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status. <a href="bank/incidents/${esc(linkApex)}.html">Full incident page →</a></p>
+      <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status. <a href="bank/incidents/${esc(linkApex)}.html">Full incident page →</a> · <a href="bank/incidents/timeline.html">All incidents timeline →</a></p>
     </div>`;
 }
 

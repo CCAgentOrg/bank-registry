@@ -10,6 +10,8 @@ keyed to master bank ids and .bank.in apexes) and writes:
   bank/incidents/<apex>.html        — standalone "Cyber incidents" subpage per
                                       affected apex, styled like the Bank
                                       Kundli pages (assets/kundli.css)
+  bank/incidents/timeline.html      — cross-bank chronological timeline of every
+                                      recorded incident (newest first, by year)
 
 Run after build_master/build_lookup so bank ids resolve. Refresh order in
 refresh.sh / .github/workflows/refresh.yml: before build_kundli.py (which
@@ -191,11 +193,118 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
   <p class="kicker">Bank Kundli · Cyber incidents</p>
   <h1>Cyber incidents per bank</h1>
   <p class="ksub">{len(rows)} of {total_banks} active banks have a recorded cyber incident in the public record. Every bank has its own incident subpage — banks with no recorded incident carry their deep-sweep status. Ledger updated {esc(seed_updated)}.</p>
+  <p class="ksub"><a href="timeline.html"><b>Chronological timeline — all {sum(len(v) for v in rec_by_bank.values())} incidents, newest first →</b></a></p>
   {body}
   <section class="kcard">
     <h2>What this index tracks</h2>
     <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data.</p>
     <p class="knote">Browse all <a href="../">bank kundli pages</a> · <a href="../../?tab=bank">Find your bank</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
+  </section>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a></p>
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+</main>
+<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
+</body>
+</html>
+"""
+
+
+def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
+    """Cross-bank chronological timeline of every recorded incident, newest first, grouped by year."""
+    entries = []
+    for iid, inc in incidents.items():
+        bank_links, first_link = [], ""
+        for bid in inc.get("banks") or []:
+            m = meta.get(bid) or {}
+            bname = m.get("name") or bid
+            apexes = m.get("apexes") or []
+            if apexes:
+                href = f'{esc(apexes[0])}.html#{esc(iid)}'
+                if not first_link:
+                    first_link = href
+                bank_links.append(f'<a href="{href}">{esc(bname)}</a>')
+            else:
+                bank_links.append(esc(bname))
+        if not first_link:
+            first_link = esc(inc["page"])
+        cls = STATUS_CLS.get(inc["status"], "warn")
+        label = inc.get("status_label") or STATUS_LABEL.get(inc["status"], inc["status"])
+        entries.append((inc["date"], iid, inc, first_link, bank_links, cls, label))
+    entries.sort(key=lambda e: (e[0], e[1]), reverse=True)
+    years = {}
+    for row in entries:
+        years.setdefault(row[0][:4], []).append(row)
+    year_order = sorted(years, reverse=True)
+    nav = " · ".join(
+        f'<a href="#y{esc(y)}">{esc(y)}</a> ({len(years[y])})' for y in year_order
+    )
+    sections = []
+    for y in year_order:
+        lis = []
+        for date_, iid, inc, first_link, bank_links, cls, label in years[y]:
+            lis.append(
+                f'<li>'
+                f'<span class="tldate">{esc(date_)}</span>'
+                f'<span class="tltxt">'
+                f'<a href="{first_link}">{esc(inc["title"])}</a> '
+                f'<span class="kp {cls}">{esc(label)} · {esc(inc["level"])}</span>'
+                f'<span class="tl-meta">{esc(inc["type"])} · {" / ".join(bank_links)}</span>'
+                f'</span></li>'
+            )
+        n_y = len(years[y])
+        sections.append(
+            f'<section class="kcard">\n'
+            f'  <h2 id="y{esc(y)}">{esc(y)} <span class="tl-count">{n_y} incident{"" if n_y == 1 else "s"}</span></h2>\n'
+            f'  <ul class="ktimeline">{"".join(lis)}</ul>\n'
+            f'</section>'
+        )
+    body = "\n".join(sections) if sections else '<section class="kcard"><p class="kiclaim">No incidents recorded yet.</p></section>'
+    n = len(entries)
+    n_banks = len(by_bank)
+    canonical = f"{BASE}/bank/incidents/timeline.html"
+    desc = (f"Chronological timeline of all {n} cyber incidents recorded against Indian banks — newest first, "
+            "grouped by year, each with claim status, bank and source link.")
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cyber incidents timeline — bank.in Birth &amp; Death Registry</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:title" content="Cyber incidents timeline">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:url" content="{canonical}">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
+<link rel="stylesheet" href="../../assets/kundli.css">
+<style>
+.tl-years {{ font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 0 0 18px; line-height: 1.9; }}
+.tl-years a {{ color: var(--navy); }}
+.tl-count {{ font-family: var(--mono); font-size: 11px; color: var(--muted); margin-left: 6px; }}
+.tltxt {{ display: block; }}
+.tltxt > a {{ text-decoration: none; }}
+.tltxt > a:hover {{ text-decoration: underline; }}
+.tl-meta {{ display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }}
+</style>
+</head>
+<body>
+<header class="khead">
+  <a href="../../">← bank.in Birth &amp; Death Registry</a>
+  <span class="snap">Snapshot {esc(snapshot)}</span>
+</header>
+<main class="kwrap">
+  <p class="kicker">Bank Kundli · Cyber incidents · Timeline</p>
+  <h1>Cyber incidents timeline</h1>
+  <p class="ksub">{n} recorded incidents across {n_banks} banks, newest first · all-time public record · ledger updated {esc(seed_updated)}. <a href="./">Browse by bank</a> · <a href="../">Bank kundli index</a>.</p>
+  <p class="tl-years">Jump to year: {nav}</p>
+  {body}
+  <section class="kcard">
+    <h2>What this timeline tracks</h2>
+    <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data. Absence of an entry records what the public record shows — it is not proof that no incident occurred.</p>
+    <p class="knote">Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="../">bank kundli pages</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
@@ -253,7 +362,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
         body_cards = f"""  <section class="kcard kempty">
     <h2>No cyber incidents recorded</h2>
     <p class="kiclaim">We found no publicly reported cyber incident tied to {esc(name)} and its .bank.in domain {esc(apex)} in the public record: regulator orders, news reporting, breach-claim trackers and exchange filings ({esc(sweep_note)}). Absence of an entry records what was publicly reported and verified — it is not proof that no incident occurred.</p>
-    <p class="knote">Check the <a href="../{esc(apex)}.html">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a>.</p>
+    <p class="knote">Check the <a href="../{esc(apex)}.html">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a> · <a href="timeline.html">chronological timeline</a>.</p>
   </section>
 """
     canonical = f"{BASE}/bank/incidents/{apex}.html"
@@ -296,7 +405,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
   <section class="kcard">
     <h2>What this page tracks</h2>
     <p class="kiclaim">Public cyber incidents tied to this bank across the public record, all years: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, incidents the bank itself disclosed and regulatory findings. Every row carries a claim-status pill — bank-confirmed, regulator-confirmed, verified by our bench, reported, under verification, or unverified claim — and links to the source. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>
-    <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
+    <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="timeline.html">chronological timeline</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   {cross}
   <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../../?tab=bank&amp;apex={esc(apex)}">kundli</a> · <a href="./">incident index</a></p>
@@ -400,8 +509,11 @@ def main() -> int:
     (outdir / "index.html").write_text(
         _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers_all, sweep_state)
     )
+    (outdir / "timeline.html").write_text(
+        _timeline_page(meta, incidents, by_bank, snapshot, seed_updated)
+    )
 
-    expected = {f"{a}.html" for a in apex_to_bank} | {"index.html"}
+    expected = {f"{a}.html" for a in apex_to_bank} | {"index.html", "timeline.html"}
     stale = sorted(p.name for p in outdir.glob("*.html") if p.name not in expected)
     for name in stale:
         (outdir / name).unlink()
