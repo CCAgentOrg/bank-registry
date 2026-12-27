@@ -1,0 +1,73 @@
+{
+  "tier": "T4",
+  "batch": 113,
+  "banks": [
+    {
+      "id": "kangra-co-operative-bank",
+      "searches": [
+        "\"Kangra Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Kangra Co-operative Bank\" RBI penalty cyber security",
+        "\"Kangra Co-operative Bank\" \"7.79 crore\" cyber fraud Delhi Police FIR"
+      ],
+      "incidents": [
+        {
+          "id": "kangra-ucb-rtgs-settlement-heist-2023-04-19",
+          "banks": [
+            "kangra-co-operative-bank"
+          ],
+          "apexes": [
+            "kangra.bank.in"
+          ],
+          "date": "2023-04-19",
+          "date_label": "151 fraudulent RTGS transactions 19-21 Apr 2023 (non-banking hours); FIR 33/2023 PS EOW Mandir Marg; Delhi HC bail denied 28 Mar 2025",
+          "actor": "external cyber attackers (remote-access trojan); multiple accused arrested, one bail plea dismissed",
+          "type": "cyber heist via fraudulent RTGS transactions from RBI settlement account",
+          "title": "Hackers siphoned Rs 7.79 crore from the bank's RBI settlement account via 151 fraudulent RTGS transactions",
+          "claim": "On the complaint of Kangra Co-operative Bank, Pahar Ganj, Delhi Police's Economic Offences Wing registered FIR No. 33/2023 (PS EOW, Mandir Marg) after Rs 7.79 crore was siphoned off/cheated from the bank's settlement account maintained with RBI through 151 fraudulent RTGS transactions between 19 and 21 April 2023 during non-banking hours by cyber hacking; the money was credited to 112 bank accounts opened with 26 banks across 19 states and quickly transferred/withdrawn. Per the Delhi High Court judgment of 28 March 2025 (Bail Appln. 3157/2024, Ravinder Dudeja J, bail denied), the technical investigation found that a remote-access trojan had been inserted into the bank's system via a spoofed email disguised as a genuine one, operated through a command-and-control server, and a new user account named 'Admins' was created. Press reporting (ANI/Moneycontrol, May 2023) described the bank's daily standing instruction to move Rs 4 crore to the settlement account for RTGS/NACH and the discovery on 20 April 2023 that over Rs 3.14 crore too little had been transferred back. Chargesheet sections as recorded in the judgment: IPC 419/420/467/468/471/120-B/201 and IT Act 66 read with 43/55(C) & 66(D). The RBI's April 2024 Rs 5 lakh cyber-framework penalty against the same bank, tied to a reported cyber security incident, is a separate ledger entry.",
+          "status": "verified",
+          "level": "L4",
+          "verdict": "Primary judicial document: Delhi High Court bail judgment (BAIL APPLN. 3157/2024, 28 Mar 2025) fetched and read in full in this session, confirming FIR number, amount, 151 RTGS transactions, 112 accounts / 26 banks / 19 states, and the trojan vector; contemporaneous press (ANI/Moneycontrol/India.com, May 2023) corroborates the RBI settlement-account mechanism.",
+          "page": "https://delhihighcourt.nic.in/app/showFileJudgment/62728032025BA31572024_184820.pdf",
+          "sources": [
+            "https://delhihighcourt.nic.in/app/showFileJudgment/62728032025BA31572024_184820.pdf",
+            "https://www.india.com/business/kangra-cooperative-banks-account-maintained-by-rbi-loses-rs-7-79-crore-in-cyber-fraud-6067922",
+            "https://www.tradingview.com/news/moneycontrol:3dbda10e2094b:0-kangra-cooperative-bank-s-account-with-rbi-loses-rs-7-79-crore-in-cyber-fraud-case"
+          ],
+          "updated": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "kannur-co-operative-urban-bank",
+      "searches": [
+        "\"Kannur Co-operative Urban Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Kannur Co-operative Urban Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "kapurthala-central-co-operative-bank",
+      "searches": [
+        "\"Kapurthala Central Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Kapurthala Central Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "karan-urban-co-operative-bank",
+      "searches": [
+        "\"Karan Urban Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Karan Urban Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    },
+    {
+      "id": "karnavati-co-operative-bank",
+      "searches": [
+        "\"Karnavati Co-operative Bank\" hack OR breach OR defaced OR ransomware OR \"data leak\"",
+        "\"Karnavati Co-operative Bank\" RBI penalty cyber security"
+      ],
+      "incidents": []
+    }
+  ]
+}
