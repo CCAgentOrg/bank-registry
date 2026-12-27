@@ -1,7 +1,10 @@
 /* bank.in Birth & Death Registry — static, no deps */
+let savedPersona = "customer";
+try { savedPersona = localStorage.getItem("bankregistry.persona") || "customer"; } catch (e) {}
 const state = {
   stats: null, banks: [], hosts: [], byBank: new Map(),
   tab: "overview",
+  persona: savedPersona,
   view: "banks",
   q: "",
   status: "all",
@@ -292,7 +295,126 @@ function renderHero() {
   }));
 }
 
-/* ---------- Overview: objective dashboard ---------- */
+/* ---------- Overview: persona-led dashboard ---------- */
+const PERSONAS = [
+  {
+    id: "customer",
+    k: "Bank customer",
+    h: "Check your bank",
+    d: "Plain-language results for your bank's .bank.in domains — email spoofing, DNSSEC, HTTPS, test portals, exposed files — plus its recorded cyber incidents.",
+    cta: "Find your bank →",
+    primary: ["?tab=bank", "Find your bank →"],
+    links: [
+      ["bank/incidents/timeline.html", "Cyber incidents timeline →"],
+      ["?tab=about", "How the audit works →"],
+    ],
+  },
+  {
+    id: "journalist",
+    k: "Journalist · researcher",
+    h: "Incident record & evidence",
+    d: "Every recorded cyber incident against Indian banks, newest first with claim status and primary source, alongside the daily census and change feed.",
+    cta: "Open timeline →",
+    primary: ["bank/incidents/timeline.html", "Open incidents timeline →"],
+    links: [
+      ["bank/incidents/", "Incidents by bank →"],
+      ["?tab=census", "Census explorer →"],
+      ["?tab=changes", "Daily changes →"],
+      ["?tab=reports", "Security checks →"],
+    ],
+  },
+  {
+    id: "policymaker",
+    k: "Policymaker · regulator",
+    h: "Rules vs what the data shows",
+    d: "Each registry signal mapped to the RBI / CERT-In obligation it bears on, with monthly reports, state coverage and the active-bank master register.",
+    cta: "Read the rules map →",
+    primary: ["regulatory.html", "RBI rules map →"],
+    links: [
+      ["monthly/", "Monthly reports →"],
+      ["?tab=master", "Active-bank master →"],
+      ["?tab=states", "State coverage →"],
+      ["?tab=reports", "Hygiene scoreboard →"],
+    ],
+  },
+  {
+    id: "developer",
+    k: "Data · developer",
+    h: "Open data & method",
+    d: "JSON and CSV datasets, the active-bank master, llms.txt for AI assistants, and the method behind every number in the registry.",
+    cta: "Browse data →",
+    primary: ["?tab=about", "Data & method →"],
+    links: [
+      ["llms.txt", "llms.txt →"],
+      ["data/exports/banks.csv", "Banks CSV →"],
+      ["data/exports/hosts.csv", "Hosts CSV →"],
+      ["sitemap.xml", "sitemap.xml →"],
+    ],
+  },
+];
+
+function personaFacts(id) {
+  const s = state.stats || {};
+  const t = s.totals || {};
+  const r = state.reports || {};
+  const dm = r.dmarc || {}, hg = r.httpsgap || {}, dn = r.dnssec || {}, te = r.testestates || {};
+  const ms = state.masterSummary || {};
+  if (id === "customer") return [
+    ["Email trust", dm.spoofable_pct != null ? `${dm.spoofable_pct}%` : "—", "of registered domains can be spoofed"],
+    ["HTTPS", hg.gap != null ? fmt(hg.gap) : "—", "hosts without a working secure connection"],
+    ["DNSSEC", dn.pct != null ? `${dn.pct}%` : "—", "of registered domains signed"],
+    ["Test portals", te.hosts != null ? fmt(te.hosts) : "—", "public test / UAT hostnames"],
+  ];
+  if (id === "journalist") {
+    const counts = (state.incidents && state.incidents.counts) || {};
+    return [
+      ["Incidents", counts.incidents != null ? fmt(counts.incidents) : "—", "in the all-time public record"],
+      ["Banks affected", counts.banks != null ? fmt(counts.banks) : "—", "with a recorded incident"],
+      ["Apexes", counts.apexes != null ? fmt(counts.apexes) : "—", "with a recorded incident"],
+      ["Live hosts", fmt(t.alive || 0), "resolving in today's census"],
+    ];
+  }
+  if (id === "policymaker") return [
+    ["Active banks", ms.banks != null ? fmt(ms.banks) : "—", "in the master register"],
+    ["With .bank.in", ms.with_apex != null ? fmt(ms.with_apex) : "—", "active banks holding an apex"],
+    ["RBI-listed", ms.rbi_listed != null ? fmt(ms.rbi_listed) : "—", "scheduled / regulated banks"],
+    ["Apex banks", fmt(t.banks || 0), "in the full census"],
+  ];
+  return [
+    ["Apex banks", fmt(t.banks || 0), "rows in banks.json"],
+    ["Hosts", fmt(t.hosts || 0), "rows in hosts.json"],
+    ["CSV exports", "6", "banks, hosts, reports, contacts, legal, summary"],
+    ["Machine maps", "2", "llms.txt + sitemap.xml"],
+  ];
+}
+
+function renderPersonaPanel() {
+  const host = $("#ov-persona-panel");
+  if (!host) return;
+  const p = PERSONAS.find((x) => x.id === state.persona) || PERSONAS[0];
+  const facts = personaFacts(p.id);
+  host.innerHTML = `
+    <div class="ov-panel-head">
+      <div>
+        <p class="ov-kicker">For ${esc(p.k.toLowerCase())}</p>
+        <h3>${esc(p.h)}</h3>
+        <p class="ov-panel-d">${esc(p.d)}</p>
+      </div>
+      <a class="ov-panel-primary" href="${esc(p.primary[0])}">${esc(p.primary[1])}</a>
+    </div>
+    <div class="ov-panel-grid">
+      ${facts.map(([l, n, sub]) => `
+        <div class="ov-fact">
+          <span class="ov-fact-n">${esc(n)}</span>
+          <span class="ov-fact-l">${esc(l)}</span>
+          <span class="ov-fact-s">${esc(sub)}</span>
+        </div>`).join("")}
+    </div>
+    <div class="ov-panel-links">
+      ${p.links.map(([href, label]) => `<a href="${esc(href)}">${esc(label)}</a>`).join("")}
+    </div>`;
+}
+
 function renderOverview() {
   const s = state.stats, t = s.totals, r = state.reports || {};
   const dm = r.dmarc || {}, dn = r.dnssec || {}, te = r.testestates || {};
@@ -396,33 +518,28 @@ function renderOverview() {
         <button type="submit">Check your bank →</button>
       </form>
       <div class="ov-try"><span>Try:</span>${["SBI", "HDFC", "ICICI", "Axis", "Kotak", "Bank of Baroda"].map((x) => `<button type="button" class="chip" data-ovq="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+      <div class="ov-hero-links">
+        <a class="ov-hero-link primary" href="bank/incidents/timeline.html">Cyber incidents timeline →</a>
+        <a class="ov-hero-link" href="regulatory.html">RBI rules map →</a>
+        <a class="ov-hero-link" href="?tab=about">How this audit works →</a>
+      </div>
     </div>
 
-    <section class="ov-paths" aria-label="Start by who you are">
-      <a class="ov-path" href="?tab=bank">
-        <span class="ov-path-k">Bank customer</span>
-        <span class="ov-path-h">Check your bank</span>
-        <span class="ov-path-d">Plain-language results for your bank's .bank.in domains — email spoofing, DNSSEC, HTTPS, test portals, exposed files — plus its recorded cyber incidents.</span>
-        <span class="ov-path-go">Find your bank →</span>
-      </a>
-      <a class="ov-path" href="bank/incidents/timeline.html">
-        <span class="ov-path-k">Journalist · researcher</span>
-        <span class="ov-path-h">Cyber incidents timeline</span>
-        <span class="ov-path-d">Every recorded cyber incident against Indian banks, newest first by year, with claim status and source. Plus the census explorer, daily changes and reports.</span>
-        <span class="ov-path-go">Open the timeline →</span>
-      </a>
-      <a class="ov-path" href="regulatory.html">
-        <span class="ov-path-k">Policymaker · regulator</span>
-        <span class="ov-path-h">RBI rules vs what the data shows</span>
-        <span class="ov-path-d">Each registry signal mapped to the RBI / CERT-In obligation it bears on, with monthly reports and the active-bank master register.</span>
-        <span class="ov-path-go">Read the rules map →</span>
-      </a>
-      <a class="ov-path" href="?tab=about">
-        <span class="ov-path-k">Data · developer</span>
-        <span class="ov-path-h">Open data &amp; exports</span>
-        <span class="ov-path-d">JSON and CSV datasets, the active-bank master, llms.txt for AI assistants, and the method behind every number.</span>
-        <span class="ov-path-go">Browse data &amp; method →</span>
-      </a>
+    <section class="ov-personas" aria-label="Start by who you are">
+      <div class="ov-personas-head">
+        <p class="ov-kicker">Start by who you are</p>
+        <h2>Choose your path</h2>
+      </div>
+      <div class="ov-persona-tabs" role="group" aria-label="Browsing persona">
+        ${PERSONAS.map((p) => `
+          <button type="button" class="ov-persona${p.id === state.persona ? " on" : ""}" data-persona="${p.id}" aria-pressed="${p.id === state.persona}">
+            <span class="ov-persona-k">${esc(p.k)}</span>
+            <span class="ov-persona-h">${esc(p.h)}</span>
+            <span class="ov-persona-d">${esc(p.d)}</span>
+            <span class="ov-persona-go">${esc(p.cta)}</span>
+          </button>`).join("")}
+      </div>
+      <div id="ov-persona-panel" class="ov-persona-panel" aria-live="polite"></div>
     </section>
 
     <div class="ov-sec-head">
@@ -447,7 +564,20 @@ function renderOverview() {
     <section class="card ov-latest" id="ov-latest" aria-live="polite"></section>`;
   const p = $("#panel-overview");
   renderOverviewLatest();
+  renderPersonaPanel();
   loadIncidents();
+  p.querySelectorAll("[data-persona]").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.persona;
+    if (!PERSONAS.some((x) => x.id === id)) return;
+    state.persona = id;
+    try { localStorage.setItem("bankregistry.persona", id); } catch (e) {}
+    p.querySelectorAll("[data-persona]").forEach((x) => {
+      const on = x.dataset.persona === id;
+      x.classList.toggle("on", on);
+      x.setAttribute("aria-pressed", String(on));
+    });
+    renderPersonaPanel();
+  }));
   p.querySelectorAll("[data-goto]").forEach((b) => b.addEventListener("click", () => switchTab(b.dataset.goto)));
   const form = $("#ov-search-form");
   if (form) form.addEventListener("submit", (e) => {
@@ -1524,6 +1654,7 @@ function loadIncidents() {
       state.incidentsLoading = false;
       if (state.tab === "bank") renderBankPanel();
       renderOverviewLatest();
+      renderPersonaPanel();
     })
     .catch(() => { state.incidentsLoading = false; });
 }
