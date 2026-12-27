@@ -200,10 +200,11 @@ def legal_rows(l) -> tuple[str, str]:
     gstat = gst.get("status") or ""
     if gstat == "found":
         rep = gst.get("representative") or (vals[0].get("value", "") if vals else "")
-        gcell = f'<span class="kval">{esc(rep)}</span><span class="klbl">{esc(str(gst.get("count") or len(vals)))} on record'
+        gcount = int(gst.get("count") or len(vals))
+        gcell = f'<span class="kval">{esc(rep)}</span><div class="kmeta">{esc(str(gcount))} GSTIN{"s" if gcount != 1 else ""} on record'
         if gst.get("state_count"):
             gcell += f' · {esc(str(gst["state_count"]))} states'
-        gcell += "</span>"
+        gcell += "</div>"
         if len(vals) > 1:
             items = "".join(
                 f'<li><code>{esc(v.get("value", ""))}</code> <span class="klbl">{esc(v.get("state", ""))}</span>'
@@ -510,10 +511,13 @@ def main() -> int:
   </section>
   <section class="kcard">
     <h2>Estate ({len(hs)} hosts)</h2>
-    <table class="khosts">
-      <thead><tr><th>Host</th><th>Status</th><th>First seen</th><th>Grade</th><th>Title</th></tr></thead>
-      <tbody>{''.join(hrows) or '<tr><td colspan="5">No hosts recorded</td></tr>'}</tbody>
-    </table>
+    <div class="ktable-wrap" tabindex="0" role="region" aria-label="Hosts of {esc(d)}">
+      <table class="khosts">
+        <thead><tr><th>Host</th><th>Status</th><th>First seen</th><th>Grade</th><th>Title</th></tr></thead>
+        <tbody>{''.join(hrows) or '<tr><td colspan="5">No hosts recorded</td></tr>'}</tbody>
+      </table>
+    </div>
+    <p class="table-hint">Swipe the table sideways for more columns →</p>
     {more}
   </section>
   <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census</a> · <a href="../?q={esc(d)}">search {esc(d)}</a> · <a href="../review.html">review queue</a></p>

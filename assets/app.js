@@ -173,10 +173,10 @@ function copyCurrentUrl(btn) {
   const url = location.href;
   const done = () => {
     if (!btn) return;
-    const old = btn.dataset.label || btn.textContent;
+    const old = btn.dataset.label || btn.innerHTML;
     btn.dataset.label = old;
     btn.textContent = "Copied ✓";
-    setTimeout(() => { btn.textContent = old; }, 1500);
+    setTimeout(() => { btn.innerHTML = old; }, 1500);
   };
   const fallback = () => {
     const t = document.createElement("textarea");
@@ -299,7 +299,7 @@ function renderOverview() {
   const hg = r.httpsgap || {}, ex = r.exposed || {}, web = r.web || {};
   const ms = state.masterSummary || {};
   const days = (state.changes && state.changes.days) || [];
-  const chg = days.length ? days[days.length - 1] : null;
+  const chg = days.length ? days[0] : null;
   const cards = [
     {
       k: "Email trust", help: "dmarc",
@@ -1098,7 +1098,7 @@ function renderChanges() {
     el.innerHTML = `<div class="card"><h2>Changes</h2><p class="card-sub">Daily change feed not yet generated. Run <code>scripts/changes.py</code> and rebuild.</p></div>`;
     return;
   }
-  const days = c.days.slice().reverse();
+  const days = c.days.slice();
   const total = (k) => days.reduce((n, d) => n + (d[k] || 0), 0);
   const idx = {};
   for (const a of (al && al.items) || []) {
@@ -1967,7 +1967,8 @@ function legalBlock(l) {
   let gstHtml = "—";
   if (g.status === "found") {
     const rep = g.representative || (vals[0] && vals[0][0]) || "";
-    gstHtml = `<span class="kval">${esc(rep)}</span><span class="klbl">${esc(String(g.count || vals.length))} on record${g.states ? " · " + esc(String(g.states)) + " states" : ""}</span>`;
+    const gcount = Number(g.count || vals.length);
+    gstHtml = `<span class="kval">${esc(rep)}</span><div class="kmeta">${esc(String(gcount))} GSTIN${gcount === 1 ? "" : "s"} on record${g.states ? " · " + esc(String(g.states)) + " states" : ""}</div>`;
     if (vals.length > 1) {
       gstHtml += `<details class="kgst-details"><summary>All ${esc(String(vals.length))} GSTINs</summary><ul class="kgst-list">` +
         vals.map((v) => `<li><code>${esc(v[0])}</code> <span class="klbl">${esc(v[1] || "")}</span>${v[2] ? ` · ${esc(v[2])}` : ""}</li>`).join("") +
@@ -2140,26 +2141,29 @@ function renderBankProfile() {
   if (apexes.length) {
     const dms = apexes.map((a) => a.dmarc || "missing");
     const dmSt = dms.some((x) => x === "none" || x === "missing") ? "bad" : dms.some((x) => x === "quarantine") ? "warn" : "ok";
+    const dlist = (items) => `<span class="dlist">${items.join("")}</span>`;
     checks.push({
       st: dmSt, help: "dmarc", title: "Email spoofing protection",
+      issue: dmSt === "warn" ? "Email spoofing protection incomplete" : "Email spoofing protection missing",
       text: dmSt === "ok"
         ? `DMARC is set to <b>reject</b> on ${apexes.length > 1 ? `all ${apexes.length} domains` : "its domain"} — mail services block forged messages that claim to be your bank.`
-        : `A forged sender is not fully blocked: ${apexes.map((a) => `<span class="ditem"><span class="mono">${esc(a.d)}</span> → <b>${esc(a.dmarc || "missing")}</b></span>`).join("")}.`,
+        : `A forged sender is not fully blocked on:${dlist(apexes.map((a) => `<span class="ditem"><span class="mono">${esc(a.d)}</span> → <b>${esc(a.dmarc || "missing")}</b></span>`))}`,
     });
     const spfs = apexes.map((a) => a.spf || "");
     const spSt = spfs.every((x) => x === "-") ? "ok" : spfs.some((x) => x === "-" || x === "~") ? "warn" : "bad";
     checks.push({
-      st: spSt, help: "spf", title: "SPF strictness",
-      text: spSt === "ok" ? "Every domain ends its SPF record with <code>-all</code> — servers not listed by the bank are told to reject mail." : `SPF is loose or missing on some domains: ${apexes.map((a) => `<span class="ditem"><span class="mono">${esc(a.d)}</span> → <b>${a.spf ? esc(a.spf) + "all" : "no record"}</b></span>`).join("")}.`,
+      st: spSt, help: "spf", title: "SPF strictness", issue: "SPF not strict on every domain",
+      text: spSt === "ok" ? "Every domain ends its SPF record with <code>-all</code> — servers not listed by the bank are told to reject mail." : `SPF is loose or missing on some domains:${dlist(apexes.map((a) => `<span class="ditem"><span class="mono">${esc(a.d)}</span> → <b>${a.spf ? esc(a.spf) + "all" : "no record"}</b></span>`))}`,
     });
     const dk = apexes.filter((a) => (a.dkim || 0) > 0);
     checks.push({
-      st: dk.length ? "ok" : "warn", help: "dkim", title: "DKIM email signing",
+      st: dk.length ? "ok" : "warn", help: "dkim", title: "DKIM email signing", issue: "DKIM signing not found",
       text: dk.length ? `A DKIM signing key was found on ${dk.length} of ${apexes.length} domain${apexes.length > 1 ? "s" : ""}.` : "No DKIM selector was found by our probe — absence is not proof no signing is in use.",
     });
     const signed = apexes.filter((a) => a.dnssec === "signed").length;
     checks.push({
       st: signed === apexes.length ? "ok" : "bad", help: "dnssec", title: "DNSSEC (DNS tamper protection)",
+      issue: "DNSSEC tamper protection missing",
       text: signed === apexes.length ? "All of its domains sign their DNS answers so a hijacker can't silently redirect visitors." : `${apexes.length - signed} of ${apexes.length} domain${apexes.length > 1 ? "s" : ""} do not sign DNS answers — an attacker on the network path could redirect visitors to a fake site.`,
     });
     const grades = apexes.map((a) => a.grade).filter(Boolean);
@@ -2168,14 +2172,17 @@ function renderBankProfile() {
     const webSt = !worst ? "na" : (worst === "A" || worst === "B") ? "ok" : worst === "C" ? "warn" : "bad";
     checks.push({
       st: webSt, help: "header_grade", title: "Website security",
+      issue: webSt === "warn" ? "Website security headers could be stronger" : "Weak website security headers",
       text: `${fmt(tot.ht)} of ${fmt(tot.h)} hosts answered HTTPS in our probe ledger${worst ? `; worst security-header grade on its domains: <b>${esc(worst)}</b>` : ""}.`,
     });
     checks.push({
       st: tot.test > 0 ? "bad" : "ok", help: "testestates", title: "Public test portals",
+      issue: "Public test portals exposed",
       text: tot.test > 0 ? `<b>${fmt(tot.test)}</b> test / UAT hostname${tot.test > 1 ? "s resolve" : " resolves"} on the public internet.` : "No public test or UAT hosts found.",
     });
     checks.push({
       st: tot.exposed > 0 ? "bad" : "ok", help: "exposed", title: "Exposed files",
+      issue: "Exposed config or backup files",
       text: tot.exposed > 0 ? `<b>${fmt(tot.exposed)}</b> host${tot.exposed > 1 ? "s" : ""} served a file like .env or .git/config that should never be public.` : "No exposed config or backup files found on its hosts.",
     });
   }
@@ -2183,13 +2190,14 @@ function renderBankProfile() {
   const badChecks = checks.filter((c) => c.st === "bad");
   const warnChecks = checks.filter((c) => c.st === "warn");
   const okChecks = checks.filter((c) => c.st === "ok");
+  const verdictSt = badChecks.length ? "bad" : warnChecks.length ? "warn" : "ok";
   const verdictHtml = apexes.length ? `
-    <div class="card bank-verdict ${badChecks.length ? "v-bad" : warnChecks.length ? "v-warn" : "v-ok"}">
-      <h2>In plain English <span class="count-pill">${okChecks.length} of ${checks.length} checks pass</span></h2>
+    <div class="card bank-verdict v-${verdictSt}">
+      <h2>In plain English <span class="count-pill ${verdictSt}">${okChecks.length} of ${checks.length} checks pass</span></h2>
       <p class="card-sub">${badChecks.length
-        ? `<b>${badChecks.length} red flag${badChecks.length === 1 ? "" : "s"}</b> on this bank's public .bank.in presence: ${badChecks.map((c) => `<b>${esc(c.title)}</b>`).join(", ")}.${warnChecks.length ? ` ${warnChecks.length} more item${warnChecks.length === 1 ? "" : "s"} could be stronger.` : ""}`
+        ? `<b>${badChecks.length} red flag${badChecks.length === 1 ? "" : "s"}</b> on this bank's public .bank.in presence: ${badChecks.map((c) => `<b>${esc(c.issue || c.title)}</b>`).join(", ")}.${warnChecks.length ? ` ${warnChecks.length} more item${warnChecks.length === 1 ? "" : "s"} could be stronger.` : ""}`
         : warnChecks.length
-          ? `No red flags found; <b>${warnChecks.length} item${warnChecks.length === 1 ? "" : "s"} could be stronger</b>: ${warnChecks.map((c) => `<b>${esc(c.title)}</b>`).join(", ")}.`
+          ? `No red flags found; <b>${warnChecks.length} item${warnChecks.length === 1 ? "" : "s"} could be stronger</b>: ${warnChecks.map((c) => `<b>${esc(c.issue || c.title)}</b>`).join(", ")}.`
           : `All ${checks.length} public checks passed — no red flags found on its .bank.in presence today.`}</p>
       <p class="verdict-actions">${sel ? `<a href="bank/incidents/${esc(sel)}.html">Cyber incidents page →</a> · ` : ""}<a href="bank/incidents/timeline.html">All-banks incident timeline →</a> · <a href="?tab=about">What these checks mean &amp; method →</a></p>
       <p class="knote">Observations of public DNS and HTTPS records only — not a security audit, and not a statement that the bank is unsafe. Absence of an incident entry is not proof of safety.</p>
@@ -2237,7 +2245,7 @@ function renderBankProfile() {
     ${verdictHtml}
     ${apexes.length ? `
     <div class="card">
-      <h2>What we check <span class="count-pill">${checks.filter((c) => c.st === "ok").length} of ${checks.length} good</span></h2>
+      <h2>What we check <span class="count-pill ${verdictSt}">${okChecks.length} of ${checks.length} checks pass</span></h2>
       <p class="card-sub">Plain-language results from today's public audit. Tap a <span class="qhelp qstatic" aria-hidden="true">?</span> for what the term means.</p>
       <ul class="tchecks">${checkHtml}</ul>
     </div>` : ""}
