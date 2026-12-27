@@ -7,8 +7,8 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 234,
-  "banks": 127,
+  "incidents": 235,
+  "banks": 128,
   "apexes": 142
  },
  "status_labels": {
@@ -1778,6 +1778,30 @@
     "https://www.fintechbiznews.com/govtregulators/rbi-penalizes-2-coop-banks-fine-rs35-lakh"
    ],
    "updated": "2026-12-26"
+  },
+  "sarvodaya-nagrik-rbi-cyber-penalty-2025-07-11": {
+   "id": "sarvodaya-nagrik-rbi-cyber-penalty-2025-07-11",
+   "banks": [
+    "sarvodaya-nagrik-sahakari-bank"
+   ],
+   "apexes": [],
+   "date": "2025-07-11",
+   "date_label": "Order 11 Jul 2025",
+   "actor": "None (regulatory penalty)",
+   "type": "regulatory penalty (Cyber Security Framework \u2014 VA/PT lapse)",
+   "title": "RBI fined Sarvodaya Nagrik Sahakari Bank Rs 3 lakh for failing to conduct VA/PT of its internet-facing mobile app",
+   "claim": "RBI, by order dated 11 July 2025, imposed a monetary penalty of Rs 3.00 lakh on Sarvodaya Nagrik Sahakari Bank Ltd., Himatnagar, Dist. Sabarkantha, Gujarat, for non-compliance with the 'Comprehensive Cyber Security Framework for Primary (Urban) Co-operative Banks - A Graded Approach' and directions on payment-system turnaround time/compensation. Sustained charges: the bank failed to conduct Vulnerability Assessment (VA) and Penetration Testing (PT) of its internet-facing mobile application at the prescribed periodicity, and failed to provide compensation for certain failed IMPS and UPI transactions that were not auto-reversed within the prescribed timeline. No breach, data loss or customer harm from the VA/PT lapse is described.",
+   "status": "regulator-confirmed",
+   "status_label": "Regulator-confirmed",
+   "level": "L4",
+   "verdict": "Primary source: RBI press release prid=60848, fetched and text-verified in this session (order date, amount, bank, charges). Apex empty: no confirmed .bank.in domain.",
+   "page": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=60848",
+   "sources": [
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=60848",
+    "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR732D21F43721E6D4B66AA7A85CEC0D91A97.PDF",
+    "https://moneylife.in/article/rbi-slaps-rs730-lakh-penalty-on-2-cooperative-banks-from-gujarat-2-from-maharashtra/77706.html"
+   ],
+   "updated": "2026-12-27"
   },
   "db-india-deepfake-ceo-fraud-2025-07-01": {
    "id": "db-india-deepfake-ceo-fraud-2025-07-01",
@@ -6676,6 +6700,9 @@
   ],
   "smriti-nagrik-sahakari-bank": [
    "smriti-nagrik-rbi-penalty-2025-07-23"
+  ],
+  "sarvodaya-nagrik-sahakari-bank": [
+   "sarvodaya-nagrik-rbi-cyber-penalty-2025-07-11"
   ],
   "deutsche-bank-a-g": [
    "db-india-deepfake-ceo-fraud-2025-07-01"
