@@ -6,6 +6,9 @@ Static GitHub Pages site: **https://bankregistry.cashlessconsumer.in/** — the 
 - **Work only in the active worktree** (`.../bank-registry-wt` under the conversation workspace). `/home/workspace/Projects/bank-registry` may be stale.
 - Push flow: `git fetch origin main && git rebase origin/main && git push origin HEAD:main` (HEAD may be detached; always push `HEAD:main`).
 - Daily refresh: `scripts/refresh.sh` and `.github/workflows/refresh.yml` (04:00 UTC); also invoked from `../bank-in-domains/scripts/zo_refresh.sh` at 08:00 IST. Snapshot date is dynamic (`date.today()` in `build.py`).
+- **`scripts/refresh.sh` is destructive**: starts with `git fetch origin main && git reset --hard origin/main`, hardcodes paths and commits/pushes. Never run with uncommitted work; run individual scripts instead.
+- **Manual-only builders**: `refresh.sh`/GHA do not run `fetch_ifsc.py`, `map_ifsc.py`, `build_contacts.py`, or `build_legal.py`. After master changes, re-run contacts/legal, then `build_lookup.py` → `build_kundli.py` → `build_exports.py` → `build_llms.py`.
+- **Catalog gate / no tests**: any added/removed `data/` file needs a `data/catalog.json` entry (`scripts/check_catalog.py` fails otherwise). No test suite exists; verify by rebuilding affected artifacts, `check_catalog.py`, and `node --check assets/app.js`.
 
 ## Current state (2026-12-27)
 
@@ -23,14 +26,14 @@ No-dependency frontend; fetches JSON at load (`data/stats.json`, `lookup.json`, 
 - Primary tabs: **Overview** (default) · **Find your bank** · **Security checks** (`reports`) · **Email trust** · **Changes** · **About**; right-side links: **Cyber incidents** (`bank/incidents/timeline.html`), **RBI rules** (`regulatory.html`).
 - Sub-tabs (Detailed records): Census explorer · Active-bank master · Timeline · Death registry · States · Trivia.
 - Overview: hero, **"Who are you?" persona paths** (`.ov-paths`: Bank customer → `?tab=bank`; Journalist · researcher → timeline; Policymaker · regulator → `regulatory.html`; Data · developer → `?tab=about`), seven objective cards, **Latest cyber incidents pulse** (`#ov-latest`, `renderOverviewLatest()` — newest 6 incidents; populated by `loadIncidents()`), and links to monthly/review.
-- Find your bank: renders the Bank Kundli inline from `data/lookup.json` (life record, trust signals, facts, estate hosts). **"In plain English" verdict card** (`renderBankProfile()`): counts of red flags/warnings, plain-language list, links to incident page/timeline/About; classes `bank-verdict v-bad|v-warn|v-ok`. Incident blocks via `incidentKsecHtml`.
+- Find your bank: renders the Bank Kundli inline from `data/lookup.json` (contact, legal & listing, life record, trust signals, facts, estate hosts). **"In plain English" verdict card** (`renderBankProfile()`): counts of red flags/warnings, plain-language list, links to incident page/timeline/About; classes `bank-verdict v-bad|v-warn|v-ok`. Incident blocks via `incidentKsecHtml`. Kundli has two renderers: `assets/app.js` uses compact shapes from `lookup.json`; `scripts/build_kundli.py` renders static pages from `data/contacts.json`/`data/legal.json` — update `build_lookup.py` compaction, both renderers, and `build_exports.py` when adding fields.
 - About: includes **Cyber incidents** bullet and **Data & downloads** card (`#data`) linking CSV exports, JSON datasets, `llms.txt`, `sitemap.xml`.
 - Accessibility/browsing conventions: `<a class="skip-link" href="#main">` at top of `index.html`, `<main id="main">`; `aria-live="polite"` on overview latest block; `.sr-only` utility in `kundli.css`; every technical check has a `?` help popover (`HELP` in `app.js`).
 - Permalink state in query string via `parseBankRegistryUrl`/`applyUrlState`/`syncUrl` + popstate + 🔗 Copy link buttons (`data-copyurl`): `?tab=bank&bank=<id>&apex=`, `?tab=bank&q=`, `?tab=census&view=&q=&status=&sort=&page=&expanded=`, `?tab=states&state=`, `?tab=master&mq=&mcat=&msort=&mpage=&mexpanded=`.
 
 ### Static pages (generated)
 
-- `bank/<apex>.html` + `bank/index.html` — `scripts/build_kundli.py`. Standalone Bank Kundli per apex (Contact block, life record, trust signals, cyber incidents when present, IFSC identity, facts, estate, ticker). `bank/index.html` is a static A–Z searchable index with incident badges.
+- `bank/<apex>.html` + `bank/index.html` — `scripts/build_kundli.py`. Standalone Bank Kundli per apex (Contact block, legal & listing block, life record, trust signals, cyber incidents when present, IFSC identity, facts, estate, ticker). `bank/index.html` is a static A–Z searchable index with incident badges.
 - `bank/incidents/<apex>.html` + `bank/incidents/index.html` + `bank/incidents/timeline.html` — `scripts/build_incidents.py`. A subpage for EVERY apex (1,616): banks with incidents list them with status + level; banks with none get an explicit swept-clean page (`noindex,follow`, not in sitemap). `index.html` is the by-bank incident index. `timeline.html` is the cross-bank chronological timeline (all 235 entries, newest first, grouped by year, "Jump to year" nav, client-side `#tl-q` search + `#tl-st` status filter + `#tl-count-out` count, back-to-top). Empty-apex banks link to the primary source instead of a bank page.
 - All three builders emit a shared top nav `<nav class="knav" aria-label="Site">` — Find your bank · Incidents timeline · RBI rules (relative paths vary per depth: `../`, `../../`, `./` within `bank/incidents/`).
 - `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html` — `scripts/build_monthly.py`; same `.khead` + `.knav` header.
@@ -41,22 +44,23 @@ No-dependency frontend; fetches JSON at load (`data/stats.json`, `lookup.json`, 
 
 ### Other top-level files
 
-- `master/` — active-bank master register (schema, sources in `master/README.md`): `active-banks.json/csv`, `banks-index.json`, `legacy.json`, `review-queue.json`, `summary.json`; `overrides.json` is the only hand-edited file.
+- `master/` — active-bank master register (schema, sources in `master/README.md`): `active-banks.json/csv`, `banks-index.json`, `legacy.json`, `review-queue.json`, `summary.json`; `overrides.json` is the only hand-edited decision file. `legal-seed.json` (source-cited CIN/listing) and `gstin-registry.json` (GSTIN harvest) are curated sources for `build_legal.py`.
 - `docs/deep-research.md` — running sweep log, tier table, method, claim-status rules, progress entries, scope honesty.
 - `assets/review.js`, `robots.txt`, `.nojekyll` as present.
 
 ## Data files (`data/`)
 
 - `stats.json`, `banks.json`, `hosts.json`, `reports.json` — core built artifacts. Abbreviated host keys `{d,a,s,f,t,c,fl}`; bank keys `{d,reg,del,sig,created,first,ourfirst,h,a,dl,s,ht,nsc,inz,regr,ic,ifn,ift,ifb,ifs}`.
-- `lookup.json` — schema 3: active banks (full kundli fields + compact `contact` block) + `others` (43 unmatched apexes).
+- `lookup.json` — schema 3: active banks (full kundli fields + compact `contact` and `legal` blocks) + `others` (43 unmatched apexes).
 - `incidents-source.json` — hand-curated seed. Dict `{schema, updated, description, status_keys, incidents, window}`; `incidents` list of seed entries (edit this to add incidents). `sweep_merge.py` maintains it.
 - `incidents.json` — derived (`build_incidents.py`). Dict `{schema, updated, window:{from,to}, snapshot, counts:{incidents, banks, apexes}, status_labels, status_classes, incidents:{<id>: record}, by_apex, by_bank, bank_tickers}`. Record keys: `id, banks[], apexes[], date, date_label, actor, type, title, claim, status, status_label, level, verdict, page, sources[], updated`. `apexes` may be `[]` (bank has no confirmed `.bank.in` domain).
 - `sweep-state.json` — `{schema, updated, description, banks:{<bank id>:{swept, tier, batch, searches, findings}}}`; consumed by `build_incidents.py` (clean-page line) and `build_kundli.py` (zero-state). An entry means the bank's public-record sweep is done.
 - `tickers.json` — NSE symbol + ISIN for the 41 listed banks keyed by master id; used by `build_lookup`, `build_incidents`, `build_kundli`, `app.js`.
-- `contacts.json` — one record per active bank (`website`, `emails[{value,label,source}]`, `phones[...]`, `sources`, `fetched_at`, `status`); from `scripts/build_contacts.py`.
+- `contacts.json` — one record per active bank (`website`, `emails[{value,label,source}]`, `phones[...]`, `sources`, `fetched_at`, `status`); from `scripts/build_contacts.py` (manual read-only crawl, cache in `cache/contacts_harvest.json`).
+- `legal.json` — per-active-bank `cin` (`found`/`not_applicable`/`not_found` + note/source_url), `gstin` (representative + state-wise values or `not_found`/`ambiguous`), `listed` + `listing` (NSE symbol, BSE code, ISIN, listing date, NSE/BSE/SEBI links); from `scripts/build_legal.py`, which validates CIN/GSTIN formats and seed bank ids.
 - `ifsc_dir.json`, `ifsc_map.json`, `ifsc_states.json` — IFSC directory, apex→IFSC identity (threshold 0.7), state coverage (42 states, 183,208 branches).
 - `probes/` — `dmarc`, `spf`, `dkim`, `mail`, `dnssec`, `caa`, `mx`, `ns`, `ipv6`, `securitytxt`, `cname` (bankprobe.py), `web.json` (webprobe.py), `exposed.json` (exposed.py), `benchmark.json`, `cname-hosts.json`.
-- `changes.json` (rolling 60 days), `alerts.json`, `exports/{banks,hosts,reports,summary,contacts}.csv`, `badges/<apex>.json` (shields.io endpoint).
+- `changes.json` (rolling 60 days), `alerts.json`, `exports/{banks,hosts,reports,summary,contacts,legal}.csv`, `badges/<apex>.json` (shields.io endpoint).
 - `catalog.json` + `scripts/check_catalog.py` — every `data/` file classified static/upstream/derived/probe with producer/cadence; runs in refresh.sh + GHA.
 - `upstream/` — raw captn3m0/bank.in files + `rbi-banklist.json`. `cache/` — gitignored intermediates (`lifecycle.json`, `dead_verify.json`, `ifsc_review.json`, `IFSC.csv`).
 
@@ -95,7 +99,7 @@ Binding editorial rules:
 - `scripts/build_kundli.py` — `bank/<apex>.html` + `bank/index.html`.
 - `scripts/build_monthly.py` — `monthly/<YYYY-MM>.{html,md}` + `monthly/index.html`.
 - `scripts/build_llms.py` — `llms.txt`, `llms-full.txt`, `sitemap.xml`.
-- `scripts/build_exports.py`, `build_contacts.py`, `build_ifsc_states.py`, `changes.py`, `alerts.py`.
+- `scripts/build_exports.py`, `build_contacts.py`, `build_legal.py`, `build_ifsc_states.py`, `changes.py`, `alerts.py`.
 - `scripts/fetch_upstream.py`, `fetch_rbi_banklist.py`, `fetch_ifsc.py`, `map_ifsc.py`, `extract_history.py`, `recheck_deaths.py`.
 - `scripts/bankprobe.py` — probe CLI (`probe KIND [--vantage local|ocitwo]`, `pr`, `catalog`); `webprobe.py`, `exposed.py`, `benchmarks.py` — estate-scale probes.
 - `scripts/review_submit.py DECISIONS.json [--pr]` — merge decisions into `master/overrides.json`, rebuild master, optional branch/commit/PR.
@@ -107,9 +111,11 @@ Binding editorial rules:
 ## Build & verification workflow
 
 ```bash
+python3 scripts/build_legal.py           # after master/legal-seed.json or master/gstin-registry.json edits
 python3 scripts/build_incidents.py
 python3 scripts/build_kundli.py
 python3 scripts/build_lookup.py
+python3 scripts/build_exports.py
 python3 scripts/build_llms.py
 python3 scripts/check_catalog.py          # must print "catalog check OK"
 node --check assets/app.js                 # JS syntax gate
