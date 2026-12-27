@@ -171,6 +171,106 @@ def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, in
     )
 
 
+def legal_rows(l) -> tuple[str, str]:
+    """Standard Legal & listing block: CIN, GSTIN, Listing (ticker + filings links)."""
+    l = l if isinstance(l, dict) else {}
+    cin = l.get("cin") or {}
+    cstat = cin.get("status") or ""
+    if cstat == "found":
+        ccell = f'<span class="kval">{esc(cin.get("value") or "")}</span>'
+        if cin.get("source_url"):
+            ccell += f' <a class="klbl" href="{esc(cin["source_url"])}" target="_blank" rel="noopener">source ↗</a>'
+        if cin.get("note"):
+            ccell += f'<div class="knote">{esc(cin["note"])}</div>'
+    elif cstat == "not_applicable":
+        ccell = '<span class="klbl">Not applicable</span>'
+        if cin.get("source_url"):
+            ccell += f' <a class="klbl" href="{esc(cin["source_url"])}" target="_blank" rel="noopener">source ↗</a>'
+        if cin.get("note"):
+            ccell += f'<div class="knote">{esc(cin["note"])}</div>'
+    elif cstat == "not_found":
+        ccell = '<span class="klbl">Not found</span>'
+        if cin.get("note"):
+            ccell += f'<div class="knote">{esc(cin["note"])}</div>'
+    else:
+        ccell = "—"
+
+    gst = l.get("gstin") or {}
+    vals = gst.get("values") or []
+    gstat = gst.get("status") or ""
+    if gstat == "found":
+        rep = gst.get("representative") or (vals[0].get("value", "") if vals else "")
+        gcell = f'<span class="kval">{esc(rep)}</span><span class="klbl">{esc(str(gst.get("count") or len(vals)))} on record'
+        if gst.get("state_count"):
+            gcell += f' · {esc(str(gst["state_count"]))} states'
+        gcell += "</span>"
+        if len(vals) > 1:
+            items = "".join(
+                f'<li><code>{esc(v.get("value", ""))}</code> <span class="klbl">{esc(v.get("state", ""))}</span>'
+                + (f' · {esc(v.get("registered_name", ""))}' if v.get("registered_name") else "")
+                + "</li>"
+                for v in vals
+            )
+            gcell += f'<details class="kgst-details"><summary>All {len(vals)} GSTINs</summary><ul class="kgst-list">{items}</ul></details>'
+        elif len(vals) == 1:
+            v = vals[0]
+            gcell += f'<div class="knote">{esc(v.get("state", ""))}' + (f' · {esc(v.get("registered_name", ""))}' if v.get("registered_name") else "") + "</div>"
+        if gst.get("note"):
+            gcell += f'<div class="knote">{esc(gst["note"])}</div>'
+        if gst.get("source_url"):
+            gcell += f'<div class="knote"><a href="{esc(gst["source_url"])}" target="_blank" rel="noopener">GSTIN directory source ↗</a></div>'
+    elif gstat == "ambiguous":
+        gcell = '<span class="klbl">Ambiguous</span>'
+        if gst.get("note"):
+            gcell += f'<div class="knote">{esc(gst["note"])}</div>'
+    elif gstat == "not_found":
+        gcell = '<span class="klbl">Not found</span>'
+        if gst.get("note"):
+            gcell += f'<div class="knote">{esc(gst["note"])}</div>'
+    else:
+        gcell = "—"
+
+    if l.get("listed") and l.get("listing"):
+        li = l["listing"] or {}
+        links = li.get("links") or {}
+        lcell = f'<div class="kval">NSE: <b>{esc(li.get("nse_symbol") or "")}</b> · BSE: <b>{esc(li.get("bse_code") or "")}</b>'
+        if li.get("isin"):
+            lcell += f' · ISIN: {esc(li["isin"])}'
+        lcell += "</div>"
+        if li.get("listing_date"):
+            lcell += f'<div class="knote">Listed {esc(li["listing_date"])}</div>'
+        link_items = [
+            ("NSE quote", links.get("nse_company")),
+            ("NSE announcements", links.get("nse_announcements")),
+            ("NSE annual reports", links.get("nse_annual_reports")),
+            ("BSE announcements", links.get("bse_announcements")),
+            ("SEBI filings", links.get("sebi_filings")),
+            ("SEBI corporate filings", links.get("sebi_corporate_filings")),
+            ("SEBI SCORES", links.get("sebi_scores")),
+        ]
+        links_html = " · ".join(
+            f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(lbl)}</a>'
+            for lbl, u in link_items if u
+        )
+        if links_html:
+            lcell += f'<div class="kfilings">{links_html}</div>'
+    else:
+        lcell = '<span class="klbl">Not listed on NSE/BSE (equity)</span>'
+
+    rows = (
+        f'<tr><th>CIN</th><td>{ccell}</td></tr>'
+        f'<tr><th>GSTIN</th><td>{gcell}</td></tr>'
+        f'<tr><th>Listing</th><td>{lcell}</td></tr>'
+    )
+    note = (
+        '<p class="knote">CIN from official annual reports, bank disclosures or MCA-derived '
+        'records. GSTINs from the public GSTIN directory (name/PAN search), filtered against '
+        "the bank's legal name. Listing details matched to the official NSE equity list and "
+        "BSE scrip codes. Missing values are shown with their status, not guessed.</p>"
+    )
+    return rows, note
+
+
 def main() -> int:
     banks = load("banks.json", [])
     hosts = load("hosts.json", [])
@@ -203,6 +303,7 @@ def main() -> int:
     inc_classes = incidents.get("status_classes", {}) or {}
     sweep = load("sweep-state.json", {}) or {}
     tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
+    legals = (load("legal.json", {}) or {}).get("banks", {}) or {}
 
     by_apex = {}
     for h in hosts:
@@ -331,6 +432,7 @@ def main() -> int:
         contact = contacts.get(m.get("id")) or {}
         contact_facts_html, contact_note_html = contact_rows(contact)
         inc_html = incidents_section_html(d, m, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep)
+        legal_facts_html, legal_note_html = legal_rows(legals.get(m.get("id")) or {})
 
         timeline = []
         if b.get("created"):
@@ -386,6 +488,11 @@ def main() -> int:
     <h2>Contact</h2>
     <table class="kfacts">{contact_facts_html}</table>
     {contact_note_html}
+  </section>
+  <section class="kcard klegal">
+    <h2>Legal &amp; listing</h2>
+    <table class="kfacts">{legal_facts_html}</table>
+    {legal_note_html}
   </section>
   <section class="kcard">
     <h2>Life record</h2>

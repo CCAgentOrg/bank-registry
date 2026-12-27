@@ -766,7 +766,6 @@ tr.on td { background: #f1ead8; }
 .klbl { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-left: 5px; }
 .kcontact-sec .kfacts td a { text-decoration: none; }
 .kcontact-sec .kfacts td a:hover { text-decoration: underline; }
-
 /* ---- Browsing-persona paths, skip link, overview incident pulse (2026-12-27) ---- */
 .skip-link { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 8px 14px; z-index: 1000; font-weight: 600; }
 .skip-link:focus { left: 8px; top: 8px; }
@@ -789,3 +788,14 @@ tr.on td { background: #f1ead8; }
 .verdict-actions { font-size: 13px; font-weight: 600; margin: 6px 0; }
 .verdict-actions a { color: var(--navy); }
 @media (max-width: 640px) { .ov-paths { grid-template-columns: 1fr 1fr; gap: 8px; } .ov-path { padding: 10px 12px; } .ov-path-h { font-size: 17px; } .ov-path-d { font-size: 11.5px; } }
+.kval { font-family: var(--mono); font-size: 12px; }
+.kfacts .knote { margin: 4px 0 0; }
+.kgst-details { margin-top: 4px; font-size: 12px; }
+.kgst-details summary { cursor: pointer; color: var(--muted); }
+.kgst-list { margin: 6px 0 0; padding-left: 16px; max-height: 220px; overflow: auto; font-size: 12px; }
+.kgst-list li { margin: 2px 0; }
+.kgst-list code { font-family: var(--mono); font-size: 11.5px; }
+.kfilings { margin-top: 4px; font-size: 12px; }
+.kfilings a { white-space: nowrap; }
+.klegal-sec .kfacts td a { text-decoration: none; }
+.klegal-sec .kfacts td a:hover { text-decoration: underline; }

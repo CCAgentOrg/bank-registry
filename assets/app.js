@@ -1820,7 +1820,7 @@ function setBankApex(d, scroll) {
   const a = b && (b.apexes || []).find((x) => x.d === d);
   const k = $("#bank-kundli");
   if (k && a && b) {
-    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact });
+    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact, legal: b.legal });
     if (scroll) scrollToEl(k);
   }
 }
@@ -1947,6 +1947,68 @@ function contactBlock(c) {
     </div>`;
 }
 
+function legalBlock(l) {
+  l = l || {};
+  const cin = l.cin || {};
+  let cinHtml = "—";
+  if (cin.status === "found") {
+    cinHtml = `<span class="kval">${esc(cin.value)}</span>`;
+    if (cin.source_url) cinHtml += ` <a class="klbl" href="${esc(cin.source_url)}" target="_blank" rel="noopener">source ↗</a>`;
+    if (cin.note) cinHtml += `<div class="knote">${esc(cin.note)}</div>`;
+  } else if (cin.status === "not_applicable") {
+    cinHtml = `<span class="klbl">Not applicable</span>`;
+    if (cin.source_url) cinHtml += ` <a class="klbl" href="${esc(cin.source_url)}" target="_blank" rel="noopener">source ↗</a>`;
+    if (cin.note) cinHtml += `<div class="knote">${esc(cin.note)}</div>`;
+  } else if (cin.status === "not_found") {
+    cinHtml = `<span class="klbl">Not found</span>${cin.note ? `<div class="knote">${esc(cin.note)}</div>` : ""}`;
+  }
+  const g = l.gstin || {};
+  const vals = g.values || [];
+  let gstHtml = "—";
+  if (g.status === "found") {
+    const rep = g.representative || (vals[0] && vals[0][0]) || "";
+    gstHtml = `<span class="kval">${esc(rep)}</span><span class="klbl">${esc(String(g.count || vals.length))} on record${g.states ? " · " + esc(String(g.states)) + " states" : ""}</span>`;
+    if (vals.length > 1) {
+      gstHtml += `<details class="kgst-details"><summary>All ${esc(String(vals.length))} GSTINs</summary><ul class="kgst-list">` +
+        vals.map((v) => `<li><code>${esc(v[0])}</code> <span class="klbl">${esc(v[1] || "")}</span>${v[2] ? ` · ${esc(v[2])}` : ""}</li>`).join("") +
+        `</ul></details>`;
+    } else if (vals.length === 1) {
+      gstHtml += `<div class="knote">${esc(vals[0][1] || "")}${vals[0][2] ? " · " + esc(vals[0][2]) : ""}</div>`;
+    }
+    if (g.note) gstHtml += `<div class="knote">${esc(g.note)}</div>`;
+    if (g.source_url) gstHtml += `<div class="knote"><a href="${esc(g.source_url)}" target="_blank" rel="noopener">GSTIN directory source ↗</a></div>`;
+  } else if (g.status === "ambiguous") {
+    gstHtml = `<span class="klbl">Ambiguous</span>${g.note ? `<div class="knote">${esc(g.note)}</div>` : ""}`;
+  } else {
+    gstHtml = `<span class="klbl">Not found</span>${g.note ? `<div class="knote">${esc(g.note)}</div>` : ""}`;
+  }
+  let listHtml = `<span class="klbl">Not listed on NSE/BSE (equity)</span>`;
+  if (l.listed && l.listing) {
+    const li = l.listing || {};
+    const links = li.links || {};
+    const linkItems = [
+      ["NSE quote", links.nse_company],
+      ["NSE announcements", links.nse_announcements],
+      ["NSE annual reports", links.nse_annual_reports],
+      ["BSE announcements", links.bse_announcements],
+      ["SEBI filings", links.sebi_filings],
+      ["SEBI corporate filings", links.sebi_corporate_filings],
+      ["SEBI SCORES", links.sebi_scores],
+    ].filter(([, u]) => !!u);
+    listHtml = `<div class="kval">NSE: <b>${esc(li.nse_symbol || "")}</b> · BSE: <b>${esc(li.bse_code || "")}</b>${li.isin ? ` · ISIN: ${esc(li.isin)}` : ""}</div>` +
+      (li.listing_date ? `<div class="knote">Listed ${esc(li.listing_date)}</div>` : "") +
+      `<div class="kfilings">${linkItems.map(([lbl, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(lbl)}</a>`).join(" · ")}</div>`;
+  }
+  return `<div class="ksec klegal-sec">
+      <h3>Legal &amp; listing</h3>
+      <table class="kfacts">
+        <tr><th>CIN</th><td>${cinHtml}</td></tr>
+        <tr><th>GSTIN</th><td>${gstHtml}</td></tr>
+        <tr><th>Listing</th><td>${listHtml}</td></tr>
+      </table>
+    </div>`;
+}
+
 function kundliCard(a, opts = {}) {
   const d = a.d;
   const hs = sortedHosts(d);
@@ -2012,6 +2074,7 @@ function kundliCard(a, opts = {}) {
     </div>
     <div class="kgrid">${kpis}</div>
     ${opts.contact ? contactBlock(opts.contact) : ""}
+    ${opts.legal ? legalBlock(opts.legal) : ""}
     <div class="ksec">
       <h3>Life record</h3>
       <ul class="ktimeline">${tlHtml}</ul>
@@ -2179,7 +2242,7 @@ function renderBankProfile() {
       <ul class="tchecks">${checkHtml}</ul>
     </div>` : ""}
     ${picker}
-    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact, bankId: b.id }) : ""}</div>
+    <div id="bank-kundli">${selApex ? kundliCard(selApex, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact, legal: b.legal, bankId: b.id }) : ""}</div>
     ${apexes.length ? `<p class="card-sub kfootline"><a href="?tab=master">active-bank master</a></p>` : noApex}`;
   if (state._urlReady) syncUrl(false);
 }

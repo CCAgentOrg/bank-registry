@@ -1,0 +1,555 @@
+{
+  "schema": 1,
+  "updated": "2026-12-19",
+  "sources": {
+    "nse_equity_list": "https://archives.nseindia.com/content/equities/EQUITY_L.csv",
+    "knowyourgst": "https://www.knowyourgst.com/gst-number-search/by-name-pan/",
+    "sebi_filings": "https://www.sebi.gov.in/filings.html",
+    "sebi_corporate_filings": "https://www.sebi.gov.in/curation/corporate_filings.html",
+    "sebi_scores": "https://scores.sebi.gov.in/"
+  },
+  "cin": {
+    "state-bank-of-india": {
+      "value": "L65990MH1955GOI001542",
+      "source": "State Bank of India annual report FY 2024-25",
+      "source_url": "https://sbi.bank.in/corporate/SBIAR2425/pdf/SBI-AR-2025-Standalone%20Financial.pdf",
+      "status": "found"
+    },
+    "hdfc-bank-limited": {
+      "value": "L65920MH1994PLC080618",
+      "source": "HDFC Bank BRSR FY 2025-26",
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/about-us/stakeholders-information/disclosures/other-stock-exchange-disclosure/2026/july/BRSR-2025-26.pdf",
+      "status": "found"
+    },
+    "icici-bank-limited": {
+      "value": "L65190GJ1994PLC021012",
+      "source": "ICICI Bank Annual Report 2025-26",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1103838/000095010326011004/dp250272_ex9901.pdf",
+      "status": "found"
+    },
+    "axis-bank-limited": {
+      "value": "L65110GJ1993PLC020769",
+      "source": "Axis Bank About Us page",
+      "source_url": "https://www.axis.bank.in/about-us",
+      "status": "found"
+    },
+    "kotak-mahindra-bank-limited": {
+      "value": "L65110MH1985PLC038137",
+      "source": "Kotak Mahindra Bank investor information page",
+      "source_url": "https://www.kotak.bank.in/en/investor-relations/investor-information.html",
+      "status": "found"
+    },
+    "indusind-bank-limited": {
+      "value": "L65191PN1994PLC076333",
+      "source": "IndusInd Bank website",
+      "source_url": "https://www.indusind.bank.in",
+      "status": "found"
+    },
+    "idfc-first-bank-limited": {
+      "value": "L65110TN2014PLC097792",
+      "source": "IDFC FIRST Bank corporate governance page",
+      "source_url": "https://www.idfcfirst.bank.in/investors/corporate-governance",
+      "status": "found"
+    },
+    "federal-bank-limited": {
+      "value": "L65191KL1931PLC000368",
+      "source": "Federal Bank disclosure filing",
+      "source_url": "https://www.federal.bank.in/documents/10180/791488902/Disclosure+of+Press+Release.pdf/29aaddef-fb7a-bcb6-ce06-8255d420ca0a?t=1738221316131",
+      "status": "found"
+    },
+    "idbi-bank-limited": {
+      "value": "L65190MH2004GOI148838",
+      "source": "IDBI Bank BRSR FY 2024-25",
+      "source_url": "https://www.idbi.bank.in/pdf/investor/BRSR-FY-2024-25.pdf",
+      "status": "found"
+    },
+    "yes-bank-limited": {
+      "value": "L65190MH2003PLC143249",
+      "source": "YES Bank annual report FY 2024-25",
+      "source_url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT1596A8BC98F744E58293697D5EAD100D/native/ybl_yesbank_integrated_annual_report_2024_25.pdf?download=false",
+      "status": "found"
+    },
+    "karur-vysya-bank-limited": {
+      "value": "L65110TN1916PLC001295",
+      "source": "Karur Vysya Bank investor corner",
+      "source_url": "https://www.kvb.bank.in/investor-corner/",
+      "status": "found"
+    },
+    "dcb-bank-limited": {
+      "value": "L99999MH1995PLC089008",
+      "source": "DCB Bank Integrated Annual Report FY 2025-26",
+      "source_url": "https://nsearchives.nseindia.com/annual_reports/AR_29381_DCBBANK_2025_2026_A_16873942_10062026213515.pdf",
+      "status": "found"
+    },
+    "city-union-bank-limited": {
+      "value": "L65110TN1904PLC001287",
+      "source": "City Union Bank BRSR FY 2025-26",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/e681b6e1-41b9-48de-a9af-832e8182c9c6.pdf",
+      "status": "found"
+    },
+    "south-indian-bank-limited": {
+      "value": "L65191KL1929PLC001017",
+      "source": "South Indian Bank BRSR FY 2023-24",
+      "source_url": "https://www.southindianbank.bank.in/userfiles/file/sib_brsr_2024.pdf",
+      "status": "found"
+    },
+    "karnataka-bank-limited": {
+      "value": "L85110KA1924PLC001128",
+      "source": "Karnataka Bank Integrated Annual Report FY 2025-26",
+      "source_url": "https://nsearchives.nseindia.com/annual_reports/AR_30944_KTKBANK_2025_2026_A_10134177_31082026213534.pdf",
+      "status": "found"
+    },
+    "jammu-kashmir-bank-limited": {
+      "value": "L65110JK1938SGC000048",
+      "source": "J&K Bank BRSR FY 2023-24",
+      "source_url": "https://jkb.bank.in/sites/default/files/2025-04/BSSR24.pdf",
+      "status": "found",
+      "note": "SGC (State Government Company) CIN; the J&K government is the majority shareholder."
+    },
+    "rbl-bank-limited": {
+      "value": "L65191PN1943PLC007308",
+      "source": "RBL Bank contact page",
+      "source_url": "https://www.rbl.bank.in/contact-us",
+      "status": "found"
+    },
+    "dbs-bank-india-limited": {
+      "value": "U65999DL2018FLC329236",
+      "source": "DBS Bank India Annual Report FY 2025-26",
+      "source_url": "https://www.dbs.com/iwov-resources/pdf/in/DBIL_Financials_FY2026.pdf",
+      "status": "found"
+    },
+    "bandhan-bank-limited": {
+      "value": "L67190WB2014PLC204622",
+      "source": "Bandhan Bank investor relations page",
+      "source_url": "https://www.bandhan.bank.in/investor-relations",
+      "status": "found"
+    },
+    "csb-bank-limited": {
+      "value": "L65191KL1920PLC000175",
+      "source": "CSB Bank Annual Report 2023-24",
+      "source_url": "https://www.csb.co.in/pdf/CSB_Bank_AR_2023-24_Final_C2C_01.08.2024_(1)_26082024.pdf",
+      "status": "found"
+    },
+    "tamilnad-mercantile-bank-limited": {
+      "value": "L65110TN1921PLC001908",
+      "source": "Tamilnad Mercantile Bank Annual Report FY 2025-26",
+      "source_url": "https://nsearchives.nseindia.com/annual_reports/AR_29408_TMB_2025_2026_A_9488705_18062026191934.pdf",
+      "status": "found"
+    },
+    "dhanlaxmi-bank-limited": {
+      "value": "L65191KL1927PLC000307",
+      "source": "Dhanlaxmi Bank Annual Report FY 2025-26",
+      "source_url": "https://nsearchives.nseindia.com/annual_reports/AR_30917_DHANBANK_2025_2026_A_3823494_31082026183726.pdf",
+      "status": "found"
+    },
+    "nainital-bank-limited": {
+      "value": "U65923UR1922PLC000234",
+      "source": "Nainital Bank Preliminary Information Memorandum (BoB Capital Markets)",
+      "source_url": "https://www.bobcaps.in/media/2tehqd1s/preliminary-im-nainital-bank-14-12-2022.pdf",
+      "status": "found"
+    },
+    "au-small-finance-bank-limited": {
+      "value": "L36911RJ1996PLC011381",
+      "source": "AU Small Finance Bank BRSR FY 2024-25",
+      "source_url": "https://www.au.bank.in/pdf/reporting/BRSR-2025.pdf",
+      "status": "found"
+    },
+    "equitas-small-finance-bank-limited": {
+      "value": "L65191TN1993PLC025280",
+      "source": "Equitas Small Finance Bank Annual Report FY 2025-26",
+      "source_url": "https://nsearchives.nseindia.com/annual_reports/AR_30279_EQUITASBNK_2025_2026_A_14432471_10082026160629.pdf",
+      "status": "found"
+    },
+    "suryoday-small-finance-bank-limited": {
+      "value": "L65923MH2008PLC261472",
+      "source": "Suryoday Small Finance Bank BRSR FY 2024-25",
+      "source_url": "https://suryoday.bank.in/assets/pdf/ssfb-brsr-fy-2024-25.pdf",
+      "status": "found"
+    },
+    "ujjivan-small-finance-bank-limited": {
+      "value": "L65110KA2016PLC142162",
+      "source": "Ujjivan Small Finance Bank website",
+      "source_url": "https://www.ujjivansfb.bank.in",
+      "status": "found"
+    },
+    "unity-small-finance-bank-limited": {
+      "value": "U65990DL2021PLC385568",
+      "source": "Unity Small Finance Bank website disclosure",
+      "source_url": "https://unity.bank.in/docs/policies/website-disclosure-effective-13-april-2026.pdf",
+      "status": "found"
+    },
+    "slice-small-finance-bank-limited": {
+      "value": "U65100AS2016PLC017505",
+      "source": "slice Small Finance Bank About Us page",
+      "source_url": "https://slice.bank.in/about-us",
+      "status": "found"
+    },
+    "jana-small-finance-bank-limited": {
+      "value": "L65923KA2006PLC040028",
+      "source": "Jana Small Finance Bank Annual Report 2024-25",
+      "source_url": "https://www.jana.bank.in/images/PDF/Annual-Report-2024-25.pdf",
+      "status": "found"
+    },
+    "esaf-small-finance-bank-limited": {
+      "value": "L65990KL2016PLC045669",
+      "source": "ESAF Small Finance Bank financial results FY 2025-26",
+      "source_url": "https://www.esaf.bank.in/wp-content/uploads/2026/04/Financial-Results-for-the-Quarter-and-Financial-Year-ended-March-31-2026.pdf",
+      "status": "found"
+    },
+    "utkarsh-small-finance-bank-limited": {
+      "value": "L65992UP2016PLC082804",
+      "source": "Utkarsh Small Finance Bank Annual Report FY 2024-25",
+      "source_url": "https://www.utkarsh.bank/uploads/template_forty_pdf/Annual_Report_FY_2024_25.pdf",
+      "status": "found"
+    },
+    "capital-small-finance-bank-limited": {
+      "value": "L65110PB1999PLC022634",
+      "source": "Capital Small Finance Bank Annual Report FY 2025-26",
+      "source_url": "https://nsearchives.nseindia.com/annual_reports/AR_29286_CAPITALSFB_2025_2026_A_21091440_28052026165848.pdf",
+      "status": "found"
+    },
+    "shivalik-small-finance-bank-limited": {
+      "value": "U65900DL2020PLC366027",
+      "source": "Shivalik Small Finance Bank BSE debt General Information Document",
+      "source_url": "https://bond.bseindia.com/PPMFiles/2026/NOV/PPM/1072/12077.pdf",
+      "status": "found"
+    },
+    "airtel-payments-bank-limited": {
+      "value": "U65100DL2010PLC201058",
+      "source": "Airtel Payments Bank annual return extract FY 2023-24",
+      "source_url": "https://assets.airtel.in/static-assets/cms/investor/docs/annual_results_2023_24/Extract_of_Annual_Return_FY23_24.pdf",
+      "status": "found"
+    },
+    "fino-payments-bank-limited": {
+      "value": "L65100MH2007PLC171959",
+      "source": "Fino Payments Bank investor relations page",
+      "source_url": "https://www.fino.bank.in/investor-relations",
+      "status": "found"
+    },
+    "nsdl-payments-bank-limited": {
+      "value": "U65900MH2016PLC284869",
+      "source": "NSDL annual report FY 2024-25 (subsidiary disclosure)",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/3d08fbc0-481b-43a6-b7ec-d3a38710e7df.pdf",
+      "status": "found"
+    },
+    "jio-payments-bank-limited": {
+      "value": "U65999MH2016PLC287584",
+      "source": "Jio Payments Bank annual report 2023-24",
+      "source_url": "https://www.jiopayments.bank.in/docs/investor-relations/jpbl-annual-report-2023-24.pdf",
+      "status": "found"
+    },
+    "india-post-payments-bank-limited": {
+      "value": "U74999DL2016GOI304561",
+      "source": "India Post Payments Bank EGM notice",
+      "source_url": "https://ippbonline.bank.in/documents/31498/0/EGM+NOTICE.pdf/e16d5bae-43f6-2f0b-431e-f6f4fd392b66",
+      "status": "found"
+    },
+    "krishna-bhima-samruddhi-local-area-bank-limited": {
+      "value": "U65910TG1999PLC031162",
+      "source": "Krishna Bhima Samruddhi Local Area Bank website",
+      "source_url": "https://kbsbank.bank.in",
+      "status": "found"
+    },
+    "coastal-local-area-bank-ltd": {
+      "value": "U65993AP1999PLC031684",
+      "source": "MCA company record (InstaFinancials mirror)",
+      "source_url": "https://www.instafinancials.com/company/coastal-local-area-bank-limited-U65993AP1999PLC031684",
+      "status": "found"
+    },
+    "sbm-bank-india-limited-subsidiary-of-sbm-group": {
+      "value": "U65999MH2017FLC293229",
+      "source": "SBM Bank (India) Annual Report FY 2025-26 (NSE filing)",
+      "source_url": "https://nsearchives.nseindia.com/content/debt/WDM/SBMINDIA_08092026223906_SBM_AGMNoticeandAnnualReport_FY26.pdf",
+      "status": "found"
+    },
+    "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd": {
+      "value": "U65999DL2018FLC329236",
+      "source": "DBS Bank India Annual Report FY 2025-26",
+      "source_url": "https://www.dbs.com/iwov-resources/pdf/in/DBIL_Financials_FY2026.pdf",
+      "status": "found",
+      "note": "Same legal entity as DBS Bank India Limited (duplicate active-bank master record)."
+    }
+  },
+  "cin_policy": {
+    "nationalised_psb_ids": [
+      "punjab-national-bank",
+      "bank-of-india",
+      "central-bank-of-india",
+      "indian-bank",
+      "canara-bank",
+      "bank-of-baroda",
+      "union-bank-of-india",
+      "bank-of-maharashtra",
+      "punjab-sind-bank",
+      "indian-overseas-bank",
+      "uco-bank"
+    ],
+    "nationalised_psb_note": "Nationalised bank under the Banking Companies (Acquisition and Transfer of Undertakings) Act; annual reports state CIN is not applicable.",
+    "cooperative_categories": [
+      "ucb-s",
+      "ucb-o",
+      "dccb",
+      "scb",
+      "other"
+    ],
+    "cooperative_note": "Co-operative society registered under State Co-operative Societies law; no MCA CIN.",
+    "rrb_categories": [
+      "rrb"
+    ],
+    "rrb_note": "Regional Rural Bank established under the Regional Rural Banks Act, 1976; no MCA CIN.",
+    "foreign_branch_note": "Branch of a foreign bank operating in India; not a separately incorporated Indian company, so no Indian CIN on record.",
+    "foreign_subsidiary_ids": [
+      "dbs-bank-india-limited",
+      "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+      "sbm-bank-india-limited-subsidiary-of-sbm-group"
+    ]
+  },
+  "listed": {
+    "au-small-finance-bank-limited": {
+      "nse_symbol": "AUBANK",
+      "bse_code": "540611",
+      "isin": "INE949L01017",
+      "listing_date": "10-JUL-2017"
+    },
+    "axis-bank-limited": {
+      "nse_symbol": "AXISBANK",
+      "bse_code": "532215",
+      "isin": "INE238A01034",
+      "listing_date": "16-NOV-1998"
+    },
+    "bandhan-bank-limited": {
+      "nse_symbol": "BANDHANBNK",
+      "bse_code": "541153",
+      "isin": "INE545U01014",
+      "listing_date": "27-MAR-2018"
+    },
+    "bank-of-baroda": {
+      "nse_symbol": "BANKBARODA",
+      "bse_code": "532134",
+      "isin": "INE028A01039",
+      "listing_date": "19-FEB-1997"
+    },
+    "bank-of-india": {
+      "nse_symbol": "BANKINDIA",
+      "bse_code": "532149",
+      "isin": "INE084A01016",
+      "listing_date": "30-APR-1997"
+    },
+    "canara-bank": {
+      "nse_symbol": "CANBK",
+      "bse_code": "532483",
+      "isin": "INE476A01022",
+      "listing_date": "23-DEC-2002"
+    },
+    "capital-small-finance-bank-limited": {
+      "nse_symbol": "CAPITALSFB",
+      "bse_code": "544120",
+      "isin": "INE646H01017",
+      "listing_date": "14-FEB-2024"
+    },
+    "central-bank-of-india": {
+      "nse_symbol": "CENTRALBK",
+      "bse_code": "532885",
+      "isin": "INE483A01010",
+      "listing_date": "21-AUG-2007"
+    },
+    "csb-bank-limited": {
+      "nse_symbol": "CSBBANK",
+      "bse_code": "542867",
+      "isin": "INE679A01013",
+      "listing_date": "04-DEC-2019"
+    },
+    "city-union-bank-limited": {
+      "nse_symbol": "CUB",
+      "bse_code": "532210",
+      "isin": "INE491A01021",
+      "listing_date": "25-AUG-1998"
+    },
+    "dcb-bank-limited": {
+      "nse_symbol": "DCBBANK",
+      "bse_code": "532772",
+      "isin": "INE503A01015",
+      "listing_date": "27-OCT-2006"
+    },
+    "dhanlaxmi-bank-limited": {
+      "nse_symbol": "DHANBANK",
+      "bse_code": "532180",
+      "isin": "INE680A01011",
+      "listing_date": "01-APR-2004"
+    },
+    "equitas-small-finance-bank-limited": {
+      "nse_symbol": "EQUITASBNK",
+      "bse_code": "543243",
+      "isin": "INE063P01018",
+      "listing_date": "02-NOV-2020"
+    },
+    "esaf-small-finance-bank-limited": {
+      "nse_symbol": "ESAFSFB",
+      "bse_code": "544020",
+      "isin": "INE818W01011",
+      "listing_date": "10-NOV-2023"
+    },
+    "federal-bank-limited": {
+      "nse_symbol": "FEDERALBNK",
+      "bse_code": "500469",
+      "isin": "INE171A01029",
+      "listing_date": "08-FEB-1995"
+    },
+    "fino-payments-bank-limited": {
+      "nse_symbol": "FINOPB",
+      "bse_code": "543386",
+      "isin": "INE02NC01014",
+      "listing_date": "12-NOV-2021"
+    },
+    "hdfc-bank-limited": {
+      "nse_symbol": "HDFCBANK",
+      "bse_code": "500180",
+      "isin": "INE040A01034",
+      "listing_date": "08-NOV-1995"
+    },
+    "icici-bank-limited": {
+      "nse_symbol": "ICICIBANK",
+      "bse_code": "532174",
+      "isin": "INE090A01021",
+      "listing_date": "17-SEP-1997"
+    },
+    "idbi-bank-limited": {
+      "nse_symbol": "IDBI",
+      "bse_code": "500116",
+      "isin": "INE008A01015",
+      "listing_date": "20-SEP-1995"
+    },
+    "idfc-first-bank-limited": {
+      "nse_symbol": "IDFCFIRSTB",
+      "bse_code": "539437",
+      "isin": "INE092T01019",
+      "listing_date": "06-NOV-2015"
+    },
+    "indian-bank": {
+      "nse_symbol": "INDIANB",
+      "bse_code": "532814",
+      "isin": "INE562A01011",
+      "listing_date": "01-MAR-2007"
+    },
+    "indusind-bank-limited": {
+      "nse_symbol": "INDUSINDBK",
+      "bse_code": "532187",
+      "isin": "INE095A01012",
+      "listing_date": "28-JAN-1998"
+    },
+    "indian-overseas-bank": {
+      "nse_symbol": "IOB",
+      "bse_code": "532388",
+      "isin": "INE565A01014",
+      "listing_date": "07-DEC-2000"
+    },
+    "jammu-kashmir-bank-limited": {
+      "nse_symbol": "J&KBANK",
+      "bse_code": "532209",
+      "isin": "INE168A01041",
+      "listing_date": "22-JUL-1998"
+    },
+    "jana-small-finance-bank-limited": {
+      "nse_symbol": "JSFB",
+      "bse_code": "544118",
+      "isin": "INE953L01027",
+      "listing_date": "14-FEB-2024"
+    },
+    "karur-vysya-bank-limited": {
+      "nse_symbol": "KARURVYSYA",
+      "bse_code": "590003",
+      "isin": "INE036D01028",
+      "listing_date": "26-JUL-2000"
+    },
+    "kotak-mahindra-bank-limited": {
+      "nse_symbol": "KOTAKBANK",
+      "bse_code": "500247",
+      "isin": "INE237A01036",
+      "listing_date": "20-DEC-1995"
+    },
+    "karnataka-bank-limited": {
+      "nse_symbol": "KTKBANK",
+      "bse_code": "532652",
+      "isin": "INE614B01018",
+      "listing_date": "10-MAY-2000"
+    },
+    "bank-of-maharashtra": {
+      "nse_symbol": "MAHABANK",
+      "bse_code": "532525",
+      "isin": "INE457A01014",
+      "listing_date": "12-APR-2004"
+    },
+    "punjab-national-bank": {
+      "nse_symbol": "PNB",
+      "bse_code": "532461",
+      "isin": "INE160A01022",
+      "listing_date": "24-APR-2002"
+    },
+    "punjab-sind-bank": {
+      "nse_symbol": "PSB",
+      "bse_code": "533295",
+      "isin": "INE608A01012",
+      "listing_date": "30-DEC-2010"
+    },
+    "rbl-bank-limited": {
+      "nse_symbol": "RBLBANK",
+      "bse_code": "540065",
+      "isin": "INE976G01028",
+      "listing_date": "31-AUG-2016"
+    },
+    "state-bank-of-india": {
+      "nse_symbol": "SBIN",
+      "bse_code": "500112",
+      "isin": "INE062A01020",
+      "listing_date": "01-MAR-1995"
+    },
+    "south-indian-bank-limited": {
+      "nse_symbol": "SOUTHBANK",
+      "bse_code": "532218",
+      "isin": "INE683A01023",
+      "listing_date": "08-DEC-1998"
+    },
+    "suryoday-small-finance-bank-limited": {
+      "nse_symbol": "SURYODAY",
+      "bse_code": "543279",
+      "isin": "INE428Q01011",
+      "listing_date": "26-MAR-2021"
+    },
+    "tamilnad-mercantile-bank-limited": {
+      "nse_symbol": "TMB",
+      "bse_code": "543596",
+      "isin": "INE668A01016",
+      "listing_date": "15-SEP-2022"
+    },
+    "uco-bank": {
+      "nse_symbol": "UCOBANK",
+      "bse_code": "532505",
+      "isin": "INE691A01018",
+      "listing_date": "09-OCT-2003"
+    },
+    "ujjivan-small-finance-bank-limited": {
+      "nse_symbol": "UJJIVANSFB",
+      "bse_code": "542904",
+      "isin": "INE551W01018",
+      "listing_date": "12-DEC-2019"
+    },
+    "union-bank-of-india": {
+      "nse_symbol": "UNIONBANK",
+      "bse_code": "532477",
+      "isin": "INE692A01016",
+      "listing_date": "24-SEP-2002"
+    },
+    "utkarsh-small-finance-bank-limited": {
+      "nse_symbol": "UTKARSHBNK",
+      "bse_code": "543942",
+      "isin": "INE735W01017",
+      "listing_date": "21-JUL-2023"
+    },
+    "yes-bank-limited": {
+      "nse_symbol": "YESBANK",
+      "bse_code": "532648",
+      "isin": "INE528G01035",
+      "listing_date": "12-JUL-2005"
+    }
+  }
+}

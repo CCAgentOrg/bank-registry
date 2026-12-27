@@ -154,6 +154,7 @@ def main() -> int:
     claimed = set()
     contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
     tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
+    legals = (load("legal.json", {}) or {}).get("banks", {}) or {}
 
     def compact_contact(c):
         if not isinstance(c, dict):
@@ -164,6 +165,36 @@ def main() -> int:
             "phones": c.get("phones", []) or [],
             "status": c.get("status", "") or "",
             "fetched_at": c.get("fetched_at", "") or "",
+        }
+
+    def compact_legal(l):
+        if not isinstance(l, dict):
+            return None
+        cin = l.get("cin") or {}
+        gst = l.get("gstin") or {}
+        return {
+            "cin": {
+                "status": cin.get("status", "") or "",
+                "value": cin.get("value", "") or "",
+                "source": cin.get("source", "") or "",
+                "source_url": cin.get("source_url", "") or "",
+                "note": cin.get("note", "") or "",
+            },
+            "gstin": {
+                "status": gst.get("status", "") or "",
+                "count": gst.get("count", 0) or 0,
+                "states": gst.get("state_count", 0) or 0,
+                "representative": gst.get("representative", "") or "",
+                "note": gst.get("note", "") or "",
+                "source_url": gst.get("source_url", "") or "",
+                "values": [
+                    [v.get("value", ""), v.get("state", ""), v.get("registered_name", "")]
+                    for v in (gst.get("values") or [])
+                ],
+            },
+            "listed": bool(l.get("listed")),
+            "listing": l.get("listing"),
+            "listing_note": l.get("listing_note", "") or "",
         }
 
     for b in master.get("banks", []):
@@ -186,6 +217,7 @@ def main() -> int:
             "hosts": b.get("hosts", 0) or 0,
             "alive": b.get("hosts_alive", 0) or 0,
             "contact": compact_contact(contacts.get(b.get("id", ""))),
+            "legal": compact_legal(legals.get(b.get("id", ""))),
             "apexes": apexes,
         }
         tk = tickers.get(b.get("id", ""))

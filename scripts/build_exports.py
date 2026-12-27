@@ -181,6 +181,37 @@ def main() -> int:
                 c.get("fetched_at", ""), src,
             ])
 
+    # ---- legal.csv ----
+    legal = (load("legal.json", {}) or {}).get("banks", {}) or {}
+    legal_cols = [
+        "bank_id", "name", "category", "rbi_listed",
+        "cin", "cin_status", "cin_note",
+        "gstin_representative", "gstin_count", "gstin_state_count", "gstin_values", "gstin_status",
+        "listed", "nse_symbol", "bse_code", "isin", "listing_date", "sebi_filings_url",
+    ]
+    with (OUT / "legal.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(legal_cols)
+        for bid, l in sorted(legal.items()):
+            mb = master_by_id.get(bid, {})
+            cin = l.get("cin") or {}
+            gst = l.get("gstin") or {}
+            li = l.get("listing") or {}
+            links = li.get("links") or {}
+            gvals = "; ".join(
+                f"{v.get('value','')} ({v.get('state','')})"
+                for v in (gst.get("values") or [])
+            )
+            w.writerow([
+                bid, l.get("name", mb.get("name", "")), l.get("category", mb.get("category", "")),
+                yn(l.get("rbi_listed")) if "rbi_listed" in l else (yn(mb.get("rbi_listed")) if mb else ""),
+                cin.get("value", ""), cin.get("status", ""), cin.get("note", ""),
+                gst.get("representative", ""), gst.get("count", 0), gst.get("state_count", 0),
+                gvals, gst.get("status", ""),
+                yn(l.get("listed")), li.get("nse_symbol", ""), li.get("bse_code", ""),
+                li.get("isin", ""), li.get("listing_date", ""), links.get("sebi_filings", ""),
+            ])
+
     # ---- badges (shields.io endpoint) ----
     for b in banks:
         d = b.get("d", "")
@@ -196,7 +227,7 @@ def main() -> int:
         badge = {"schemaVersion": 1, "label": d, "message": message, "color": color}
         (BADGES / f"{d}.json").write_text(json.dumps(badge, separators=(",", ":")))
 
-    print(f"exports: banks={len(banks)} hosts={len(hosts)} reports_rows={len(rows)} badges={len(banks)}")
+    print(f"exports: banks={len(banks)} hosts={len(hosts)} reports_rows={len(rows)} legal={len(legal)} badges={len(banks)}")
     return 0
 
 

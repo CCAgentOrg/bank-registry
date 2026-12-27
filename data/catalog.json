@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "description": "Catalog of every file under data/: what produces it, how it moves, and what consumes it. Checked by scripts/check_catalog.py on every refresh and in CI.",
  "classes": {
   "static": "Reference data, changes only on a manual refresh. Safe to treat as fixed between refreshes.",
@@ -107,6 +107,17 @@
    "cadence": "manual/weekly (harvest); rebuilt only when banks change",
    "consumer": "scripts/build_lookup.py, scripts/build_kundli.py, scripts/build_exports.py",
    "schema": "{schema,generated_at,snapshot,method,banks:{<bank_id>:{id,name,website,websites,emails:[{value,label,source}],phones:[{value,label,source}],sources,fetched_at,status}}}"
+  },
+  {
+   "path": "legal.json",
+   "class": "static",
+   "moves": false,
+   "role": "Per-bank legal and listing record: CIN (value or not_applicable/not_found status), GSTINs on record normalised by state, and NSE/BSE ticker + ISIN + filing/SEBI links for listed banks",
+   "source": "master/active-banks.json + master/legal-seed.json (source-cited CIN/listing) + master/gstin-registry.json (public GSTIN directory harvest) + NSE EQUITY_L.csv",
+   "producer": "scripts/build_legal.py",
+   "cadence": "manual (harvest); rebuilt only when banks or source records change",
+   "consumer": "scripts/build_lookup.py, scripts/build_kundli.py, scripts/build_exports.py",
+   "schema": "{schema,generated_at,snapshot,method,sources,summary,banks:{<bank_id>:{id,name,category,category_label,rbi_listed,cin:{status,value,source,source_url,note},gstin:{status,count,state_count,representative,values:[{value,state,state_code,registered_name}],source_url,note},listed,listing:{exchange,nse_symbol,bse_code,isin,listing_date,links:{nse_company,nse_announcements,nse_annual_reports,bse_announcements,sebi_filings,sebi_corporate_filings,sebi_scores}},listing_note}}}"
   },
   {
    "path": "ifsc_dir.json",
