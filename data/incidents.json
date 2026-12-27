@@ -7,9 +7,9 @@
  },
  "snapshot": "2026-12-26",
  "counts": {
-  "incidents": 232,
-  "banks": 125,
-  "apexes": 141
+  "incidents": 233,
+  "banks": 126,
+  "apexes": 142
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -5149,6 +5149,30 @@
    ],
    "updated": "2026-12-26"
   },
+  "town-coop-bank-hoskote-email-challan-fraud-2018-02-26": {
+   "id": "town-coop-bank-hoskote-email-challan-fraud-2018-02-26",
+   "banks": [
+    "town-co-operative-bank-hoskote"
+   ],
+   "apexes": [
+    "townbankhoskote.bank.in"
+   ],
+   "date": "2018-02-26",
+   "date_label": "26 Feb 2018; reported 10 Mar 2018",
+   "actor": "external cyber criminals (email interception / forged challan)",
+   "type": "email-channel interception and forged scanned-challan transfer fraud",
+   "title": "Cyber criminals altered an approved email transfer requisition with a forged scanned challan; head office sent Rs 22.15 lakh to the wrong account",
+   "claim": "New Indian Express (Kiran Parashar, 10 March 2018) reported that on 26 February 2018 an account holder of the Town Co-operative Bank's Chinthamani branch (a service station) requested a transfer of Rs 22.15 lakh to HPCL's retail account at HDFC Bank, Mumbai. The branch manager approved the requisition and emailed it to the bank's Hoskote head office at 3:40 pm; the email received at the head office carried the same approved signature but a different scanned attachment with altered beneficiary details. The general manager told the paper the branch called to inform the head office of the transfer and they tallied the amount but not the account-holder details, 'which cost the bank Rs 22.15 lakh'; the same week the bank reported three such attempts, with two other cases prevented (Rs 29.20 lakh saved) by alert staff. The bank said it had not hired any agency to secure its servers and online systems. Police told the paper the beneficiary account was frozen and suspects were arrested in Lucknow.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Single mainstream daily report (New Indian Express), full article text fetched and verified in this session; the bank's general manager is directly quoted; police (CID) arrested suspects in Lucknow and froze the account per the report. No charge-sheet or recovery outcome located.",
+   "page": "https://www.newindianexpress.com/cities/bengaluru/2018/Mar/10/cyber-criminals-now-target-co-operative-banks-three-defrauded-1784857.html",
+   "sources": [
+    "https://www.newindianexpress.com/cities/bengaluru/2018/Mar/10/cyber-criminals-now-target-co-operative-banks-three-defrauded-1784857.html"
+   ],
+   "updated": "2026-12-27"
+  },
   "cub-swift-heist-2018-02-18": {
    "id": "cub-swift-heist-2018-02-18",
    "banks": [
@@ -6347,6 +6371,9 @@
    "cosmos-atm-switch-heist-2018-08-11",
    "cosmos-website-rig-cerber-2017-03-20"
   ],
+  "townbankhoskote.bank.in": [
+   "town-coop-bank-hoskote-email-challan-fraud-2018-02-26"
+  ],
   "upgb.bank.in": [
    "upgb-ballia-etawah-defacement-2011-02-01"
   ],
@@ -6867,6 +6894,9 @@
   "cosmos-co-operative-bank": [
    "cosmos-atm-switch-heist-2018-08-11",
    "cosmos-website-rig-cerber-2017-03-20"
+  ],
+  "town-co-operative-bank-hoskote": [
+   "town-coop-bank-hoskote-email-challan-fraud-2018-02-26"
   ],
   "uttar-pradesh-gramin-bank": [
    "upgb-ballia-etawah-defacement-2011-02-01"
