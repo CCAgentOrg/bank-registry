@@ -77,6 +77,19 @@ A GitHub Actions workflow (`.github/workflows/refresh.yml`) rebuilds the registr
 
 A local equivalent is `scripts/refresh.sh` (also hooked at the end of `../bank-in-domains/scripts/zo_refresh.sh`).
 
+## Incident watch (automated)
+
+The all-time cyber-incident ledger (`data/incidents-source.json`) is reviewed periodically by the scheduled incident-watch agent (daily 11:00 IST via a Zo automation; runbook in [`docs/incident-watch.md`](docs/incident-watch.md)). The agent discovers and directly verifies candidates, writes a batch, and runs the deterministic gate/apply helper:
+
+```bash
+python3 scripts/incident_watch.py context --lookback-days 4
+python3 scripts/incident_watch.py resolve "Saraswat Co-operative Bank"
+python3 scripts/incident_watch.py validate cache/incident-watch/2026-12-28.json
+python3 scripts/incident_watch.py apply cache/incident-watch/2026-12-28.json --commit --push
+```
+
+`scripts/incident_watch.py` enforces the binding editorial bar (sources required, status/level coherence, no leak-site-only upgrades, PII-free wording, canonical bank ids/apexes), dedupes idempotently against the existing ledger, rebuilds `build_incidents.py` → `build_kundli.py` → `build_exports.py` → `build_llms.py` → `check_catalog.py`, records each applied run in `master/incident-watch-log.json`, and commits/pushes only incident-related paths (`AGENTS.md` and `archive/` are never touched). Open follow-up items live in `master/incident-watch.json`.
+
 ## Rebuild
 
 ```bash

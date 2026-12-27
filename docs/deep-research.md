@@ -2,6 +2,8 @@
 
 Status: **ACTIVE** (started 2026-12-26). Supersedes the 3-year-window framing of the
 incident ledger: the ledger is now an all-time public record, built tier by tier.
+Ongoing periodic updates and follow-ups are handled by the incident-watch agent —
+see `docs/incident-watch.md`.
 
 ## Goal
 

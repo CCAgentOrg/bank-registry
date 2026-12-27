@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "description": "Watch configuration for the scheduled bank cyber-incident agent (scripts/incident_watch.py, docs/incident-watch.md). Hand/agent-curated: keep open follow-up items here; remove an item once resolved or superseded.",
+ "lookback_days": 4,
+ "watch_items": [
+  {
+   "id": "wardha-remand-order",
+   "bank": "wardha-nagari-sahakari-adhikosh-bank-mydt-wardha",
+   "incident_id": "wardha-nagari-adhikosh-yesbank-rtgs-fraud-2023-05-24",
+   "note": "Watch for a fresh Maharashtra IT adjudicating officer order after the TDSAT remand (29 May 2026); update the existing entry if a new order/reimbursement is published."
+  },
+  {
+   "id": "gudivada-global-secret-group",
+   "bank": "",
+   "incident_id": "",
+   "note": "Global Secret Group Sep 2026 ransomware listing (41.3 GB / 125,988 files) claimed against 'CO-OP URBAN BANK' reportedly Gudivada; verify the target domain/entity before any filing — repeated watch-list trap. Do not file until the bank identity is confirmed."
+  },
+  {
+   "id": "rscb-fig-restoration",
+   "bank": "the-rajasthan-state-co-operative-bank-ltd",
+   "incident_id": "rscb-fig-ransomware-outage-2026-12-24",
+   "note": "Watch restoration, timeline and loss updates for the RSCB-run Financial Inclusion Gateway outage affecting 29 DCCBs; update the existing shared-apex entry, do not duplicate it per member bank."
+  },
+  {
+   "id": "nach-s3-t1-banks",
+   "bank": "",
+   "incident_id": "nach-mandate-s3-leak-2025-08-26",
+   "note": "The UpGuard NACH S3 exposure named further institutions in press (SBI, BoB, Axis, HDFC, PNB, Unity SFB, Muthoot etc.). Attach only after per-bank primary-source verification; do not file on secondary mentions alone."
+  },
+  {
+   "id": "jskbraipur-passive-check",
+   "bank": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "incident_id": "",
+   "note": "jskbraipur.bank.in indexed pages showed TEST_NEWS_INJECTION/test-SQL strings in earlier sweeps; run a passive Narasimha A0/A1 check before any claim or new entry."
+  },
+  {
+   "id": "bijnor-injection-recheck",
+   "bank": "zila-sahakari-bank-bijnor",
+   "incident_id": "bijnor-dccb-casino-spam-injection-2026-12-26",
+   "note": "Recheck whether the injected casino SEO spam on dcbbijnor.bank.in persists or was removed; update the existing entry if cleanup/restoration is confirmed."
+  },
+  {
+   "id": "cedge-new-clients",
+   "bank": "",
+   "incident_id": "surat-people-s-c-edge-ransomware-2024-07-31",
+   "note": "Extend the existing C-Edge Jul 2024 shared-vendor entry when new client banks are documented by the bank's own site, Play app, API or press; never duplicate the shared-vendor item per client."
+  }
+ ]
+}

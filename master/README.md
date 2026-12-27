@@ -19,6 +19,8 @@ One record per active Indian bank, with its complete base data. This is the part
 | `review-queue.json` | derived (daily) | Open gaps needing a human/agent decision (apex candidates, unbound RBI banks, IFSC orphans). |
 | `summary.json` | derived (daily) | Counts by category, coverage, queue size. |
 | `overrides.json` | **static (human/agent)** | Reviewed decisions — the only hand-edited file. Everything else is rebuilt by `scripts/build_master.py`. |
+| `incident-watch.json` | **static (human/agent)** | Open follow-up items and lookback setting for the scheduled cyber-incident watch agent (`scripts/incident_watch.py`). |
+| `incident-watch-log.json` | **agent audit log** | Committed record of applied incident-watch runs: added/updated ids, sources added, reason, dropped candidates, batch hash. |
 
 ## Record schema
 
