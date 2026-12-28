@@ -13875,6 +13875,202 @@
     "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
     "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
    }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by RBI Foreign Banks (Branch Mode) entry 40 'United Overseas Bank Limited' at Bandra Kurla Complex, the packet apex uob.bank.in and IFSC UOVB. I fetched DICGC's List of Insured Banks (updated 21 December 2026) and found 'United Overseas Bank Ltd' in the alphabetical insured list, and uob.bank.in states 'United Overseas Bank is registered with DICGC'. Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of uob.bank.in (official UOB Mumbai site) returns verbatim: 'Founded by Datuk Wee Kheng Chiang, UOB was incorporated on 6 August 1935 as the United Chinese Bank; the change of name was effected in 1965.' UOB Group's Our Network page likewise says 'Since our incorporation in 1935'. Matches the YYYY-MM-DD shape and registry convention of using the incorporating entity's date for foreign branch banks (cf. Barclays Bank PLC, Bank of Ceylon). Both verifiers confirmed.",
+   "value": "1935-08-06",
+   "requested_value": "1935-08-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same uob.bank.in About UOB text I fetched documents incorporation 'as the United Chinese Bank; the change of name was effected in 1965'; no other former legal names appear there. Both verifiers confirmed; no reject.",
+   "value": [
+    "United Chinese Bank"
+   ],
+   "requested_value": [
+    "United Chinese Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched uobgroup.com Our Network, which states 'UOB Plaza, our global headquarters, is located at 80 Raffles Place, Singapore.' The Mumbai branch financial statements I inspected are headed 'UNITED OVERSEAS BANK LIMITED - MUMBAI BRANCH (Incorporated in Singapore with limited liability)'. This follows the registry convention for foreign-branch banks of recording the home-country headquarters (cf. barclays-bank-plc 'London, United Kingdom', bank-of-ceylon 'Colombo, Sri Lanka'). Both verifiers confirmed.",
+   "value": "Singapore",
+   "requested_value": "Singapore",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the RBI Foreign Banks (Branch Mode) page: entry '40 United Overseas Bank Limited 3 North Avenue, Maker Maxity, Unit 31 & 37, 3rd floor, Bandra Kurla Complex, Bandra (East), Mumbai – 400051 Maharashtra'. uob.bank.in footer reads 'Copyright © United Overseas Bank Limited Co. Reg. No. 193500026Z'. Both verifiers confirmed.",
+   "value": "United Overseas Bank Limited",
+   "requested_value": "United Overseas Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I downloaded and text-extracted the FY2026 Mumbai Branch financial statements published on uobgroup.com: the statements are signed 'Girish Khushalani / Country Head' at Mumbai, dated June 20, 2026, and note 19.15.3 lists 'Mr. Girish Khushalani - Country Head' under Key Management Personnel. That is the India office-holder, in scope as India head. Both verifiers confirmed the same value.",
+   "value": "Girish Khushalani",
+   "requested_value": "Girish Khushalani",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI's Foreign Banks (Branch Mode) list (entry 40, fetched by me) names United Overseas Bank Limited with its principal branch in Mumbai, and the branch statements state it is incorporated in Singapore with limited liability and operate as a branch, not a locally incorporated entity. Enum value 'foreign' is the correct fit per schema help. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
+  },
+  {
+   "at": "2026-12-28T21:53:41.464104+00:00",
+   "bank_id": "united-overseas-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Note 19.15.3 of the FY2026 Mumbai Branch statements I extracted reads 'a) Parent / Head Office: United Overseas Bank Limited, Singapore – Head Office and their branches', with 'Capital remitted by Head Office' in the Head Office Account; the group's global headquarters is in Singapore per uobgroup.com. Matches the registry pattern for foreign branch banks (parent = the head-office legal entity, cf. bank-of-ceylon). Both verifiers confirmed.",
+   "value": "United Overseas Bank Limited, Singapore",
+   "requested_value": "United Overseas Bank Limited, Singapore",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e559c695",
+    "verifier_a": "verifiera-331254a5",
+    "verifier_b": "verifierb-76e164a3",
+    "reviewer": "review-fa8c3c7b"
+   },
+   "bundle": "2026-12-28-214603-batch",
+   "bundle_hashes": {
+    "scout": "976406e8183897f4ca8f873d7640d58e0bd1713a97a0fe272143287e1a9c8a2c",
+    "verifier-a": "09a26d78d8fb65348974e04e8585f16f010b1ebdf2e560ffd35af8a2d2ada7d1",
+    "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
+    "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
+   }
   }
  ]
 }
