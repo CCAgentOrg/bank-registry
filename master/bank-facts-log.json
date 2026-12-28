@@ -1,0 +1,201 @@
+{
+ "schema": 1,
+ "events": [
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected abbl.com Corporate Information page states 'Name of the Company: AB Bank PLC. (ABBPLC)' and 'Legal Form: Public Limited Company'. Identity tied by packet apex/website abbl.com and Mumbai Branch page (SWIFT ABBLINBB, IFSC prefix ABBL).",
+   "value": "AB Bank PLC",
+   "requested_value": "AB Bank PLC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Corporate Information page gives 'Date of Incorporation: 31st December 1981' and Background page gives same incorporation date. Commencement-of-business dates differ between pages but do not affect the incorporation date.",
+   "value": "1981-12-31",
+   "requested_value": "1981-12-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Background page states 'After 25 years as Arab Bangladesh Bank Limited ... On November 14, 2007, the Bank officially became AB Bank PLC.'",
+   "value": [
+    "Arab Bangladesh Bank Limited"
+   ],
+   "requested_value": [
+    "Arab Bangladesh Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Corporate Information page lists Registered Office at Gulshan-1, Dhaka-1212 and Mumbai Branch page states 'Head Office in Dhaka, Bangladesh'; site footer gives Dhaka 1212, Bangladesh.",
+   "value": "Dhaka, Bangladesh",
+   "requested_value": "Dhaka, Bangladesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Mumbai Branch page states the branch was established 'as a foreign company under the provisions of the Companies Act, 1956 of India', matching packet category foreign and the schema enum.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Mumbai Branch page describes a real-time link with Head Office in Dhaka, Bangladesh and Background page describes the Mumbai branch as part of AB Bank PLC. The Mumbai branch's parent banking group is AB Bank PLC (Dhaka); the self-referential name reflects a branch record of the same legal entity.",
+   "value": "AB Bank PLC",
+   "requested_value": "AB Bank PLC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Senior Management Team page states 'Managing Director: Areef Billah Adil Chowdhury' and that AB Bank PLC announced his appointment as Managing Director on August 19, 2026. Page is current (October 2026 datelines present).",
+   "value": "Areef Billah Adil Chowdhury",
+   "requested_value": "Areef Billah Adil Chowdhury",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  },
+  {
+   "at": "2026-12-28T03:26:16.320092+00:00",
+   "bank_id": "ab-bank-plc",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; inspected Mumbai Branch page carries a DICGC section stating 'AB Bank PLC. Mumbai Branch is registered with DICGC'. Verifier B additionally cited DICGC's current insured-banks list; first-party branch page is specific to the packet's Indian entity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4559ea82",
+    "verifier_a": "verifiera-e885650a",
+    "verifier_b": "verifierb-21f64f4a",
+    "reviewer": "review-a8d8dbda"
+   },
+   "bundle": "2026-12-28-031650-batch",
+   "bundle_hashes": {
+    "scout": "e971a1ac1bf538524e4634f889607c71787b3e1b8bdde467811f0e2b26f7fbb9",
+    "verifier-a": "267b5b479b9b16d5558af267aea63b94552edf43f24bf0e8100ddca90c2a8a28",
+    "verifier-b": "772b1b3300edf64b51d44eccad10ff2234da28b387db38d6c3e1a0fb1594a2f9",
+    "review": "e4c835a5fe920d44d2561157a2456377e5e7e40f5d716c9fcb483df2b74c8041"
+   }
+  }
+ ]
+}
