@@ -3583,6 +3583,180 @@
     "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
     "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
    }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected DICGC 'List of Insured Banks' page myself (header: 'This List has been updated as on December 21, 2026'); 'City Union Bank Ltd.' appears in the C section of the insured-bank list, and the commercial-bank category is insured per the DICGC guide. Both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the SEBI Draft Letter of Offer PDF myself and extracted the text: 'incorporated on October 31, 1904 as a public limited company ... under the name of The Kumbakonam Bank Limited'. Entity is the packet bank (Kumbakonam, CIUB, later City Union Bank Limited). Both verifiers confirmed.",
+   "value": "1904-10-31",
+   "requested_value": "1904-10-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "SEBI Draft Letter of Offer text inspected directly: original name 'The Kumbakonam Bank Limited', 'name was changed to The Kumbakonam City Union Bank Limited in April 1965', then to 'City Union Bank Limited' w.e.f. November 2, 1987. Both former names supported verbatim; both verifiers confirmed.",
+   "value": [
+    "The Kumbakonam Bank Limited",
+    "The Kumbakonam City Union Bank Limited"
+   ],
+   "requested_value": [
+    "The Kumbakonam Bank Limited",
+    "The Kumbakonam City Union Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected RBI 'About Us – Private Sector Banks (Indian Banks)' page myself: entry 4 'City Union Bank Limited, 149, T S R (Big) Street, Post Box No 25, Kumbakonam - 612001, Tamil Nadu'. Both verifiers confirmed.",
+   "value": "Kumbakonam, Tamil Nadu",
+   "requested_value": "Kumbakonam, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI private-sector Indian banks list entry reads 'City Union Bank Limited', and the SEBI offer document text records the name change to 'City Union Bank Limited' with effect from November 2, 1987; NSE filing header shows entity 'CITY UNION BANK LIMITED' (symbol CUB, ISIN INE491A01021). Both verifiers confirmed.",
+   "value": "City Union Bank Limited",
+   "requested_value": "City Union Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the NSE Integrated Filing (Governance) iXBRL page myself; it identifies 'CITY UNION BANK LIMITED' (Scrip Code 532210, NSE Symbol CUB, ISIN INE491A01021) and states 'Shri R Vijay Anandh (DIN 09656376) was appointed as MD&CEO of the Bank w.e.f. May 01, 2026'. Office-holder only; both verifiers confirmed.",
+   "value": "R. Vijay Anandh",
+   "requested_value": "R. Vijay Anandh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
+  },
+  {
+   "at": "2026-12-28T10:45:56.424896+00:00",
+   "bank_id": "city-union-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI page inspected directly lists the bank under the heading 'Private Sector Banks – Indian Banks' (row 4, City Union Bank Limited). Both verifiers confirmed with identity_ok.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9136fa2e",
+    "verifier_a": "verifiera-21f183e7",
+    "verifier_b": "verifierb-5c1787c9",
+    "reviewer": "review-3f23ad16"
+   },
+   "bundle": "2026-12-28-102853-batch",
+   "bundle_hashes": {
+    "scout": "1d0632f92ae9bc2c8a6989ccad18e48306b83de391d9a6cbb6740abbae7477ef",
+    "verifier-a": "68f14815cfe010683cdbf9b370b4286e762bf97a31bc47522c2aa68cb1705f8c",
+    "verifier-b": "492188bc94432d1cf57b80c901982106ac36d191b5d63cec147f3df25b875800",
+    "review": "d2a23b1589e9cb2e8926ad4187679acdb72fd0ddc9cc2634280d9a46434992cc"
+   }
   }
  ]
 }
