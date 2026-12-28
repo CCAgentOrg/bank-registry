@@ -11919,6 +11919,202 @@
     "verifier-b": "90e56ab7c171afcad8719be5ff3062b46f1ce5f2d1607115b358eec4da5b57cf",
     "review": "6760d5158e58b2a1dd11a5eed7a38f6db230db467cd188c6138f902074a91caa"
    }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' page (updated 21 December 2026) contains the entry 'Societe Generale Paris(France)'; the bank's India page (societegenerale.asia) states 'Societe Generale India is registered with DICGC'. Both verifiers independently confirmed with identity_ok true; I fetched both sources directly. Identity tied by RBI Foreign Banks (Branch Mode) entry 36 and IFSC SOGE.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official SG history pages state 'On 4 May, 1864, Napoleon III signed a decree establishing Societe Generale' and 'le décret du 4 mai 1864 fondant « la Société générale pour favoriser le développement du commerce et de l'industrie en France »'; both fetched directly. Matches registry convention for foreign banks (global incorporation date, cf. BNP Paribas 1966, Deutsche Bank 1870). Both verifiers confirmed; the India page's 1978 India-entry date is not a contradiction.",
+   "value": "1864-05-04",
+   "requested_value": "1864-05-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own history page quotes the 1864 founding decree naming the bank 'la Société générale pour favoriser le développement du commerce et de l'industrie en France', later shortened to Société Générale; fetched and read directly. Both verifiers confirmed. Value exactly as claimed.",
+   "value": [
+    "Société Générale pour favoriser le développement du commerce et de l'industrie en France"
+   ],
+   "requested_value": [
+    "Société Générale pour favoriser le développement du commerce et de l'industrie en France"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Mentions légales fetches and shows 'Société Anonyme ... Immatriculée au RCS de Paris sous le numéro unique d'identification 552 120 222 ... Siège social : 29, boulevard Haussmann - 75 009 Paris'; French Annuaire des Entreprises record for SIREN 552120222 shows libelle_commune PARIS. Consistent with the registry's foreign-bank convention of recording global HQ (e.g. BNP Paribas 'Paris, France', Deutsche Bank 'Frankfurt am Main, Germany'). Both verifiers confirmed; Indian principal branch Mumbai noted but not the claimed field value.",
+   "value": "Paris, France",
+   "requested_value": "Paris, France",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Mentions légales names the publisher 'Société Générale', Société Anonyme, RCS Paris 552 120 222; the French government company registry (recherche-entreprises.api.gouv.fr, SIREN 552120222) returns nom_raison_sociale 'SOCIETE GENERALE', etat_administratif A, Paris. Both sources fetched directly; both verifiers confirmed. Registry convention for foreign branches records the incorporated bank's legal name (cf. BNP Paribas, Deutsche Bank Aktiengesellschaft).",
+   "value": "Société Générale",
+   "requested_value": "Société Générale",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the FY2025-26 audited Indian-branches financial statement PDF (Societe Generale - Indian Branches, Incorporated in France); it is signed 'Katan Hirachand, Chief Executive and Chief Country Officer' and lists him under Key Management Personnel, dated Mumbai, June 19, 2026, within the 365-day TTL. Both verifiers confirmed independently (verifier A through an alternate site path, but the Scout's URL resolves and supports the value). Consistent with registry convention of India head for foreign banks.",
+   "value": "Katan Hirachand",
+   "requested_value": "Katan Hirachand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Foreign Banks (Branch Mode) – Address of Principle Branch' page (fetched directly, updated 28 Dec 2026) lists entry 36 'Societe Generale' at Peninsula Business Park, Lower Parel, Mumbai; the Indian-branch financial statements are headed 'SOCIETE GENERALE - INDIAN BRANCHES (Incorporated in France as a Public Limited Company)' and describe the Bank as a branch of Societe Generale Bank incorporated in France. Both verifiers confirmed; schema defines foreign to include Indian branches.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
+  },
+  {
+   "at": "2026-12-28T20:32:58.681285+00:00",
+   "bank_id": "societe-generale",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Indian-branch statements state the Bank is a branch of Societe Generale Bank incorporated in France and disclose remittances and capital infusion from the Head Office; mentions légales confirms Société Générale is the French credit institution (ACPR/BdF, RCS Paris 552 120 222). Matches registry convention for branch-mode foreign banks (BNP Paribas → 'BNP Paribas', Deutsche Bank → 'Deutsche Bank AG'). Both verifiers confirmed; sources fetched directly.",
+   "value": "Société Générale",
+   "requested_value": "Société Générale",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f16c377c",
+    "verifier_a": "verifiera-3512fe66",
+    "verifier_b": "verifierb-d7ab71fa",
+    "reviewer": "review-6ddef7a3"
+   },
+   "bundle": "2026-12-28-202119-batch",
+   "bundle_hashes": {
+    "scout": "2a5f49bf33d954e4a6753855817c84ddc9bc95b576846714a10b545ee7eaeb61",
+    "verifier-a": "0e5a09b8264d8ee05ef0dcfc19f7c6ea5aa09a952224ea7562c225a34379d1de",
+    "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
+    "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
+   }
   }
  ]
 }
