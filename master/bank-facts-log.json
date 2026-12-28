@@ -13535,6 +13535,150 @@
     "verifier-b": "d4bbc3ee4bf9d7f57c5dfadf5294441ed7b6509a5afc7702ddb34078fd1536e2",
     "review": "cdda834ccd2d9ebd71605c3475e5a60ab3be26f38f3ee6e4e57d62e1e9d0a586"
    }
+  },
+  {
+   "at": "2026-12-28T21:41:44.370596+00:00",
+   "bank_id": "ujjivan-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks directly; page states 'This List has been updated as on December 21, 2026' and lists 'Ujjivan Small Finance Bank Limited' under U. Both verifiers confirmed; no rejects. Entity matches packet bank_id and IFSC/apex anchors.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-71edf2ad",
+    "verifier_a": "verifiera-cef4eaa7",
+    "verifier_b": "verifierb-0bba2f08",
+    "reviewer": "review-df4c5a52"
+   },
+   "bundle": "2026-12-28-213303-batch",
+   "bundle_hashes": {
+    "scout": "8aca847d15ac4eb520595e930f1b0449dcde0d00273829fd7f81cd4fff880d0d",
+    "verifier-a": "dc1c76ca7932bec801685e50d3fda8c87eb1a635895232e5a0f4e2883ed19d29",
+    "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
+    "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
+   }
+  },
+  {
+   "at": "2026-12-28T21:41:44.370596+00:00",
+   "bank_id": "ujjivan-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer retrieved the bank's Basel Pillar 3 disclosure PDF (March 31, 2017) directly: 'Ujjivan Small Finance Bank Limited ... incorporated on July 4, 2016 under the provisions of the Companies Act, 2013'. Schema asks for establishment or incorporation date; incorporation date is the published exact date. CIN L65110KA2016PLC142162 on the bank site is consistent. Both verifiers confirmed; no rejects.",
+   "value": "2016-07-04",
+   "requested_value": "2016-07-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-71edf2ad",
+    "verifier_a": "verifiera-cef4eaa7",
+    "verifier_b": "verifierb-0bba2f08",
+    "reviewer": "review-df4c5a52"
+   },
+   "bundle": "2026-12-28-213303-batch",
+   "bundle_hashes": {
+    "scout": "8aca847d15ac4eb520595e930f1b0449dcde0d00273829fd7f81cd4fff880d0d",
+    "verifier-a": "dc1c76ca7932bec801685e50d3fda8c87eb1a635895232e5a0f4e2883ed19d29",
+    "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
+    "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
+   }
+  },
+  {
+   "at": "2026-12-28T21:41:44.370596+00:00",
+   "bank_id": "ujjivan-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the RBI 'Banks in India' page directly: item 29 'Ujjivan Small Finance Bank Limited, Grape Garden, No. 27, 3rd A Cross 18th Main, Koramangala, 6th Block Bengaluru - 560095 Karnataka'. The bank's own Basel disclosure says 'headquartered in Bangalore' (older spelling). Both verifiers confirmed; no rejects.",
+   "value": "Bengaluru, Karnataka",
+   "requested_value": "Bengaluru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-71edf2ad",
+    "verifier_a": "verifiera-cef4eaa7",
+    "verifier_b": "verifierb-0bba2f08",
+    "reviewer": "review-df4c5a52"
+   },
+   "bundle": "2026-12-28-213303-batch",
+   "bundle_hashes": {
+    "scout": "8aca847d15ac4eb520595e930f1b0449dcde0d00273829fd7f81cd4fff880d0d",
+    "verifier-a": "dc1c76ca7932bec801685e50d3fda8c87eb1a635895232e5a0f4e2883ed19d29",
+    "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
+    "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
+   }
+  },
+  {
+   "at": "2026-12-28T21:41:44.370596+00:00",
+   "bank_id": "ujjivan-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer inspected the RBI Banks in India listing ('29 Ujjivan Small Finance Bank Limited') and the bank's Basel disclosure PDF ('Ujjivan Small Finance Bank Limited ... USFB'); the bank site footer shows CIN L65110KA2016PLC142162. Both verifiers confirmed the same value; no rejects.",
+   "value": "Ujjivan Small Finance Bank Limited",
+   "requested_value": "Ujjivan Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-71edf2ad",
+    "verifier_a": "verifiera-cef4eaa7",
+    "verifier_b": "verifierb-0bba2f08",
+    "reviewer": "review-df4c5a52"
+   },
+   "bundle": "2026-12-28-213303-batch",
+   "bundle_hashes": {
+    "scout": "8aca847d15ac4eb520595e930f1b0449dcde0d00273829fd7f81cd4fff880d0d",
+    "verifier-a": "dc1c76ca7932bec801685e50d3fda8c87eb1a635895232e5a0f4e2883ed19d29",
+    "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
+    "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
+   }
+  },
+  {
+   "at": "2026-12-28T21:41:44.370596+00:00",
+   "bank_id": "ujjivan-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.ujjivansfb.bank.in/board-of-directors directly: 'Ms. Carol Kripanayana Furtado - Interim CEO and Whole-Time Executive Director ... Ms. Carol Furtado is the Interim CEO and Whole-Time Executive Director of the Bank.' She is the sitting chief executive (interim; RBI-approved three-month extension effective December 1, 2026 per the cited exchange intimation), which satisfies the md_ceo definition of current chief executive. Both verifiers confirmed; no rejects.",
+   "value": "Carol Furtado",
+   "requested_value": "Carol Furtado",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-71edf2ad",
+    "verifier_a": "verifiera-cef4eaa7",
+    "verifier_b": "verifierb-0bba2f08",
+    "reviewer": "review-df4c5a52"
+   },
+   "bundle": "2026-12-28-213303-batch",
+   "bundle_hashes": {
+    "scout": "8aca847d15ac4eb520595e930f1b0449dcde0d00273829fd7f81cd4fff880d0d",
+    "verifier-a": "dc1c76ca7932bec801685e50d3fda8c87eb1a635895232e5a0f4e2883ed19d29",
+    "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
+    "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
+   }
+  },
+  {
+   "at": "2026-12-28T21:41:44.370596+00:00",
+   "bank_id": "ujjivan-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the RBI Banks in India page directly and confirmed item 29 Ujjivan Small Finance Bank Limited sits in the 'Private Sector Banks - Indian Banks' section under 'Small Finance Banks (SFBs)'; the bank's own Basel disclosure states it 'is a private sector bank domiciled in India'. Both verifiers confirmed; no rejects.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-71edf2ad",
+    "verifier_a": "verifiera-cef4eaa7",
+    "verifier_b": "verifierb-0bba2f08",
+    "reviewer": "review-df4c5a52"
+   },
+   "bundle": "2026-12-28-213303-batch",
+   "bundle_hashes": {
+    "scout": "8aca847d15ac4eb520595e930f1b0449dcde0d00273829fd7f81cd4fff880d0d",
+    "verifier-a": "dc1c76ca7932bec801685e50d3fda8c87eb1a635895232e5a0f4e2883ed19d29",
+    "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
+    "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
+   }
   }
  ]
 }
