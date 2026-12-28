@@ -394,6 +394,174 @@
     "verifier-b": "80228cbdc197ae902e37ab791e7a85f9e667616a200903beec233dc703a05c33",
     "review": "b2b12dbc5eda7169d56388b3a73cfd82de708b9c6f85fe0c02d623cd698b0100"
    }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by RBI's Foreign Banks (Branch Mode) principal-branch list (name plus Cyber City, Gurugram address) and by the bank's own India disclosures, which abbreviate it 'American Express Banking Corp.'; both verifiers confirmed the same value. I fetched the RBI page and the India grievance policy myself and both support the name.",
+   "value": "American Express Banking Corporation",
+   "requested_value": "American Express Banking Corporation",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Branch Banking Statistics explanatory notes (fetched by me) list 'American Express Banking Corp. 1-Mar-08' among foreign banks that started functioning in 2008, and the bank's AEBC 40 master policy (fetched by me) says it is authorised to conduct limited banking activities in India with effect from March 1, 2008. The value is the commencement date of the India branch of the New York-incorporated entity, as disclosed by Scout and both verifiers; both verifiers confirmed it.",
+   "value": "2008-03-01",
+   "requested_value": "2008-03-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI's principal-branch address for American Express Banking Corporation (Cyber City, DLF Building No. 8, Sector 25, Gurugram 122002, Haryana) and the bank's own India grievance policy corporate address (Cyber City, Tower C, DLF Bldg No. 8, Sector 25, DLF City Phase II, Gurgaon 122002, Haryana) agree; I fetched both pages. The New Delhi Saket branch address noted by Scout is a branch, not the corporate office. Both verifiers confirmed.",
+   "value": "Gurugram, Haryana",
+   "requested_value": "Gurugram, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists the bank under 'Foreign Banks (Branch Mode)' (verified by my fetch) and the AEBC 40 master policy calls AEBC India a branch of American Express Banking Corp, a New York Investment Company wholly owned by American Express Company (verified by my fetch). Both verifiers confirmed the enum value 'foreign'.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the FY2025-26 India branch audited financial statements: 'The Bank's ultimate holding company is American Express Company, which is incorporated in the United States of America', and the AEBC 40 master policy: 'AEBC is a wholly owned subsidiary of American Express Company.' This matches the field help for a foreign bank's parent banking group; the immediate head office is American Express Banking Corp., New York. Both verifiers confirmed the same value.",
+   "value": "American Express Company",
+   "requested_value": "American Express Company",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The India grievance policy (page shows 'Last updated on August 3, 2026', fetched by me) lists Sanjay Khanna as 'VP/GM & Chief Executive Officer, AEBC-India', and the FY2025-26 audited financial statements (fetched by me) are signed 'Sanjay Khanna, Chief Executive Officer, Place: Gurugram, Date: June 25, 2026'. Both verifiers confirmed.",
+   "value": "Sanjay Khanna",
+   "requested_value": "Sanjay Khanna",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
+  },
+  {
+   "at": "2026-12-28T04:12:53.771072+00:00",
+   "bank_id": "american-express-banking-corporation",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC's List of Insured Banks, updated as on December 21, 2026, includes 'American Express Banking Corp.' in the 'A' section; I fetched the page myself. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-31f3425e",
+    "verifier_a": "verifiera-5d2bcb5c",
+    "verifier_b": "verifierb-8886808f",
+    "reviewer": "review-32fe7a2a"
+   },
+   "bundle": "2026-12-28-033557-batch",
+   "bundle_hashes": {
+    "scout": "a0a14fc8c0e30cf744d30aca9ba184431aa6819b84c79c49c3d984604fa70e54",
+    "verifier-a": "e6fad47efa87c1d1990a1d46d65401f22c92dd7678c46cc5eb27b4311fe7be77",
+    "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
+    "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
+   }
   }
  ]
 }
