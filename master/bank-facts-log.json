@@ -10821,6 +10821,174 @@
     "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
     "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
    }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC List of Insured Banks (updated 21 Dec 2026); 'Nonghyup Bank' is explicitly listed, and the DICGC FAQ states commercial banks including branches of foreign banks functioning in India are insured. Identity tied by RBI foreign-bank listing and packet name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the Korean FSS DART company record for NongHyup Bank, which gives Establishment Date 2012-03-02, and the GLEIF LEI record for the same entity (other name NONGHYUP BANK) which gives creationDate 2012-03-02. Same legal entity as the Indian branch.",
+   "value": "2012-03-02",
+   "requested_value": "2012-03-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the GLEIF LEI record for NongHyup Bank, whose headquartersAddress is in Jung-gu, Seoul, KR (postalCode 04517). RBI separately lists only the India principal branch in Noida, which does not change the bank's headquarters.",
+   "value": "Seoul, South Korea",
+   "requested_value": "Seoul, South Korea",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched DART (Company Name (English) 'NongHyup Bank'; Korean 농협은행 주식회사) and RBI's Banks in India page, which lists 'NongHyup Bank' under Foreign Banks (Branch Mode) with the Noida principal branch. GLEIF records the alternative English legal name NONGHYUP BANK.",
+   "value": "NongHyup Bank",
+   "requested_value": "NongHyup Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched Korea Herald (2026-12-24), which identifies 'Kang Tae-young, CEO of NH NongHyup Bank' and incumbent bank chief taking the helm in January 2025, and DigitalToday (2026-12-24), which calls him incumbent CEO recommended for reappointment. Public office-holder only; consistent across sources.",
+   "value": "Kang Tae-young",
+   "requested_value": "Kang Tae-young",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched RBI's Banks in India page, which places NongHyup Bank (Noida principal branch) under 'Foreign Banks (Branch Mode)', and GLEIF shows a Korean legal entity (jurisdiction KR). The foreign enum applies to Indian branches of foreign-owned banks.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
+  },
+  {
+   "at": "2026-12-28T17:30:55.033786+00:00",
+   "bank_id": "nonghyup-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched DigitalToday (2026-12-24), which explicitly states 'NH NongHyup Bank said its parent NH NongHyup Financial Group...'. Verifiers did not rely on the unreachable FDIC page; the direct press statement supports the exact value.",
+   "value": "NongHyup Financial Group",
+   "requested_value": "NongHyup Financial Group",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed4f0fde",
+    "verifier_a": "verifiera-aad52e00",
+    "verifier_b": "verifierb-03bcf7e1",
+    "reviewer": "review-d2ebefd6"
+   },
+   "bundle": "2026-12-28-171813-batch",
+   "bundle_hashes": {
+    "scout": "cb4ddfcd180b390f04b909a8443588a9e3a052db364b4e03234c1f753c5dea74",
+    "verifier-a": "435e784daf289594599333343f5b5237f50a05ab20825711c42d87fec67d57a9",
+    "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
+    "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
+   }
   }
  ]
 }
