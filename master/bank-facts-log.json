@@ -7591,6 +7591,174 @@
     "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
     "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
    }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched ippbonline.bank.in/web/ippb/dicgc-deposit-insurance directly, which states 'India Post Payments Bank is registered with DICGC'. Identity tied by bank name and ippbonline.bank.in apex.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the official History page (ippbonline.bank.in/web/ippb/history) which states 'India Post Payments bank incorporated on 17th August 2016 as a 100% Government of India owned bank under the Department of Posts'. Exact date published, YYYY-MM-DD shape valid.",
+   "value": "2016-08-17",
+   "requested_value": "2016-08-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched ippbonline.bank.in/web/ippb/corporate-office shows 'India Post Payments Bank Ltd. ... Gole Market, New Delhi - 110001'. City New Delhi in Delhi matches the schema's city-and-state shape.",
+   "value": "New Delhi, Delhi",
+   "requested_value": "New Delhi, Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Official corporate-office page renders 'India Post Payments Bank Ltd.' (standard abbreviation of Limited); Verifier A also cites DICGC's insured-bank list with the full form 'India Post Payments Bank Limited', and the packet's registered name matches. Source supports the claimed legal name.",
+   "value": "India Post Payments Bank Limited",
+   "requested_value": "India Post Payments Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched ippbonline.bank.in/web/ippb/board-of-directors and it lists 'Shri R. Viswesvaran - MD & CEO'. Public office-holder only.",
+   "value": "R. Viswesvaran",
+   "requested_value": "R. Viswesvaran",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched ippbonline.bank.in/web/ippb/about-us states 'India Post Payments Bank (IPPB) was setup under the Department of Post, Ministry of Communication with 100% equity owned by Government of India.' This supports enum value 'government'.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
+  },
+  {
+   "at": "2026-12-28T14:03:47.603483+00:00",
+   "bank_id": "india-post-payments-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched About page states IPPB was set up under the Department of Post, Ministry of Communication with 100% GoI equity. The claimed value only normalizes the department's official plural name ('Department of Posts, Ministry of Communications') and is directly supported in substance. Optional field for category pb.",
+   "value": "Department of Posts, Ministry of Communications",
+   "requested_value": "Department of Posts, Ministry of Communications",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7a269eac",
+    "verifier_a": "verifiera-178b21c8",
+    "verifier_b": "verifierb-5819f150",
+    "reviewer": "review-de99d24f"
+   },
+   "bundle": "2026-12-28-140051-batch",
+   "bundle_hashes": {
+    "scout": "2db12db6e2a106f5725bc9bf9328c06e9102d353707370c2f354302b35f7c781",
+    "verifier-a": "14b0c54ce4238391e713448fd7cd5bf2f83927628f0ab94cfaf451d5e9b456b2",
+    "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
+    "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
+   }
   }
  ]
 }
