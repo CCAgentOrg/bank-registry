@@ -6541,6 +6541,202 @@
     "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
     "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
    }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 Dec 2026) includes 'Firstrand Bank Ltd'; the bank's India site (regulatory-disclosure page) states 'FirstRand Bank is registered with DICGC'. Both verifiers independently confirmed; I inspected both sources directly.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI ZAYQDKTCATIXF9OQY690 (fully corroborated, CIPC registration 1929/001225/06) gives creationDate 1929-01-11T00:00:00Z for FirstRand Bank Limited; inspected directly and confirmed by both verifiers.",
+   "value": "1929-01-11",
+   "requested_value": "1929-01-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record lists 'First National Bank Of Southern Africa Limited' as a PREVIOUS_LEGAL_NAME; the only other previous-name entry ('Firstrand Bank Limited') is a capitalization variant of the current name. Inspected directly and confirmed by both verifiers.",
+   "value": [
+    "First National Bank of Southern Africa Limited"
+   ],
+   "requested_value": [
+    "First National Bank of Southern Africa Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF headquartersAddress gives 4 Merchant Place, Sandton, Johannesburg, ZA-GP, South Africa (postal code 2146); inspected directly and confirmed by both verifiers. Value follows the City, Country convention for foreign banks.",
+   "value": "Johannesburg, South Africa",
+   "requested_value": "Johannesburg, South Africa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Foreign Banks (Branch Mode) list entry 19 and GLEIF legalName both state 'FirstRand Bank Limited'; identity tied to packet apex www.firstrand.co.in and IFSC prefix FIRN. Inspected both sources directly; both verifiers confirmed.",
+   "value": "FirstRand Bank Limited",
+   "requested_value": "FirstRand Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official FirstRand India management-team page returns Ankur Singhal with Designation 'Chief Executive Officer' and bio stating appointment as CEO in February 2022; both verifiers independently confirmed via rendered page and the FY2026 India branch accounts. Inspected the bank's contact-cards data directly.",
+   "value": "Ankur Singhal",
+   "requested_value": "Ankur Singhal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists FirstRand Bank Limited under Foreign Banks (Branch Mode), and GLEIF records the legal entity in jurisdiction ZA (South Africa); inspected both directly. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
+  },
+  {
+   "at": "2026-12-28T13:32:13.245832+00:00",
+   "bank_id": "firstrand-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "FirstRand India's About page states 'FirstRand Limited ... is the holding company of FirstRand Bank', and FNB Channel Islands (a branch of FirstRand Bank Limited) states it is 'a wholly owned subsidiary of FirstRand Limited'. Scout's fnb.co.za URL was blocked, but both verifiers confirmed the same value from accessible official sources; I inspected the firstrand.co.in and fnbci.co.uk pages directly.",
+   "value": "FirstRand Limited",
+   "requested_value": "FirstRand Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98c39a8b",
+    "verifier_a": "verifiera-26c631c2",
+    "verifier_b": "verifierb-d032ab03",
+    "reviewer": "review-76a9a8a8"
+   },
+   "bundle": "2026-12-28-131417-batch",
+   "bundle_hashes": {
+    "scout": "913b1eaa79c0136e9271a6a9102e11758427e8051e771d60a2b87ef730d123bc",
+    "verifier-a": "7a1cccdeff9957e4d906a642c669ff7f114b6dd4b93a78a8d8fab2af26acfac4",
+    "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
+    "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
+   }
   }
  ]
 }
