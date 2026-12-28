@@ -9865,6 +9865,202 @@
     "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
     "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
    }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (updated 21 Dec 2026) myself: it carries exactly one Mashreq entry, 'Mashreq Bank Ltd', under the legacy name. Identity tied by RBI Foreign Banks (Branch Mode) entry 27 'Mashreqbank P.S.C' (BKC Mumbai) and IFSC prefix MSHQ; no other Mashreq-named bank exists on the RBI list, so the DICGC entry maps to this bank's India branches. Both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Gulf News company profile ('Year Founded:1967'; founded 1967 as Bank of Oman) and the Hong Kong SAR government press release of 2003-12-16 ('established in Dubai in 1967 as the Bank of Oman Ltd'). Both agree on the year; official Mashreq pages were CAPTCHA-blocked for Scout and both verifiers, and historical founding date is a permitted press use. Both verifiers confirmed.",
+   "value": "1967",
+   "requested_value": "1967",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Gulf News profile ('founded in 1967 under the name Bank of Oman' ... 'officially adopted the name \"Mashreq Bank\" in 1993') and the HK government release ('1967 as the Bank of Oman Ltd'). The list entry 'Bank of Oman' faithfully represents the founding name; both verifiers confirmed the same list value.",
+   "value": [
+    "Bank of Oman"
+   ],
+   "requested_value": [
+    "Bank of Oman"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched GLEIF LEI 5493000SA3K24EQKA103 directly: legalName MASHREQBANK PSC, jurisdiction AE, headquartersAddress city DUBAI, region AE-DU, country AE, BIC list includes MSHQINBBXXX matching the packet IFSC prefix MSHQ. Gulf News also gives 'Headquarters Location:Dubai, United Arab Emirates'. Parent-bank HQ matches the repo convention for branch-mode foreign banks; India principal branch is in Mumbai per RBI. Both verifiers confirmed.",
+   "value": "Dubai, United Arab Emirates",
+   "requested_value": "Dubai, United Arab Emirates",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI Foreign Banks (Branch Mode) page: entry 27 reads 'Mashreqbank P.S.C', 10th Floor, TCG Financial Centre, G Block BKC, Mumbai 400051 Maharashtra. GLEIF LEI record gives 'MASHREQBANK PSC' (capitalisation variant only). Both verifiers confirmed.",
+   "value": "Mashreqbank P.S.C",
+   "requested_value": "Mashreqbank P.S.C",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Mint article dated 23 Dec 2026: 'Tushar Vikram, chief executive officer and country head India, said in an interview to Mint' and the summary 'chief executive and country head of India, Mashreq'. Current office-holder of the permitted India-head role; Scout's mashreq.com page was blocked by bot protection for both verifiers, but the independent press confirmation is direct and dated within the TTL. Both verifiers confirmed the same value.",
+   "value": "Tushar Vikram",
+   "requested_value": "Tushar Vikram",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI list places Mashreqbank P.S.C under 'Foreign Banks (Branch Mode)', and GLEIF shows UAE jurisdiction (AE). The schema defines 'foreign' to include Indian branches, so the enum value is correct. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
+  },
+  {
+   "at": "2026-12-28T17:01:31.210066+00:00",
+   "bank_id": "mashreqbank-p-s-c",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists the India operation in branch mode (not a subsidiary), so there is no intermediate Indian entity; GLEIF shows direct-parent and ultimate-parent reporting exceptions (no parent above Mashreqbank PSC), consistent with the UAE bank being the parent banking group. This matches the sealed repo convention for branch-mode foreign banks (first-abu-dhabi-bank-pjsc -> 'First Abu Dhabi Bank PJSC', bank-of-bahrain-and-kuwait-b-s-c -> 'Bank of Bahrain and Kuwait B.S.C.'). Both verifiers confirmed with the same value and cited the same convention.",
+   "value": "Mashreqbank P.S.C",
+   "requested_value": "Mashreqbank P.S.C",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-748c413d",
+    "verifier_a": "verifiera-2adee6db",
+    "verifier_b": "verifierb-30483098",
+    "reviewer": "review-4fe67434"
+   },
+   "bundle": "2026-12-28-165133-batch",
+   "bundle_hashes": {
+    "scout": "a9e980f932f78581e88a0b376f8fae6cc64c19d5f9a5bb3adc50fde951b66ca2",
+    "verifier-a": "fd13ecff57c2cfa50778d67e1b2c7d1cb5037100b17aa949ea0b0fdbc2378ea3",
+    "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
+    "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
+   }
   }
  ]
 }
