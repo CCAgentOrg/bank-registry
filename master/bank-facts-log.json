@@ -7419,6 +7419,178 @@
     "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
     "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
    }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by official domain idfcfirst.bank.in, IFSC prefix IDFB and name. I fetched DICGC's List of Insured Banks (page states 'This List has been updated as on December 21, 2026') and it lists 'IDFC First Bank'. Both verifiers confirmed the same value from the same primary register; no rejection or conflict.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's Important Bank Documents page, which lists 'Certificate of Incorporation - Oct 21, 2014' alongside 'Certificate of Incorporation pursuant to Name Change - 12.01.2019', matching CIN L65110TN2014PLC097792 (2014 incorporation, same legal entity). Both verifiers confirmed the same date; the 2015 demerger launch is a separate milestone, not the incorporation date.",
+   "value": "2014-10-21",
+   "requested_value": "2014-10-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Our History page identifies 'Erstwhile IDFC BANK LTD.' as the predecessor merged with erstwhile Capital First Ltd on December 18, 2018, and the Important Bank Documents page carries the 12.01.2019 name-change certificate of incorporation, establishing the rename to IDFC FIRST Bank Limited. Both verifiers confirmed the same value.",
+   "value": [
+    "IDFC Bank Limited"
+   ],
+   "requested_value": [
+    "IDFC Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank pages (Our History, About the Bank, Important Bank Documents) show the footer 'Corporate Office Address: IDFC FIRST Bank Tower, (The Square), C-61, G Block, Bandra-Kurla Complex, Bandra (East), Mumbai - 400 051, Maharashtra', with a separate registered office at Chetpet, Chennai. Schema allows headquarters or registered office, so the Mumbai corporate office is valid. Both verifiers confirmed the same value.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the merger FAQ page and it states 'the combined entity IDFC FIRST Bank Limited'; the bank sites carry CIN L65110TN2014PLC097792 and 'IDFC FIRST Bank Ltd.' branding. Both verifiers confirmed the same registered name from the same pages. No conflict.",
+   "value": "IDFC FIRST Bank Limited",
+   "requested_value": "IDFC FIRST Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the profile page at /about-us/mr-v-vaidyanathan, headed 'Mr. V. Vaidyanathan' with 'MANAGING DIRECTOR & CEO', and the About the Bank page (figures as of September 30, 2026) signed 'V Vaidyanathan, MD & CEO'. Both verifiers confirmed the current office-holder; public office-holder in scope, no personal details published beyond the role.",
+   "value": "V. Vaidyanathan",
+   "requested_value": "V. Vaidyanathan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
+  },
+  {
+   "at": "2026-12-28T14:00:33.075211+00:00",
+   "bank_id": "idfc-first-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About the Bank page describes 'IDFC FIRST Bank is one of India's fast-growing private banks', and Our History records RBI's in-principle approval to IDFC Limited 'to set up a new bank in the private sector'. Both verifiers confirmed the enum value 'private' with no indicator of government, cooperative, foreign or joint control.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1b4cc53",
+    "verifier_a": "verifiera-592e2751",
+    "verifier_b": "verifierb-6eb97512",
+    "reviewer": "review-b70cbc2b"
+   },
+   "bundle": "2026-12-28-135515-batch",
+   "bundle_hashes": {
+    "scout": "115ea5f04c5d3a9b2165f131cad33080d53c86ec0a7b16d0ff622fb8edaf7668",
+    "verifier-a": "c11ec354187707a0191aa2c7eba477d78f2c9defdb6106eade394d7378532625",
+    "verifier-b": "bc9b7678cdb1ee1f63d4e3a46d145f3efe60fc0c244ec5e629c13d9d0105a235",
+    "review": "c75e04990a2bf6faa07bc9c04189ca1fc68994992c86025f440bc2dd1f05a646"
+   }
   }
  ]
 }
