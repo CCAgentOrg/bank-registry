@@ -7955,6 +7955,150 @@
     "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
     "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
    }
+  },
+  {
+   "at": "2026-12-28T14:11:12.192545+00:00",
+   "bank_id": "indian-overseas-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched DICGC 'List of Insured Banks' (header: 'This List has been updated as on December 21, 2026'); 'Indian Overseas Bank' appears verbatim in the alphabetical I section between Indian Bank and Indira Mahila Nagari Sahakari Bank, matching the packet name and psb category. Both verifiers confirmed and no verifier rejected.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cf9f5753",
+    "verifier_a": "verifiera-f4112c98",
+    "verifier_b": "verifierb-fb6a0f1f",
+    "reviewer": "review-746c6abe"
+   },
+   "bundle": "2026-12-28-140910-batch",
+   "bundle_hashes": {
+    "scout": "c29e3384c6244806380ee825cb9642edf7412aead9b6cb77f6f98b50a31b4c02",
+    "verifier-a": "aa91dbc222593762d49c95dbebaf2e4f6b3db355a8762facd630b5f7a88eb55e",
+    "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
+    "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
+   }
+  },
+  {
+   "at": "2026-12-28T14:11:12.192545+00:00",
+   "bank_id": "indian-overseas-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.iob.bank.in/en/suo-moto-disclosure (packet apex iob.bank.in, IFSC IOBA, page last updated Dec 14, 2026): RTI 4.1.b.i block states 'Date of Establishment: 10.02.1937', which is 1937-02-10. Both verifiers confirmed the same value; no reject.",
+   "value": "1937-02-10",
+   "requested_value": "1937-02-10",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cf9f5753",
+    "verifier_a": "verifiera-f4112c98",
+    "verifier_b": "verifierb-fb6a0f1f",
+    "reviewer": "review-746c6abe"
+   },
+   "bundle": "2026-12-28-140910-batch",
+   "bundle_hashes": {
+    "scout": "c29e3384c6244806380ee825cb9642edf7412aead9b6cb77f6f98b50a31b4c02",
+    "verifier-a": "aa91dbc222593762d49c95dbebaf2e4f6b3db355a8762facd630b5f7a88eb55e",
+    "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
+    "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
+   }
+  },
+  {
+   "at": "2026-12-28T14:11:12.192545+00:00",
+   "bank_id": "indian-overseas-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same inspected official page gives 'Corporate Office: P.B. No.3765, 763 Anna Salai, Chennai, Tamilnadu, India - 600002'. City and state map exactly to Chennai, Tamil Nadu. Both verifiers confirmed; no reject.",
+   "value": "Chennai, Tamil Nadu",
+   "requested_value": "Chennai, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cf9f5753",
+    "verifier_a": "verifiera-f4112c98",
+    "verifier_b": "verifierb-fb6a0f1f",
+    "reviewer": "review-746c6abe"
+   },
+   "bundle": "2026-12-28-140910-batch",
+   "bundle_hashes": {
+    "scout": "c29e3384c6244806380ee825cb9642edf7412aead9b6cb77f6f98b50a31b4c02",
+    "verifier-a": "aa91dbc222593762d49c95dbebaf2e4f6b3db355a8762facd630b5f7a88eb55e",
+    "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
+    "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
+   }
+  },
+  {
+   "at": "2026-12-28T14:11:12.192545+00:00",
+   "bank_id": "indian-overseas-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected official page states 'Name of Organization: Indian Overseas Bank' and the site is the packet's own apex/website www.iob.bank.in with IFSC IOBA. Both verifiers confirmed; no reject.",
+   "value": "Indian Overseas Bank",
+   "requested_value": "Indian Overseas Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cf9f5753",
+    "verifier_a": "verifiera-f4112c98",
+    "verifier_b": "verifierb-fb6a0f1f",
+    "reviewer": "review-746c6abe"
+   },
+   "bundle": "2026-12-28-140910-batch",
+   "bundle_hashes": {
+    "scout": "c29e3384c6244806380ee825cb9642edf7412aead9b6cb77f6f98b50a31b4c02",
+    "verifier-a": "aa91dbc222593762d49c95dbebaf2e4f6b3db355a8762facd630b5f7a88eb55e",
+    "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
+    "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
+   }
+  },
+  {
+   "at": "2026-12-28T14:11:12.192545+00:00",
+   "bank_id": "indian-overseas-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.iob.bank.in/en/board-of-directors (last updated 14/12/2026): profile card reads 'Shri Ajay Kumar Srivastava / Managing Director & CEO' (beside Non-Executive Chairman Srinivasan Sridhar). Office-holder only, within scope. Both verifiers confirmed; no reject.",
+   "value": "Ajay Kumar Srivastava",
+   "requested_value": "Ajay Kumar Srivastava",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cf9f5753",
+    "verifier_a": "verifiera-f4112c98",
+    "verifier_b": "verifierb-fb6a0f1f",
+    "reviewer": "review-746c6abe"
+   },
+   "bundle": "2026-12-28-140910-batch",
+   "bundle_hashes": {
+    "scout": "c29e3384c6244806380ee825cb9642edf7412aead9b6cb77f6f98b50a31b4c02",
+    "verifier-a": "aa91dbc222593762d49c95dbebaf2e4f6b3db355a8762facd630b5f7a88eb55e",
+    "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
+    "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
+   }
+  },
+  {
+   "at": "2026-12-28T14:11:12.192545+00:00",
+   "bank_id": "indian-overseas-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected official page states 'Ownership: Public Sector Bank.' in the RTI 4.1.b.i organization particulars; schema enum 'government' covers public-sector banks. Both verifiers confirmed the same mapping; no reject.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cf9f5753",
+    "verifier_a": "verifiera-f4112c98",
+    "verifier_b": "verifierb-fb6a0f1f",
+    "reviewer": "review-746c6abe"
+   },
+   "bundle": "2026-12-28-140910-batch",
+   "bundle_hashes": {
+    "scout": "c29e3384c6244806380ee825cb9642edf7412aead9b6cb77f6f98b50a31b4c02",
+    "verifier-a": "aa91dbc222593762d49c95dbebaf2e4f6b3db355a8762facd630b5f7a88eb55e",
+    "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
+    "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
+   }
   }
  ]
 }
