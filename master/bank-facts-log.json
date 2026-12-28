@@ -8669,6 +8669,178 @@
     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
    }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 Dec 2026) includes 'Jana Small Finance Bank Limited'; official overview page also states the bank is registered with DICGC. Both verifiers confirmed with matching identity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's 28 March 2018 press release announces commencement of banking operations that day, and CRISIL's rating rationale states the entity commenced operations as a small finance bank on March 28, 2018. Date is SFB commencement; predecessor MFI dates to 2008. Both verifiers confirmed.",
+   "value": "2018-03-28",
+   "requested_value": "2018-03-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "CRISIL rationale states the name changed from 'Janalakshmi Financial Services Ltd' to 'Jana Small Finance Bank' on January 29, 2018; the bank's own press release describes it as 'formerly Janalakshmi Financial Services'. Both verifiers confirmed.",
+   "value": [
+    "Janalakshmi Financial Services Limited"
+   ],
+   "requested_value": [
+    "Janalakshmi Financial Services Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI's Private Sector Banks - Indian Banks page lists Jana Small Finance Bank Limited at Sr. 32 in Bengaluru with the Fairway Business Park address, Karnataka; the bank's site footer gives Bengaluru - 560071. Both verifiers confirmed.",
+   "value": "Bengaluru, Karnataka",
+   "requested_value": "Bengaluru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks list and the bank's footer/copyright use 'Jana Small Finance Bank Limited'; RBI lists the same name (with lowercase 'finance'). Both verifiers confirmed.",
+   "value": "Jana Small Finance Bank Limited",
+   "requested_value": "Jana Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official management team page identifies Ajay Kanwal as MD & CEO and Chief Executive Officer; the bank's March 2018 press release also names him MD & CEO. Both verifiers confirmed from the official page.",
+   "value": "Ajay Kanwal",
+   "requested_value": "Ajay Kanwal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
+  },
+  {
+   "at": "2026-12-28T15:28:12.878941+00:00",
+   "bank_id": "jana-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists Jana Small finance Bank Limited under 'Private Sector Banks - Indian Banks', Small Finance Banks (SFBs) subsection, Sr. 32; no government or foreign control indicated. Both verifiers confirmed.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fd37034",
+    "verifier_a": "verifiera-8245fd1b",
+    "verifier_b": "verifierb-89b9e8c9",
+    "reviewer": "review-27da9b32"
+   },
+   "bundle": "2026-12-28-152324-batch",
+   "bundle_hashes": {
+    "scout": "43fc5204607502cf9a42d94761b7b12ed0b98fe5b6e46a22a216cd80290f96eb",
+    "verifier-a": "22ac2b84906345977074ecd5741e703e454c5f4d613532ba8dfa02ed654e2a4f",
+    "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
+    "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
+   }
   }
  ]
 }
