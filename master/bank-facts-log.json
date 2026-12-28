@@ -10623,6 +10623,204 @@
     "verifier-b": "17a47a1d7afde4fc865ee11fc14ca25f0089ee3f21f1e4c3838d89c77730cca5",
     "review": "84e70a6ebedd05b633e9d0c0ce407c3a1cc16b296977e1f9ca4cb8e90eb4c31a"
    }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 December 2026) fetched in this review lists 'Natwest Markets Plc'; both verifiers independently confirmed. Identity tied by packet apex natwestmarkets.bank.in and RBI Foreign Banks (Branch Mode) entry.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House SC090312 overview fetched in this review states 'Incorporated on 31 October 1984' for NATWEST MARKETS PLC, the UK legal entity named on the India-branch site and RBI listing; both verifiers confirmed.",
+   "value": "1984-10-31",
+   "requested_value": "1984-10-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House SC090312 fetch shows previous names THE ROYAL BANK OF SCOTLAND PUBLIC LIMITED COMPANY (30 Sep 1985 - 29 Apr 2018) and RBSG PUBLIC LIMITED COMPANY (31 Oct 1984 - 30 Sep 1985); rbs.in and the India-branch rename notice support the 'The Royal Bank of Scotland plc' trading form. Both verifiers confirmed.",
+   "value": [
+    "The Royal Bank of Scotland plc",
+    "RBSG Public Limited Company"
+   ],
+   "requested_value": [
+    "The Royal Bank of Scotland plc",
+    "RBSG Public Limited Company"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NatWest Group subsidiaries page fetched in this review states NatWest Markets Plc 'is headquartered in London' (registered office Edinburgh EH2 2YB; India branch principal office Mumbai per RBI). Both verifiers confirmed.",
+   "value": "London, United Kingdom",
+   "requested_value": "London, United Kingdom",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House SC090312 registers the company as NATWEST MARKETS PLC; RBI Foreign Banks (Branch Mode) entry 30 lists 'NatWest Markets plc'. Both verifiers confirmed.",
+   "value": "NatWest Markets Plc",
+   "requested_value": "NatWest Markets Plc",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official India-branch Grievance Redressal page fetched in this review (referencing the 2026 Integrated Ombudsman Scheme) names 'Ms. Ruchika Kapoor, Chief Executive Officer, NatWest Markets Plc India'. Scout's noted FY2025-26 statement listing Kapil Mathur predates this live official page; both verifiers confirmed the current value.",
+   "value": "Ruchika Kapoor",
+   "requested_value": "Ruchika Kapoor",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI's Foreign Banks (Branch Mode) listing (entry 30, NatWest Markets plc) and Companies House SC090312 incorporation in Scotland establish a foreign-owned branch-mode bank in India; both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
+  },
+  {
+   "at": "2026-12-28T17:17:54.797348+00:00",
+   "bank_id": "natwest-markets-plc",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NatWest Group subsidiaries page fetched in this review states 'NatWest Markets Plc is a wholly-owned subsidiary of NatWest Group plc (NWG)'; both verifiers confirmed.",
+   "value": "NatWest Group plc",
+   "requested_value": "NatWest Group plc",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-47270171",
+    "verifier_a": "verifiera-378080e5",
+    "verifier_b": "verifierb-ffd0053e",
+    "reviewer": "review-637a30ca"
+   },
+   "bundle": "2026-12-28-171320-batch",
+   "bundle_hashes": {
+    "scout": "52519060fc29120e4609cdde6b673f5a3b4f55f03c802ffcf8684eabc43a1100",
+    "verifier-a": "1226932e13c407663b00ebf8052741832175aea62da9dfbda53e8bc8c9cd6f1e",
+    "verifier-b": "888ae0a4909206838e24bee3bd0e2a79ab99a79efd3241ec8849e50d1904adb6",
+    "review": "50c4606bc43f3a716a693c08ec1faf017c3210d849fc01aa3ff62337bbfb9641"
+   }
   }
  ]
 }
