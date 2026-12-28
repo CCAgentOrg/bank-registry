@@ -6737,6 +6737,150 @@
     "verifier-b": "f9b367204a5af1444e4acfde8411a7896cd0f6cb4140fc37dc809ededa78b74f",
     "review": "9475156f2d6f466e9feeae3459e6676833b8c94661d28919e1b150fffe7d86f2"
    }
+  },
+  {
+   "at": "2026-12-28T13:37:12.829135+00:00",
+   "bank_id": "hdfc-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet name, IFSC HDFC, apex hdfc.bank.in and RBI private-sector listing. Both verifiers confirmed; I fetched the official Who We Are page directly, which states 'HDFC Bank was incorporated in August 1994 in the name of HDFC Bank Limited'. RBI Banks in India listing corroborates the legal name.",
+   "value": "HDFC Bank Limited",
+   "requested_value": "HDFC Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54c52f26",
+    "verifier_a": "verifiera-482d8b0a",
+    "verifier_b": "verifierb-d4cf6831",
+    "reviewer": "review-ca68fba5"
+   },
+   "bundle": "2026-12-28-133231-batch",
+   "bundle_hashes": {
+    "scout": "43271859f3b2105e60e926cbc21b7a3893326edaca950b1e9332437a9c2c8b7c",
+    "verifier-a": "56bd9166a1e488b889dd34a9628a3050ecf1c9645c531c1a25fbf8ce02caee1f",
+    "verifier-b": "1b94de2ba374807a05249d9e530c92b001b6de7e69686e2ccb7e8f94ba2df605",
+    "review": "b494f7c8210e575885e81bc474ab650cfd5c72e1b4f3ddb3acb001a647db25ba"
+   }
+  },
+  {
+   "at": "2026-12-28T13:37:12.829135+00:00",
+   "bank_id": "hdfc-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; official Who We Are page fetched in this review states 'incorporated in August 1994'. Only month and year are published, so YYYY precision matches the date_year schema.",
+   "value": "1994",
+   "requested_value": "1994",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54c52f26",
+    "verifier_a": "verifiera-482d8b0a",
+    "verifier_b": "verifierb-d4cf6831",
+    "reviewer": "review-ca68fba5"
+   },
+   "bundle": "2026-12-28-133231-batch",
+   "bundle_hashes": {
+    "scout": "43271859f3b2105e60e926cbc21b7a3893326edaca950b1e9332437a9c2c8b7c",
+    "verifier-a": "56bd9166a1e488b889dd34a9628a3050ecf1c9645c531c1a25fbf8ce02caee1f",
+    "verifier-b": "1b94de2ba374807a05249d9e530c92b001b6de7e69686e2ccb7e8f94ba2df605",
+    "review": "b494f7c8210e575885e81bc474ab650cfd5c72e1b4f3ddb3acb001a647db25ba"
+   }
+  },
+  {
+   "at": "2026-12-28T13:37:12.829135+00:00",
+   "bank_id": "hdfc-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched official Who We Are page states registered office in Mumbai, India; RBI Banks in India entry gives HDFC Bank House, Lower Parel (W), Mumbai - 400013 Maharashtra.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54c52f26",
+    "verifier_a": "verifiera-482d8b0a",
+    "verifier_b": "verifierb-d4cf6831",
+    "reviewer": "review-ca68fba5"
+   },
+   "bundle": "2026-12-28-133231-batch",
+   "bundle_hashes": {
+    "scout": "43271859f3b2105e60e926cbc21b7a3893326edaca950b1e9332437a9c2c8b7c",
+    "verifier-a": "56bd9166a1e488b889dd34a9628a3050ecf1c9645c531c1a25fbf8ce02caee1f",
+    "verifier-b": "1b94de2ba374807a05249d9e530c92b001b6de7e69686e2ccb7e8f94ba2df605",
+    "review": "b494f7c8210e575885e81bc474ab650cfd5c72e1b4f3ddb3acb001a647db25ba"
+   }
+  },
+  {
+   "at": "2026-12-28T13:37:12.829135+00:00",
+   "bank_id": "hdfc-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched official page states 'HDFC Bank is one of India's leading private banks' and RBI lists the bank under Private Sector Banks - Indian Banks; private is the correct schema enum.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54c52f26",
+    "verifier_a": "verifiera-482d8b0a",
+    "verifier_b": "verifierb-d4cf6831",
+    "reviewer": "review-ca68fba5"
+   },
+   "bundle": "2026-12-28-133231-batch",
+   "bundle_hashes": {
+    "scout": "43271859f3b2105e60e926cbc21b7a3893326edaca950b1e9332437a9c2c8b7c",
+    "verifier-a": "56bd9166a1e488b889dd34a9628a3050ecf1c9645c531c1a25fbf8ce02caee1f",
+    "verifier-b": "1b94de2ba374807a05249d9e530c92b001b6de7e69686e2ccb7e8f94ba2df605",
+    "review": "b494f7c8210e575885e81bc474ab650cfd5c72e1b4f3ddb3acb001a647db25ba"
+   }
+  },
+  {
+   "at": "2026-12-28T13:37:12.829135+00:00",
+   "bank_id": "hdfc-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the official Authorised Key Managerial Personnel page directly and its table lists '1 Mr. Anup Bagchi Managing Director & Chief Executive Officer'. Person is a public office-holder within scope.",
+   "value": "Anup Bagchi",
+   "requested_value": "Anup Bagchi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54c52f26",
+    "verifier_a": "verifiera-482d8b0a",
+    "verifier_b": "verifierb-d4cf6831",
+    "reviewer": "review-ca68fba5"
+   },
+   "bundle": "2026-12-28-133231-batch",
+   "bundle_hashes": {
+    "scout": "43271859f3b2105e60e926cbc21b7a3893326edaca950b1e9332437a9c2c8b7c",
+    "verifier-a": "56bd9166a1e488b889dd34a9628a3050ecf1c9645c531c1a25fbf8ce02caee1f",
+    "verifier-b": "1b94de2ba374807a05249d9e530c92b001b6de7e69686e2ccb7e8f94ba2df605",
+    "review": "b494f7c8210e575885e81bc474ab650cfd5c72e1b4f3ddb3acb001a647db25ba"
+   }
+  },
+  {
+   "at": "2026-12-28T13:37:12.829135+00:00",
+   "bank_id": "hdfc-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC List of Insured Banks page directly; it is headed 'updated as on December 21, 2026' and contains the entry 'Hdfc Bank Ltd'. The bank's own site also carries the DICGC registration notice.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54c52f26",
+    "verifier_a": "verifiera-482d8b0a",
+    "verifier_b": "verifierb-d4cf6831",
+    "reviewer": "review-ca68fba5"
+   },
+   "bundle": "2026-12-28-133231-batch",
+   "bundle_hashes": {
+    "scout": "43271859f3b2105e60e926cbc21b7a3893326edaca950b1e9332437a9c2c8b7c",
+    "verifier-a": "56bd9166a1e488b889dd34a9628a3050ecf1c9645c531c1a25fbf8ce02caee1f",
+    "verifier-b": "1b94de2ba374807a05249d9e530c92b001b6de7e69686e2ccb7e8f94ba2df605",
+    "review": "b494f7c8210e575885e81bc474ab650cfd5c72e1b4f3ddb3acb001a647db25ba"
+   }
   }
  ]
 }
