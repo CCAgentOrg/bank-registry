@@ -5005,6 +5005,204 @@
     "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
     "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
    }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 2026-12-21) includes 'Dcb Bank Ltd.' and the official DCB Bank site footer states 'DCB Bank Ltd is registered with DICGC'; spot-checked directly this run. Both verifiers independently confirm and identity ties to dcb.bank.in/DCBL.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "SEBI Final Prospectus (2006) states DCB converted from Development Co-operative Bank Limited to a joint stock banking company on May 31, 1995 and cites Certificate of Incorporation No. 11-89008 dated May 31, 1995; DCB annual report/Basel III disclosures likewise state incorporation on May 31, 1995. Both verifiers independently confirmed from official filings (Scout's Indian Kanoon link was unreachable).",
+   "value": "1995-05-31",
+   "requested_value": "1995-05-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI notification dated 2014-01-10 fetched directly confirms 'Development Credit Bank Limited' changed to 'DCB Bank Limited' in the Second Schedule w.e.f. October 24, 2013; SEBI Final Prospectus confirms predecessor Development Co-operative Bank Limited converted on May 31, 1995. Both verifiers independently confirm.",
+   "value": [
+    "Development Credit Bank Limited",
+    "Development Co-operative Bank Limited"
+   ],
+   "requested_value": [
+    "Development Credit Bank Limited",
+    "Development Co-operative Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Private Sector Banks - Indian Banks' list fetched directly gives DCB Bank Limited's registered address at Peninsula Business Park, Lower Parel, Mumbai 400013, Maharashtra. Both verifiers confirm.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI private-sector bank list entry reads 'DCB Bank Limited'; official site copyright reads 'DCB Bank Limited' and footer 'DCB Bank Ltd'. Both verifiers confirm.",
+   "value": "DCB Bank Limited",
+   "requested_value": "DCB Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official DCB Bank Senior Management page fetched directly lists 'Mr. Praveen Kutty - Managing Director and CEO'; verifier A's corporate profile gives full name Praveen Achuthan Kutty in the same office. Both verifiers confirm.",
+   "value": "Praveen Kutty",
+   "requested_value": "Praveen Kutty",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists DCB Bank Limited under 'Private Sector Banks - Indian Banks' and the official overview states it is 'a new generation private sector bank'. Both verifiers confirm.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
+  },
+  {
+   "at": "2026-12-28T11:44:07.633361+00:00",
+   "bank_id": "dcb-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official DCB overview fetched directly identifies 'Its promoter and promoter group the Aga Khan Fund for Economic Development (AKFED) & Platinum Jubilee Investments Ltd.' holding 16.24%; corporate profile states DCB Bank is 'promoted by Aga Khan Fund for Economic Development (AKFED)'. Value is the lead promoter/sponsor, not a controlling parent; co-promoter Platinum Jubilee Investments Ltd. is omitted from the value, which verifier B flagged. Both verifiers confirm and the exact value is supported by the fetched source.",
+   "value": "Aga Khan Fund for Economic Development (AKFED)",
+   "requested_value": "Aga Khan Fund for Economic Development (AKFED)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ea9c244",
+    "verifier_a": "verifiera-a79ac0a9",
+    "verifier_b": "verifierb-64d92f12",
+    "reviewer": "review-a8afa60b"
+   },
+   "bundle": "2026-12-28-113343-batch",
+   "bundle_hashes": {
+    "scout": "e50eab3b77bc39237377ada76433c8c49bef5ff7b0da31007b671b536c0757bc",
+    "verifier-a": "2544878fcb0a790df600701f90855582e415208a53e011cab7ec34d1aafd7677",
+    "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
+    "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
+   }
   }
  ]
 }
