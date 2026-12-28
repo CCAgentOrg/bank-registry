@@ -11555,6 +11555,202 @@
     "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
     "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
    }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 December 2026) lists 'Rbl Bank Limited' under R; rbl.bank.in carries the 'RBL Bank is registered with DICGC' notice. Both verifiers confirmed; identity tied to RBL Bank Limited.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About Us page states 'Founded in the pre-independence era in 1943' and 'legacy dating back to 1943'; the MOA CIN L65191PN1943PLC007308 also encodes 1943. Year-only precision matches the date_year schema; both verifiers confirmed.",
+   "value": "1943",
+   "requested_value": "1943",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "MOA PDF directly inspected (via reader): 'MEMORANDUM OF ASSOCIATION OF RBL BANK LIMITED (formerly “The Ratnakar Bank Limited”)'. Both verifiers quoted the same document; identity matches packet CIN and name.",
+   "value": [
+    "The Ratnakar Bank Limited"
+   ],
+   "requested_value": [
+    "The Ratnakar Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About Us page states 'Headquartered in Mumbai'; MOA places the registered office in the State of Maharashtra (RoC Pune jurisdiction, with the contact page listing a Kolhapur registered office), so state is Maharashtra. Both verifiers confirmed the same value.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "MOA clause 1: 'The name of the company is “RBL BANK LIMITED”.' DICGC list and Emirates NBD press release also name 'RBL Bank Limited'. Both verifiers confirmed.",
+   "value": "RBL Bank Limited",
+   "requested_value": "RBL Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official Leadership Team page lists R Subramaniakumar as Managing Director & CEO; Emirates NBD joint announcement of 18 June 2026 quotes 'R Subramaniakumar, Managing Director & CEO of RBL Bank'. Both verifiers confirmed.",
+   "value": "R Subramaniakumar",
+   "requested_value": "R Subramaniakumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us states 'RBL Bank, a subsidiary of Emirates NBD Bank P.J.S.C.'; Emirates NBD release confirms completion on 18 June 2026 and holding 60% of expanded share capital. Schema defines foreign as including foreign-owned subsidiaries; both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
+  },
+  {
+   "at": "2026-12-28T19:27:37.805143+00:00",
+   "bank_id": "rbl-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us names Emirates NBD Bank P.J.S.C. as parent subsidiary relationship; Emirates NBD release confirms acquisition of majority (60%) stake completed 18 June 2026. Both verifiers confirmed.",
+   "value": "Emirates NBD Bank P.J.S.C.",
+   "requested_value": "Emirates NBD Bank P.J.S.C.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8c7851b",
+    "verifier_a": "verifiera-39fbb6ef",
+    "verifier_b": "verifierb-c876312b",
+    "reviewer": "review-6f12eb6e"
+   },
+   "bundle": "2026-12-28-192333-batch",
+   "bundle_hashes": {
+    "scout": "ae2593707cf5498b4b110e7bd28eb3e5a913c956fef37c0813fb71d32336e000",
+    "verifier-a": "53aa2eadb41c98212c8f913a18edbe2b6da507bfcd0b86961b6956592db81947",
+    "verifier-b": "e26aee282fe2bc856510cc5e02e9b76f1de70eedbcb4ac82d3e4f0b68e6ec63b",
+    "review": "6daddcc7aa807a0880f14c114c87ae8989439f720c0e5b6830fde57a69e2477f"
+   }
   }
  ]
 }
