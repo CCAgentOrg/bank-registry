@@ -3901,6 +3901,180 @@
     "verifier-b": "f75d78b0a578fbf6ae6068ca63a85ce20d82a8b7fa29313d5c88b82b1924cd6a",
     "review": "77509c624c41d2c142f30873934a878f5c7ac5e121feb7cfe92e7d1cba3e0051"
    }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "dicgc_insured",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A rejects while Verifier B confirms, which is a hard block. The reject is NOT a wrong-bank confusion: both verifiers set identity_ok=true and the same entity (LEI DG3RU1DBUFHT4ZF9WN62, KvK 30046259, RBI entry #12) is at issue. I inspected both sides myself: dicgc.org.in/de-registered-banks (updated 12 Aug 2026) lists 'Cooperative Rabobank U.A' among de-registered banks, and RBI press release 2026-2027/760 (27 Jul 2026) states the bank 'has ceased to be a banking company' vide notification dated 24 June 2026. The unresolved question is semantic, not evidentiary: whether this boolean records past DICGC membership (true, per Scout/Verifier B) or current insured status as of 2026-12-28 (false, per Verifier A). A human must set that convention before a value is published; do not publish either true or false from this bundle. Related wrinkle for the human: RBI's Foreign Banks (Branch Mode) page still carries the bank at entry #12 as of its 28 Dec 2026 update, so the branch list and the cessation press release are not reconciled.",
+   "value": null,
+   "requested_value": true,
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched GLEIF LEI record DG3RU1DBUFHT4ZF9WN62: legalName Coöperatieve Rabobank U.A., registeredAs/validatedAs 30046259, creationDate '1970-12-22T00:00:00Z', jurisdiction NL — the same legal entity that carries IFSC RABO / RBI foreign-bank entry #12. Both verifiers confirm the identical value. Note the value is the registered entity creation date (DNB records the banking licence from 01-03-1972 and the 2016 merger of central and local Rabobanks), consistent with the registry-date convention used for other foreign banks.",
+   "value": "1970-12-22",
+   "requested_value": "1970-12-22",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched Companies House FC011780 (company status Active, overseas company): 'Previous company names — COOPERATIEVE CENTRALE RAIFFEISEN-BOERENLEENBANK B.A. 31 Aug 1988 - 27 Jan 2016; COOPERATIVE CENTRALE RAIFFEISEN-BOERENLEENBANK B A 25 Feb 1983 - 31 Aug 1988'. Identity is tied by Netherlands registration number 30046259 and registered address 18 Croeselaan, Utrecht, matching the LEI record. RBI's foreign-bank page (fetched) also renders entry #12 as 'Cooperatieve Rabobank U.A./ Coöperatieve Centrale Raiffeisen-Boerenleenbank B.A.'. Both verifiers confirm the same list.",
+   "value": [
+    "Coöperatieve Centrale Raiffeisen-Boerenleenbank B.A.",
+    "Cooperative Centrale Raiffeisen-Boerenleenbank B A"
+   ],
+   "requested_value": [
+    "Coöperatieve Centrale Raiffeisen-Boerenleenbank B.A.",
+    "Cooperative Centrale Raiffeisen-Boerenleenbank B A"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record fetched in this run gives entity.headquartersAddress and legalAddress = Croeselaan 18, city Utrecht, region NL-UT, country NL, postalCode 3521 CB; Companies House FC011780 gives the same Croeselaan 18, Utrecht address. Both verifiers confirm. DNB's statutory seat (statutaire zetel) is Amsterdam, as the Scout and both verifiers disclose, but the headquarters/establishment address the field asks for is Utrecht.",
+   "value": "Utrecht, Netherlands",
+   "requested_value": "Utrecht, Netherlands",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record fetched shows legalName {\"name\":\"Coöperatieve Rabobank U.A.\",\"language\":\"nl\"} with registeredAs 30046259 and transliteratedOtherNames 'Cooperatieve Rabobank U.A.'; Companies House FC011780 titles the entity 'COÖPERATIEVE RABOBANK U.A.'. This is the registered legal name of the entity behind RBI foreign-bank entry #12 and IFSC RABO. Both verifiers confirm the same value.",
+   "value": "Coöperatieve Rabobank U.A.",
+   "requested_value": "Coöperatieve Rabobank U.A.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI's About Us — Foreign Banks (Branch Mode) page: entry #12 is 'Cooperatieve Rabobank U.A./ Coöperatieve Centrale Raiffeisen-Boerenleenbank B.A.', 6th Floor, Peninsula Tower, Lower Parel West, Mumbai 400013, Maharashtra. GLEIF places the legal entity in jurisdiction NL. Indian operation is a branch of a Netherlands-incorporated bank, which is the schema's 'foreign' case. Both verifiers confirm.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
+  },
+  {
+   "at": "2026-12-28T10:58:31.274587+00:00",
+   "bank_id": "cooperatieve-rabobank-u-a-cooperatieve-centrale-raiffeisen-boerenleenbank-b-a",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The India presence is a branch, not a subsidiary (RBI Foreign Banks (Branch Mode) entry #12, fetched), so its parent banking group is the Netherlands legal entity itself. GLEIF record fetched shows direct-parent and ultimate-parent as reporting-exception links, i.e. no separate controlling parent exists above this cooperative, so naming Coöperatieve Rabobank U.A. is the only value the sources support — no alternative value was invented. Both verifiers confirm the same value.",
+   "value": "Coöperatieve Rabobank U.A.",
+   "requested_value": "Coöperatieve Rabobank U.A.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7c7981f",
+    "verifier_a": "verifiera-ada169f7",
+    "verifier_b": "verifierb-da755c24",
+    "reviewer": "review-3ee6014e"
+   },
+   "bundle": "2026-12-28-104937-batch",
+   "bundle_hashes": {
+    "scout": "cc3b9684ad2c6c0e1473e0305d45329300442f54922a43b57308f31d7ef0b135",
+    "verifier-a": "0019d73e57e262271e067ff214a4acfd9faa808ce052ad64e23d9d17ab6c7346",
+    "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
+    "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
+   }
   }
  ]
 }
