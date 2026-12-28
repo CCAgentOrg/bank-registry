@@ -14753,6 +14753,202 @@
     "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
     "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
    }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly: page header reads 'updated as on December 21, 2026' and the insured list contains 'Agra District Co-Operative Bank Ltd.,'. Both verifiers confirmed the same value; identity tied by the packet name/alias.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched GLEIF LEI 335800T9NHK2VZIKWL67 directly: entity creationDate is 1915-09-07T18:30:00Z (= 1915-09-08 IST), so the year value 1915 is correct at date_year precision. Record is the same entity (legal name AGRA ZILA SAHKARI BANK LIMITED, previous legal name AGRA DISTRICT COOPERATIVE BANK LIMITED, 71 M G Road Agra). Both verifiers confirmed.",
+   "value": "1915",
+   "requested_value": "1915",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record (fetched in this run) lists otherNames entry 'AGRA DISTRICT COOPERATIVE BANK LIMITED' with type PREVIOUS_LEGAL_NAME, and eventGroups shows a COMPLETED CHANGE_LEGAL_NAME effective 2026-08-24. Both verifiers confirmed.",
+   "value": [
+    "Agra District Cooperative Bank Limited"
+   ],
+   "requested_value": [
+    "Agra District Cooperative Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own privacy-policy page (fetched this run) states a Registered Office at '71, Mahatma Gandhi Road, Agra-282002' with the footer address 'Agra, Uttar Prasesh-02'; GLEIF legal/headquarters address gives city AGRA, region IN-UP, country IN. Both verifiers confirmed.",
+   "value": "Agra, Uttar Pradesh",
+   "requested_value": "Agra, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF legalName is 'AGRA ZILA SAHKARI BANK LIMITED' after the 2026-08-24 CHANGE_LEGAL_NAME (fetched this run); the bank's own site header and footer read 'Agra Zila Sahkari Bank Ltd', while the older terms text still uses the former name. Both verifiers confirmed.",
+   "value": "Agra Zila Sahkari Bank Limited",
+   "requested_value": "Agra Zila Sahkari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://zsblagra.bank.in/about.php?id=31 directly: the 'GM/CEO Message' page names 'Mr. Akhilesh Kumar Kushwaha' above the title 'Cheif Executive Officer' [sic]. Page carries no date but is the live official GM/CEO page on the packet apex zsblagra.bank.in (IFSC UPCB00AGDCB/ICIC00AGDCB). Both verifiers confirmed.",
+   "value": "Akhilesh Kumar Kushwaha",
+   "requested_value": "Akhilesh Kumar Kushwaha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own privacy-policy page (fetched this run) defines the Bank as 'Agra District Cooperative Bank Limited, a cooperative society registered under the Uttar Pradesh Cooperative Societies Act, 1965'; packet category is dccb. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
+  },
+  {
+   "at": "2026-12-28T22:58:50.808594+00:00",
+   "bank_id": "agra-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own privacy-policy page (fetched this run) states it is a cooperative society registered under the Uttar Pradesh Cooperative Societies Act, 1965; registration under that Act is with the state Registrar of Co-operative Societies, Uttar Pradesh. The page names the Act rather than the office verbatim, which both verifiers also flagged while confirming. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3cd69e72",
+    "verifier_a": "verifiera-50048b0a",
+    "verifier_b": "verifierb-27b01c23",
+    "reviewer": "review-cd413cf6"
+   },
+   "bundle": "2026-12-28-225419-batch",
+   "bundle_hashes": {
+    "scout": "3d2c4fb842774b1de96f1809c7b410cd771299aed1bda37b1c4f6bb5ab2111eb",
+    "verifier-a": "0b6c3ae3c69920ae4a516e0bb7f2176eb8a29434ed67fc9c8fb5f64e5fa1ee79",
+    "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
+    "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
+   }
   }
  ]
 }
