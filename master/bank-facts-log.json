@@ -2621,6 +2621,202 @@
     "verifier-b": "85273a32119d70dd10f54561f6259ef71e3cc1a3be36bd4af14d33253f6d131d",
     "review": "c9ab99933054bd4063888236ad036dc46220e41eb39a132e111164d25f59bc74"
    }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 Dec 2026) fetched directly lists 'Barclays Bank P. L. C', matching the RBI foreign-bank entry; both verifiers confirmed. Identity tied by RBI entry 9, apex/website and IFSC BARC.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House record for company 01026167 fetched directly shows BARCLAYS BANK PLC incorporated on 4 October 1971 as the same entity later renamed (previous name BARCLAYS BANK INTERNATIONAL LIMITED, 04 Oct 1971 - 01 Jan 1985); both verifiers confirmed.",
+   "value": "1971-10-04",
+   "requested_value": "1971-10-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House company 01026167 page fetched directly lists exactly one previous company name, BARCLAYS BANK INTERNATIONAL LIMITED (04 Oct 1971 - 01 Jan 1985); both verifiers confirmed.",
+   "value": [
+    "Barclays Bank International Limited"
+   ],
+   "requested_value": [
+    "Barclays Bank International Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House record fetched directly gives registered office 1 Churchill Place, London, E14 5HP; both verifiers confirmed and this matches the repo convention for foreign banks (global HQ/registered office, as with ANZ and Bank of America). India principal branch is in Mumbai per RBI.",
+   "value": "London, United Kingdom",
+   "requested_value": "London, United Kingdom",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House (company 01026167) and the RBI Foreign Banks (Branch Mode) list both fetched directly give 'BARCLAYS BANK PLC' / 'Barclays Bank Plc.'; both verifiers confirmed.",
+   "value": "Barclays Bank PLC",
+   "requested_value": "Barclays Bank PLC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Economic Times article of 5 Nov 2026 fetched directly quotes 'Pramod Kumar, CEO of Barclays Bank India' in the context of Barclays Bank Plc's capital infusion into its Indian operations, while naming Jaideep Khanna separately as CEO Barclays Asia Pacific; both verifiers confirmed and the value fits the schema's India-head scope.",
+   "value": "Pramod Kumar",
+   "requested_value": "Pramod Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI page fetched directly lists Barclays Bank Plc under Foreign Banks (Branch Mode) with principal branch at Altimus, Worli, Mumbai; the entity is a UK plc operating in India through branches, matching the schema enum for Indian branches of foreign banks; both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
+  },
+  {
+   "at": "2026-12-28T09:30:58.428431+00:00",
+   "bank_id": "barclays-bank-plc",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Companies House persons-with-significant-control record fetched directly names Barclays Plc (company 48839) with 75%+ shares and voting rights plus right to appoint/remove directors; Barclays history page fetched directly states Barclays PLC is the holding company supervising Barclays Bank PLC; both verifiers confirmed.",
+   "value": "Barclays PLC",
+   "requested_value": "Barclays PLC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-07443b1f",
+    "verifier_a": "verifiera-1523ce2d",
+    "verifier_b": "verifierb-52789954",
+    "reviewer": "review-6d59e68c"
+   },
+   "bundle": "2026-12-28-092630-batch",
+   "bundle_hashes": {
+    "scout": "16170c1908965a028fc009606b49e23adfa63804cacdaa10d876e47a52e95e17",
+    "verifier-a": "90269979591c7939a7746203101d70dfc81eadfc8d4f2b805e3c805786485ab6",
+    "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
+    "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
+   }
   }
  ]
 }
