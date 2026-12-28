@@ -1773,6 +1773,174 @@
     "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
     "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
    }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page myself: header 'This List has been updated as on December 21, 2026' and 'Bank Of Ceylon' listed between Bank Of Baroda and Bank Of China Limited, matching the RBI-listed Indian branch of this bank. Both verifiers confirm; identity tied by RBI foreign-branch listing and IFSC BCEY.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Bank of Ceylon Annual Report corporate information page states 'A banking corporation domiciled in Sri Lanka, duly incorporated on 01 August 1939 under the Bank of Ceylon Ordinance No. 53 of 1938' — exact date supports YYYY-MM-DD. Same page ties the entity to www.boc.lk (packet apex) and SWIFT BCEYLKLX. Both verifiers confirm.",
+   "value": "1939-08-01",
+   "requested_value": "1939-08-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same official annual-report page gives 'Registered Office No. 01, “BoC Square” Bank of Ceylon Mawatha, Colombo 01, Sri Lanka'; formatted City, Country per repo convention for foreign bank branches. Both verifiers confirm.",
+   "value": "Colombo, Sri Lanka",
+   "requested_value": "Colombo, Sri Lanka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official annual report gives 'Name of the Institution Bank of Ceylon' (a statutory banking corporation, no PLC suffix); RBI 'Banks in India' page lists 'Bank of Ceylon' under Foreign Banks (Branch Mode) with the Chennai principal branch. Both verifiers confirm.",
+   "value": "Bank of Ceylon",
+   "requested_value": "Bank of Ceylon",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched The Digital Banker profile dated 2026-08-03: 'Under the leadership of General Manager and CEO Y. A. Jayathilaka, Bank of Ceylon (BOC)...', within the 365-day TTL; earlier Jan 2026 press said 'Acting', which the later piece resolves. Group GM/CEO is an in-scope office-holder for a foreign bank branch, and no verifier rejected. Both verifiers confirm from the same fetched articles.",
+   "value": "Y. A. Jayathilaka",
+   "requested_value": "Y. A. Jayathilaka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI 'Banks in India' page lists Bank of Ceylon both under 'Foreign Banks (Branch Mode) – Address of Principle Branch' (item 6, Chennai) and under 'Foreign banks in India' (item 7). Schema help places Indian branches of foreign banks under 'foreign'. Both verifiers confirm.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
+  },
+  {
+   "at": "2026-12-28T08:44:08.898515+00:00",
+   "bank_id": "bank-of-ceylon",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the annual report 'Corporate Offices and Overseas Branches' page: the Chennai Branch (No. 20/21, Casa Major Road, Egmore, Chennai 600 008; SWIFT BCEYIN5M) is listed among Bank of Ceylon's Overseas Branches, and the corporate information page fixes the parent's head office at Colombo with website www.boc.lk (packet apex). Parent name equals the branch's own name, matching repo convention for foreign branch banks. Both verifiers confirm.",
+   "value": "Bank of Ceylon",
+   "requested_value": "Bank of Ceylon",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ba5006e5",
+    "verifier_a": "verifiera-10dc5160",
+    "verifier_b": "verifierb-e6cd331e",
+    "reviewer": "review-3966a704"
+   },
+   "bundle": "2026-12-28-083946-batch",
+   "bundle_hashes": {
+    "scout": "a69e84ab13ff6e0d56742ae0c034e160bca1d730efb48552657673647c9d0455",
+    "verifier-a": "521a02c12a34126ae5b4ea0c0e729c2a9336a0be8f159423456e4a89672db7fd",
+    "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
+    "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
+   }
   }
  ]
 }

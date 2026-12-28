@@ -14,20 +14,20 @@ The profile-facts store supplements the existing contact and legal stores; it do
 
 ## Reviewed profile facts
 
-- Canonical facts accepted: **72** across **10** banks.
+- Canonical facts accepted: **79** across **11** banks.
 - Facts past their review date (stale): **0**.
 
 | Field | Required banks | Accepted | Stale | Missing required | Coverage |
 |---|---:|---:|---:|---:|---:|
-| Legal name (`legal_name`) | 1607 | 10 | 0 | 1597 | 0.6% |
-| Established (`established`) | 1607 | 10 | 0 | 1597 | 0.6% |
-| Headquarters (`headquarters`) | 1607 | 10 | 0 | 1597 | 0.6% |
-| Ownership (`ownership`) | 1607 | 10 | 0 | 1597 | 0.6% |
-| Parent / sponsor (`parent_or_sponsor`) | 72 | 8 | 0 | 67 | 0.5% |
-| MD / CEO (`md_ceo`) | 1607 | 10 | 0 | 1597 | 0.6% |
+| Legal name (`legal_name`) | 1607 | 11 | 0 | 1596 | 0.7% |
+| Established (`established`) | 1607 | 11 | 0 | 1596 | 0.7% |
+| Headquarters (`headquarters`) | 1607 | 11 | 0 | 1596 | 0.7% |
+| Ownership (`ownership`) | 1607 | 11 | 0 | 1596 | 0.7% |
+| Parent / sponsor (`parent_or_sponsor`) | 72 | 9 | 0 | 66 | 0.6% |
+| MD / CEO (`md_ceo`) | 1607 | 11 | 0 | 1596 | 0.7% |
 | Registration number (`registration_number`) | 1483 | 0 | 0 | 1483 | 0.0% |
 | Registration authority (`registration_authority`) | 1483 | 0 | 0 | 1483 | 0.0% |
-| DICGC insured (`dicgc_insured`) | 1607 | 10 | 0 | 1597 | 0.6% |
+| DICGC insured (`dicgc_insured`) | 1607 | 11 | 0 | 1596 | 0.7% |
 | Former names (`former_names`) | 0 | 4 | 0 | 0 | 0.2% |
 
 ## By category
@@ -35,7 +35,7 @@ The profile-facts store supplements the existing contact and legal stores; it do
 | Category | Banks | Missing required field-instances | Accepted | Stale |
 |---|---:|---:|---:|---:|
 | dccb | 332 | 2656 | 0 | 0 |
-| foreign | 44 | 273 | 37 | 0 |
+| foreign | 44 | 266 | 44 | 0 |
 | lab | 2 | 12 | 0 | 0 |
 | pb | 5 | 24 | 8 | 0 |
 | private | 22 | 120 | 14 | 0 |
