@@ -9349,6 +9349,204 @@
     "verifier-b": "a272f8909385c2cb017155c8574bf3a6cd4cec202aaf2ad712b2be13a2d5d138",
     "review": "f7d98a576674315dde6151bdfc95c358a73e9a1c80a482a6c4ea97a103aa60e5"
    }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly and located 'Keb Hana Bank' in the K section of the List of Insured Banks updated 21 December 2026; both verifiers independently confirmed the same value from the same official list. Identity tied via packet IFSC prefix KOEX / domain hana.bank.in and RBI foreign-branch listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kebhana.de/en/about-us/company.html contains verbatim: 'The official merger of Hana Bank and Korea Exchange Bank to KEB Hana Bank took place on September 1, 2015 ... Korea Exchange Bank since its establishment in 1967.' Both verifiers confirmed; the claim records creation of the merged KEB Hana Bank (predecessor 1967 is noted, not conflated).",
+   "value": "2015-09-01",
+   "requested_value": "2015-09-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI notification DBR.No.Ret.BC.88/12.07.137A/2015-16 (07 Apr 2016) directly: 'the name of \"Korea Exchange Bank Co., Ltd\" has been changed to \"KEB Hana Bank\" in the Second Schedule'. Fetched kebhana.de page confirms the merger of Hana Bank with Korea Exchange Bank, and the Korean site brands the bank as Hana Bank (하나은행), so both names remain relevant for record-finding. Both verifiers confirmed.",
+   "value": [
+    "Korea Exchange Bank Co., Ltd",
+    "Hana Bank"
+   ],
+   "requested_value": [
+    "Korea Exchange Bank Co., Ltd",
+    "Hana Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kebhana.de/en/about-us/company.html: 'The KEB Hana Bank, domiciled in Seoul, Korea'. Verifiers additionally cite the Korean site address (35 Eulji-ro, Jung-gu, Seoul) and UK Companies House principal office at 35 Eulji-ro, Jung-gu, Seoul. Both verifiers confirmed and identity is anchored by RBI's KEB Hana Bank entry.",
+   "value": "Seoul, South Korea",
+   "requested_value": "Seoul, South Korea",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI notification 1699 confirms the Second Schedule name is 'KEB Hana Bank'; I also fetched RBI Banks in India, where 'KEB Hana Bank' appears as entry 25 under Foreign Banks (Branch Mode) with the Chennai principal branch and entry 26 under 'Foreign banks in India'. Both verifiers confirmed.",
+   "value": "KEB Hana Bank",
+   "requested_value": "KEB Hana Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejects the Scout value while Verifier A confirms, which is a hard gate. The Scout (and Verifier A) record the Korean parent's global President & CEO Lee Ho-sung (UK Companies House 'Managing Officer ... PRESIDENT & CEO'; m.kebhana.com footer 대표자 이호성), whereas the field help asks for the managing director, chief executive or India head, and Verifier B cites the India operations' own disclosures (FY2024-25 notes: 'Mr. Young Ju Lee (Since 10.1.2025) Chief Executive Officer'; FY2025-26 India audited balance sheet signed 'YOUNGJU LEE, Chief Executive Officer, India', Gurugram, 24 Jun 2026). The reject is about the correct bank, not a namesake. Conflicting office-holder level needs a fresh bundle or human decision; no value is accepted here.",
+   "value": null,
+   "requested_value": "Lee Ho-sung",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI Banks in India and confirmed KEB Hana Bank is listed under 'Foreign Banks (Branch Mode)' (entry 25, Chennai principal branch) and under 'Foreign banks in India' (entry 26); the ICRA note in the bundle states the Indian branches are an integral part of the Korean bank. Both verifiers confirmed; enum 'foreign' covers foreign-bank branches per schema.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
+  },
+  {
+   "at": "2026-12-28T16:37:08.428480+00:00",
+   "bank_id": "keb-hana-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kebhana.de/en/about-us/company.html confirms 'The Hana Financial Group took over Korea Exchange Bank in February 2012 from the US investment company Lone Star'; the ICRA India rating report quoted by the bundle states KEB Hana Bank is 'a major subsidiary of Hana Financial Group'. Both verifiers confirmed.",
+   "value": "Hana Financial Group",
+   "requested_value": "Hana Financial Group",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea76de39",
+    "verifier_a": "verifiera-1aceafad",
+    "verifier_b": "verifierb-309de281",
+    "reviewer": "review-e55a3dbc"
+   },
+   "bundle": "2026-12-28-162756-batch",
+   "bundle_hashes": {
+    "scout": "b746e43da11d972ce22ce428da1ca0f590cc82811046a69eb14ff4fbb44e70e4",
+    "verifier-a": "7e8d96bec04f7ff63a068ef0943fd39528d8ea83ac7fd4a3aace0617f5ffffc0",
+    "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
+    "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
+   }
   }
  ]
 }
