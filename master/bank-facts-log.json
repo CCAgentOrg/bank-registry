@@ -5203,6 +5203,204 @@
     "verifier-b": "0befce496ac93b7e18659db51b30eb24281c9ea2c55a5fb633a6bae435310f0e",
     "review": "2ec79e96dfdcd477147613e83e90da651b2aff5aae4c18b5048c3b34edcd0216"
    }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched DICGC FAQs ('All commercial banks including branches of foreign banks functioning in India ... are insured by the DICGC') and the DICGC insured-banks list (updated 21 December 2026), which carries the legacy registered name 'Deutsche Bank (Asia)'; Deutsche Bank's India history page records that Deutsche Bank (Asia) merged into Deutsche Bank AG in 1988 and the Mumbai branch began operating as Deutsche Bank AG, and RBI's Foreign Banks (Branch Mode) list carries 'Deutsche Bank A.G.', tying the entry to this bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched db.com grounding page (last updated 1 December 2026) shows Key Facts for Deutsche Bank AG with 'Founded | March 10, 1870' and history entry '1870: Deutsche Bank is founded on March 10, 1870 as a public limited company for foreign business.' The India history page corroborates the 1870 founding.",
+   "value": "1870-03-10",
+   "requested_value": "1870-03-10",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched country.db.com/india/company/history shows 'European Asian Bank became Deutsche Bank (Asia).' (1986) and 'Deutsche Bank (Asia) was merged into Deutsche Bank AG ... The Mumbai branch began to operate under the name of Deutsche Bank AG.' (1988); DICGC's current insured-bank list still uses 'Deutsche Bank (Asia)'.",
+   "value": [
+    "Deutsche Bank (Asia)",
+    "European Asian Bank"
+   ],
+   "requested_value": [
+    "Deutsche Bank (Asia)",
+    "European Asian Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched db.com grounding page states 'Deutsche Bank AG is a German universal bank headquartered in Frankfurt am Main' and the imprint gives principal office in Frankfurt am Main; RBI's Foreign Banks (Branch Mode) list independently places the India principal branch in Mumbai, consistent with the registered office being the legal entity HQ.",
+   "value": "Frankfurt am Main, Germany",
+   "requested_value": "Frankfurt am Main, Germany",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched db.com grounding page Key Facts shows 'Official name | Deutsche Bank Aktiengesellschaft' and the imprint confirms 'Deutsche Bank AG is a stock corporation (Aktiengesellschaft) incorporated under the laws of the Federal Republic of Germany'; RBI's Foreign Banks (Branch Mode) list (fetched) row 15 reads 'Deutsche Bank A.G.' with principal branch at Fort, Mumbai. Identity tied by IFSC DEUT, apex deutsche.bank.in and packet category foreign.",
+   "value": "Deutsche Bank Aktiengesellschaft",
+   "requested_value": "Deutsche Bank Aktiengesellschaft",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched Deutsche Bank media release dated 30 June 2026 quotes 'Kaushik Shaparia, CEO, Deutsche Bank Group India and Emerging Asia' in the context of Deutsche Bank AG acting through its India branch; office-holder only, within 365-day TTL.",
+   "value": "Kaushik Shaparia",
+   "requested_value": "Kaushik Shaparia",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. RBI's fetched Foreign Banks (Branch Mode) list includes 'Deutsche Bank A.G.' with its principal branch in Mumbai, the grounding page gives 'Country of incorporation | Germany', and the 30 June 2026 release describes 'Deutsche Bank AG ... acting through its India branch'; schema enum 'foreign' covers Indian branches of foreign banks.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
+  },
+  {
+   "at": "2026-12-28T11:49:36.027616+00:00",
+   "bank_id": "deutsche-bank-a-g",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched grounding page states 'Parent company | None — Deutsche Bank AG is the parent company of the Deutsche Bank group' and describes Deutsche Bank AG as the parent company of the group; the packet bank is the India branch operations of Deutsche Bank AG, so the parent banking group is Deutsche Bank AG.",
+   "value": "Deutsche Bank AG",
+   "requested_value": "Deutsche Bank AG",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ddc5083",
+    "verifier_a": "verifiera-38344f35",
+    "verifier_b": "verifierb-cb3ba861",
+    "reviewer": "review-87b59066"
+   },
+   "bundle": "2026-12-28-114425-batch",
+   "bundle_hashes": {
+    "scout": "ce5f9c2c3964d32e0a43dc761d3a5ddfdba5eebc42fb647be0d2c40acc3ed247",
+    "verifier-a": "5a943cfac714660dfc7e1cc60372c9295240732e471534ff4a1e8f9722a832d7",
+    "verifier-b": "ed2319a76db7568ca54bd6cbbaa877470125b61a59b20e335e5c7df98e9ae86f",
+    "review": "216170fef95882039c7c2ee7aaca9e4c40eccf03e378e4c3963e8ed0d6987545"
+   }
   }
  ]
 }
