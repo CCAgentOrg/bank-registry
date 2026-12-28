@@ -1437,6 +1437,174 @@
     "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
     "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
    }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks myself: the page states 'This List has been updated as on December 21, 2026' and lists 'Bank Of Bahrain And Kuwait B. S. C' under B. I also fetched bbkindia.bank.in/about-bbk/, which carries the notice 'Bank of Bahrain & Kuwait B.S.C is now registered with DICGC'. Both verifiers independently confirmed true. Identity is tied by RBI's Foreign Banks (Branch Mode) listing for the same legal name, the packet IFSC BBKM and the bbkindia.bank.in domain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched bbkonline.com/faqs/: 'BBK was established in 1971 and started operations in 1972.' That is the incorporation year of the legal entity in the packet (Bank of Bahrain and Kuwait B.S.C.); the 1986 date on bbkindia.bank.in/about-bbk/ refers only to the start of the Indian branch presence ('Established in the year 1986 in India') and does not conflict. Both verifiers confirmed 1971 and noted the same distinction.",
+   "value": "1971",
+   "requested_value": "1971",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched bbkonline.com/faqs/: 'BBK's main office is located in Manama, Kingdom of Bahrain and it has branches/representative in the Republic of India (4 branches)'. I also fetched bbkindia.bank.in/about-bbk/: 'BBK is headquartered in the Kingdom of Bahrain and listed on the Bahrain Bourse.' RBI lists the Indian principal branch in Mumbai, but the bank's head office is Manama. Both verifiers confirmed.",
+   "value": "Manama, Bahrain",
+   "requested_value": "Manama, Bahrain",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI's Banks in India page: under 'Foreign Banks (Branch Mode) – Address of Principle Branch', entry 5 is 'Bank of Bahrain and Kuwait B.S.C.' at 225, Ground Floor, Jolly Maker Chambers II, Nariman Point, Mumbai – 400021 Maharashtra, and 'Foreign banks in India' entry 6 is the same name. DICGC's insured-bank list gives 'Bank Of Bahrain And Kuwait B. S. C' (spacing variant only). The bank's own site uses 'Bank of Bahrain & Kuwait B.S.C'. Both verifiers confirmed the same string.",
+   "value": "Bank of Bahrain and Kuwait B.S.C.",
+   "requested_value": "Bank of Bahrain and Kuwait B.S.C.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched bbkonline.com/executive-management/ myself: the current official page lists 'Yaser Alsharifi — Group Chief Executive Officer' (joined BBK in 2024). The packet entity is the bank itself (Indian branches in branch mode), so the group chief executive is its CEO; the schema help allows 'managing director, chief executive or India head'. Both verifiers independently confirmed and both noted no official BBKIndia page names a separate India country head, so the group CEO is the supported office-holder. No separate India-head value is being substituted.",
+   "value": "Yaser Alsharifi",
+   "requested_value": "Yaser Alsharifi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI's Banks in India page: the bank is listed under 'Foreign Banks (Branch Mode)' and under 'Foreign banks in India'. I also fetched bbkindia.bank.in/about-bbk/, which states 'BBK apart from Bahrain has full-fledged branches in Kuwait and India' — the Indian operations are branches of a Bahrain-headquartered foreign bank, not a separately incorporated Indian entity. Both verifiers confirmed the enum value 'foreign'.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
+  },
+  {
+   "at": "2026-12-28T06:24:26.294926+00:00",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched bbkonline.com/faqs/, which defines BBK Group as 'comprised of Bank of Bahrain and Kuwait and all its overseas branches, representative offices, and the bank's wholly owned subsidiaries CrediMax', i.e. the Indian branches sit directly under Bank of Bahrain and Kuwait B.S.C. with no separate holding company; the FAQ names only major shareholders (Social Insurance Organization, FINCORP W.L.L, Kuwait Investment Authority), not a controlling parent. bbkindia.bank.in/about-bbk/ confirms the Indian branches are part of the Bahrain-headquartered bank, and RBI lists the bank itself in branch mode. Both verifiers independently confirmed the same value.",
+   "value": "Bank of Bahrain and Kuwait B.S.C.",
+   "requested_value": "Bank of Bahrain and Kuwait B.S.C.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ccfdfb0",
+    "verifier_a": "verifiera-f6f28459",
+    "verifier_b": "verifierb-c118e4dc",
+    "reviewer": "review-3408eabb"
+   },
+   "bundle": "2026-12-28-060552-batch",
+   "bundle_hashes": {
+    "scout": "278c2426a9fba7772be52fdb2d734608c4c60427ae52ce38f6e3a3e6ffb0fc3e",
+    "verifier-a": "d9ae009193d3876b0a2bcb560f87ab7259bb1663b7506f0d144246cc4b92c360",
+    "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
+    "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
+   }
   }
  ]
 }
