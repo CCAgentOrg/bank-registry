@@ -8841,6 +8841,174 @@
     "verifier-b": "9be0b7801b4a81f8410ca31a34e1b708fdda0a87e9679f331726484c8b292c5d",
     "review": "527565db9027ae42a177b1da1ebc4a35ed55daef5504aa43d53c008017692cbb"
    }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release 2017-2018/2617 (03/04/2018) I fetched states 'Jio Payments Bank Limited has commenced operations as a payments bank with effect from April 3, 2018'; GLEIF LEI 335800FGV351D7JTUV65 I fetched carries legalName 'JIO PAYMENTS BANK LIMITED' with registeredAs U65999MH2016PLC287584 (jurisdiction IN), matching the packet name. Both verifiers confirm.",
+   "value": "Jio Payments Bank Limited",
+   "requested_value": "Jio Payments Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record I fetched gives creationDate 2016-11-09T18:30:00Z (10 Nov 2016 IST) and registeredAs/CIN U65999MH2016PLC287584 carrying the 2016 incorporation year; year-precision value is valid for date_year. Note the bank commenced payments-bank operations on 3 April 2018 (RBI), which is a different event. Both verifiers confirm.",
+   "value": "2016",
+   "requested_value": "2016",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record I fetched shows headquartersAddress and legalAddress at 'BANDRA KURLA COMPLEX ROAD', city MUMBAI, region IN-MH, country IN, postalCode 400051 for this entity. Both verifiers confirm.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks page I fetched (stated 'This List has been updated as on December 21, 2026') contains the entry 'Jio Payments Bank Limited' in the J section. Bank is presently listed as an insured bank. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "JFS Annual Report FY 2025-26 Group Senior Management page (https://www.jfs.in/annual-report/group-senior-management/vinod-easwaran), rendered text I retrieved, reads 'Managing Director & Chief Executive Officer' / 'Jio Payments Bank Limited' under the page titled 'Shri Vinod Easwaran'. Both verifiers confirm.",
+   "value": "Vinod Easwaran",
+   "requested_value": "Vinod Easwaran",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "JFS Regulation 30 disclosure dated 18 June 2025 that I retrieved verbatim states the Company (Jio Financial Services Limited, a listed private-sector company) 'acquired 7,90,80,000 equity shares of Jio Payments Bank Limited (\"JPBL\") from State Bank of India ... Consequent to this acquisition, JPBL has become a wholly owned subsidiary of the Company'. Not government, cooperative, foreign or joint. Both verifiers confirm.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
+  },
+  {
+   "at": "2026-12-28T15:42:28.685353+00:00",
+   "bank_id": "jio-payments-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same JFS Regulation 30 filing I retrieved (signed 'For Jio Financial Services Limited') makes JPBL a wholly owned subsidiary of Jio Financial Services Limited following purchase of SBI's 7,90,80,000 shares (14.96%) on 18 June 2025; this is the controlling parent. Both verifiers confirm.",
+   "value": "Jio Financial Services Limited",
+   "requested_value": "Jio Financial Services Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-115e7ad4",
+    "verifier_a": "verifiera-e6715386",
+    "verifier_b": "verifierb-b5dbe8bd",
+    "reviewer": "review-1116ed1a"
+   },
+   "bundle": "2026-12-28-152830-batch",
+   "bundle_hashes": {
+    "scout": "3c014635bd97d9c7248982979bf1d4f9869168d102396d36ad0f79a7fff85d39",
+    "verifier-a": "d7f4323a4e8ed9678cc01e68e974653b84dabb85492850b4865bc106b9cd5a5c",
+    "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
+    "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
+   }
   }
  ]
 }
