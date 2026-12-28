@@ -9009,6 +9009,202 @@
     "verifier-b": "b8558d02552f717eefd623ef10e4315a2085b62e4d36caf69910f7c0c74b0fe5",
     "review": "1c3e0247905fc7cfce08ff172eb8c2d40e9251ef4a90b5d6da9535d6395ec6d1"
    }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks: header 'This List has been updated as on December 21, 2026' and entry 'VTB Bank (Public Joint-Stock Company)' under V. Identity tied to the packet entity by the RBI press release recording the statutory alteration from 'JSC VTB Bank'. Both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched Bank of Russia registry entry (OGRN 1027739609391): 'Дата регистрации Банком России 17.10.1990', registration number 1000, and the entry's internet resources include https://vtb.bank.in/. Value matches the registry's foreign-bank convention of using the parent bank's incorporation date (cf. citibank-n-a 1812-06-16, barclays-bank-plc 1971-10-04). Both verifiers independently confirmed.",
+   "value": "1990-10-17",
+   "requested_value": "1990-10-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI Press Release 2026-2027/1691 (10 Dec 2026): 'The name of \"JSC VTB Bank\" has been altered to \"VTB Bank (Public Joint-Stock Company)\" in the Second Schedule to the Reserve Bank of India Act, 1934'. The prior name also still appears as entry 24 on RBI's Foreign Banks (Branch Mode) list. Both verifiers independently confirmed.",
+   "value": [
+    "JSC VTB Bank"
+   ],
+   "requested_value": [
+    "JSC VTB Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched Bank of Russia registry entry: 'Адрес в пределах места нахождения 191144, ГОРОД САНКТ-ПЕТЕРБУРГ, ПЕР. ДЕГТЯРНЫЙ, Д. 11 ЛИТЕР А' and 'Субъект РФ город Санкт-Петербург'. Schema allows the registered office; matches foreign-bank convention (parent's registered HQ city). Note the operational head office is Moscow and the India branch is in New Delhi, but the registered office is Saint Petersburg. Both verifiers independently confirmed.",
+   "value": "Saint Petersburg, Russia",
+   "requested_value": "Saint Petersburg, Russia",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI Press Release 2026-2027/1691 with the altered name exactly as claimed, and the DICGC insured-banks list entry 'VTB Bank (Public Joint-Stock Company)'. The bank's about-us page uses the unhyphenated variant; the RBI wording is the authoritative form. Both verifiers independently confirmed.",
+   "value": "VTB Bank (Public Joint-Stock Company)",
+   "requested_value": "VTB Bank (Public Joint-Stock Company)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the GTTCI article (4 Dec 2025): 'The MoU, signed by the Chairperson and Ms. Elena Komarova, CEO of VTB India', and the same article identifies the namesake on the stale legacy page as 'Ms. Olga Basha, Member of the Board – VTB Bank Russia'. The current about-us page lists a CEO role without a name in fetched text. Scout's June 2026 GTTCI Instagram post and Sep 2025 ET article also name Komarova; both verifiers independently confirmed.",
+   "value": "Elena Komarova",
+   "requested_value": "Elena Komarova",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI 'Foreign Banks (Branch Mode) – Address of Principle Branch': entry 24 'JSC VTB Bank, Hindustan Times House, First Floor, 18-20, Kasturba Gandhi Marg, New Delhi - 110001', matching the packet apex vtb.bank.in and the branch site footer address. Schema help states 'foreign' includes Indian branches; majority Russian state ownership of the parent does not change the enum. Both verifiers independently confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
+  },
+  {
+   "at": "2026-12-28T15:47:40.799856+00:00",
+   "bank_id": "jsc-vtb-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched Bank of Russia registry entry: foreign-language name 'VTB Bank (Public Joint-Stock Company); VTB Bank (PJSC)'; GTTCI article: 'VTB Bank (PJSC), one of Russia's largest state-owned financial institutions'; confirmed on the branch site naming 'VTB Bank (Public Joint Stock Company), New Delhi Branch'. Both verifiers independently confirmed.",
+   "value": "VTB Bank (PJSC)",
+   "requested_value": "VTB Bank (PJSC)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3322e428",
+    "verifier_a": "verifiera-f2520508",
+    "verifier_b": "verifierb-15013c2d",
+    "reviewer": "review-036fd3a2"
+   },
+   "bundle": "2026-12-28-154246-batch",
+   "bundle_hashes": {
+    "scout": "b7a33fa125e0a2d488e99cef464a027296cbf8eec3728fcd9a0528bf45e64888",
+    "verifier-a": "33b6fbb10482fef1a6aa51d300dac9f3e0d0c6a9967ab59b62eab49786a539ca",
+    "verifier-b": "7c0c363e6e474b16af5b09a056c9cddcc8eabda250304a1d495cff0d68d2fe36",
+    "review": "968157cdc8700eccfdcb356ccb6de48170e9729c60e481e79e36504beadbaaf0"
+   }
   }
  ]
 }
