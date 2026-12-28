@@ -14949,6 +14949,198 @@
     "verifier-b": "415a3b6fe17bfb470311b0e50927e32771d05f45bdb23b89f70a87257093277c",
     "review": "4b16c076ffef1d707ca553249b91727e1c5e52930da2a008bd32a8610a80519c"
    }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.dicgc.org.in/insured-banks; page states 'This List has been updated as on December 21, 2026' and lists 'Ahmednagar Dist. Central Co-Op. Bank Ltd' as a separate active insured bank from namesakes (Ahmednagar Merchants, Ahmednagar Shahar). Both verifiers confirm; identity anchored by apex adccbanknagar.bank.in and AHDC/AHMX IFSC prefixes.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched the bank's About Us page: 'Ahmednagar was registered on 3rd Oct 1957,under section 10 of the Bombay Sate Co-operative Act 1925'. History page gives the same 3 October 1957 registration date and No. 24910/1957; 1 May 1958 is the operational start. Both verifiers confirm the date.",
+   "value": "1957-10-03",
+   "requested_value": "1957-10-03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched Contact Us page: 'Head Office, Station Road, Ahilyanagar -414001 Maharashtra (India)'; About Us states headquarters at Ahmednagar (the former name of the district). Combined city/state value matches the official pages. Both verifiers confirm.",
+   "value": "Ahilyanagar (Ahmednagar), Maharashtra",
+   "requested_value": "Ahilyanagar (Ahmednagar), Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched official pages: Contact Us footer 'The Ahmednagar District Central Co-operative Bank Ltd.,Ahilyanagar.' and History heading 'The Ahmednagar District Central Co-operative Bank ltd.'; consistent with packet alias and DICGC abbreviation. Both verifiers confirm.",
+   "value": "The Ahmednagar District Central Co-operative Bank Ltd.",
+   "requested_value": "The Ahmednagar District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched Director Board page: 'Shri. Raosaheb Laxman Varpe' listed with designation 'Chief Executive Officer'; History officer table: '2014 to Till Date Shri. R. L. Varpe Chief Executive Officer'. Both verifiers confirm.",
+   "value": "Raosaheb Laxman Varpe",
+   "requested_value": "Raosaheb Laxman Varpe",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched About Us (registered under section 10 of the Bombay State Co-operative Act 1925) and Director Board page (board of representatives of Primary Agricultural Co-Operative Societies plus District Deputy Registrar); DICGC lists it among co-operative banks. Both verifiers confirm the enum 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched About Us (registered under the Bombay State Co-operative Act 1925, predecessor of Maharashtra Co-operative Societies Act 1960) and Director Board page showing the District Deputy Registrar, Co-Operative Societies, Ahmednagar on the board; Maharashtra registrar site confirms it is the registering authority for co-operative societies in the state. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
+  },
+  {
+   "at": "2026-12-28T23:18:44.356679+00:00",
+   "bank_id": "ahmednagar-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched History page: 'Registered No. 24910/1957.' The registration number is 24910. Both verifiers confirm.",
+   "value": "24910",
+   "requested_value": "24910",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bfdb283d",
+    "verifier_a": "verifiera-47f39cee",
+    "verifier_b": "verifierb-057740ee",
+    "reviewer": "review-0ff5a54b"
+   },
+   "bundle": "2026-12-28-231256-batch",
+   "bundle_hashes": {
+    "scout": "309de007f3b64e2231b8fca43190c126aa776f417580fa4fe5a41348b3dce8b5",
+    "verifier-a": "a612c98de0ef440300e235ba9802a6df81ec4668cb290ae48e9aac7b79f0451f",
+    "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
+    "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
+   }
   }
  ]
 }
