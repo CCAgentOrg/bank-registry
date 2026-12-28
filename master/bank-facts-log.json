@@ -3187,6 +3187,202 @@
     "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
     "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
    }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 Dec 2026) inspected directly lists 'Central Bank Of India' in the C block; both verifiers confirm and identity ties to the packet bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official bank Profile page inspected directly states 'Established in 1911, Central Bank of India was the first Indian commercial bank which was wholly owned and managed by Indians.' Both verifiers confirm; YYYY is appropriate as only the year is published.",
+   "value": "1911",
+   "requested_value": "1911",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "First Schedule reproduction of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 inspected directly maps 'The Central Bank of India Limited' to 'Central Bank of India'; ET history corroborates the pre-nationalisation name. Both verifiers confirm.",
+   "value": [
+    "The Central Bank of India Limited"
+   ],
+   "requested_value": [
+    "The Central Bank of India Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Nationalised Banks list inspected directly gives 'Central Bank of India Central Office Chander Mukhi, Nariman Point Mumbai - 400021 Maharashtra'; bank Contact Us page gives the same Nariman Point Mumbai address. Both verifiers confirm.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Nationalised Banks list and the bank's own RTI page inspected directly name 'Central Bank of India' as the constituted public sector bank; First Schedule identifies it as the corresponding new bank. Both verifiers confirm.",
+   "value": "Central Bank of India",
+   "requested_value": "Central Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official Board of Directors page fetched 2026-12-28 lists 'Shri Kalyan Kumar ... Managing Director & Chief Executive Officer' as Sr. No. 1. Both verifiers confirm; office-holder only.",
+   "value": "Kalyan Kumar",
+   "requested_value": "Kalyan Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank RTI page inspected directly states it is a Public Sector Bank and '93.08% of its shares are held by Govt. of India'; RBI lists it under Nationalised Banks. Enum 'government' fits; both verifiers confirm.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
+  },
+  {
+   "at": "2026-12-28T10:19:47.181089+00:00",
+   "bank_id": "central-bank-of-india",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank RTI page inspected directly shows Government of India holds 93.08% of shares, i.e. the controlling shareholder; both verifiers confirm the same value.",
+   "value": "Government of India",
+   "requested_value": "Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-38df6920",
+    "verifier_a": "verifiera-5be84644",
+    "verifier_b": "verifierb-03f0649b",
+    "reviewer": "review-c08ff9a0"
+   },
+   "bundle": "2026-12-28-101226-batch",
+   "bundle_hashes": {
+    "scout": "1161a04c822ca2d1d9d644bda3176adb5f80e25aaf747998be91462487f4718e",
+    "verifier-a": "5cd778cf6596d076a48e081550f72b60c06398b2999d9a88d3ea8f5a2d9021ea",
+    "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
+    "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
+   }
   }
  ]
 }
