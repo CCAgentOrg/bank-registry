@@ -8267,6 +8267,202 @@
     "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
     "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
    }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched the DICGC List of Insured Banks (updated 2026-12-21); it carries the distinct entry 'Industrial And Commercial Bank Of China Ltd.' (separate from 'Bank Of China Limited'). Identity matches the packet's ICBC bank_id / ICBK anchors.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the ICBC Investor Relations FAQ, which states 'Industrial and Commercial Bank of China was established on January 1, 1984', so the exact YYYY-MM-DD form is supported. This follows the established foreign-branch precedent of recording the founding date of the bank; the India branch licensing date is noted but not substituted.",
+   "value": "1984-01-01",
+   "requested_value": "1984-01-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The ICBC FAQ I fetched states that on October 28, 2005 the bank 'was renamed to INDUSTRIAL AND COMMERCIAL BANK OF CHINA LIMITED (ICBC)', directly supporting the pre-2005 name.",
+   "value": [
+    "Industrial and Commercial Bank of China"
+   ],
+   "requested_value": [
+    "Industrial and Commercial Bank of China"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The ICBC Investor Relations Contact Us page I fetched gives '55 Fuxingmennei Avenue, Beijing, China, Postal Code: 100140', supporting the registered/global head office, consistent with foreign-branch precedent.",
+   "value": "Beijing, China",
+   "requested_value": "Beijing, China",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the RBI 'Foreign Banks (Branch Mode)' list, entry 21 'Industrial and Commercial Bank of China Limited' at ONE BKC, Mumbai, and the official ICBC India contact page / Mumbai Branch statements use the same legal name with IFSC ICBK0000001 / SWIFT ICBKINBBXXX.",
+   "value": "Industrial and Commercial Bank of China Limited",
+   "requested_value": "Industrial and Commercial Bank of China Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched and text-extracted the FY2025-26 Mumbai Branch audited statements PDF; the signature block is 'Jun Jing, Chief Executive Officer, Place: Mumbai, Date: June 19, 2026', and the Key Management section names Mr. Jing Jun as Chief Executive Officer. Within the 365-day TTL.",
+   "value": "Jun Jing",
+   "requested_value": "Jun Jing",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. RBI lists the entity under 'Foreign Banks (Branch Mode)' and the fetched Crisil/PDF material describes it as the Indian branch operations; the schema help explicitly includes Indian branches under 'foreign'.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
+  },
+  {
+   "at": "2026-12-28T14:23:17.734931+00:00",
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The fetched Mumbai Branch audited statements state it is 'a branch of Industrial and Commercial Bank of China, which is incorporated in China with limited liability', and Crisil refers to support from ICBC; the parent banking group is the ICBC Limited entity matching legal_name.",
+   "value": "Industrial and Commercial Bank of China Limited",
+   "requested_value": "Industrial and Commercial Bank of China Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd20f382",
+    "verifier_a": "verifiera-ee933715",
+    "verifier_b": "verifierb-637e37b4",
+    "reviewer": "review-e294dcf3"
+   },
+   "bundle": "2026-12-28-141623-batch",
+   "bundle_hashes": {
+    "scout": "e82bcb579b363ca1e9ff01f734f029124a5320bdd158ff69b02bbd34b7e8622c",
+    "verifier-a": "09fd92b5077c20624976eb12335182ceaf7da7b5dbab9aee9fdc3af5326c7395",
+    "verifier-b": "6cd06ae03f8e91f0f6289677a4ca82c5922a16583ed705fa0e9cad9c20342dd0",
+    "review": "ce1687a4f1acb608f9dc278cdcf665f3636a1b9b35f62dc3baa5d8a73e7c66bd"
+   }
   }
  ]
 }
