@@ -7221,6 +7221,204 @@
     "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
     "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
    }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's own DICGC page ('IDBI Bank is registered with DICGC (DEPOSIT INSURANCE AND CREDIT GUARANTEE CORPORATION)') and the DICGC List of Insured Banks page, updated as on 21 December 2026, whose 'I' section contains the entry 'IDBI Bank Ltd'. Identity tied via apex idbi.bank.in and CIN L65190MH2004GOI148838. Both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page states IDBI was constituted under the Industrial Development Bank of India Act, 1964 and 'came into being on July 01, 1964, vide GoI notification dated June 22, 1964', with 'since July 1, 1964' branding. Exact date is published, satisfying the date_year rule. The successor company was incorporated 2004-09-27, which the bundle records in notes; both verifiers confirmed the 1964 founding date as the bank itself presents it.",
+   "value": "1964-07-01",
+   "requested_value": "1964-07-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same inspected About Us page: 'a new company under the name of Industrial Development Bank of India Limited (IDBI Ltd.) was incorporated ... on September 27, 2004', 'the name of the Bank was changed to IDBI Bank Ltd. with effect from May 07, 2008', and 'its predecessor entity - Industrial Development Bank of India'. Both names appear verbatim in the source. Both verifiers confirmed.",
+   "value": [
+    "Industrial Development Bank of India Limited",
+    "Industrial Development Bank of India"
+   ],
+   "requested_value": [
+    "Industrial Development Bank of India Limited",
+    "Industrial Development Bank of India"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Contact Us page: 'Registered Office: IDBI Bank Ltd. IDBI Tower, WTC Complex, Cuffe Parade, Colaba, Mumbai 400005.CIN:L65190MH2004GOI148838' — Mumbai address and MH-registered CIN matching the packet anchor. GLEIF LEI 335800UL1OJYBFEAPY30 corroborates city MUMBAI / region IN-MH. Both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record for CIN L65190MH2004GOI148838 / BIC IBKLINBBXXX carries the legal name 'IDBI BANK LIMITED'; the bank's Contact Us page and footer use 'IDBI Bank Ltd.'; the About Us page names 'IDBI Bank Limited' as the RBI private-sector-categorised entity. Identity anchors match the packet. Both verifiers confirmed.",
+   "value": "IDBI Bank Limited",
+   "requested_value": "IDBI Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About Us page fetched this run lists 'Mr. Rakesh Sharma' with designation 'Managing Director & CEO' in the board block. Public office-holder only, within scope. Both verifiers confirmed with identity_ok and the same designation on the same official page.",
+   "value": "Rakesh Sharma",
+   "requested_value": "Rakesh Sharma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About Us page quotes the DFS communication: 'keeping in view that the direct and indirect shareholding of GoI in IDBI Bank is over 97%', and records LIC's 51% acquisition with regulatory re-categorisation as a private sector bank only 'for regulatory purposes'. Press (Business Today, 28 Dec 2026) confirms the strategic sale still awaits regulatory clearances, so control has not transferred. Under the schema's 'who ultimately controls' test the enum value 'government' holds. Both verifiers confirmed and reasoned the same way.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
+  },
+  {
+   "at": "2026-12-28T13:54:56.280271+00:00",
+   "bank_id": "idbi-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About Us page supports both controllers: LIC 'acquiring 51% of the total paid-up equity share capital of the bank' (the Scout's 'LIC of India completed acquisition of 51% controlling stake' wording is not verbatim on the page, but the substance is present) and GoI direct+indirect holding 'over 97%'; Business Today describes the '60.78% stake held cumulatively by the Centre and Life Insurance Corporation (LIC)'. Both verifiers confirmed the same value; the only discrepancy is the quoted phrasing, not the fact.",
+   "value": "Government of India and Life Insurance Corporation of India (LIC)",
+   "requested_value": "Government of India and Life Insurance Corporation of India (LIC)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a010977a",
+    "verifier_a": "verifiera-386d8604",
+    "verifier_b": "verifierb-0bc8e52f",
+    "reviewer": "review-52a78ada"
+   },
+   "bundle": "2026-12-28-134813-batch",
+   "bundle_hashes": {
+    "scout": "c7e306eadb3bdd2357ba7cd6dabeec8d8943c446cd61430a4404fc8971486663",
+    "verifier-a": "f52a92ef4b5ad610b767ccf669af6791482253926fbd971eb5ab309eae9a28f7",
+    "verifier-b": "92764de9ab8d9ad1a4fe19791e66b553af932faf8b785eca51d4278fc60b0d87",
+    "review": "45e30814aef2567693509951fea109a2060b3a3770247b7297a9a98516900ff6"
+   }
   }
  ]
 }
