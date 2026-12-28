@@ -1,0 +1,357 @@
+{
+ "schema": 1,
+ "id": "j-p-morgan-chase-bank-n-a",
+ "updated_at": "2026-12-28T14:52:52.012558+00:00",
+ "facts": {
+  "dicgc_insured": {
+   "value": true,
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2027-12-28",
+   "sources": [
+    {
+     "url": "https://www.dicgc.org.in/insured-banks",
+     "publisher": "Deposit Insurance and Credit Guarantee Corporation",
+     "title": "List of Insured Banks",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "Jpmorgan Chase Bank, N. A.",
+     "snapshot": ""
+    },
+    {
+     "url": "https://www.jpmorgan.com/IN/en/about-us",
+     "publisher": "J.P. Morgan",
+     "title": "J.P. Morgan India | About us",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "JPMCB India is registered with DICGC",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "established": {
+   "value": "1824",
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2028-12-27",
+   "sources": [
+    {
+     "url": "https://banks.data.fdic.gov/api/institutions?filters=CERT:628&fields=NAME,CERT,ESTYMD,FORMERNAMES,HOLDING,ADDRESS,CITY,STNAME,RSSDHCR,NAMEHCR,FDICDBS,ACTIVE&limit=1",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "title": "FDIC BankFind API — institution record for FDIC Cert 628",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "\"ESTYMD\":\"01/01/1824\",\"NAME\":\"JPMorgan Chase Bank, National Association\",\"CERT\":628",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "former_names": {
+   "value": [
+    "Chemical Bank & Trust Company",
+    "Chemical Corn Exchange Bank",
+    "Chemical Bank New York Trust Company",
+    "Chemical Bank",
+    "The Chase Manhattan Bank",
+    "JPMorgan Chase Bank"
+   ],
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2031-12-27",
+   "sources": [
+    {
+     "url": "https://www.justice.gov/archive/enron/exhibit/05-23/BBC-0001/OCR/1041.001.TXT",
+     "publisher": "Federal Deposit Insurance Corporation (record filed via U.S. Department of Justice archive)",
+     "title": "Certificate of Proof of Insured Status — JPMorgan Chase Bank, National Association (FDIC Cert 628)",
+     "published_at": "2006-05-19",
+     "accessed_at": "2026-12-28",
+     "quote": "Former bank name ... JPMorgan Chase Bank ... Chase Manhattan Bank, The ... Chemical Bank ... Chemical Bank New York Trust Company ... Chemical Corn Exchange Bank ... Chemical Bank & Trust Company",
+     "snapshot": ""
+    },
+    {
+     "url": "https://banks.data.fdic.gov/api/institutions?filters=CERT:628&limit=1",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "title": "FDIC BankFind API — full institution record for FDIC Cert 628",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "\"PRIORNAME5\":\"Chemical Bank & Trust Company\",\"PRIORNAME6\":\"Chemical Corn Exchange Bank\" ... \"PRIORNAME1\":\"Chemical Bank New York Trust Company\",\"PRIORNAME2\":\"Chemical Bank\" ... \"PRIORNAME3\":\"The Chase Manhattan Bank\" ... \"PRIORNAME4\":\"JPMorgan Chase Bank\"",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "headquarters": {
+   "value": "Columbus, Ohio",
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2028-12-27",
+   "sources": [
+    {
+     "url": "https://banks.data.fdic.gov/api/institutions?filters=CERT:628&fields=NAME,CERT,ESTYMD,FORMERNAMES,HOLDING,ADDRESS,CITY,STNAME,RSSDHCR,NAMEHCR,FDICDBS,ACTIVE&limit=1",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "title": "FDIC BankFind API — institution record for FDIC Cert 628",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "\"CITY\":\"Columbus\",\"ADDRESS\":\"1111 Polaris Pkwy\",\"STNAME\":\"Ohio\",\"CERT\":628",
+     "snapshot": ""
+    },
+    {
+     "url": "https://www.justice.gov/archive/enron/exhibit/05-23/BBC-0001/OCR/1041.001.TXT",
+     "publisher": "Federal Deposit Insurance Corporation (record filed via U.S. Department of Justice archive)",
+     "title": "Certificate of Proof of Insured Status — JPMorgan Chase Bank, National Association (FDIC Cert 628)",
+     "published_at": "2006-05-19",
+     "accessed_at": "2026-12-28",
+     "quote": "JPMorgan Chase Bank, National Association, Columbus, Ohio",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "legal_name": {
+   "value": "JPMorgan Chase Bank, National Association",
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2028-12-27",
+   "sources": [
+    {
+     "url": "https://banks.data.fdic.gov/api/institutions?filters=CERT:628&fields=NAME,CERT,ESTYMD,FORMERNAMES,HOLDING,ADDRESS,CITY,STNAME,RSSDHCR,NAMEHCR,FDICDBS,ACTIVE&limit=1",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "title": "FDIC BankFind API — institution record for FDIC Cert 628",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "\"NAME\":\"JPMorgan Chase Bank, National Association\",\"CERT\":628",
+     "snapshot": ""
+    },
+    {
+     "url": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm",
+     "publisher": "Reserve Bank of India",
+     "title": "About Us - Foreign Banks (Branch Mode) - Address of Principle Branch",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "23 J.P. Morgan Chase Bank N.A. J.P Morgan Tower, Off. C.S.T Road Kalina, Santacruz (East) Mumbai – 400098 Maharashtra",
+     "snapshot": ""
+    },
+    {
+     "url": "https://www.jpmorgan.com/IN/en/about-us",
+     "publisher": "J.P. Morgan",
+     "title": "J.P. Morgan India | About us",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "JPMorgan Chase Bank N.A., Mumbai Branch",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "md_ceo": {
+   "value": "Pranav Chawda",
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2027-12-28",
+   "sources": [
+    {
+     "url": "https://www.jpmorgan.com/IN/en/about-us",
+     "publisher": "J.P. Morgan",
+     "title": "J.P. Morgan India | About us",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "Managing Director, GCB Head & Bank CEO ... Mr. Pranav Chawda",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "ownership": {
+   "value": "foreign",
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2028-12-27",
+   "sources": [
+    {
+     "url": "https://www.rbi.org.in/Scripts/AboutUsDisplay.aspx?pg=Foreign.htm",
+     "publisher": "Reserve Bank of India",
+     "title": "About Us - Foreign Banks (Branch Mode) - Address of Principle Branch",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "Foreign Banks (Branch Mode) - Address of Principle Branch ... 23 J.P. Morgan Chase Bank N.A. J.P Morgan Tower, Off. C.S.T Road Kalina, Santacruz (East) Mumbai – 400098 Maharashtra",
+     "snapshot": ""
+    },
+    {
+     "url": "https://www.jpmorgan.com/IN/en/about-us",
+     "publisher": "J.P. Morgan",
+     "title": "J.P. Morgan India | About us",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "JPMorgan Chase Bank N.A., Mumbai Branch",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  },
+  "parent_or_sponsor": {
+   "value": "JPMorgan Chase & Co.",
+   "basis": "independently-confirmed",
+   "as_of": "2026-12-28",
+   "reviewed_at": "2026-12-28",
+   "review_after": "2028-12-27",
+   "sources": [
+    {
+     "url": "https://banks.data.fdic.gov/api/institutions?filters=CERT:628&fields=NAME,CERT,ESTYMD,FORMERNAMES,HOLDING,ADDRESS,CITY,STNAME,RSSDHCR,NAMEHCR,FDICDBS,ACTIVE&limit=1",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "title": "FDIC BankFind API — institution record for FDIC Cert 628",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "\"NAMEHCR\":\"JPMORGAN CHASE&CO\",\"RSSDHCR\":\"1039502\"",
+     "snapshot": ""
+    },
+    {
+     "url": "https://www.jpmorgan.com/IN/en/about-us",
+     "publisher": "J.P. Morgan",
+     "title": "J.P. Morgan in India | About us",
+     "published_at": "",
+     "accessed_at": "2026-12-28",
+     "quote": "© JPMorgan Chase & Co. All rights reserved.",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2026-12-28-144714-batch",
+    "runs": {
+     "scout": "scout-bc65240a",
+     "verifier_a": "verifiera-84de5caa",
+     "verifier_b": "verifierb-ea5a7309",
+     "reviewer": "review-a3e6ed8f"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "cbaa6883241cd5ee9f19ed007515b56b246e934358c46e109f7731467c3b7acc",
+     "verifier-a": "59c39eef348481e7c9ea9b3b4107fd6099911e980fc3edf4739f7b019952f1bb",
+     "verifier-b": "1cd2b8798d6f7a473235a58e6655ec10beb32d092570751eac81e1b9ad73c5f7",
+     "review": "f2f64491839ee814ff21b681cfc69e69c56a4c384a8ae526c3b4529bb968fdb0"
+    }
+   },
+   "revision": 1
+  }
+ }
+}
