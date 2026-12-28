@@ -11187,6 +11187,178 @@
     "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
     "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
    }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched the DICGC page directly: it states 'This List has been updated as on December 21, 2026' and contains 'Punjab National Bank' under letter P (between 'Punjab Gramin Bank Kapurthala' and 'Purasawalkam Co-Operative Bank Ltd.,Vepery'). Identity tied by name and packet PSB/apex anchors.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I inspected the NSE-filed placement document: 'Our Bank was incorporated as Punjab National Bank Limited under the Indian Companies Act, 1882 (Act VI of 1882) in 1894' (year only). The exact day comes from the fetched Hindustan Times history: timeline '1894 PNB is incorporated on May 19, in Lahore.' and body 'incorporated in May 1894, but opened for business in April 1895' — reputable press for a pre-record historical event, consistent with the official year. Noted discrepancy: FY 2025-26 annual report BR section says 'Year of incorporation - Incorporated in 1895', read directly by me; this is a single boilerplate line contradicted by the statutory placement document and the bank's own history, so 1894 stands. Value matches the Scout claim exactly.",
+   "value": "1894-05-19",
+   "requested_value": "1894-05-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched placement document directly: 'Our Bank was incorporated as Punjab National Bank Limited under the Indian Companies Act, 1882 (Act VI of 1882) in 1894. Our Bank was constituted as Punjab National Bank under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 ... on July 19, 1969.' The former incorporated name belongs to the same entity.",
+   "value": [
+    "Punjab National Bank Limited"
+   ],
+   "requested_value": [
+    "Punjab National Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I read the FY 2025-26 annual report directly: '4. Registered office address- Punjab National Bank, Corporate Office, Plot No.4, Sector-10, Dwarka, New Delhi -110075'. Placement document also states 'Corporate Office: Plot No.4, Sector 10, Dwarka, New Delhi 110 075', and the Q2 FY27 transcript header gives 'Head Office Plot No.4 Sector 10, Dwarka, New Delhi-110075'. Dwarka, New Delhi is in Delhi; identity tied by pnb.bank.in correspondence address and CIN 'PUNB'.",
+   "value": "New Delhi, Delhi",
+   "requested_value": "New Delhi, Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I read the FY 2025-26 annual report: '2. Name of the Listed Entity- Punjab National Bank'; the placement document names 'Punjab National Bank (the \"Issuer\" or the \"Bank\")'; DICGC listed it as 'Punjab National Bank'. Same entity as the packet bank (IFSC PUNB, apex pnb.bank.in).",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the Q2 FY27 earnings-call transcript (filed 23 Oct 2026, call dated 16 Oct 2026): 'MANAGEMENT: MR. ASHOK CHANDRA – MANAGING DIRECTOR AND CHIEF EXECUTIVE OFFICER – PUNJAB NATIONAL BANK', and he speaks as MD. The FY 2025-26 annual report I read is signed '(Ashok Chandra) Managing Director & CEO'. Current within TTL (as_of 2026-10-16).",
+   "value": "Ashok Chandra",
+   "requested_value": "Ashok Chandra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
+  },
+  {
+   "at": "2026-12-28T19:05:05.102287+00:00",
+   "bank_id": "punjab-national-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I read the FY 2025-26 annual report shareholding table directly: '12.12 Shareholding and Distribution Pattern as on 31st March 2026: ... President of India 70.08'. The placement document states the bank was constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970, and the annual report describes itself as a public sector bank; controlling owner is the Government of India, matching enum 'government'.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9d3fa34",
+    "verifier_a": "verifiera-a882da39",
+    "verifier_b": "verifierb-6df6228d",
+    "reviewer": "review-dfff0706"
+   },
+   "bundle": "2026-12-28-183825-batch",
+   "bundle_hashes": {
+    "scout": "5d28c2af9a5da073c3d2f4d0dba75eb48f46fdcc27ef255b4ea977d1d8d6aa25",
+    "verifier-a": "b8715c929b621a7b538ade4f867b6116a3b9183be614796d231f1b61351d9fdb",
+    "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
+    "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
+   }
   }
  ]
 }
