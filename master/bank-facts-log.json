@@ -8099,6 +8099,174 @@
     "verifier-b": "99d6d4803424441633df2f38cbbac3bd1b097d5909e4b88a43e59b469d01746c",
     "review": "971d59cac7723934e7ca21164c928a99e159b06438f9c44ecfa039dc53acf5ad"
    }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official bank footer on indusind.bank.in states 'IndusInd Bank is registered with DICGC'; DICGC's list updated 2026-12-21 includes 'Indusind Bank Ltd' under Insured Banks. Both verifiers confirmed with the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's official About Us page says 'Established in 1994...' and Hinduja Group page states 'Established in 1994, IndusInd Bank was the first among the new-generation private banks'; CIN L65191PN1994PLC076333 corroborates the year. Both verifiers confirmed.",
+   "value": "1994",
+   "requested_value": "1994",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official registered-office footer and SEBI disclosure give 'IndusInd Bank Limited' with CIN L65191PN1994PLC076333; RBI's private-sector bank list also names 'IndusInd Bank Limited'. Both verifiers confirmed.",
+   "value": "IndusInd Bank Limited",
+   "requested_value": "IndusInd Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's official page lists Registered Office at 2401 Gen. Thimmayya Road (Cantonment), Pune-411 001, and RBI's list gives Pune – 411001 Maharashtra. Schema accepts registered office city/state. Both verifiers confirmed.",
+   "value": "Pune, Maharashtra",
+   "requested_value": "Pune, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Current official Board of Directors page lists 'MR. RAJIV ANAND (Managing Director & CEO)' and Committee of Whole-Time Directors names Rajiv Anand as MD and CEO; About Us milestone records his appointment effective 2025-08-25. Both verifiers confirmed.",
+   "value": "Rajiv Anand",
+   "requested_value": "Rajiv Anand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists IndusInd Bank Limited under Private Sector Banks – Indian Banks, and the bank's official page describes itself among private sector banks. Both verifiers confirmed.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
+  },
+  {
+   "at": "2026-12-28T14:16:05.595045+00:00",
+   "bank_id": "indusind-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Hinduja Group's official page says 'Promoted through the Hinduja Family conceived platform' and the bank's About Us page states it was established by a platform conceived and promoted by Srichand P Hinduja; both verifiers confirmed the same value. Identity tied by official domain, legal name and CIN.",
+   "value": "Hinduja Group",
+   "requested_value": "Hinduja Group",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22886353",
+    "verifier_a": "verifiera-f7145689",
+    "verifier_b": "verifierb-eac3c2a6",
+    "reviewer": "review-5a969919"
+   },
+   "bundle": "2026-12-28-141129-batch",
+   "bundle_hashes": {
+    "scout": "c2eef1a3c9ce4a4c4122eb735e8a05c6b8a48588057f1a50d259c3473fc9a5cd",
+    "verifier-a": "f5deb630a798792dd4f09212e9a9b15de317e617237727fb124133fc6817bc17",
+    "verifier-b": "ca307a26e47449e3cdf48b5f44b099ad9b3675a03b6ed04f1b9368354de23fca",
+    "review": "c1988aa08ebccc841830419b015b4e0c5c7cde94fd930899e2c39a5e6e675d06"
+   }
   }
  ]
 }
