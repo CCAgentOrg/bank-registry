@@ -13679,6 +13679,202 @@
     "verifier-b": "f2ae28e3896e466c2725749a577f0d7f56588a456fcfdbe3dbda3910a53fd4da",
     "review": "741e0ee3f619af11b55a1f2c57f4538f1e780f33fb79446c863f622a7e0015c8"
    }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched the bank's DICGC page, which states 'Union Bank of India is registered with DICGC', and the identity is tied to unionbankofindia.bank.in and the packet's Union Bank of India psb anchors.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched the official profile page, which states the bank 'was registered on November 11, 1919 as a limited company' and 'established on November 11, 1919, with its headquarters in Mumbai'. Date precision supported.",
+   "value": "1919-11-11",
+   "requested_value": "1919-11-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the official bank-hosted Placement Document via its text extraction and it states the undertaking of 'Union Bank of India Limited (a company incorporated under the Companies Act, 1913) was transferred to, and vested in the Bank with effect from July 19, 1969'. Identity tied by the document's Union Bank of India heading and UBIN0902217 IFSC.",
+   "value": [
+    "Union Bank of India Limited"
+   ],
+   "requested_value": [
+    "Union Bank of India Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official profile page states the registered and corporate headquarters is at Nariman Point, Mumbai, with address 'Union Bank Bhavan, 239, Vidhan Bhavan Marg, Nariman Point, Mumbai – 400 021, Maharashtra, India'.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The Placement Document heading and constitution clause read 'UNION BANK OF INDIA ... Union Bank of India (the \"Bank\") was constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 ... on July 19, 1969', and the official profile uses the same name.",
+   "value": "Union Bank of India",
+   "requested_value": "Union Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched the official List of Directors of the Board page, which lists 'Shri Asheesh Pandey – Managing Director and Chief Executive Officer'. Office-holder only.",
+   "value": "Asheesh Pandey",
+   "requested_value": "Asheesh Pandey",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official profile states 'Union Bank of India is one of the leading public sector banks of the country. The Bank is a listed entity, and the Government of India holds 74.76 percent in Bank's total paid-up capital.' Maps to enum value 'government'.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
+  },
+  {
+   "at": "2026-12-28T21:45:45.668912+00:00",
+   "bank_id": "union-bank-of-india",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official profile page states the Government of India holds 74.76 percent of paid-up capital; Government of India is the majority shareholder/promoter of this public sector bank.",
+   "value": "Government of India",
+   "requested_value": "Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18ac4c4c",
+    "verifier_a": "verifiera-be4c9e1e",
+    "verifier_b": "verifierb-76c1d41f",
+    "reviewer": "review-ce44479e"
+   },
+   "bundle": "2026-12-28-214202-batch",
+   "bundle_hashes": {
+    "scout": "b5a54d2b447a905731902de6de540ce1e4db49f3759c570916125af1d8ec292b",
+    "verifier-a": "1c64157312ef43e3093a9debfd5f3134651172329e02b85f30e3ef03aa2b7bb6",
+    "verifier-b": "219b62730264114bbb0e2d62cebabcf5b79bab3648acd3a0746aa977f90075af",
+    "review": "4ac4dec7d899132bcd6b31ec0471f8f4a0bfa22b83bb360e3b44fccb035e6cdc"
+   }
   }
  ]
 }
