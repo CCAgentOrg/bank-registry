@@ -9547,6 +9547,180 @@
     "verifier-b": "c005bbdcad202a95deb1c9a0614b34618b2087671dec3641aa9cf7fd0e987563",
     "review": "1142aa92132c71891ee80e50b2d196325c2c7e434a428b1a1ee3faf14e7935b5"
    }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of DICGC List of Insured Banks (page header 'This List has been updated as on December 21, 2026') shows 'Kotak Mahindra Bank Ltd.' in the K section; kotak.bank.in footer states 'We are registered with DICGC'. Both verifiers confirm; identity tied by name and packet apex kotak.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kotak.bank.in investor-info page registration table reads 'Date of Incorporation: | 21st November 1985' alongside Name 'Kotak Mahindra Bank Limited' and CIN L65110MH1985PLC038137. Both verifiers confirm the same exact date.",
+   "value": "1985-11-21",
+   "requested_value": "1985-11-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kotak.bank.in About Us page says 'From launching Kotak Mahindra Finance Ltd. in 1985' and the 1985 timeline entry reads 'Established Kotak Capital Management Finance Ltd focused on Bill Discounting'; the 2003 entry records Kotak Mahindra Finance Ltd converting into a commercial bank. Both verifiers confirm both names.",
+   "value": [
+    "Kotak Mahindra Finance Ltd",
+    "Kotak Capital Management Finance Ltd"
+   ],
+   "requested_value": [
+    "Kotak Mahindra Finance Ltd",
+    "Kotak Capital Management Finance Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched investor-info page gives Registered Office '27BKC, C 27, G Block, Bandra Kurla Complex, Bandra (E), Mumbai - 400051' and CIN state code MH; Mumbai is in Maharashtra. Both verifiers confirm.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched investor-info registration table reads 'Name: | Kotak Mahindra Bank Limited' with CIN L65110MH1985PLC038137 and Mumbai registered office; matches packet name and apex kotak.bank.in. Both verifiers confirm.",
+   "value": "Kotak Mahindra Bank Limited",
+   "requested_value": "Kotak Mahindra Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kotak.bank.in About Us Executive Leadership section states 'Ashok Vaswani is the Managing Director & CEO of Kotak Mahindra Bank.' Both verifiers confirm on the same official page.",
+   "value": "Ashok Vaswani",
+   "requested_value": "Ashok Vaswani",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
+  },
+  {
+   "at": "2026-12-28T16:47:11.038365+00:00",
+   "bank_id": "kotak-mahindra-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kotak.bank.in About Us milestone reads 'Became first scheduled private sector bank to receive approvals from GOI...'; investor-info page shows BSE scrip 500247 / NSE KOTAKBANK listing with no government ownership indicated. Both verifiers confirm the private classification.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d216dd40",
+    "verifier_a": "verifiera-198960c1",
+    "verifier_b": "verifierb-c145e36a",
+    "reviewer": "review-946d99ac"
+   },
+   "bundle": "2026-12-28-164306-batch",
+   "bundle_hashes": {
+    "scout": "b80c1b403149ad982023a7c960f5479edb15bd21a5c4e74973dfb11675f7d856",
+    "verifier-a": "e83614f9a669e5b6e5f5d2bc1d72a31283f52f57c4d707252786f602c3b4689c",
+    "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
+    "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
+   }
   }
  ]
 }
