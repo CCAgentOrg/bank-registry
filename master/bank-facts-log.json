@@ -14585,6 +14585,174 @@
     "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
     "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
    }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I inspected DICGC's FAQ ('At present all co-operative banks are covered by the DICGC') and the current insured-banks list (updated 2026-12-21), which carries 'Adilabad Jilla Kendra Sahakari Bank Ltd.', the Telugu rendering of this DCCB; identity is tied via the packet apex adilabaddccb.bank.in and official site.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the bank's About page, which states it 'was established in the year 21-11-1941'; the 1956 cooperative-database date is a separate registration date, not a contradiction.",
+   "value": "1941-11-21",
+   "requested_value": "1941-11-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the bank's About page ('with its head quarters at Adilabad', 'one of the pioneering institutions in the State of Telangana') and its office address 'Cinema Road, Hameedpura, Adilabad – 504001 ( T.S )'.",
+   "value": "Adilabad, Telangana",
+   "requested_value": "Adilabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The bank's official About page and site header use exactly 'The Adilabad District Co-operative Central Bank Ltd.'; minor registry punctuation variants do not contradict the official legal-name form.",
+   "value": "The Adilabad District Co-operative Central Bank Ltd.",
+   "requested_value": "The Adilabad District Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the bank's current Senior Officers page, which lists 'Sri. Chandi Vishweshwar Rodda | Chief Executive Officer' and identifies E Surya Prakash as General Manager; the older NAFSCOB snippet naming Surya Prakash as CEO (I/C) is superseded by the bank's own current page and was not a fetched primary source.",
+   "value": "Chandi Vishweshwar Rodda",
+   "requested_value": "Chandi Vishweshwar Rodda",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I inspected the official About page and DICGC FAQ; the entity is a registered District Co-operative Central Bank ('Co-operative Central Bank Ltd.') and DICGC classifies it as a Central cooperative bank, supporting the cooperative enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
+  },
+  {
+   "at": "2026-12-28T22:54:01.222631+00:00",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. DICGC's FAQ (inspected directly) identifies the 'Registrar of Cooperative Societies of the State / Union Territory' for State/Central/Primary cooperative banks, and the bank's official site establishes it operates in the State of Telangana; the Scout's cooperatives.gov.in registration entry (Telangana, 29/10/1956) was unreachable on direct fetch but is not contradicted.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3994679",
+    "verifier_a": "verifiera-2c7ce4cc",
+    "verifier_b": "verifierb-35166478",
+    "reviewer": "review-d0e819ac"
+   },
+   "bundle": "2026-12-28-223401-batch",
+   "bundle_hashes": {
+    "scout": "b63c359a42e59f5ebdf18c127a814b299c4bf61a8a7ddcb92458c7537bbab7b3",
+    "verifier-a": "b1b66bdf84013fff7f9f81d63edc94ccd6e7b4074bdb7640e6dff3a3f71461b7",
+    "verifier-b": "0bf6d4c3c6bb3da854d5f80b7c726b1e72a44d006f3ef9b80fb138601ab451bd",
+    "review": "31ff142b090d33105eb62aa8be66dd33cfc0abba744dc0e941929ab86fcce1e5"
+   }
   }
  ]
 }
