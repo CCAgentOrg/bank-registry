@@ -12457,6 +12457,174 @@
     "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
     "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
    }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity anchored to sbi.bank.in (SBIN). Both verifiers confirmed; I inspected DICGC's List of Insured Banks (updated 21 Dec 2026), which names State Bank Of India, and SBI's own DICGC page stating it is registered with DICGC.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched SBI's About Us page directly, which states an Act was passed in Parliament in May 1955 and the State Bank of India was constituted on 1 July 1955.",
+   "value": "1955-07-01",
+   "requested_value": "1955-07-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched RBI's Banks in India directory listing State Bank of India, Corporate Centre, State Bank Bhavan, Madame Cama Road, Nariman Point, Mumbai - 400021, Maharashtra, and SBI's Corporate Centre page gives the same Mumbai, Maharashtra address.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; RBI's Banks in India and SBI's About Us page (which calls it a Public Sector statutory body) both give the name State Bank of India.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched SBI's Board of Directors page (last updated 30-06-2026) listing Shri Challa Sreenivasulu Setty as Chairman, and the Corporate Centre page listing him as Chairman, State Bank of India. SBI's chief executive office is the Chairman.",
+   "value": "Challa Sreenivasulu Setty",
+   "requested_value": "Challa Sreenivasulu Setty",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched RBI's Appendix Table IV.10 shareholding pattern (end-March 2025), which lists State Bank of India under Public Sector Banks with 57.0% Government resident shareholding, and SBI's About Us describes it as a Public Sector statutory body. Enum value 'government' is supported.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
+  },
+  {
+   "at": "2026-12-28T21:03:46.408854+00:00",
+   "bank_id": "state-bank-of-india",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirmed the value and Verifier B abstained (not a rejection). Field is optional for psb. I inspected RBI's Appendix Table IV.10, which shows the Government of India as the majority shareholder (57.0%) of this Public Sector Bank, and RBI's Banks in India lists it under SBI & Nationalised Banks. The Scout's historical quotes were weak, but the RBI shareholding source supports Government of India as controlling state owner. Verifier B's abstention is noted; no verifier rejected the claim.",
+   "value": "Government of India",
+   "requested_value": "Government of India",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-6ea120a8",
+    "verifier_a": "verifiera-ab725971",
+    "verifier_b": "verifierb-094b29da",
+    "reviewer": "review-ca2a4beb"
+   },
+   "bundle": "2026-12-28-205913-batch",
+   "bundle_hashes": {
+    "scout": "3989b701d3bb4d3b6f0486f2e6aad90ed9d1200659fb0a35b5b2102473be4dda",
+    "verifier-a": "1759b05c7ca755aebcd1dbf6bbc7dce83e572afc9958d4d06cd592b03b1143c1",
+    "verifier-b": "5f11e347f6d5843c6a870e68dda3a3a5989df743cc37fcc76bb3d8f28b654028",
+    "review": "2bb37d49f9958b68e7706c57e88bae62215d1b3feb9977130b55492b9a19a3c5"
+   }
   }
  ]
 }
