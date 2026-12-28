@@ -1241,6 +1241,202 @@
     "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
     "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
    }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched RBI's Foreign Banks (Branch Mode) list (item 4: 'Bank of America, National Association') and FDIC CERT 3510 ('NAME':'Bank of America, National Association'), matching the packet IFSC prefix BOFA and apexes.",
+   "value": "Bank of America, National Association",
+   "requested_value": "Bank of America, National Association",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my FDIC CERT 3510 fetch shows ESTYMD 10/17/1904 for the same legal entity. The 1964 India office opening is a separate event and correctly not substituted.",
+   "value": "1904-10-17",
+   "requested_value": "1904-10-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my FDIC CERT 3510 fetch shows PRIORNAME1 'Bank of America National Trust and Savings Association', corroborated by the OCC interpretive letter cited in the bundle.",
+   "value": [
+    "Bank of America National Trust and Savings Association"
+   ],
+   "requested_value": [
+    "Bank of America National Trust and Savings Association"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my FDIC CERT 3510 fetch shows ADDRESS 100 N Tryon St, CITY Charlotte, STNAME North Carolina. The legal entity's headquarters is correctly used (the Mumbai corporate office is recorded in the notes, not substituted).",
+   "value": "Charlotte, North Carolina",
+   "requested_value": "Charlotte, North Carolina",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of business.bofa.com/in/en/about-us.html shows 'Vikram Sahu | India Country Executive' (India head, in scope per field help). Verifier A also quotes the FY2025-26 India-branch statements naming him CEO w.e.f. 25 October 2025; no conflicting value.",
+   "value": "Vikram Sahu",
+   "requested_value": "Vikram Sahu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of RBI's Foreign Banks (Branch Mode) list places the bank as a branch-mode foreign bank, and the official India site describes operations through Bank of America, N.A. (US-incorporated).",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my FDIC CERT 3510 fetch shows NAMEHCR 'BANK OF AMERICA CORP' (RSSDHCR 1073757) and the official India page states activities are performed by banking affiliates of Bank of America Corporation, including Bank of America, N.A.",
+   "value": "Bank of America Corporation",
+   "requested_value": "Bank of America Corporation",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
+  },
+  {
+   "at": "2026-12-28T06:05:34.445139+00:00",
+   "bank_id": "bank-of-america-national-association",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of DICGC's List of Insured Banks (updated 21 December 2026) lists 'Bank Of America , National Association.' and the bundle cites the bank's India deposit policy confirming DICGC coverage subject to limits.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-99750f16",
+    "verifier_a": "verifiera-a99b1f8d",
+    "verifier_b": "verifierb-092920c1",
+    "reviewer": "review-f76afa55"
+   },
+   "bundle": "2026-12-28-054214-batch",
+   "bundle_hashes": {
+    "scout": "bb1aa0bdaed4c18f33e5ccf45053e7e98080c0461a4ab615ac37059adb5cc880",
+    "verifier-a": "d33aaa4effc5b36fb94c698cc6b178cca0e9f76a050742a25da5362029f0e699",
+    "verifier-b": "ec461b9f86bca2973c1d68ee7e0174f9ebaa357daffae1d5c7b0ab39d3659d2c",
+    "review": "882c68766751a3fad2ed9fcac999fa262c73e39eafa0a7d46eaec2193237d988"
+   }
   }
  ]
 }
