@@ -7049,6 +7049,178 @@
     "verifier-b": "bc1faede2d66e2dc93c1421aae6847fc619c473bbb2458e385e2c8ca413664a3",
     "review": "4fb01428eb6789082306bb7d987274e6470b2a1496acd5d091ed69ab6dbdac31"
    }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed against the DICGC list of insured banks (updated December 21, 2026) showing ICICI Bank Limited; I inspected the bank's own site footer at icici.bank.in, which states 'ICICI Bank Ltd. is registered with Deposit Insurance and Credit Guarantee Corporation (DICGC)'. Identity tied to packet domain icici.bank.in and legal name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I inspected the Registrar of Companies, Gujarat certificate at SEC EDGAR, which states the company 'was originally incorporated on 05/01/1994 under the Companies Act, 1956 and under the name ICICI BANKING CORPORATION LIMITED' (DD/MM/YYYY = 1994-01-05). Both verifiers independently confirmed; the bank's Integrated Report timeline corroborates 'Registered ICICI Banking Corporation on January 5'.",
+   "value": "1994-01-05",
+   "requested_value": "1994-01-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The SEC-filed RoC certificate I fetched records the same entity, 'IN THE MATTER OF ICICI BANKING CORPORATION LIMITED', changed by certificate dated 10/09/1999 to 'ICICI BANK LIMITED'. Both verifiers confirmed the single prior legal name.",
+   "value": [
+    "ICICI Banking Corporation Limited"
+   ],
+   "requested_value": [
+    "ICICI Banking Corporation Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I inspected ICICI Bank's Form 6-K (May 22, 2026), which gives 'ICICI Bank Towers, Bandra-Kurla Complex, Mumbai, India 400 051 (Address of principal executive office)'; the bank's disclaimer page and RBI Banks in India list place the registered office at Vadodara, Gujarat, but the schema help accepts either headquarters or registered office and the claimed value is the corporate head office. Both verifiers independently confirmed the same value.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Form 6-K I fetched names the registrant 'ICICI Bank Limited', and the RoC certificate I fetched records the change 'to ICICI BANK LIMITED'. Both verifiers independently confirmed; identity anchored by packet IFSC ICIC and domain icici.bank.in.",
+   "value": "ICICI Bank Limited",
+   "requested_value": "ICICI Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Form 6-K I fetched states 'RBI has, vide its letter dated May 22, 2026, approved the re-appointment of Mr. Sandeep Bakhshi for a period of two years from October 4, 2026', making him current as of 2026-12-28; both verifiers also cite his official ICICI Bank board profile confirming MD & CEO since October 15, 2018.",
+   "value": "Sandeep Bakhshi",
+   "requested_value": "Sandeep Bakhshi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
+  },
+  {
+   "at": "2026-12-28T13:47:56.148497+00:00",
+   "bank_id": "icici-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I inspected ICICI Bank's Integrated Report 2025 page, which describes the bank as 'a new-age private sector bank'; both verifiers independently confirmed against the RBI Banks in India listing under 'Private Sector Banks – Indian Banks' and the same report, matching the packet category 'private'.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0ef6c90f",
+    "verifier_a": "verifiera-b4b4ad68",
+    "verifier_b": "verifierb-b0e6d803",
+    "reviewer": "review-2b290b6d"
+   },
+   "bundle": "2026-12-28-134245-batch",
+   "bundle_hashes": {
+    "scout": "5ad71441e76b05230031588ea4d983676614444b1238443cf43d7e97663b5948",
+    "verifier-a": "932c48d125dc7048c6494a3422f595990da677343eec7bf00c6a79eed850c9de",
+    "verifier-b": "fdedc72489599259153220fd22743a9e3f1a3a49264c60e53958a8d53acc2169",
+    "review": "c0619d975fb4909b460049714eb5faf07326fbab8826adb717e83c1049b32eb1"
+   }
   }
  ]
 }
