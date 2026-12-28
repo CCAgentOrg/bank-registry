@@ -1941,6 +1941,178 @@
     "verifier-b": "d845559edd8135682667483ebe214ed98888e4b0c9640e36cf9c33a3b20bd7a5",
     "review": "3b3bb4d2773cc576f2695d412b33868c847f6238422e6ddd1277e845a44c74c5"
    }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI 'Foreign Banks (Branch Mode) - Address of Principle Branch' (page footer 'Website last updated date: Dec 28, 2026'), entry 8 'Bank of China Limited', 4th Floor, 4th North Avenue, Maker Maxcity, BKC, Mumbai, matching the packet apex www.bankofchina.com; DICGC List of Insured Banks (updated December 21, 2026) also lists 'Bank Of China Limited'. Both verifiers independently confirmed the same value.",
+   "value": "Bank of China Limited",
+   "requested_value": "Bank of China Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's official introduction page I fetched states 'Formally established in February 1912' and no day is published, so the YYYY shape is right for date_year. Registry convention for branch-mode foreign banks records the institution's own establishment year (e.g. Bank of Ceylon 1939-08-01, Bank of Bahrain and Kuwait 1971). Both verifiers confirmed.",
+   "value": "1912",
+   "requested_value": "1912",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's history page I fetched states 'Bank of China was wholly restructured into a joint stock commercial bank controlled by the State from a wholly state-owned commercial bank, and its name was changed into Bank of China Limited, or Bank of China for short', and that the present entity was established in Beijing on August 26, 2004. Both verifiers confirmed.",
+   "value": [
+    "Bank of China"
+   ],
+   "requested_value": [
+    "Bank of China"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's official Domestic Branches page I fetched lists 'HEAD OFFICE 1 FUXINGMEN NEI DAJIE, BEIJING, CHINA SWIFT:BKCHCNBJ'. Consistent with registry peers where branch-mode foreign banks record the parent's head office (Bank of Ceylon -> Colombo, Sri Lanka; BBK -> Manama, Bahrain); the India principal branch is in Mumbai per RBI. Both verifiers confirmed.",
+   "value": "Beijing, China",
+   "requested_value": "Beijing, China",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI's live Foreign Banks (Branch Mode) list I fetched carries Bank of China Limited at entry 8 (Mumbai principal branch), and the India site I fetched confirms 'Bank of China has commenced its business in India by launching the first branch in Mumbai in June 2019' as 'Bank of China Ltd India Branch'. The schema enum value 'foreign' applies. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The India operation is a branch of the PRC-incorporated Bank of China Limited (RBI Foreign Banks (Branch Mode) list; India site 'Bank of China Ltd India Branch'); the 2004 restructuring page names Central Huijin Investment Ltd. only as the State's equity holder, not a banking-group parent. Self-named parent matches peer convention (Bank of Ceylon -> Bank of Ceylon; BBK -> Bank of Bahrain and Kuwait B.S.C.). Both verifiers confirmed.",
+   "value": "Bank of China Limited",
+   "requested_value": "Bank of China Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
+  },
+  {
+   "at": "2026-12-28T08:53:49.589061+00:00",
+   "bank_id": "bank-of-china-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks, which states 'This List has been updated as on December 21, 2026', and the entry 'Bank Of China Limited' appears under letter B, matching the RBI-listed foreign bank branch. Both verifiers independently confirmed. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8af93d2e",
+    "verifier_a": "verifiera-dcc53ac6",
+    "verifier_b": "verifierb-93252574",
+    "reviewer": "review-7c30ae06"
+   },
+   "bundle": "2026-12-28-084426-batch",
+   "bundle_hashes": {
+    "scout": "7d3704553b4162a9d92bc13ae762f68386ee1c5a733aeecc9659aa0392c2734a",
+    "verifier-a": "ebdeab41aeffc649fffa2ec45e02bac9bd3c5c304945fb35c2fd132bb693189d",
+    "verifier-b": "89af19d6fba44d9d109179be01ab63c0e8d92279c1d33cbc98e08fbdb319f5bf",
+    "review": "4ce250b4c94fa4b3f36ceb282c9c4db62e3615d20a24274504b84d24a743e94f"
+   }
   }
  ]
 }
