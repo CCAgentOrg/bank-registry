@@ -146,6 +146,10 @@ python3 scripts/fact_batch.py --bank hdfc-bank-limited --commit
 python3 scripts/fact_batch.py --fields headquarters,dicgc_insured --limit 3 --commit
 ```
 
+The batch processes the documented rollout waves (commercial/urban banks, then
+RRBs/SCBs/DCCBs, then scheduled and non-scheduled UCBs); changed-source and
+stale facts always sort first. `--bank` overrides that order.
+
 Each bank run is isolated: an agent error or invalid bundle marks that bank
 `failed` in state and the loop moves on (default stop after 5 consecutive
 failures); a failure only commits nothing and leaves the sealed outputs for

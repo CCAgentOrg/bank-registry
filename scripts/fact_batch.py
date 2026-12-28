@@ -53,6 +53,13 @@ GIT_IDENTITY = [
     "-c", "user.name=Zo bot",
     "-c", "user.email=cashlessconsumer@zo.computer",
 ]
+# Documented rollout waves: commercial/urban banks first, then RRB/SCB/DCCB,
+# then scheduled and non-scheduled UCBs. Changed/stale rows still sort first.
+WAVE_PRIORITY = {
+    "psb": 0, "private": 0, "foreign": 0, "sfb": 0, "pb": 0, "lab": 0,
+    "rrb": 1, "scb": 1, "dccb": 1,
+    "ucb-s": 2, "ucb-o": 3,
+}
 
 
 class BatchStop(RuntimeError):
@@ -270,7 +277,17 @@ def build_candidates(args, state, rows):
                 break
         return candidates
 
-    for row in rows:
+    ordered = sorted(
+        rows,
+        key=lambda r: (
+            0 if r.get("changed_fields") else 1,
+            0 if r.get("stale_fields") else 1,
+            WAVE_PRIORITY.get(r.get("category", ""), 2),
+            (r.get("name") or r["bank_id"]).lower(),
+            r["bank_id"],
+        ),
+    )
+    for row in ordered:
         bid = row["bank_id"]
         if bid in attempted_run:
             continue
