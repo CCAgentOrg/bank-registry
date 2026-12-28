@@ -10257,6 +10257,204 @@
     "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
     "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
    }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the DICGC List of Insured Banks (updated 21 Dec 2026) and found 'Mufg Bank, Ltd'; the DICGC FAQ covers branches of foreign banks in India and MUFG's Mumbai branch page states registration with DICGC. Both verifiers confirmed. Identity anchored to RBI Foreign Banks (Branch Mode) entry 29.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected MUFG Bank's company profile directly; it states 'Date of Establishment August 15, 1919' for Company Name 'MUFG Bank, Ltd.'. Both verifiers confirmed; matches foreign-bank precedent of recording the bank's declared establishment date.",
+   "value": "1919-08-15",
+   "requested_value": "1919-08-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched both RBI Second Schedule notifications: Id=11301 (14 Jun 2018) changes 'The Bank of Tokyo-Mitsubishi UFJ, Ltd.' to 'MUFG Bank, Ltd.' and Id=2784 (17 Mar 2006) changes 'The Bank of Tokyo - Mitsubishi, Ltd' to 'The Bank of Tokyo - Mitsubishi UFJ, Ltd' effective 1 Jan 2006. Both verifiers confirmed the same list.",
+   "value": [
+    "The Bank of Tokyo-Mitsubishi UFJ, Ltd.",
+    "The Bank of Tokyo-Mitsubishi, Ltd."
+   ],
+   "requested_value": [
+    "The Bank of Tokyo-Mitsubishi UFJ, Ltd.",
+    "The Bank of Tokyo-Mitsubishi, Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the company profile: 'Head Office 1-4-5, Marunouchi, Chiyoda-ku, Tokyo, Japan'. Matches registry convention for foreign-bank branches (e.g. Mizuho 'Tokyo, Japan'); India operations are branches. Both verifiers confirmed.",
+   "value": "Tokyo, Japan",
+   "requested_value": "Tokyo, Japan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Company profile gives 'Company Name MUFG Bank, Ltd.' and fetched RBI Foreign Banks (Branch Mode) list entry 29 reads 'MUFG Bank, Ltd.' at Inspire BKC, Mumbai, matching packet anchor BOTM/mufg.bank.in. Both verifiers confirmed.",
+   "value": "MUFG Bank, Ltd.",
+   "requested_value": "MUFG Bank, Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected MUFG's official 'Invested in India' page: 'Takuya Senoo, Regional Executive for India and Sri Lanka, MUFG Bank', the India head office-holder allowed by field help. Both verifiers confirmed; verifier B additionally cites a 27 Jul 2026 MUFG news release naming him 'CEO for India, MUFG Bank' (the PDF was not fetchable in this session, but the official India page independently supports the Indian-head role, and the global President & CEO Masakazu Osawa is not the applicable India office-holder).",
+   "value": "Takuya Senoo",
+   "requested_value": "Takuya Senoo",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI's 'Foreign Banks (Branch Mode)' list showing 'MUFG Bank, Ltd.' at Inspire BKC, Mumbai; company profile shows Tokyo head office and stock held by Mitsubishi UFJ Financial Group, Inc. 'foreign' is the correct schema enum. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
+  },
+  {
+   "at": "2026-12-28T17:09:42.634403+00:00",
+   "bank_id": "mufg-bank-ltd",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected company profile: 'Stock Holder Mitsubishi UFJ Financial Group, Inc.'; MUFG Bank is the group's core commercial banking subsidiary and the foreign-bank parent group. Both verifiers confirmed.",
+   "value": "Mitsubishi UFJ Financial Group, Inc.",
+   "requested_value": "Mitsubishi UFJ Financial Group, Inc.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53e945e3",
+    "verifier_a": "verifiera-85ac42d3",
+    "verifier_b": "verifierb-f3256b19",
+    "reviewer": "review-eaa492ce"
+   },
+   "bundle": "2026-12-28-170530-batch",
+   "bundle_hashes": {
+    "scout": "b428b95330eb18eb106a5a73cac2bb71422b0b552061f765d5319c3addb87aef",
+    "verifier-a": "851fc1966e1c942bff8966873ee117c29f3aabe76489df35bdc1d55f94617380",
+    "verifier-b": "ba236946e31c4c8ec3321cdbf4c69342e1cf26024112b8ec3d42c490d75ae63a",
+    "review": "03b114272972dc0e8bb1a0ad99f79addd8e478c212d248f15f3362af8529ad24"
+   }
   }
  ]
 }
