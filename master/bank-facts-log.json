@@ -562,6 +562,177 @@
     "verifier-b": "4a050f06fc5381df01c2740ea3f1b75a5f767f5e1a56a5fc447a7dd235d6d2ec",
     "review": "6f36414bb7d560904b75c1453f772dfb7fd2cbdcb46f831cc83e408fbc0b5cd2"
    }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.au.bank.in/about-us (the packet apex/website au.bank.in) and read the site footer 'Registered with DICGC'. Identity is tied by packet apex, the RBI Banks in India listing for 'Au Small Finance Bank Limited', and the '© Copyright AU Small Finance Bank Limited' line on the same page.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://www.au.bank.in/about-us carries 'Founded in 1996 by Mr. Sanjay Agarwal ... began as a vehicle finance company in Jaipur, Rajasthan ... In April 2017, AU commenced its banking journey', and https://www.au.bank.in/au-journey states 'Mr. Sanjay Agarwal founded Au Financiers (India) Private Limited in 1996'. Only the year is published, so YYYY is the correct precision; identity tied to the same apex and name.",
+   "value": "1996",
+   "requested_value": "1996",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "former_names",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers reject the claim and the reject is about this same bank (both set identity_ok=true; neither checked a namesake), so it is a hard block and cannot be accepted. I confirmed the reason on https://www.au.bank.in/au-journey: 'Merger of Fincare Small Finance Bank into AU came into effect on 1st April, 2024', i.e. Fincare SFB was a separate transferor bank amalgamated into AU SFB, not a previous name of this entity; and the same page documents prior names the Scout list omits: 'Originally incorporated as L.N Finco Gems Private Limited, the company was renamed to Au Financiers in 2005'. The list is both over-inclusive and incomplete; a fresh bundle with a corrected list is needed (no new value invented here).",
+   "value": null,
+   "requested_value": [
+    "Au Financiers (India) Limited",
+    "Fincare Small Finance Bank Ltd"
+   ],
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.rbi.org.in/commonman/english/scripts/banksinindia.aspx and read under Small Finance Banks (SFBs): '24 Au Small Finance Bank Limited, 19-A, Dhuleshwar Garden Ajmer Road, Jaipur – 302001, Rajasthan'. Matches the packet bank name and category; city/state shape is correct.",
+   "value": "Jaipur, Rajasthan",
+   "requested_value": "Jaipur, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The RBI Banks in India page I fetched lists the bank as 'Au Small Finance Bank Limited' and the bank's own about-us page footer reads '© Copyright AU Small Finance Bank Limited'; 'AU Small Finance Bank' / 'AU Bank' is only the trading form.",
+   "value": "AU Small Finance Bank Limited",
+   "requested_value": "AU Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The au.bank.in/about-us page I fetched states 'Mr. Sanjay Agarwal is the Founder, MD & CEO of AU Small Finance Bank', and the same page carries 2026-dated content, so it is a current presentation of the incumbent office-holder. Office-holder only, no other personal detail.",
+   "value": "Sanjay Agarwal",
+   "requested_value": "Sanjay Agarwal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
+  },
+  {
+   "at": "2026-12-28T04:36:20.345194+00:00",
+   "bank_id": "au-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the RBI Banks in India page, where 'Au Small Finance Bank Limited' is listed in the 'Private Sector Banks – Indian Banks' section under Small Finance Banks (SFBs), and the bank's own site characterises itself as a private sector bank, not a government bank. No government, co-operative, foreign or joint ownership appears in any inspected source.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d8bd6b76",
+    "verifier_a": "verifiera-16971785",
+    "verifier_b": "verifierb-769f180c",
+    "reviewer": "review-94265bf3"
+   },
+   "bundle": "2026-12-28-041311-batch",
+   "bundle_hashes": {
+    "scout": "9d3121ff319c7269c7585fe03e86c6f8bd8fe3baf0590bda8b7fd88e9ea8dbd4",
+    "verifier-a": "c21b11b844131087a5e5bfd02d31bfb5dc40886e5c2cdc17016849a9f69b3349",
+    "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
+    "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
+   }
   }
  ]
 }
