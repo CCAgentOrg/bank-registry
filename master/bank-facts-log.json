@@ -5969,6 +5969,184 @@
     "verifier-b": "9bcb32975f96b891958f4db845865edf5df9a61a215bec0bf0c4e48608607b4a",
     "review": "67d7ac5ee4912d4558a51a4f602a9fc6586a27adfeab4d72df3fe5bf825c8e9c"
    }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by exact legal name, CIN L65191TN1993PLC025280, IFSC ESFB and apex equitas.bank.in. I fetched DICGC's List of Insured Banks page (states 'This List has been updated as on December 21, 2026') and 'Equitas Small Finance Bank Limited' is listed in the E section; both verifiers confirmed the same value. No reject/abstain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI press release 2016-2017/657 ('Equitas Small Finance Bank Limited commences operations'): 'Equitas Small Finance Bank Limited commenced its operations as a small finance bank (SFB) from September 5, 2016.' Both verifiers confirmed 2016-09-05. Note the predecessor legal entity was incorporated 1993-06-21 as V.A.P. Finance Private Limited (confirmed in the NSE prospectus I extracted); the schema accepts either establishment or incorporation and the claimed date is the RBI-documented SFB establishment/commencement date, so it is accepted as claimed rather than re-researched.",
+   "value": "2016-09-05",
+   "requested_value": "2016-09-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Downloaded the cited NSE prospectus PDF (FP_INE063P01018_27OCT2020.pdf) and extracted its text: 'Our Bank was originally incorporated as V.A.P. Finance Private Limited on June 21, 1993 ... the name of our Bank was changed to V.A.P. Finance Limited ... change of name from V.A.P. Finance Limited to V.A.P. Finance Private Limited ... change of name from V.A.P. Finance Private Limited to Equitas Finance Private Limited ... change of name from Equitas Finance Private Limited to Equitas Finance Limited ... change of name of our Bank from Equitas Finance Limited to Equitas Small Finance Bank Limited' (certificate dated September 2, 2016). All four claimed former names are supported; both verifiers confirmed.",
+   "value": [
+    "V.A.P. Finance Private Limited",
+    "V.A.P. Finance Limited",
+    "Equitas Finance Private Limited",
+    "Equitas Finance Limited"
+   ],
+   "requested_value": [
+    "V.A.P. Finance Private Limited",
+    "V.A.P. Finance Limited",
+    "Equitas Finance Private Limited",
+    "Equitas Finance Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI 'Private Sector Banks – Indian Banks' page: '26 Equitas Small Finance Bank Limited, 4th Floor, Spencer Plaza Phase II, No. 769, Mount Road, Anna Salai, Chennai – 600002, Tamil Nadu'. Fetched equitas.bank.in/head-office/ (HTTP 200, title 'Head Office | Equitas Small Finance Bank'): head office at Equitas Towers, Mount Road, Little Mount, Saidapet, Chennai – 600015. Both registered and head offices are in Chennai, Tamil Nadu; both verifiers confirmed.",
+   "value": "Chennai, Tamil Nadu",
+   "requested_value": "Chennai, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI bank list entry 'Equitas Small Finance Bank Limited', and extracted the cited BSE BRSR PDF text: CIN 'L65191TN1993PLC025280', 'Name of the listed entity', 'Equitas Small Finance Bank Limited'. Matches packet name, IFSC and website anchors; both verifiers confirmed.",
+   "value": "Equitas Small Finance Bank Limited",
+   "requested_value": "Equitas Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched equitas.bank.in/about-us/ (HTTP 200): 'Mr. Balaji Nuthalapadi Whole-Time Director (Executive Director) & Interim MD & CEO'. Extracted the cited NSE board-outcome PDF (2026-11-06): RBI approval for appointment of Mr. Balaji Nuthalapadi as interim MD & CEO for three months with effect from November 06, 2026. Press (CNBC-TV18) corroborates. Both verifiers confirmed; office-holder is public and within scope.",
+   "value": "Balaji Nuthalapadi",
+   "requested_value": "Balaji Nuthalapadi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
+  },
+  {
+   "at": "2026-12-28T12:25:45.844457+00:00",
+   "bank_id": "equitas-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI 'About Us' page titled 'Private Sector Banks – Indian Banks'; Equitas Small Finance Bank Limited is item 26 under its 'Small Finance Banks (SFBs)' section on that private-sector page. No government, foreign or joint ownership indicator; both verifiers confirmed the enum value 'private'.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-17e64dd5",
+    "verifier_a": "verifiera-240f686b",
+    "verifier_b": "verifierb-b35da0e1",
+    "reviewer": "review-a4dfc22d"
+   },
+   "bundle": "2026-12-28-120431-batch",
+   "bundle_hashes": {
+    "scout": "5add2372075bbfc9ae629b02c57e0b1b4fb7fadcdb71575ca1cbe0870186e265",
+    "verifier-a": "08ba37fcd5d72b96ca2efa23741c78744038735b5e5b3585b40952d6f930801d",
+    "verifier-b": "a18bef274b8ad9dd9fa436eab9b439a81fa1070c17eeec451b3ec6decac8be0b",
+    "review": "d70743f0f4eefc0b68f9013b0eab0d0dd8e863f26cbda9244baeb5df2c836a2c"
+   }
   }
  ]
 }
