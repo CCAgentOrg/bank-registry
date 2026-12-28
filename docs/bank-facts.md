@@ -148,7 +148,22 @@ python3 scripts/fact_batch.py --fields headquarters,dicgc_insured --limit 3 --co
 
 The batch processes the documented rollout waves (commercial/urban banks, then
 RRBs/SCBs/DCCBs, then scheduled and non-scheduled UCBs); changed-source and
-stale facts always sort first. `--bank` overrides that order.
+stale facts always sort first. `--bank` overrides that order. To use a different
+model/provider without changing the default OpenCode config, pass the template,
+for example:
+
+```bash
+python3 scripts/fact_batch.py --commit --push \
+  --agent-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
+```
+
+Provider rate-limit failures (`Too many requests`, `Account request limit
+reached`, `Free usage limit reached`) are detected separately from ordinary
+agent failures: the bank is marked `failed` with `failure_kind: "rate-limit"`
+and the batch stops after `--max-consecutive-rate-limits` such failures
+(default 1; `0` disables the separate cap) with exit code 3 so a full quota does
+not burn through the queue. Resume later with `--retry-failed`, optionally with
+a different `--agent-cmd` model.
 
 Each bank run is isolated: an agent error or invalid bundle marks that bank
 `failed` in state and the loop moves on (default stop after 5 consecutive

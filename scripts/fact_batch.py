@@ -12,8 +12,10 @@ For each bank selected from `scripts/fact_ops.py plan` (or --bank):
 
 State, lock and logs live under gitignored `cache/fact-batch/`. The job is
 resumable: completed banks are skipped, failed banks are logged and skipped
-unless --retry-failed, and a shared lock serializes git writes with the daily
-`scripts/refresh.sh` without blocking agent sessions.
+unless --retry-failed, provider rate-limit failures stop the batch separately
+so an exhausted quota does not burn through the queue, and a shared lock
+serializes git writes with the daily `scripts/refresh.sh` without blocking
+agent sessions.
 
 Typical nohup launch:
 
@@ -60,6 +62,12 @@ WAVE_PRIORITY = {
     "rrb": 1, "scb": 1, "dccb": 1,
     "ucb-s": 2, "ucb-o": 3,
 }
+
+
+RATE_LIMIT_RE = re.compile(
+    r"too many requests|account request limit|free usage limit|rate limit",
+    re.I,
+)
 
 
 class BatchStop(RuntimeError):
@@ -326,6 +334,21 @@ def run_tool(cmd, label):
     return proc
 
 
+def run_streaming(cmd):
+    """Run a long agent command, echo output live while capturing it."""
+    proc = subprocess.Popen(
+        cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+        text=True, bufsize=1,
+    )
+    chunks = []
+    assert proc.stdout is not None
+    for line in proc.stdout:
+        chunks.append(line)
+        print(line, end="", flush=True)
+    rc = proc.wait()
+    return rc, "".join(chunks)
+
+
 def is_ancestor(a, b):
     return run_git(["merge-base", "--is-ancestor", a, b], check=False).returncode == 0
 
@@ -499,7 +522,7 @@ def process_bank(row, state, args):
         cmd += ["--agent-cmd", args.agent_cmd]
     log(f"bank {bank_id}: agent chain start (bundle {bundle_id})")
     try:
-        proc = subprocess.run(cmd, cwd=ROOT)
+        rc, agent_output = run_streaming(cmd)
     except Exception as exc:  # noqa: BLE001
         rec["status"] = "failed"
         rec["error"] = f"agent chain launch error: {exc}"
@@ -508,13 +531,19 @@ def process_bank(row, state, args):
         log(f"bank {bank_id}: FAILED — {rec['error']}")
         return "failed"
 
-    if proc.returncode != 0:
+    if rc != 0:
+        rate_limited = bool(RATE_LIMIT_RE.search(agent_output))
         rec["status"] = "failed"
-        rec["error"] = f"agent chain failed (rc={proc.returncode}); bundle={bundle_id}"
+        rec["failure_kind"] = "rate-limit" if rate_limited else "agent-chain"
+        rec["error"] = (
+            f"rate limited by model provider (rc={rc}); bundle={bundle_id}"
+            if rate_limited else
+            f"agent chain failed (rc={rc}); bundle={bundle_id}"
+        )
         rec["finished_at"] = now_iso()
         save_state(state)
         log(f"bank {bank_id}: FAILED — {rec['error']}")
-        return "failed"
+        return "rate_limited" if rate_limited else "failed"
 
     if not all((bundle_dir / name).exists() for name in ("scout.json", "verifier-a.json", "verifier-b.json", "review.json")):
         # fact_agents exits 0 without creating a bundle when nothing is due.
@@ -700,6 +729,7 @@ def main():
     ap.add_argument("--max-attempts", type=int, default=0, help="skip banks with >= N recorded attempts (0 = no cap)")
     ap.add_argument("--reset-state", action="store_true", help="archive cache/fact-batch/state.json and start fresh")
     ap.add_argument("--max-consecutive-failures", type=int, default=5, help="stop after N consecutive failed banks (0 = never)")
+    ap.add_argument("--max-consecutive-rate-limits", type=int, default=1, help="stop after N consecutive provider rate-limit failures (0 = never)")
     args = ap.parse_args()
 
     if args.push and not args.commit:
@@ -731,6 +761,7 @@ def main():
         processed = 0
         failed = 0
         consecutive_failures = 0
+        consecutive_rate_limits = 0
         for idx, row in enumerate(candidates, 1):
             bank_id = row["bank_id"]
             log(f"[{idx}/{len(candidates)}] {bank_id} ({row.get('category', '')})")
@@ -740,15 +771,31 @@ def main():
                 log(f"batch STOPPED: {exc}")
                 return 1
             processed += 1
-            if result == "failed":
+            if result in ("failed", "rate_limited"):
                 failed += 1
                 consecutive_failures += 1
+                if result == "rate_limited":
+                    consecutive_rate_limits += 1
+                else:
+                    consecutive_rate_limits = 0
+                if (
+                    result == "rate_limited"
+                    and args.max_consecutive_rate_limits
+                    and consecutive_rate_limits >= args.max_consecutive_rate_limits
+                ):
+                    log(
+                        "batch STOPPED: model provider rate limit reached; completed banks are saved. "
+                        "Resume later with --commit --push --retry-failed "
+                        "(or pass --agent-cmd with a different model)."
+                    )
+                    return 3
                 if args.max_consecutive_failures and consecutive_failures >= args.max_consecutive_failures:
                     log(f"batch STOPPED: {consecutive_failures} consecutive bank failures; "
                         f"inspect cache/fact-batch/job.log and retry with --retry-failed")
                     return 1
             else:
                 consecutive_failures = 0
+                consecutive_rate_limits = 0
             if idx < len(candidates):
                 time.sleep(max(0.0, args.sleep))
         log(f"batch complete: processed={processed}, failed={failed}, state={STATE_PATH.relative_to(ROOT)}")
