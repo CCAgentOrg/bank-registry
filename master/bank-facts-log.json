@@ -2309,6 +2309,150 @@
     "verifier-b": "050c3682963ca66cecd469d1073862b08615925f98fa7e68bd041fbf067c487a",
     "review": "9c8124bd3e20fa5499d9ec6228a34b9d0a79f6bd3d630e82e3ef8b6031518eb4"
    }
+  },
+  {
+   "at": "2026-12-28T09:23:13.703573+00:00",
+   "bank_id": "bank-of-maharashtra",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' page (updated 21 Dec 2026) lists 'Bank Of Maharashtra' among insured banks; both verifiers confirmed and I inspected the page directly.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b9346f6a",
+    "verifier_a": "verifiera-a160a4d8",
+    "verifier_b": "verifierb-111aed70",
+    "reviewer": "review-fd281f0b"
+   },
+   "bundle": "2026-12-28-091556-batch",
+   "bundle_hashes": {
+    "scout": "d94c5a653c6bf54a763c8f2192000837d9b4334be91cbf83748eeebc3e702dd7",
+    "verifier-a": "6ca8b9453902b2ccbaeb7112fb8051d1f398e8fc49057cbe12281bf25189414a",
+    "verifier-b": "0d44e8bfa2c67acce5747a1416d7c692bdc0ebedd0bf3f30bc382849e81c0662",
+    "review": "7d6eea03d88dab041db3c08173e1193a174e291faa96e5251192560ab1c6aad9"
+   }
+  },
+  {
+   "at": "2026-12-28T09:23:13.703573+00:00",
+   "bank_id": "bank-of-maharashtra",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's official About Us page (Wayback capture 17 Jul 2026) states it was registered on 16th September 1935 at Pune; GLEIF LEI 3358006F5LXCNN65HW12 creationDate 1935-09-15T18:30:00Z equals 16 Sep 1935 00:00 IST and BIC MAHBINBBXXX matches IFSC prefix MAHB. Both verifiers confirmed.",
+   "value": "1935-09-16",
+   "requested_value": "1935-09-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b9346f6a",
+    "verifier_a": "verifiera-a160a4d8",
+    "verifier_b": "verifierb-111aed70",
+    "reviewer": "review-fd281f0b"
+   },
+   "bundle": "2026-12-28-091556-batch",
+   "bundle_hashes": {
+    "scout": "d94c5a653c6bf54a763c8f2192000837d9b4334be91cbf83748eeebc3e702dd7",
+    "verifier-a": "6ca8b9453902b2ccbaeb7112fb8051d1f398e8fc49057cbe12281bf25189414a",
+    "verifier-b": "0d44e8bfa2c67acce5747a1416d7c692bdc0ebedd0bf3f30bc382849e81c0662",
+    "review": "7d6eea03d88dab041db3c08173e1193a174e291faa96e5251192560ab1c6aad9"
+   }
+  },
+  {
+   "at": "2026-12-28T09:23:13.703573+00:00",
+   "bank_id": "bank-of-maharashtra",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official archived About Us footer gives Head Office Lokmangal, 1501 Shivajinagar, Pune-411005; GLEIF record gives city PUNE, region IN-MH, country IN for both legal and headquarters addresses. Both verifiers confirmed; sources inspected directly.",
+   "value": "Pune, Maharashtra",
+   "requested_value": "Pune, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b9346f6a",
+    "verifier_a": "verifiera-a160a4d8",
+    "verifier_b": "verifierb-111aed70",
+    "reviewer": "review-fd281f0b"
+   },
+   "bundle": "2026-12-28-091556-batch",
+   "bundle_hashes": {
+    "scout": "d94c5a653c6bf54a763c8f2192000837d9b4334be91cbf83748eeebc3e702dd7",
+    "verifier-a": "6ca8b9453902b2ccbaeb7112fb8051d1f398e8fc49057cbe12281bf25189414a",
+    "verifier-b": "0d44e8bfa2c67acce5747a1416d7c692bdc0ebedd0bf3f30bc382849e81c0662",
+    "review": "7d6eea03d88dab041db3c08173e1193a174e291faa96e5251192560ab1c6aad9"
+   }
+  },
+  {
+   "at": "2026-12-28T09:23:13.703573+00:00",
+   "bank_id": "bank-of-maharashtra",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record 3358006F5LXCNN65HW12 (BIC MAHBINBBXXX) gives legalName 'BANK OF MAHARASHTRA'; RBI banklinks lists 'Bank of Maharashtra'. Both verifiers confirmed; GLEIF record inspected directly.",
+   "value": "Bank of Maharashtra",
+   "requested_value": "Bank of Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b9346f6a",
+    "verifier_a": "verifiera-a160a4d8",
+    "verifier_b": "verifierb-111aed70",
+    "reviewer": "review-fd281f0b"
+   },
+   "bundle": "2026-12-28-091556-batch",
+   "bundle_hashes": {
+    "scout": "d94c5a653c6bf54a763c8f2192000837d9b4334be91cbf83748eeebc3e702dd7",
+    "verifier-a": "6ca8b9453902b2ccbaeb7112fb8051d1f398e8fc49057cbe12281bf25189414a",
+    "verifier-b": "0d44e8bfa2c67acce5747a1416d7c692bdc0ebedd0bf3f30bc382849e81c0662",
+    "review": "7d6eea03d88dab041db3c08173e1193a174e291faa96e5251192560ab1c6aad9"
+   }
+  },
+  {
+   "at": "2026-12-28T09:23:13.703573+00:00",
+   "bank_id": "bank-of-maharashtra",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "India Today report dated 24 Dec 2026 states Bank of Maharashtra Managing Director and CEO Nidhu Saxena handed over the cheque to the Maharashtra CM; both verifiers confirmed and I fetched the article directly.",
+   "value": "Nidhu Saxena",
+   "requested_value": "Nidhu Saxena",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b9346f6a",
+    "verifier_a": "verifiera-a160a4d8",
+    "verifier_b": "verifierb-111aed70",
+    "reviewer": "review-fd281f0b"
+   },
+   "bundle": "2026-12-28-091556-batch",
+   "bundle_hashes": {
+    "scout": "d94c5a653c6bf54a763c8f2192000837d9b4334be91cbf83748eeebc3e702dd7",
+    "verifier-a": "6ca8b9453902b2ccbaeb7112fb8051d1f398e8fc49057cbe12281bf25189414a",
+    "verifier-b": "0d44e8bfa2c67acce5747a1416d7c692bdc0ebedd0bf3f30bc382849e81c0662",
+    "review": "7d6eea03d88dab041db3c08173e1193a174e291faa96e5251192560ab1c6aad9"
+   }
+  },
+  {
+   "at": "2026-12-28T09:23:13.703573+00:00",
+   "bank_id": "bank-of-maharashtra",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Websites of Banks in India' page (last updated 28 Dec 2026) lists Bank of Maharashtra at Sr. No. 3 under 'List of Public Sector Banks in India'; India Today also describes it as a public sector bank. Both verifiers confirmed; RBI page inspected directly.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b9346f6a",
+    "verifier_a": "verifiera-a160a4d8",
+    "verifier_b": "verifierb-111aed70",
+    "reviewer": "review-fd281f0b"
+   },
+   "bundle": "2026-12-28-091556-batch",
+   "bundle_hashes": {
+    "scout": "d94c5a653c6bf54a763c8f2192000837d9b4334be91cbf83748eeebc3e702dd7",
+    "verifier-a": "6ca8b9453902b2ccbaeb7112fb8051d1f398e8fc49057cbe12281bf25189414a",
+    "verifier-b": "0d44e8bfa2c67acce5747a1416d7c692bdc0ebedd0bf3f30bc382849e81c0662",
+    "review": "7d6eea03d88dab041db3c08173e1193a174e291faa96e5251192560ab1c6aad9"
+   }
   }
  ]
 }
