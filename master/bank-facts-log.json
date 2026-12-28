@@ -6345,6 +6345,202 @@
     "verifier-b": "6e2310ca204afa53c4eaebdedeae8d5b1b4c96e612fe9ae04083d1c5207ee455",
     "review": "301ec52ceb21247c05691c8123327d8c92c3bc3f27597c4098a1af62eed337b4"
    }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked DICGC List of Insured Banks (updated 21 Dec 2026) contains 'First Abu Dhabi Bank Pjsc', and the FAB India About page states the India Branch is registered with DICGC for the Deposit Insurance Scheme; both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bankfab.com/en-us states 'In April 2017, National Bank of Abu Dhabi (NBAD) and First Gulf Bank (FGB) merged to create First Abu Dhabi Bank (FAB)'; only month precision is published, so YYYY is the correct shape; both verifiers confirmed.",
+   "value": "2017",
+   "requested_value": "2017",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched FAB page documents NBAD as merged into FAB; legacy IFSC prefix NBAD in packet anchors is consistent. First Gulf Bank was a separate merger partner and is correctly excluded; both verifiers confirmed.",
+   "value": [
+    "National Bank of Abu Dhabi"
+   ],
+   "requested_value": [
+    "National Bank of Abu Dhabi"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About FAB Group page states 'Headquartered in Abu Dhabi in Khalifa Business Park'; global head office for a foreign-branch bank; both verifiers confirmed.",
+   "value": "Abu Dhabi, United Arab Emirates",
+   "requested_value": "Abu Dhabi, United Arab Emirates",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI 'Foreign Banks (Branch Mode)' page lists item 18 'First Abu Dhabi Bank PJSC' at Platina, BKC Mumbai; FAB India site footer reads 'First Abu Dhabi Bank PJSC'; both verifiers confirmed.",
+   "value": "First Abu Dhabi Bank PJSC",
+   "requested_value": "First Abu Dhabi Bank PJSC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched FAB India Contact Us page lists 'Mr. Nimesh Karwanyun' as 'Country CEO - India', matching the field's India-head office-holder scope; both verifiers confirmed.",
+   "value": "Nimesh Karwanyun",
+   "requested_value": "Nimesh Karwanyun",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI Foreign Banks (Branch Mode) listing confirms the Indian presence is a branch of a UAE-incorporated bank, so enum 'foreign' applies; both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
+  },
+  {
+   "at": "2026-12-28T13:14:00.258036+00:00",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI listing and FAB India pages identify the India operations as the Mumbai (and GIFT City) branch of First Abu Dhabi Bank PJSC, Abu Dhabi; the parent banking entity is correct for a foreign-bank branch; both verifiers confirmed.",
+   "value": "First Abu Dhabi Bank PJSC",
+   "requested_value": "First Abu Dhabi Bank PJSC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ea5a2a7",
+    "verifier_a": "verifiera-2822e27a",
+    "verifier_b": "verifierb-90aaf8e2",
+    "reviewer": "review-374574d6"
+   },
+   "bundle": "2026-12-28-131045-batch",
+   "bundle_hashes": {
+    "scout": "403b4f96a5349413cf377796296fe9492ea78f502bf248d65108ce97231363f1",
+    "verifier-a": "3d391cae0f53073ae6aab991243989e755f2f722fdc20e9b6e42ca58ebaa8606",
+    "verifier-b": "9116f36e9d5f2fba00e6da420ee873af1f286d166f89af7d44b62f2eb58bfa7a",
+    "review": "4961b03d55c3bfc21c69a75c20ed3b4ea04835b136d4ccad82874009d742f85d"
+   }
   }
  ]
 }
