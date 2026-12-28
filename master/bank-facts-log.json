@@ -14441,6 +14441,150 @@
     "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
     "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
    }
+  },
+  {
+   "at": "2026-12-28T22:33:43.080046+00:00",
+   "bank_id": "yes-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://www.dicgc.org.in/insured-banks myself this run: the page states 'This List has been updated as on December 21, 2026' and lists 'Yes Bank Ltd.' under Y. Identity tied to the packet bank (RBI Banks in India list, IFSC YESB, apex yes.bank.in).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c3d9a2d",
+    "verifier_a": "verifiera-851fff06",
+    "verifier_b": "verifierb-024ecf37",
+    "reviewer": "review-1d9461c8"
+   },
+   "bundle": "2026-12-28-221712-batch",
+   "bundle_hashes": {
+    "scout": "24dcdd356dd1953d71b56310ab6b0804b9b877653e931f2c2c9ff305ac725c90",
+    "verifier-a": "9100971888f8f142f1aa4185bb2e33ddb8405cceb0a958887ca594d37570bd32",
+    "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
+    "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
+   }
+  },
+  {
+   "at": "2026-12-28T22:33:43.080046+00:00",
+   "bank_id": "yes-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers independently fetched YES Bank's own Basel III Pillar 3 disclosure (official filing, consolidated position as on 2025-09-30) and quote the same sentence: incorporated as a limited company under the Companies Act, 1956, on November 21, 2003 (RBI licence May 24, 2004 in the same paragraph). My own re-fetch of the yes.bank.in asset failed from the reviewer vantage (site unreachable to this fetcher), so I rely on the two independent verbatim-confirmed official-source fetches rather than rejecting the claim; identity is tied by the same document's naming of YES Bank Limited.",
+   "value": "2003-11-21",
+   "requested_value": "2003-11-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c3d9a2d",
+    "verifier_a": "verifiera-851fff06",
+    "verifier_b": "verifierb-024ecf37",
+    "reviewer": "review-1d9461c8"
+   },
+   "bundle": "2026-12-28-221712-batch",
+   "bundle_hashes": {
+    "scout": "24dcdd356dd1953d71b56310ab6b0804b9b877653e931f2c2c9ff305ac725c90",
+    "verifier-a": "9100971888f8f142f1aa4185bb2e33ddb8405cceb0a958887ca594d37570bd32",
+    "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
+    "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
+   }
+  },
+  {
+   "at": "2026-12-28T22:33:43.080046+00:00",
+   "bank_id": "yes-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched RBI's Banks in India page directly this run and it lists at Sr. 20 under 'Private Sector Banks - Indian Banks': 'YES Bank Limited', YES Bank House, Off Western Express Highway, Santacruz East, Mumbai City, Mumbai - 400055, Maharashtra. Exact Scout value matches the registered address.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c3d9a2d",
+    "verifier_a": "verifiera-851fff06",
+    "verifier_b": "verifierb-024ecf37",
+    "reviewer": "review-1d9461c8"
+   },
+   "bundle": "2026-12-28-221712-batch",
+   "bundle_hashes": {
+    "scout": "24dcdd356dd1953d71b56310ab6b0804b9b877653e931f2c2c9ff305ac725c90",
+    "verifier-a": "9100971888f8f142f1aa4185bb2e33ddb8405cceb0a958887ca594d37570bd32",
+    "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
+    "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
+   }
+  },
+  {
+   "at": "2026-12-28T22:33:43.080046+00:00",
+   "bank_id": "yes-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; RBI's Banks in India page fetched directly this run names the entity 'YES Bank Limited' at Sr. 20 of the private-sector Indian banks table, matching the packet name and IFSC YESB. DICGC's shorter 'Yes Bank Ltd.' form is the same entity.",
+   "value": "YES Bank Limited",
+   "requested_value": "YES Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c3d9a2d",
+    "verifier_a": "verifiera-851fff06",
+    "verifier_b": "verifierb-024ecf37",
+    "reviewer": "review-1d9461c8"
+   },
+   "bundle": "2026-12-28-221712-batch",
+   "bundle_hashes": {
+    "scout": "24dcdd356dd1953d71b56310ab6b0804b9b877653e931f2c2c9ff305ac725c90",
+    "verifier-a": "9100971888f8f142f1aa4185bb2e33ddb8405cceb0a958887ca594d37570bd32",
+    "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
+    "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
+   }
+  },
+  {
+   "at": "2026-12-28T22:33:43.080046+00:00",
+   "bank_id": "yes-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the ETBFSI article directly this run: YES Bank announced Vinay Tonse joined as Managing Director and Chief Executive Officer following RBI approval for three years w.e.f. April 6, 2026, succeeding Prashant Kumar (published 2026-03-12). Both verifiers additionally cite YES Bank's official press release and its August 2026 KMP list naming Mr. Vinay M. Tonse as Managing Director & CEO, so he is the current office-holder as of 2026-12-28.",
+   "value": "Vinay Tonse",
+   "requested_value": "Vinay Tonse",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c3d9a2d",
+    "verifier_a": "verifiera-851fff06",
+    "verifier_b": "verifierb-024ecf37",
+    "reviewer": "review-1d9461c8"
+   },
+   "bundle": "2026-12-28-221712-batch",
+   "bundle_hashes": {
+    "scout": "24dcdd356dd1953d71b56310ab6b0804b9b877653e931f2c2c9ff305ac725c90",
+    "verifier-a": "9100971888f8f142f1aa4185bb2e33ddb8405cceb0a958887ca594d37570bd32",
+    "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
+    "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
+   }
+  },
+  {
+   "at": "2026-12-28T22:33:43.080046+00:00",
+   "bank_id": "yes-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the RBI Banks in India page I fetched lists YES Bank Limited both in the 'Private Sector Banks - Indian Banks' address table (Sr. 20) and in the 'Domestic Private Sector Banks' table, so the enum value 'private' is directly supported by the primary register.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c3d9a2d",
+    "verifier_a": "verifiera-851fff06",
+    "verifier_b": "verifierb-024ecf37",
+    "reviewer": "review-1d9461c8"
+   },
+   "bundle": "2026-12-28-221712-batch",
+   "bundle_hashes": {
+    "scout": "24dcdd356dd1953d71b56310ab6b0804b9b877653e931f2c2c9ff305ac725c90",
+    "verifier-a": "9100971888f8f142f1aa4185bb2e33ddb8405cceb0a958887ca594d37570bd32",
+    "verifier-b": "1219aeb119e63d6564a3c36f40fafa3e62362962c772d4159ae578befac09980",
+    "review": "3872de0953858643e94757830daf3274c566fb841267126fba407b04790df48a"
+   }
   }
  ]
 }
