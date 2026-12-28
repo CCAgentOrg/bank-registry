@@ -1605,6 +1605,174 @@
     "verifier-b": "6416f5e295aa3c7264a15844845798f99ab52dbbebdce15bb471178284a10f2d",
     "review": "7717e37b55a9d6903a8e23fd1b94bec1d8f3352bbb9920ca52ff8338366e91d1"
    }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' (updated as on December 21, 2026) lists 'Bank Of Baroda' among insured banks; both verifiers confirmed the same value and identity matches the packet PSB/IFSC BARB anchors.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own press release (PR Newswire, 2023-07-04) states 'Founded on 20th July, 1908 by Sir Maharaja Sayajirao Gaekwad III, Bank of Baroda'; exact date is published so YYYY-MM-DD is valid. Both verifiers confirmed.",
+   "value": "1908-07-20",
+   "requested_value": "1908-07-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Banks in India' lists Bank of Baroda under Nationalised Banks at 'Baroda Bhawan, 7th floor, R.C. Dutt Road, Vadodara - 390007 Gujarat'; both verifiers confirmed.",
+   "value": "Vadodara, Gujarat",
+   "requested_value": "Vadodara, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Banks in India' and DICGC insured-banks list both carry the name 'Bank of Baroda' / 'Bank Of Baroda' with no other legal suffix; both verifiers confirmed.",
+   "value": "Bank of Baroda",
+   "requested_value": "Bank of Baroda",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "PSU Connect (2026-12-03) names 'Debadatta Chand, Managing Director & CEO of Bank of Baroda' at a 2 December 2026 ceremony (current-holder currency); the bank's own 2023 PR Newswire release confirms his assumption of charge. Both verifiers confirmed.",
+   "value": "Debadatta Chand",
+   "requested_value": "Debadatta Chand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI classifies Bank of Baroda under Nationalised Banks and the bank's own release states 'At 63.97% stake, it is majorly owned by the Government of India'; matches the 'government' enum. Both verifiers confirmed.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
+  },
+  {
+   "at": "2026-12-28T08:39:28.719818+00:00",
+   "bank_id": "bank-of-baroda",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own release states Government of India holds a 63.97% majority stake and RBI lists it under Nationalised Banks, supporting GoI as the controlling owner (no corporate parent). Both verifiers confirmed.",
+   "value": "Government of India",
+   "requested_value": "Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d77a3e0b",
+    "verifier_a": "verifiera-fbd1e239",
+    "verifier_b": "verifierb-023ba8fd",
+    "reviewer": "review-e5fe616d"
+   },
+   "bundle": "2026-12-28-083043-batch",
+   "bundle_hashes": {
+    "scout": "49aaf779bfeed03c68c69e58edede849913cbbc02055346dc22b7d3311efb553",
+    "verifier-a": "45f506136db41e4c61ab1eaceb45ed7916ed4eba0e1b75f51f768ac742f60f13",
+    "verifier-b": "af0c3bd0f713a25cc7de615cdaa98d9f4ace9aef2431e6f4ed0cb3d7195504c3",
+    "review": "87a9c8f32f9be1c483bd639167af4694969ac6014b04fe0691bfcd5d14f7e2bc"
+   }
   }
  ]
 }
