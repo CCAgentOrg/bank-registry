@@ -4837,6 +4837,174 @@
     "verifier-b": "ec7c8650fbba31260fb5aecccadc11793929f4ccbabd19cda6456cee826510a3",
     "review": "1e9c3046eba4c5b0276440ae3f639ffed34e6b962e0048403cb194943257018f"
    }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly: page states 'This List has been updated as on December 21, 2026' under 'List of Insured Banks', and 'Dbs Bank India Limited' appears in the active insured-banks list. Both verifiers confirm true; identity matches packet name/apex.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual report FY2025-26 (https://www.dbs.com/iwov-resources/pdf/in/DBIL_Financials_FY2026.pdf, fetched text) Schedule 18: 'DBS Bank India Limited ... was incorporated in Delhi on 7 February 2018 as a Company under the Companies Act, 2013 and is a wholly owned subsidiary of DBS Bank Ltd, Singapore'. Same document carries CIN U65999DL2018FLC329236 and Connaught Place registered office, anchoring identity. Both verifiers confirm.",
+   "value": "2018-02-07",
+   "requested_value": "2018-02-07",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered office verified in two overlapping sources I fetched: RBI 'Banks in India' lists 'DBS Bank India Limited GF: Nos.11 & 12 ... Connaught Place, New Delhi – 110001' under Foreign Banks (Wholly Owned Banking Subsidiary), and the FY2025-26 annual report lists 'REGISTERED OFFICE – DELHI ... Connaught Place, Delhi 110 001'. Corporate office is separately Mumbai; schema permits registered office, so New Delhi, Delhi stands. Both verifiers confirm.",
+   "value": "New Delhi, Delhi",
+   "requested_value": "New Delhi, Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Banks in India entry names 'DBS Bank India Limited' and the FY2025-26 annual report corporate information gives CIN U65999DL2018FLC329236 with the same registered office. Identity anchored to packet IFSC DBSS / apex dbs.bank.in / name. Both verifiers confirm.",
+   "value": "DBS Bank India Limited",
+   "requested_value": "DBS Bank India Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dbs.com/Bod/gmc-rajat-verma: 'Rajat Verma DBS India Managing Director and CEO ... has been the Chief Executive Officer of DBS Bank India since March 2025'. FY26 results release (9 Jul 2026) quotes 'Rajat Verma, Managing Director and CEO, DBS Bank India'; annual report board list also carries 'Rajat Verma – Managing Director & CEO'. Both verifiers confirm.",
+   "value": "Rajat Verma",
+   "requested_value": "Rajat Verma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual report (fetched text): 'DBS Bank India Limited is the first amongst the large foreign banks in India to start operating as a wholly owned, locally incorporated subsidiary of a leading global bank i.e. DBS Bank Ltd., Singapore'; newsroom release repeats 'wholly owned subsidiary of DBS Bank Ltd.' Schema's foreign enum covers foreign-owned subsidiaries. Both verifiers confirm.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
+  },
+  {
+   "at": "2026-12-28T11:33:26.211060+00:00",
+   "bank_id": "dbs-bank-india-limited-subsidiary-of-dbs-bank-ltd",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual report Schedule 18 names 'DBS Bank Ltd, Singapore (the 'Parent')' as owner of the wholly owned subsidiary; newsroom FY26 release: 'DBS Bank India Limited, the wholly owned subsidiary of DBS Bank Ltd.' Both verifiers confirm.",
+   "value": "DBS Bank Ltd., Singapore",
+   "requested_value": "DBS Bank Ltd., Singapore",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b4cedb0",
+    "verifier_a": "verifiera-8e5d1c57",
+    "verifier_b": "verifierb-667cd0f5",
+    "reviewer": "review-f5b4a017"
+   },
+   "bundle": "2026-12-28-112616-batch",
+   "bundle_hashes": {
+    "scout": "e786c646edd46fb4754af84aaf824aed4b4eaed752c2e0c1ccfe7605f8f838b3",
+    "verifier-a": "99d13a977323348e89177da585005ed67620c762c680a7331e2f3d87e70a4fcb",
+    "verifier-b": "cd97b5ab1fbfc89e9891c7f01bf502e502506d6eb01b6cba865bfed14a20174e",
+    "review": "0335e7bdc5a3d7eb7c3d984d8bc7464f8098e16ecd0df9a9cf98d0f9aa9be27b"
+   }
   }
  ]
 }
