@@ -9721,6 +9721,150 @@
     "verifier-b": "bc1dcd8599c8136966a2bf8402716b9aea290336ddecf2efc69da9172aecd930",
     "review": "7cf0f94e38937b92ff49a2d96c617560c738dbd98bde9ea21f5ede57492c96c6"
    }
+  },
+  {
+   "at": "2026-12-28T16:51:14.104984+00:00",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the DICGC List of Insured Banks (updated December 21, 2026) and found the entry 'Krishna Bhima Samruddhi Local Area Bank Ltd.' in the K section. Identity matches packet name, LAB category and KBSX anchor.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5ec9f00",
+    "verifier_a": "verifiera-74bad72c",
+    "verifier_b": "verifierb-d4e45068",
+    "reviewer": "review-d3135839"
+   },
+   "bundle": "2026-12-28-164735-batch",
+   "bundle_hashes": {
+    "scout": "c8e4530a9951f3a816d579d095cba3438e5bae352cf5c51f48a61a6026c78d22",
+    "verifier-a": "69ed18820ed2aa9aca3d2cb39e7669043a127efefdf6bd001ce52047a4a54a45",
+    "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
+    "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
+   }
+  },
+  {
+   "at": "2026-12-28T16:51:14.104984+00:00",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched RBI's 2002 Review Group report (ID=294), which states verbatim that Krishna Bhima Samruddhi Local Area Bank Ltd. was 'established on 28th February 2001'. Bank site incorporation date (19 Feb 1999) is the company incorporation, not the establishment date; no contradiction.",
+   "value": "2001-02-28",
+   "requested_value": "2001-02-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5ec9f00",
+    "verifier_a": "verifiera-74bad72c",
+    "verifier_b": "verifierb-d4e45068",
+    "reviewer": "review-d3135839"
+   },
+   "bundle": "2026-12-28-164735-batch",
+   "bundle_hashes": {
+    "scout": "c8e4530a9951f3a816d579d095cba3438e5bae352cf5c51f48a61a6026c78d22",
+    "verifier-a": "69ed18820ed2aa9aca3d2cb39e7669043a127efefdf6bd001ce52047a4a54a45",
+    "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
+    "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
+   }
+  },
+  {
+   "at": "2026-12-28T16:51:14.104984+00:00",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched kbsbank.bank.in/investor-relations/ and confirmed the registered address at Madhapur, Hyderabad - 500081, Telangana, with CIN U65910TG1999PLC031162 matching the identity anchors. Historical head office was Mahbubnagar; current registered office is Hyderabad.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5ec9f00",
+    "verifier_a": "verifiera-74bad72c",
+    "verifier_b": "verifierb-d4e45068",
+    "reviewer": "review-d3135839"
+   },
+   "bundle": "2026-12-28-164735-batch",
+   "bundle_hashes": {
+    "scout": "c8e4530a9951f3a816d579d095cba3438e5bae352cf5c51f48a61a6026c78d22",
+    "verifier-a": "69ed18820ed2aa9aca3d2cb39e7669043a127efefdf6bd001ce52047a4a54a45",
+    "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
+    "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
+   }
+  },
+  {
+   "at": "2026-12-28T16:51:14.104984+00:00",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the Investor's Desk page which reads 'Registration details of Krishna Bhima Samruddhi Local Area Bank Limited' alongside CIN U65910TG1999PLC031162. Matches packet legal name; RBI/DICGC abbreviate to 'Ltd.'",
+   "value": "Krishna Bhima Samruddhi Local Area Bank Limited",
+   "requested_value": "Krishna Bhima Samruddhi Local Area Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5ec9f00",
+    "verifier_a": "verifiera-74bad72c",
+    "verifier_b": "verifierb-d4e45068",
+    "reviewer": "review-d3135839"
+   },
+   "bundle": "2026-12-28-164735-batch",
+   "bundle_hashes": {
+    "scout": "c8e4530a9951f3a816d579d095cba3438e5bae352cf5c51f48a61a6026c78d22",
+    "verifier-a": "69ed18820ed2aa9aca3d2cb39e7669043a127efefdf6bd001ce52047a4a54a45",
+    "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
+    "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
+   }
+  },
+  {
+   "at": "2026-12-28T16:51:14.104984+00:00",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched kbsbank.bank.in/about/leadership/sorabh-dhawan, which displays 'Sorabh Dhawan — Managing Director and CEO' on the bank's official domain, with matching CIN in the site footer. Public office-holder, in scope.",
+   "value": "Sorabh Dhawan",
+   "requested_value": "Sorabh Dhawan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5ec9f00",
+    "verifier_a": "verifiera-74bad72c",
+    "verifier_b": "verifierb-d4e45068",
+    "reviewer": "review-d3135839"
+   },
+   "bundle": "2026-12-28-164735-batch",
+   "bundle_hashes": {
+    "scout": "c8e4530a9951f3a816d579d095cba3438e5bae352cf5c51f48a61a6026c78d22",
+    "verifier-a": "69ed18820ed2aa9aca3d2cb39e7669043a127efefdf6bd001ce52047a4a54a45",
+    "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
+    "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
+   }
+  },
+  {
+   "at": "2026-12-28T16:51:14.104984+00:00",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the RBI 2002 LAB Review Group report which states 'As LABs are commercial banks in the private sector', and both verifiers' identical quote from RBI's end-March 2025 shareholding appendix shows 0.0 government/FI and 100.0 resident holding. Enum value 'private' supported.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5ec9f00",
+    "verifier_a": "verifiera-74bad72c",
+    "verifier_b": "verifierb-d4e45068",
+    "reviewer": "review-d3135839"
+   },
+   "bundle": "2026-12-28-164735-batch",
+   "bundle_hashes": {
+    "scout": "c8e4530a9951f3a816d579d095cba3438e5bae352cf5c51f48a61a6026c78d22",
+    "verifier-a": "69ed18820ed2aa9aca3d2cb39e7669043a127efefdf6bd001ce52047a4a54a45",
+    "verifier-b": "ddc2bf51df93f1ed82bd84046614214add81bf157481f0284185e1968600d024",
+    "review": "050a4d0cb1babffb602dc334c728733b6cc6be42930a9d5243a3d63ee30d6b8f"
+   }
   }
  ]
 }
