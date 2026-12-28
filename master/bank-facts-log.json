@@ -15141,6 +15141,202 @@
     "verifier-b": "f672bf11344b6d93a2069ffe0e7e9edb0f7d33851d9a5029a1e6500a5d8e9c21",
     "review": "567349c8ebf5e52ca34ef9618bebff5c062cc7248e6dd9b89a695ee5fe400b12"
    }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed the DICGC 'List of Insured Banks' page directly: it states 'This List has been updated as on December 21, 2026' and lists 'Ajmer Central Co-Operative Bank Ltd.,' in the alphabetical list. Both verifiers independently confirmed from the same primary register; identity tied by name, DCCB category and apex.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Ajmer Muskan report: it states the bank is 1910-established for 116 years and 'बैंक का पंजीकरण 14 फरवरी 1910 तथा विधिवत स्थापना 20 अप्रैल 1910 को हुई थी' — i.e. incorporation/registration 14 Feb 1910 and formal establishment 20 Apr 1910. The schema's help allows the establishment or incorporation date, so 1910-02-14 is supported verbatim; both verifiers confirmed. Note the same sentence also gives 1910-04-20 as formal establishment, and the bank's own About page carries an evident year typo ('2010'), which both verifiers and I treat as unreliable against the 1910 history.",
+   "value": "1910-02-14",
+   "requested_value": "1910-02-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Ajmer Muskan report: 'वर्ष 1953 से 1958 तक बैंक ने अजमेर स्टेट को-ऑपरेटिव बैंक के रूप में राज्य के शीर्ष सहकारी बैंक की भूमिका भी निभाई' — the bank operated under the name Ajmer State Co-operative Bank in 1953-58. Both verifiers confirmed the same value. Historical naming, so regional press is acceptable under the source order; flagged as single-source, apex-era name relevant for record searches.",
+   "value": [
+    "Ajmer State Co-operative Bank"
+   ],
+   "requested_value": [
+    "Ajmer State Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RSCB's official DCCB contact listing: 'AJMER DCCB — The Ajmer Central Cooperative Bank Ltd. Post Box 156, Jaipur Road, Near Old RPSC, Ajmer- 305001 (Raj)'; the bank's own Contact page gives 'Ajmer Central Co-operative Bank Ltd., Ajmer (Raj.)'. Both verifiers confirmed. Street lines differ (stale bank page vs RSCB) but both place the head office in Ajmer, Rajasthan.",
+   "value": "Ajmer, Rajasthan",
+   "requested_value": "Ajmer, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks register lists 'Ajmer Central Co-Operative Bank Ltd.,' and the bank's own Contact page reads 'Ajmer Central Co-operative Bank Ltd., Ajmer (Raj.)'. Both verifiers confirmed the same value; RSCB's 'The Ajmer Central Cooperative Bank Ltd.' and DICGC's capitalisation are stylistic variants only.",
+   "value": "Ajmer Central Co-operative Bank Ltd.",
+   "requested_value": "Ajmer Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched both June 2026 reports: Mukhpatra ('बैंक के प्रबंध निदेशक हरीश सवासिया ने बताया' and signed 'हरीश सिवासिया, प्रबंध निदेशक, बैंक') and Ajmer Muskan (same). The bank's own site links that article. Both verifiers confirmed. The bank's Contact page naming 'Renu S. Agarwal, MANAGING DIRECTOR' sits on a page with a 2016 copyright footer and an old address line, so it is outdated rather than a current conflicting record; the value is the only English transliteration of the Hindi name in the bundle (alternate spelling Sawasiya).",
+   "value": "Harish Siwasia",
+   "requested_value": "Harish Siwasia",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RSCB's official list registers it as 'AJMER DCCB'; the bank's own History page places it in Rajasthan's three-tier co-operative credit structure ('राजस्थान में सहकारी संस्थाऐं तीन स्तर पर क्रियाषील है'); DICGC lists it among insured co-operative banks. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
+  },
+  {
+   "at": "2026-12-28T23:32:53.692782+00:00",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No fetched source names the Registrar of Co-operative Societies, Rajasthan as this bank's registering authority. The bank's DICGC page only carries the generic line 'Registrar of Co-operative Societies of the respective States/Union Territories' (about all co-operative banks, not this one), and the About page reproduces general Rajasthan co-operative law history without naming the registrar for this society. Verifier A confirmed by inference; Verifier B abstained for the same gap. The 1910 registration date also predates Ajmer's merger into Rajasthan (1956), so the original registering authority is not self-evident from the modern state. Needs a primary state co-operative department/registration record; hold for human/fresh bundle.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-cb17f1ec",
+    "verifier_a": "verifiera-fdcbfa1b",
+    "verifier_b": "verifierb-e7f3dda9",
+    "reviewer": "review-7bbc63d6"
+   },
+   "bundle": "2026-12-28-231902-batch",
+   "bundle_hashes": {
+    "scout": "42cbb83df2344d10c093fe23d36dfe5428ab2b9f5f010d3c9690f17b03453d40",
+    "verifier-a": "4209b715983fc14d29cf4ecbef047bb6dd58d9a31588997c1e44a3164a18d4c0",
+    "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
+    "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
+   }
   }
  ]
 }
