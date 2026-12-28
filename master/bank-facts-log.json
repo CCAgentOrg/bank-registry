@@ -10061,6 +10061,202 @@
     "verifier-b": "173377d383303ecba2e9e833aa453c9cafe179c1cc6adb9da0203a8f01aaf8c8",
     "review": "518c011153aa9cee029c2052aeaabb6ea901fd8c17e94fe22d44ae75ca39421c"
    }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the India branches of Mizuho Bank, Ltd. (RBI Foreign Banks Branch Mode list, entry 28, Peninsula Business Park, Mumbai). I fetched the bank's India About page, which states 'Mizuho Bank is registered with Deposit Insurance and Credit Guarantee Corporation (DICGC)- India', and the DICGC FAQ, which states 'All commercial banks including branches of foreign banks functioning in India ... are insured by the DICGC.' Both verifiers confirmed; no rejection.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the official Mizuho Financial Group 'Group Companies' page (as of July 1, 2026), which lists Mizuho Bank, Ltd., Banking, Date of establishment May 7, 1923, 100.0% voting rights. That is the entity's officially published establishment date. Both verifiers confirmed the same value; no rejection.",
+   "value": "1923-05-07",
+   "requested_value": "1923-05-07",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI notification RBI/2013-14/480 (dated February 3, 2014, page dated 04/02/2014), which states: 'the name of \"Mizuho Corporate Bank Ltd.\" has been changed to \"Mizuho Bank Ltd.\" in the Second Schedule to the Reserve Bank of India Act, 1934.' This is a primary regulator record of the former name. Both verifiers confirmed; no rejection.",
+   "value": [
+    "Mizuho Corporate Bank Ltd."
+   ],
+   "requested_value": [
+    "Mizuho Corporate Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's India About page: 'Mizuho Bank is the integrated retail and corporate banking unit of Mizuho Financial Group ... We are headquartered in Tokyo', and the RBI Foreign Banks (Branch Mode) list confirms the Indian entity is the Japanese bank (principal branch Mumbai). Headquarters of the legal entity is Tokyo; India principal office is Mumbai, Maharashtra. Both verifiers confirmed; no rejection.",
+   "value": "Tokyo, Japan",
+   "requested_value": "Tokyo, Japan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the RBI Foreign Banks (Branch Mode) list (entry 28, 'Mizuho Bank Ltd.'), the bank's India About page ('Mizuho Bank, Ltd. is the banking subsidiary of Mizuho Financial Group, Inc. of Japan'), and the audited FY2025-26 Indian Branches financial statements headed 'MIZUHO BANK, LTD. (Incorporated in Japan with Limited Liability) INDIAN BRANCHES'. Preferred legal style is 'Mizuho Bank, Ltd.'. Both verifiers confirmed; no rejection.",
+   "value": "Mizuho Bank, Ltd.",
+   "requested_value": "Mizuho Bank, Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I retrieved the audited FY2025-26 Indian Branches financial statements (signed Mumbai, June 25, 2026; direct PDF fetch failed, text read via a text-extraction proxy of the same official URL listed on the bank's India page). Note 17 lists 'Mr.Masaaki Kaneko, Chief Executive Officer – India (with effect from June 25, 2025)' and the signature block reads 'Masaaki Kaneko, Chief Executive Officer - India'. Within the 365-day TTL. Both verifiers confirmed; no rejection.",
+   "value": "Masaaki Kaneko",
+   "requested_value": "Masaaki Kaneko",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the RBI Foreign Banks (Branch Mode) list, where Mizuho Bank Ltd. is entry 28 with principal branch in Mumbai, and the bank's India page confirming it is the banking subsidiary of the Japan-based Mizuho Financial Group. Indian operations are branches of the Japan-incorporated entity, so the enum 'foreign' applies. Both verifiers confirmed; no rejection.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
+  },
+  {
+   "at": "2026-12-28T17:05:12.252686+00:00",
+   "bank_id": "mizuho-bank-ltd",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both cited sources: the India About page ('Mizuho Bank, Ltd. is the banking subsidiary of Mizuho Financial Group, Inc. of Japan') and the Group Companies page showing 100.0% voting rights in Mizuho Bank, Ltd. held by Mizuho Financial Group. Both verifiers confirmed; no rejection.",
+   "value": "Mizuho Financial Group, Inc.",
+   "requested_value": "Mizuho Financial Group, Inc.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-94a7435c",
+    "verifier_a": "verifiera-4e5c27ae",
+    "verifier_b": "verifierb-4a73d809",
+    "reviewer": "review-86adbc41"
+   },
+   "bundle": "2026-12-28-170148-batch",
+   "bundle_hashes": {
+    "scout": "c77d382929c589e1b4e58324336793daaf4672f70b280cf59658a445c940d9d2",
+    "verifier-a": "ca648e286bdad7ce13786a1d8a6f09b0489c9bce111425ba60a33a50e3cb550f",
+    "verifier-b": "88d77ff4a80fe928b89239fa5c18df6992b85856335463c47d8541b0f6b94003",
+    "review": "eb24111b0d9a03749bd9218ef7fc9c0a4583f329a2787f21c3ec539c51c5bacd"
+   }
   }
  ]
 }
