@@ -12793,6 +12793,180 @@
     "verifier-b": "655d606782fc2814d9c26d0994af2bc157009d68b5644f821fe6540c131cbeda",
     "review": "06d44656286afd2c680533a7c3b3a05cdd14ec1f25464ebe145b8ac126d35a7e"
    }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I fetched DICGC's List of Insured Banks, updated as on December 21, 2026, which lists 'Suryoday Small Finance Bank Limited'. Identity tied by legal name and RBI/DICGC listing for the same SFB.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected the SEBI addendum and the BSE Key Information Document dated October 05, 2026, both stating incorporation on November 10, 2008. Same CIN/name anchors tie the entity.",
+   "value": "2008-11-10",
+   "requested_value": "2008-11-10",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected the SEBI addendum text, which records incorporation as Suryoday Micro Finance Private Limited, rename to Suryoday Micro Finance Limited (fresh certificate June 16, 2015), then to Suryoday Small Finance Bank Limited (January 13, 2017).",
+   "value": [
+    "Suryoday Micro Finance Private Limited",
+    "Suryoday Micro Finance Limited"
+   ],
+   "requested_value": [
+    "Suryoday Micro Finance Private Limited",
+    "Suryoday Micro Finance Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected RBI's Private Sector Banks - Indian Banks page (registered address CBD Belapur, Navi Mumbai, Maharashtra), the SEBI addendum and the October 2026 BSE KID (Sharda Terraces, CBD Belapur, Navi Mumbai).",
+   "value": "Navi Mumbai, Maharashtra",
+   "requested_value": "Navi Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected the BSE KID header 'SURYODAY SMALL FINANCE BANK LIMITED', the SEBI addendum, DICGC listing and RBI SFB list, all naming the same entity (CIN U65923MH2008PLC261472; website suryoday.bank.in).",
+   "value": "Suryoday Small Finance Bank Limited",
+   "requested_value": "Suryoday Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected the NSE Reg 30 filing of October 16, 2025 recording RBI approval of his re-appointment as MD & CEO from January 23, 2026 to January 22, 2029, and the October 2026 BSE KID naming him Promoter and Managing Director & CEO.",
+   "value": "Baskar Babu Ramachandran",
+   "requested_value": "Baskar Babu Ramachandran",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
+  },
+  {
+   "at": "2026-12-28T21:20:15.364162+00:00",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected RBI's Private Sector Banks - Indian Banks page (SFB table) listing Suryoday Small Finance Bank Limited, and the BSE KID showing an individual promoter with no government ownership.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96d25420",
+    "verifier_a": "verifiera-70672b25",
+    "verifier_b": "verifierb-682a9a2c",
+    "reviewer": "review-c4a6e637"
+   },
+   "bundle": "2026-12-28-210752-batch",
+   "bundle_hashes": {
+    "scout": "eacb42b91553ccc3a81408004d741e6cce9d6f976a289b2360801b12da51efac",
+    "verifier-a": "90e461ea59f6a449b0a292c5c3ae5fb020bfe4540dace4f82bbfbdabd386eb42",
+    "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
+    "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
+   }
   }
  ]
 }
