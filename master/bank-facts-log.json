@@ -10989,6 +10989,204 @@
     "verifier-b": "b805f95d20ffbef7f98458b3bbd125a4406066fa1e49b7a3eb8f7ea5bb1ab4d3",
     "review": "24cbcdf4f18c4214e85054c9130aef1bda37f52dc4c36bc9a0e0c906f8b6ea03"
    }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the DICGC 'List of Insured Banks' page directly: it shows 'This List has been updated as on December 21, 2026' and contains the entry 'Pt Bank Maybank Indonesia Tbk' in the P section. The bank's own India site (maybank.co.in/core_team.html) states 'PT Bank Maybank Indonesia TBK, India is registered with DICGC'. Identity tied to the packet entity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched maybank.co.id/en/corporateinformation, which states the bank 'was known as PT Bank Internasional Indonesia Tbk (BII) which was founded on 15 Mei 1959' — exact date 15 May 1959, formatted per schema as 1959-05-15. The same page ties the entity to the India branch ('one branch in Mumbai, India').",
+   "value": "1959-05-15",
+   "requested_value": "1959-05-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched maybank.co.id/en/corporateinformation: 'Previously, Maybank Indonesia was known as PT Bank Internasional Indonesia Tbk (BII)'. Both the former legal name and the BII abbreviation derive from this single official quote; no other former name appears on the page.",
+   "value": [
+    "PT Bank Internasional Indonesia Tbk",
+    "Bank Internasional Indonesia (BII)"
+   ],
+   "requested_value": [
+    "PT Bank Internasional Indonesia Tbk",
+    "Bank Internasional Indonesia (BII)"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched GLEIF LEI 549300RHDK5D1O3JHU60 directly: legalName 'PT BANK MAYBANK INDONESIA', headquartersAddress city 'Jakarta Pusat', region 'ID-JK', country 'ID', and BIC list includes IBBKINBBXXX (matching the India branch's SWIFT), so the record is the bank's home office. Normalised city+country 'Jakarta, Indonesia' matches the registry convention for foreign banks; the Mumbai branch office is not the bank's headquarters.",
+   "value": "Jakarta, Indonesia",
+   "requested_value": "Jakarta, Indonesia",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched maybank.co.id/en/corporateinformation: 'PT Bank Maybank Indonesia Tbk (\"Maybank Indonesia\" or \"the Bank\")'; and the RBI 'Foreign Banks (Branch Mode) – Address of Principle Branch' page lists entry 32 'PT Bank Maybank Indonesia TBK' at One India Bulls Centre, Mumbai. Exact Scout value matches the bank's official title-case rendering.",
+   "value": "PT Bank Maybank Indonesia Tbk",
+   "requested_value": "PT Bank Maybank Indonesia Tbk",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched maybank.co.in/core_team.html, which lists 'Mr. Mohit Varma — General Manager & Country Head - India'. The schema help text for md_ceo explicitly allows the India head, so the office-holder is in scope; page is the bank's own official India site.",
+   "value": "Mohit Varma",
+   "requested_value": "Mohit Varma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched the RBI page directly: the bank appears at entry 32 under the heading 'Foreign Banks (Branch Mode) – Address of Principle Branch' (Mumbai). Schema help states 'foreign' covers Indian branches of foreign banks, and the India site adds 'MBI is the first Indonesian bank with Malaysian lineage to start operations in India'.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
+  },
+  {
+   "at": "2026-12-28T18:04:52.943115+00:00",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched maybank.co.id/en/corporateinformation: the bank 'is one of the leading private banks in Indonesia that is also part of Malayan Banking Berhad (Maybank) Group'. Corroborated by the India site's 'A part of Maybank Group' framing. Consistent with the foreign-bank schema's 'parent banking group' definition.",
+   "value": "Malayan Banking Berhad (Maybank Group)",
+   "requested_value": "Malayan Banking Berhad (Maybank Group)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f37cc49",
+    "verifier_a": "verifiera-99978385",
+    "verifier_b": "verifierb-378bd7cb",
+    "reviewer": "review-0f2d01d0"
+   },
+   "bundle": "2026-12-28-180128-batch",
+   "bundle_hashes": {
+    "scout": "8b4629d354777e47cb746a128ba441df16871fc8681b0f876204a2d160b3c180",
+    "verifier-a": "f47e7c1012dd37eb9b0dc8ca1d6c2bd71db1b2cfc95b88a0e137bafa910747a7",
+    "verifier-b": "326d739c4d63f4978e68c79782ef81e253955745aaa1e67c4d85bf263e73421e",
+    "review": "3c078c643666cdedd256f518be49f6794229602dad3f9aa7fd6f2001ca0c733f"
+   }
   }
  ]
 }
