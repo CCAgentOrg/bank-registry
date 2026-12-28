@@ -12115,6 +12115,204 @@
     "verifier-b": "f16c2b082a3cef70a9bec0c3594a077d352d6d0210213bb0a2df3c0861646b5f",
     "review": "65826e43196ad8b0b8c936a7cd4720bfe68473c2acb356e6084a79fce9eaff77"
    }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I inspected the sources: DICGC's 21 Dec 2026 insured-banks list still carries the pre-rename name 'Sonali Bank Limited', the India Operation corporate profile states 'Sonali Bank PLC is registered with DICGC', and RBI's April 2024 notification ties 'Sonali Bank Limited' to 'Sonali Bank PLC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and the bank's own corporate profile (sonalibank.com.bd/profile.php) states 'Emerged as a nationalized commercial bank in 1972', with overview.php agreeing the bank emerged under the 1972 Nationalization Order. The same page's 2007 incorporation date records corporatisation of Sonali Bank, not a contradiction of the 1972 establishment year.",
+   "value": "1972",
+   "requested_value": "1972",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I inspected RBI's notification 12660 (name changed from 'Sonali Bank Limited' to 'Sonali Bank PLC' in the Second Schedule) and sonalibank.com.bd/overview.php ('started functioning as Sonali Bank Limited ... taking over ... Sonali Bank').",
+   "value": [
+    "Sonali Bank Limited",
+    "Sonali Bank"
+   ],
+   "requested_value": [
+    "Sonali Bank Limited",
+    "Sonali Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected sonalibank.com.bd/profile.php ('Registered Office : 35-42, 44 Motijheel Commercial Area, Dhaka, Bangladesh') and overview.php ('corporate head quarter ... Motijheel, Dhaka, Bangladesh'). This matches the registry convention for foreign-bank branches (parent HQ city, as with AB Bank and Bank of Ceylon).",
+   "value": "Dhaka, Bangladesh",
+   "requested_value": "Dhaka, Bangladesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected sonalibank.com.bd/profile.php ('Name of the Company : Sonali Bank PLC') and RBI's Foreign Banks (Branch Mode) listing entry 37 ('Sonali Bank PLC', Wachel Molla Mansion, 8 Lenin Sarani, Kolkata 700013), matching the packet apex sonali.bank.in and website sonalibank.in.",
+   "value": "Sonali Bank PLC",
+   "requested_value": "Sonali Bank PLC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected sonalibank.in/corporate-profile/, which lists 'CEO & Deputy General Manager | Md Anisuzzaman'. The schema permits the India head/chief executive for a foreign-bank branch, and this follows the registry convention used for Mashreqbank. The parent bank's group MD (Md. Shawkat Ali Khan) is noted as context, not a verifier reject.",
+   "value": "Md Anisuzzaman",
+   "requested_value": "Md Anisuzzaman",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected RBI's Foreign Banks (Branch Mode) listing (entry 37 Sonali Bank PLC, Kolkata) and sonalibank.in/about-us/ ('we are operating our banking business in India as a foreign bank category'). The schema explicitly classifies Indian branches of foreign banks as 'foreign'.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
+  },
+  {
+   "at": "2026-12-28T20:38:45.108046+00:00",
+   "bank_id": "sonali-bank-plc",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected sonalibank.in/about-us/ ('part of the largest and leading nationalized commercial Bank of Bangladesh'), sonalibank.in/corporate-profile/ ('Legal Status | Public Limited Company owned by Govt. of Bangladesh') and sonalibank.com.bd/profile.php (registered office Motijheel, Dhaka). The India branch network belongs to the Bangladesh entity Sonali Bank PLC, matching the same-name parent convention used for Mashreqbank and Bank of Ceylon.",
+   "value": "Sonali Bank PLC",
+   "requested_value": "Sonali Bank PLC",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1fb9bd44",
+    "verifier_a": "verifiera-01df3b9e",
+    "verifier_b": "verifierb-a11ab31c",
+    "reviewer": "review-ffa56339"
+   },
+   "bundle": "2026-12-28-203316-batch",
+   "bundle_hashes": {
+    "scout": "2d7f27d22f71664c9683bf244c1ed0cf1ad6624158deb9b86b59c89ba1d74cf4",
+    "verifier-a": "5456f2b3491cd306219667dcdbb1ec6510735f6a76401ddfae0c425501b361e8",
+    "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
+    "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
+   }
   }
  ]
 }
