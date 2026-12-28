@@ -3383,6 +3383,206 @@
     "verifier-b": "dc47bb3e40377741829bbb5206003b8e1d247fda9cb579e7aa01f412740b1e90",
     "review": "c39b85e8719bca66e9376ce45b159ff2a0bfc318b16fd9d4d724f86219f71cbd"
    }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched the DICGC List of Insured Banks page (updated 21 December 2026) and found 'Citi Bank' in the C section. Identity tied to packet alias CITI Bank and India branch-mode operations.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched Citi's official heritage page 'A new bank born in New York', which states the charter sailed through the state assembly and 'on June 16, 1812, City Bank of New York came into existence', and that this began Citibank. US Global Presence page corroborates 'Born as the City Bank of New York in 1812'.",
+   "value": "1812-06-16",
+   "requested_value": "1812-06-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched the Citi heritage 1812 page ('City Bank of New York'), the 1865 page ('taking on the new name of National City Bank of New York'), and the Citi Switzerland history timeline (1976 'First National City Bank becomes Citibank N.A.'). All three names are supported verbatim.",
+   "value": [
+    "City Bank of New York",
+    "National City Bank of New York",
+    "First National City Bank"
+   ],
+   "requested_value": [
+    "City Bank of New York",
+    "National City Bank of New York",
+    "First National City Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched Citi's United States Global Presence page ('Headquartered in New York', address 388 Greenwich Street, New York, NY 10013) and the SEC Form 8-K ('388 Greenwich Street, New York, New York (Address of principal executive offices)'). Global home office convention for a foreign-bank branch; RBI lists the India principal branch in Mumbai.",
+   "value": "New York, New York",
+   "requested_value": "New York, New York",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched the SEC EDGAR Form 8-K (Citigroup Inc., 10 July 2024) naming 'Citibank, N.A. (Citibank), a wholly owned subsidiary of Citigroup', and RBI's Foreign Banks (Branch Mode) list entry 11 'Citibank N.A.' at the Mumbai principal branch.",
+   "value": "Citibank, N.A.",
+   "requested_value": "Citibank, N.A.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched Citi's India Global Presence page showing 'Country Leadership K Balasubramanian India Subcontinent Sub-Cluster & Banking Head and India CEO & Banking Head' and the management table listing 'Chief Executive Officer K Balasubramanian', on the same estate as Citibank N.A. IBU and c iti.bank.in.",
+   "value": "K Balasubramanian",
+   "requested_value": "K Balasubramanian",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched RBI's Foreign Banks (Branch Mode) list (entry 11 Citibank N.A., Mumbai principal branch) and the SEC 8-K showing Citibank, N.A. as a wholly owned subsidiary of US-based Citigroup. Indian operations are branches of a foreign bank, so enum 'foreign' is correct.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
+  },
+  {
+   "at": "2026-12-28T10:28:35.381850+00:00",
+   "bank_id": "citibank-n-a",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; Reviewer fetched the SEC Form 8-K which identifies 'Citibank, N.A. (Citibank), a wholly owned subsidiary of Citigroup' and is filed by 'Citigroup Inc.'. Matches foreign-bank parent banking group.",
+   "value": "Citigroup Inc.",
+   "requested_value": "Citigroup Inc.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-62e967f3",
+    "verifier_a": "verifiera-ff0e348e",
+    "verifier_b": "verifierb-9ee5d9e4",
+    "reviewer": "review-9f8a8597"
+   },
+   "bundle": "2026-12-28-102005-batch",
+   "bundle_hashes": {
+    "scout": "a7c965d60e54f1d759b823a3c50b6f4e76a4444a6dcb50d93a48bb43e7f51773",
+    "verifier-a": "266f8658779f454cce8694c4927298d77852f64566488335b2a3d05289707232",
+    "verifier-b": "efb8426574f670759843075f58c90ff9eaee76d3439332ec842685432a6133f4",
+    "review": "d9aef4cd9b9b55d52aa3bd257c9d7af24b886688d921d7a25b433cf1575d0742"
+   }
   }
  ]
 }
