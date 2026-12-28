@@ -733,6 +733,174 @@
     "verifier-b": "caa35da95ddf1375872423b60682b3e4d0251a026a6f9b7eb366ce34baaa2f73",
     "review": "f86f3ff2502eebfb9cf7e7e65c95452c22e1aad577f8a2f2a41c9c7a61449f49"
    }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by DICGC insured-bank entry, IFSC prefix ANZB and ANZ India branch contact page. I directly fetched the DICGC List of Insured Banks (updated 21 December 2026), which lists 'Australia And New Zealand Banking Group Limited', and the ANZ contact/India pages confirming the same entity and ABN 11 005 357 522. Both verifiers confirmed.",
+   "value": "Australia and New Zealand Banking Group Limited",
+   "requested_value": "Australia and New Zealand Banking Group Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I directly fetched ANZ's official history page, which states '1835 - The Bank of Australasia was established in London by Royal charter and opened its first branch in Sydney on 14 December'. The bank itself presents 1835 as its establishment date (and refers to more than 185 years of history); the page separately records the 1970 merger that formed the present name and 1977 Australian incorporation. Both verifiers confirmed 1835 with that same caveat.",
+   "value": "1835",
+   "requested_value": "1835",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I directly fetched ANZ Institutional contact-us, which gives 'Australia (Melbourne) Australia and New Zealand Banking Group Limited ANZ Centre Melbourne, 833 Collins Street, Docklands' with Victoria 3008. Both verifiers confirmed; India branch principal office is Mumbai per the same page.",
+   "value": "Melbourne, Victoria",
+   "requested_value": "Melbourne, Victoria",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I directly fetched the ANZ newsroom release confirming ANZ is 'the only Australian bank with a branch license in the country' with its fourth Indian branch at GIFT City, and ANZ institutional pages describe ANZ India as branches of the Australian bank. Matches packet category foreign. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I directly fetched the NOHC page, which states 'On 3 January 2023, ANZ implemented a scheme of arrangement to establish ANZ Group Holdings Limited (ANZGHL), a non-operating holding company (NOHC) as the new listed parent company of the ANZ group' and that it is the new listed parent in place of Australia and New Zealand Banking Group Limited (ANZBGL). Both verifiers confirmed.",
+   "value": "ANZ Group Holdings Limited",
+   "requested_value": "ANZ Group Holdings Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Schema help explicitly includes the India head. I directly fetched ANZ's 16 May 2025 newsroom release 'Carl Kingston appointed Country Head ANZ India', stating his appointment was approved by the Reserve Bank of India and that he commenced 22 May 2025, based in Mumbai. Verifier B also fetched the 1 March 2026 ANZ India complaint flowchart naming him 'ANZ Country Head (CEO)'; group-level CEO Nuno Matos sits at the NOHC and is not the India office-holder. Both verifiers confirmed.",
+   "value": "Carl Kingston",
+   "requested_value": "Carl Kingston",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
+  },
+  {
+   "at": "2026-12-28T04:54:37.719428+00:00",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I directly fetched the DICGC List of Insured Banks (updated 21 December 2026), which includes 'Australia And New Zealand Banking Group Limited'. Both verifiers also relied on the DICGC list and ANZ India's statement that it is registered with DICGC.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e4f7e715",
+    "verifier_a": "verifiera-925ab495",
+    "verifier_b": "verifierb-7996d884",
+    "reviewer": "review-741fa76d"
+   },
+   "bundle": "2026-12-28-043638-batch",
+   "bundle_hashes": {
+    "scout": "1f1ac12ca3ca09bbb8b9e98106f765eff341a638aa250b48c062ddcdb78fe253",
+    "verifier-a": "b182e7223580919b29da322b8d8a09f21c5254b92b940082862c873a17576cab",
+    "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
+    "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
+   }
   }
  ]
 }
