@@ -1073,6 +1073,174 @@
     "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
     "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
    }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex bandhan.bank.in and CIN L67190WB2014PLC204622. Official homepage footer states 'Bandhan Bank is registered with DICGC'; both verifiers independently confirm, with Verifier B also citing DICGC's insured-banks list. Source inspected directly supports the boolean true value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Economic Times company-history record states the bank was 'incorporated as Bandhan Bank Limited on December 23, 2014 at Kolkata, West Bengal', matching the official CIN L67190WB2014PLC204622 on the bank's investors page; both verifiers confirm. Operations commenced 23 Aug 2015, but the registry convention uses incorporation date.",
+   "value": "2014-12-23",
+   "requested_value": "2014-12-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI private-sector banks list gives 'Bandhan Bank Limited DN 32, Sector V, Salt Lake City Kolkata - 700091 West Bengal'; bank's investors/contact pages give the registered office in Kolkata 700091 (head office also in Sector V, Kolkata). Both verifiers confirm.",
+   "value": "Kolkata, West Bengal",
+   "requested_value": "Kolkata, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI list and bank's investors page both name 'Bandhan Bank Limited' with CIN L67190WB2014PLC204622, matching the packet bank/name and IFSC prefix BDBL. Both verifiers confirm.",
+   "value": "Bandhan Bank Limited",
+   "requested_value": "Bandhan Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's investor-relations page lists 'Partha Pratim Sengupta (Managing Director & Chief Executive Officer)' and corporate-governance page lists 'Partha Pratim Sengupta Managing Director & Chief Executive Officer' alongside Dec 2026 notices. Both verifiers confirm the current office-holder.",
+   "value": "Partha Pratim Sengupta",
+   "requested_value": "Partha Pratim Sengupta",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI lists Bandhan Bank Limited under Private Sector Banks - Indian Banks, and its promoter NOFHC is privately held. Both verifiers confirm enum value 'private'.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
+  },
+  {
+   "at": "2026-12-28T05:41:57.226408+00:00",
+   "bank_id": "bandhan-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bandhan Financial Holdings Limited's own company-profile page states 'The Company is a promoter of the Bandhan Bank' and describes it as the RBI-licensed NOFHC holding equity in Bandhan Bank. Both verifiers confirm the promoter/NOFHC role; value notes the promoter as controlling parent, not majority owner.",
+   "value": "Bandhan Financial Holdings Limited",
+   "requested_value": "Bandhan Financial Holdings Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ef5a19",
+    "verifier_a": "verifiera-2fad98df",
+    "verifier_b": "verifierb-f133173e",
+    "reviewer": "review-e1262fb0"
+   },
+   "bundle": "2026-12-28-051724-batch",
+   "bundle_hashes": {
+    "scout": "1b731b4b7427796c4fdc43385d628d6c7a7b18042af6931a073d27f69c4b5dc5",
+    "verifier-a": "368592e54255a7f73af4450f319029eb63838296a02f231933c8e7c95cbcd3d7",
+    "verifier-b": "78571d63d304a957e5420687029c75411449faa985f37cf4523fce5e3c22eefe",
+    "review": "0cc2c4e67168022b43b19d30cf46c702f1b30b2684413e1b20695318d538913e"
+   }
   }
  ]
 }
