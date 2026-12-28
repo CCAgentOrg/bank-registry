@@ -14239,6 +14239,208 @@
     "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
     "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
    }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched DICGC's List of Insured Banks (updated 21 Dec 2026) and found 'Woori Bank' listed under W; identity is tied by RBI's Foreign Banks (Branch Mode) list entry 42 (Woori Bank, principal branch Worli, Mumbai) and packet IFSC HSVK prefix HVBK. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched Woori Bank's official English history page and verified the 1899/01.30 entry 'Establishment of Daehan Cheon-il Bank (later Commercial Bank of Korea)'. Both verifiers confirmed; GLEIF's 1911 creation date reflects the later Chosen Commercial Bank registration, not the claimed founding date.",
+   "value": "1899-01-30",
+   "requested_value": "1899-01-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetch of the official history page contains all four prior names in sequence (1899 Daehan Cheon-il Bank, 1911 Chosen Commercial Bank, 1950 Commercial Bank of Korea, 1999 Hanvit Bank after merger with Hanil Bank, 2002 rename to Woori Bank). Both verifiers confirmed; Hanil Bank was the merger partner and is correctly excluded.",
+   "value": [
+    "Daehan Cheon-il Bank",
+    "Chosen Commercial Bank",
+    "Commercial Bank of Korea",
+    "Hanvit Bank"
+   ],
+   "requested_value": [
+    "Daehan Cheon-il Bank",
+    "Chosen Commercial Bank",
+    "Commercial Bank of Korea",
+    "Hanvit Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched GLEIF LEI record 549300VUVMRL6RE7R376: headquarters and legal address 51 Sogong-ro, Jung-gu, Seoul, KR-11, 04632, BIC list includes HVBKIN5MXXX matching packet IFSC HVBK, and English name 'Woori Bank'. Verifier A's SEC FY2025 statements and official head-office page and Verifier B's GLEIF record confirm; RBI separately lists the principal Indian branch in Mumbai. Both verifiers confirmed.",
+   "value": "Seoul, South Korea",
+   "requested_value": "Seoul, South Korea",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's GLEIF fetch shows Korean legal name '(주) 우리은행' with 'Woori Bank' as the English alternative legal name; RBI's Foreign Banks (Branch Mode) list entry 42 and DICGC's insured-banks list both use 'Woori Bank'. Both verifiers confirmed.",
+   "value": "Woori Bank",
+   "requested_value": "Woori Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers reject the Scout's value. They agree Jung Jin-wan is the global President & CEO of Woori Bank (official CEO's Message and History pages), but both independently fetched the official India site (wooribank.bank.in), which names Pil Bok Lee as CEO of Woori Bank India Regional Headquarters, and both invoke the registry's foreign-bank precedent of recording the India CEO/India head. Verifier A additionally cites a 24 Dec 2026 Yonhap personnel announcement naming Kim Tae-wan as India Regional Headquarters head, indicating the India role is in transition. A verifier reject is a hard block; a fresh bundle should resolve whether the field records the global statutory CEO or the India office-holder and which person currently holds it. Reviewer does not substitute a new value.",
+   "value": null,
+   "requested_value": "Jung Jin-wan",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI's Foreign Banks (Branch Mode) – Address of Principal Branch page; entry 42 is 'Woori Bank' with principal Indian branch at Unit No 601, Birla Centurion, Worli, Mumbai. DICGC lists Woori Bank and the Korean bank's shares are wholly owned by Woori Financial Group Inc., so the enum value 'foreign' applies. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
+  },
+  {
+   "at": "2026-12-28T22:16:54.125458+00:00",
+   "bank_id": "woori-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetch of the official history page confirms '2001 ... 03.27 Incorporation as a subsidiary of Woori Financial Group', and GLEIF's record for Woori Bank (LEI 549300VUVMRL6RE7R376) ties the entity via BIC HVBKIN5MXXX. Both verifiers confirmed via the SEC 6-K FY2025 consolidated statements ('shares are wholly owned by Woori Financial Group Inc.') and the official history/GLEIF records.",
+   "value": "Woori Financial Group Inc.",
+   "requested_value": "Woori Financial Group Inc.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-991ff813",
+    "verifier_a": "verifiera-d5ef7a50",
+    "verifier_b": "verifierb-081a3a2d",
+    "reviewer": "review-cdd7dd1a"
+   },
+   "bundle": "2026-12-28-220717-batch",
+   "bundle_hashes": {
+    "scout": "b8f541bb06d1d2d51b8d304847e8468b764c8251ba61d0b40f176343cd6221ba",
+    "verifier-a": "5b197150412c6fd367c4db91efbeb6494d2df85060d487c30d319dae4d1c8324",
+    "verifier-b": "28bef4d5b9531ddbfb3b003b696681d4eb11ed85bde7a02e677d783995468cf7",
+    "review": "87997f23ad8779494fb0471c4f5f03360b9f19afc0027960b4ea86f9bd78a83d"
+   }
   }
  ]
 }
