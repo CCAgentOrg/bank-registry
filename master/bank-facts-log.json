@@ -12313,6 +12313,150 @@
     "verifier-b": "1cafe4c35df7c497ecef1f080be07b205987bf0221527c2d3e29e11582323295",
     "review": "506f2fd9faa4ba2cfbe36231f841df1c739f854e354ea88f7e02ffe83e8c9e48"
    }
+  },
+  {
+   "at": "2026-12-28T20:52:12.582143+00:00",
+   "bank_id": "south-indian-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 Dec 2026), inspected directly, includes 'South Indian Bank Ltd.'; both verifiers confirmed and identity matches the packet bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3e8cdc85",
+    "verifier_a": "verifiera-af0cdcb9",
+    "verifier_b": "verifierb-d7df88c4",
+    "reviewer": "review-8a7e439a"
+   },
+   "bundle": "2026-12-28-203903-batch",
+   "bundle_hashes": {
+    "scout": "51324926375a4c4405220faabd0deddf32bc01d0362431eaa843e4a24a7fac53",
+    "verifier-a": "ac2451e507b5d447e236ce640eea4894a1154404f7b075438c8bed904dbfa056",
+    "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
+    "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
+   }
+  },
+  {
+   "at": "2026-12-28T20:52:12.582143+00:00",
+   "bank_id": "south-indian-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected official 'About SIB' page (Internet Archive snapshot 2026-10-05): 'Established in 1929' and 'Commenced Operations on 29-01-1929'. Year-only shape is right given conflicting exact days across filings; both verifiers confirmed.",
+   "value": "1929",
+   "requested_value": "1929",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3e8cdc85",
+    "verifier_a": "verifiera-af0cdcb9",
+    "verifier_b": "verifierb-d7df88c4",
+    "reviewer": "review-8a7e439a"
+   },
+   "bundle": "2026-12-28-203903-batch",
+   "bundle_hashes": {
+    "scout": "51324926375a4c4405220faabd0deddf32bc01d0362431eaa843e4a24a7fac53",
+    "verifier-a": "ac2451e507b5d447e236ce640eea4894a1154404f7b075438c8bed904dbfa056",
+    "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
+    "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
+   }
+  },
+  {
+   "at": "2026-12-28T20:52:12.582143+00:00",
+   "bank_id": "south-indian-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Banks in India list inspected directly: South Indian Bank Limited, SIB House, T.B. Road, Mission Quarters, Thrissur - 680001, Kerala; archived About page also says headquartered in Thrissur, Kerala. Both verifiers confirmed.",
+   "value": "Thrissur, Kerala",
+   "requested_value": "Thrissur, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3e8cdc85",
+    "verifier_a": "verifiera-af0cdcb9",
+    "verifier_b": "verifierb-d7df88c4",
+    "reviewer": "review-8a7e439a"
+   },
+   "bundle": "2026-12-28-203903-batch",
+   "bundle_hashes": {
+    "scout": "51324926375a4c4405220faabd0deddf32bc01d0362431eaa843e4a24a7fac53",
+    "verifier-a": "ac2451e507b5d447e236ce640eea4894a1154404f7b075438c8bed904dbfa056",
+    "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
+    "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
+   }
+  },
+  {
+   "at": "2026-12-28T20:52:12.582143+00:00",
+   "bank_id": "south-indian-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "SEBI filing page inspected: 'The South Indian Bank Limited - Letter of Offer' (21 Feb 2024); matches exchange filings and identity anchors (SIBL, Thrissur). Both verifiers confirmed.",
+   "value": "The South Indian Bank Limited",
+   "requested_value": "The South Indian Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3e8cdc85",
+    "verifier_a": "verifiera-af0cdcb9",
+    "verifier_b": "verifierb-d7df88c4",
+    "reviewer": "review-8a7e439a"
+   },
+   "bundle": "2026-12-28-203903-batch",
+   "bundle_hashes": {
+    "scout": "51324926375a4c4405220faabd0deddf32bc01d0362431eaa843e4a24a7fac53",
+    "verifier-a": "ac2451e507b5d447e236ce640eea4894a1154404f7b075438c8bed904dbfa056",
+    "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
+    "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
+   }
+  },
+  {
+   "at": "2026-12-28T20:52:12.582143+00:00",
+   "bank_id": "south-indian-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Hindu BusinessLine report inspected (30 Sep 2026): Mahesh Muralidhar Pai takes charge as MD & CEO from October 1; both verifiers confirmed with RBI-approved appointment effective 2026-10-01.",
+   "value": "Mahesh Muralidhar Pai",
+   "requested_value": "Mahesh Muralidhar Pai",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3e8cdc85",
+    "verifier_a": "verifiera-af0cdcb9",
+    "verifier_b": "verifierb-d7df88c4",
+    "reviewer": "review-8a7e439a"
+   },
+   "bundle": "2026-12-28-203903-batch",
+   "bundle_hashes": {
+    "scout": "51324926375a4c4405220faabd0deddf32bc01d0362431eaa843e4a24a7fac53",
+    "verifier-a": "ac2451e507b5d447e236ce640eea4894a1154404f7b075438c8bed904dbfa056",
+    "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
+    "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
+   }
+  },
+  {
+   "at": "2026-12-28T20:52:12.582143+00:00",
+   "bank_id": "south-indian-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Banks in India list inspected places South Indian Bank Limited under 'Private Sector Banks - Indian Banks'; archived About page calls it a private sector bank. Both verifiers confirmed.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3e8cdc85",
+    "verifier_a": "verifiera-af0cdcb9",
+    "verifier_b": "verifierb-d7df88c4",
+    "reviewer": "review-8a7e439a"
+   },
+   "bundle": "2026-12-28-203903-batch",
+   "bundle_hashes": {
+    "scout": "51324926375a4c4405220faabd0deddf32bc01d0362431eaa843e4a24a7fac53",
+    "verifier-a": "ac2451e507b5d447e236ce640eea4894a1154404f7b075438c8bed904dbfa056",
+    "verifier-b": "4a24ed9a0976bbfe0284f82ae5d3487cde0e27e907e394bd3d0cfa4e80981ebb",
+    "review": "841a2d904fb15fb9a8099db5b8e02c03f0284f6dc3a8e375607759a48e3f99c9"
+   }
   }
  ]
 }
