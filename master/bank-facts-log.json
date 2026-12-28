@@ -4469,6 +4469,206 @@
     "verifier-b": "cecbddb7174eb983fc6aef619d11980f1d361d10a27d31653d242077d952bbbb",
     "review": "6ee688170055d60ed458aafb5b3cb095e63398759ea046fcdb8853af9ff43051"
    }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 2026-12-21) fetched by reviewer contains 'Ctbc Bank Co.,Ltd'; both verifiers confirm and identity ties to packet bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official CTBC Bank About page fetched by reviewer states 'Date of Establishment March 14, 1966'; CTBC Private Banking page corroborates founding in 1966; both verifiers confirm.",
+   "value": "1966-03-14",
+   "requested_value": "1966-03-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "CTBC Private Banking About page fetched by reviewer names China Securities Investment Corp., the 1971 name Chinatrust Investment Company Limited, and prior name Chinatrust Commercial Bank verbatim; both verifiers confirm.",
+   "value": [
+    "China Securities Investment Corp.",
+    "Chinatrust Investment Company Limited",
+    "Chinatrust Commercial Bank"
+   ],
+   "requested_value": [
+    "China Securities Investment Corp.",
+    "Chinatrust Investment Company Limited",
+    "Chinatrust Commercial Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "CTBC Holding Location page fetched by reviewer gives CTBC Bank Co., Ltd. address at Jingmao 2nd Rd., Nangang Dist., Taipei, Taiwan; both verifiers confirm.",
+   "value": "Taipei, Taiwan",
+   "requested_value": "Taipei, Taiwan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official CTBC Bank and CTBC Holding pages fetched by reviewer use 'CTBC Bank Co., Ltd.'; RBI lists same entity as 'CTBC Bank Co., Limited' (styling variant); both verifiers confirm.",
+   "value": "CTBC Bank Co., Ltd.",
+   "requested_value": "CTBC Bank Co., Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Tribune/ANI report of 2026-05-13 fetched by reviewer quotes 'Tanmoy Adhikari, CEO India, CTBC Bank'; within 365-day currency and matches India-head scope; both verifiers confirm.",
+   "value": "Tanmoy Adhikari",
+   "requested_value": "Tanmoy Adhikari",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI Foreign Banks (Branch Mode) page fetched by reviewer lists CTBC Bank Co., Limited at #14 under branch-mode foreign banks; both verifiers confirm.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
+  },
+  {
+   "at": "2026-12-28T11:17:59.287779+00:00",
+   "bank_id": "ctbc-bank-co-ltd",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "CTBC Holding 'Our profile' and Location pages fetched by reviewer list CTBC Bank among CTBC Financial Holding's subsidiaries; both verifiers confirm.",
+   "value": "CTBC Financial Holding Co., Ltd.",
+   "requested_value": "CTBC Financial Holding Co., Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfef21a",
+    "verifier_a": "verifiera-062c330b",
+    "verifier_b": "verifierb-9310c008",
+    "reviewer": "review-aa630232"
+   },
+   "bundle": "2026-12-28-111513-batch",
+   "bundle_hashes": {
+    "scout": "c4608cdbfea309da4a27bb23e99deb1db29023fc0c41f94c2f49d3a2e0c80cb7",
+    "verifier-a": "58bf127779c720db40bb20ae1c501aa1c78ae4a0726de80727c951ecd2dcc950",
+    "verifier-b": "1328cb2b75f993e403775bee34b42715ecaa9527e548aede4ac5fed16a85b591",
+    "review": "6234a018684123c7cbe36b3103218e6f029049228ee6fc8066645d6b2ff095a9"
+   }
   }
  ]
 }
