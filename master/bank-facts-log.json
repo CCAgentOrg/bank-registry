@@ -12967,6 +12967,178 @@
     "verifier-b": "9b726e6be4d3b44d7c1578bf6e2231cd5b8d7059382731dff35526a0cfb25b7c",
     "review": "5e1981aead122abbb821ac9959f436501d978f6d41c411adf1877316edfc5e89"
    }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC 'List of Insured Banks' (page states updated as on December 21, 2026); 'Tamilnad Mercantile Bank Ltd.' appears in the T section of the active insured-banks list. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official About TMB page: 'Registered on May 11, 1921, and inaugurated on November 11, 1921' — exact registration date supports YYYY-MM-DD form. Both verifiers confirm.",
+   "value": "1921-05-11",
+   "requested_value": "1921-05-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same official About TMB page states the bank was 'founded as The Nadar Bank Ltd. in Tuticorin'. Both verifiers confirm.",
+   "value": [
+    "The Nadar Bank Ltd."
+   ],
+   "requested_value": [
+    "The Nadar Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official Contact Us page labels 'TMB's Head Office' at 'Tamilnad Mercantile Bank Ltd., 57, V.E. Road, Tuticorin, Tamilnadu, India. Zip : 628 002.' Both verifiers confirm.",
+   "value": "Tuticorin, Tamil Nadu",
+   "requested_value": "Tuticorin, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site footer on fetched tmb.bank.in pages reads 'Tamilnad Mercantile Bank Limited 57, V.E. Road, Tuticorin, Tamilnadu, India, PIN Code: 628 002', matching the packet name and TMBL IFSC prefix. Both verifiers confirm.",
+   "value": "Tamilnad Mercantile Bank Limited",
+   "requested_value": "Tamilnad Mercantile Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official Management page lists 'Thiru. Salee S Nair | M.Sc., CAIIB | Managing Director and CEO'; no competing MD/CEO on the page. Both verifiers confirm.",
+   "value": "Salee S Nair",
+   "requested_value": "Salee S Nair",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
+  },
+  {
+   "at": "2026-12-28T21:23:42.123506+00:00",
+   "bank_id": "tamilnad-mercantile-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About TMB page refers to 'the private banking sector'; packet category is private and no government, cooperative or foreign control is evidenced (Verifier A also cites RBI's Private Sector Banks list with matching tmb.bank.in link). Both verifiers confirm.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1dc1dd6",
+    "verifier_a": "verifiera-312742d2",
+    "verifier_b": "verifierb-00b160aa",
+    "reviewer": "review-6982b526"
+   },
+   "bundle": "2026-12-28-212033-batch",
+   "bundle_hashes": {
+    "scout": "67b7c19cff277a3facd76a1d21d69ec2b5a1a970581d1baf64f31d158dd383c0",
+    "verifier-a": "406b908587cc979fcfa056346cb1a8ca2d9e2600faf35e6f05de8421b64256ff",
+    "verifier-b": "fc02042336af17e6970af0c29b018462e5b6b763fa0ce8b12b997ebc3301de8e",
+    "review": "1f7c86d9a5d0a6157484a9387d522712f7ff2f0fb50cab2a9e7ecab229642d28"
+   }
   }
  ]
 }
