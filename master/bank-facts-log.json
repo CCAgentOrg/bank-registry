@@ -7759,6 +7759,202 @@
     "verifier-b": "6ef0eff0892c6ddf265a862ca8e5ff58a2e5391d321239967aaa5b35aea497cc",
     "review": "24a44af89ca0f558b76651b92d03930700c49f239c19fced3c4b5a094623b956"
    }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched DICGC's List of Insured Banks page, which states 'This List has been updated as on December 21, 2026', and 'Indian Bank' appears in the alphabetic list between 'India Post Payments Bank Limited' and 'Indian Overseas Bank'. Identity is tied to the packet's scheduled commercial Indian Bank (IFSC IDIB, apex indianbank.bank.in).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched indianbank.bank.in/en/history (last modified Apr 11, 2026): 'Bank was incorporated on March 5, 1907 with an Authorized Capital of Rs.20 lakh and commenced its business on August 15, 1907.' The exact date is published, so YYYY-MM-DD precision is appropriate; the bank's Profile page carries the same sentence.",
+   "value": "1907-03-05",
+   "requested_value": "1907-03-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official Bank's Profile page I fetched states 'In the year 1907, the Indian Bank Ltd. had the tree Banyan as a part of its emblem' — 'Ltd.' expands to 'Limited', and the 1970 Acquisition and Transfer of Undertakings Act First Schedule (cited by Verifier B via a bare-act reproduction, not used as primary evidence) pairs 'The Indian Bank Limited' with 'Indian Bank'. Allahabad Bank (amalgamated 2020) is correctly not listed as a former name of this bank.",
+   "value": [
+    "Indian Bank Limited"
+   ],
+   "requested_value": [
+    "Indian Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched RBI's Banks in India page: under Nationalised Banks, '7. Indian Bank Corporate Office, PB No: 5555, 254-260, Avvai Shanmugam Salai Royapettah, Chennai - 600014 Tamil Nadu'. The bank's own nodal-officers page gives its Head Office at 66 Rajaji Salai, Chennai 600001 — same city and state.",
+   "value": "Chennai, Tamil Nadu",
+   "requested_value": "Chennai, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. On the RBI Banks in India page I fetched, the bank is styled simply 'Indian Bank' with no corporate suffix, both in the Nationalised Banks address list and in the 'SBI & Nationalised Banks' list linking to indianbank.bank.in; the bank's own site uses the same name.",
+   "value": "Indian Bank",
+   "requested_value": "Indian Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched indianbank.bank.in/departments/managing-director-ceos-profile/: 'Shri. Binod Kumar — Managing Director & Chief Executive Officer' and 'Shri Binod Kumar assumed charge as Managing Director & Chief Executive Officer of Indian Bank on January 16, 2025'; the page footer shows 'Last modified on: Sep 19, 2026', current within the 365-day TTL. Office-holder name only, no personal details recorded.",
+   "value": "Binod Kumar",
+   "requested_value": "Binod Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched RBI Appendix Table IV.10 (At end-March 2025, published Dec 29, 2025): inside the 'Public Sector Banks' block, row '6 Indian Bank 73.8 17.8 4.7 0.3 0.0 3.2 0.2 95.1 4.9', with 73.8 in the 'Government' column; RBI's Banks in India also lists it under Nationalised Banks. Enum value 'government' (which the schema states includes public-sector banks) is correct.",
+   "value": "government",
+   "requested_value": "government",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
+  },
+  {
+   "at": "2026-12-28T14:08:53.138568+00:00",
+   "bank_id": "indian-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A abstained on schema applicability, which is not disagreement; Verifier B independently confirmed the same value. I fetched RBI's shareholding table myself: Indian Bank sits in the 'Public Sector Banks' block with 73.8% under the 'Government' column, and RBI's Banks in India lists it among Nationalised Banks — the Government of India is the majority and controlling owner, which is what the schema's 'a controlling parent if one exists' asks for on this optional-for-psb field. This matches the registry's existing accepted convention for other public-sector banks (e.g. Central Bank of India, Bank of India, Bank of Baroda).",
+   "value": "Government of India",
+   "requested_value": "Government of India",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-09359bec",
+    "verifier_a": "verifiera-d0e83e71",
+    "verifier_b": "verifierb-10298904",
+    "reviewer": "review-bcabd6b4"
+   },
+   "bundle": "2026-12-28-140405-batch",
+   "bundle_hashes": {
+    "scout": "9afc98c5211bc172b772b53e016ed58a95476a9243fc4974a2fe4ac89e4800f9",
+    "verifier-a": "b0c8ae49224388733cabfed0bdac1921b7b322794a3c293392e09b4a6b5d472a",
+    "verifier-b": "8e425a8118acebe2ec4703563efb6ceec67198e5b511036c66a5c2fea3b377a7",
+    "review": "20e0f9290f75193fa85d60933822fcbbcd4bfd2ad4301775b6809bc5564106b3"
+   }
   }
  ]
 }
