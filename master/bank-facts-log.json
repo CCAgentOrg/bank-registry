@@ -11359,6 +11359,202 @@
     "verifier-b": "125fa9a17c7c5829a7b88d30a960912d9f7b0e7ab7daf30a629484c579188f40",
     "review": "228e71ee1b99e9213b92e10db43894d6b61e507bffff541a328cd295d10d3c86"
    }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched DICGC List of Insured Banks (updated 21 December 2026) and found 'Qatar National Bank (Q.P.S.C.)' under Q; both verifiers confirmed the same value with no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the dated Internet Archive snapshot of QNB's FAQ page, which states the bank was incorporated in Qatar on 6 June 1964 under Emiri Decree No. 7; both verifiers confirmed, and identity is tied via the packet IFSC/apex and legal name.",
+   "value": "1964-06-06",
+   "requested_value": "1964-06-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI notification DBR.No.Ret.BC.06/12.06.149/2018-19 dated 1 November 2018, confirming the name changed from 'Qatar National Bank SAQ' to 'Qatar National Bank (Q.P.S.C.)' in the Second Schedule; both verifiers confirmed.",
+   "value": [
+    "Qatar National Bank SAQ"
+   ],
+   "requested_value": [
+    "Qatar National Bank SAQ"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched GLEIF LEI record 549300FFSRVBS0SQXY75 showing legal/headquarters address city Doha, region QA-DA, country QA; profile archive corroborates Qatari origin and both verifiers confirmed.",
+   "value": "Doha, Qatar",
+   "requested_value": "Doha, Qatar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI notification (2018 name alteration) and DICGC insured-bank listing, both naming 'Qatar National Bank (Q.P.S.C.)', matching the packet; both verifiers confirmed.",
+   "value": "Qatar National Bank (Q.P.S.C.)",
+   "requested_value": "Qatar National Bank (Q.P.S.C.)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the dated Internet Archive snapshot of QNB's Executive Management page listing 'Gaurav Gupta' as 'Chief Executive Officer - India'; both verifiers confirmed and the schema includes the India head.",
+   "value": "Gaurav Gupta",
+   "requested_value": "Gaurav Gupta",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer confirmed via GLEIF and QNB profile snapshot that the entity is the Qatari bank QNB Group; RBI lists it under foreign banks in India and the packet category is foreign; both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
+  },
+  {
+   "at": "2026-12-28T19:23:14.863836+00:00",
+   "bank_id": "qatar-national-bank-q-p-s-c",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched QNB profile snapshot and GLEIF LEI record identifying the parent banking group/head office as Qatar National Bank (Q.P.S.C.), branded QNB Group; both verifiers confirmed with no reject.",
+   "value": "Qatar National Bank (Q.P.S.C.) (QNB Group)",
+   "requested_value": "Qatar National Bank (Q.P.S.C.) (QNB Group)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3d0f56db",
+    "verifier_a": "verifiera-2e658efb",
+    "verifier_b": "verifierb-2a2aa932",
+    "reviewer": "review-407cf852"
+   },
+   "bundle": "2026-12-28-190523-batch",
+   "bundle_hashes": {
+    "scout": "7a82807fc4abd3f271be029052c6b973e72c9e71f7f91b707e8c376761a7fbf2",
+    "verifier-a": "02355485522295b29fece5c59cc261042e66017c5535eb29f23bfbaaa5ec02ce",
+    "verifier-b": "17a75b1a61f6615671395bc4309f58d87b16351fc33763d02d2c1b2683ee407e",
+    "review": "938507a66bdfb489b3c540894e2f25946a3708503d4788c130f7dbd84e2d35f5"
+   }
   }
  ]
 }
