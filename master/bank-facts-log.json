@@ -14071,6 +14071,174 @@
     "verifier-b": "f1c2715f91bc5334afded56b7bf3f5d326757febb6fecd50c215858b00d3c84d",
     "review": "4b7fdbde81522533e61b767ef08da0b4c354e857f41cddaaa54067400443c084"
    }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched DICGC List of Insured Banks (updated as on December 21, 2026) and saw 'Unity Small Finance Bank Ltd.' under U; both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI press release 2021-2022/1131: 'Unity Small Finance Bank Limited has commenced operations as a small finance bank with effect from November 1, 2021.' Both verifiers confirmed.",
+   "value": "2021-11-01",
+   "requested_value": "2021-11-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI's Private Sector Banks – Indian Banks page listing Unity Small Finance Bank Limited's registered office at Ansal Bhawan, 16 K.G. Marg, New Delhi - 110001; field allows registered office. Both verifiers confirmed.",
+   "value": "New Delhi, Delhi",
+   "requested_value": "New Delhi, Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release names 'Unity Small Finance Bank Limited' and Crisil rating rationale uses the same legal name; both verifiers confirmed and reviewer inspected both sources.",
+   "value": "Unity Small Finance Bank Limited",
+   "requested_value": "Unity Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-inspected Crisil rationale (July 31, 2026) states 'Inderjit Camotra, Managing Director and CEO of Unity SFB'; both verifiers additionally confirmed the RBI-approved tenure extension through February 4, 2027 with no confirmed successor as of December 2026.",
+   "value": "Inderjit Camotra",
+   "requested_value": "Inderjit Camotra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-inspected RBI press release ties the licence to the 'on tap' Guidelines for Licensing of Small Finance Banks in the Private Sector and names Centrum Financial Services Limited as promoter; Crisil confirms private promotion by CFSL and backing by Resilient Innovations (BharatPe). Both verifiers confirmed.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
+  },
+  {
+   "at": "2026-12-28T22:03:16.266253+00:00",
+   "bank_id": "unity-small-finance-bank-limited",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-inspected RBI release names Centrum Financial Services Limited as promoter; Crisil states Unity SFB is promoted by CFSL and backed by BharatPe's parent Resilient Innovations Pvt Ltd (RIPL) as financial investor. Both verifiers confirmed the combined value.",
+   "value": "Centrum Financial Services Limited (CFSL) and Resilient Innovations Private Limited (BharatPe)",
+   "requested_value": "Centrum Financial Services Limited (CFSL) and Resilient Innovations Private Limited (BharatPe)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f8cf68e",
+    "verifier_a": "verifiera-c97633b9",
+    "verifier_b": "verifierb-45f15c0f",
+    "reviewer": "review-d5c4eba3"
+   },
+   "bundle": "2026-12-28-215359-batch",
+   "bundle_hashes": {
+    "scout": "e21db39ab0d8385a4fdc59176d9c2d1eaf713fe13bd0f0ec0e0b715cdfbcbdee",
+    "verifier-a": "531221b5eee93177e4943e07fddef7aaf25f575c2ee1ec794c4abf69571741d4",
+    "verifier-b": "c0b803b7007dd2bae3c9bf7e8ae68f6101b2b60e5580234d67704e5d2d54a0a6",
+    "review": "cc3359c7022e7a07965756f236d38364fe65570dee320aff32b1c5f2de9e398f"
+   }
   }
  ]
 }
