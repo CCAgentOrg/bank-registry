@@ -15337,6 +15337,204 @@
     "verifier-b": "cc83ec580ed95498c993dd4998ad5c39bf4dabc2632718ad6a09afa727f7ab4e",
     "review": "458791e1546b84fe13a8de7ca985b8067fced24bb3ca92f78c8c6284c81734a3"
    }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official DICGC List of Insured Banks (updated as on December 21, 2026) directly fetched and lists 'The Akola-Washim District Central Co-Operative. Bank Ltd.,'; both verifiers confirm. The Scout's secondary 'Registered with DICGC' quote did not appear on the fetched policy page, but the primary DICGC register supports the value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's official history page states registration on 05.02.1909 (०५.०२.१९०९), and GLEIF record 335800OMPFAF3UZBZ412 gives creationDate 1909-02-04T18:30:00Z, which is 5 February 1909 IST; both verifiers confirm.",
+   "value": "1909-02-05",
+   "requested_value": "1909-02-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record lists 'THE AKOLA DISTRICT CENTRAL CO OP BANK LIMITED' as PREVIOUS_LEGAL_NAME; the bank's history page states the earliest name was 'दि अकोला सेंट्रल अर्बन बँक लि.,अकोला' (The Akola Central Urban Bank Ltd., Akola). Both verifiers confirm.",
+   "value": [
+    "The Akola District Central Co Op Bank Limited",
+    "The Akola Central Urban Bank Ltd., Akola"
+   ],
+   "requested_value": [
+    "The Akola District Central Co Op Bank Limited",
+    "The Akola Central Urban Bank Ltd., Akola"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's privacy policy gives registered office at Civil Lines, Akola, Maharashtra, Pin 444001; GLEIF legal and headquarters addresses give city AKOLA, region IN-MH. Both verifiers confirm.",
+   "value": "Akola, Maharashtra",
+   "requested_value": "Akola, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own policy page defines the bank as 'The Akola-Washim District Central Co-operative Bank Ltd., Akola' registered under the Co-operative Society Act, 1960; GLEIF legal name is 'THE AKOLA-WASHIM DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED'. Both verifiers confirm.",
+   "value": "The Akola-Washim District Central Co-operative Bank Ltd.",
+   "requested_value": "The Akola-Washim District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official bank board page bank-bod.php lists 'मा. श्री. अनंत लिलाधर वैद्य' as मुख्य कार्यकारी अधिकारी; NAFSCOB 2025-26 DCCB directory entry for Akola District Central Coop. Bank Ltd. gives SHRI ANANT LILADHAR VAIDYA, CHIEF EXECUTIVE OFFICER. Both verifiers confirm; note the Scout's cited bank-management.php quote is no longer present on that page, but the official board page and directory substantiate the same value.",
+   "value": "Anant Liladhar Vaidya",
+   "requested_value": "Anant Liladhar Vaidya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a district central co-operative bank stated on its own policy page to be registered under the Co-operative Society Act, 1960. Both verifiers confirm the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
+  },
+  {
+   "at": "2026-12-28T23:46:07.352884+00:00",
+   "bank_id": "akola-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank history page records registration by the Registrar of Co-operative Societies (सहकारी संस्थांचे रजिस्ट्रार) on 5 February 1909; the bank is in Akola, Maharashtra and registered under the Maharashtra Co-operative Societies Act, 1960. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7f8fef1",
+    "verifier_a": "verifiera-84993d2c",
+    "verifier_b": "verifierb-a04beea8",
+    "reviewer": "review-ab9fd378"
+   },
+   "bundle": "2026-12-28-233311-batch",
+   "bundle_hashes": {
+    "scout": "01331425833a30ededd793e85ee69e5a4c9befb90bcbf21a53562d65e08aa90d",
+    "verifier-a": "4567c46b560158abea7b10dcec33557835b56f802b1d6a7ee4c9479598de4a46",
+    "verifier-b": "307cb3625de367814134ea58be2bac2aa38ec5bb017425a8583b56ad3058b150",
+    "review": "1de53d75b557de4def49d2015fc8f8eab30d974322938225b971cc975f998a2d"
+   }
   }
  ]
 }
