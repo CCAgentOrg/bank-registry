@@ -1,12 +1,12 @@
 metric,value
-reports.date,2026-12-27
+reports.date,2026-12-28
 reports.dnssec.registered,1581
-reports.dnssec.signed,267
-reports.dnssec.pct,16.9
+reports.dnssec.signed,268
+reports.dnssec.pct,17.0
 reports.dnssec.by_type[O-UCB].type,O-UCB
 reports.dnssec.by_type[O-UCB].n,623
-reports.dnssec.by_type[O-UCB].signed,90
-reports.dnssec.by_type[O-UCB].pct,14.4
+reports.dnssec.by_type[O-UCB].signed,91
+reports.dnssec.by_type[O-UCB].pct,14.6
 reports.dnssec.by_type[unmapped].type,unmapped
 reports.dnssec.by_type[unmapped].n,399
 reports.dnssec.by_type[unmapped].signed,63
@@ -96,9 +96,9 @@ reports.dnssec.largest_unsigned[nsdlpayments.bank.in].t,PB
 reports.dnssec.largest_unsigned[mpgb.bank.in].d,mpgb.bank.in
 reports.dnssec.largest_unsigned[mpgb.bank.in].h,48
 reports.dnssec.largest_unsigned[mpgb.bank.in].t,
-reports.dnssec.unsigned_banks,1314
+reports.dnssec.unsigned_banks,1313
 reports.testestates.hosts,2012
-reports.testestates.banks,125
+reports.testestates.banks,124
 reports.testestates.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.testestates.top[hdfcuat.bank.in].n,218
 reports.testestates.top[axis.bank.in].d,axis.bank.in
@@ -114,7 +114,7 @@ reports.testestates.top[yesuat.bank.in].n,94
 reports.testestates.top[indianbankuat.bank.in].d,indianbankuat.bank.in
 reports.testestates.top[indianbankuat.bank.in].n,90
 reports.testestates.top[pnbuat.bank.in].d,pnbuat.bank.in
-reports.testestates.top[pnbuat.bank.in].n,85
+reports.testestates.top[pnbuat.bank.in].n,86
 reports.testestates.top[kvbuat.bank.in].d,kvbuat.bank.in
 reports.testestates.top[kvbuat.bank.in].n,56
 reports.testestates.top[kotakuat.bank.in].d,kotakuat.bank.in
@@ -129,8 +129,8 @@ reports.testestates.top[dbs.bank.in].d,dbs.bank.in
 reports.testestates.top[dbs.bank.in].n,39
 reports.testestates.top[indusind.bank.in].d,indusind.bank.in
 reports.testestates.top[indusind.bank.in].n,39
-reports.httpsgap.probed,4588
-reports.httpsgap.https,3581
+reports.httpsgap.probed,4592
+reports.httpsgap.https,3585
 reports.httpsgap.gap,1007
 reports.httpsgap.banks,235
 reports.httpsgap.top[axis.bank.in].d,axis.bank.in
@@ -163,7 +163,7 @@ reports.httpsgap.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.httpsgap.top[hdfcuat.bank.in].n,18
 reports.httpsgap.top[hdfc.bank.in].d,hdfc.bank.in
 reports.httpsgap.top[hdfc.bank.in].n,17
-reports.hosting.hosts,866
+reports.hosting.hosts,868
 reports.hosting.banks,436
 reports.hosting.top[mrb.bank.in].d,mrb.bank.in
 reports.hosting.top[mrb.bank.in].n,12
@@ -198,7 +198,7 @@ reports.hosting.top[dcbtehri.bank.in].n,7
 reports.hosting.prefixes[mail].p,mail
 reports.hosting.prefixes[mail].n,409
 reports.hosting.prefixes[webmail].p,webmail
-reports.hosting.prefixes[webmail].n,141
+reports.hosting.prefixes[webmail].n,143
 reports.hosting.prefixes[cpanel].p,cpanel
 reports.hosting.prefixes[cpanel].n,66
 reports.hosting.prefixes[webdisk].p,webdisk
@@ -1302,7 +1302,7 @@ reports.exposed.by_bank[cucbl.bank.in].signals.git,2
 reports.exposed.sample,"ammco.bank.in,bariabnsb.bank.in,bds.bank.in,bedkihal.bank.in,bhagyalakshmi.bank.in,bhucb.bank.in,biharscb.bank.in,bilagiurban.bank.in,bnsb.bank.in,cardtoken.axis.bank.in,chatbot-api.indusind.bank.in,chatbotsit.indusind.bank.in,chikkamagalurudcc.bank.in,cucbl.bank.in,dcbbahraich.bank.in,dccbmotihari.bank.in,dccbsasaram.bank.in,dccbsiwan.bank.in,dccbsupaul.bank.in,earlycredit.indusind.bank.in"
 reports.comparison[O-UCB].type,O-UCB
 reports.comparison[O-UCB].n,623
-reports.comparison[O-UCB].dnssec,14.4
+reports.comparison[O-UCB].dnssec,14.6
 reports.comparison[O-UCB].dmarc_reject,54.4
 reports.comparison[O-UCB].spf_strict,44.9
 reports.comparison[O-UCB].mta_sts,0.6

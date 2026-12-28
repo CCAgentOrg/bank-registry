@@ -1,7 +1,7 @@
 bank.in Birth & Death Registry — full digest
 ==============================================
 
-Snapshot: 2026-12-27
+Snapshot: 2026-12-28
 Site: https://bankregistry.cashlessconsumer.in/
 Publisher: CashlessConsumer (https://cashlessconsumer.in/)
 Source repo: https://github.com/CCAgentOrg/bank-registry
@@ -10,19 +10,19 @@ TOTALS
   apex banks: 1,616
   registered: 1,581
   delegated: 1,575
-  DNSSEC-signed: 267 (16.9% of registered)
-  hosts: 18,494
+  DNSSEC-signed: 268 (17.0% of registered)
+  hosts: 18,498
   alive: 10,617
-  silent: 7,679
-  dead: 198
-  https: 3,581
-  our_dns: 4,588
-  up_live: 10,441
+  silent: 7,684
+  dead: 197
+  https: 3,585
+  our_dns: 4,592
+  up_live: 10,439
 
 REPORTS
-  DNSSEC: 267/1,581 signed (16.9%)
+  DNSSEC: 268/1,581 signed (17.0%)
   Signed by institution type:
-    O-UCB: 90/623 (14.4%)
+    O-UCB: 91/623 (14.6%)
     unmapped: 63/399 (15.8%)
     DCCB: 4/297 (1.3%)
     Private: 52/66 (78.8%)
@@ -45,7 +45,7 @@ REPORTS
     hsbc.bank.in — 86 hosts (Foreign)
     sc.bank.in — 83 hosts (Foreign)
     unionbankofindia.bank.in — 73 hosts (PSB)
-  Test/UAT estates: 2,012 hosts across 125 banks
+  Test/UAT estates: 2,012 hosts across 124 banks
   Top banks:
     hdfcuat.bank.in: 218
     axis.bank.in: 162
@@ -54,12 +54,12 @@ REPORTS
     idfcfirst.bank.in: 105
     yesuat.bank.in: 94
     indianbankuat.bank.in: 90
-    pnbuat.bank.in: 85
+    pnbuat.bank.in: 86
     kvbuat.bank.in: 56
     kotakuat.bank.in: 48
     deutsche.bank.in: 45
     equitasuat.bank.in: 43
-  HTTPS gap: 1,007 of 4,588 probed hosts across 235 banks
+  HTTPS gap: 1,007 of 4,592 probed hosts across 235 banks
   Top banks:
     axis.bank.in: 73
     sbiuat.bank.in: 57
@@ -73,10 +73,10 @@ REPORTS
     canarabank.bank.in: 25
     idbi.bank.in: 21
     federal.bank.in: 21
-  Default hosting hostnames: 866 hosts across 436 banks
+  Default hosting hostnames: 868 hosts across 436 banks
   Top prefixes:
     mail: 409
-    webmail: 141
+    webmail: 143
     cpanel: 66
     webdisk: 54
     cpcontacts: 51
@@ -140,7 +140,7 @@ TRIVIA
   longest_hostname: {"d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in", "n": 57}
   median_hosts_per_bank: 3
   single_host_banks: 220
-  silent_banks: 92
+  silent_banks: 93
   in_zone_ns: 1575
   known_created: 1579
   known_created_missing: 2
@@ -149,9 +149,9 @@ TRIVIA
   up_only_apexes (9): easf.bank.in, hdfcbk.bank.in, indusinds.bank.in, iobuat.bank.in, jpbuat.bank.in, kalyan.bank.in, kalyanjanatauat.bank.in, kotakapis.bank.in, kucblho.bank.in
 
 TOP HOSTNAME PREFIXES
-  ['www', 4907]
+  ['www', 4908]
   ['mail', 708]
-  ['webmail', 217]
+  ['webmail', 218]
   ['cpanel', 119]
   ['webdisk', 110]
   ['cpcontacts', 108]
@@ -221,6 +221,7 @@ DATA CATALOG (data/)
   tickers.json [static] — NSE stock tickers (symbol + ISIN) for listed banks in the registry, matched to active-bank master ids; unlisted banks have no entry (producer: hand-curated mapping (edit this file to add/update listings); cadence: manual, when listings change)
   incidents.json [derived] — Normalised bank cyber-incident index: validated against data/lookup.json bank ids, grouped by apex and bank id, with claim-status labels/classes (producer: scripts/build_incidents.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
   sweep-state.json [static] — Per-bank deep public-record sweep state (docs/deep-research.md): swept date, tier, batch, search rounds and findings added per bank; drives the clean-page/kundli sweep status lines (producer: hand-curated via sweep merge script (edit to mark banks swept); cadence: manual, per sweep batch)
+  bank-facts.json [derived] — Independently reviewed bank-profile facts keyed by active-bank id: legal name, establishment, headquarters, ownership, sponsor/parent, MD/CEO, co-operative registration, DICGC cover, former names, each with as-of/review dates and sources (producer: scripts/build_bank_facts.py; cadence: after fact_ops.py apply or a periodic maintenance bundle; rebuilt before Kundli)
 
 DEFINITIONS
   Apex bank: a registered X.bank.in domain.
