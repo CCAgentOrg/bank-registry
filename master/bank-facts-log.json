@@ -901,6 +901,178 @@
     "verifier-b": "264f53ff235bc056aebf4740caf63e2231434e48e45d1deec287968e8845ed10",
     "review": "d40a9463e90b820d37b44ff468c1f2904775ef46acc7450f276cd02cbdd51626"
    }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetch of DICGC List of Insured Banks shows header 'This List has been updated as on December 21, 2026' and the alphabetical entry 'Axis Bank Ltd' (with xlsx dated 21.12.2026); Axis Bank site footer also reads 'Axis Bank is registered with DICGC'. Both Verifier A and Verifier B confirm with identity_ok; identity tied by apex axis.bank.in / RBI listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetch of axis.bank.in Corporate Profile contains 'The Bank was promoted in 1993, jointly by Specified Undertaking of Unit Trust of India (SUUTI) ...' and 'begun operations in 1994'; year precision fits schema date_year. Both verifiers confirm; the exact incorporation day was not published on a fetchable page, so YYYY is the correct granularity rather than a guess.",
+   "value": "1993",
+   "requested_value": "1993",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetch of the Corporate Profile states 'Axis Bank, a new generation private sector bank earlier known as UTI Bank, started its operations in 1994'. Both verifiers confirm the same list; 'UTI Bank Limited' appears only in search index, so the fetched spelling in the claim is the right level.",
+   "value": [
+    "UTI Bank"
+   ],
+   "requested_value": [
+    "UTI Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetch of the RBI 'Banks in India' page lists '1 Axis Bank Limited \"Trishul\", Third Floor, Opp. Samartheshwar Temple, Law Garden, Ellisbridge Ahmedabad – 380006 Gujarat', and the Corporate Profile's 'Registered Office' block gives the same Trishul, Ellisbridge, Ahmedabad, Gujarat address (the Mumbai Axis House entry is labelled Corporate Office). Schema help covers headquarters or registered office. Both verifiers confirm.",
+   "value": "Ahmedabad, Gujarat",
+   "requested_value": "Ahmedabad, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetch of RBI 'Banks in India' shows 'Private Sector Banks – Indian Banks ... 1 Axis Bank Limited' with the registered address, and the 'Domestic Private Sector Banks' list links entry 1 'Axis Bank Limited' to https://www.axis.bank.in/, matching the packet website/apex anchor. DICGC abbreviates it as 'Axis Bank Ltd'. Both verifiers confirm.",
+   "value": "Axis Bank Limited",
+   "requested_value": "Axis Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetch of https://www.axis.bank.in/about-us/senior-management/amitabh-chaudhry shows the heading 'Amitabh Chaudhry' with the role line 'Managing Director and Chief Executive Officer' on the official 2026 site. Office-holder only, within the personal-data rule. Both verifiers confirm.",
+   "value": "Amitabh Chaudhry",
+   "requested_value": "Amitabh Chaudhry",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
+  },
+  {
+   "at": "2026-12-28T05:17:06.605281+00:00",
+   "bank_id": "axis-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own fetches show RBI classing Axis Bank Limited under 'Domestic Private Sector Banks' and 'Private Sector Banks – Indian Banks', and the Corporate Profile stating 'Axis Bank is the third largest private sector bank in India'. Enum value 'private' is supported; both verifiers confirm.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-afff70a7",
+    "verifier_a": "verifiera-dacb4cd8",
+    "verifier_b": "verifierb-e7365190",
+    "reviewer": "review-7907f46a"
+   },
+   "bundle": "2026-12-28-045455-batch",
+   "bundle_hashes": {
+    "scout": "450b75d33fd759733c9f5e2619263bf0b511e8cee7f7a78e6ea04c71b217ac78",
+    "verifier-a": "c0b239b844ecb9709f748367708827baa76b41738f4842983b7baa49b54dd6ca",
+    "verifier-b": "bc907e00bd48610043c581f384ae0a59b127c76ec3da542ef66adeea44da3969",
+    "review": "21e006901b78b19952498196e808b1b68e5f765aab77c779a87382c676b61b3f"
+   }
   }
  ]
 }
