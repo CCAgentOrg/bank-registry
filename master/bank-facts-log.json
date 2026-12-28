@@ -4075,6 +4075,206 @@
     "verifier-b": "c782fe0bfc25e36f5c592cb25dfb9ce150ac97063e8163602bfae439ec260f8c",
     "review": "1eed135fe29b86e2acd9228af337983efc890c370c3bb79438a3bbf1df52440b"
    }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC 'List of Insured Banks' (page states updated as on December 21, 2026) and found the exact entry 'Credit Agricole Corporate And Investment Bank' in the C block between 'Costal Local Area Bank Ltd.' and 'Credit Suisse Ag'. Identity anchored by the same name on RBI's Foreign Banks (Branch Mode) list entry 13. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched French Annuaire des Entreprises API for SIREN 304187701: company-level \"date_creation\":\"1973-01-01\" with \"etat_administratif\":\"A\" and siege at 12 PLACE DES ETATS UNIS 92120 MONTROUGE; the siege establishment's own date_creation is 2016-02-01. Year-only shape is appropriate since 1 January is a registry default, matching the date_year rule. Both verifiers confirmed.",
+   "value": "1973",
+   "requested_value": "1973",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched FSMA Belgium party record (bank code CRLYBEBB, matching packet IFSC CRLY; home country France) whose Legal name table lists exactly three prior names: Banque Indosuez (28/02/1996-27/05/1997), Crédit Agricole Indosuez SA (28/05/1997-09/05/2004), Calyon SA (10/05/2004-05/02/2010), then the current name from 06/02/2010. Both verifiers confirmed.",
+   "value": [
+    "Banque Indosuez",
+    "Crédit Agricole Indosuez SA",
+    "Calyon SA"
+   ],
+   "requested_value": [
+    "Banque Indosuez",
+    "Crédit Agricole Indosuez SA",
+    "Calyon SA"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "FSMA record gives Address Place des Etats-Unis 12, 92120, Montrouge, FR (valid from 26/01/2015) with home country France; French registry record gives the same Montrouge address with \"est_siege\":true and \"libelle_commune\":\"MONTROUGE\". Registered office of the entity; Indian operations sit in the Mumbai principal branch (RBI entry 13). Both verifiers confirmed.",
+   "value": "Montrouge, France",
+   "requested_value": "Montrouge, France",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "FSMA legal-name row 'Crédit Agricole Corporate and Investment Bank' valid from 06/02/2010; French registry \"nom_raison_sociale\":\"CREDIT AGRICOLE CORPORATE AND INVESTMENT BANK\" for the same SIREN; RBI lists 'Credit Agricole Corporate and Investment Bank' at entry 13. Both verifiers confirmed.",
+   "value": "Crédit Agricole Corporate and Investment Bank",
+   "requested_value": "Crédit Agricole Corporate and Investment Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ca-cib.com/en/our-network-india: the page's pull-quote is attributed to 'Franck Passillier — Senior Country Officer', the India country head, and the same page carries the Mumbai branch address 11/F, 12/F and 14/F Hoechst House, Nariman Point, Mumbai 400021, which matches RBI entry 13, tying the page to this bank. Page is current (documents dated Dec 2026). Registry convention for foreign banks is the India head, not the group CEO. Both verifiers confirmed.",
+   "value": "Franck Passillier",
+   "requested_value": "Franck Passillier",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Foreign Banks (Branch Mode)' list entry 13 places the bank's Indian presence as a branch of a foreign bank; FSMA records Home country France and Legal form 'Foreign entity' (15/01/1996). Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
+  },
+  {
+   "at": "2026-12-28T11:03:58.491338+00:00",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ca-cib.com/en/about-us: 'Crédit Agricole Corporate and Investment Bank (Crédit Agricole CIB) is the corporate and investment bank of the Crédit Agricole Group.' The direct majority shareholder Crédit Agricole S.A. is not separately sourced in the bundle, but the schema asks for the parent banking group of a foreign bank and the official page states that group parentage verbatim. Both verifiers confirmed the same value.",
+   "value": "Crédit Agricole Group",
+   "requested_value": "Crédit Agricole Group",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-150e74fc",
+    "verifier_a": "verifiera-c105bce0",
+    "verifier_b": "verifierb-52571fa8",
+    "reviewer": "review-0bab44ed"
+   },
+   "bundle": "2026-12-28-105848-batch",
+   "bundle_hashes": {
+    "scout": "d1c8180c819c13e74a10bb035e1a3d99f7ca261b5ef0f68cf8a3a621378381db",
+    "verifier-a": "bacec93061b2368b89f2db1d4f495ae578706efb42e88d5e81b9ce5ec2e4911d",
+    "verifier-b": "b43755993f19baf2bd61295347b8b1e707f581c2084a12ba182fca2508f255b7",
+    "review": "d7f14b986df87606c8b9f1192edd660bf4c61927c69c4a0334f3f535e63404b8"
+   }
   }
  ]
 }
