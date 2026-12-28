@@ -2817,6 +2817,204 @@
     "verifier-b": "0650868c43ce0d83a8dda0360625ba964b31fe00f58f40f34973c650988d0e71",
     "review": "b262ba4ac0370ca56ca93f15bde2c5307da20c97f3876e4ce5c015bb16e2cac3"
    }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.dicgc.org.in/insured-banks: banner reads 'This List has been updated as on December 21, 2026' and the B section lists 'B N P Paribas'. Identity tied to the RBI foreign-bank entry #10 'BNP Paribas'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched French government registry (recherche-entreprises.api.gouv.fr, SIREN 662042449): nom_raison_sociale 'BNP PARIBAS', siege '16 BOULEVARD DES ITALIENS 75009 PARIS', date_creation '1966-07-01'. The India legal-information page ties the India branch to this same entity (RCS 662 042 449 Paris). Registry convention for foreign banks uses the legal entity's incorporation date (cf. Barclays Bank PLC 1971-10-04). Both verifiers confirmed.",
+   "value": "1966-07-01",
+   "requested_value": "1966-07-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://histoire.bnpparibas/en/in-india-for-over-150-years/: 'In 1860 the Comptoir d'Escompte de Paris opened a branch in Calcutta', 'In 1966, the Comptoir National d'Escompte de Paris (CNEP) and Banque Nationale pour le Commerce et l'Industrie (BNCI) merged to form Banque Nationale de Paris (BNP)', and the 2000 BNP-Paribas merger creating BNP Paribas Group. Both names are documented predecessor/operating names for the India franchise. Verifier B noted BNCI is also named on the page but omitted by Scout; that is an omission, not a contradiction, and I do not invent an additional value. Both verifiers confirmed.",
+   "value": [
+    "Banque Nationale de Paris (BNP)",
+    "Comptoir National d'Escompte de Paris (CNEP)"
+   ],
+   "requested_value": [
+    "Banque Nationale de Paris (BNP)",
+    "Comptoir National d'Escompte de Paris (CNEP)"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched legal-information page: 'Head Office information: BNP Paribas, a public limited company. Registered office: 16, boulevard des Italiens, 75009 Paris. Commercial register (RCS) number: 662 042 449 Paris.' French registry confirms address '16 BOULEVARD DES ITALIENS 75009 PARIS', libelle_commune 'PARIS'. Matches registry convention for foreign-headquartered banks ('London, United Kingdom', 'Beijing, China'). Both verifiers confirmed.",
+   "value": "Paris, France",
+   "requested_value": "Paris, France",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI Foreign Banks (Branch Mode) page: entry '10 BNP Paribas 1 North Avenue, Maker Maxity ... Mumbai - 400051 Maharashtra'. Fetched legal-information page: 'BNP Paribas, India branch ... FCRN F00743 Incorporated in France' and 'BNP Paribas, a public limited company'. French registry gives nom_raison_sociale 'BNP PARIBAS' with 'HELLO BANK!' only as nom_commercial. Both verifiers confirmed.",
+   "value": "BNP Paribas",
+   "requested_value": "BNP Paribas",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched BNP Paribas Cardif press release dated 2026-07-24 quoting 'Sanjay Singh, CEO and Head of Territory, BNP Paribas in India', plus the 2021-08-30 appointment release and the IFCCI speaker profile. The India site has no leadership page (about-us has no CEO mention; our-leadership/who-we-are 404), so the July 2026 Group release is the currency anchor. Both verifiers confirmed.",
+   "value": "Sanjay Singh",
+   "requested_value": "Sanjay Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI page listing BNP Paribas under 'Foreign Banks (Branch Mode)' and the legal-information page stating the India branch is 'Incorporated in France with limited liability' with FCRN F00743. Enum 'foreign' applies. Both verifiers confirmed.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
+  },
+  {
+   "at": "2026-12-28T09:36:52.442312+00:00",
+   "bank_id": "bnp-paribas",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched legal-information page: the India branch is part of the French legal entity BNP Paribas (registered office 16, boulevard des Italiens, 75009 Paris, RCS 662 042 449 Paris); history page confirms the 2000 merger created 'the BNP Paribas Group in France'. Consistent with registry treatment of foreign-bank branches (Bank of China Limited). Both verifiers confirmed.",
+   "value": "BNP Paribas",
+   "requested_value": "BNP Paribas",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-168e7855",
+    "verifier_a": "verifiera-22b806cb",
+    "verifier_b": "verifierb-412ade08",
+    "reviewer": "review-eaeb09d3"
+   },
+   "bundle": "2026-12-28-093116-batch",
+   "bundle_hashes": {
+    "scout": "0602a78f64e9eec37069654483763cb82de9b1989c816f319117bb5d21c68d47",
+    "verifier-a": "2342936188673597a3fe1d9bc62537ae22b6df5fb91f2c16530f2ae6f493840a",
+    "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
+    "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
+   }
   }
  ]
 }
