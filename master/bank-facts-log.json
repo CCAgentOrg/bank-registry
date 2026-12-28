@@ -3015,6 +3015,178 @@
     "verifier-b": "d0df525907260bf801ecd2a2c43c6f5431deed5667454b200aa683c893e2ccb9",
     "review": "dafc59bb2e87a7526185a2968f1d9507f189c88c59adc0c843845616308bfb4e"
    }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the bank's Normal Savings Account page via the Zo browser reader, which states verbatim: 'All bank deposits are covered under the insurance scheme offered by the Deposit Insurance and Credit Guarantee Corporation of India (DICGC), subject to certain limits and conditions.' Identity tied by official domain capital.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the SEBI prospectus PDF (dated 2024-02-10) and read its text: incorporation as 'Capital Local Area Bank Limited' on May 31, 1999, CIN U65110PB1999PLC022634 matching the packet anchors; exact date is published so YYYY-MM-DD is correct.",
+   "value": "1999-05-31",
+   "requested_value": "1999-05-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. SEBI prospectus text says the bank was incorporated as 'Capital Local Area Bank Limited' and that the name 'was subsequently changed to Capital Small Finance Bank Limited'; RBI press release 2015-2016/2511 (27/04/2016) states the SFB 'has been set up by converting the erstwhile Capital Local Area Bank Ltd.' Identity tied by CIN and RBI listing.",
+   "value": [
+    "Capital Local Area Bank Limited"
+   ],
+   "requested_value": [
+    "Capital Local Area Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Bank about-us page (fetched via reader) states 'Headquartered in Jalandhar, Punjab'; RBI's list of Indian private-sector banks gives the registered office as Midas Corporate Park, 37 G.T. Road, Jalandhar 144001, Punjab. Both sources read directly in this run; identity tied by RBI listing and bank domain.",
+   "value": "Jalandhar, Punjab",
+   "requested_value": "Jalandhar, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. RBI register lists '25 Capital Small Finance Bank Limited' under Small Finance Banks (SFBs); SEBI prospectus cover page reads 'CAPITAL SMALL FINANCE BANK LIMITED, Corporate Identity Number: U65110PB1999PLC022634' (packet IFSC prefix CLBL, apex capital.bank.in).",
+   "value": "Capital Small Finance Bank Limited",
+   "requested_value": "Capital Small Finance Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched capital.bank.in/leaders-team via the Zo browser reader; the live page shows 'Mr. Sarvjit Singh Samra' immediately followed by the heading 'Managing Director & CEO'. Official site, identity tied to the packet domain.",
+   "value": "Sarvjit Singh Samra",
+   "requested_value": "Sarvjit Singh Samra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
+  },
+  {
+   "at": "2026-12-28T10:12:08.946936+00:00",
+   "bank_id": "capital-small-finance-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. RBI's About Us page, read directly in this run, places Capital Small Finance Bank Limited under 'Private Sector Banks – Indian Banks' → 'Small Finance Banks (SFBs)'; the SEBI prospectus lists only individual promoters (Sarvjit Singh Samra et al.), consistent with private ownership. No government, foreign, co-operative or joint control shown.",
+   "value": "private",
+   "requested_value": "private",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-402adc17",
+    "verifier_a": "verifiera-5be2861e",
+    "verifier_b": "verifierb-90847c4c",
+    "reviewer": "review-81e5857b"
+   },
+   "bundle": "2026-12-28-095250-batch",
+   "bundle_hashes": {
+    "scout": "a7b9df7bdc9b6081b7b505b6acbb5f5ae144c3726694bae6c19ad20682489f2a",
+    "verifier-a": "45a6af369152da8df7d7efbf9f6242eb9838f9ae064787c67f10f98db678ef22",
+    "verifier-b": "c4eff2e28f51eeb4c7cd9652cfb02db05a1ae6b5f4150b9b07ea56e457fdaaba",
+    "review": "8c74734a90e84b2d3c8a3f92d9f4a31c04538ca2b9f810933a2ed6f4540c1ca4"
+   }
   }
  ]
 }
