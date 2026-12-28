@@ -5575,6 +5575,202 @@
     "verifier-b": "695ae9f7428f76bab58688a34cfff40fd52667501b90614387893483b7f51214",
     "review": "3f68ca037c39ee6d4d86f4cade698cb24b0d0e2a21bfc6520a7592d25253c15d"
    }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' (updated 2026-12-21), inspected directly, carries 'Doha Bank Q.P.S.C' under D; both verifiers confirm; identity tied by DICGC name and RBI foreign-bank listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Doha Bank official About Us page (inspected) states 'Doha Bank, inaugurated in 1979'; both verifiers confirm; year-only matches date_year since no fetched source gives the exact date.",
+   "value": "1979",
+   "requested_value": "1979",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI notification DBR.No.Ret.BC.13/12.06.071/2018-19 (2018-12-06), inspected, records the name change from 'Doha Bank Qsc' to 'Doha Bank Q.P.S.C' in the Second Schedule; 'Doha Bank Q.S.C.' is the punctuated form of the same former name; both verifiers confirm.",
+   "value": [
+    "Doha Bank Q.S.C."
+   ],
+   "requested_value": [
+    "Doha Bank Q.S.C."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Doha Bank official Contact Us page (inspected) gives 'Doha Bank, Head Office Tower, Corniche Street West Bay, P.O. Box 3818, Doha, Qatar'; both verifiers confirm; India operations are branches.",
+   "value": "Doha, Qatar",
+   "requested_value": "Doha, Qatar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'Foreign Banks (Branch Mode) – Address of Principle Branch' page (inspected, updated 2026-12-28) lists item 16 'Doha Bank Q.P.S.C.'; DICGC list uses the same name; both verifiers confirm.",
+   "value": "Doha Bank Q.P.S.C.",
+   "requested_value": "Doha Bank Q.P.S.C.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Doha Bank official International Banking Group page (inspected) lists 'Mr. Manish Mathur, Country Manager – India, Doha Bank Mumbai Branch' with @dohabank.co.in email tying it to the packet's India operations; schema allows the India head of a foreign-bank branch; both verifiers confirm.",
+   "value": "Manish Mathur",
+   "requested_value": "Manish Mathur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI page inspected lists Doha Bank Q.P.S.C. under 'Foreign Banks (Branch Mode)'; Indian operations are branches of a Qatar-domiciled bank; both verifiers confirm.",
+   "value": "foreign",
+   "requested_value": "foreign",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
+  },
+  {
+   "at": "2026-12-28T11:59:48.214665+00:00",
+   "bank_id": "doha-bank-q-p-s-c",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI foreign-bank branch list (inspected) shows the Mumbai principal branch and Doha Bank's site shows Mumbai/Kochi branches of Doha Bank Q.P.S.C., Doha, Qatar, with no separate Indian subsidiary; the parent banking group is the Qatar entity itself; both verifiers confirm.",
+   "value": "Doha Bank Q.P.S.C.",
+   "requested_value": "Doha Bank Q.P.S.C.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03d9148f",
+    "verifier_a": "verifiera-afb001c3",
+    "verifier_b": "verifierb-9adb221b",
+    "reviewer": "review-a5b9a598b"
+   },
+   "bundle": "2026-12-28-115348-batch",
+   "bundle_hashes": {
+    "scout": "b290b019ccd914c68ed142a2cc8f8abfe348f0dbddcc2dcb15c849945355fd11",
+    "verifier-a": "103762ad39c8685f56142887bf70c5c2a2aa718357f401ee2724e1669baa25ce",
+    "verifier-b": "7e6c8aa40994be1d6ebb0d2e9de123765a7c54fea941b0f365ad1586fb2f9709",
+    "review": "dd7405d147c6d763b6278d70e884b3f0136dd393c903a6990525d07d074ccc8c"
+   }
   }
  ]
 }
