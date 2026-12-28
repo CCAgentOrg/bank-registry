@@ -268,6 +268,17 @@
    "cadence": "manual, per sweep batch",
    "consumer": "scripts/build_incidents.py, scripts/build_kundli.py",
    "schema": "{schema,updated,banks:{<bank_id>:{swept,tier,batch,searches,findings}}}"
+  },
+  {
+   "path": "bank-facts.json",
+   "class": "derived",
+   "moves": true,
+   "role": "Independently reviewed bank-profile facts keyed by active-bank id: legal name, establishment, headquarters, ownership, sponsor/parent, MD/CEO, co-operative registration, DICGC cover, former names, each with as-of/review dates and sources",
+   "source": "master/bank-facts/<bank-id>.json (accepted by scripts/fact_ops.py after Scout, two blind Verifiers and a Reviewer)",
+   "producer": "scripts/build_bank_facts.py",
+   "cadence": "after fact_ops.py apply or a periodic maintenance bundle; rebuilt before Kundli",
+   "consumer": "assets/app.js (Bank profile facts), scripts/build_kundli.py",
+   "schema": "{schema,snapshot,generated_at,fields,banks:{<bank_id>:{name,category,facts:{<field>:{value,basis,as_of,reviewed_at,review_after,stale,sources:[{url,publisher,title,published_at,accessed_at,quote}]}}}}}"
   }
  ]
 }

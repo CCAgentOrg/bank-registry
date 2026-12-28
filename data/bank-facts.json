@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "snapshot": "2026-12-28",
+ "generated_at": "2026-12-28",
+ "source": "master/bank-facts (Scout -> two blind Verifiers -> Reviewer)",
+ "schema_version": "2026-12-28",
+ "fields": {
+  "legal_name": {
+   "label": "Legal name",
+   "type": "text",
+   "help": "The bank's registered legal name, not its trading name."
+  },
+  "established": {
+   "label": "Established",
+   "type": "date_year",
+   "help": "Date or year the bank was established or incorporated. YYYY-MM-DD when the exact date is published, otherwise YYYY."
+  },
+  "headquarters": {
+   "label": "Headquarters",
+   "type": "text",
+   "help": "City and state of the bank's headquarters or registered office."
+  },
+  "ownership": {
+   "label": "Ownership",
+   "type": "enum",
+   "help": "Who ultimately controls the bank. Government includes public-sector banks; foreign includes Indian branches and foreign-owned subsidiaries; joint includes jointly owned institutions such as RRBs."
+  },
+  "parent_or_sponsor": {
+   "label": "Parent / sponsor",
+   "type": "text",
+   "help": "For an RRB: its sponsor bank. For a foreign bank: its parent banking group. For other banks: a controlling parent if one exists."
+  },
+  "md_ceo": {
+   "label": "MD / CEO",
+   "type": "text",
+   "help": "The current managing director, chief executive or India head. Office-holder only; no other directors or personal details."
+  },
+  "registration_number": {
+   "label": "Registration number",
+   "type": "text",
+   "help": "State co-operative society registration number for a co-operative bank."
+  },
+  "registration_authority": {
+   "label": "Registration authority",
+   "type": "text",
+   "help": "The state Registrar of Co-operative Societies or equivalent authority that registered the bank."
+  },
+  "dicgc_insured": {
+   "label": "DICGC insured",
+   "type": "boolean",
+   "help": "Whether deposits with the bank are insured by the Deposit Insurance and Credit Guarantee Corporation."
+  },
+  "former_names": {
+   "label": "Former names",
+   "type": "list",
+   "help": "Previous legal or trading names still relevant to finding records about this bank."
+  }
+ },
+ "banks": {}
+}

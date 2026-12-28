@@ -62,6 +62,8 @@ h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(30px, 5vw, 48
 .kmeta { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-top: 2px; }
 .kcontact .kfacts td a { text-decoration: underline; text-decoration-color: rgba(30, 58, 95, 0.45); text-underline-offset: 2px; }
 .kcontact .kfacts td a:hover { text-decoration-color: var(--navy); }
+.kprofile .kfacts td a { text-decoration: underline; text-decoration-color: rgba(30, 58, 95, 0.45); text-underline-offset: 2px; }
+.kprofile .kfacts td a:hover { text-decoration-color: var(--navy); }
 table.khosts { width: 100%; border-collapse: collapse; font-size: 12.5px; }
 .khosts th { text-align: left; padding: 6px 8px; border-bottom: 2px solid var(--line); font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
 .khosts td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }

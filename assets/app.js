@@ -21,6 +21,7 @@ const state = {
   bankApex: null, browseLetter: "all", browseShown: 80, browseOthersShown: 20,
   mQ: "", mCat: "all", mSort: "branches-desc", mPage: 1, mExpanded: null,
   changes: null, states: null, alerts: null, sState: null,
+  bankFacts: null,
 };
 
 const $ = (s) => document.querySelector(s);
@@ -211,7 +212,7 @@ function wirePermalinks() {
 
 async function init() {
   const opt = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [stats, banks, hosts, reports, changes, states, alerts, masterSummary] = await Promise.all([
+  const [stats, banks, hosts, reports, changes, states, alerts, masterSummary, bankFacts] = await Promise.all([
     fetch("data/stats.json").then((r) => r.json()),
     fetch("data/banks.json").then((r) => r.json()),
     fetch("data/hosts.json").then((r) => r.json()),
@@ -220,6 +221,7 @@ async function init() {
     opt("data/ifsc_states.json"),
     opt("data/alerts.json"),
     opt("master/summary.json"),
+    opt("data/bank-facts.json"),
   ]);
   state.stats = stats;
   state.banks = banks;
@@ -229,6 +231,7 @@ async function init() {
   state.states = states;
   state.alerts = alerts;
   state.masterSummary = masterSummary;
+  state.bankFacts = bankFacts;
   const loadProbe = (k) => fetch(`data/probes/${k}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   Promise.all(["dmarc", "spf", "dkim", "mail"].map(loadProbe)).then(([dmarc, spf, dkim, mail]) => {
     state.probes = {
@@ -2250,6 +2253,36 @@ function renderOtherApex(box) {
   if (state._urlReady) syncUrl(false);
 }
 
+function bankFactsBlock(bankId) {
+  const D = state.bankFacts;
+  const rec = D && D.banks && D.banks[bankId];
+  const facts = rec && rec.facts;
+  if (!facts) return "";
+  const fields = D.fields || {};
+  const showVal = (field, v) => {
+    if (typeof v === "boolean") return v ? "Yes" : "No";
+    if (Array.isArray(v)) return v.join(", ") || "—";
+    if (field === "ownership") return String(v || "").replace(/-/g, " ").replace(/^\w/, (c) => c.toUpperCase());
+    return String(v ?? "—");
+  };
+  const rows = Object.keys(fields).filter((f) => facts[f]).map((field) => {
+    const f = facts[field];
+    const meta = [f.basis === "independently-confirmed" ? "Independently confirmed" : "Official source checked"];
+    if (f.as_of) meta.push("as of " + f.as_of);
+    if (f.stale) meta.push("review due");
+    const seen = new Set();
+    const links = (f.sources || []).filter((s) => s.url && !seen.has(s.url) && seen.add(s.url)).slice(0, 3)
+      .map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.publisher || s.title || "source")} ↗</a>`).join(" · ");
+    return `<tr><th>${esc(fields[field].label || field)}</th><td><b>${esc(showVal(field, f.value))}</b> <span class="klbl">${esc(meta.join(" · "))}</span>${links ? `<div class="knote">Source: ${links}</div>` : ""}</td></tr>`;
+  }).join("");
+  if (!rows) return "";
+  return `<div class="ksec kfacts-sec">
+    <h3>Bank profile</h3>
+    <table class="kfacts">${rows}</table>
+    <p class="knote">Bank-level facts checked by a Scout, two blind Verifiers and a Reviewer. “Official source checked” is weaker than “Independently confirmed”; held or conflicting claims are not shown.</p>
+  </div>`;
+}
+
 function renderBankProfile() {
   const box = $("#bank-profile");
   if (!box) return;
@@ -2374,6 +2407,7 @@ function renderBankProfile() {
       <button type="button" class="linklike" id="bank-clear">← All banks</button> · <button type="button" class="linklike" data-copyurl="1" title="Copy a shareable link to this bank profile">🔗 Copy link</button>
     </div>
     ${verdictHtml}
+    ${bankFactsBlock(b.id)}
     ${apexes.length ? `
     <div class="card">
       <h2>What we check <span class="count-pill ${verdictSt}">${okChecks.length} of ${checks.length} checks pass</span></h2>

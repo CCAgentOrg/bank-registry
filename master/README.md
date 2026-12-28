@@ -18,9 +18,12 @@ One record per active Indian bank, with its complete base data. This is the part
 | `legacy.json` | derived (daily) | Merged/closed IFSC bank codes and non-bank IFSC entities, excluded from the active register. |
 | `review-queue.json` | derived (daily) | Open gaps needing a human/agent decision (apex candidates, unbound RBI banks, IFSC orphans). |
 | `summary.json` | derived (daily) | Counts by category, coverage, queue size. |
-| `overrides.json` | **static (human/agent)** | Reviewed decisions — the only hand-edited file. Everything else is rebuilt by `scripts/build_master.py`. |
+| `overrides.json` | **static (human/agent)** | Reviewed identity decisions — the only hand-edited mapping/override file. Everything else is rebuilt by `scripts/build_master.py`. |
 | `incident-watch.json` | **static (human/agent)** | Open follow-up items and lookback setting for the scheduled cyber-incident watch agent (`scripts/incident_watch.py`). |
 | `incident-watch-log.json` | **agent audit log** | Committed record of applied incident-watch runs: added/updated ids, sources added, reason, dropped candidates, batch hash. |
+| `bank-facts-schema.json` | **static (curated)** | Reviewed bank-profile fields, types, category applicability and review TTLs (see `docs/bank-facts.md`). |
+| `bank-facts/<bank-id>.json` | **agent-reviewed store** | Canonical accepted bank-profile facts with sources, basis, as-of and review dates. Written only by `scripts/fact_ops.py apply` after Scout + two Verifiers + Reviewer. |
+| `bank-facts-log.json` | **agent audit log** | Append-only accept/hold/reject/source-clear events from the fact-review gate. |
 
 ## Record schema
 

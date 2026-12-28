@@ -12,6 +12,12 @@ log() { echo "[$(date -u '+%Y-%m-%d %H:%M:%S UTC')] $*"; }
 
 cd "$ROOT" || { echo "cannot cd $ROOT"; exit 1; }
 
+# Serialize git writes with the long-running fact batch job (which holds the
+# same lock only during apply/rebuild/commit/push, not during agent runs).
+mkdir -p "$ROOT/cache"
+exec 9>"$ROOT/cache/.git-pipeline.lock"
+flock 9
+
 log "=== bank-registry refresh ==="
 
 if [ -n "${CC_ORG_GH_TOKEN:-}" ]; then
@@ -44,6 +50,8 @@ python3 scripts/build_exports.py || log "WARNING: build_exports failed"
 python3 scripts/changes.py || log "WARNING: changes failed"
 python3 scripts/alerts.py || log "WARNING: alerts failed"
 python3 scripts/build_incidents.py || log "WARNING: build_incidents failed"
+python3 scripts/fact_ops.py source-check --limit 25 --timeout 15 || log "WARNING: fact source-check failed"
+python3 scripts/build_bank_facts.py || log "WARNING: build_bank_facts failed"
 python3 scripts/build_kundli.py || log "WARNING: build_kundli failed"
 python3 scripts/build_lookup.py || log "WARNING: build_lookup failed"
 python3 scripts/build_monthly.py || log "WARNING: build_monthly failed"

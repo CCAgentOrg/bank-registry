@@ -5,6 +5,7 @@ Each page is self-contained server-rendered HTML pulling facts from the
 committed datasets: banks.json, hosts.json, master/active-banks.json and
 data/probes/*.json. Read-only, no JS required.
 """
+import argparse
 import html
 import json
 import re
@@ -129,6 +130,67 @@ def contact_rows(c) -> tuple[str, str]:
         parts.append(f'Source: <a href="{esc(src)}" target="_blank" rel="noopener">{esc(src)}</a>')
     note = f'<p class="knote">{" · ".join(parts)}</p>' if parts else ""
     return rows, note
+
+
+def _fact_value(field, value):
+    if isinstance(value, bool):
+        return "Yes" if value else "No"
+    if isinstance(value, list):
+        return ", ".join(str(v) for v in value) or "—"
+    if field == "ownership":
+        return str(value or "").replace("-", " ").capitalize()
+    return str(value if value not in (None, "") else "—")
+
+
+def profile_block(bf, bank_id):
+    """Reviewed bank-profile facts: shared by apex pages for the same bank id."""
+    rec = ((bf.get("banks") or {}).get(bank_id) or {})
+    facts = rec.get("facts") or {}
+    if not facts:
+        return ""
+    defs = bf.get("fields") or {}
+    rows = []
+    for field, meta in defs.items():
+        fact = facts.get(field)
+        if not fact:
+            continue
+        val = esc(_fact_value(field, fact.get("value")))
+        basis = fact.get("basis") or ""
+        badge = "Independently confirmed" if basis == "independently-confirmed" else "Official source checked"
+        meta_bits = [esc(badge)]
+        if fact.get("as_of"):
+            meta_bits.append("as of " + esc(str(fact["as_of"])))
+        if fact.get("stale"):
+            meta_bits.append("review due")
+        links = []
+        seen = set()
+        for src in (fact.get("sources") or [])[:3]:
+            url = src.get("url") or ""
+            if not url or url in seen:
+                continue
+            seen.add(url)
+            label = src.get("publisher") or src.get("title") or "source"
+            links.append(f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(label)} ↗</a>')
+        src_html = f'<div class="knote">Source: {" · ".join(links)}</div>' if links else ""
+        rows.append(
+            f'<tr><th>{esc(meta.get("label") or field)}</th><td><span class="kval">{val}</span> '
+            f'<span class="klbl">{esc(" · ".join(meta_bits))}</span>{src_html}</td></tr>'
+        )
+    if not rows:
+        return ""
+    note = (
+        '<p class="knote">Bank-level facts checked by a Scout, two blind Verifiers and a Reviewer. '
+        '“Independently confirmed” means at least one verifier reproduced the claim from its own fetched source; '
+        '“Official source checked” is a weaker label for a directly inspected primary register. '
+        'Held or conflicting claims are not shown.</p>'
+    )
+    return (
+        '  <section class="kcard kprofile">\n'
+        '    <h2>Bank profile</h2>\n'
+        f'    <table class="kfacts">{"".join(rows)}</table>\n'
+        f'    {note}\n'
+        '  </section>\n'
+    )
 
 
 def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep=None):
@@ -273,6 +335,14 @@ def legal_rows(l) -> tuple[str, str]:
 
 
 def main() -> int:
+    ap = argparse.ArgumentParser(description="Generate per-bank Bank Kundli pages.")
+    ap.add_argument(
+        "--bank-id", action="append", default=[],
+        help="only rebuild bank/<apex>.html for this master bank id (repeatable); skips the index",
+    )
+    args = ap.parse_args()
+    only_ids = set(args.bank_id)
+
     banks = load("banks.json", [])
     hosts = load("hosts.json", [])
     stats = load("stats.json", {})
@@ -305,6 +375,7 @@ def main() -> int:
     sweep = load("sweep-state.json", {}) or {}
     tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
     legals = (load("legal.json", {}) or {}).get("banks", {}) or {}
+    bank_facts = load("bank-facts.json", {}) or {}
 
     by_apex = {}
     for h in hosts:
@@ -319,6 +390,8 @@ def main() -> int:
             continue
         hs = by_apex.get(d, [])
         m = apex_master.get(d) or {}
+        if only_ids and m.get("id") not in only_ids:
+            continue
         tk = tickers.get(m.get("id") or "") if m else None
         wb_apex = web.get(d) or {}
         wb_www = web.get("www." + d) or {}
@@ -434,6 +507,7 @@ def main() -> int:
         contact_facts_html, contact_note_html = contact_rows(contact)
         inc_html = incidents_section_html(d, m, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep)
         legal_facts_html, legal_note_html = legal_rows(legals.get(m.get("id")) or {})
+        profile_html = profile_block(bank_facts, m.get("id") or "")
 
         timeline = []
         if b.get("created"):
@@ -485,7 +559,7 @@ def main() -> int:
   <h1>{esc(d)}</h1>
   <p class="ksub">{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}{(" · NSE: " + esc(tk.get("symbol", ""))) if tk else ""}</p>
   <div class="kgrid">{kpi_html}</div>
-  <section class="kcard kcontact">
+{profile_html}  <section class="kcard kcontact">
     <h2>Contact</h2>
     <table class="kfacts">{contact_facts_html}</table>
     {contact_note_html}
@@ -531,7 +605,8 @@ def main() -> int:
         written += 1
 
     print(f"wrote {written} kundli pages → bank/")
-    build_index(banks, master, snapshot, incidents)
+    if not only_ids:
+        build_index(banks, master, snapshot, incidents)
     return 0
 
 

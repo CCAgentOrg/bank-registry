@@ -775,6 +775,8 @@ tr.on td { background: #f1ead8; }
 .kmeta { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-top: 2px; }
 .kcontact-sec .kfacts td a { text-decoration: underline; text-decoration-color: rgba(30, 58, 95, 0.45); text-underline-offset: 2px; }
 .kcontact-sec .kfacts td a:hover { text-decoration-color: var(--navy); }
+.kfacts-sec .kfacts td a { text-decoration: underline; text-decoration-color: rgba(30, 58, 95, 0.45); text-underline-offset: 2px; }
+.kfacts-sec .kfacts td a:hover { text-decoration-color: var(--navy); }
 /* ---- Browsing-persona paths, skip link, overview incident pulse (2026-12-27) ---- */
 .skip-link { position: absolute; left: -9999px; top: 0; background: var(--ink); color: var(--paper); padding: 8px 14px; z-index: 1000; font-weight: 600; }
 .skip-link:focus { left: 8px; top: 8px; }
