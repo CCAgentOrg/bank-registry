@@ -21,11 +21,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import secrets
 import shlex
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -33,6 +35,10 @@ import factlib as F  # noqa: E402
 import fact_ops  # noqa: E402
 
 DEFAULT_CMD = "opencode run --agent {agent} --format default"
+RATE_LIMIT_RE = re.compile(
+    r"too many requests|account request limit|free usage limit|rate limit",
+    re.I,
+)
 ROLE_FILES = {"scout": "scout.json", "verifier-a": "verifier-a.json", "verifier-b": "verifier-b.json", "review": "review.json"}
 ROLE_AGENTS = {"scout": "fact-scout", "verifier-a": "fact-verifier", "verifier-b": "fact-verifier", "review": "fact-reviewer"}
 ROLE_JSON_ROLE = {"scout": "scout", "verifier-a": "verifier", "verifier-b": "verifier", "review": "reviewer"}
@@ -177,18 +183,29 @@ def cmd_run(args):
                 (bundle_dir / f"_raw-{role}{suffix}.txt").write_text(text, encoding="utf-8")
                 return extract_role_json(text, ROLE_JSON_ROLE[role])
 
-            try:
-                obj = attempt(role_cmds.get(role, args.agent_cmd), "")
-            except (F.FactError, subprocess.TimeoutExpired) as exc:
+            def try_cmd(cmd, suffix):
+                try:
+                    return attempt(cmd, suffix), None
+                except (F.FactError, subprocess.TimeoutExpired) as exc:
+                    return None, exc
+
+            primary = role_cmds.get(role, args.agent_cmd)
+            obj, err = try_cmd(primary, "")
+            # TokenRouter free-tier 429s are transient: retry the primary once
+            # before spending any Go allowance on the fallback.
+            if obj is None and err and RATE_LIMIT_RE.search(str(err)):
+                print(f"{role}: transient rate limit; retrying TokenRouter primary", flush=True)
+                time.sleep(20)
+                obj, err = try_cmd(primary, "")
+            if obj is None:
                 fallback = getattr(args, "fallback_cmd", "")
                 if not fallback:
-                    print(f"{role} failed: {exc}", file=sys.stderr)
+                    print(f"{role} failed: {err}", file=sys.stderr)
                     return 1
-                print(f"{role}: primary failed ({exc}); retrying with fallback", flush=True)
-                try:
-                    obj = attempt(fallback, "-fallback")
-                except (F.FactError, subprocess.TimeoutExpired) as exc2:
-                    print(f"{role} fallback failed: {exc2}", file=sys.stderr)
+                print(f"{role}: primary failed ({err}); retrying with fallback", flush=True)
+                obj, err = try_cmd(fallback, "-fallback")
+                if obj is None:
+                    print(f"{role} fallback failed: {err}", file=sys.stderr)
                     return 1
             F.write_json(out_path, obj)
             print(f"{role}: saved {out_path.relative_to(F.ROOT)} (run {obj.get('run_id')})")

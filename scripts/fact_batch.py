@@ -31,12 +31,15 @@ from __future__ import annotations
 
 import argparse
 import fcntl
+import itertools
 import json
 import os
 import re
 import subprocess
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
@@ -190,9 +193,13 @@ def load_state():
     return obj
 
 
+STATE_LOCK = threading.RLock()
+
+
 def save_state(state):
-    state["updated_at"] = now_iso()
-    write_json_atomic(STATE_PATH, state)
+    with STATE_LOCK:
+        state["updated_at"] = now_iso()
+        write_json_atomic(STATE_PATH, state)
 
 
 def load_plan():
@@ -724,6 +731,7 @@ def main():
     ap.add_argument("--bank", action="append", default=[], help="process this bank id (repeatable); ignores plan order")
     ap.add_argument("--fields", default="", help="comma-separated narrow field list for pilot packets")
     ap.add_argument("--limit", type=int, default=0, help="max banks to attempt this run (0 = all)")
+    ap.add_argument("--workers", type=int, default=1, help="concurrent bank workers (default 1; git writes stay serialized)")
     ap.add_argument("--sleep", type=float, default=15.0, help="seconds to sleep between banks (default 15)")
     ap.add_argument("--agent-cmd", default="", help="override fact_agents.py agent command template")
     ap.add_argument("--fallback-cmd", default="",
@@ -776,48 +784,83 @@ def main():
             return 0
         log(f"batch start: {len(candidates)} candidate(s), commit={args.commit}, push={args.push}, "
             f"state={STATE_PATH.relative_to(ROOT)}, pid={os.getpid()}")
-        processed = 0
-        failed = 0
-        consecutive_failures = 0
-        consecutive_rate_limits = 0
-        for idx, row in enumerate(candidates, 1):
+        stats = {
+            "processed": 0, "failed": 0, "consecutive_failures": 0,
+            "consecutive_rate_limits": 0, "stop": False, "stop_code": 0, "stop_reason": "",
+        }
+        stats_lock = threading.Lock()
+
+        def record_result(result):
+            with stats_lock:
+                stats["processed"] += 1
+                if result in ("failed", "rate_limited"):
+                    stats["failed"] += 1
+                    stats["consecutive_failures"] += 1
+                    if result == "rate_limited":
+                        stats["consecutive_rate_limits"] += 1
+                    else:
+                        stats["consecutive_rate_limits"] = 0
+                    if (
+                        result == "rate_limited"
+                        and args.max_consecutive_rate_limits
+                        and stats["consecutive_rate_limits"] >= args.max_consecutive_rate_limits
+                    ):
+                        stats["stop"] = True
+                        stats["stop_code"] = 3
+                        stats["stop_reason"] = "model provider rate limit reached; completed banks are saved"
+                    elif args.max_consecutive_failures and stats["consecutive_failures"] >= args.max_consecutive_failures:
+                        stats["stop"] = True
+                        stats["stop_code"] = 1
+                        stats["stop_reason"] = f"{stats['consecutive_failures']} consecutive bank failures"
+                else:
+                    stats["consecutive_failures"] = 0
+                    stats["consecutive_rate_limits"] = 0
+                return stats["stop"]
+
+        def run_one(idx, row):
             bank_id = row["bank_id"]
             log(f"[{idx}/{len(candidates)}] {bank_id} ({row.get('category', '')})")
             try:
                 result = process_bank(row, state, args)
             except BatchStop as exc:
+                with stats_lock:
+                    stats["stop"] = True
+                    stats["stop_code"] = 1
+                    stats["stop_reason"] = str(exc)
                 log(f"batch STOPPED: {exc}")
-                return 1
-            processed += 1
-            if result in ("failed", "rate_limited"):
-                failed += 1
-                consecutive_failures += 1
-                if result == "rate_limited":
-                    consecutive_rate_limits += 1
-                else:
-                    consecutive_rate_limits = 0
-                if (
-                    result == "rate_limited"
-                    and args.max_consecutive_rate_limits
-                    and consecutive_rate_limits >= args.max_consecutive_rate_limits
-                ):
-                    log(
-                        "batch STOPPED: model provider rate limit reached; completed banks are saved. "
-                        "Resume later with --commit --push --retry-failed "
-                        "(or pass --agent-cmd with a different model)."
-                    )
-                    return 3
-                if args.max_consecutive_failures and consecutive_failures >= args.max_consecutive_failures:
-                    log(f"batch STOPPED: {consecutive_failures} consecutive bank failures; "
-                        f"inspect cache/fact-batch/job.log and retry with --retry-failed")
-                    return 1
-            else:
-                consecutive_failures = 0
-                consecutive_rate_limits = 0
-            if idx < len(candidates):
-                time.sleep(max(0.0, args.sleep))
-        log(f"batch complete: processed={processed}, failed={failed}, state={STATE_PATH.relative_to(ROOT)}")
-        return 0
+                return
+            if record_result(result):
+                log(f"batch STOPPED: {stats['stop_reason']}. "
+                    "Completed banks are saved; retry with --retry-failed or a different model.")
+
+        if args.workers <= 1:
+            for idx, row in enumerate(candidates, 1):
+                with stats_lock:
+                    if stats["stop"]:
+                        break
+                run_one(idx, row)
+                if idx < len(candidates) and not stats["stop"]:
+                    time.sleep(max(0.0, args.sleep))
+        else:
+            next_idx = itertools.count(1)
+
+            def worker():
+                while not stats["stop"]:
+                    with stats_lock:
+                        idx = next(next_idx)
+                        if idx > len(candidates):
+                            return
+                    if args.sleep:
+                        time.sleep(max(0.0, min(args.sleep, 10.0)) / args.workers)
+                    run_one(idx, candidates[idx - 1])
+
+            with ThreadPoolExecutor(max_workers=args.workers) as pool:
+                futures = [pool.submit(worker) for _ in range(args.workers)]
+                for fut in futures:
+                    fut.result()
+        log(f"batch complete: processed={stats['processed']}, failed={stats['failed']}, "
+            f"state={STATE_PATH.relative_to(ROOT)}")
+        return stats["stop_code"]
 
 
 if __name__ == "__main__":
