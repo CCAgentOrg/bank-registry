@@ -1,25 +1,25 @@
 {
- "snapshot": "2026-12-28",
+ "snapshot": "2026-12-29",
  "sources": [
   "bank-in-domains master probe ledger (CCAgentOrg/bank-in-domains)",
   "captn3m0/bank.in hostnames.txt + hostnames-live.txt + domains.csv"
  ],
  "totals": {
-  "banks": 1616,
+  "banks": 1643,
   "banks_registered": 1581,
-  "banks_delegated": 1575,
-  "banks_signed": 268,
-  "banks_with_hosts": 1607,
-  "hosts": 18498,
-  "alive": 10617,
-  "dead": 197,
-  "silent": 7684,
-  "https": 3585,
-  "our_dns": 4592,
-  "up_live": 10439,
-  "ours_dns_not_up": 375,
-  "up_live_not_ours": 6222,
-  "titles": 1971
+  "banks_delegated": 1602,
+  "banks_signed": 269,
+  "banks_with_hosts": 1634,
+  "hosts": 18555,
+  "alive": 10654,
+  "dead": 194,
+  "silent": 7707,
+  "https": 3595,
+  "our_dns": 4632,
+  "up_live": 10455,
+  "ours_dns_not_up": 393,
+  "up_live_not_ours": 6216,
+  "titles": 1979
  },
  "births_by_month": [
   {
@@ -126,17 +126,17 @@
   },
   {
    "m": "2026-12",
-   "n": 589
+   "n": 642
   }
  ],
  "top_prefixes": [
   [
    "www",
-   4908
+   4918
   ],
   [
    "mail",
-   708
+   736
   ],
   [
    "webmail",
@@ -172,7 +172,7 @@
   ],
   [
    "netbanking",
-   96
+   97
   ],
   [
    "gscneftrtgs",
@@ -184,7 +184,7 @@
   ],
   [
    "admin",
-   55
+   56
   ],
   [
    "emandate",
@@ -223,7 +223,7 @@
    38
   ],
   [
-   "vps",
+   "app",
    35
   ]
  ],
@@ -312,7 +312,7 @@
  "status_codes": [
   [
    "200",
-   2321
+   2330
   ],
   [
    "403",
@@ -336,7 +336,7 @@
   ],
   [
    "400",
-   26
+   27
   ],
   [
    "500",
@@ -373,9 +373,9 @@
    "d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in",
    "n": 57
   },
-  "median_hosts_per_bank": 3,
-  "single_host_banks": 220,
-  "silent_banks": 93,
+  "median_hosts_per_bank": 3.0,
+  "single_host_banks": 242,
+  "silent_banks": 92,
   "silent_banks_top": [
    {
     "d": "tamilnadugrama.bank.in",
@@ -435,16 +435,43 @@
    "747644-kovvurcoopurban.bank.in",
    "ajack.bank.in",
    "api.bank.in",
+   "ariyalurcub.bank.in",
    "avva.bank.in",
    "bagalkotdcc.bank.in",
    "bapujibank.bank.in",
+   "bhavanicub.bank.in",
+   "cfcoop.bank.in",
+   "chennimalaiurban.bank.in",
    "chiasolapursocial.bank.in",
+   "chidambaramcub.bank.in",
    "comko.bank.in",
+   "coonoorcub.bank.in",
+   "dharmapuritcb.bank.in",
+   "erodecub.bank.in",
    "internal.bank.in",
    "janaseva.bank.in",
+   "karurtowncoop.bank.in",
+   "kodaikanalcub.bank.in",
+   "kulithalaiucb.bank.in",
+   "madurasourashtraucb.bank.in",
+   "melurcub.bank.in",
    "ml2.bank.in",
+   "palanicub.bank.in",
+   "papanasamcub.bank.in",
+   "pattukkottaicub.bank.in",
    "payout.bank.in",
+   "pollachicub.bank.in",
+   "rjpmcub.bank.in",
+   "salemucb.bank.in",
+   "sathycub.bank.in",
+   "tindivanamcub.bank.in",
+   "tirumangalamcub.bank.in",
+   "tirupururban.bank.in",
    "u003epayout.bank.in",
+   "udumalpetcub.bank.in",
+   "vaniyambaditcb.bank.in",
+   "velurcub.bank.in",
+   "vriddhachalamcub.bank.in",
    "www.bank.in"
   ],
   "ours_only_apexes": [
@@ -454,16 +481,16 @@
    "bobrrb.bank.in",
    "corp.bank.in",
    "dcbbank.bank.in",
-   "dharmapuritcb.bank.in",
    "emailg.bank.in",
-   "erodecub.bank.in",
    "indian.bank.in",
    "issmco.bank.in",
    "karurvysyabank.bank.in",
    "msmnsb.bank.in",
    "priyadarshini.bank.in",
    "raverpeoples.bank.in",
-   "rblbank.bank.in"
+   "rblbank.bank.in",
+   "sreebank.bank.in",
+   "tiruchendurcoopubl.bank.in"
   ],
   "up_only_apexes": [
    "easf.bank.in",
@@ -476,7 +503,7 @@
    "kotakapis.bank.in",
    "kucblho.bank.in"
   ],
-  "in_zone_ns": 1575,
+  "in_zone_ns": 1602,
   "known_created": 1579,
   "known_created_missing": 2
  }
