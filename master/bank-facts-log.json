@@ -18879,6 +18879,174 @@
     "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
     "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
    }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-us.php on the packet apex bhiwanidccb.bank.in: masthead reads 'THE BHIWANI CENTRAL CO-OPERATIVE BANK LTD' and the page heading 'The Bhiwani Central Co-Operative Bank Ltd.'; site states IFSC UTIB0BHIW01, anchoring identity to the packet apex. Both verifiers independently confirmed the same value with identity_ok=true.",
+   "value": "The Bhiwani Central Co-operative Bank Ltd.",
+   "requested_value": "The Bhiwani Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-us.php: 'has its registered office (Head Office) at S.C.O No-224 to 226 City Centre Huda Park Bhiwani (Haryana)' and footer 'SCO 224-26, City Centre, HUDA, Bhiwani'. Both verifiers confirmed the same value.",
+   "value": "Bhiwani, Haryana",
+   "requested_value": "Bhiwani, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-us.php: 'Bank got registered on 09.02.1973 and start working w.e.f. 01.04.1973' — exact registration date published, so full-date precision is correct; page also cites formation in 1973 on bifurcation from The Hisar DCCB. Both verifiers confirmed.",
+   "value": "1973-02-09",
+   "requested_value": "1973-02-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-us.php: 'Bank believes to serve in a democratic way and has its own elected board of Directors.' Registered co-operative bank, category dccb; enum value fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-us.php footer shows 'Your deposits are DICGC Insured'; both verifiers also cite the DICGC List of Insured Banks (updated 2026-12-21) listing 'Bhiwani Central Co-Op. Bank Ltd.'. Two independent primary-type supports, no conflict.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched board-of-directors.php: 'The Registrar of Cooperative Societies, Haryana Panchkula, or his nominee D.R.C.S. Bhiwani' sits on the board ex officio, and about-us.php confirms the 1973 registration of this Haryana co-operative bank; the state Registrar of Cooperative Societies is thus the registering authority for this entity. Both verifiers confirmed; no conflicting source.",
+   "value": "Registrar of Cooperative Societies, Haryana",
+   "requested_value": "Registrar of Cooperative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
+  },
+  {
+   "at": "2026-12-29T12:41:47.044400+00:00",
+   "bank_id": "bhiwani-central-co-operative-bank-bhiwani",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Conflict unresolved: the bank's own current site (gm-message.php, footer (c) 2026) names 'Sh. Dinesh Singh Chauhan, General Manager', but Scout reports the NAFSCOB 2025-26 directory and the National Cooperative Database naming Suresh Pal and a 2024-25 court listing naming Ramphal Rana; neither verifier fetched or resolved those conflicting records. Held for a fresh bundle to nail the current office-holder from the National Cooperative Database / a dated official record rather than publishing under documented conflict.",
+   "value": null,
+   "requested_value": "Dinesh Singh Chauhan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7b66589b",
+    "verifier_a": "verifiera-380abfe0",
+    "verifier_b": "verifierb-68f792cc",
+    "reviewer": "review-72b845b0"
+   },
+   "bundle": "2026-12-29-120146-batch",
+   "bundle_hashes": {
+    "scout": "8fe2c675fc940c6f855a10e7972d0520ff0be8ceebd595d1c4cb460ea6c9fae6",
+    "verifier-a": "d729a2a26cf50b7ba4d855aed2f0ce744c6fac1449bb61959ae88760e8264d53",
+    "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
+    "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
+   }
   }
  ]
 }
