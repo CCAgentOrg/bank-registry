@@ -17953,6 +17953,228 @@
     "verifier-b": "d55bc28c5f807a4e587d52593ae5b9eae0461ceae7d7ffacf643f220e33d1795",
     "review": "f4220c6407a634a19e5e7305d98b2f77c793a2b4739be8a837ec68bb6de283e8"
    }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the DICGC page myself and saw 'Balasore Bhadrak Central Co-Op Bank Ltd.,' in the active List of Insured Banks headed 'updated as on December 21, 2026'. The namesake 'Balasore Co-Operative Urban Bank Ltd.,,Balasore,Odisha' is a separate entry and was not used.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected aboutus.php ('Started its functioning on the first June of 1916'), history.php (registered 19 February 1916) and index.php (9 February 1916). Day-level dates conflict on the official site, so year 1916 is the correct precision.",
+   "value": "1916",
+   "requested_value": "1916",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I read index.php ('Balasore District Co-Operative Central Bank, Presently renamed as Balasore Bhadrak Central Co-Operative Bank') and history.php ('First Annual Report of the Balasore Co-operative Bank Ltd (rechristened as BALASORE BHADRAK CENTRAL CO-OPERATIVE BANK LTD, BALASORE)'). Both are former names of this bank.",
+   "value": [
+    "Balasore District Co-Operative Central Bank",
+    "Balasore Co-operative Bank Ltd"
+   ],
+   "requested_value": [
+    "Balasore District Co-Operative Central Bank",
+    "Balasore Co-operative Bank Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; registration.php states the bank 'was registered vide No.6 BL/1956 having its headquarter at Balasore' and cfp.php places area of operation in 'Balasore & Bhadrak District of Odisha State'. Identity tied by apex bbccb.bank.in and registration 6 BL/1956.",
+   "value": "Balasore, Odisha",
+   "requested_value": "Balasore, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I inspected annualreport.php, which prints 'Name of the C.C. Bank -The Balasore Bhadrak Central Co-operative Bank Ltd.' on the abridged balance sheet as at 31-03-2026.",
+   "value": "The Balasore Bhadrak Central Co-operative Bank Ltd.",
+   "requested_value": "The Balasore Bhadrak Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; ceo.php states 'SHRI ANIL KUMAR PRADHAN , CEO took over the charge as CEO of BALASORE BHADRAK CENTRAL COOP BANK on 01.10.2026 and continuing as such'. Office-holder only, as allowed.",
+   "value": "Anil Kumar Pradhan",
+   "requested_value": "Anil Kumar Pradhan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; history.php and index.php describe the bank as a co-operative society registered under Act II of 1912 operating as a District Central Co-operative Bank, and registration.php/cfp.php confirm Odisha co-operative registration. Government capital shown on cfp.php is partial shareholding, not control.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; history.php names the 'Registrar of Co-operative Societies' in the bank's registration account under Act II of 1912, and registration.php plus cfp.php establish the registered society is in Odisha. The authority title is not printed verbatim, but the statutory registrar for an Odisha co-operative society is this body and no contrary evidence exists.",
+   "value": "Registrar of Co-operative Societies, Odisha",
+   "requested_value": "Registrar of Co-operative Societies, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
+  },
+  {
+   "at": "2026-12-29T05:30:35.839011+00:00",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; registration.php states 'registered vide No.6 BL/1956' (also in its Registration No table) and cfp.php lists 'Registration No. & Date No.6/BL, Dtd.24.09.1956.' The earlier 1916 society number (134 of 1915-16) predates the amalgamation and is not the current registration.",
+   "value": "6 BL/1956",
+   "requested_value": "6 BL/1956",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c19b59b3",
+    "verifier_a": "verifiera-4c7d3041",
+    "verifier_b": "verifierb-61b1513e",
+    "reviewer": "review-960bb1bd"
+   },
+   "bundle": "2026-12-29-050145-batch",
+   "bundle_hashes": {
+    "scout": "5143247373b606a0b1f04a733a19039d3c02b4ec430dfa5feed7ea867e74864d",
+    "verifier-a": "51156999684d946b2dd6e8c35debc8a74389d0b379cb4969a8120dcb5886d9e4",
+    "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
+    "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
+   }
   }
  ]
 }
