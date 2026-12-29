@@ -20885,6 +20885,198 @@
     "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
     "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
    }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://davanageredcc.bank.in/ myself: the DICGC block carries 'The Davangere District Co Operative Central Bank Limited is Registered With DICGC' beside the DICGC poster link, and the same page shows GST Number 29AAATD6617N1ZA tying the site to the packet entity. Both verifiers confirmed the identical boolean; no rejects.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://davanageredcc.bank.in/about-bank/ myself: 'ದಿನಾಂಕ 07-12-2001 ರಂದು ನೋಂದಾವಣೆಯಾಗಿ ದಿನಾಂಕ 01-01-2002 ರಿಂದ ಕಾರ್ಯಪ್ರಾರಂಭಿಸಿ' — registered 07-12-2001, operations from 01-01-2002; the registration line 'ದಿನಾಂಕ: 07-12-2001' confirms the same date. Both verifiers confirmed the identical date and the bank's own pages publish no earlier registration date.",
+   "value": "2001-12-07",
+   "requested_value": "2001-12-07",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://davanageredcc.bank.in/contact/ myself: 'Davangere District Central Cooperative Bank Ltd, No. 311, 'A' Block, Devaraj Urs Layout, PB Road, Davangere - 577006'; the site title block reads 'Davangere, Karnataka'. City spelling varies Davangere/Davanagere on the site; district and state are unambiguous. Both verifiers confirmed.",
+   "value": "Davanagere, Karnataka",
+   "requested_value": "Davanagere, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched both pages myself: About Bank heading reads 'ದಿ. ದಾವಣಗೆರೆ ಜಿಲ್ಲಾ ಕೇಂದ್ರ ಸಹಕಾರ ಬ್ಯಾಂಕ್ ನಿ., ದಾವಣಗೆರೆ' (Ltd.), and the homepage slider carries the English 'The Davanagere District Central Co operative Bank Ltd.'; matches the packet alias with minor punctuation variation. Both verifiers confirmed.",
+   "value": "The Davanagere District Central Co-operative Bank Ltd.",
+   "requested_value": "The Davanagere District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://davanageredcc.bank.in/board-of-directors/ myself: 'ಶ್ರೀ ಕೆ.ಏನ್. ನಂಜುಂಡೇಗೌಡ / ಮುಖ್ಯಕಾರ್ಯನಿರ್ವಹಣಾಧಿಕಾರಿ' (Chief Executive Officer) on the live board page, whose portraits are dated up to 2025-06; the site's published contact mailboxes include ceo@davanageredcc.bank.in. Office-holder only, no extra personal detail. Both verifiers confirmed.",
+   "value": "K. N. Nanjundegowda",
+   "requested_value": "K. N. Nanjundegowda",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://davanageredcc.bank.in/about-bank/ myself: the bank states it works 'towards building a strong and viable co-operative banking and credit system across the State' and publishes a Karnataka co-operative society registration number; the entity is a district central co-operative bank. Both verifiers confirmed the same enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched the About Bank and Board pages myself: the bank publishes the Karnataka district co-operative registration entry 'ಜೆಆರ್‍ಬಿ/ಡಿವಿಜಿ/ಆರ್‍ಎಸ್‍ಆರ್, ನೊಂದಣಿ 32096/2001-2002 ದಿನಾಂಕ: 07-12-2001' and seats the Deputy Registrar of Co-operative Societies (ಸಹಕಾರ ಸಂಘಗಳ ಉಪ ನಿಬಂಧಕರು) on its board. The exact authority wording is the schema's canonical rendering of the state Registrar of Co-operative Societies that issued this Karnataka registration, not a verbatim quote. Both verifiers confirmed without dissent.",
+   "value": "Registrar of Co-operative Societies, Karnataka",
+   "requested_value": "Registrar of Co-operative Societies, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
+  },
+  {
+   "at": "2026-12-29T23:27:58.660389+00:00",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://davanageredcc.bank.in/about-bank/ myself: '(ನೊಂದಣಿ ಸಂಖ್ಯೆ:ಜೆಆರ್‍ಬಿ/ಡಿವಿಜಿ/ಆರ್‍ಎಸ್‍ಆರ್, ನೊಂದಣಿ 32096/2001-2002 ದಿನಾಂಕ: 07-12-2001)' transliterates directly to the claimed prefix and number. Both verifiers confirmed the same value.",
+   "value": "JRB/DVG/RSR 32096/2001-2002",
+   "requested_value": "JRB/DVG/RSR 32096/2001-2002",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4693d7a9",
+    "verifier_a": "verifiera-6b9b2b84",
+    "verifier_b": "verifierb-6ccdfc1d",
+    "reviewer": "review-caf39c93"
+   },
+   "bundle": "2026-12-29-230146-batch",
+   "bundle_hashes": {
+    "scout": "900c09c522d49873d699175874efc51816bf300cf0664d1cf8ac09d62be49f48",
+    "verifier-a": "ef89f4670896e59329a089b41285058324185ecac882f4c078599fa67ab1ddeb",
+    "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
+    "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
+   }
   }
  ]
 }
