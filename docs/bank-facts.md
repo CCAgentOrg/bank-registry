@@ -158,17 +158,17 @@ python3 scripts/fact_batch.py --commit --push \
   --agent-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```
 
-To conserve OpenCode Go allowance, route only the open-ended Scout role to Go on
-higher-profile categories and keep both Verifiers and the Reviewer on the free
-model. `--agent-cmd-role role=template` (repeatable) overrides a role for every
-bank; `--go-scout-categories` plus `--go-scout-cmd` overrides Scout only for the
-listed categories:
+Run every role on the free TokenRouter model first and treat Go as a last-resort
+fallback: `--fallback-cmd` is tried once for a role only if the primary command
+fails or returns invalid JSON (`_raw-<role>-fallback.txt` preserves the fallback
+output). `--agent-cmd-role role=template` (repeatable) overrides a role for all
+banks; `--go-scout-categories` / `--go-scout-cmd` are retained for legacy
+category-based routing but are no longer used by the scheduled automation:
 
 ```bash
-python3 scripts/fact_batch.py --commit --push --limit 5 \
+python3 scripts/fact_batch.py --commit --push --limit 5 --agent-timeout 900 \
   --agent-cmd 'opencode run --agent {agent} --format default --model console-tokenrouter/deepseek/deepseek-v4.1-flash-1214-free' \
-  --go-scout-categories rrb,scb,dccb,ucb-s \
-  --go-scout-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
+  --fallback-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```
 
 Provider rate-limit failures (`Too many requests`, `Account request limit

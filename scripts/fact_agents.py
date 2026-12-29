@@ -163,7 +163,7 @@ def cmd_run(args):
                 # exploring the bundle directory. Move A's files outside the repo
                 # while B runs; restore them before Reviewer/validation.
                 seal_dir = Path(tempfile.mkdtemp(prefix="fact-seal-"))
-                for fname in ("verifier-a.json", "_raw-verifier-a.txt"):
+                for fname in ("verifier-a.json", "_raw-verifier-a.txt", "_raw-verifier-a-fallback.txt"):
                     src = bundle_dir / fname
                     if src.exists():
                         dest = seal_dir / fname
@@ -172,17 +172,24 @@ def cmd_run(args):
             run_id = f"{role.replace('-', '')}-{secrets.token_hex(4)}"
             prompt = prompt_for(role, packet, bundle_dir, run_id)
             print(f"{role}: starting {ROLE_AGENTS[role]} (run {run_id})", flush=True)
+            def attempt(cmd, suffix):
+                text = call_agent(cmd, ROLE_AGENTS[role], prompt, args.timeout)
+                (bundle_dir / f"_raw-{role}{suffix}.txt").write_text(text, encoding="utf-8")
+                return extract_role_json(text, ROLE_JSON_ROLE[role])
+
             try:
-                raw = call_agent(role_cmds.get(role, args.agent_cmd), ROLE_AGENTS[role], prompt, args.timeout)
+                obj = attempt(role_cmds.get(role, args.agent_cmd), "")
             except (F.FactError, subprocess.TimeoutExpired) as exc:
-                print(f"{role} failed: {exc}", file=sys.stderr)
-                return 1
-            (bundle_dir / f"_raw-{role}.txt").write_text(raw, encoding="utf-8")
-            try:
-                obj = extract_role_json(raw, ROLE_JSON_ROLE[role])
-            except F.FactError as exc:
-                print(f"{role}: {exc}", file=sys.stderr)
-                return 1
+                fallback = getattr(args, "fallback_cmd", "")
+                if not fallback:
+                    print(f"{role} failed: {exc}", file=sys.stderr)
+                    return 1
+                print(f"{role}: primary failed ({exc}); retrying with fallback", flush=True)
+                try:
+                    obj = attempt(fallback, "-fallback")
+                except (F.FactError, subprocess.TimeoutExpired) as exc2:
+                    print(f"{role} fallback failed: {exc2}", file=sys.stderr)
+                    return 1
             F.write_json(out_path, obj)
             print(f"{role}: saved {out_path.relative_to(F.ROOT)} (run {obj.get('run_id')})")
             if role == "verifier-b":
@@ -215,6 +222,8 @@ def main():
     r.add_argument("--bundle", default="")
     r.add_argument("--fields", help="comma-separated narrow field list for a pilot packet")
     r.add_argument("--agent-cmd", default=DEFAULT_CMD)
+    r.add_argument("--fallback-cmd", default="",
+                   help="command template tried once if the primary role command fails or returns invalid JSON")
     r.add_argument("--role-cmd", action="append", default=[],
                    help="per-role command template override (role=template, repeatable; role in "
                         + ",".join(ROLE_FILES) + ")")

@@ -4,12 +4,13 @@ Scheduled OpenCode automations currently active on this project:
 
 | Automation | Cadence | Scope | Go allowance |
 |---|---|---|---|
-| `bank-facts batched runs` | hourly, :01 | 5 banks/run of the 1,610-bank profile-fact backlog; sealed 4-role chain | Go on Scout for `rrb,scb,dccb,ucb-s` only; free otherwise |
+| `bank-facts batched runs` | hourly, :01 | 5 banks/run of the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on TokenRouter free; Go only on role-level fallback |
 | `full-estate probe sweep` | hourly, :05 | 400 alive hosts/run alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
-| `fact source freshness watch` | every 3 h, :50 | 25 monitored fact-source URLs/run; triggers bounded `--retry-due` on changes | free check; same Go-conserving routing for re-verification |
+| `fact source freshness watch` | every 3 h, :50 | 25 monitored fact-source URLs/run; triggers bounded `--retry-due` on changes | TokenRouter free check; TokenRouter-primary / Go-fallback re-verification |
 | Incident watch (Zo runbook, `docs/incident-watch.md`) | daily 11:00 IST | all-time cyber-incident ledger + `master/incident-watch.json` follow-ups | Zo-side |
 
-Backlog items below are **not scheduled yet**. All must use bounded batches, resumable state under gitignored `cache/`, the shared `cache/.git-pipeline.lock` (serialized with `scripts/refresh.sh`), `scripts/check_catalog.py` after any `data/` write, and Go only for open-ended research.
+Backlog items below are **not scheduled yet**. All must use bounded batches, resumable state under gitignored `cache/`, the shared `cache/.git-pipeline.lock` (serialized with `scripts/refresh.sh`), `scripts/check_catalog.py` after any `data/` write, TokenRouter free models for
+every role, and Go strictly as last-resort fallback on role failure.
 
 ## P1 — Unmatched apex / review-queue triage
 

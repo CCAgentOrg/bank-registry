@@ -520,6 +520,8 @@ def process_bank(row, state, args):
         cmd += ["--fields", args.fields]
     if args.agent_cmd:
         cmd += ["--agent-cmd", args.agent_cmd]
+    if args.fallback_cmd:
+        cmd += ["--fallback-cmd", args.fallback_cmd]
     role_cmds = list(args.agent_cmd_role)
     if args.go_scout_categories and row.get("category") in args.go_scout_categories:
         role_cmds.append(f"scout={args.go_scout_cmd}")
@@ -724,6 +726,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="max banks to attempt this run (0 = all)")
     ap.add_argument("--sleep", type=float, default=15.0, help="seconds to sleep between banks (default 15)")
     ap.add_argument("--agent-cmd", default="", help="override fact_agents.py agent command template")
+    ap.add_argument("--fallback-cmd", default="",
+                    help="fact_agents.py command template tried once per role if the primary fails")
     ap.add_argument("--agent-cmd-role", action="append", default=[],
                     help="per-role command template override (role=template, repeatable)")
     ap.add_argument("--go-scout-categories", default="",
