@@ -17833,6 +17833,126 @@
     "verifier-b": "2d7f6c453db7d2fd918c6ffee69947b25a8a9c1ed8c41c1a7aabb96f362acf94",
     "review": "32d684f4322b4bb3e187d2a6b0ee55405f1c0db50a354d863d9df9ff741334ff"
    }
+  },
+  {
+   "at": "2026-12-29T04:20:23.059814+00:00",
+   "bank_id": "bahraich-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 December 2026) lists 'Bahraich District Co-Op Bank Ltd.,' under the active insured banks; both verifiers independently confirmed against the same list and no verifier rejected.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01be043a",
+    "verifier_a": "verifiera-1d589d0b",
+    "verifier_b": "verifierb-b871b020",
+    "reviewer": "review-3740db00"
+   },
+   "bundle": "2026-12-29-040145-batch",
+   "bundle_hashes": {
+    "scout": "6ca43c43f4c0af442b09488854216ae13a3fed1275283ff8e8f5b104669befd5",
+    "verifier-a": "2ebf260041d417cf9f5cf82c65145d4b05ffe0edab02de63105365992d776b81",
+    "verifier-b": "d55bc28c5f807a4e587d52593ae5b9eae0461ceae7d7ffacf643f220e33d1795",
+    "review": "f4220c6407a634a19e5e7305d98b2f77c793a2b4739be8a837ec68bb6de283e8"
+   }
+  },
+  {
+   "at": "2026-12-29T04:20:23.059814+00:00",
+   "bank_id": "bahraich-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site at packet apex dcbbahraich.bank.in (IFSC UPCB00BAHDC, RBI licence DCBS.L.K.49 (DCCB)/2016) shows 'Bahraich District Co-Operative Bank Ltd. Bahraich' in header/footer and Get In Touch; DICGC abbreviates it as 'Co-Op'. Both verifiers confirmed.",
+   "value": "Bahraich District Co-Operative Bank Ltd.",
+   "requested_value": "Bahraich District Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01be043a",
+    "verifier_a": "verifiera-1d589d0b",
+    "verifier_b": "verifierb-b871b020",
+    "reviewer": "review-3740db00"
+   },
+   "bundle": "2026-12-29-040145-batch",
+   "bundle_hashes": {
+    "scout": "6ca43c43f4c0af442b09488854216ae13a3fed1275283ff8e8f5b104669befd5",
+    "verifier-a": "2ebf260041d417cf9f5cf82c65145d4b05ffe0edab02de63105365992d776b81",
+    "verifier-b": "d55bc28c5f807a4e587d52593ae5b9eae0461ceae7d7ffacf643f220e33d1795",
+    "review": "f4220c6407a634a19e5e7305d98b2f77c793a2b4739be8a837ec68bb6de283e8"
+   }
+  },
+  {
+   "at": "2026-12-29T04:20:23.059814+00:00",
+   "bank_id": "bahraich-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site's Get In Touch block gives Head Office 'Near Bus Stand, Mohalla Akbarpura, Bahraich UP - 271801'; both verifiers independently confirmed the same city and state.",
+   "value": "Bahraich, Uttar Pradesh",
+   "requested_value": "Bahraich, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01be043a",
+    "verifier_a": "verifiera-1d589d0b",
+    "verifier_b": "verifierb-b871b020",
+    "reviewer": "review-3740db00"
+   },
+   "bundle": "2026-12-29-040145-batch",
+   "bundle_hashes": {
+    "scout": "6ca43c43f4c0af442b09488854216ae13a3fed1275283ff8e8f5b104669befd5",
+    "verifier-a": "2ebf260041d417cf9f5cf82c65145d4b05ffe0edab02de63105365992d776b81",
+    "verifier-b": "d55bc28c5f807a4e587d52593ae5b9eae0461ceae7d7ffacf643f220e33d1795",
+    "review": "f4220c6407a634a19e5e7305d98b2f77c793a2b4739be8a837ec68bb6de283e8"
+   }
+  },
+  {
+   "at": "2026-12-29T04:20:23.059814+00:00",
+   "bank_id": "bahraich-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site states the bank is registered as District Co-operative Bank Ltd. Bahraich under the co-operative society act 1912; packet category is dccb. Both verifiers confirmed the cooperative enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01be043a",
+    "verifier_a": "verifiera-1d589d0b",
+    "verifier_b": "verifierb-b871b020",
+    "reviewer": "review-3740db00"
+   },
+   "bundle": "2026-12-29-040145-batch",
+   "bundle_hashes": {
+    "scout": "6ca43c43f4c0af442b09488854216ae13a3fed1275283ff8e8f5b104669befd5",
+    "verifier-a": "2ebf260041d417cf9f5cf82c65145d4b05ffe0edab02de63105365992d776b81",
+    "verifier-b": "d55bc28c5f807a4e587d52593ae5b9eae0461ceae7d7ffacf643f220e33d1795",
+    "review": "f4220c6407a634a19e5e7305d98b2f77c793a2b4739be8a837ec68bb6de283e8"
+   }
+  },
+  {
+   "at": "2026-12-29T04:20:23.059814+00:00",
+   "bank_id": "bahraich-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site states registration under the co-operative society act 1912 with head office in Uttar Pradesh; CRCS state registrars page (fetched via r.jina.ai, direct fetch inaccessible) lists 'Registrar of Cooperative Societies, Govt. of Uttar Pradesh, 14 Vidhan Sabha Marg Lucknow'. Both verifiers confirmed the same authority.",
+   "value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01be043a",
+    "verifier_a": "verifiera-1d589d0b",
+    "verifier_b": "verifierb-b871b020",
+    "reviewer": "review-3740db00"
+   },
+   "bundle": "2026-12-29-040145-batch",
+   "bundle_hashes": {
+    "scout": "6ca43c43f4c0af442b09488854216ae13a3fed1275283ff8e8f5b104669befd5",
+    "verifier-a": "2ebf260041d417cf9f5cf82c65145d4b05ffe0edab02de63105365992d776b81",
+    "verifier-b": "d55bc28c5f807a4e587d52593ae5b9eae0461ceae7d7ffacf643f220e33d1795",
+    "review": "f4220c6407a634a19e5e7305d98b2f77c793a2b4739be8a837ec68bb6de283e8"
+   }
   }
  ]
 }
