@@ -16571,6 +16571,208 @@
     "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
     "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
    }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I directly fetched https://www.dicgc.org.in/insured-banks (updated as on December 21, 2026) which lists 'Andhra Pradesh Grameena Bank' under A, distinct from 'The Chaitanya Co Op Urban Bank Ltd.,Hyderabad,Telangana'. Identity tied to apgb.bank.in apex and IFSC APGB.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I directly fetched https://apgb.bank.in/about which states the Gazette Notification No. S.O. 1625(E) dated 5 April 2025 amalgamated four RRBs and 'Andhra Pradesh Grameena Bank (APGB) has been established effective from 1st May 2025.'",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the official About page I fetched names exactly these four RRBs amalgamated into the single new entity APGB effective 1 May 2025. Predecessor names remain relevant for record lookup, and the packet already carries APGVB as an alias.",
+   "value": [
+    "Andhra Pradesh Grameena Vikas Bank",
+    "Andhra Pragathi Grameena Bank",
+    "Saptagiri Grameena Bank",
+    "Chaitanya Godavari Grameena Bank"
+   ],
+   "requested_value": [
+    "Andhra Pradesh Grameena Vikas Bank",
+    "Andhra Pragathi Grameena Bank",
+    "Saptagiri Grameena Bank",
+    "Chaitanya Godavari Grameena Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the official About page states 'The Head Office of the newly formed Bank is located at Guntur, Andhra Pradesh' and the site head-office address on the executives page (which I fetched) is MRP Towers, Vidya Nagar, Guntur-522007, Andhra Pradesh.",
+   "value": "Guntur, Andhra Pradesh",
+   "requested_value": "Guntur, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; official About page and DICGC insured-bank listing (both inspected directly) use 'Andhra Pradesh Grameena Bank', matching packet apex apgb.bank.in and IFSC APGB.",
+   "value": "Andhra Pradesh Grameena Bank",
+   "requested_value": "Andhra Pradesh Grameena Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I directly fetched https://apgb.bank.in/about/executives-of-the-bank, which lists K Pramod Kumar Reddy as Chairman (chairman@apgb.bank.in), the RRB chief-executive designation, with no separate MD/CEO listed. Public office-holder only, within scope.",
+   "value": "K Pramod Kumar Reddy",
+   "requested_value": "K Pramod Kumar Reddy",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the official About page states shareholding Government of India 50%, Sponsor bank 35%, Govt of Andhra Pradesh 15%, matching the schema's 'joint' enum for jointly owned RRBs.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
+  },
+  {
+   "at": "2026-12-29T00:49:32.151756+00:00",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the official About page states the head office is 'Sponsored by the Union Bank of India', and the site footer links to Union Bank of India.",
+   "value": "Union Bank of India",
+   "requested_value": "Union Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37c8899d",
+    "verifier_a": "verifiera-cb6c0ad0",
+    "verifier_b": "verifierb-5540af34",
+    "reviewer": "review-5e7a7cb8"
+   },
+   "bundle": "2026-12-29-004602-batch",
+   "bundle_hashes": {
+    "scout": "20720a89975a64a089664a00fb868b76c085e690d67d33fa52734f035ea8ec77",
+    "verifier-a": "5f2087b8fde06b6b1ff2526bc256d3bd75be5a86724213c7d0a0b50e6e65594f",
+    "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
+    "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
+   }
   }
  ]
 }
