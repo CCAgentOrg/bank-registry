@@ -19413,6 +19413,198 @@
     "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
     "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
    }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's own About page at packet apex bccbbundi.bank.in; text reads 'The Bundi Central Co-operative Bank Ltd. was registered as a Co-operative society...'. Both verifiers confirmed the identical value with identity tied to the packet apex and alias.",
+   "value": "The Bundi Central Co-operative Bank Ltd.",
+   "requested_value": "The Bundi Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states registration on '27 DECEMBER 1957' with Registration Number 216/G (operations from 01/05/1958). Registration date is the published establishment date; both verifiers confirmed the same value.",
+   "value": "1957-12-27",
+   "requested_value": "1957-12-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states 11 branches in Bundi district including Head office; site footer reads 'The Bundi Central Cooperative Bank Ltd., Bundi', and the registering statute is Rajasthan Cooperative Societies Act IV of 1953. Both verifiers confirmed. Bundi is in Rajasthan.",
+   "value": "Bundi, Rajasthan",
+   "requested_value": "Bundi, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states the bank was registered as a Co-operative society under Rajasthan Cooperative Societies Act IV of 1953; packet category is dccb. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched live MD-Message page on the bank's official site: 'Sh. MUKESH MOHAN GARG / Managing director' with matching Hindi signature. Both verifiers confirmed from the same official page.",
+   "value": "Mukesh Mohan Garg",
+   "requested_value": "Mukesh Mohan Garg",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states 'Registration Number 216/G'; both verifiers independently confirmed the same value.",
+   "value": "216/G",
+   "requested_value": "216/G",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states registration under the Rajasthan Cooperative Societies Act IV of 1953, whose statutory registering authority is the Registrar of Co-operative Societies, Rajasthan; the office name is derived from the named statute rather than printed verbatim. Verifier B confirmed; Verifier A abstained on the derivation, which is not disagreement. No verifier rejected.",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
+  },
+  {
+   "at": "2026-12-29T15:40:16.558593+00:00",
+   "bank_id": "bundi-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (updated December 21, 2026); it lists 'Bundi Central Co-Operative Bank Ltd.,' separately from the namesake 'Bundi Urban Co-Operative Bank Ltd.'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5d3e01e1",
+    "verifier_a": "verifiera-e3907f62",
+    "verifier_b": "verifierb-03fc5902",
+    "reviewer": "review-b8d81eeb"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "115523e5a590228550e1d71aea7eabba7f01c2788c8dd38627eb142e67b86440",
+    "verifier-a": "fd95e7dafd45dd20fa4dc98327b7cd6e7f55de537c5f0a8130c627d2bbafb7de",
+    "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
+    "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
+   }
   }
  ]
 }
