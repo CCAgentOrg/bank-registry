@@ -18707,6 +18707,178 @@
     "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
     "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
    }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked https://www.dicgc.org.in/insured-banks directly: page states 'This List has been updated as on December 21, 2026' and lists 'Bharuch District Central Co-Op. Bank Ltd.' Both verifiers independently fetched the same page and confirmed true; identity tied to the packet's DCCB via the DICGC entry and the apex.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked both sources: official site header at bharuchdccb.bank.in shows 'EST : 1907', and GLEIF LEI 335800IREXEK7KFGBE54 (entity.creationDate '1907-04-03T18:30:00Z', i.e. 4 April 1907 IST) is tied to the same entity by GSTIN 24AAABT0073E1ZY. Both verifiers confirmed 1907. Year-only value is valid date_year and matches published sources; note the GLEIF record would also support 1907-04-04 IST precision if a future bundle chooses to refine it.",
+   "value": "1907",
+   "requested_value": "1907",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked the GLEIF LEI 335800IREXEK7KFGBE54 record: entity.otherNames contains 'THE BHARUCH DIS CENT CO-OP BANK LIMITED' with type PREVIOUS_LEGAL_NAME and a CHANGE_LEGAL_NAME event effective 2022-10-26; matches the packet alias. Both verifiers independently confirmed the identical value.",
+   "value": [
+    "THE BHARUCH DIS CENT CO-OP BANK LIMITED"
+   ],
+   "requested_value": [
+    "THE BHARUCH DIS CENT CO-OP BANK LIMITED"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked the bank's official Contact Us page ('Behind Hotel Corona, Opp. Railway Station, Bharuch – 392001') and the GLEIF record (city BHARUCH, region IN-GJ, country IN, postalCode 392001). Both verifiers independently confirmed the same value.",
+   "value": "Bharuch, Gujarat",
+   "requested_value": "Bharuch, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked the GLEIF record: entity.legalName is exactly 'THE BHARUCH DISTRICT CENTRAL CO-OP BANK LIMITED', registeredAs/validatedAs 24AAABT0073E1ZY, which matches the GST Number shown on the official site header; identity is tied to the packet apex and alias. Both verifiers independently confirmed.",
+   "value": "THE BHARUCH DISTRICT CENTRAL CO-OP BANK LIMITED",
+   "requested_value": "THE BHARUCH DISTRICT CENTRAL CO-OP BANK LIMITED",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked https://bharuchdccb.bank.in/board-of-directors: 'Shri Ajaysinh Arunsinh Rana' is listed with the designation 'Managing Director'; the page carries financials as on 31.03.2026, showing currency, and the entity is tied by the site's GSTIN 24AAABT0073E1ZY. Both verifiers independently confirmed the same name.",
+   "value": "Ajaysinh Arunsinh Rana",
+   "requested_value": "Ajaysinh Arunsinh Rana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
+  },
+  {
+   "at": "2026-12-29T11:42:40.920879+00:00",
+   "bank_id": "bharuch-district-central-co-operative-bank-bharuc",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked the bank's About Us/Bank History page (self-identifies as Bharuch District Central Co-operative Bank) and the DICGC insured-banks list entry ('Bharuch District Central Co-Op. Bank Ltd.'); GLEIF legal name also ends 'CO-OP BANK LIMITED'. Packet category is dccb. Both verifiers independently confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5611e623",
+    "verifier_a": "verifiera-2c28b4dc",
+    "verifier_b": "verifierb-362b9254",
+    "reviewer": "review-4a4d6a78"
+   },
+   "bundle": "2026-12-29-110146-batch",
+   "bundle_hashes": {
+    "scout": "c82ed43b08c5415e146ec5b3ed1ee3ce6b6374c0750f27770c4fb71559f315c6",
+    "verifier-a": "90faa46be5442c0aa6f52f10eeef6dd67b18a8967244b37cb368a08079c9b511",
+    "verifier-b": "9eee0a94531b4927e3fe452c0ebe313885d2cb37d59abaf5882e1feb6792ddbf",
+    "review": "22928136a96aa784abfc7964a3c17be2acb3cef6eedad13299647d2c6c1fbdec"
+   }
   }
  ]
 }
