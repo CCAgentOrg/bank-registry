@@ -18371,6 +18371,150 @@
     "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
     "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
    }
+  },
+  {
+   "at": "2026-12-29T09:49:30.995620+00:00",
+   "bank_id": "beed-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched the DICGC List of Insured Banks directly: the page carries 'This List has been updated as on December 21, 2026' and lists 'Beed District Central Co-Op Bank Ltd.,' alphabetically under B. No other Beed DCCB appears (only Beed urban co-op banks), so identity is unambiguous.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fec788bd",
+    "verifier_a": "verifiera-c7722e3d",
+    "verifier_b": "verifierb-d22f1d24",
+    "reviewer": "review-a018cc11"
+   },
+   "bundle": "2026-12-29-090146-batch",
+   "bundle_hashes": {
+    "scout": "46ec9617ed51ab1c8a3aebae05534a85cb54ffc8656ef8a0ada24b55d9f85035",
+    "verifier-a": "54d255007579c38056f6534b099cf9c8d884a95b4fd49be5008c053974a89d94",
+    "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
+    "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
+   }
+  },
+  {
+   "at": "2026-12-29T09:49:30.995620+00:00",
+   "bank_id": "beed-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the District Beed (Government of Maharashtra) head-office listing directly: 'The Beed District Central Co Operative Bank Ltd (Head Office) - Rajuri Ves, Opposite Head Post Office, Beed', placing the head office in Beed city, Maharashtra; packet anchors (name, BEDX IFSC prefix, Rajuri Ves address) tie the same bank.",
+   "value": "Beed, Maharashtra",
+   "requested_value": "Beed, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fec788bd",
+    "verifier_a": "verifiera-c7722e3d",
+    "verifier_b": "verifierb-d22f1d24",
+    "reviewer": "review-a018cc11"
+   },
+   "bundle": "2026-12-29-090146-batch",
+   "bundle_hashes": {
+    "scout": "46ec9617ed51ab1c8a3aebae05534a85cb54ffc8656ef8a0ada24b55d9f85035",
+    "verifier-a": "54d255007579c38056f6534b099cf9c8d884a95b4fd49be5008c053974a89d94",
+    "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
+    "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
+   }
+  },
+  {
+   "at": "2026-12-29T09:49:30.995620+00:00",
+   "bank_id": "beed-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched the District Beed government listing, which titles the bank 'The Beed District Central Co Operative Bank Ltd (Head Office)'. Spelling variants across DICGC ('Co-Op') and beed.gov.in ('Co Operative') are the same entity; no source shows a different registered name.",
+   "value": "Beed District Central Co-operative Bank Ltd.",
+   "requested_value": "Beed District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fec788bd",
+    "verifier_a": "verifiera-c7722e3d",
+    "verifier_b": "verifierb-d22f1d24",
+    "reviewer": "review-a018cc11"
+   },
+   "bundle": "2026-12-29-090146-batch",
+   "bundle_hashes": {
+    "scout": "46ec9617ed51ab1c8a3aebae05534a85cb54ffc8656ef8a0ada24b55d9f85035",
+    "verifier-a": "54d255007579c38056f6534b099cf9c8d884a95b4fd49be5008c053974a89d94",
+    "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
+    "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
+   }
+  },
+  {
+   "at": "2026-12-29T09:49:30.995620+00:00",
+   "bank_id": "beed-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A rejects the Scout value while Verifier B confirms it, so this is a currency conflict, not a namesake one. I checked the rejecting source (godatirnews.com, 2026-09-25) and it is about this same bank: the report of the Beed District Central Co-operative Bank's 71st AGM held 24 Sep 2026 names 'मुख्य कार्यकारी अधिकारी डॉ. एम. पी. कोलवाडकर' (Dr. M. P. Kolwadkar) as CEO, whereas the April 2026 NAFSCOB directory entry cited by Scout/Verifier B names Shri S. C. Thombare. The later regional-press source contradicts the directory entry, so the value cannot be published without an official bank or regulator source; hold for a fresh bundle.",
+   "value": null,
+   "requested_value": "S. C. Thombare",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-fec788bd",
+    "verifier_a": "verifiera-c7722e3d",
+    "verifier_b": "verifierb-d22f1d24",
+    "reviewer": "review-a018cc11"
+   },
+   "bundle": "2026-12-29-090146-batch",
+   "bundle_hashes": {
+    "scout": "46ec9617ed51ab1c8a3aebae05534a85cb54ffc8656ef8a0ada24b55d9f85035",
+    "verifier-a": "54d255007579c38056f6534b099cf9c8d884a95b4fd49be5008c053974a89d94",
+    "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
+    "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
+   }
+  },
+  {
+   "at": "2026-12-29T09:49:30.995620+00:00",
+   "bank_id": "beed-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the Department of Co-operation, Marketing and Textiles (Government of Maharashtra) introduction page: the state cooperative network it regulates 'includes Primary Agricultural Credit Societies, District Central Cooperative Banks, Industrial Cooperatives, and Housing Societies'. The bank is a District Central Co-operative Bank registered in Maharashtra, so the schema enum 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fec788bd",
+    "verifier_a": "verifiera-c7722e3d",
+    "verifier_b": "verifierb-d22f1d24",
+    "reviewer": "review-a018cc11"
+   },
+   "bundle": "2026-12-29-090146-batch",
+   "bundle_hashes": {
+    "scout": "46ec9617ed51ab1c8a3aebae05534a85cb54ffc8656ef8a0ada24b55d9f85035",
+    "verifier-a": "54d255007579c38056f6534b099cf9c8d884a95b4fd49be5008c053974a89d94",
+    "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
+    "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
+   }
+  },
+  {
+   "at": "2026-12-29T09:49:30.995620+00:00",
+   "bank_id": "beed-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched mahasahakar.maharashtra.gov.in directly: 'The Commissioner for Cooperation and Registrar of Cooperative Societies (CC & RCS), Maharashtra State, plays a pivotal role...' and the office is responsible for 'The Maharashtra Cooperative Societies Act, 1960' and DCCBs among the regulated network. The bank's Maharashtra registration/location is anchored by the District Beed government listing and the DICGC insured-bank entry, so the state Registrar of Co-operative Societies is the registering authority.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fec788bd",
+    "verifier_a": "verifiera-c7722e3d",
+    "verifier_b": "verifierb-d22f1d24",
+    "reviewer": "review-a018cc11"
+   },
+   "bundle": "2026-12-29-090146-batch",
+   "bundle_hashes": {
+    "scout": "46ec9617ed51ab1c8a3aebae05534a85cb54ffc8656ef8a0ada24b55d9f85035",
+    "verifier-a": "54d255007579c38056f6534b099cf9c8d884a95b4fd49be5008c053974a89d94",
+    "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
+    "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
+   }
   }
  ]
 }
