@@ -1,7 +1,7 @@
 ---
 description: Bank-facts Reviewer — adjudicates sealed Scout and two Verifier passes; read-only.
 mode: subagent
-steps: 35
+steps: 18
 permissions:
   - action: edit
     resource: "*"

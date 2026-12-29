@@ -1,7 +1,7 @@
 ---
 description: Bank-facts Scout — researches missing bank profile facts into a sourced JSON claim set; read-only.
 mode: subagent
-steps: 40
+steps: 28
 permissions:
   - action: edit
     resource: "*"

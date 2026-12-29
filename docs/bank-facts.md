@@ -157,6 +157,19 @@ python3 scripts/fact_batch.py --commit --push \
   --agent-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```
 
+To conserve OpenCode Go allowance, route only the open-ended Scout role to Go on
+higher-profile categories and keep both Verifiers and the Reviewer on the free
+model. `--agent-cmd-role role=template` (repeatable) overrides a role for every
+bank; `--go-scout-categories` plus `--go-scout-cmd` overrides Scout only for the
+listed categories:
+
+```bash
+python3 scripts/fact_batch.py --commit --push --limit 5 \
+  --agent-cmd 'opencode run --agent {agent} --format default --model console-tokenrouter/deepseek/deepseek-v4.1-flash-1214-free' \
+  --go-scout-categories rrb,scb,dccb,ucb-s \
+  --go-scout-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
+```
+
 Provider rate-limit failures (`Too many requests`, `Account request limit
 reached`, `Free usage limit reached`) are detected separately from ordinary
 agent failures: the bank is marked `failed` with `failure_kind: "rate-limit"`

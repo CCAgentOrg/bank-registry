@@ -520,7 +520,13 @@ def process_bank(row, state, args):
         cmd += ["--fields", args.fields]
     if args.agent_cmd:
         cmd += ["--agent-cmd", args.agent_cmd]
-    log(f"bank {bank_id}: agent chain start (bundle {bundle_id})")
+    role_cmds = list(args.agent_cmd_role)
+    if args.go_scout_categories and row.get("category") in args.go_scout_categories:
+        role_cmds.append(f"scout={args.go_scout_cmd}")
+    for spec in role_cmds:
+        cmd += ["--role-cmd", spec]
+    log(f"bank {bank_id}: agent chain start (bundle {bundle_id}, "
+        f"scout={', '.join(s for s in role_cmds if s.startswith('scout=')) or 'default'})")
     try:
         rc, agent_output = run_streaming(cmd)
     except Exception as exc:  # noqa: BLE001
@@ -718,6 +724,13 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="max banks to attempt this run (0 = all)")
     ap.add_argument("--sleep", type=float, default=15.0, help="seconds to sleep between banks (default 15)")
     ap.add_argument("--agent-cmd", default="", help="override fact_agents.py agent command template")
+    ap.add_argument("--agent-cmd-role", action="append", default=[],
+                    help="per-role command template override (role=template, repeatable)")
+    ap.add_argument("--go-scout-categories", default="",
+                    help="comma-separated bank categories whose scout uses --go-scout-cmd (others stay on --agent-cmd)")
+    ap.add_argument("--go-scout-cmd",
+                    default="opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash",
+                    help="scout command template for --go-scout-categories")
     ap.add_argument("--agent-timeout", type=float, default=1800.0, help="per-role agent timeout seconds")
     ap.add_argument("--commit", action="store_true", help="commit one bank at a time (only allowed paths)")
     ap.add_argument("--push", action="store_true", help="push each per-bank commit to origin main (requires --commit)")
@@ -731,6 +744,7 @@ def main():
     ap.add_argument("--max-consecutive-failures", type=int, default=5, help="stop after N consecutive failed banks (0 = never)")
     ap.add_argument("--max-consecutive-rate-limits", type=int, default=1, help="stop after N consecutive provider rate-limit failures (0 = never)")
     args = ap.parse_args()
+    args.go_scout_categories = {c.strip() for c in args.go_scout_categories.split(",") if c.strip()}
 
     if args.push and not args.commit:
         print("--push requires --commit", file=sys.stderr)

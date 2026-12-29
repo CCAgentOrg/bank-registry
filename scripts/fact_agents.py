@@ -116,6 +116,14 @@ def cmd_run(args):
         print(f"{args.bank}: nothing due or missing; no agent run needed")
         return 0
     bundle_dir = F.ROOT / packet["output_dir"]
+    role_cmds = {}
+    for spec in getattr(args, "role_cmd", []):
+        if "=" not in spec:
+            raise SystemExit(f"invalid --role-cmd {spec!r}: expected role=template")
+        role, template = spec.split("=", 1)
+        if role not in ROLE_FILES or not template.strip():
+            raise SystemExit(f"invalid --role-cmd {spec!r}: role must be one of {', '.join(ROLE_FILES)}")
+        role_cmds[role] = template
     if args.dry_run:
         print("packet:", json.dumps(packet, indent=1, ensure_ascii=False))
         for role in ROLE_FILES:
@@ -165,7 +173,7 @@ def cmd_run(args):
             prompt = prompt_for(role, packet, bundle_dir, run_id)
             print(f"{role}: starting {ROLE_AGENTS[role]} (run {run_id})", flush=True)
             try:
-                raw = call_agent(args.agent_cmd, ROLE_AGENTS[role], prompt, args.timeout)
+                raw = call_agent(role_cmds.get(role, args.agent_cmd), ROLE_AGENTS[role], prompt, args.timeout)
             except (F.FactError, subprocess.TimeoutExpired) as exc:
                 print(f"{role} failed: {exc}", file=sys.stderr)
                 return 1
@@ -207,6 +215,9 @@ def main():
     r.add_argument("--bundle", default="")
     r.add_argument("--fields", help="comma-separated narrow field list for a pilot packet")
     r.add_argument("--agent-cmd", default=DEFAULT_CMD)
+    r.add_argument("--role-cmd", action="append", default=[],
+                   help="per-role command template override (role=template, repeatable; role in "
+                        + ",".join(ROLE_FILES) + ")")
     r.add_argument("--timeout", type=float, default=1800.0)
     r.add_argument("--dry-run", action="store_true")
     r.add_argument("--resume", action="store_true")

@@ -1,7 +1,7 @@
 ---
 description: Bank-facts Verifier — independently checks Scout claims against fetched sources; read-only.
 mode: subagent
-steps: 40
+steps: 22
 permissions:
   - action: edit
     resource: "*"
