@@ -19245,6 +19245,174 @@
     "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
     "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
    }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (updated 21 December 2026) directly and confirmed 'Buldana District Central Co-Op. Bank Ltd' appears in the active insured list; both verifiers independently confirmed. Bank's own About page also states 'BDCC bank is register with DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's fetched About Us page states 'The Buldana District Central Cooperative Bank was established on 25th January 1962'; GLEIF LEI 9845002B73C7ED6D9167 fetched directly shows entity creationDate 1962-01-25T00:00:00Z. Both verifiers confirmed.",
+   "value": "1962-01-25",
+   "requested_value": "1962-01-25",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page gives head office at 'Sahakar Bhawan, Bhonde Chowk, Near Govt. Hospital, Buldana' and states 'Head office in Buldana District'; GLEIF record confirms city BULDHANA, region IN-MH. Both verifiers confirmed.",
+   "value": "Buldana, Maharashtra",
+   "requested_value": "Buldana, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched GLEIF LEI record gives legalName 'THE BULDANA DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED'; the bank's own Team page contact line uses 'The Buldana District Central Cooperative Bank Limited'. Identity tied by apex domain, name and Buldhana address. Both verifiers confirmed.",
+   "value": "THE BULDANA DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED",
+   "requested_value": "THE BULDANA DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official Team page lists 'Dr. Ashok Kharat' as 'Chief Executive Officer' under Management. Both verifiers independently confirmed.",
+   "value": "Dr. Ashok Kharat",
+   "requested_value": "Dr. Ashok Kharat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page describes the bank as 'a leading Cooperative Bank in Buldana district'; DICGC list entry is a District Central Co-Op Bank and Maharashtra CC & RCS page confirms DCCBs are governed under the Maharashtra Cooperative Societies Act 1960. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
+  },
+  {
+   "at": "2026-12-29T15:38:25.760895+00:00",
+   "bank_id": "buldana-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Maharashtra Commissionerate of Cooperatives page states the office of the Commissioner for Cooperation & Registrar of Cooperative Societies, Maharashtra State, Pune administers 'Banking including District Central Cooperative Banks' under the Maharashtra Cooperative Societies Act 1960; bank identity is tied to Buldhana, Maharashtra. Both verifiers confirmed.",
+   "value": "Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra State, Pune",
+   "requested_value": "Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra State, Pune",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ab9ec7b5",
+    "verifier_a": "verifiera-0020cc97",
+    "verifier_b": "verifierb-0e07fb58",
+    "reviewer": "review-e69c9020"
+   },
+   "bundle": "2026-12-29-150147-batch",
+   "bundle_hashes": {
+    "scout": "6429a5eeadfcff0775d521729c0fa0e24ccb64431ad66d7c543abadad05e4e89",
+    "verifier-a": "7a040126fb76cc3117f8b2fef0ca8af484afc6cd9e069253e957141dfbcc360e",
+    "verifier-b": "51da09da2817aa20eca01566ce86fd2fc9e8862cb43d6c5ba7dedc0478f4d327",
+    "review": "1b2f08c82f6463f9e386c4b5d9e6d480eebc8a9392872a7320299ecfe00d2858"
+   }
   }
  ]
 }
