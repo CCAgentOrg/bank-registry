@@ -1,0 +1,43 @@
+# Automation backlog — remaining surface sweeps
+
+Scheduled OpenCode automations currently active on this project:
+
+| Automation | Cadence | Scope | Go allowance |
+|---|---|---|---|
+| `bank-facts batched runs` | hourly, :01 | 5 banks/run of the 1,610-bank profile-fact backlog; sealed 4-role chain | Go on Scout for `rrb,scb,dccb,ucb-s` only; free otherwise |
+| `full-estate probe sweep` | hourly, :05 | 400 alive hosts/run alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
+| `fact source freshness watch` | every 3 h, :50 | 25 monitored fact-source URLs/run; triggers bounded `--retry-due` on changes | free check; same Go-conserving routing for re-verification |
+| Incident watch (Zo runbook, `docs/incident-watch.md`) | daily 11:00 IST | all-time cyber-incident ledger + `master/incident-watch.json` follow-ups | Zo-side |
+
+Backlog items below are **not scheduled yet**. All must use bounded batches, resumable state under gitignored `cache/`, the shared `cache/.git-pipeline.lock` (serialized with `scripts/refresh.sh`), `scripts/check_catalog.py` after any `data/` write, and Go only for open-ended research.
+
+## P1 — Unmatched apex / review-queue triage
+
+- **Surface:** 43 unmatched `others` apexes in `data/lookup.json`; 9 items in `master/review-queue.json` (8 `rbi_bank_unmatched`, 1 `ifsc_orphan`).
+- **Proposed run:** bounded agent (free model) researches 2–3 apexes per run, writes decisions through `scripts/review_submit.py` / `master/overrides.json`, then `build_master.py` → `build_lookup.py` → `build_exports.py` → `build_llms.py` → `check_catalog.py`.
+- **Note:** `scripts/research_unmapped.py` targets `apex_review` / `apex_unmatched` queue kinds; update its `KINDS` or the queue mapping before reuse.
+
+## P1 — Open follow-up recheck
+
+- **Surface:** the named open items in `AGENTS.md` and `master/incident-watch.json` (Wardha remand order, Gudivada domain trap, RSCB FIG restoration, jskbraipur passive check, NACH S3 T1 banks, Bijnor DCCB SEO spam, C-Edge Jul 2024 client list).
+- **Proposed run:** every 2 days, passive checks only; curate to `cache/incident-watch/<date>.json` → `incident_watch.py validate` → `apply --commit --push`. Complements the 11:00 IST incident watch; never hand-edit `data/incidents*`.
+
+## P2 — Failed-bank recovery
+
+- **Surface:** 19 banks marked `failed` (`agent chain failed`) in `cache/fact-batch/state.json`.
+- **Proposed run:** weekly `python3 scripts/fact_batch.py --retry-failed --limit 3 --commit --push` with the same free-roles/Go-scout routing. Low cost; avoid retrying banks that consistently fail until their source/agent issue is understood.
+
+## P2 — ocitwo vantage probe pass
+
+- **Surface:** India-blocked or vantage-sensitive hosts; `data/probes/{dmarc,spf,dkim,mail,securitytxt}.json` were last generated at `ocitwo`/`local` on 2026-12-16.
+- **Proposed run:** `scripts/probe_sweep.py --kind auto --vantage ocitwo --slice-size 200 --commit --push` (writes separate `*-ocitwo.json` files), plus `scripts/bankprobe.py probe KIND --vantage ocitwo` for apex-level DNS/email-trust kinds. Requires the Mumbai (`ocitwo`) vantage.
+
+## P2 — Site QA / drift gate
+
+- **Surface:** all live routes, `data/catalog.json`, accessibility and mobile layout.
+- **Proposed run:** daily after refresh — `check_catalog.py`, `test_bank_facts.py`, `node --check assets/app.js`, `agent-browser a11y --json` on overview / SPA bank / static bank / timeline / `regulatory.html` / `review.html`, plus `document.documentElement.scrollWidth === clientWidth` at 390 px; log to `cache/qa/` and alert on failure. Zero Go.
+
+## P3 — Legal / GSTIN enrichment (pilot first)
+
+- **Surface:** `data/legal.json` has 784 GSTINs and 43 CINs across 1,610 banks; 824 banks have no GSTIN.
+- **Proposed run:** after a 10-bank accuracy pilot, a bounded free-model agent researches 5 banks/run, appends verified records to `master/gstin-registry.json`, then `build_legal.py` → `build_lookup.py` → `build_exports.py` → `build_llms.py` → `check_catalog.py`.

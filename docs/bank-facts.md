@@ -106,6 +106,7 @@ python3 scripts/fact_ops.py validate bundle cache/fact-bundles/hdfc-bank-limited
 python3 scripts/fact_ops.py apply cache/fact-bundles/hdfc-bank-limited/2026-12-28-01 --rebuild
 
 # Source monitoring and maintenance
+python3 scripts/fact_source_watch.py --limit 25 --verify-limit 2 --commit --push
 python3 scripts/fact_ops.py source-check --limit 50
 python3 scripts/fact_ops.py resolve-source --url URL --reason "Sentry: cosmetic footer change, fact unchanged"
 python3 scripts/build_bank_facts.py
@@ -213,6 +214,11 @@ comes first. Source checks do not call an agent on every run.
   the Sentry. The ephemeral GitHub Actions run only rebuilds derived data and
   does not run source checks. On a fresh ledger, the first check sets baselines
   rather than flagging changes.
+- **Every 3 hours (OpenCode automation):** `scripts/fact_source_watch.py` checks
+  25 oldest sources per run (~2.5 days to baseline all 501) and, when a content
+  change is flagged, triggers a bounded `fact_batch.py --retry-due` with the
+  Go-conserving model routing (skipped cleanly if the main fact batch holds its
+  job lock).
 - **Sentry shift (only when changed items exist):** classify a change as
   cosmetic/no-change, research, identity-event or source-replaced. Do not change
   a value from a hash alone.
