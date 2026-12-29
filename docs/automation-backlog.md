@@ -4,7 +4,7 @@ Scheduled OpenCode automations currently active on this project:
 
 | Automation | Cadence | Scope | Go allowance |
 |---|---|---|---|
-| `bank-facts swarm` | hourly, :01 | 32 banks/run with 10 parallel workers over the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on TokenRouter free (with jittered transient 429 retry); Go only on role-level fallback |
+| `bank-facts paced batches` | hourly, :01 | 8 banks/run with 3 parallel workers over the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on TokenRouter free (with jittered transient 429 retry); Go fallback on non-quota failures only; cumulative rate-limit stop |
 | `full-estate probe swarm` | every 20 min | 1,600 alive hosts/run with 96 workers, alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
 | `fact source freshness watch` | hourly, :50 | 200 monitored fact-source URLs/run; triggers bounded `--retry-due --limit 6 --workers 6` on changes | TokenRouter free check; TokenRouter-primary / Go-fallback re-verification |
 | Incident watch (Zo runbook, `docs/incident-watch.md`) | daily 11:00 IST | all-time cyber-incident ledger + `master/incident-watch.json` follow-ups | Zo-side |

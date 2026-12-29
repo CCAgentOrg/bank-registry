@@ -755,6 +755,7 @@ def main():
     ap.add_argument("--reset-state", action="store_true", help="archive cache/fact-batch/state.json and start fresh")
     ap.add_argument("--max-consecutive-failures", type=int, default=5, help="stop after N consecutive failed banks (0 = never)")
     ap.add_argument("--max-consecutive-rate-limits", type=int, default=1, help="stop after N consecutive provider rate-limit failures (0 = never)")
+    ap.add_argument("--max-rate-limits-per-run", type=int, default=2, help="stop after N cumulative provider rate-limit failures in a run (0 = never)")
     args = ap.parse_args()
     args.go_scout_categories = {c.strip() for c in args.go_scout_categories.split(",") if c.strip()}
 
@@ -785,7 +786,7 @@ def main():
         log(f"batch start: {len(candidates)} candidate(s), commit={args.commit}, push={args.push}, "
             f"state={STATE_PATH.relative_to(ROOT)}, pid={os.getpid()}")
         stats = {
-            "processed": 0, "failed": 0, "consecutive_failures": 0,
+            "processed": 0, "failed": 0, "rate_limits": 0, "consecutive_failures": 0,
             "consecutive_rate_limits": 0, "stop": False, "stop_code": 0, "stop_reason": "",
         }
         stats_lock = threading.Lock()
@@ -797,10 +798,21 @@ def main():
                     stats["failed"] += 1
                     stats["consecutive_failures"] += 1
                     if result == "rate_limited":
+                        stats["rate_limits"] += 1
                         stats["consecutive_rate_limits"] += 1
                     else:
                         stats["consecutive_rate_limits"] = 0
                     if (
+                        args.max_rate_limits_per_run
+                        and stats["rate_limits"] >= args.max_rate_limits_per_run
+                    ):
+                        stats["stop"] = True
+                        stats["stop_code"] = 3
+                        stats["stop_reason"] = (
+                            f"primary provider quota exhausted ({stats['rate_limits']} rate-limit failures); "
+                            "no Go fallback spent — resume when quota resets with --retry-failed"
+                        )
+                    elif (
                         result == "rate_limited"
                         and args.max_consecutive_rate_limits
                         and stats["consecutive_rate_limits"] >= args.max_consecutive_rate_limits
@@ -859,7 +871,7 @@ def main():
                 for fut in futures:
                     fut.result()
         log(f"batch complete: processed={stats['processed']}, failed={stats['failed']}, "
-            f"state={STATE_PATH.relative_to(ROOT)}")
+            f"rate_limited={stats['rate_limits']}, state={STATE_PATH.relative_to(ROOT)}")
         return stats["stop_code"]
 
 

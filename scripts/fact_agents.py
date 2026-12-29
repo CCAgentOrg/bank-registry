@@ -200,6 +200,11 @@ def cmd_run(args):
                 time.sleep(backoff)
                 obj, err = try_cmd(primary, "")
             if obj is None:
+                # Quota exhaustion is a provider-wide condition: falling back to
+                # Go would drain Go allowance on every remaining role/bank.
+                if err and RATE_LIMIT_RE.search(str(err)) and not getattr(args, "fallback_on_rate_limit", False):
+                    print(f"{role} rate limited by primary provider; skipping fallback: {err}", file=sys.stderr)
+                    return 1
                 fallback = getattr(args, "fallback_cmd", "")
                 if not fallback:
                     print(f"{role} failed: {err}", file=sys.stderr)
@@ -243,6 +248,8 @@ def main():
     r.add_argument("--agent-cmd", default=DEFAULT_CMD)
     r.add_argument("--fallback-cmd", default="",
                    help="command template tried once if the primary role command fails or returns invalid JSON")
+    r.add_argument("--fallback-on-rate-limit", action="store_true",
+                   help="allow fallback even when the primary failed due to provider quota/rate limiting (default off)")
     r.add_argument("--role-cmd", action="append", default=[],
                    help="per-role command template override (role=template, repeatable; role in "
                         + ",".join(ROLE_FILES) + ")")

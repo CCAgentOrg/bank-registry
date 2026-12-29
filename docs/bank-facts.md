@@ -166,7 +166,8 @@ banks; `--go-scout-categories` / `--go-scout-cmd` are retained for legacy
 category-based routing but are no longer used by the scheduled automation:
 
 ```bash
-python3 scripts/fact_batch.py --commit --push --limit 32 --workers 10 --sleep 2 --agent-timeout 600 \
+python3 scripts/fact_batch.py --commit --push --limit 8 --workers 3 --sleep 5 --agent-timeout 600 \
+  --max-rate-limits-per-run 2 \
   --agent-cmd 'opencode run --agent {agent} --format default --model console-tokenrouter/deepseek/deepseek-v4.1-flash-1214-free' \
   --fallback-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```
@@ -175,9 +176,13 @@ Provider rate-limit failures (`Too many requests`, `Account request limit
 reached`, `Free usage limit reached`) are detected separately from ordinary
 agent failures: the bank is marked `failed` with `failure_kind: "rate-limit"`
 and the batch stops after `--max-consecutive-rate-limits` such failures
-(default 1; `0` disables the separate cap) with exit code 3 so a full quota does
-not burn through the queue. Resume later with `--retry-failed`, optionally with
-a different `--agent-cmd` model.
+(default 1; `0` disables the separate cap) or `--max-rate-limits-per-run`
+cumulative quota failures (default 2; `0` disables) with exit code 3 so a full
+quota does not burn through the queue. `fact_agents.py` retries a primary
+rate-limit once with jittered backoff and does **not** invoke `--fallback-cmd`
+(Go) on quota errors unless `--fallback-on-rate-limit` is passed — Go stays a
+fallback for non-quota failures only. Resume later with `--retry-failed` once
+the TokenRouter quota window resets.
 
 Each bank run is isolated: an agent error or invalid bundle marks that bank
 `failed` in state and the loop moves on (default stop after 5 consecutive
