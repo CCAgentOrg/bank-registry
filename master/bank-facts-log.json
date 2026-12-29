@@ -19605,6 +19605,174 @@
     "verifier-b": "1dc54066e26c101facc3250431905d56cd70239e525ec4c0d4e51a0697ad998e",
     "review": "7b91d8f9e8ee428fa8c5777537c44242ee1f657db3f0e24be0c21466c6df45ea"
    }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the DICGC List of Insured Banks myself (page states it is updated as on 21 December 2026) and the C-section entry 'Chamoli Zilla Sahakari Bank Ltd.,' is present, with no other Chamoli-named insured bank. Identity tied to packet apex czsb.bank.in and alias; both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched czsb.bank.in/bank/ (packet apex): 'चमोली जिला सहकारी बैंक की स्थापना 30 नवम्बर 1961 को की गयी थी'. Same day/month/year restated on the bank's /general-manager/ page; both verifiers confirmed.",
+   "value": "1961-11-30",
+   "requested_value": "1961-11-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched czsb.bank.in/contact-us/: 'Head Office : Gopeshwar, Dist Chamoli Uttrakhand, Pin Code -246401' (state spelling normalised). Address, phones 01372-252609/252186 and email dcbcml@gmail.com match the NAFSCOB 2025-2026 directory entry cited by both verifiers.",
+   "value": "Gopeshwar, Uttarakhand",
+   "requested_value": "Gopeshwar, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched czsb.bank.in/contact-us/, which heads the page 'Chamoli Zila Sahkari Bank Limited'; footer uses 'Chamoli Zila Sahkari Bank Ltd.' and DICGC/NAFSCOB use 'Chamoli Zilla Sahakari Bank Ltd.' (cosmetic transliteration variants of the same apex bank). Both verifiers confirmed.",
+   "value": "Chamoli Zila Sahkari Bank Limited",
+   "requested_value": "Chamoli Zila Sahkari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts on who currently heads the bank. I fetched the NAFSCOB Directory 2025-2026 PDF (published April 2026, file dated 15 Oct 2026) and confirmed 'SHRI SAU SINGH GENERAL MANAGER' for the Chamoli Zilla Sahakari Bank Ltd. entry, whose address/email match the bank site. But the bank's own site still names other office-holders: /general-manager/ shows 'श्री सूर्य प्रकाश सिंह, सचिव/महाप्रबंधक' (self-dating to ~2018 via '57 years' since 1961) and /corporate-governance/ lists 'श्री मनोज कुमार – सचिव/महाप्रबन्धक' as the serving Secretary/GM on an undated page. Both official pages carry no current date, so the freshest dated source cannot be conclusively established from fetched evidence; hold for a human to resolve the incumbent office-holder.",
+   "value": null,
+   "requested_value": "Sau Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched czsb.bank.in/bank/, which places the bank as the district (central) tier of Uttarakhand's three-tier cooperative credit structure (PACS - DCCB - State Cooperative Bank); packet category is dccb and the audit report cites the Uttarakhand State Cooperatives Act, 2003. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
+  },
+  {
+   "at": "2026-12-29T17:45:58.826855+00:00",
+   "bank_id": "chamoli-zila-d-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched czsb.bank.in/corporate-governance/, where the bank states it acts per directions of 'भारतीय रिजर्व बैंक/नाबार्ड एवं निबन्धक सहकारी समितियां उत्तराखण्ड' (Registrar of Cooperative Societies, Uttarakhand), and the FY 2025-26 auditor's report (BPP & Company, 19 June 2026) places the statements under Rule-4 of the Uttarakhand State Cooperatives Act, 2003. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttarakhand",
+   "requested_value": "Registrar of Co-operative Societies, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4ec2a95a",
+    "verifier_a": "verifiera-ef17e6e1",
+    "verifier_b": "verifierb-36a60418",
+    "reviewer": "review-8f681e19"
+   },
+   "bundle": "2026-12-29-170146-batch",
+   "bundle_hashes": {
+    "scout": "9d33681ee8449694ef83e95b7ab61808b9173e89584e04359d59ec0bd83521b5",
+    "verifier-a": "3d82b25559785d7c73acb7f25f01663ad068c650d97bcc8969cea5323af44690",
+    "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
+    "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
+   }
   }
  ]
 }
