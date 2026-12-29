@@ -114,12 +114,11 @@ def summarize(kind: str, results: dict) -> dict:
     return exposed_summarize(results, len(results))
 
 
-def choose_kind(st: dict, vantage: str, hosts_len: int) -> str:
+def choose_kind(st: dict, vantage: str) -> str:
     """Prefer the probe that is furthest behind in its cycle."""
     def progress(kind: str) -> tuple[int, int]:
         rec = st["probes"].get(state_key(kind, vantage)) or {}
-        cursor = int(rec.get("cursor", 0) or 0)
-        return (int(rec.get("cycles", 0) or 0), cursor // max(1, hosts_len))
+        return (int(rec.get("cycles", 0) or 0), int(rec.get("cursor", 0) or 0))
 
     return min(KINDS, key=progress)
 
@@ -152,7 +151,7 @@ def main() -> int:
             log(f"state archived to {backup.name}")
 
         hosts = alive_hosts()
-        kind = choose_kind(st, args.vantage, len(hosts)) if args.kind == "auto" else args.kind
+        kind = choose_kind(st, args.vantage) if args.kind == "auto" else args.kind
         key = state_key(kind, args.vantage)
         rec = st["probes"].setdefault(key, {"cursor": 0, "cycles": 0, "slices": 0, "last_run_at": ""})
         cursor = int(rec.get("cursor", 0) or 0) % max(1, len(hosts))
