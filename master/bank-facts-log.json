@@ -16773,6 +16773,174 @@
     "verifier-b": "b9d6b62eee29eb2846b9bf473d1fe1dc0f21dd059c473d0458252f809b7bd2d2",
     "review": "70c7375fb29ea1a50458ed10f2f71db896ef6e8cf5c34177614bb5f716940269"
    }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks fetched directly in this review (page states updated as on December 21, 2026) lists 'Arunachal Pradesh Rural Bank,'. Both verifiers independently confirmed; identity tied by name, category rrb, IFSC prefix APRX and apex aprb.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's official About page (https://www.aprb.bank.in/about, read via browser-rendered fetch; direct HTTP fetcher blocked) states 'established on 30 November 1983 under the Regional Rural Banks Act, 1976'. Exact date published, so YYYY-MM-DD is valid. Both verifiers confirmed.",
+   "value": "1983-11-30",
+   "requested_value": "1983-11-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page gives Head Office at Shiv Mandir Road, E-Sector, Naharlagun, District Papum Pare, Arunachal Pradesh; SBI's sponsored-RRB page fetched in this review agrees (E-Sector, Shiv Mandir Road, Papum Pare District, PO Naharlagun-791110). Both verifiers confirmed.",
+   "value": "Naharlagun, Arunachal Pradesh",
+   "requested_value": "Naharlagun, Arunachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Name used consistently on the bank's official About page, the DICGC insured-bank list fetched in this review, and SBI's RRB listing; matches packet name and anchors (APRX, aprb.bank.in). Both verifiers confirmed.",
+   "value": "Arunachal Pradesh Rural Bank",
+   "requested_value": "Arunachal Pradesh Rural Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page and Top Management page (browser-rendered read in this review) list Shri Vikal Sharma as Chairman, the highest office-holder (with two General Managers, no MD/CEO title listed). RRB registry precedent records the Chairman in md_ceo (e.g. andhra-pradesh-grameena-bank). Both verifiers confirmed.",
+   "value": "Vikal Sharma",
+   "requested_value": "Vikal Sharma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page states the bank is sponsored by State Bank of India 'in collaboration with the Government of India and the Government of Arunachal Pradesh' — tripartite RRB ownership, which the schema maps to 'joint'. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
+  },
+  {
+   "at": "2026-12-29T01:20:08.943805+00:00",
+   "bank_id": "arunachal-pradesh-rural-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page names State Bank of India as sponsor; SBI's Regional Rural Banks page fetched in this review lists Arunanchal Pradesh Rural Bank among the RRBs under its sponsored-RRB programme. Both verifiers confirmed.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a800459d",
+    "verifier_a": "verifiera-341fd4e7",
+    "verifier_b": "verifierb-91b8ddac",
+    "reviewer": "review-3fd84b6f"
+   },
+   "bundle": "2026-12-29-010803-batch",
+   "bundle_hashes": {
+    "scout": "be6fcb59ec03d98ddd7f5aab5124c892f9d42731028c9ca187de889fb89610b4",
+    "verifier-a": "ec41d2fb607eac41211b2a2323f2d14581dbe880f138e5b8439b7e86b27163e2",
+    "verifier-b": "f74e163fd52176773bab8addd7c11dc22cb32707c667e349e92f5970c892da41",
+    "review": "9d0975bd6c78371f91d28442da394535b26012630c06d4305bb1978e53eee22d"
+   }
   }
  ]
 }
