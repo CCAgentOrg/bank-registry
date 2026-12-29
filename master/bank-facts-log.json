@@ -19993,6 +19993,202 @@
     "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
     "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
    }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.cgb.bank.in/Home/Page/BoD and /Home/Page/AboutUs; both carry the official site footer line verbatim 'CGB is registered with DICGC' alongside the DICGC logo. Identity tied by packet apex cgb.bank.in, the CRGB/CGBX IFSC footprint and the bank's own RTI disclosure. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RTI page: 'In terms of Notification F. No. 7/9/2011-RRB dated 02nd September 2013 ... the erstwhile Chhattisgarh Gramin Bank (CGB), Surguja Kshetriya Gramin Bank (SKGB) and Durg-Rajnandgaon Gramin Bank (DRGB) were amalgamated into one entity and a new bank namely Chhattisgarh Rajya Gramin Bank (CRGB) ... was formed on 02-09-2013'; About Us page states the same 02-09-2013 formation date. 02-09-2013 renders as 2013-09-02. Both verifiers confirmed.",
+   "value": "2013-09-02",
+   "requested_value": "2013-09-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RTI page: 'has notified the change of name of the Bank from \"Chhattisgarh Rajya Gramin Bank\" to \"Chhattisgarh Gramin Bank\"' and 'the same legal entity formerly known as Chhattisgarh Rajya Gramin Bank'. RBI press release 2025-2026/2066 dated 2026-02-06 (prid=62182), fetched directly, lists 'Chhattisgarh Rajya Gramin Bank' as the old name and 'Chhattisgarh Gramin Bank' as the new name in the Second Schedule to the RBI Act, 1934. Both verifiers confirmed.",
+   "value": [
+    "Chhattisgarh Rajya Gramin Bank"
+   ],
+   "requested_value": [
+    "Chhattisgarh Rajya Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RTI page: 'having its Head Office at Raipur, Chhattisgarh'; site footer on every fetched page gives 'Corporate Office Sector 24, Atal Nagar , Naya Raipur Chhattisgarh'. Naya Raipur lies within Raipur district, so the city-and-state value is supported. Both verifiers confirmed.",
+   "value": "Raipur, Chhattisgarh",
+   "requested_value": "Raipur, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RTI page: Gazette of India Notification CG-DL-E-24102025-267093 dated 24 October 2025 notified the change of name from 'Chhattisgarh Rajya Gramin Bank' to 'Chhattisgarh Gramin Bank' and official records are carried on in that name; corroborated by the RBI press release of 2026-02-06 altering the Second Schedule entry to 'Chhattisgarh Gramin Bank'. Both verifiers confirmed.",
+   "value": "Chhattisgarh Gramin Bank",
+   "requested_value": "Chhattisgarh Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.cgb.bank.in/Home/Page/BoD: 'Shri Vinod Kumar Arora Chairman Chhattisgarh Gramin Bank'. For an RRB the Chairman is the chief executive office-holder and no separate MD/CEO title is published; the value is the office-holder's name as printed. Both verifiers confirmed.",
+   "value": "Vinod Kumar Arora",
+   "requested_value": "Vinod Kumar Arora",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page: 'Share Holding Pattern for Chhattisgarh Gramin bank is a follows Central Government – 50%, State Government – 15% Sponsor Bank(State Bank of India) – 35%.' Joint ownership by the Central Government, the Government of Chhattisgarh and State Bank of India matches the schema's 'joint' (RRB) definition. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
+  },
+  {
+   "at": "2026-12-29T18:25:25.483730+00:00",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched site footer/About Us: 'CGB is scheduled bank , sponsored by STATE BANK OF INDIA'; RTI page: 'Chhattisgarh Rajya Gramin Bank (CRGB) sponsored by State Bank of India'; sponsor shareholding of 35% corroborates. Both verifiers confirmed.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-72f08789",
+    "verifier_a": "verifiera-343c629b",
+    "verifier_b": "verifierb-f6c9f493",
+    "reviewer": "review-56658b3e"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "36c8119c97576a5564b58467bf669606af6a886c80d8e504ca57a185c5583cb4",
+    "verifier-a": "81b92f422711d1ba41a7b7233298a5d7c6c5c99038e3a6cb6f8b36c2b29c5eb0",
+    "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
+    "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
+   }
   }
  ]
 }
