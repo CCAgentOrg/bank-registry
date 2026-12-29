@@ -17473,6 +17473,174 @@
     "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
     "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
    }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (updated 21 December 2026) directly; it lists 'Budaun Zila Sahakari Bank Ltd.,' under B, matching the packet DCCB (distinct from 'Urban Co-Operative Bank Ltd. [Badaun]' in the U section). Both verifiers confirmed and I inspected the source.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched National Cooperative Database DCCB list (Ministry of Cooperation header, 351 DCCB rows, Last Updated 29 December 2026); row 309 gives 'Budaun Zila Sahkari Bank Ltd, Budaun | UTTAR PRADESH | BUDAUN | 16 Aug 1912'. Website's 1906 refers to commencement of banking business, not registration. Both verifiers confirmed; source inspected directly.",
+   "value": "1912-08-16",
+   "requested_value": "1912-08-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank homepage states 'The Bank Head Office is located in District Budaun, Civil Line'; NCD row places the bank in Budaun district, Uttar Pradesh, Station Road, Civil Lines. Both verifiers confirmed; sources inspected.",
+   "value": "Budaun, Uttar Pradesh",
+   "requested_value": "Budaun, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC list renders it 'Budaun Zila Sahakari Bank Ltd.,' (verbatim from my fetch) and NCD uses 'Budaun Zila Sahkari Bank Ltd, Budaun' (spelling variant). Claimed value matches the primary DICGC rendering; both verifiers confirmed.",
+   "value": "Budaun Zila Sahakari Bank Ltd.",
+   "requested_value": "Budaun Zila Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank homepage states it is 'District Co-Opreative Bank Ltd. Budaun ... registered under U.P.Co-Op. Societies Act 1965' and the bank appears in the National Cooperative Database DCCB list; category dccb. Both verifiers confirmed; sources inspected.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage confirms registration under the U.P. Co-operative Societies Act 1965, whose statutory registering authority is the Registrar of Cooperative Societies, Uttar Pradesh; the NCD DCCB list is stated to be published by state RCS offices. Both verifiers independently confirmed the same value.",
+   "value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
+  },
+  {
+   "at": "2026-12-29T01:43:30.162184+00:00",
+   "bank_id": "badaun-zila-d-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts for the current office-holder: press (Pradesh Samna Oct 2025 'मुख्य कार्यपालक अधिकारी हरिबाबू भारती'; Dainik Bhaskar Apr 2026 'जीएम हरिबाबू भारती') names Haribabu Bharti, but the bank's own GM/CEO page (about.php?id=31, fetched) still names 'Mr. Kuldeep Chaudhari' as Chief Executive Officer, and Verifier B notes a NAFSCOB 2025-26 directory listing Kuldeep Chaudhari as General Manager. The official page appears stale (template title from another bank) yet the current incumbent is not reconciled by any official source. Hold for a fresh bundle or human resolution rather than publishing on press alone.",
+   "value": null,
+   "requested_value": "Haribabu Bharti",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b689f8f2",
+    "verifier_a": "verifiera-d8c80333",
+    "verifier_b": "verifierb-bb148d61",
+    "reviewer": "review-7f6ea27f"
+   },
+   "bundle": "2026-12-29-013603-batch",
+   "bundle_hashes": {
+    "scout": "95edf603724fa6fff57f784ec2ae04646b76acbb3707e7b7b5a4cc211d545834",
+    "verifier-a": "c8484c7c7bd718e19d33b3f0dffde3382b5c01866811d8342ec29b50f54f9d22",
+    "verifier-b": "78377b275c8276b4fe0577d2fb2812d6a813996020fc0075114145a41d2acaec",
+    "review": "ef07c6fb3309698f8fc41558d7d46ebf45433ce65491e60ab68c20d53530752a"
+   }
   }
  ]
 }
