@@ -19773,6 +19773,226 @@
     "verifier-b": "8cf284ba7520b32e2ee4626fb4d9cebdb7128bf6e5387c5db58d2e39dc396abf",
     "review": "67f2ca7d1e730a15e70550edb498ea90ed938db506713439527f757ec3e0276a"
    }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected https://chandrapurdccb.bank.in/about (page footer, 'DICGC Assurance'): 'The Chandrapur District Central Co-operative Bank Ltd. is registered with DICGC.' Both verifiers confirmed the same value; identity matches packet apex chandrapurdccb.bank.in and IFSC prefix CPDX.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page: 'The Chandrapur District Central Co-operative Bank Limited is registered under the Maharashtra State Co-operative Societies Act, 1960 on 8th November 1985' and 'the Chandrapur district central co-operative bank was establish as on 8/11/1985 having the registration no 26/85-86'. Both verifiers confirmed. The page's earlier dates (1912/1913 predecessors, 25/1/1962 Chanda DCCB merger, 1977 renaming) refer to predecessor entities, not the present registered bank; 1985-11-08 is the registration date of the current entity.",
+   "value": "1985-11-08",
+   "requested_value": "1985-11-08",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page history: 'the Chanda District Central Co-operative Bank came into existence on 25/1/1962' and 'In 1977 bank was renamed as Chandrapur District Central Co-operative Bank'. Both verifiers confirmed the same list. The 1912/1913 land mortgage banks are predecessor institutions, not former names.",
+   "value": [
+    "Chanda District Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "Chanda District Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page: 'Head Office Civil Lines, Nagpur Road Chandrapur, 442401,Maharashtra , India' and 'with Head Office at Chandrapur'. Both verifiers confirmed the same value.",
+   "value": "Chandrapur, Maharashtra",
+   "requested_value": "Chandrapur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page: 'The Chandrapur District Central Co-operative Bank Limited is registered under the Maharashtra State Co-operative Societies Act, 1960...'. Both verifiers confirmed the same registered name; the header/footer use the abbreviated 'Ltd.' form.",
+   "value": "The Chandrapur District Central Co-operative Bank Limited",
+   "requested_value": "The Chandrapur District Central Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected https://chandrapurdccb.bank.in/contact: officer table row '1 | Chief Executive Officer | Mr. R. B. Kalyankar'. Both verifiers confirmed the same office-holder. Public office only; contact details not carried.",
+   "value": "R. B. Kalyankar",
+   "requested_value": "R. B. Kalyankar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page: the bank is 'registered under the Maharashtra State Co-operative Societies Act, 1960'; a district central co-operative bank, matching packet category dccb. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page: the bank is 'registered under the Maharashtra State Co-operative Societies Act, 1960'; the registering authority under that Act is the state Registrar of Co-operative Societies, Maharashtra. Both verifiers confirmed the same value and likewise noted the office name is derived from the Act cited on the page rather than printed verbatim.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
+  },
+  {
+   "at": "2026-12-29T18:23:29.209203+00:00",
+   "bank_id": "chandrapur-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected About page footer 'Banking Details -> Registration No. CHD/CHD/BNK/(C)26/85-86'; the history text gives the short form 'registration no 26/85-86', consistent with the suffix. Both verifiers confirmed.",
+   "value": "CHD/CHD/BNK/(C)26/85-86",
+   "requested_value": "CHD/CHD/BNK/(C)26/85-86",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bff03f79",
+    "verifier_a": "verifiera-e4366e21",
+    "verifier_b": "verifierb-5247f98e",
+    "reviewer": "review-99fe5279"
+   },
+   "bundle": "2026-12-29-180146-batch",
+   "bundle_hashes": {
+    "scout": "910335be9d0d8f017ab87b86aa54c0413afcc4fe22e7354a1210022eae4ea9cc",
+    "verifier-a": "87cd60aade7a4f03a17816c5702e4e1fd06adc7d0074ab8cbd2ce55e1e23ee5e",
+    "verifier-b": "19818a191443daaac16d305aeb531f94b65138175bba5a499da3c71381bc8e5b",
+    "review": "c18db7340219a307b43d34e20555e7e9ee805b4b08541b6b6b36a38866b18477"
+   }
   }
  ]
 }
