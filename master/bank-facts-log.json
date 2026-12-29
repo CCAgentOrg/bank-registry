@@ -17329,6 +17329,150 @@
     "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
     "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
    }
+  },
+  {
+   "at": "2026-12-29T01:35:45.270495+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank-bihar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the DICGC List of Insured Banks page myself (header 'This List has been updated as on December 21, 2026'); the A section carries both 'Aurangabad Central Co-Op. Bank Ltd' and 'Aurangabad Dist. Central Co-Op Bank Ltd.' without state labels. The two Aurangabad DCCB name forms are both on the active insured list, so whichever entry is the Bihar bank (the other fits the Maharashtra namesake), the Bihar DCCB is covered. Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f2cc54",
+    "verifier_a": "verifiera-693288b1",
+    "verifier_b": "verifierb-600416fc",
+    "reviewer": "review-e1f0719c"
+   },
+   "bundle": "2026-12-29-012946-batch",
+   "bundle_hashes": {
+    "scout": "4d9ad7f656e008f37d2e60b0c921169dfff0ee79827d44f27f48007014957fed",
+    "verifier-a": "55f8257d1b84f581c4732f789926f2bf9b59946c4415d1acb0262164f6f1b6d3",
+    "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
+    "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
+   }
+  },
+  {
+   "at": "2026-12-29T01:35:45.270495+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank-bihar",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the National Cooperative Database DCCB list myself: row 11 reads 'The Aurangabad District Central Co-operative Bank Ltd. | BIHAR | AURANGABAD | 14 Apr 1981 | JAIL ROAD NEAR COURT COMPOUND AURANGABAD' under column 'DATE OF REGISTRATION', tying the date to the Bihar bank. Both verifiers confirmed. Caveat noted: the portal was served from host ncdc-stqc.php-staging.com, though the page self-identifies as the Ministry of Cooperation / National Cooperative Database ('Last Updated : 29 December 2026') and the row is consistent with RBI's identification of the Bihar bank.",
+   "value": "1981-04-14",
+   "requested_value": "1981-04-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f2cc54",
+    "verifier_a": "verifiera-693288b1",
+    "verifier_b": "verifierb-600416fc",
+    "reviewer": "review-e1f0719c"
+   },
+   "bundle": "2026-12-29-012946-batch",
+   "bundle_hashes": {
+    "scout": "4d9ad7f656e008f37d2e60b0c921169dfff0ee79827d44f27f48007014957fed",
+    "verifier-a": "55f8257d1b84f581c4732f789926f2bf9b59946c4415d1acb0262164f6f1b6d3",
+    "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
+    "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
+   }
+  },
+  {
+   "at": "2026-12-29T01:35:45.270495+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank-bihar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched NCDC row places the bank in district AURANGABAD, state BIHAR with address 'JAIL ROAD NEAR COURT COMPOUND AURANGABAD'; RBI's 18 May 2026 press release names the bank with the ', Bihar' qualifier, distinguishing it from the Maharashtra DCCB. Both verifiers confirmed; no reject.",
+   "value": "Aurangabad, Bihar",
+   "requested_value": "Aurangabad, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f2cc54",
+    "verifier_a": "verifiera-693288b1",
+    "verifier_b": "verifierb-600416fc",
+    "reviewer": "review-e1f0719c"
+   },
+   "bundle": "2026-12-29-012946-batch",
+   "bundle_hashes": {
+    "scout": "4d9ad7f656e008f37d2e60b0c921169dfff0ee79827d44f27f48007014957fed",
+    "verifier-a": "55f8257d1b84f581c4732f789926f2bf9b59946c4415d1acb0262164f6f1b6d3",
+    "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
+    "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
+   }
+  },
+  {
+   "at": "2026-12-29T01:35:45.270495+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank-bihar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RBI press release 2026-2027/281 (18 May 2026) myself: 'RBI imposes monetary penalty on The Aurangabad District Central Co-operative Bank Limited, Bihar' and '...on The Aurangabad District Central Co-operative Bank Limited, Bihar (the bank)...'. The NCDC row gives the same core name as 'The Aurangabad District Central Co-operative Bank Ltd.' The claimed value is the legal name without the state qualifier. Both verifiers confirmed; no reject.",
+   "value": "The Aurangabad District Central Co-operative Bank Limited",
+   "requested_value": "The Aurangabad District Central Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f2cc54",
+    "verifier_a": "verifiera-693288b1",
+    "verifier_b": "verifierb-600416fc",
+    "reviewer": "review-e1f0719c"
+   },
+   "bundle": "2026-12-29-012946-batch",
+   "bundle_hashes": {
+    "scout": "4d9ad7f656e008f37d2e60b0c921169dfff0ee79827d44f27f48007014957fed",
+    "verifier-a": "55f8257d1b84f581c4732f789926f2bf9b59946c4415d1acb0262164f6f1b6d3",
+    "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
+    "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
+   }
+  },
+  {
+   "at": "2026-12-29T01:35:45.270495+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank-bihar",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Bihar Co-operative Department Notifications page myself; row 39 (16 Sep 2026, ज्ञापांक-5365) posts 'श्री राघवेन्द्र दयाल ... प्रबंध निदेशक, जिला केन्द्रीय सहकारी बैंक लि०, औरंगाबाद' and row 76 (11 Aug 2026, ज्ञापांक-4537) relieves predecessor Saurabh Kishore as MD of the Au rangabad Central Co-operative Bank; no later notification for this bank appears through 16 Dec 2026. ISMA Times (29 Sep 2026, Aurangabad, Bihar) independently reports 'को-ऑपरेटिव बैंक के प्रबंध निदेशक राघवेंद्र दयाल' at the bank's AGM. Both verifiers confirmed; no reject. Office-holder only, within contract scope.",
+   "value": "Raghavendra Dayal",
+   "requested_value": "Raghavendra Dayal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f2cc54",
+    "verifier_a": "verifiera-693288b1",
+    "verifier_b": "verifierb-600416fc",
+    "reviewer": "review-e1f0719c"
+   },
+   "bundle": "2026-12-29-012946-batch",
+   "bundle_hashes": {
+    "scout": "4d9ad7f656e008f37d2e60b0c921169dfff0ee79827d44f27f48007014957fed",
+    "verifier-a": "55f8257d1b84f581c4732f789926f2bf9b59946c4415d1acb0262164f6f1b6d3",
+    "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
+    "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
+   }
+  },
+  {
+   "at": "2026-12-29T01:35:45.270495+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank-bihar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched sources show the bank is a registered district central co-operative bank: NCDC DCCB list row 11 under BIHAR/AURANGABAD, and RBI's penalty order (18 May 2026) against 'The Aurangabad District Central Co-operative Bank Limited, Bihar'. The enum value 'cooperative' fits. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f2cc54",
+    "verifier_a": "verifiera-693288b1",
+    "verifier_b": "verifierb-600416fc",
+    "reviewer": "review-e1f0719c"
+   },
+   "bundle": "2026-12-29-012946-batch",
+   "bundle_hashes": {
+    "scout": "4d9ad7f656e008f37d2e60b0c921169dfff0ee79827d44f27f48007014957fed",
+    "verifier-a": "55f8257d1b84f581c4732f789926f2bf9b59946c4415d1acb0262164f6f1b6d3",
+    "verifier-b": "56c53b64aabff61c89b6eeeeba205d9e14b147a75af3dca889ce80f221a0fa1a",
+    "review": "df6c85901ab346f1d8ee108bd20c3218838ac47cd543d8f841545efa47385d76"
+   }
   }
  ]
 }
