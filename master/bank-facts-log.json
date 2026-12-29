@@ -18175,6 +18175,202 @@
     "verifier-b": "a41baf89f58fe1d74606f68b68a5863b372a4ba295187726bfea3ec11418082b",
     "review": "d4117c59600c8995de90f85ce45d26f02eb6ee0c0e255139d4e6a8273ece9fdf"
    }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed https://www.dicgc.org.in/insured-banks directly: page states 'This List has been updated as on December 21, 2026' and lists 'Zila Sahakari Bank Ltd., Basti,' in the Z section. Both verifiers confirmed the same value. The separate namesake 'Urban Co-Op. Bank Ltd. Basti' entry is a different bank and was excluded.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed https://bastidcb.bank.in/about.php?id=29 (packet apex bastidcb.bank.in, IFSC UPCB00BDCCB, RBI Licence DCBS.LK.48 (DCCB)/2016): 'On 19th February 1920, the District Co-operative Bank Ltd., Basti was established in Basti District.' Exact date is published, so YYYY-MM-DD precision is supported. Both verifiers confirmed.",
+   "value": "1920-02-19",
+   "requested_value": "1920-02-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same official History page names the bank at establishment as 'District Co-operative Bank Ltd., Basti', while the live site header/footer and DICGC list use 'Zila Sahakari Bank Ltd. Basti'. Both verifiers confirmed.",
+   "value": [
+    "District Co-operative Bank Ltd., Basti"
+   ],
+   "requested_value": [
+    "District Co-operative Bank Ltd., Basti"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed https://basti.nic.in/public-utility/dcbl/ (address 'Jila shahkari Bank Nyay Marg Basti UP 272001') and https://asset.uphq.in/Monitoring/ViewDetails?SocietyId=5815 (district BASTI, pin 272001, 'कलेक्ट्रेट सर्किल न्याय मार्ग गाँधी नगर बस्ती'). Both verifiers confirmed.",
+   "value": "Basti, Uttar Pradesh",
+   "requested_value": "Basti, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed bank site header 'Zila Sahakari Bank Ltd. Basti' and footer 'ZILA SAHAKARI BANK LTD. BASTI', plus DICGC list entry 'Zila Sahakari Bank Ltd., Basti,' on the same 2026-12-21 list. Both verifiers confirmed; wording variants are punctuation/case only.",
+   "value": "Zila Sahakari Bank Ltd. Basti",
+   "requested_value": "Zila Sahakari Bank Ltd. Basti",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed https://bastidcb.bank.in/about.php?id=31: names 'Mr. Rahul Rose Singh' as 'Cheif Executive Officer' (sic) on the bank's own GM/CEO Message page. The page is undated, but both verifiers tied the same message to the live homepage's FY 2025-26 welcome; no other CEO is named on the fetched site. Both verifiers confirmed.",
+   "value": "Rahul Rose Singh",
+   "requested_value": "Rahul Rose Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb; reviewed the UP Registrar society record (type 'DCB', 'बस्ती जिला सहकारी बैंक लि0') and the bank's own cooperative history page, plus the DICGC insured-bank listing. Both verifiers confirmed; no government/private/foreign control indicated.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
+  },
+  {
+   "at": "2026-12-29T08:31:14.141573+00:00",
+   "bank_id": "basti-zila-sahakari-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed https://asset.uphq.in/Monitoring/ViewDetails?SocietyId=5815: the bank appears as a registered society of type DCB on the Uttar Pradesh Registrar Office Cooperative portal (footer '© Registrar Office Cooperative.'), with the same Basti registered-office address. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-857d38a6",
+    "verifier_a": "verifiera-359b6aa1",
+    "verifier_b": "verifierb-cd008894",
+    "reviewer": "review-2c33c7a2"
+   },
+   "bundle": "2026-12-29-080146-batch",
+   "bundle_hashes": {
+    "scout": "2f1de6a18a85ffa716fe9b770feeb6a7e11581aa17ba78081fef32db8c87e73c",
+    "verifier-a": "8b33e76aaab825c26b574722aea838111d0d6ed6ae6565218579b3bc64f9a6d8",
+    "verifier-b": "a889630246543acf56a7b2c4343c623ad86e29da422e42efb27ef3ec9260b2aa",
+    "review": "0965de892c9d2e69d3f5a4034cd39cca3be029599e818e8244661a9dacce46fe"
+   }
   }
  ]
 }
