@@ -16183,6 +16183,226 @@
     "verifier-b": "39e2992788c3b858882d8fd3b6360ef5001720cfd08384b236fd18a253fb5f7b",
     "review": "6f5f932ef17c12d9b7c58f86f952ecefb24c9426ee99387f05cfcefcd2bb4a86"
    }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC List of Insured Banks page (updated as on December 21, 2026) and saw the entry 'Amreli Jilla Madhyastha Sah. Bank Ltd' in the A section; both verifiers confirmed identity_ok and the same value. Bank is a scheduled/co-operative insured bank on the official list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/about and /page/203: both print 'Registration No.- 19170/2 Date. 23-08-1950' and the Gujarati history dates registration as a co-operative bank to 23-08-1950. The 1910 predecessor is the former-name entity, not the bank's registration; both verifiers confirmed the same value.",
+   "value": "1950-08-23",
+   "requested_value": "1950-08-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The official Gujarati history on ajms.bank.in/page/203 states the institution was formed in 1910 in former Baroda State under the name 'ધી અમરેલી ખેતીવાડી પેઢી લી.' and later became the present bank; DNA corroborates the 1910 name. Both verifiers confirmed the same single-item list.",
+   "value": [
+    "The Amreli Khetiwadi Pedhi Ltd."
+   ],
+   "requested_value": [
+    "The Amreli Khetiwadi Pedhi Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/about and /page/203: the head-office block reads 'Bhojalram Bhavan, Rajmahal Road, Amreli' and the bank operates under the Gujarat State Co-operative Societies Act, 1961. Both verifiers confirmed the same city/state value.",
+   "value": "Amreli, Gujarat",
+   "requested_value": "Amreli, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/about: page title and copyright read 'The Amreli Jilla Madhyastha Sahakari Bank Ltd.' and the address block repeats the same name; DICGC abbreviates it as 'Amreli Jilla Madhyastha Sah. Bank Ltd'. Both verifiers confirmed the same string.",
+   "value": "The Amreli Jilla Madhyastha Sahakari Bank Ltd.",
+   "requested_value": "The Amreli Jilla Madhyastha Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/bod and /page/206: the Board page heads 'General Manager (CEO)' with 'Shri B S Kothiya', and the grievance page lists 'Mr. B S Kothiya' with designation 'General Manger (CEO)'. Both verifiers confirmed the same office-holder and identity.",
+   "value": "B S Kothiya",
+   "requested_value": "B S Kothiya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/page/203: the bank states it operates under the Gujarat State Co-operative Societies Act, 1961 and RBI/NABARD guidelines; DICGC lists it among co-operative banks. Packet category is dccb. Both verifiers confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/page/203: it states the bank operates under the Gujarat State Co-operative Societies Act, 1961 (originally registered in 1950 under Bombay State co-operative law). The statutory registering authority for a Gujarat DCCB is the Registrar of Co-operative Societies, Gujarat; the page does not print the office name verbatim, but both verifiers confirmed the same value on that statutory basis.",
+   "value": "Registrar of Co-operative Societies, Gujarat",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
+  },
+  {
+   "at": "2026-12-29T00:39:30.601708+00:00",
+   "bank_id": "amreli-jilla-madhyastha-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ajms.bank.in/about and /page/203: the footer and history print 'Registration No.- 19170/2 Date. 23-08-1950' and 'રજિ. નંબર-19170/2'. Both verifiers confirmed the identical registration number.",
+   "value": "19170/2",
+   "requested_value": "19170/2",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29967ae8",
+    "verifier_a": "verifiera-4388f42b",
+    "verifier_b": "verifierb-a5e9c3ee",
+    "reviewer": "review-fccc8c93"
+   },
+   "bundle": "2026-12-29-003422-batch",
+   "bundle_hashes": {
+    "scout": "8df7da1d556e485f8af8ea6ef08786921d51fdad8102781e63354b46fa494690",
+    "verifier-a": "f61b975d3cf418f7af4b3b186f536f7b3bb145ee6c46d1772d605a60c73d40b3",
+    "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
+    "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
+   }
   }
  ]
 }
