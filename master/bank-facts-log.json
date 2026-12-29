@@ -17137,6 +17137,198 @@
     "verifier-b": "1bb96a1eb3fbcf1175d38fd9997edccf040500a8e6b027f9fce63a1b5ba2649c",
     "review": "6c2a3b08d1585cfccc080e367a49e64cf07adf6e8699b9acd64b520b39585fe0"
    }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC List of Insured Banks (header states 'updated as on December 21, 2026') and saw the distinct entry 'Aurangabad Dist. Central Co-Op Bank Ltd.' alongside separate namesake entries ('Aurangabad Central Co-Op. Bank Ltd', 'The Aurangabad Dist. Ind. & Urban Coop. Bank Ltd.'). The bank's own site (aurangabaddccb.bank.in, apex matching the packet) states 'The Aurangabad District Central Co-op Bank Ltd. is registered with DICGC.'",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Homepage 'Banking Details' block on the packet's apex domain reads 'Registration No. AGD/BNK/29, 1 July 1983'; for a co-operative society registration is the incorporation event. Identity tied by apex, IFSC suffix 'RDCC' and GST 27AAAAA0981D1Z6 (Maharashtra).",
+   "value": "1983-07-01",
+   "requested_value": "1983-07-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Homepage and /about footer address read 'Dr. Rajendra Prasad Marg, Adalat Road, Chatrapati Sambhaji Nagar 431001', in Maharashtra (GST state code 27); value normalises the spelling of the renamed city.",
+   "value": "Chhatrapati Sambhajinagar, Maharashtra",
+   "requested_value": "Chhatrapati Sambhajinagar, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's /about 'Bank History' section states 'The Aurangabad District Central Co-operative Bank Ltd. (ADCC Bank)'; the footer uses the abbreviated 'Co-op' form of the same name. The stray 'Aurangabad Sahakari Bank Ltd' sentence on /about is template boilerplate, not an identity anchor.",
+   "value": "The Aurangabad District Central Co-operative Bank Ltd.",
+   "requested_value": "The Aurangabad District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://aurangabaddccb.bank.in/page/14 ('Bank Officer'), which lists 'Shri. M.K. Mirge' with designation 'Managing Director'. Personal mobile numbers on that page were not reproduced.",
+   "value": "M. K. Mirge",
+   "requested_value": "M. K. Mirge",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Bank is a district central co-operative bank whose legal name carries 'Co-operative Bank', holding a state co-operative registration number (AGD/BNK/29) and member share capital reported on its site; 'cooperative' is the fitting enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the Maharashtra Department of Cooperation page ('Introduction', last updated 31.07.2025), which describes CC & RCS as registering and regulating District Central Cooperative Banks under the Maharashtra Cooperative Societies Act, 1960. Link to this bank is the Maharashtra registration number AGD/BNK/29, GST state code 27 and Maharashtra head office.",
+   "value": "Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra",
+   "requested_value": "Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
+  },
+  {
+   "at": "2026-12-29T01:29:28.331916+00:00",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Homepage 'Banking Details' block on aurangabaddccb.bank.in states 'Registration No. AGD/BNK/29, 1 July 1983' verbatim.",
+   "value": "AGD/BNK/29",
+   "requested_value": "AGD/BNK/29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6872aa4a",
+    "verifier_a": "verifiera-ddaca06d",
+    "verifier_b": "verifierb-4f65499c",
+    "reviewer": "review-c735e247"
+   },
+   "bundle": "2026-12-29-012329-batch",
+   "bundle_hashes": {
+    "scout": "9545c776228585b90e712a9fed91efd3d082e97f253d31508db4adb75eb29944",
+    "verifier-a": "19799698da68897093970316605ab35ba37ce53c8cdf1f5863fa759de10fb3ec",
+    "verifier-b": "d00868f4f7123b640e3114c2a9ee7c9453b36b7ac61ad4163f8c01a227e654a0",
+    "review": "fa9d29090178351fec0a143cec636d5c915da96fabbea6b06f7f17c53dfae3ea"
+   }
   }
  ]
 }
