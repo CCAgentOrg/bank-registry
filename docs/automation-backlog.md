@@ -4,9 +4,9 @@ Scheduled OpenCode automations currently active on this project:
 
 | Automation | Cadence | Scope | Go allowance |
 |---|---|---|---|
-| `bank-facts batched runs` | hourly, :01 | 20 banks/run with 6 parallel workers over the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on TokenRouter free (with transient 429 retry); Go only on role-level fallback |
-| `full-estate probe sweep` | every 30 min | 1,200 alive hosts/run with 96 workers, alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
-| `fact source freshness watch` | hourly, :50 | 100 monitored fact-source URLs/run; triggers bounded `--retry-due --limit 4 --workers 4` on changes | TokenRouter free check; TokenRouter-primary / Go-fallback re-verification |
+| `bank-facts swarm` | hourly, :01 | 32 banks/run with 10 parallel workers over the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on TokenRouter free (with jittered transient 429 retry); Go only on role-level fallback |
+| `full-estate probe swarm` | every 20 min | 1,600 alive hosts/run with 96 workers, alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
+| `fact source freshness watch` | hourly, :50 | 200 monitored fact-source URLs/run; triggers bounded `--retry-due --limit 6 --workers 6` on changes | TokenRouter free check; TokenRouter-primary / Go-fallback re-verification |
 | Incident watch (Zo runbook, `docs/incident-watch.md`) | daily 11:00 IST | all-time cyber-incident ledger + `master/incident-watch.json` follow-ups | Zo-side |
 
 Backlog items below are **not scheduled yet**. All must use bounded batches, resumable state under gitignored `cache/`, the shared `cache/.git-pipeline.lock` (serialized with `scripts/refresh.sh`), `scripts/check_catalog.py` after any `data/` write, TokenRouter free models for

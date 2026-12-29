@@ -106,7 +106,7 @@ def main() -> int:
     verify = [
         sys.executable, str(SCRIPTS / "fact_batch.py"), "--retry-due",
         "--limit", str(args.verify_limit),
-        "--workers", "4",
+        "--workers", "6",
         "--agent-cmd", FREE_CMD,
         "--fallback-cmd", GO_FALLBACK_CMD,
         "--agent-timeout", "900",

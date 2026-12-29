@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import re
 import secrets
 import shlex
@@ -194,8 +195,9 @@ def cmd_run(args):
             # TokenRouter free-tier 429s are transient: retry the primary once
             # before spending any Go allowance on the fallback.
             if obj is None and err and RATE_LIMIT_RE.search(str(err)):
-                print(f"{role}: transient rate limit; retrying TokenRouter primary", flush=True)
-                time.sleep(20)
+                backoff = 10 + random.uniform(0, 15)
+                print(f"{role}: transient rate limit; retrying TokenRouter primary in {backoff:.0f}s", flush=True)
+                time.sleep(backoff)
                 obj, err = try_cmd(primary, "")
             if obj is None:
                 fallback = getattr(args, "fallback_cmd", "")

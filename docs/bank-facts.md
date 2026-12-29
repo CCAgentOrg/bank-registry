@@ -166,7 +166,7 @@ banks; `--go-scout-categories` / `--go-scout-cmd` are retained for legacy
 category-based routing but are no longer used by the scheduled automation:
 
 ```bash
-python3 scripts/fact_batch.py --commit --push --limit 20 --workers 6 --sleep 3 --agent-timeout 900 \
+python3 scripts/fact_batch.py --commit --push --limit 32 --workers 10 --sleep 2 --agent-timeout 600 \
   --agent-cmd 'opencode run --agent {agent} --format default --model console-tokenrouter/deepseek/deepseek-v4.1-flash-1214-free' \
   --fallback-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```
@@ -214,9 +214,9 @@ comes first. Source checks do not call an agent on every run.
   the Sentry. The ephemeral GitHub Actions run only rebuilds derived data and
   does not run source checks. On a fresh ledger, the first check sets baselines
   rather than flagging changes.
-- **Hourly (OpenCode automation):** `scripts/fact_source_watch.py` checks 100
-  oldest sources per run (~5 hours to baseline all ~510) and, when a content
-  change is flagged, triggers `fact_batch.py --retry-due --limit 4 --workers 4`
+- **Hourly (OpenCode automation):** `scripts/fact_source_watch.py` checks 200
+  oldest sources per run (~3 hours to baseline all ~510) and, when a content
+  change is flagged, triggers `fact_batch.py --retry-due --limit 6 --workers 6`
   with TokenRouter-primary / Go-fallback routing (skipped cleanly if the main
   fact batch holds its job lock).
 - **Sentry shift (only when changed items exist):** classify a change as
