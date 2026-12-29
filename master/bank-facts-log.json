@@ -18515,6 +18515,198 @@
     "verifier-b": "64eca2b5f883371347b7a0bb4a4e268e507358ca9488be969b5f9931cb15b832",
     "review": "c8dd68e046c870a74209930bf08ad145f1151ed9c8d88dbbe41bf30167522846"
    }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's official apex bccblbhagalpur.bank.in homepage myself; it carries the verbatim text 'The DICGC insures all deposits such as savings, fixed, current, recurring deposits. Our bank is insured by DICGC.' Identity tied by packet apex and head-office address. Both Verifier A and Verifier B confirmed the same value with identity_ok=true; no reject or abstain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both sources. The bank's own About_Us page states the bank was 'estd in 1960' and gives registration no. '12BH of 1960'; the National Cooperative Database DCCB register I fetched lists row 14 'The Bhagalpur Central Co-operative Bank Ltd. | BIHAR | BHAGALPUR | 31 Dec 1960 | Jageshwar mandal bhawan red cross road adampur bhagalpur', whose address matches the bank's own head office, and the page carries Government of India / Ministry of Cooperation branding with 'Last Updated : 29 December 2026'. Both verifiers confirmed the identical date. Caveat noted: the NCD page was served from a staging hostname (ncdc-stqc.php-staging.com) rather than the canonical cooperatives.gov.in host; content is the live MoC NCD dataset and the year is independently corroborated by the bank's site and registration number.",
+   "value": "1960-12-31",
+   "requested_value": "1960-12-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site fetches show 'Head office - Jageshwar Mandal Bhawan, Red Cross Road, Adampur, Bhagalpur-812001' on the homepage header, footer and Contact block; the NCD register row places the bank in BIHAR / BHAGALPUR. City and state are directly supported. Both verifiers confirmed with identity_ok=true.",
+   "value": "Bhagalpur, Bihar",
+   "requested_value": "Bhagalpur, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About_Us.aspx: 'This Bank is Registered by the name of \"THE BHAGALPUR CENTRAL CO-OPERATIVE BANK LTD\", estd in 1960, Under the Bihar & Orissa Co-operative Societies Act (Act VI of 1935).' Matches the packet alias (up to case), so the registered name is directly supported. Both verifiers confirmed the same value.",
+   "value": "The Bhagalpur Central Co-operative Bank Ltd.",
+   "requested_value": "The Bhagalpur Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the homepage Board of Directors block and Board-of-directors.aspx myself; both list 'SRI PAPPU KUMAR' with designation 'M.D.'. Verifier A additionally cited the Bihar Co-operative Department Key Contacts page naming him MD, Dist Central Co-operative Bank, Bhagalpur. The stale internal About-Managing-Director.aspx page (predecessor shown as 'present') is noted by both verifiers and does not outweigh two current official listings. Both verifiers confirmed the same value.",
+   "value": "Pappu Kumar",
+   "requested_value": "Pappu Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's About_Us page states registration under the Bihar & Orissa Co-operative Societies Act (Act VI of 1935), and the NCD register entry I fetched classifies it as a District Central Cooperative Bank. 'cooperative' is the correct schema enum. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About_Us.aspx confirming registration in Bihar under the Bihar & Orissa Co-operative Societies Act (Act VI of 1935); the statutory registering authority under that Act for a Bihar society is the Registrar of Co-operative Societies, Bihar, and the NCD portal footer states contents are published by the respective states/UTs RCS offices. This is a statutory derivation rather than a verbatim office name on the bank page, but it is uniquely determined by the named Act and state, not a guess. Both Verifier A and Verifier B independently confirmed the same value (Verifier A flagged the derivation explicitly).",
+   "value": "Registrar of Co-operative Societies, Bihar",
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
+  },
+  {
+   "at": "2026-12-29T10:39:17.421291+00:00",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About_Us.aspx: 'The Registration No. of this bank is 12BH of 1960.' Verbatim source support, consistent with the 'estd in 1960' statement and the NCD registration date 31 Dec 1960. Both verifiers confirmed.",
+   "value": "12BH of 1960",
+   "requested_value": "12BH of 1960",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-574a7e8f",
+    "verifier_a": "verifiera-81016402",
+    "verifier_b": "verifierb-11e37bf7",
+    "reviewer": "review-644aeb74"
+   },
+   "bundle": "2026-12-29-100146-batch",
+   "bundle_hashes": {
+    "scout": "ebbc552ab453bfb4aa339ba5b5d25b80dd0019f9f7fda7841e9350afe2290f9c",
+    "verifier-a": "71924debe93e2e73781fcde700cccad1f9dd33335808cf29a1c8f60003812506",
+    "verifier-b": "fcbb9f77894dbaa8e5b973a42d8d92cc818c27c75d0b1dd84e2e97a27ac10230",
+    "review": "6968bde42728a2b61344cc0ff107a4562205413f762f2ba571074e5900bc7030"
+   }
   }
  ]
 }
