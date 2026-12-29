@@ -20549,6 +20549,174 @@
     "verifier-b": "638d076abf0da5c028aa868760189a5ec929d7f5910a9063ce2e0f5710a02aff",
     "review": "0d680114a5f566f1a6a3d427d3e40e65ae7a9ff1bc9ecd76d6578c50fcb5e5ed"
    }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex churuccb.bank.in, name/alias and IFSC CHCX. I fetched https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026') and it lists 'The Churu Central Co-Operative Bank Ltd.' under T, distinct from the separately listed Churu Zila Urban Co-Operative Bank. Both verifiers confirmed on the same register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://churuccb.bank.in/about-us.php-history path history.php on the packet apex: 'The Churu Central Co-Operative Bank Ltd. Bank was established on March 27, 1961 under Rajasthan Co-operative Societies Act 1960'. Exact date published on the official site; both verifiers confirmed.",
+   "value": "1961-03-27",
+   "requested_value": "1961-03-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site contact block (fetched in this run from churuccb.bank.in/history.php and about-us.php) gives 'Near Dharm Stoop, Bissau Road Churu-331001, Rajasthan'; city and state are Churu, Rajasthan. Both verifiers confirmed.",
+   "value": "Churu, Rajasthan",
+   "requested_value": "Churu, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (fetched by me, updated 21 Dec 2026) lists 'The Churu Central Co-Operative Bank Ltd.'; the bank's own About Us page uses 'The Churu Central Co-op. Bank Ltd.' The casing/abbreviation difference is immaterial to the registered name. Both verifiers confirmed.",
+   "value": "The Churu Central Co-operative Bank Ltd.",
+   "requested_value": "The Churu Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched churuccb.bank.in/md-note.php: the page signs off 'मदन लाल' immediately above 'प्रबंध निदेशक' (Managing Director). Page is undated, so currency rests on the live official site as accessed 2026-12-29. Both verifiers confirmed the same value.",
+   "value": "Madan Lal",
+   "requested_value": "Madan Lal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page states the bank is 'registered under Rajasthan Co-op. Societies Act 1960 and licensed to carry on the Banking business from Reserve Bank of India'; packet category is dccb and the history page describes the three-tier co-operative structure. Enum value 'cooperative' is supported; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
+  },
+  {
+   "at": "2026-12-29T21:34:54.984106+00:00",
+   "bank_id": "churu-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No fetched source names the registering authority. The About Us and History pages (fetched by me in this run) only say 'registered under Rajasthan Co-op. Societies Act 1960'; 'Registrar of Co-operative Societies, Rajasthan' is an inference from the statute, not text on any source. Verifier B abstained for exactly this reason and noted the linked scanned Registration Letter (images/Registration.jpg) is unreadable via text fetch. Hold for a fresh bundle that can read the registration letter or a Rajasthan Registrar source.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-995e30f5",
+    "verifier_a": "verifiera-c67d6932",
+    "verifier_b": "verifierb-0fd185cf",
+    "reviewer": "review-da5a7434"
+   },
+   "bundle": "2026-12-29-210147-batch",
+   "bundle_hashes": {
+    "scout": "0185fa9581e419c7b65fbb09d3099044903c31f445b3aad9917bc925af778e86",
+    "verifier-a": "dc3314bfbceaf0ccfd5c9c331c9a9a086166363cf2e1a168df9e79aa63eff4e7",
+    "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
+    "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
+   }
   }
  ]
 }
