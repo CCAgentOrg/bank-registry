@@ -19047,6 +19047,204 @@
     "verifier-b": "531b72a14c68932e702332c85da15b6031d9dec545b6c4619731ff046fc4fc89",
     "review": "31dfa9f1d35a2a7f69b9e5862a8200904f4d92d2208d018ce9150688f8ca185a"
    }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked DICGC List of Insured Banks (updated 21 Dec 2026): 'Bihar Gramin Bank' is listed. Both verifiers independently confirmed; identity tied to apex bgb.bank.in and RRB category.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked BGB At A Glance page: 'Bihar Gramin Bank (BGB) is a Regional Rural Bank (RRB) established on 01/05/2025'; DD/MM/YYYY maps to 2025-05-01. Both verifiers confirmed.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked BGB At A Glance: bank 'formed by amalgamation of two RRBs of Bihar viz. Dakshin Bihar Gramin Bank (DBGB) & Uttar Bihar Gramin Bank (UBGB)'. Both verifiers confirmed.",
+   "value": [
+    "Dakshin Bihar Gramin Bank",
+    "Uttar Bihar Gramin Bank"
+   ],
+   "requested_value": [
+    "Dakshin Bihar Gramin Bank",
+    "Uttar Bihar Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked RBI Regional Rural Banks list: '4. Bihar Gramin Bank Head Office Shri Vishnu Commercial Complex, Asochak, Patna – 800030' and bank contact page HEAD OFFICE ADDRESS at Asochak, Patna, Bihar. Both verifiers confirmed.",
+   "value": "Patna, Bihar",
+   "requested_value": "Patna, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked BGB At A Glance and RBI RRB list; both name 'Bihar Gramin Bank'. Both verifiers confirmed.",
+   "value": "Bihar Gramin Bank",
+   "requested_value": "Bihar Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked bank Board of Directors page: 'Sri Mukul Sahay — Chairman, BGB, HO-Patna'; for an RRB the Chairman is the chief executive. Both verifiers confirmed and noted the other 'CEO' listing is a nominee director (Jeevika, GoB).",
+   "value": "Mukul Sahay",
+   "requested_value": "Mukul Sahay",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own page confirms RRB status; RBI Trend and Progress of Banking statement quoted by both verifiers confirms RRBs are jointly owned by GoI, State Government and sponsor bank, matching schema's 'joint' enum for jointly owned RRBs. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
+  },
+  {
+   "at": "2026-12-29T13:15:41.623200+00:00",
+   "bank_id": "bihar-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked BGB At A Glance: 'BGB is sponsored by Punjab National Bank (PNB).' Both verifiers confirmed.",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-225a773b",
+    "verifier_a": "verifiera-d1a8d504",
+    "verifier_b": "verifierb-7a1e5371",
+    "reviewer": "review-32d9addb"
+   },
+   "bundle": "2026-12-29-121919-batch",
+   "bundle_hashes": {
+    "scout": "b221e464f1903f578538111db708f29ac0d0e725557115517f74e7a7990f5edb",
+    "verifier-a": "cf2ff16f9d884bdf2c8b9e8a644dd9bdb4ef71671d8bd439a69938a8ee8ce436",
+    "verifier-b": "6038dc3fafa3f0868091bb53a3c8caa2e1c4e8ff46a9a57198569c0aa5bab991",
+    "review": "64d12c217b24d462e63e348076e46deffca0b51d9d6104ab113d2e130440d635"
+   }
   }
  ]
 }
