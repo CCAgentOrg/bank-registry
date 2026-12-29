@@ -20717,6 +20717,174 @@
     "verifier-b": "d525c8088af07d9796d8fdc6ec246eb5b9e5aeccaafd3e61c177a95041b6fb0b",
     "review": "abda6be33397648d62fbc4acd07f41819faad26120fe2b162239ab0b86aea9e2"
    }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm (identity_ok=true). I fetched DICGC's List of Insured Banks (page header 'This List has been updated as on December 21, 2026') and it contains the exact row 'Chittorgarh Kendriya Sahakari Bank Ltd.,'; a distinct Rajasthan namesake ('Chittorgarh Urban Co-Op. Bank Ltd.,,Chittorgarh,Rajasthan') is a separate listing, so identity is unambiguous. The bank's own DICGC page (ccbchittor.bank.in/DICGC.htm) carries its insured-bank record '19 R12 3461 CHITTORGARH KENDRIYA SAHAKARI BANK LTD., CHITTORGARH ... 312001'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched ccbchittor.bank.in/History.htm, which states verbatim 'Chittorgarh Kendriya Sahakari Bank was born on January 15, 1959.' The page is on the packet apex ccbchittor.bank.in and titled 'CHITTORGARH KENDRIYA SAHKARI BANK LTD. CHITTORGARH (RAJ.)', so identity is tied.",
+   "value": "1959-01-15",
+   "requested_value": "1959-01-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched ccbchittor.bank.in/Contact_Us.htm, whose head-office block for the Managing Director gives 'Address: Nehru Bazaar, Chittorgarh-312001 (Raj) INDIA'; the DICGC record also gives Chittorgarh 312001. City and state are exactly as claimed.",
+   "value": "Chittorgarh, Rajasthan",
+   "requested_value": "Chittorgarh, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I verified the DICGC insured-bank row 'Chittorgarh Kendriya Sahakari Bank Ltd.,' and the bank site footer 'Copyright (c) 2015 CHITTORGARH KENDRIYA SAHKARI BANK LTD. CHITTORGARH (RAJ.)'. The bank's own pages render the transliteration variant 'SAHKARI' (and its contact heading 'Sahkari'); the subscribed value uses the 'Sahakari' spelling, which matches the packet alias and the DICGC register and is the same entity, not a different name.",
+   "value": "Chittorgarh Kendriya Sahakari Bank Ltd.",
+   "requested_value": "Chittorgarh Kendriya Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The claim rests on press, which the contract permits for appointments not documented by primary sources: a July 2026 transfer list posting Sunil Kumar Vyas as MD of Chittorgarh CCB, plus a December 7, 2026 district cooperative meeting report I fetched directly (chittorgarhnews.in/archives/20282) which names 'MD CCB Sunil Vyas' in Chittorgarh, establishing currency. The bank's Board of Directors page (fetched) returns no usable text or names, so there is no contradicting office-holder; the state MDs are public office-holders under contract.",
+   "value": "Sunil Kumar Vyas",
+   "requested_value": "Sunil Kumar Vyas",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I verified the bank's own DICGC.htm text ('All State, Central and Primary co-operative banks ... are treated as eligible banks. At present all Co-operative banks are covered by the Scheme') and its independent DICGC insured-bank listing. Combined with the packet category dccb, the name 'Kendriya Sahakari Bank' and the co-operative registration/supervision context, cooperative ownership is directly supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
+  },
+  {
+   "at": "2026-12-29T21:45:46.469045+00:00",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok=true. The bank is a Rajasthan-registered DCCB (Nehru Bazaar, Chittorgarh 312001, on the packet apex); the ETV Bharat report cited by both verifiers documents the Rajasthan Registrar of Cooperative Societies issuing the order dissolving the boards of the Chittorgarh and other Rajasthan central cooperative banks. I verified the bank's own DICGC page text, which identifies the 'Registrar of Co-operative Societies of the respective States/Union Territories' as the competent authority in the co-operative-bank framework. No verifier disagreement; source supports the exact authority and the Rajasthan qualifier.",
+   "value": "Registrar of Cooperative Societies, Rajasthan",
+   "requested_value": "Registrar of Cooperative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e94429c",
+    "verifier_a": "verifiera-b11d0b77",
+    "verifier_b": "verifierb-7bea1dc0",
+    "reviewer": "review-a3dd447d"
+   },
+   "bundle": "2026-12-29-210146-batch",
+   "bundle_hashes": {
+    "scout": "93356be2a27105bbeb3ffbeac17c33cf441b4d668d135ccb6b8363c0340c2af2",
+    "verifier-a": "7d2867163c3699f9d1da5c5f960f32cf119a19163269c2bb3760d06d453813f4",
+    "verifier-b": "a4eed58f1faad97ca49576087117332e0c69f8acc398140e99bd0224f26d1711",
+    "review": "e4c122d0ba3e505bed4ad0c5819a4ee26e82b959161ff0b503863e55615f60e7"
+   }
   }
  ]
 }
