@@ -16403,6 +16403,174 @@
     "verifier-b": "7cd2e94c3bb4871710db3b867a235ea0a39ca103f83523c3448256afb3720c57",
     "review": "ad991948c9fca09f62045d46d858aa82432b56f7abc163e68ce16fe3cc176531"
    }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the live data endpoint behind the packet apex www.anantapurdccb.bank.in (/api/data/about_page_content), which states 'the deposits are insured with DICGC to the extent of 5.00 lakh per individual.'; a stale JS fallback string of 1.00 lakh does not change the insured/not-insured boolean. Identity tied by the packet apex anantapurdccb.bank.in and the bank's own 'ADCC Bank' self-identification.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of https://anantapurdccb.bank.in/api/data/about_page_content quotes verbatim 'The Anantapur District Cooperative Central Bank Ltd., (ADCC Bank) was established on 3.2.1919 with its Head quarters at Anantapur as a cooperative society'; 3.2.1919 in DD.MM.YYYY form is 3 February 1919, rendered in schema YYYY-MM-DD form.",
+   "value": "1919-02-03",
+   "requested_value": "1919-02-03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The same about-page record states 'with its Head quarters at Anantapur'; the state is Andhra Pradesh per the bank's own reference to the A.P State Cooperative Societies Act 7 of 1964 and the Anantapur - 515001 head-office address at the packet apex.",
+   "value": "Anantapur, Andhra Pradesh",
+   "requested_value": "Anantapur, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch shows 'The present Anantapur District Cooperative Central Bank Ltd., was registered as a Cooperative Society under the A.P State Cooperative Societies Act 7 of 1964.'; matches the packet alias 'THE ANANTAPUR DISTRICT COOPERATIVE CENTRAL BANK LTD' and the packet apex portal.",
+   "value": "The Anantapur District Cooperative Central Bank Ltd.",
+   "requested_value": "The Anantapur District Cooperative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://anantapurdccb.bank.in/api/data/ceo, which contains a single record {\"id\":1,\"name_of_the_officer\":\"Dhara Siva Prasad \",\"designation\":\"CEO\"} on the packet apex; the separate 'Person In Charge' board entry is not the CEO. Public office-holder only.",
+   "value": "Dhara Siva Prasad",
+   "requested_value": "Dhara Siva Prasad",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The about-page text fetched from the packet apex states the bank 'was registered as a Cooperative Society under the A.P State Cooperative Societies Act 7 of 1964', and the packet category is dccb; the enum value 'cooperative' is the applicable value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
+  },
+  {
+   "at": "2026-12-29T00:45:44.805202+00:00",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's own statement (fetched from the packet apex) is registration as a Cooperative Society under the A.P State Cooperative Societies Act 7 of 1964, and that Act constitutes the State Registrar of Co-operative Societies as the registering authority; value follows the schema convention 'Registrar of Co-operative Societies, <State>'.",
+   "value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c3fce01b",
+    "verifier_a": "verifiera-bb5c9af9",
+    "verifier_b": "verifierb-e9cbfeef",
+    "reviewer": "review-f033df32"
+   },
+   "bundle": "2026-12-29-003948-batch",
+   "bundle_hashes": {
+    "scout": "192a52474309a1ac07de69b1274263654a0429408c8dd3b737b05393088a0691",
+    "verifier-a": "e54cd1811910dd87205a759f776250ce54aad4dde344d3b698eb89f2dc90880d",
+    "verifier-b": "2dc41780f0dae3a57974bcc04d58af941255b1b668fae6f976343a7d53245994",
+    "review": "1e7800c0bb858042e2df292c40d1c70e89e76f5a4555dbb260cd2f71a41cdc4b"
+   }
   }
  ]
 }
