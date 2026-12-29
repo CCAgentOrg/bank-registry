@@ -20189,6 +20189,198 @@
     "verifier-b": "7c4b2309c2ba34aeb96ca9a0f51c0afa1dd5bbd42262de01c18d648576874e71",
     "review": "00bad2f8961e4328dc43152e488f645ed4fd41e0eee389d26e1e1e3dab087564"
    }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's own About page: 'The Chittoor district cooperative central Bank Ltd., Chittoor' (site's mixed-case styling of the same name), and the DICGC list updated 2026-12-21 carries 'Chittoor District Co-Op Central Bank Ltd' as a separate entry from the namesake Chittoor Co-Operative Town Bank Ltd. Identity tied to apex chittoordccb.bank.in and IFSC prefix CHDX built into the site's branch IFSC sheet. Both verifiers confirmed.",
+   "value": "The Chittoor District Co-operative Central Bank Ltd.",
+   "requested_value": "The Chittoor District Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states the bank was 'established in the year 1919 and started functioning from 01.02.1919', and the summary block reads 'Bank Establishment in : 1919'. Exact published commencement date 1919-02-01 is directly supported; both verifiers confirmed.",
+   "value": "1919-02-01",
+   "requested_value": "1919-02-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page describes 40 branches and 76 PACSs 'in the entire Chittoor district of Andhra Pradesh'; bank named for Chittoor town (RBI licence address on the same page) and verifiers report the Contact page head office at Chittoor with Chittoor/Tirupati/Annamayya district branches. Chittoor, Andhra Pradesh is supported; both verifiers confirmed.",
+   "value": "Chittoor, Andhra Pradesh",
+   "requested_value": "Chittoor, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered co-operative central bank (DCCB) with affiliated PACS and co-operative institutions per its own About page and the DICGC insured-bank list entry; the schema enum value 'cooperative' applies. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (page states 'This List has been updated as on December 21, 2026'); entry 'Chittoor District Co-Op Central Bank Ltd' appears on the list, distinct from the namesake 'Chittoor Co-Operative Town Bank Ltd,Chittor,Andhra Pradesh'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Deccan Chronicle (2026-02-15): 'DCCB chief executive officer Shankar Babu' in the Chittoor district PACS report; fetched Hans India (2026-06-30) tagging 'Chittoor DCCB': 'NABARD District Project Manager Chandrasekhar, CEO Shankar Babu and others were present' at the District Cooperative Central Bank office in Chittoor. Two 2026 reports agree and are within TTL; both verifiers confirmed.",
+   "value": "Shankar Babu",
+   "requested_value": "Shankar Babu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About page publishes 'Bank registration No. : M.3230' alongside its RBI licence number. Both verifiers confirmed.",
+   "value": "M.3230",
+   "requested_value": "M.3230",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
+  },
+  {
+   "at": "2026-12-29T20:47:18.363112+00:00",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is an Andhra Pradesh DCCB publishing registration number M.3230 on its own site; fetched A.P. G.O.Ms.No. 23 dated 30-04-2026 confirms the Commissioner for Cooperation & Registrar of Cooperative Societies, A.P. is the Registrar under the A.P. Cooperative Societies Act, 1964, with delegated powers explicitly covering District Cooperative Central Banks. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8ca23888",
+    "verifier_a": "verifiera-2f9cb26b",
+    "verifier_b": "verifierb-9d0d145a",
+    "reviewer": "review-5804f747"
+   },
+   "bundle": "2026-12-29-200736-batch",
+   "bundle_hashes": {
+    "scout": "51860961951675af30a906e3055871425c020e99a0fb60baecd7129c5e8e0ef5",
+    "verifier-a": "6b7b8a1a2372befe0958eec330ac6e3328cf02d37afcbab7071f344db217fefb",
+    "verifier-b": "a817d7960cec6eb2631b0258bef5f955feb4f96c13bcb6954f60ec1cac552196",
+    "review": "473d0f03e096df516dc050ae8c114e1ae6569b1c44101c8f13fe69652df12b05"
+   }
   }
  ]
 }
