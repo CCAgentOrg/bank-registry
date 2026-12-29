@@ -15823,6 +15823,174 @@
     "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
     "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
    }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched https://dccbambala.org.in/ca.php and it states the bank is a member of the Deposit Insurance and Credit Guarantee Scheme (DICGC) with deposits insured. The quoted 'Rs. 1 Lac' limit is stale site text, but the field is only the insured/membership boolean, which the page supports. Identity tied by bank name 'The Ambala Central Cooperative Bank Ltd', Court Road Ambala City address and Ambala-district service area matching the packet.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://dccbambala.org.in/gm.php ('The Ambala Central Cooperative Bank Ltd (ACCB) was registered on 15th March 1913') and https://dccbambala.org.in/ ('Bank was registered on 15the March, 1913 and it started its working on 31st August, 1913'). Registration date is published exactly, so YYYY-MM-DD is appropriate; commencement date 31 Aug 1913 is a separate fact and does not conflict.",
+   "value": "1913-03-15",
+   "requested_value": "1913-03-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://dccbambala.org.in/gm.php which states the head office is 'located at Court Road, Ambala City, Haryana'; the home page and service area (Ambala district) agree with the packet's Ambala DCCB identity.",
+   "value": "Ambala City, Haryana",
+   "requested_value": "Ambala City, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://dccbambala.org.in/gm.php and https://dccbambala.org.in/ which use 'The Ambala Central Cooperative Bank Ltd' / 'The Ambala Central Cooperative Bank Ltd; Ambala', matching the packet alias 'THE AMBALA CENTRAL COOPERATIVE BANK LTD' and the Ambala DCCB identity anchors (Ambala district, Court Road head office, apex ambaladccb.bank.in).",
+   "value": "The Ambala Central Cooperative Bank Ltd",
+   "requested_value": "The Ambala Central Cooperative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://dccbambala.org.in/gm.php which attributes the GM message to 'Sh. Gopi Chand, General Manager, Ambala' - the executive head of this DCCB. The MD and CEO named on the home page (Dr. Prafulla Ranjan) belongs to Harco Bank, the apex bank, not this bank; both verifiers flagged this namesake risk. No separate MD is listed for ACCB, so the General Manager is the correct office-holder.",
+   "value": "Gopi Chand",
+   "requested_value": "Gopi Chand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://dccbambala.org.in/ ('The Membership of the Bank is restricted to Co-operative societies alone', Haryana State Government a member) and /gm.php (intermediary tier of the three-tier STCCS). The bank is a co-operative society, supporting the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
+  },
+  {
+   "at": "2026-12-29T00:26:54.096498+00:00",
+   "bank_id": "ambala-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://coop.haryana.gov.in/about-us, which lists the department's function to 'Register various kind of Co-operatives ... as per the provisions of the Haryana Co-operative Societies Act, 1984' and names Dr. Subhita Dhaka as Registrar, Co-operative Societies, Haryana; the bank confirms it is a registered cooperative society limited to Ambala district, Haryana. Historical note: the 1913 registration occurred under the Punjab Co-operative Societies Act 1912 (Ambala then in Punjab), so this value reflects the current registering authority; verifiers recorded the same nuance and no source contradicts it.",
+   "value": "Registrar, Co-operative Societies, Haryana",
+   "requested_value": "Registrar, Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7e7898dc",
+    "verifier_a": "verifiera-afc9af8c",
+    "verifier_b": "verifierb-0a0ed673",
+    "reviewer": "review-dda90276"
+   },
+   "bundle": "2026-12-29-002330-batch",
+   "bundle_hashes": {
+    "scout": "5c0caf8c8a0a63b90e0efb2434909461925da74b90730238ecaaf22bcea68c9b",
+    "verifier-a": "dca444c49c4b4fc00b6f8f03b4f6ca8cfe4090cc04b530e8fcd1aa185e903489",
+    "verifier-b": "24952c95351da79cb90b08b7a02d67c4c9b8e43fd158cc4e74bb4f0020d47bda",
+    "review": "25de6038676a7fa026d025556eab9c01f258c7e5890744e1ff070a075582b30d"
+   }
   }
  ]
 }
