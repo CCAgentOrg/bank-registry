@@ -15679,6 +15679,150 @@
     "verifier-b": "807fc6f80cae368313c2a2b6006399dfe510bc257a9eb0d31beb00d5eefa140f",
     "review": "e84f7e55379181b2387f36992d98bd0bb6ce1f19690852bc29260c51d16dd94a"
    }
+  },
+  {
+   "at": "2026-12-29T00:10:59.578920+00:00",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched DICGC List of Insured Banks (updated as on December 21, 2026) shows 'Allahabad District Co-Op Bank Ltd.,' under letter A; both verifiers confirmed and identity is tied to the packet name, dccb category and dcballahabad.bank.in apex.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54eb707e",
+    "verifier_a": "verifiera-4fd3de9d",
+    "verifier_b": "verifierb-6aac3adc",
+    "reviewer": "review-fa484933"
+   },
+   "bundle": "2026-12-29-000513-batch",
+   "bundle_hashes": {
+    "scout": "5d3785a78be8823ff7b7e51f31d414f47ea480e5ca607fc94e7d73f50efa7799",
+    "verifier-a": "c034ee85c68e65d923eb7fc8a50f8565f9dd96ffde4cb1f0b009bfa317812a30",
+    "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
+    "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
+   }
+  },
+  {
+   "at": "2026-12-29T00:10:59.578920+00:00",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official homepage states 'बैंक ने वर्ष 1906 में अपना बैंकिंग व्यवसाय प्रारंभ किया था' (commenced banking business in 1906); both verifiers confirmed. The unfetched GLEIF 1915-05-25 snippet is a lead only and not fetched evidence, so it does not create a sourced conflict.",
+   "value": "1906",
+   "requested_value": "1906",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54eb707e",
+    "verifier_a": "verifiera-4fd3de9d",
+    "verifier_b": "verifierb-6aac3adc",
+    "reviewer": "review-fa484933"
+   },
+   "bundle": "2026-12-29-000513-batch",
+   "bundle_hashes": {
+    "scout": "5d3785a78be8823ff7b7e51f31d414f47ea480e5ca607fc94e7d73f50efa7799",
+    "verifier-a": "c034ee85c68e65d923eb7fc8a50f8565f9dd96ffde4cb1f0b009bfa317812a30",
+    "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
+    "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
+   }
+  },
+  {
+   "at": "2026-12-29T00:10:59.578920+00:00",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official homepage address block gives 'Head Office:- 43 Kasturba Gandhi Marg, Allahabad (u.P.)-211002'; fetched UP Registrar society record (SocietyId=3127) gives '43 kasturba Gandhi Marg Katra Prayagraj 211002' with district PRAYAGRAJ and tehsil ALLAHABAD. Both verifiers confirmed.",
+   "value": "Prayagraj (Allahabad), Uttar Pradesh",
+   "requested_value": "Prayagraj (Allahabad), Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54eb707e",
+    "verifier_a": "verifiera-4fd3de9d",
+    "verifier_b": "verifierb-6aac3adc",
+    "reviewer": "review-fa484933"
+   },
+   "bundle": "2026-12-29-000513-batch",
+   "bundle_hashes": {
+    "scout": "5d3785a78be8823ff7b7e51f31d414f47ea480e5ca607fc94e7d73f50efa7799",
+    "verifier-a": "c034ee85c68e65d923eb7fc8a50f8565f9dd96ffde4cb1f0b009bfa317812a30",
+    "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
+    "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
+   }
+  },
+  {
+   "at": "2026-12-29T00:10:59.578920+00:00",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage footer/title uses 'Allahabad District Co-Operative Bank Ltd.' and the fetched UP Registrar record notes 'ALLAHABAD DISTRICT CO-OPERATIVE BANK LTD. HEAD OFFICE'; difference is only capitalization. Both verifiers confirmed.",
+   "value": "Allahabad District Co-operative Bank Ltd.",
+   "requested_value": "Allahabad District Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54eb707e",
+    "verifier_a": "verifiera-4fd3de9d",
+    "verifier_b": "verifierb-6aac3adc",
+    "reviewer": "review-fa484933"
+   },
+   "bundle": "2026-12-29-000513-batch",
+   "bundle_hashes": {
+    "scout": "5d3785a78be8823ff7b7e51f31d414f47ea480e5ca607fc94e7d73f50efa7799",
+    "verifier-a": "c034ee85c68e65d923eb7fc8a50f8565f9dd96ffde4cb1f0b009bfa317812a30",
+    "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
+    "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
+   }
+  },
+  {
+   "at": "2026-12-29T00:10:59.578920+00:00",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official homepage states the bank is registered under the U.P. Co-operative Societies Act, 1965 as a district co-operative bank; UP Registrar record lists it as society type DCB. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54eb707e",
+    "verifier_a": "verifiera-4fd3de9d",
+    "verifier_b": "verifierb-6aac3adc",
+    "reviewer": "review-fa484933"
+   },
+   "bundle": "2026-12-29-000513-batch",
+   "bundle_hashes": {
+    "scout": "5d3785a78be8823ff7b7e51f31d414f47ea480e5ca607fc94e7d73f50efa7799",
+    "verifier-a": "c034ee85c68e65d923eb7fc8a50f8565f9dd96ffde4cb1f0b009bfa317812a30",
+    "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
+    "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
+   }
+  },
+  {
+   "at": "2026-12-29T00:10:59.578920+00:00",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage states registration under the U.P. Co-operative Societies Act, 1965; the fetched registrar portal asset.uphq.in (headed 'कार्यालय आयुक्त एवं निबंधक सहकारिता, उत्तर प्रदेश') carries the society record for this bank's head office, supporting the statutory registering authority. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54eb707e",
+    "verifier_a": "verifiera-4fd3de9d",
+    "verifier_b": "verifierb-6aac3adc",
+    "reviewer": "review-fa484933"
+   },
+   "bundle": "2026-12-29-000513-batch",
+   "bundle_hashes": {
+    "scout": "5d3785a78be8823ff7b7e51f31d414f47ea480e5ca607fc94e7d73f50efa7799",
+    "verifier-a": "c034ee85c68e65d923eb7fc8a50f8565f9dd96ffde4cb1f0b009bfa317812a30",
+    "verifier-b": "ed014d78fd5486b0771f94bdbd801304981375759dd85c655dd1695364c348e8",
+    "review": "f6a9df5cb909bf07ddbb9631756e915f9eb0aaf5fd2753345a87d30e4cc228ca"
+   }
   }
  ]
 }
