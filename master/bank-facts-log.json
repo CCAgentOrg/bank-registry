@@ -30859,6 +30859,126 @@
     "verifier-b": "56eb7263d8abbff4efa951cb97f3dbc9210399f2cd74b210db8033704506a68f",
     "review": "0c276ac1f512cae0509cefa6e67d432211a0d94388bb2c66378f6c81aa693692"
    }
+  },
+  {
+   "at": "2026-12-30T22:11:17.962919+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-guna",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex jskbguna.bank.in, IFSC JIGX and Guna DCCB category. Homepage (fetched this run) publishes 'ज़िला सहकारी केन्द्रीय बैंक मर्यादित, गुना (म.प्र.)' and DICGC's current List of Insured Banks (updated 21 Dec 2026, fetched this run) lists 'Jila Sah. Kendriya Bank Maryadit., Guna,'; both verifiers confirmed the same value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Guna",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Guna",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-12e05e2c",
+    "verifier_a": "verifiera-b1d7403a",
+    "verifier_b": "verifierb-aff85839",
+    "reviewer": "review-c560dae3"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "7aa3792c69b4a207908647774b166f3caec09d12e768f854b99916c109a2c16c",
+    "verifier-a": "bff7126e5cccc0f1de1168d5f21960e623beead1106dbfc30851968ac84068d4",
+    "verifier-b": "85c0a7e56e3e5f73b2710f42150b7c6f9bc59bd984a9962dcfa0dcb31d73ad5b",
+    "review": "db2284538c5c128b419ba66aa17d6954e4fcab5aa5aa9dad9f4ef12b1e702735"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:17.962919+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-guna",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage footer fetched this run gives 'प्रधान कार्यालय- ए.बी.रोड़गुना(म.प्र.),473001' (head office A.B. Road, Guna, M.P. 473001); both verifiers confirmed.",
+   "value": "Guna, Madhya Pradesh",
+   "requested_value": "Guna, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-12e05e2c",
+    "verifier_a": "verifiera-b1d7403a",
+    "verifier_b": "verifierb-aff85839",
+    "reviewer": "review-c560dae3"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "7aa3792c69b4a207908647774b166f3caec09d12e768f854b99916c109a2c16c",
+    "verifier-a": "bff7126e5cccc0f1de1168d5f21960e623beead1106dbfc30851968ac84068d4",
+    "verifier-b": "85c0a7e56e3e5f73b2710f42150b7c6f9bc59bd984a9962dcfa0dcb31d73ad5b",
+    "review": "db2284538c5c128b419ba66aa17d6954e4fcab5aa5aa9dad9f4ef12b1e702735"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:17.962919+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-guna",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks fetched this run (updated 21 December 2026) includes the named entry 'Jila Sah. Kendriya Bank Maryadit., Guna,' distinct from the separately listed Guna Nagrik Sahakari Bank; homepage also displays DICGC logo/link. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-12e05e2c",
+    "verifier_a": "verifiera-b1d7403a",
+    "verifier_b": "verifierb-aff85839",
+    "reviewer": "review-c560dae3"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "7aa3792c69b4a207908647774b166f3caec09d12e768f854b99916c109a2c16c",
+    "verifier-a": "bff7126e5cccc0f1de1168d5f21960e623beead1106dbfc30851968ac84068d4",
+    "verifier-b": "85c0a7e56e3e5f73b2710f42150b7c6f9bc59bd984a9962dcfa0dcb31d73ad5b",
+    "review": "db2284538c5c128b419ba66aa17d6954e4fcab5aa5aa9dad9f4ef12b1e702735"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:17.962919+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-guna",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb; bank is a registered co-operative society ('Maryadit') and its homepage describes reach through primary agricultural credit co-operative societies (PACS); DICGC lists it among co-operative banks. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-12e05e2c",
+    "verifier_a": "verifiera-b1d7403a",
+    "verifier_b": "verifierb-aff85839",
+    "reviewer": "review-c560dae3"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "7aa3792c69b4a207908647774b166f3caec09d12e768f854b99916c109a2c16c",
+    "verifier-a": "bff7126e5cccc0f1de1168d5f21960e623beead1106dbfc30851968ac84068d4",
+    "verifier-b": "85c0a7e56e3e5f73b2710f42150b7c6f9bc59bd984a9962dcfa0dcb31d73ad5b",
+    "review": "db2284538c5c128b419ba66aa17d6954e4fcab5aa5aa9dad9f4ef12b1e702735"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:17.962919+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-guna",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run names 'Dr.Arastu Prabhakar (मुख्य कार्यपालन अधिकारी)' as Chief Executive Officer. The same page lists Shri Kishore Kumar Kanyal only as Collector & Bank Administrator (a distinct role), and a stale image alt-text is not a contradictory published statement. Both verifiers confirmed.",
+   "value": "Dr. Arastu Prabhakar",
+   "requested_value": "Dr. Arastu Prabhakar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-12e05e2c",
+    "verifier_a": "verifiera-b1d7403a",
+    "verifier_b": "verifierb-aff85839",
+    "reviewer": "review-c560dae3"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "7aa3792c69b4a207908647774b166f3caec09d12e768f854b99916c109a2c16c",
+    "verifier-a": "bff7126e5cccc0f1de1168d5f21960e623beead1106dbfc30851968ac84068d4",
+    "verifier-b": "85c0a7e56e3e5f73b2710f42150b7c6f9bc59bd984a9962dcfa0dcb31d73ad5b",
+    "review": "db2284538c5c128b419ba66aa17d6954e4fcab5aa5aa9dad9f4ef12b1e702735"
+   }
   }
  ]
 }
