@@ -23006,6 +23006,174 @@
     "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
     "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
    }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of the bank's Contact Us page on the packet apex dungarpurccb.bank.in prints 'Bank Name / The Dungarpur Central Co-operative Bank Ltd.' and the page title carries the same name; both verifiers independently confirm the same value. Identity tied by packet name and apex domain.",
+   "value": "The Dungarpur Central Co-operative Bank Ltd.",
+   "requested_value": "The Dungarpur Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank Profile page states the registered head office is in New Colony, Dungarpur (Rajasthan); Contact Us gives 'Head Office, New Colony, Dungarpur (Rajasthan) - 314001'. Both verifiers confirm; city and state form matches the schema help.",
+   "value": "Dungarpur, Rajasthan",
+   "requested_value": "Dungarpur, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank Profile page states establishment on 10 March 1958 ('बैंक की स्थापना 10 मार्च 1958 को हुई थी'), supporting YYYY-MM-DD precision. The same page's RBI licence date of 19 March 2010 is a licensing event, not incorporation. Both verifiers confirm.",
+   "value": "1958-03-10",
+   "requested_value": "1958-03-10",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank Profile page states the bank is constituted under the Rajasthan Co-operative Societies Act, and the packet category is dccb; both verifiers confirm the 'cooperative' enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The inspected profile page names only the Rajasthan Co-operative Societies Act as the constituting statute and does not print the registering authority or office by name; both verifiers confirm but each explicitly notes the value is inferred from the Act, not stated on the page. The exact value therefore rests on a statutory inference rather than fetched text, and no registrar record or registration certificate naming the authority was fetched. Hold for a fresh bundle with a source that names the registering authority (e.g. the society's registration certificate or the state registrar's record).",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of the bank's live Board Of Directors page shows the name 'Paresh Pandya' under the 'Managing Director' heading; both verifiers independently confirm. Office-holder name only, no other personal details.",
+   "value": "Paresh Pandya",
+   "requested_value": "Paresh Pandya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
+  },
+  {
+   "at": "2026-12-30T08:27:15.902738+00:00",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of DICGC's List of Insured Banks, headed 'This List has been updated as on December 21, 2026', shows exactly one Dungarpur entry in the D section: 'Dungarpur Kendriya Sahakari Bank Ltd.,' the Hindi-order rendering of Dungarpur Central Co-operative Bank, with no namesake present. Both verifiers confirm the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e0962935",
+    "verifier_a": "verifiera-affc7e38",
+    "verifier_b": "verifierb-9ef5c556",
+    "reviewer": "review-1f36a122"
+   },
+   "bundle": "2026-12-30-080421-batch",
+   "bundle_hashes": {
+    "scout": "da55af9156d4b10f3d3c2dc6d4a777d5651abc3cc2c702b4cd7dea016b3ba008",
+    "verifier-a": "1d07c6c15b8be564f63c8f84aa5078801433c33da40b4cb2ace1535d35dbeec5",
+    "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
+    "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
+   }
   }
  ]
 }
