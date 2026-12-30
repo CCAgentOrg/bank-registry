@@ -27189,6 +27189,174 @@
     "verifier-b": "6928e64c8598e4a98a9cdf75c661ee362fb710ce432562dc5900d81e534e5bc9",
     "review": "de003830f2b33a78a278a9bdf726374785d06044d91f43cfdeed014093d54fb3"
    }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex jhajjardccb.bank.in, IFSC UTIB0JCCB01 and DICGC listing. I fetched the official homepage, which carries 'The Jhajjar Central Co-operative Bank Ltd. · Jhajjar, Haryana-124103' in the site header/footer; both verifiers independently confirmed the same value. Minor 'Cooperative'/'Co-operative' spelling variants exist on the same site but the claimed string matches the site header exactly.",
+   "value": "The Jhajjar Central Co-operative Bank Ltd.",
+   "requested_value": "The Jhajjar Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage shows 'Head Office Mini Secretariat, Gurugram Road, Jhajjar, Pin-124103' in the header and 'Mini Secretariat, Gurugram Road, Jhajjar Pin-124103' in Locate Us; the city and state match the claim. Both verifiers confirmed. The GM Message page's 'Court Road, Jhajjar City' line is residual template text and does not change the city/state.",
+   "value": "Jhajjar, Haryana",
+   "requested_value": "Jhajjar, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts inside the bank's own official site: the homepage states 'Registered on 01.04.2001' and 'came into existence as an independent District Central Cooperative Bank in April 2001 after its bifurcation', but the About Us page (fetched) states 'The bank was registered on 15th March, 1913' and 'Established in 1913', and the GM Message page states 'The Jhajjar Central Cooperative Bank Ltd (ACCB) was registered on 15th March 1913'. The 1913 text contains Ambala-district tehsils (Barara, Naraingarh), suggesting copied template, but that is inference, not proof; Verifier B abstained citing these plus unfetched leads (National Cooperative Database 30/05/2012, GLEIF 1999-04-01), and no registrar or RBI record was fetched. Conflicts need a primary source before publication.",
+   "value": null,
+   "requested_value": "2001-04-01",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page states 'The membership of the Bank is restricted to Co-operative societies alone' and the GM Message page places the bank at the intermediary level of the three-tier Short Term Cooperative Credit Structure; DCCB category and DICGC listing are consistent. Both verifiers confirmed the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page (updated as on December 21, 2026) and found 'Jhajjar Central Co Op Bank Ltd' in the active insured-banks list between Jeypore Co-Operative Urban Bank and Jhalawar Kendriya Sahakari Bank. The bank's own homepage footer also shows 'Your deposits are DICGC Insured'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage leadership strip names 'Sh. Piyush Hooda — General Manager Jhajjar' and the GM Message page heading names 'Sh. Piyush Hooda — General Manager Jhajjar' (the page's residual portrait alt text is template residue, not the caption). General Manager is the executive head of a DCCB. Both verifiers confirmed; the NAFSCOB/National Cooperative Database 'Deepak/Deepal Mor' entry noted by Verifier B belongs to another bank's row, so there is no live conflict.",
+   "value": "Piyush Hooda",
+   "requested_value": "Piyush Hooda",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
+  },
+  {
+   "at": "2026-12-30T17:29:32.452829+00:00",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched board-of-directors page lists 'Deputy Registrar, Cooperative Societies, Rohtak — Nominee of Registrar, Cooperative Societies, Haryana, Panchkula' (the registrar's statutory nominee on this Haryana DCCB's board), and the site footer links 'Co-Op Dept. Haryana' to rcsharyana.gov.in. The evidence is indirect and the page heading carries copied 'Fatehabad Central Cooperative Bank' text, but the Rohtak-division nominee is consistent with Jhajjar district and both verifiers confirmed the value. Both quotes cited in the bundle appear verbatim on the fetched pages.",
+   "value": "Registrar of Cooperative Societies, Haryana",
+   "requested_value": "Registrar of Cooperative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-041a7a58",
+    "verifier_a": "verifiera-176352a2",
+    "verifier_b": "verifierb-f2851522",
+    "reviewer": "review-72941a95"
+   },
+   "bundle": "2026-12-30-172408-batch",
+   "bundle_hashes": {
+    "scout": "5971088a86f21834d30916352dbf1630529ab073f365aa52d09f4e44b3e46a45",
+    "verifier-a": "741858958af6ce73aa510ed3cda0b29e3ea96c19f58dd5f537a10fe3e8bb79e3",
+    "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
+    "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
+   }
   }
  ]
 }
