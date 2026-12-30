@@ -23174,6 +23174,202 @@
     "verifier-b": "17ba66b537572843c760bac39fc7d621ecbd694ebd3c12c0dba2808751c3cec1",
     "review": "bf5bfd830fd2e5be4ef4bd2e894f4c8efeae8475bc1efd77eb8b5feda0614161"
    }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks (header 'This List has been updated as on December 21, 2026'); the E-section row reads exactly 'Etawah District Co-Operative Bank Ltd.,' with the distinct 'Etawah Urban Co-Operative Bank Ltd.,Etawah,Uttar Pradesh' listed separately. The bank's own site in this run (IFSC UPCB00ETAWH, apex etawahdcb.bank.in) prints the same form in its footer. Both verifiers confirm.",
+   "value": "Etawah District Co-Operative Bank Ltd.",
+   "requested_value": "Etawah District Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the homepage and history page shows the footer address 'Etawah District Co-Operative Bank Ltd. Etawah, Soot Mill Awasiye Yojna Mainpuri Road , Etawah (206001)' and the Chairman message placing the bank in 'Uttar Pradesh's Etawah District'. Entity is the packet apex etawahdcb.bank.in. Both verifiers confirm.",
+   "value": "Etawah, Uttar Pradesh",
+   "requested_value": "Etawah, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about.php?id=29: 'In year 1920 month of Feb 19 the “Etawah Co-Operative Bank” was founded in Etawah District.' Exact date supported verbatim; homepage's 'commenced its Banking Business in the year 1919' is a caveat about commencement, not a contradiction of the documented founding date. Both verifiers confirm.",
+   "value": "1920-02-19",
+   "requested_value": "1920-02-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched history page names the bank at its 1920 founding as the 'Etawah Co-Operative Bank', differing from the current 'Etawah District Co-Operative Bank Ltd.' Both verifiers confirm; source supports the exact value.",
+   "value": [
+    "Etawah Co-Operative Bank"
+   ],
+   "requested_value": [
+    "Etawah Co-Operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verified on the homepage: 'District Co-Opreative Bank Ltd. Etawah is registered under U.P.Co-Op. Societies Act 1965 and is Licensed by Reserve Bank of India Under B.R.Act 1949 (AACS) License No.:- R.P.C.D.L.K 29(DCCB)/2012'. Scout cited about.php?id=29 but the sentence appears on the homepage; both verifiers flagged and used the homepage. Category is dccb, so the enum value 'cooperative' is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage states registration under the U.P. Co-operative Societies Act 1965 (Scout's about.php?id=29 attribution is wrong; both verifiers corrected to the homepage). I also fetched board.php, which seats the 'Assistant Commissioner and Assistant Registrar of Cooperatives, Etawah District' as an ex-officio director. The state and Act are documented on the bank's site, and the field definition asks for the state Registrar of Co-operative Societies; both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about.php?id=31: 'MR. Nand Kishore / Chief Executive Officer / District Cooperative Bank Ltd., Etawah'. Currency supported by the homepage CEO teaser addressing financial year 2026-27. Office-holder only, no other personal detail. Both verifiers confirm.",
+   "value": "Nand Kishore",
+   "requested_value": "Nand Kishore",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
+  },
+  {
+   "at": "2026-12-30T10:24:30.757532+00:00",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://www.dicgc.org.in/insured-banks shows the header 'This List has been updated as on December 21, 2026' and the active insured-bank row 'Etawah District Co-Operative Bank Ltd.,' under E. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7d00a59f",
+    "verifier_a": "verifiera-92806288",
+    "verifier_b": "verifierb-def09a70",
+    "reviewer": "review-f8399c5d"
+   },
+   "bundle": "2026-12-30-100146-batch",
+   "bundle_hashes": {
+    "scout": "a92a28c6129ccc96ad30f60963adf36060b79c594a25f23832dfc32417bcd308",
+    "verifier-a": "d85f4847788a8312d14ef55bfc82328a24ebb99970744938dde38a1f966b9b29",
+    "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
+    "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
+   }
   }
  ]
 }
