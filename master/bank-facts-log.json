@@ -28497,6 +28497,150 @@
     "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
     "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
    }
+  },
+  {
+   "at": "2026-12-30T20:10:52.711925+00:00",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://www.dicgc.org.in/insured-banks myself (page states 'This List has been updated as on December 21, 2026') and found the entry 'Jilla Sah. Kendriya Bank Mydt., Khargone,' in the active insured-banks list among the Madhya Pradesh district central co-operative banks. Namesake 'Khargone Nagrik Sahakari Bank Maryadit' is a separate UCB entry, not this bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029b0f5b",
+    "verifier_a": "verifiera-149667bf",
+    "verifier_b": "verifierb-ed56a91a",
+    "reviewer": "review-21977f33"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "d0ebd2d8c216e8136ca84d1594e046b89dab1b85daca2eb53564fa9a2a6cbf63",
+    "verifier-a": "2204599e333094d5eae5941e6e9fa2b02b199eb3cfd4657d7d440d684d45ac03",
+    "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
+    "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
+   }
+  },
+  {
+   "at": "2026-12-30T20:10:52.711925+00:00",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://dccbkhargone.bank.in/Home/About (and the homepage) directly and it states 'जिला सहकारी केन्द्रीय बैंक मर्यादित, खरगोन की स्थापना 16-12-1949 में की गई थी।', which is 1949-12-16. The Scout's press corroboration (krishakjagat) was unreachable in the verifier runs, but the official bank site alone supports the exact date.",
+   "value": "1949-12-16",
+   "requested_value": "1949-12-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029b0f5b",
+    "verifier_a": "verifiera-149667bf",
+    "verifier_b": "verifierb-ed56a91a",
+    "reviewer": "review-21977f33"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "d0ebd2d8c216e8136ca84d1594e046b89dab1b85daca2eb53564fa9a2a6cbf63",
+    "verifier-a": "2204599e333094d5eae5941e6e9fa2b02b199eb3cfd4657d7d440d684d45ac03",
+    "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
+    "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
+   }
+  },
+  {
+   "at": "2026-12-30T20:10:52.711925+00:00",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the official site and its footer gives 'प्रधान कार्यालय- 33, खड़वा रोड़, गौर बस स्टेड के पास, खरगोन(म.प्र.),451001' — head office in Khargone, Madhya Pradesh (PIN 451001), matching the About page's district description.",
+   "value": "Khargone, Madhya Pradesh",
+   "requested_value": "Khargone, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029b0f5b",
+    "verifier_a": "verifiera-149667bf",
+    "verifier_b": "verifierb-ed56a91a",
+    "reviewer": "review-21977f33"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "d0ebd2d8c216e8136ca84d1594e046b89dab1b85daca2eb53564fa9a2a6cbf63",
+    "verifier-a": "2204599e333094d5eae5941e6e9fa2b02b199eb3cfd4657d7d440d684d45ac03",
+    "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
+    "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
+   }
+  },
+  {
+   "at": "2026-12-30T20:10:52.711925+00:00",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the fetched official site masthead and About page print the registered Hindi name 'ज़िला/जिला सहकारी केन्द्रीय बैंक मर्यादित, खरगोन (म.प्र.)' and DICGC lists 'Jilla Sah. Kendriya Bank Mydt., Khargone'. The claimed value is the standard Roman transliteration and matches the packet alias 'JILA SAHKARI KENDRIYA BANK MARYADIT KHARGONE'; Jila/Jilla/Zila and Sahakari/Sah. are spelling variants of the one name.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Khargone",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Khargone",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029b0f5b",
+    "verifier_a": "verifiera-149667bf",
+    "verifier_b": "verifierb-ed56a91a",
+    "reviewer": "review-21977f33"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "d0ebd2d8c216e8136ca84d1594e046b89dab1b85daca2eb53564fa9a2a6cbf63",
+    "verifier-a": "2204599e333094d5eae5941e6e9fa2b02b199eb3cfd4657d7d440d684d45ac03",
+    "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
+    "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
+   }
+  },
+  {
+   "at": "2026-12-30T20:10:52.711925+00:00",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the official homepage panel I fetched lists 'श्रीमति संध्या रोकड़े (मुख्य कार्यपालन अधिकारी) जिला सहकारी केन्द्रीय बैंक मर्यादित', and the haldharkisan report on the 77th AGM (12 September 2026) I fetched names 'बैंक की प्रभारी मुख्य कार्यपालन अधिकारी श्रीमती संध्या रोकड़े'. The second office-holder 'श्री बी एल मकवाना' is the government-appointed bank administrator / Joint Commissioner, Cooperation, not the CEO. Spelling Rokade/Rokde is transliteration.",
+   "value": "Sandhya Rokade",
+   "requested_value": "Sandhya Rokade",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029b0f5b",
+    "verifier_a": "verifiera-149667bf",
+    "verifier_b": "verifierb-ed56a91a",
+    "reviewer": "review-21977f33"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "d0ebd2d8c216e8136ca84d1594e046b89dab1b85daca2eb53564fa9a2a6cbf63",
+    "verifier-a": "2204599e333094d5eae5941e6e9fa2b02b199eb3cfd4657d7d440d684d45ac03",
+    "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
+    "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
+   }
+  },
+  {
+   "at": "2026-12-30T20:10:52.711925+00:00",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the fetched official About page describes a registered co-operative bank ('मर्यादित' = limited co-operative society) with 70 branches and 250 member co-operative societies, and the fetched AGM press report notes continuous dividend distribution to member institutions. Category in the packet is dccb; the state-appointed administrator is a supervisory role and does not change ownership.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029b0f5b",
+    "verifier_a": "verifiera-149667bf",
+    "verifier_b": "verifierb-ed56a91a",
+    "reviewer": "review-21977f33"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "d0ebd2d8c216e8136ca84d1594e046b89dab1b85daca2eb53564fa9a2a6cbf63",
+    "verifier-a": "2204599e333094d5eae5941e6e9fa2b02b199eb3cfd4657d7d440d684d45ac03",
+    "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
+    "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
+   }
   }
  ]
 }
