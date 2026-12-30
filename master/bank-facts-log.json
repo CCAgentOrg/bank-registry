@@ -22137,6 +22137,174 @@
     "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
     "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
    }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the DICGC insured-banks page myself: 'This List has been updated as on December 21, 2026' and the K section carries 'Kurnool District Co-Op. Central Bank Ltd'. Identity ties to the packet apex kurnooldccb.bank.in and alias; both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kurnooldccb.bank.in/about-us/ directly: 'The District Co-operative Central Bank Ltd., Kurnool has established on 08.02.1919 and started its functioning.' Exact date published, so YYYY-MM-DD; both verifiers confirmed the same quote.",
+   "value": "1919-02-08",
+   "requested_value": "1919-02-08",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page (fetched) gives 'Address: Budhawarpeta , Opp: Govt. Regional Eye Hospital, Door.No.46-1-C, Kurnool – 518 002'; the bank's own notifications place it among DCCBs in the State of Andhra Pradesh. Both verifiers confirmed.",
+   "value": "Kurnool, Andhra Pradesh",
+   "requested_value": "Kurnool, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page (fetched) names the entity verbatim as 'The District Co-operative Central Bank Ltd., Kurnool'; consistent with packet alias 'THE DISTRICT COOPERATIVE CENTRAL BANK LTD KURNOOL'. Both verifiers confirmed.",
+   "value": "The District Co-operative Central Bank Ltd., Kurnool",
+   "requested_value": "The District Co-operative Central Bank Ltd., Kurnool",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's CEO timeline page directly: last row (Sl. 22) 'Smt K.Sivaleela Chief Executive Officer (FAC) 05.03.2026 Till date' — the current office-holder, listed in an additional-charge designation; public office-holder only. Both verifiers confirmed the same row.",
+   "value": "K. Sivaleela",
+   "requested_value": "K. Sivaleela",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a district co-operative central bank under the Andhra Pradesh Co-operative Societies Act, 1964 (tender notification on its site, fetched; about page describes the co-operative credit structure); enum value 'cooperative' matches. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
+  },
+  {
+   "at": "2026-12-30T07:30:15.037220+00:00",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own notification (fetched via about/tender pages in the bundle) records its DCCB functioning 'in terms of APCS Act,1964' in the State of Andhra Pradesh, so the state Registrar of Co-operative Societies is the registering authority under that Act; both verifiers confirmed and this matches the value already accepted for other Andhra Pradesh DCCBs.",
+   "value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ce7cabad",
+    "verifier_a": "verifiera-f5ea7d40",
+    "verifier_b": "verifierb-7b716d46",
+    "reviewer": "review-daaf0b74"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "17e111c0127468b8c034b8868651fe2e8a22d886e382d5f32dac1a8014811ce8",
+    "verifier-a": "80ca01976588c25dcfdb5bb5bcd0e67044369183626ae0c9f83fe6a8b9f39604",
+    "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
+    "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
+   }
   }
  ]
 }
