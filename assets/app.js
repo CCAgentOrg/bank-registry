@@ -1390,7 +1390,7 @@ function renderAbout() {
     <div class="card about">
       <h2>What this is not</h2>
       <p>Not a vulnerability scan, not an audit opinion, and not affiliated with RBI, IDRBT or the IBA. Findings are DNS observations, not proof a system is secure or insecure. If a number here is wrong, or a host state has changed, open an issue on the data repo — corrections are acknowledged in the record.</p>
-      <p class="about-links"><a href="https://cyber.cashlessconsumer.in/pages/bank-in-report.html">Read the .bank.in Security Audit →</a> · <a href="https://bankin-report.cashlessconsumer.in/">IDRBT registry investigation →</a> · <a href="https://github.com/CCAgentOrg/bank-registry">Source for this site →</a></p>
+      <p class="about-links"><a href="https://cyber.cashlessconsumer.in/pages/bank-in-report.html">Read the .bank.in Security Audit →</a> · <a href="https://bankin-report.cashlessconsumer.in/">IDRBT registry investigation →</a> · <a href="https://github.com/CCAgentOrg/bank-registry">Source for this site →</a> · <a href="about.html">About &amp; credits (support by Jarvislabs) →</a></p>
     </div>`;
 }
 

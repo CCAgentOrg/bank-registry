@@ -594,7 +594,7 @@ def main() -> int:
     <p class="table-hint">Swipe the table sideways for more columns →</p>
     {more}
   </section>
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census</a> · <a href="../?q={esc(d)}">search {esc(d)}</a> · <a href="../review.html">review queue</a></p>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census</a> · <a href="../?q={esc(d)}">search {esc(d)}</a> · <a href="../review.html">review queue</a> · <a href="../about.html">about</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
@@ -819,7 +819,7 @@ def build_index(banks, master, snapshot, incidents=None):
   <p class="ksub" id="ki-empty" hidden>No bank matched. Try a shorter name or the four-letter IFSC code (e.g. HDFC).</p>
   {''.join(sections)}
   {other_section}
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census explorer</a> · <a href="../?tab=bank">find your bank</a> · <a href="../review.html">review queue</a></p>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census explorer</a> · <a href="../?tab=bank">find your bank</a> · <a href="../review.html">review queue</a> · <a href="../about.html">about</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script>{js}</script>

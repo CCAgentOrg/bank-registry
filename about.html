@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About &amp; credits — bank.in Birth &amp; Death Registry</title>
+<meta name="description" content="About the .bank.in Birth &amp; Death Registry: who publishes it, how the daily census and bank profiles are built, credits, and the support from Jarvislabs that powers its agent pipeline.">
+<link rel="canonical" href="https://bankregistry.cashlessconsumer.in/about.html">
+<meta property="og:title" content="About &amp; credits — bank.in Birth &amp; Death Registry">
+<meta property="og:description" content="Who publishes the .bank.in registry, how it is built and verified, sources, and the support from Jarvislabs.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bankregistry.cashlessconsumer.in/about.html">
+<meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="https://bankregistry.cashlessconsumer.in/llms.txt">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Geist:wght@400;500;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="masthead">
+  <div class="running">
+    <span>Registry of Records · .bank.in</span>
+    <span>CashlessConsumer</span>
+    <span>About &amp; credits</span>
+  </div>
+  <div class="mh-inner">
+    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
+    <div>
+      <h1>About this <em>registry</em></h1>
+      <p class="mh-sub">Who publishes the .bank.in census, how every number is built and verified, who we credit — and the support that powers the agent pipeline.</p>
+      <p class="mh-meta"><a href="./">← Birth &amp; Death Registry</a> · <a href="?tab=bank">Find your bank</a> · <a href="bank/incidents/timeline.html">Cyber incidents timeline</a> · <a href="regulatory.html">RBI rules map</a> · <a href="review.html">Review → PR</a></p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+<section class="card">
+  <h2>What this is</h2>
+  <p class="card-sub">The <b>.bank.in Birth &amp; Death Registry</b> is a continuous public census of India's <code>.bank.in</code> namespace: every apex bank and every host ever seen, alive, silent or dead, with WHOIS registration dates, DNSSEC signing, lifecycle status, registrant, IFSC bank identity, email and web trust checks, bank profile facts, and the all-time public record of bank cyber incidents in India.</p>
+  <p class="card-sub">It is published by <b>CashlessConsumer</b>, an independent consumer advocacy collective working on digital payments and financial-services accountability. The site is static, has no backend, and every dataset is published as open JSON/CSV on the same origin. Snapshot <b class="js-snapshot"></b> · <a href="?tab=about">read the method tab</a> · <a href="regulatory.html">RBI rules map</a>.</p>
+</section>
+
+<section class="card">
+  <h2>How it is built</h2>
+  <p class="card-sub">A daily pipeline rebuilds the whole registry at 04:00 UTC (09:30 IST) and republishes it to GitHub Pages. Each stage is a stdlib Python script in the public repository:</p>
+  <ul>
+    <li><b>Census</b> — upstream WHOIS/delegation snapshots from <a href="https://github.com/captn3m0/bank.in" target="_blank" rel="noopener">captn3m0/bank.in</a> and the daily DNS/HTTPS probe ledger from <a href="https://github.com/CCAgentOrg/bank-in-domains" target="_blank" rel="noopener">CCAgentOrg/bank-in-domains</a> feed <code>build.py</code>, which writes the bank/host census, lifecycle states and <code>data/stats.json</code>.</li>
+    <li><b>Checks &amp; reports</b> — read-only DNS and HTTP/TLS probes produce DNSSEC, DMARC/SPF/DKIM/MTA-STS, HTTPS gap, test/UAT estate, hosting and security-header reports. No authentication is attempted, no payloads are sent, and no customer data is collected.</li>
+    <li><b>Bank identity</b> — the active-bank master joins RBI-listed and IFSC-directory banks to their <code>.bank.in</code> apexes; <a href="https://github.com/razorpay/ifsc" target="_blank" rel="noopener">razorpay/ifsc</a> supplies IFSC codes and branch coverage. Open match gaps are resolved through public pull requests on the <a href="review.html">Review → PR</a> page.</li>
+    <li><b>Bank profile facts</b> — reviewed fields (headquarters, establishment, ownership, leadership, co-op registration, DICGC cover, etc.) are researched by sealed scout/verifier/reviewer agents, checked against cited public sources, and written only by the deterministic applier. A source-freshness watch re-checks cited URLs hourly. See <a href="docs/bank-facts.md">docs/bank-facts.md</a>.</li>
+    <li><b>Bank Kundli &amp; incidents</b> — <code>build_lookup.py</code>, <code>build_kundli.py</code> and <code>build_incidents.py</code> produce the per-bank pages, the incident ledger and timeline, then exports, <code>llms.txt</code>, <code>llms-full.txt</code> and <code>sitemap.xml</code> are regenerated and the result committed.</li>
+  </ul>
+  <p class="card-sub">Data catalog: <a href="data/catalog.json"><code>data/catalog.json</code></a> maps every published file to its producer and cadence. Source code: <a href="https://github.com/CCAgentOrg/bank-registry">github.com/CCAgentOrg/bank-registry</a>.</p>
+</section>
+
+<section class="jl-card" aria-labelledby="jl-title">
+  <img class="jl-logo" src="assets/brand/jarvislabs-logo-dark.png" alt="Jarvislabs" height="32" width="229">
+  <p class="jl-kicker">Support</p>
+  <h2 id="jl-title">Support by Jarvislabs</h2>
+  <p><b>Jarvislabs</b> supports the bank-registry project. The registry's automated bank-facts pipeline — the scout, verifier and reviewer agents that research and cross-check a sourced profile for every active bank — runs on <b>Jarvislabs Token Factory</b> (<code>jarvislabs/deepseek-v4.1-flash-1214</code>), through OpenCode agents. The same inference backs the hourly source-freshness watch that re-verifies cited URLs. The batch takes up to 8 banks an hour with 3 parallel workers, so the 1,610-bank backlog is worked through in paced, resumable runs.</p>
+  <p>At this snapshot, <b id="jl-facts">…</b> banks carry reviewed, source-cited profile facts produced by that chain, published in <a href="data/bank-facts.json">data/bank-facts.json</a> and shown on every Bank Kundli.</p>
+  <div class="jl-stats" aria-label="Jarvislabs by the numbers">
+    <div class="jl-stat"><span class="n">27,000+</span><span class="l">AI developers</span></div>
+    <div class="jl-stat"><span class="n">50M+</span><span class="l">GPU hours served</span></div>
+    <div class="jl-stat"><span class="n">&lt;90s</span><span class="l">instance launch</span></div>
+  </div>
+  <p>Jarvislabs makes it simple and affordable to rent GPUs for AI, ML, and deep learning tasks — with products including <b>Token Factory</b>, <b>On-Demand VMs</b> and <b>Serverless</b>.</p>
+  <p class="jl-links"><a href="https://jarvislabs.ai/" target="_blank" rel="noopener">jarvislabs.ai →</a> <a href="https://jarvislabs.ai/products/token-factory" target="_blank" rel="noopener">Token Factory →</a> <a href="https://jarvislabs.ai/brand" target="_blank" rel="noopener">Jarvislabs brand guidelines →</a></p>
+  <p class="jl-fine">Jarvislabs is written as one word, capital J. Logo, colors and type used per the Jarvislabs brand guidelines; stats are Jarvislabs' approved figures.</p>
+</section>
+
+<section class="card">
+  <h2>Credits &amp; sources</h2>
+  <ul>
+    <li><b>Jarvislabs</b> — Token Factory inference support for the bank-facts and source-watch agent pipeline (<a href="https://jarvislabs.ai/" target="_blank" rel="noopener">jarvislabs.ai</a>).</li>
+    <li><b>CCAgentOrg/bank-in-domains</b> — daily DNS and HTTPS probe ledger (<a href="https://github.com/CCAgentOrg/bank-in-domains" target="_blank" rel="noopener">GitHub</a>).</li>
+    <li><b>captn3m0/bank.in</b> — WHOIS registry snapshots, live DNS checks and the passive hostname corpus (<a href="https://github.com/captn3m0/bank.in" target="_blank" rel="noopener">GitHub</a>).</li>
+    <li><b>razorpay/ifsc</b> — IFSC bank identity, branch records and state coverage (<a href="https://github.com/razorpay/ifsc" target="_blank" rel="noopener">GitHub</a>).</li>
+    <li><b>Primary records</b> — RBI circulars and directions, CERT-In directions, IDRBT registrar notices, exchange/SEBI filings, and published news reports cited on individual pages.</li>
+    <li><b>OpenCode</b> — the agent harness that runs the sealed scout/verifier/reviewer roles (<a href="https://opencode.ai/" target="_blank" rel="noopener">opencode.ai</a>).</li>
+  </ul>
+  <p class="card-sub">Full source lists for each dataset are in <a href="llms-full.txt">llms-full.txt</a> and <a href="data/catalog.json"><code>data/catalog.json</code></a>.</p>
+</section>
+
+<section class="card">
+  <h2>Corrections, reuse &amp; contact</h2>
+  <ul>
+    <li><b>Correct a record:</b> raise a change on the <a href="review.html">Review → PR</a> page or open an issue on <a href="https://github.com/CCAgentOrg/bank-registry/issues" target="_blank" rel="noopener">GitHub</a>. Every master decision lands as a public pull request.</li>
+    <li><b>Cite this work:</b> link the page or dataset URL and the snapshot date shown on every page. Machine-readable map: <a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a>.</li>
+    <li><b>Incident ledger editorial bar:</b> a leak-site listing is never treated as proof of a breach; statuses and verification levels are defined in <a href="?tab=about">About &amp; method</a> and <code>AGENTS.md</code>.</li>
+    <li><b>Privacy:</b> no accounts, no cookies, no personal data. Aggregate page visits are counted with self-hosted, cookieless GoatCounter.</li>
+  </ul>
+</section>
+</main>
+
+<script>
+(async () => {
+  try {
+    const [stats, facts] = await Promise.all([
+      fetch("data/stats.json").then((r) => r.json()),
+      fetch("data/bank-facts.json").then((r) => r.json()),
+    ]);
+    document.querySelectorAll(".js-snapshot").forEach((el) => (el.textContent = stats.snapshot));
+    const n = Object.keys((facts && facts.banks) || {}).length;
+    const el = document.getElementById("jl-facts");
+    if (el) el.textContent = n.toLocaleString("en-IN");
+  } catch (_) {}
+})();
+</script>
+<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
+<footer class="foot">
+  <p>Sources: <a href="https://github.com/CCAgentOrg/bank-in-domains">CCAgentOrg/bank-in-domains</a> daily probe ledger · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS registry + live DNS) · <a href="https://github.com/razorpay/ifsc">razorpay/ifsc</a> · support by <a href="https://jarvislabs.ai/" target="_blank" rel="noopener">Jarvislabs</a>.</p>
+  <p>Alive = resolves now or previously probed resolving · Silent = in the ever-seen corpus with no live address · Dead = probed resolving earlier, now answers with no address (NXDOMAIN or empty response) at the <span class="js-snapshot"></span> recheck. DNS has no death certificates; these are the closest thing.</p>
+  <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap</a> — machine-readable maps of this registry for AI assistants.</p>
+  <p>Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+</footer>
+</body>
+</html>

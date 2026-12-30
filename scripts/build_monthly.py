@@ -47,7 +47,7 @@ PAGE = """<!doctype html>
 <header class="khead"><a href="../">← bank.in Birth &amp; Death Registry</a><nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a></nav><span class="snap">Snapshot {snap}</span></header>
 <main class="kwrap">
 {body}
-<p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a></p>
+<p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a> · <a href="../about.html">about &amp; credits</a></p>
 <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
