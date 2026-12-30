@@ -24604,6 +24604,174 @@
     "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
     "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
    }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the packet apex hisardccb.bank.in, IFSC UTIB0HCCB01 shown in the site header/footer, and DCCB/Hisar anchors. I fetched the homepage: masthead reads 'THE HISAR CENTRAL CO-OPERATIVE BANK LTD, Railway Road, Hisar-125001'; GLEIF LEI 335800W7Q8B1O2IO8K23 (fetched) gives legalName 'THE HISAR CENTRAL CO-OPERATIVE BANK LTD.' with Railway Road, HISAR, IN-HR. Both verifiers confirm the same value with identity_ok.",
+   "value": "The Hisar Central Co-operative Bank Ltd.",
+   "requested_value": "The Hisar Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Field asks city and state; all sources place the registered office/head office in Hisar (Haryana). Homepage: 'With its registered office at Railway Road, Hisar-125001'; fetched Head Office directory: 'Head Office — DCCB Hisar, G.T. Sirsa Road, Hisar-125050'; GLEIF address city HISAR, region IN-HR, postal 125001. The two Hisar street addresses differ but the city/state value is unambiguous. Both verifiers confirm.",
+   "value": "Hisar, Haryana",
+   "requested_value": "Hisar, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The bank's own official website states two mutually exclusive incorporation facts. The homepage (fetched) says 'registered on 04.02.1926, began operations on 01.04.1926' with 'Founded 1926' / '100+ Years Active'; the Board page says '1926 Est. Year'. The About Us page (fetched, same site, same trust) says the bank 'came into existence in the year 2001 after bifurcation from The Hisar District Central Cooperative Bank Ltd. Hisar', 'Bank got registered on 29.03.2001 and started working w.e.f. 01.04.2001', with '2001 Established' and a registered Head Office at G.T. Sirsa Road, Hisar-125050 that matches the fetched Head Office directory — so it is not obviously a stray template artefact. GLEIF creationDate 1926-02-03 (fetched) merely mirrors the entity's own 1926 assertion and is entity-reported, not a registrar validation of incorporation date. Whether the 1926 society is this legal entity or its predecessor (the About Us narrative names a predecessor) must be settled by a human against the registration certificate / Haryana registrar record; the certificate image ('Bank Registration No. 001') was not read in this run. Both verifiers confirmed 1926 but each explicitly flagged the 2001 text; a hold is required for a human to resolve the conflict rather than accept on verifier consensus.",
+   "value": null,
+   "requested_value": "1926",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage: 'Committed to the cooperative philosophy of mutual benefit...'; fetched Act & Rules page lists the 'Haryana Co-operative Societies Act 1984', bylaws and registration certificate; GLEIF legal form and the packet category (dccb) are consistent with a registered co-operative society. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage footer carries the DICGC badge and text 'Your deposits are DICGC Insured'; fetched About Us page says deposits are 'secure, DICGC-insured'. Verifier B additionally cites the DICGC list of insured banks under the name variant 'Hissar District Central Co-Op. Bank Ltd.' (the district's sole DCCB). Both verifiers confirm at identity_ok, and I inspected the primary source myself.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Act & Rules page publishes the bank's registration certificate ('Bank Registration No. 001') alongside the 'Haryana Co-operative Societies Act 1984', the CCB Rules 1975 and bylaws, and the site footer links 'Co-Op Dept. Haryana' (rcsharyana.gov.in); the Haryana statute designates the Registrar of Co-operative Societies, Haryana as registering authority for a Haryana co-operative society. The registrar title is derived from the cited official documents rather than quoted verbatim, and rcsharyana.gov.in itself was unreachable to the agents. Both verifiers confirm the same value with identity_ok.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
+  },
+  {
+   "at": "2026-12-30T16:19:39.161209+00:00",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Act & Rules page lists the document 'Bank Registration No. 001' and shows a summary tile '001 Bank Reg. No.'; the linked certificate image was not read in this run. Both verifiers confirm the same value at identity_ok and cite the same two on-page statements.",
+   "value": "001",
+   "requested_value": "001",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d2e9f6ea",
+    "verifier_a": "verifiera-642f2f54",
+    "verifier_b": "verifierb-ead40958",
+    "reviewer": "review-8886a7d3"
+   },
+   "bundle": "2026-12-30-161315-batch",
+   "bundle_hashes": {
+    "scout": "c3b7f1676639ebc6b4dbe18c93b1b60f07a08eb9eac552ca335dd63fdbd8a1d4",
+    "verifier-a": "0709614a820956300f9b6c72c7ceff7d5f95dc1539bfa973aea3702d36821009",
+    "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
+    "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
+   }
   }
  ]
 }
