@@ -21801,6 +21801,174 @@
     "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
     "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
    }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page header reads 'This List has been updated as on December 21, 2026' and the P block lists 'Pilibhit District Co-Op Bank Ltd.,' between 'Pij People S Co-Operative Bank Ltd' and 'Pimpalgaon Merchants Co-Op Bank Ltd'. Entry matches the packet bank name and alias; both verifiers independently confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's own History page (https://dcbpilibhit.bank.in/about.php?id=19) on the packet apex: 'District Co-operative Bank Ltd., Pilibhit established in 1966 under the Uttar Pradesh Cooperative Societies Act.1965 and carrying on banking business under the Banking Regulation Act – 1949.' Year-only shape is correct; page publishes no day or month. Both verifiers confirm. Search leads pointing to 14/06/1966 (NAFSCOB / cooperatives.gov.in) were not fetched by any role and are not used.",
+   "value": "1966",
+   "requested_value": "1966",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched privacy-policy.php on the packet apex: 'Bank refers to District Co-Operative Bank Pilibhit, a body corporate constituted under Uttar Pradesh Cooperative Societies Act.1965 ... and having its Head office at Pilibhit including any branch / office thereof', and the History page states 15 branches in district Pilibhit with the head office there. State element follows from the UP Act and district. Both verifiers confirm.",
+   "value": "Pilibhit, Uttar Pradesh",
+   "requested_value": "Pilibhit, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same rendering appears verbatim in the fetched History page ('District Co-operative Bank Ltd., Pilibhit established in 1966 ...') and the privacy-policy definitions ('District Co-Operative Bank Pilibhit'), on the packet apex dcbpilibhit.bank.in. The 'Zila Sahkari Bank Ltd.' heading is an alternate style matching the packet alias, not a different entity or a former name. Both verifiers confirm.",
+   "value": "District Co-operative Bank Ltd., Pilibhit",
+   "requested_value": "District Co-operative Bank Ltd., Pilibhit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dcbpilibhit.bank.in/about.php?id=29: '1. श्री आशीष कुमार — सचिव/मुख्य कार्यपालक अधिकारी' (Secretary/Chief Executive Officer), and https://dcbpilibhit.bank.in/about.php?id=25 signed 'Thank you / Ashish Kumar / CEO'. Public office-holder only; the press variant 'Ashish Kumar Srivastava' is not used to alter the official name. Both verifiers confirm.",
+   "value": "Ashish Kumar",
+   "requested_value": "Ashish Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched History page states the bank is constituted under the Uttar Pradesh Cooperative Societies Act 1965 and lists the State Government, 76 PACS, 19 Salary Earner Societies, 18 Cooperative Unions and other societies as members; privacy-policy.php repeats the body-corporate wording. State membership does not make it 'government'; enum 'cooperative' is right. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
+  },
+  {
+   "at": "2026-12-30T04:56:15.965651+00:00",
+   "bank_id": "district-co-operative-bank-pilibhit",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Sources I inspected (History page and privacy-policy.php) state the bank is a body corporate constituted under the Uttar Pradesh Cooperative Societies Act, 1965, whose statutory registering authority is the Registrar of Co-operative Societies, Uttar Pradesh; the value is the authority under the cited Act, as both verifiers note. Both verifiers independently confirm the same value, so the independently-confirmed basis is within the bundle's confirmation count.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3989eb7b",
+    "verifier_a": "verifiera-14a5e32a",
+    "verifier_b": "verifierb-f80e0367",
+    "reviewer": "review-47f9c5cc"
+   },
+   "bundle": "2026-12-30-043018-batch",
+   "bundle_hashes": {
+    "scout": "6bed88ae1ab8844944fffee93ad68276e99e87eec1bb67bb9ddb83203fd40445",
+    "verifier-a": "403ab22ae036fd842a03ad01935b1247c58445c13a7d3ef8220fe23418b79ef0",
+    "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
+    "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
+   }
   }
  ]
 }
