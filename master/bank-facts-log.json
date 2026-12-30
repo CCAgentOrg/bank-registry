@@ -26823,6 +26823,174 @@
     "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
     "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
    }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks (page header 'This List has been updated as on December 21, 2026'), which carries 'Indore Premier Co-Operative Bank Ltd.,' under I, and the bank's head-office page ipc.bank.in, which heads the current-officers table 'इन्दौर प्रीमियर को-आपरेटिव बैंक लिमिटेड, इन्दौर'. Identity is tied by apex ipc.bank.in and the packet alias. Both Verifier A and Verifier B confirm the same value; the DICGC hyphen/capitalisation ('Co-Operative') is only an orthographic variant.",
+   "value": "Indore Premier Co-operative Bank Ltd.",
+   "requested_value": "Indore Premier Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of ipc.bank.in/your-bank and the head-office page shows the site footer 'IPC Bank Ltd. 24,Maharani Road, Street No-1, Post Box No.-34, Indore-452007, India' and the head-office page heading '... इन्दौर'. Indore is in Madhya Pradesh; the entity is the same ipc.bank.in bank (IFSC prefix IPCX). Both verifiers confirm independently.",
+   "value": "Indore, Madhya Pradesh",
+   "requested_value": "Indore, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's About page myself: 'इन्दौर प्रीमियर को-ऑपरेटिव बैंक लि- (आई-पी-सी-बैंक) 107 वें वर्ष में प्रवेश कर चुका है। यह बैंक 31 मार्च, 1916 को स्थापित होकर जून 1916 से प्रारंभ हुआ।' — verbatim support for 31 March 1916, consistent with the 107th-year statement. Both verifiers confirm. Noted caveat: the separate /your-bank page gives a 'पंजीकरण' (registration) dated 2.4.1912 under the name 'Provisional Cooperative Bank Ltd Central Provinces' and says the HQ later moved to Nagpur; that page also misspells the bank name ('प्रीमियम') and contradicts the About page's Indore 1916 founding, so it is a doubtful registration narrative rather than a direct contradiction of the published establishment date. The About page statement is the bank's own dated establishment claim.",
+   "value": "1916-03-31",
+   "requested_value": "1916-03-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of the About page shows 'इन्दौर प्रीमियर को-ऑपरेटिव बैंक लि- (आई-पी-सी-बैंक)' founded by the Holkar princely state for farmers' welfare as a co-operative bank, and the entity appears in DICGC's insured list among co-operative banks; the /your-bank page describes a co-operative society registered under the Co-operative Act 1912. No government/private/foreign/joint control indicated, so the enum value 'cooperative' fits.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the head-office (current officers) page: row 1 is 'श्री आलोक कुमार जैन | मुख्य कार्यपालन अधिकारी' (with ceo@ipcbank.co.in), and the 'बैंक के सचिव' incumbency table row 43 is 'श्री आलोक कुमार जैन मुख्य कार्यपालन अधिकारी | 24.08.23 | – |' (open-ended tenure, so currently in office). Transliteration आलोक कुमार जैन = Alok Kumar Jain. Both verifiers confirm; office-holder only, no other personal data recorded.",
+   "value": "Alok Kumar Jain",
+   "requested_value": "Alok Kumar Jain",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I read DICGC's List of Insured Banks page myself: it states 'This List has been updated as on December 21, 2026' and includes the entry 'Indore Premier Co-Operative Bank Ltd.,' in the I section, so deposit insurance is current. Both Verifier A and Verifier B confirm true, with identity tied to the packet alias and apex ipc.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
+  },
+  {
+   "at": "2026-12-30T17:24:03.849391+00:00",
+   "bank_id": "indore-premier-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers abstained and I found no source that names the registering authority. The only cited page, ipc.bank.in/your-bank, says only 'पंजीकरण दिनांक 2.4.1912 (को-आपेरटिव्ह एक्ट 1912, धारा (2) अंतर्गत) को Indore में' — it names the Co-operative Act 1912 and the town, not the Registrar of Co-operative Societies, Madhya Pradesh, so the claimed value is an inference rather than page text. That same page conflicts with the bank's About page (1912 registration under 'Provisional Cooperative Bank Ltd Central Provinces' and an HQ shift to Nagpur versus the 1916 Indore founding), so it is weak evidence. Neither verifier could confirm, and no registrar/commissioner record was fetched; hold for a fresh bundle using a state co-operative registrar source.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-8e15f013",
+    "verifier_a": "verifiera-0d3b1627",
+    "verifier_b": "verifierb-33ad9f43",
+    "reviewer": "review-56b2e1a2"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "f86fbbd6588f7805d542cf667ac84dcb7d976298e1bba393df05979d32aed5d6",
+    "verifier-a": "f143d235419dc5584f67699800369f90cba95f64b7122a03ee76c3c76950fea8",
+    "verifier-b": "faa03f04d6dcd9de3813ba6a43210d121f269d3cc20c618b5d1fe8cc44b4012c",
+    "review": "28e66f630533905d93e33ed9f005e3a425c4683b016c96a68c76d86fb39d80ba"
+   }
   }
  ]
 }
