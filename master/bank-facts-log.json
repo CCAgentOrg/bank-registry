@@ -23370,6 +23370,150 @@
     "verifier-b": "d585bb40febb79ce78bddc71613a97d41637be71f47b2175ed6276b2a1bdbef6",
     "review": "b7237206191435377ce2ca4bcd8d14606e4c9c0b911ae0221da66ce39e3c378a"
    }
+  },
+  {
+   "at": "2026-12-30T10:47:21.032560+00:00",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected https://www.dicgc.org.in/insured-banks myself: page header 'This List has been updated as on December 21, 2026' and the entry 'Farrukhabad District Co-Op. Bank Ltd.,' appears in the active 'List of Insured Banks' F block (between Faridkot and Fatehpur). Identity is fixed by the packet apex dcbfarrukhabad.bank.in and IFSC ICIC00FDCBL; both verifiers independently confirmed the same value with no reject or abstain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c576e770",
+    "verifier_a": "verifiera-ab592ed6",
+    "verifier_b": "verifierb-c2bfaf71",
+    "reviewer": "review-ac00e4f0"
+   },
+   "bundle": "2026-12-30-102415-batch",
+   "bundle_hashes": {
+    "scout": "a5fba0d2ff3935e0634c7f7b104ef2daca1b48ae36bd96c597edae4547c248ec",
+    "verifier-a": "77f291d8280e7067a8ff300e8e4022359ee51bc6d5aa08274dd5bd1fa4f7c235",
+    "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
+    "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
+   }
+  },
+  {
+   "at": "2026-12-30T10:47:21.032560+00:00",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the GLEIF LEI record 98450046C0FJ0D98U045 myself: legalName THE FARRUKHABAD DISTRICT COOPERATIVE BANK LIMITED, creationDate 1919-10-18T00:00:00Z, city FATEHGARH, region IN-UP, postcode 209625, status ACTIVE. The bank's own site confirms only the year ('The Bank commenced its Banking Business in the year 1919'); the exact day rests on the GLEIF creation date. Both verifiers fetched the same record and confirmed; no contest.",
+   "value": "1919-10-18",
+   "requested_value": "1919-10-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c576e770",
+    "verifier_a": "verifiera-ab592ed6",
+    "verifier_b": "verifierb-c2bfaf71",
+    "reviewer": "review-ac00e4f0"
+   },
+   "bundle": "2026-12-30-102415-batch",
+   "bundle_hashes": {
+    "scout": "a5fba0d2ff3935e0634c7f7b104ef2daca1b48ae36bd96c597edae4547c248ec",
+    "verifier-a": "77f291d8280e7067a8ff300e8e4022359ee51bc6d5aa08274dd5bd1fa4f7c235",
+    "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
+    "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
+   }
+  },
+  {
+   "at": "2026-12-30T10:47:21.032560+00:00",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record inspected by me gives headquartersAddress and legalAddress city FATEHGARH, region IN-UP (Uttar Pradesh), postal code 209625; the bank's own site states 'The Bank Head Office is located in District Farrukhabad, Fatehgarh'. Both sources and both verifiers agree; no reject.",
+   "value": "Fatehgarh, Uttar Pradesh",
+   "requested_value": "Fatehgarh, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c576e770",
+    "verifier_a": "verifiera-ab592ed6",
+    "verifier_b": "verifierb-c2bfaf71",
+    "reviewer": "review-ac00e4f0"
+   },
+   "bundle": "2026-12-30-102415-batch",
+   "bundle_hashes": {
+    "scout": "a5fba0d2ff3935e0634c7f7b104ef2daca1b48ae36bd96c597edae4547c248ec",
+    "verifier-a": "77f291d8280e7067a8ff300e8e4022359ee51bc6d5aa08274dd5bd1fa4f7c235",
+    "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
+    "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
+   }
+  },
+  {
+   "at": "2026-12-30T10:47:21.032560+00:00",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF legalName as fetched by me is 'THE FARRUKHABAD DISTRICT COOPERATIVE BANK LIMITED' (the Scout's title-case form is a case normalisation of the same string); GLEIF's otherName is a current TRADING_OR_OPERATING_NAME ('THE FARRUKHABAD DISTRICT CO-OPERATIVE BANK LTD'), not a former name. DICGC lists the same entity as 'Farrukhabad District Co-Op. Bank Ltd.'. Both verifiers confirmed; no reject.",
+   "value": "The Farrukhabad District Cooperative Bank Limited",
+   "requested_value": "The Farrukhabad District Cooperative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c576e770",
+    "verifier_a": "verifiera-ab592ed6",
+    "verifier_b": "verifierb-c2bfaf71",
+    "reviewer": "review-ac00e4f0"
+   },
+   "bundle": "2026-12-30-102415-batch",
+   "bundle_hashes": {
+    "scout": "a5fba0d2ff3935e0634c7f7b104ef2daca1b48ae36bd96c597edae4547c248ec",
+    "verifier-a": "77f291d8280e7067a8ff300e8e4022359ee51bc6d5aa08274dd5bd1fa4f7c235",
+    "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
+    "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
+   }
+  },
+  {
+   "at": "2026-12-30T10:47:21.032560+00:00",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category dccb; the bank's own site states it is 'registered under U.P.Co-Op. Societies Act 1965', and the GLEIF record I fetched gives legalForm id 8888 'Society/Club/Trust/AOP', i.e. a co-operative society rather than a company. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c576e770",
+    "verifier_a": "verifiera-ab592ed6",
+    "verifier_b": "verifierb-c2bfaf71",
+    "reviewer": "review-ac00e4f0"
+   },
+   "bundle": "2026-12-30-102415-batch",
+   "bundle_hashes": {
+    "scout": "a5fba0d2ff3935e0634c7f7b104ef2daca1b48ae36bd96c597edae4547c248ec",
+    "verifier-a": "77f291d8280e7067a8ff300e8e4022359ee51bc6d5aa08274dd5bd1fa4f7c235",
+    "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
+    "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
+   }
+  },
+  {
+   "at": "2026-12-30T10:47:21.032560+00:00",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own site (fetched by me) states 'The Farrukhabad District Co-Opreative Bank Ltd. Fatehgar, District Farrukhabad is registered under U.P.Co-Op. Societies Act 1965', and GLEIF places the entity in IN-UP. The literal authority string is a statutory derivation from the named Act (the registering authority under the U.P. Co-operative Societies Act 1965 is the Registrar of Co-operative Societies, Uttar Pradesh); it is not contradicted by any fetched source. Both verifiers flagged the same caveat yet confirmed the value, and neither rejected; accepted on that basis with the caveat recorded.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c576e770",
+    "verifier_a": "verifiera-ab592ed6",
+    "verifier_b": "verifierb-c2bfaf71",
+    "reviewer": "review-ac00e4f0"
+   },
+   "bundle": "2026-12-30-102415-batch",
+   "bundle_hashes": {
+    "scout": "a5fba0d2ff3935e0634c7f7b104ef2daca1b48ae36bd96c597edae4547c248ec",
+    "verifier-a": "77f291d8280e7067a8ff300e8e4022359ee51bc6d5aa08274dd5bd1fa4f7c235",
+    "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
+    "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
+   }
   }
  ]
 }
