@@ -25331,6 +25331,174 @@
     "verifier-b": "4da0ea388ef9f81ceef173c9fbf72797265a3d13d85fb4c47d7e349dffe6f0b1",
     "review": "d5ffebb9766803c58d2b16ea3a2d1b677ab2fddc034a8e280ca322bf590ecc19"
    }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed DICGC List of Insured Banks directly: page states 'This List has been updated as on December 21, 2026' and lists 'Gurgaon Central Co-Op. Bank Ltd.' in the G section; the bank's own site (footer/services) also states 'The Gurgaon Central Co-operative Bank Ltd. is registered with DICGC'. Both verifiers confirm on the same DICGC entry; identity tied by apex domain gurgaondccb.bank.in and matching legal name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched gurgaondccb.bank.in/page/history: 'The Gurgaon Central Cooperative Bank Ltd. At Gurgaon or known as GCCB Bank, Gurgaon was established in 1919', repeated as 'A Legacy of Trust Since 1919' and 'since its establishment in 1919'. Scout's flagged stray '1954' line was not present on the fetched homepage. Both verifiers confirm the 1919 year; year-only shape is valid.",
+   "value": "1919",
+   "requested_value": "1919",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "History page fetched directly: 'This bank is operating through it's Head Office at Civil Lines, Jail Road, Gurgaon, Haryana — 122001', and an 'Our Headquarters' block repeats Civil Lines, Jail Road, Gurgaon, Haryana 122001; homepage footer carries the same address. Both verifiers confirm; city/state matches claimed value.",
+   "value": "Gurgaon, Haryana",
+   "requested_value": "Gurgaon, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own official site footer reads 'Copyright © 2024 The Gurgaon Central Co-operative Bank Ltd' and the DICGC service link uses the same hyphenated form; History page body uses unhyphenated 'Cooperative' for the same entity. Both verifiers confirm the spelling, noting the minor hyphenation variant. Identity tied by apex domain and matching alias in packet.",
+   "value": "The Gurgaon Central Co-operative Bank Ltd.",
+   "requested_value": "The Gurgaon Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched gurgaondccb.bank.in homepage leadership block: 'Sh. Prashant Yadav' captioned 'General Manager' (listed alongside 'Sh. Narender Bhardwaj Chairman'), the executive head of this DCCB. Both verifiers confirm the name and note the designation is General Manager; public office-holder, in scope. Current as of 2026-12-30.",
+   "value": "Prashant Yadav",
+   "requested_value": "Prashant Yadav",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "History page: bank 'has grown as one of the leading bank in the State of Haryana in the co-operative sector' and is licensed by RBI as a District Central Co-operative Bank; packet category is dccb. Both verifiers confirm the 'cooperative' enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:29.099499+00:00",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched coop.haryana.gov.in directly: names 'Dr. Subhita Dhaka, Registrar, Co-operative Societies, Haryana' and states the Registrar under the Haryana Cooperative Societies Act, 1984 and Rules, 1989 is the authority for registration, regulation and supervision of cooperative societies; the bank's own History page places it as a co-operative bank with Head Office in Gurgaon, Haryana. Both verifiers confirm on the same statutory chain. Note the value rests on the jurisdiction chain rather than a bank-specific registration certificate, but the bank-specific jurisdiction is established by its own official page.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cb3fdabc",
+    "verifier_a": "verifiera-c06c9edf",
+    "verifier_b": "verifierb-ce6bab24",
+    "reviewer": "review-71c87d66"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "39d85d1a9533a992136bd48ce4eacaaf5b7cb219675173cf17fc29c570524209",
+    "verifier-a": "c56f474b5e40f17e98bbb33d95067e095c737edb37ef8405a92a1b2703862851",
+    "verifier-b": "a77b0b24779d5ed4f874bc9be94a1d0df160bfe426446393860e5604c977eba8",
+    "review": "2421fcfdf45e66fe67263a2c479e67968ce7ad579cda118df3eff2996cb53cd6"
+   }
   }
  ]
 }
