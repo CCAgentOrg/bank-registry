@@ -23922,6 +23922,150 @@
     "verifier-b": "caec309a80f059fdced01a2d6775dabc9a09521068e5ec01c859bfc3589adf03",
     "review": "944f3d769069d4c13374f5390ad5598067234d95afef8cbeff738ca457a2ad20"
    }
+  },
+  {
+   "at": "2026-12-30T16:09:54.927164+00:00",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dicgc.org.in/insured-banks myself: the list header reads 'This List has been updated as on December 21, 2026' and the H section contains 'Hardoi District Co-Operative Bank Ltd.,'. Both verifiers confirmed with identity_ok. The insurer's own active register directly supports the value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b075f404",
+    "verifier_a": "verifiera-60e438a0",
+    "verifier_b": "verifierb-8762f7a0",
+    "reviewer": "review-e85c6ccb"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "f6fe2a9050708665c4cb3e4af865d9c4b38f5921b4a2d1eff0ff3c797c0b5d00",
+    "verifier-a": "55d9a043df7dfa8ed0155e6306ab0b8b840db20aece36d22d97eaea9668c4d3f",
+    "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
+    "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:54.927164+00:00",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched GLEIF LEI record 984500DDBB3V0D8E3D28: legalName HARDOI DISTRICT CO OP BANK LTD, headquarters Civil Line, Hardoi, IN-UP 241001, creationDate 1964-06-17T00:00:00Z, status ACTIVE. Both verifiers confirmed with identity_ok. I also fetched the bank's History page (about.php?id=29) and confirmed the competing '1920' claim is verbatim text about 'Roorkee Co-Operative Bank' in District Haridwar, so it is not a statement about this bank and is not a real conflict. Caveat noted in notes: the LEI record is PARTIALLY_CORROBORATED and its registeredAt is a GST/PAN authority, so the date is entity-creation metadata; it is consistent with the DCCB registration date lead (17/06/1964) recorded by the Scout but not fetchable in this run.",
+   "value": "1964-06-17",
+   "requested_value": "1964-06-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b075f404",
+    "verifier_a": "verifiera-60e438a0",
+    "verifier_b": "verifierb-8762f7a0",
+    "reviewer": "review-e85c6ccb"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "f6fe2a9050708665c4cb3e4af865d9c4b38f5921b4a2d1eff0ff3c797c0b5d00",
+    "verifier-a": "55d9a043df7dfa8ed0155e6306ab0b8b840db20aece36d22d97eaea9668c4d3f",
+    "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
+    "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:54.927164+00:00",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI press release 2026-2027/1663 (7 Dec 2026), order dated 2 Dec 2026: 'Hardoi District Co-operative Bank Ltd., Hardoi, Uttar Pradesh (the bank)'. GLEIF address gives city HARDOI, region IN-UP, postal code 241001; the bank's own site footer (about.php?id=34) gives 'New Civil Line, Hardoi, UP - 241001'. Both verifiers confirmed. Identity is tied by the apex domain, IFSC UPCB00HDCBL and RBI licence DGBS.LK.44 (DGCB)/2016 shown on the same site.",
+   "value": "Hardoi, Uttar Pradesh",
+   "requested_value": "Hardoi, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b075f404",
+    "verifier_a": "verifiera-60e438a0",
+    "verifier_b": "verifierb-8762f7a0",
+    "reviewer": "review-e85c6ccb"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "f6fe2a9050708665c4cb3e4af865d9c4b38f5921b4a2d1eff0ff3c797c0b5d00",
+    "verifier-a": "55d9a043df7dfa8ed0155e6306ab0b8b840db20aece36d22d97eaea9668c4d3f",
+    "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
+    "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:54.927164+00:00",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched RBI press release 2026-2027/1663 names the entity 'Hardoi District Co-operative Bank Ltd.'. GLEIF carries the same entity as 'HARDOI DISTRICT CO OP BANK LTD' with other name 'HARDOI DISTRICT CO-OPERATIVE BANK LIMITED'; the website trades as 'Zila Sehkari Bank Ltd. Hardoi'. The Scout value is the RBI form, differing from GLEIF only in casing/abbreviation. Both verifiers confirmed.",
+   "value": "Hardoi District Co-operative Bank Ltd.",
+   "requested_value": "Hardoi District Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b075f404",
+    "verifier_a": "verifiera-60e438a0",
+    "verifier_b": "verifierb-8762f7a0",
+    "reviewer": "review-e85c6ccb"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "f6fe2a9050708665c4cb3e4af865d9c4b38f5921b4a2d1eff0ff3c797c0b5d00",
+    "verifier-a": "55d9a043df7dfa8ed0155e6306ab0b8b840db20aece36d22d97eaea9668c4d3f",
+    "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
+    "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:54.927164+00:00",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://hdcbhardoi.bank.in/about.php?id=34 (Bank HO Staff): row 1 reads 'Mrs. Vishakha Gautam | Secretary / Chief Executive Officer | ceo@hdcbhardoi.in'. The same page carries the identity anchors IFSC UPCB00HDCBL and RBI Licence DGBS.LK.44 (DGCB)/2016. Both verifiers confirmed and both flagged the GM/CEO message page (FY 2022-23) as stale; the staff table is the current office-holder listing. Public office-holder only, within contract scope.",
+   "value": "Vishakha Gautam",
+   "requested_value": "Vishakha Gautam",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b075f404",
+    "verifier_a": "verifiera-60e438a0",
+    "verifier_b": "verifierb-8762f7a0",
+    "reviewer": "review-e85c6ccb"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "f6fe2a9050708665c4cb3e4af865d9c4b38f5921b4a2d1eff0ff3c797c0b5d00",
+    "verifier-a": "55d9a043df7dfa8ed0155e6306ab0b8b840db20aece36d22d97eaea9668c4d3f",
+    "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
+    "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:54.927164+00:00",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched GLEIF record shows legalForm id 2DVA and jurisdiction IN for the Hardoi entity; the DICGC insured-banks entry and the RBI order both treat it as a co-operative bank, and packet category is dccb. Both verifiers confirmed. No source suggests government, private, foreign or joint control.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b075f404",
+    "verifier_a": "verifiera-60e438a0",
+    "verifier_b": "verifierb-8762f7a0",
+    "reviewer": "review-e85c6ccb"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "f6fe2a9050708665c4cb3e4af865d9c4b38f5921b4a2d1eff0ff3c797c0b5d00",
+    "verifier-a": "55d9a043df7dfa8ed0155e6306ab0b8b840db20aece36d22d97eaea9668c4d3f",
+    "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
+    "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
+   }
   }
  ]
 }
