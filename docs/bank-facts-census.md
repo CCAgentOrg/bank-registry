@@ -1,6 +1,6 @@
 # Bank profile facts — census
 
-Generated from the local registry on **2026-12-29** by `python3 scripts/fact_ops.py census`. Do not hand-edit.
+Generated from the local registry on **2026-12-30** by `python3 scripts/fact_ops.py census`. Do not hand-edit.
 
 The profile-facts store supplements the existing contact and legal stores; it does not duplicate them.
 
@@ -14,27 +14,27 @@ The profile-facts store supplements the existing contact and legal stores; it do
 
 ## Reviewed profile facts
 
-- Canonical facts accepted: **850** across **117** banks.
+- Canonical facts accepted: **856** across **118** banks.
 - Facts past their review date (stale): **0**.
 
 | Field | Required banks | Accepted | Stale | Missing required | Coverage |
 |---|---:|---:|---:|---:|---:|
-| Legal name (`legal_name`) | 1607 | 117 | 0 | 1490 | 7.3% |
-| Established (`established`) | 1607 | 113 | 0 | 1494 | 7.0% |
-| Headquarters (`headquarters`) | 1607 | 117 | 0 | 1490 | 7.3% |
-| Ownership (`ownership`) | 1607 | 117 | 0 | 1490 | 7.3% |
+| Legal name (`legal_name`) | 1607 | 118 | 0 | 1489 | 7.3% |
+| Established (`established`) | 1607 | 114 | 0 | 1493 | 7.1% |
+| Headquarters (`headquarters`) | 1607 | 118 | 0 | 1489 | 7.3% |
+| Ownership (`ownership`) | 1607 | 118 | 0 | 1489 | 7.3% |
 | Parent / sponsor (`parent_or_sponsor`) | 72 | 64 | 0 | 28 | 4.0% |
-| MD / CEO (`md_ceo`) | 1607 | 106 | 0 | 1501 | 6.6% |
+| MD / CEO (`md_ceo`) | 1607 | 107 | 0 | 1500 | 6.7% |
 | Registration number (`registration_number`) | 1483 | 11 | 0 | 1472 | 0.7% |
 | Registration authority (`registration_authority`) | 1483 | 26 | 0 | 1457 | 1.8% |
-| DICGC insured (`dicgc_insured`) | 1607 | 116 | 0 | 1491 | 7.2% |
+| DICGC insured (`dicgc_insured`) | 1607 | 117 | 0 | 1490 | 7.3% |
 | Former names (`former_names`) | 0 | 63 | 0 | 0 | 3.9% |
 
 ## By category
 
 | Category | Banks | Missing required field-instances | Accepted | Stale |
 |---|---:|---:|---:|---:|
-| dccb | 332 | 2443 | 221 | 0 |
+| dccb | 332 | 2437 | 227 | 0 |
 | foreign | 44 | 40 | 297 | 0 |
 | lab | 2 | 0 | 12 | 0 |
 | pb | 5 | 6 | 30 | 0 |

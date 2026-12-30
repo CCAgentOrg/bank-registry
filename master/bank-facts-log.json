@@ -21077,6 +21077,174 @@
     "verifier-b": "1b8e0326be8034fc234e363331d7e11ac133534468f35b15d0b3fb2a9110307d",
     "review": "98752f0d3cf9255f2a9b5c3ccddf782ffed2052688085117e6dade51245bc10e"
    }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page directly; it states 'This List has been updated as on December 21, 2026' and carries the entry 'The District Co Op Central Bank Ltd. Eluru. Visakhapattanam' in the T block. Identity is tied to this DCCB, not the separate Eluru Co-operative Urban Bank; distinct entries exist for the Kakinada and Vizianagaram DCCBs. Both verifiers confirmed the same value from the same official register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://elurudccb.bank.in/about/ myself: the text reads 'The District Cooperative Central Bank Ltd., Eluru was registered on 18-11-1918 and commenced its business from 30-11-1918.' The exact registration date is published on the bank's official site (apex anchor elurudccb.bank.in); both verifiers confirmed the same date, and the claimed precision matches the published date.",
+   "value": "1918-11-18",
+   "requested_value": "1918-11-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The About page I fetched carries the bank's site-wide contact block: 'The District Cooperative Central Bank ltd., Eluru, Near over Bridge , Panuganti Vari Street, R.R.Pet, Eluru, Andhra Pradesh-534002', and the same About page states the area of operation is West Godavari District. City and state are directly published; both verifiers confirmed the same value.",
+   "value": "Eluru, Andhra Pradesh",
+   "requested_value": "Eluru, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the RBI press release (Id=3855, dated 10/11/2025, order dated November 06, 2025) which names 'The District Co-operative Central Bank Limited, Eluru, Andhra Pradesh (the bank)'; the claimed value is that legal name with the state descriptor dropped. The bank's own About page uses the 'Ltd.' form. Both verifiers confirmed the value. Scout's as_of '2026-11-10' looks like a typo for the release date 2025-11-10; the value itself is supported and unchanged.",
+   "value": "The District Co-operative Central Bank Limited, Eluru",
+   "requested_value": "The District Co-operative Central Bank Limited, Eluru",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://elurudccb.bank.in/senior-officers-list/ and row 1 reads 'P SIMHACHALAM | C.E.O.' on the bank's official site; the site contact block gives ceo.elr@elurudccb.com, corroborating the CEO office. Both verifiers confirmed the same office-holder from the same page. The page is undated (footer copyright 2024), so this stays on the field's 365-day TTL and will be re-checked at refresh.",
+   "value": "P Simhachalam",
+   "requested_value": "P Simhachalam",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The About page I fetched describes the bank as a district central co-operative bank with '262 PACS ... and other 410 Cooperative Societies ... affiliated to the Bank' and '8 PADBs were merged with DCCB Eluru', i.e. member-owned co-operative societies; the packet category is dccb and the DICGC register lists it as a central co-operative bank. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
+  },
+  {
+   "at": "2026-12-30T02:36:06.979670+00:00",
+   "bank_id": "district-central-co-operative-bank-elluru",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Held because no fetched source supports the exact claimed value. I fetched the bank's About page and Loaning Scheme page myself: the About page confirms only that the bank 'was registered on 18-11-1918' (no registering authority named), and the Loaning Scheme quotation reads 'as per the guidelines recommendation, instructions of RBI, NABARD and Registrar of Co-operative Societies' - a generic statutory reference in a lending context, not a statement that the Registrar of Co-operative Societies of Andhra Pradesh registered this bank. The 'Andhra Pradesh' qualifier is inferred from the registered office location. Verifier A abstained on exactly this ground and Verifier B confirmed only with the same caveat, so this is inference, not published record. Needs a state Registrar of Co-operative Societies / AP co-operative department record or the bank's registration certificate, which should be researched in a fresh bundle.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-390e63da",
+    "verifier_a": "verifiera-978ba83a",
+    "verifier_b": "verifierb-ebae7892",
+    "reviewer": "review-cee4c8ad"
+   },
+   "bundle": "2026-12-30-020146-batch",
+   "bundle_hashes": {
+    "scout": "86d22d4ef335c90f217d73f973729d3d0d006a001892527e918d40d808555cb1",
+    "verifier-a": "19576e03d3e8a3cf2ec359d021406cff627eaf3ad8c95ef3b4710c0b9e1627c9",
+    "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
+    "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
+   }
   }
  ]
 }
