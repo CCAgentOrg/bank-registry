@@ -29535,6 +29535,198 @@
     "verifier-b": "f93fadaad4a3522f37515352c9b7299b123fd34a128dcd4e39b5a74f320abf08",
     "review": "d428d28350b6887eb4b84da9e80dce4b1a5ed3fb8292ef171190ba3acbf6046e"
    }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks in this run: header reads 'This List has been updated as on December 21, 2026' and the entry 'Jilla Sah. Kendriya Bank Mydt Jagdalpur' appears in the J-section among Chhattisgarh DCCBs (Bilaspur, Durg, Rajnandgaon, Ambikapur, Raipur). Both verifiers independently confirmed; identity tied to packet apex dccbjagdalpur.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Wayback capture (2017-09-04) of the Chhattisgarh Registrar's Bastar district registration report: header names 'पंजीयक सहकारी संस्थाएं छत्तीसगढ़ / सहकारिता विभाग छत्तीसगढ़ शासन', row 1 is 'जिला सहकारी केन्द़ीय बैंक मर्या0 जगदलपुर' with 'सोसाईटी पंजीयन दिनांक' 09/07/1949, phone 07782228156, status कार्यशील, structure केन्द्रीय. The phone matches the bank's own contact page (CEO 07782-228156), tying the row to this bank. Both verifiers confirmed the same value.",
+   "value": "1949-07-09",
+   "requested_value": "1949-07-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbjagdalpur.bank.in/contact_us.php (the packet apex): address 'Near Jhankar Talkies, Civil Line (Kewramunda) Ward, Jagdalpur, Bastar, Chhattisgarh, Pin: 494001' with @dccbjagdalpur.bank.in emails. Both verifiers confirmed the same value.",
+   "value": "Jagdalpur, Chhattisgarh",
+   "requested_value": "Jagdalpur, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's contact page, which heads the page 'JILA SAHAKARI KENDRIYA BANK MARYADIT, JAGDALPUR'; the DICGC insured list carries the same entity as 'Jilla Sah. Kendriya Bank Mydt Jagdalpur' and the Registrar's report renders it as 'जिला सहकारी केन्द़ीय बैंक मर्या0 जगदलपुर'. Both verifiers confirmed the same value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Jagdalpur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Jagdalpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbjagdalpur.bank.in/management.php: under 'CHIEF EXECUTIVE OFFICER (CEO)' it lists 'श्री कुंवर सिंह ध्रुव, मुख्य कार्यपालन अधिकारी, जिला सहकारी केन्द्रीय बैंक मर्यादित, जगदलपुर', phone 07782-228156 matching the contact page. The same page names Shri Dinesh Kashyap as Chairman, indicating current content. Value is the standard transliteration of the Devanagari name on the official page; both verifiers confirmed the same value.",
+   "value": "Kunwar Singh Dhruv",
+   "requested_value": "Kunwar Singh Dhruv",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered co-operative society: the Registrar's Bastar report (fetched in this run) records it as a registered society with structure 'केन्द्रीय' and the name carries 'मर्यादित' (Maryadit); the DICGC and packet category place it as a District Central Co-operative Bank. Enum value 'cooperative' fits. Both verifiers confirmed the same value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The registry report I fetched carries the banner 'पंजीयक सहकारी संस्थाएं छत्तीसगढ़ / सहकारिता विभाग छत्तीसगढ़ शासन / सहकारी संस्थाओं के सदस्य का पंजीयन मॉड्यूल', i.e. the Office of the Registrar of Cooperative Societies, Chhattisgarh, as the registering authority for the Bastar district rows. Both verifiers confirmed the same value.",
+   "value": "Registrar of Cooperative Societies, Chhattisgarh",
+   "requested_value": "Registrar of Cooperative Societies, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
+  },
+  {
+   "at": "2026-12-30T20:28:27.230745+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "In the fetched Registrar report row 1 ('जिला सहकारी केन्द़ीय बैंक मर्या0 जगदलपुर') the value 05 sits between the email column and the registration date 09/07/1949, under the column header 'सोसाईटी पंजीयन क्र.'; the row's phone 07782228156 matches the bank's own site, tying the row to this bank. Both verifiers confirmed the same value.",
+   "value": "05",
+   "requested_value": "05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-432a435f",
+    "verifier_a": "verifiera-bbd6d776",
+    "verifier_b": "verifierb-cc1dee27",
+    "reviewer": "review-a3628ecc"
+   },
+   "bundle": "2026-12-30-202051-batch",
+   "bundle_hashes": {
+    "scout": "df9ec48ec196da47660f4fff658e0d1585df00871ea6faa457c57b9dd08735f5",
+    "verifier-a": "0909e50be0d62da408ba5dbb9378940a806ab25b42a3e4678a91df30c2e19519",
+    "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
+    "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
+   }
   }
  ]
 }
