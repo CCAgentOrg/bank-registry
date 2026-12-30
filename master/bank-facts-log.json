@@ -31847,6 +31847,202 @@
     "verifier-b": "54b6b0d551498b009618aa89652e9a4e9cde3972538c86bda41f977b0596cda1",
     "review": "2a43f62ee5ec51ab1f536f74d7d9bcfd08b6e4fa87b4cffef8e5d88c0c1d4be8"
    }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Reviewer fetched DICGC's List of Insured Banks (updated 2026-12-21) directly: it contains \"Jila Sah. Kendriya Bank Mydt. Hoshangabad,\" and no separate Narmadapuram entry. Identity link is sound: GLEIF LEI 335800POE8UQC811CY03 records PREVIOUS_LEGAL_NAME \"JILA SAHAKARI KENDRIYA BANK MARYADIT, HOSHANGABAD\" and legal name change effective 2026-03-05, matching the packet alias.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Reviewer fetched the official site bundle jskbnarmadapuram.bank.in/assets/index-CIQLFUoo.js and found the facts strip {id:\"f1\",label:\"स्थापना\",value:\"15.05.1910\"} (DD.MM.YYYY = 1910-05-15); GLEIF creationDate 1910-05-14T18:30:00Z is the same date in IST.",
+   "value": "1910-05-15",
+   "requested_value": "1910-05-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Reviewer fetched GLEIF LEI 335800POE8UQC811CY03: otherNames = [{\"name\":\"JILA SAHAKARI KENDRIYA BANK MARYADIT, HOSHANGABAD\",\"type\":\"PREVIOUS_LEGAL_NAME\"}] with a CHANGE_LEGAL_NAME event effective 2026-03-05; DICGC's current list and the packet alias corroborate.",
+   "value": [
+    "Jila Sahakari Kendriya Bank Maryadit, Hoshangabad"
+   ],
+   "requested_value": [
+    "Jila Sahakari Kendriya Bank Maryadit, Hoshangabad"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Reviewer fetched GLEIF LEI 335800POE8UQC811CY03: headquartersAddress city NARMADAPURAM, region IN-MP, postalCode 461001; the official site branch table lists Head Office at \"Infront of Nehru Park Civil Lines Road Narmadapuram\" (IFSC CBIN0MPDCAN).",
+   "value": "Narmadapuram, Madhya Pradesh",
+   "requested_value": "Narmadapuram, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Reviewer fetched GLEIF LEI 335800POE8UQC811CY03: legalName \"JILA SAHAKARI KENDRIYA BANK MARYADIT NARMADAPURAM\"; the official site names the bank \"जिला सहकारी केंद्रीय बैंक मर्यादित, नर्मदापुरम\". Matches the packet alias; only casing differs.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit Narmadapuram",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit Narmadapuram",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejects and Verifier A confirms: a verifier reject is a hard block. The reject is not a wrong-bank misunderstanding but a provenance objection, and the reviewer's own spot-check substantiates it: the Narmadapuram bundle's footer carries the exact same management block as Vidisha DCCB (jskbvidisha.bank.in) — \"अध्यक्ष महोदय\" with a \"-\" dash plus \"मुख्य कार्यपालन अधिकारी / Vinay Prakash Singh\" — so the footer text appears copied from another bank's site and is not reliable bank-specific evidence of this bank's CEO. A fresh bundle or human check against a bank-specific/official record is needed.",
+   "value": null,
+   "requested_value": "Vinay Prakash Singh",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The official site bundle states the bank is \"एक अग्रणी सहकारी वित्तीय संस्था\" (a cooperative financial institution), it is a District Central Cooperative Bank (category dccb, name includes \"Maryadit\"), and it is listed in DICGC's insured-banks list.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
+  },
+  {
+   "at": "2026-12-30T22:26:55.355586+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-hoshangabad",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A abstained; Verifier B's confirm rests on generic sources, not a bank-specific record: the MP Co-operative Societies Act 1960, an SC judgment concerning MP Rajya Sahakari Bank, and the LEI address showing only \"IN-MP\". The reviewer's GLEIF fetch shows only LEI validation authority RA000754 with registeredAs 23AAAJJ0267C1ZT (a PAN-format identifier), not a cooperative society registration. A peer MP DCCB founded in the same era (Damoh, established 1911) records \"Registrar of Co-operative Societies, Central Provinces and Berar\" as its registering authority, so naming the post-1956 Madhya Pradesh registrar for this 1910 society is an unverified inference. No fetched source names this bank's registering authority; held for research/human.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-d279fea4",
+    "verifier_a": "verifiera-1e159c1e",
+    "verifier_b": "verifierb-3c7163eb",
+    "reviewer": "review-0d9a0c47"
+   },
+   "bundle": "2026-12-30-221122-batch",
+   "bundle_hashes": {
+    "scout": "dcc573ec861fe5b8281f365d3f2c28d5ff19434ad929ef80888f4e5b273c16c5",
+    "verifier-a": "3e5cc3df0b311bf33d38b6df58a86ddeabf6c368cb9c4162d29bbd0267b5aece",
+    "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
+    "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
+   }
   }
  ]
 }
