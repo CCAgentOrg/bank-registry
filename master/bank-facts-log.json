@@ -26679,6 +26679,150 @@
     "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
     "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
    }
+  },
+  {
+   "at": "2026-12-30T17:16:27.511658+00:00",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself; the page states 'This List has been updated as on December 21, 2026' and the J block contains 'Jalna District Central Co-Op. Bank Ltd.,' between Jalgaon Peoples and Jalna Peoples Co-Operative Bank. Both verifiers independently confirmed the same value; identity is tied by name and Maharashtra location. Scout, both verifiers and this Reviewer inspected the source.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18e9ecfe",
+    "verifier_a": "verifiera-a18ec313",
+    "verifier_b": "verifierb-2ac0b418",
+    "reviewer": "review-5bed740f"
+   },
+   "bundle": "2026-12-30-170544-batch",
+   "bundle_hashes": {
+    "scout": "f46230820b84d0712862b99635984b67864d22b71a78dc7dea0b1587d065e41f",
+    "verifier-a": "e7743a6444109147d256834d5b77ae85eacaeb1bfcdb92d6a020580c32ea7f5e",
+    "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
+    "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
+   }
+  },
+  {
+   "at": "2026-12-30T17:16:27.511658+00:00",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://jalnadcc.bank.in/history.php directly; the Marathi text states the Jalna district central co-operative bank was created on ०१/०७/१९८३ by division (विभाजन) of the Aurangabad district central co-operative bank, giving 1983-07-01. The bank was created by bifurcation, not by renaming (see former_names note). Both verifiers confirmed with the same date.",
+   "value": "1983-07-01",
+   "requested_value": "1983-07-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18e9ecfe",
+    "verifier_a": "verifiera-a18ec313",
+    "verifier_b": "verifierb-2ac0b418",
+    "reviewer": "review-5bed740f"
+   },
+   "bundle": "2026-12-30-170544-batch",
+   "bundle_hashes": {
+    "scout": "f46230820b84d0712862b99635984b67864d22b71a78dc7dea0b1587d065e41f",
+    "verifier-a": "e7743a6444109147d256834d5b77ae85eacaeb1bfcdb92d6a020580c32ea7f5e",
+    "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
+    "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
+   }
+  },
+  {
+   "at": "2026-12-30T17:16:27.511658+00:00",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official history page says 'जालना येथे बँकेचे मुख्यालय कार्यरत आहे'; official contact page gives 'दि जालना जिल्हा मध्यवर्ती सहकारी बँक लि., संतोषी माता रोड, जालना - ४३१२०३'; I also fetched the Jalna district administration page, which lists 'Santoshi Mata Road, Jalna - 431203'. RBI's press release names the bank as in Maharashtra. Both verifiers confirmed.",
+   "value": "Jalna, Maharashtra",
+   "requested_value": "Jalna, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18e9ecfe",
+    "verifier_a": "verifiera-a18ec313",
+    "verifier_b": "verifierb-2ac0b418",
+    "reviewer": "review-5bed740f"
+   },
+   "bundle": "2026-12-30-170544-batch",
+   "bundle_hashes": {
+    "scout": "f46230820b84d0712862b99635984b67864d22b71a78dc7dea0b1587d065e41f",
+    "verifier-a": "e7743a6444109147d256834d5b77ae85eacaeb1bfcdb92d6a020580c32ea7f5e",
+    "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
+    "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
+   }
+  },
+  {
+   "at": "2026-12-30T17:16:27.511658+00:00",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Jalna district administration public-utility page fetched in this review is titled 'The Jalna District Central Cooperative Bank Ltd'; the bank's own site and email/contact page use 'दि जालना जिल्हा मध्यवर्ती सहकारी बँक लि.' where 'दि' renders the leading 'The'; RBI's penalty order uses 'Jalna District Central Co-operative Bank Ltd., Maharashtra'. The claimed string is the standard legal rendering; only orthographic variation in hyphenation of 'Co-operative' and the leading article exists across official sources, and the packet alias already records the un-hyphenated form. Both verifiers reached the same value after the same analysis.",
+   "value": "The Jalna District Central Co-operative Bank Ltd.",
+   "requested_value": "The Jalna District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18e9ecfe",
+    "verifier_a": "verifiera-a18ec313",
+    "verifier_b": "verifierb-2ac0b418",
+    "reviewer": "review-5bed740f"
+   },
+   "bundle": "2026-12-30-170544-batch",
+   "bundle_hashes": {
+    "scout": "f46230820b84d0712862b99635984b67864d22b71a78dc7dea0b1587d065e41f",
+    "verifier-a": "e7743a6444109147d256834d5b77ae85eacaeb1bfcdb92d6a020580c32ea7f5e",
+    "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
+    "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
+   }
+  },
+  {
+   "at": "2026-12-30T17:16:27.511658+00:00",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://jalnadcc.bank.in/management.php: the board page lists 'श्री. आशुतोष जे. देशमुख  कार्यकारी संचालक' alongside the Chairman, Vice-Chairman, directors and managerial staff. कार्यकारी संचालक (Executive Director) is the executive head of a DCCB and is the only executive office-holder listed, which fits the field's intent (chief executive / office-holder only). Transliteration 'Ashutosh J. Deshmukh' is the direct reading of आशुतोष जे. देशमुख. Both verifiers confirmed the same value and the same reading.",
+   "value": "Ashutosh J. Deshmukh",
+   "requested_value": "Ashutosh J. Deshmukh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18e9ecfe",
+    "verifier_a": "verifiera-a18ec313",
+    "verifier_b": "verifierb-2ac0b418",
+    "reviewer": "review-5bed740f"
+   },
+   "bundle": "2026-12-30-170544-batch",
+   "bundle_hashes": {
+    "scout": "f46230820b84d0712862b99635984b67864d22b71a78dc7dea0b1587d065e41f",
+    "verifier-a": "e7743a6444109147d256834d5b77ae85eacaeb1bfcdb92d6a020580c32ea7f5e",
+    "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
+    "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
+   }
+  },
+  {
+   "at": "2026-12-30T17:16:27.511658+00:00",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own site names it 'दि जालना जिल्हा मध्यवर्ती सहकारी बँक लि.' (सहकारी = co-operative); the DICGC insured-banks list I fetched places it among co-operative banks; packet category is dccb and the RBI penal order is under the Banking Regulation Act's co-operative-bank provision. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18e9ecfe",
+    "verifier_a": "verifiera-a18ec313",
+    "verifier_b": "verifierb-2ac0b418",
+    "reviewer": "review-5bed740f"
+   },
+   "bundle": "2026-12-30-170544-batch",
+   "bundle_hashes": {
+    "scout": "f46230820b84d0712862b99635984b67864d22b71a78dc7dea0b1587d065e41f",
+    "verifier-a": "e7743a6444109147d256834d5b77ae85eacaeb1bfcdb92d6a020580c32ea7f5e",
+    "verifier-b": "425e1492b660cc381dd5a6b1f5ae3dcf2a8f0d2a8153c86770ccbaf7898de175",
+    "review": "e9e6f69abfba21982443e80db2e63de20598424eb6040df2dc8e30f03404caff"
+   }
   }
  ]
 }
