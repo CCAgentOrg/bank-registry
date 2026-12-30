@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-30",
  "window": {
   "from": "2023-12-25",
-  "to": "2026-12-27"
+  "to": "2026-12-30"
  },
  "snapshot": "2026-12-29",
  "counts": {
-  "incidents": 238,
+  "incidents": 239,
   "banks": 129,
   "apexes": 143
  },
@@ -30,6 +30,31 @@
   "claim-unverified": "bad"
  },
  "incidents": {
+  "bandhan-bank-cyber-incident-2026-12-28": {
+   "id": "bandhan-bank-cyber-incident-2026-12-28",
+   "banks": [
+    "bandhan-bank-limited"
+   ],
+   "apexes": [
+    "bandhan.bank.in"
+   ],
+   "date": "2026-12-28",
+   "date_label": "28 Dec 2026",
+   "actor": "Not attributed",
+   "type": "confirmed incident",
+   "title": "Cyber-security incident disclosed to exchanges; digital and payment services reported unimpacted",
+   "claim": "Exchange filing under SEBI LODR Regulation 30 (Ref. BBL/SEC/236/2026-27, dated 28 Dec 2026): Bandhan Bank informed BSE and NSE that it had detected a cyber security incident on 28 December 2026 and had taken necessary steps immediately on detection. Based on preliminary assessment, there was no impact on operations or business continuity; all banking services, including digital banking and payment services, were unimpacted and continuing uninterruptedly, and banking operations were functioning normally. The bank said a detailed assessment was underway and appropriate precautionary and remedial measures would be initiated as required. The nature, cause and scope of the incident were not disclosed. The filing followed a series of bank cyber disclosures in December 2026 and drew press coverage noting digital services were reported unaffected.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed via exchange filing; no customer-facing disruption reported at the time of disclosure, nature and scope undisclosed, detailed assessment pending.",
+   "page": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6183060e-f74e-4bf0-a4a0-c26fd3cb7084.pdf",
+   "sources": [
+    "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6183060e-f74e-4bf0-a4a0-c26fd3cb7084.pdf",
+    "https://www.indiatoday.in/technology/news/story/bandhan-bank-reports-cyber-incident-amid-wave-of-bank-alerts-digital-services-unaffected-3070531-2026-12-29"
+   ],
+   "updated": "2026-12-30"
+  },
   "saraswat-cyber-outage-2026-12-27": {
    "id": "saraswat-cyber-outage-2026-12-27",
    "banks": [
@@ -39,21 +64,22 @@
     "saraswat.bank.in"
    ],
    "date": "2026-12-27",
-   "date_label": "27 Dec 2026",
+   "date_label": "27\u201328 Dec 2026",
    "actor": "Not attributed",
    "type": "outage (security-related)",
    "title": "Cyber incident: mobile, internet banking and website put on hold; no customer account impact reported",
-   "claim": "Saraswat Co-operative Bank posted a public notice on X on 27 Dec 2026 that its website and retail and corporate mobile and internet banking had been put on hold because of a cyber incident. The bank said no customer account was impacted, that it was taking steps to safeguard its channels and would restore services shortly. Press coverage confirmed the suspension; the bank did not disclose the nature, cause, scope or duration of the incident, and no restoration update had been posted as of 27 Dec.",
+   "claim": "Saraswat Co-operative Bank posted a public notice on X on 27 Dec 2026 that its website and retail and corporate mobile and internet banking had been put on hold because of a cyber incident. The bank said no customer account was impacted, that it was taking steps to safeguard its channels and would restore services shortly. Press coverage confirmed the suspension; the bank did not disclose the nature, cause, scope or duration of the incident. On 28 Dec 2026 branch operations resumed and a senior bank official said channels would come on board one by one, with digital banking most likely restored by that evening; the official said the incident had been reported to the RBI and all relevant authorities, that a forensic audit had been undertaken, and that early detection of a vulnerability helped limit the impact. ATM cash withdrawals had also been affected by the channel shutdown. No formal confirmation of full digital-channel restoration had been issued as of 30 Dec.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Bank-confirmed precautionary suspension after a cyber incident; no customer account impact reported, nature and scope undisclosed.",
+   "verdict": "Bank-confirmed precautionary suspension after a cyber incident; no customer account impact reported, nature and scope undisclosed; branch operations resumed 28 Dec with digital channels expected back the same evening, full restoration not formally confirmed.",
    "page": "https://x.com/SaraswatBank/status/2137081784768901266",
    "sources": [
     "https://economictimes.indiatimes.com/industry/banking/finance/banking/cyber-scare-at-saraswat-bank-mumbai-based-lender-suspends-mobile-internet-banking-and-website/articleshow/137081014.cms",
-    "https://www.businesstoday.in/industry/banks/story/no-customer-account-is-impacted-mumbai-based-saraswat-bank-suspends-digital-services-after-cyber-incident-575804-2026-12-27"
+    "https://www.businesstoday.in/industry/banks/story/no-customer-account-is-impacted-mumbai-based-saraswat-bank-suspends-digital-services-after-cyber-incident-575804-2026-12-27",
+    "https://www.thehindu.com/news/national/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece"
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   "axis-bank-cyber-incident-2026-12-27": {
    "id": "axis-bank-cyber-incident-2026-12-27",
@@ -453,21 +479,22 @@
     "bankofmaharashtra.bank.in"
    ],
    "date": "2026-12-19",
-   "date_label": "14\u201327 Dec 2026",
+   "date_label": "14\u201328 Dec 2026",
    "actor": "not attributed (self-disclosure)",
    "type": "confirmed incident",
-   "title": "Cyber-security incident disclosed to exchanges; Rs 92.5 crore heist probe leads to first arrests",
-   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about Rs 92.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. By 20 Dec the bank had restored Rs 86.14 crore to the Mukhya Mantri Gram Sadak Yojana account and Rs 3.92 crore to the BCCI, both of which confirmed no loss. On 27 Dec Pune police arrested a couple in the case \u2014 reported as the first arrests \u2014 and seized cash, bank cards and other items; an FIR had been registered after a complaint by the bank's CGM (IT). Scope of any data breach is not established.",
+   "title": "Cyber-security incident disclosed to exchanges; Rs 92.5 crore heist probe leads to four arrests",
+   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about Rs 92.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. By 20 Dec the bank had restored Rs 86.14 crore to the Mukhya Mantri Gram Sadak Yojana account and Rs 3.92 crore to the BCCI, both of which confirmed no loss. On 27 Dec Pune police arrested a couple in the case \u2014 reported as the first arrests \u2014 and seized cash, bank cards and other items; an FIR had been registered after a complaint by the bank's CGM (IT). On 28 Dec police arrested two more people, taking the total number of arrests to four; officials said funds moved from Bank of Maharashtra to Bandhan Bank accounts and were routed to two Canara Bank accounts in Karnataka. Around Rs 51 crore has reportedly been withdrawn in cash across 13 states and about Rs 17.5 crore frozen or recovered, according to investigation details. The case was raised in Parliament, with a member seeking an independent forensic audit or a CBI/NIA probe; the Finance Minister said the specific incident was under investigation. Scope of any data breach is not established.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Incident confirmed by the bank's own filing; police allege a Rs 92.5 crore fund diversion, of which Rs 90.06 crore was restored, with two arrests on 27 Dec.",
+   "verdict": "Incident confirmed by the bank's own filing; police allege a Rs 92.5 crore fund diversion, of which Rs 90.06 crore was restored to the two account holders, with four arrests as of 28 Dec and about Rs 17.5 crore frozen or recovered.",
    "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
    "sources": [
     "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-restores-rs-90-crore-siphoned-off-in-cyber-fraud-state-govt-and-bcci-suffer-no-loss/articleshow/136897704.cms",
-    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece/amp"
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece/amp",
+    "https://www.cnbctv18.com/india/bank-of-maharashtra-cyber-fraud-arrested-rs-92-54-cr-case-what-ashwini-vaishnaw-had-warned-about-20061699.htm"
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   "boi-kenya-app-2026-12-19": {
    "id": "boi-kenya-app-2026-12-19",
@@ -1013,20 +1040,21 @@
     "sbi.bank.in"
    ],
    "date": "2026-10-16",
-   "date_label": "16 Oct \u2013 11 Dec 2026",
+   "date_label": "16 Oct \u2013 28 Dec 2026",
    "actor": "Siriusim (claimed alias)",
    "type": "breach claim",
-   "title": "Customer records surfaced on dark web \u2014 bank confirms 3,897 records with PII; suspect arrested 11 Dec",
-   "claim": "Alerted by CERT-In, the Defence Cyber Agency and its threat-intel provider, SBI disclosed to exchanges on 21 Oct: 3,897 customer records with PII were found in a ~3.75-lakh-row dark-web set claimed by \"Siriusim\". Source undetermined; customers were not individually notified (the DPDP Act's notification duties are not yet in force). On 11 Dec 2026 Maharashtra Cyber announced the arrest of a suspect from Aluva, Kerala, alleged to have sold about 3.75 lakh stolen records, including data of around 3,500 SBI customers, on the dark web and Telegram; an FIR had been registered on 11 Nov at Belapur. Reports said the breach occurred between 9 and 15 Oct and surfaced on 16 Oct.",
+   "title": "Customer records surfaced on dark web \u2014 bank confirms 3,897 records; Parliament told 4,280 customers affected (28 Dec)",
+   "claim": "Alerted by CERT-In, the Defence Cyber Agency and its threat-intel provider, SBI disclosed to exchanges on 21 Oct: 3,897 customer records with PII were found in a ~3.75-lakh-row dark-web set claimed by \"Siriusim\". Source undetermined; customers were not individually notified (the DPDP Act's notification duties are not yet in force). On 11 Dec 2026 Maharashtra Cyber announced the arrest of a suspect from Aluva, Kerala, alleged to have sold about 3.75 lakh stolen records, including data of around 3,500 SBI customers, on the dark web and Telegram; an FIR had been registered on 11 Nov at Belapur. Reports said the breach occurred between 9 and 15 Oct and surfaced on 16 Oct. In a written reply in the Lok Sabha on 28 Dec 2026, the Finance Ministry said SBI had reported that the October 2026 incident affected 4,280 customers, with no material impact on operations, financial performance or business continuity. CERT-In observed the exposure of certain SBI records on the dark web in October, alerted the bank and shared remedial measures; SBI notified affected customers by SMS, email and WhatsApp and conducted an independent forensic investigation. The reply did not specify the nature of the data compromised.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Bank-confirmed subset within an unverified larger claim; source initially undetermined; Maharashtra Cyber announced an arrest on 11 Dec 2026.",
+   "verdict": "Bank-confirmed subset within an unverified larger claim; Finance Ministry told Lok Sabha on 28 Dec 2026 that 4,280 customers were affected (above the 3,897 records disclosed in October); Maharashtra Cyber announced an arrest on 11 Dec 2026.",
    "page": "https://cyber.cashlessconsumer.in/pages/incidents.html#sbi-2026-10-16",
    "sources": [
-    "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece"
+    "https://www.thehindu.com/news/cities/mumbai/kerala-student-held-for-selling-stolen-sbi-customer-data-on-dark-web-3500-customers-affected/article71804121.ece",
+    "https://www.cnbctv18.com/personal-finance/sbi-data-breach-affected-4280-customers-bank-tells-parliament-20061688.htm"
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-30"
   },
   "cbisfms-2026-10-15": {
    "id": "cbisfms-2026-10-15",
@@ -5947,6 +5975,12 @@
   }
  },
  "by_apex": {
+  "bandhan.bank.in": [
+   "bandhan-bank-cyber-incident-2026-12-28",
+   "upguard-nach-leak-2025-08-26",
+   "bandhan-rbi-penalty-audit-trails-2025-08-26",
+   "bandhan-insider-cbs-leak-2025-08-11"
+  ],
   "saraswat.bank.in": [
    "saraswat-cyber-outage-2026-12-27"
   ],
@@ -6223,11 +6257,6 @@
    "canara-atm-software-tamper-2020-09-27",
    "canara-atm-skimming-2018-08-01",
    "canara-defacement-pak-2016-08-02"
-  ],
-  "bandhan.bank.in": [
-   "upguard-nach-leak-2025-08-26",
-   "bandhan-rbi-penalty-audit-trails-2025-08-26",
-   "bandhan-insider-cbs-leak-2025-08-11"
   ],
   "hgb.bank.in": [
    "nach-mandate-s3-leak-2025-08-26"
@@ -6525,6 +6554,12 @@
   ]
  },
  "by_bank": {
+  "bandhan-bank-limited": [
+   "bandhan-bank-cyber-incident-2026-12-28",
+   "upguard-nach-leak-2025-08-26",
+   "bandhan-rbi-penalty-audit-trails-2025-08-26",
+   "bandhan-insider-cbs-leak-2025-08-11"
+  ],
   "saraswat-co-operative-bank": [
    "saraswat-cyber-outage-2026-12-27"
   ],
@@ -6784,11 +6819,6 @@
    "canara-atm-software-tamper-2020-09-27",
    "canara-atm-skimming-2018-08-01",
    "canara-defacement-pak-2016-08-02"
-  ],
-  "bandhan-bank-limited": [
-   "upguard-nach-leak-2025-08-26",
-   "bandhan-rbi-penalty-audit-trails-2025-08-26",
-   "bandhan-insider-cbs-leak-2025-08-11"
   ],
   "haryana-gramin-bank": [
    "nach-mandate-s3-leak-2025-08-26"

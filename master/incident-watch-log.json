@@ -1,5 +1,124 @@
 {
  "schema": 1,
- "updated": "2026-12-27",
- "runs": []
+ "updated": "2026-12-30",
+ "runs": [
+  {
+   "run_at": "2026-12-30T05:45:09+00:00",
+   "as_of": "2026-12-30",
+   "batch_sha256": "a676aa2471f425af7b507b3b6907878a5d7205b51b8d1fb02a75fec968d6d98f",
+   "added": [
+    {
+     "id": "bandhan-bank-cyber-incident-2026-12-28",
+     "date": "2026-12-28",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "banks": [
+      "bandhan-bank-limited"
+     ],
+     "apexes": [
+      "bandhan.bank.in"
+     ],
+     "title": "Cyber-security incident disclosed to exchanges; digital and payment services reported unimpacted",
+     "page": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6183060e-f74e-4bf0-a4a0-c26fd3cb7084.pdf"
+    }
+   ],
+   "updated": [
+    {
+     "id": "sbi-darkweb-2026-10-16",
+     "fields": [
+      "claim",
+      "date_label",
+      "title",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.cnbctv18.com/personal-finance/sbi-data-breach-affected-4280-customers-bank-tells-parliament-20061688.htm"
+     ],
+     "reason": "Lok Sabha written reply 28 Dec 2026 gives higher affected-customer count (4,280) and adds CERT-In alert and customer notification details."
+    },
+    {
+     "id": "bom-disclosure-2026-12-19",
+     "fields": [
+      "claim",
+      "date_label",
+      "title",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.cnbctv18.com/india/bank-of-maharashtra-cyber-fraud-arrested-rs-92-54-cr-case-what-ashwini-vaishnaw-had-warned-about-20061699.htm"
+     ],
+     "reason": "Two more arrests on 28 Dec (total four), cash-withdrawal and recovery figures, funds routed via Bandhan Bank and Canara Bank accounts, parliamentary discussion."
+    },
+    {
+     "id": "saraswat-cyber-outage-2026-12-27",
+     "fields": [
+      "claim",
+      "date_label",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.thehindu.com/news/national/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece"
+     ],
+     "reason": "28 Dec developments: branch operations resumed, RBI notification and forensic audit disclosed, ATM impact reported."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "RBI penalty on Wardha District Central Co-operative Bank (order 28 Dec 2026, Rs 5 lakh)",
+     "reason": "KYC/CKYCR master-direction non-compliance — outside the cyber-security-framework / unauthorised e-transactions bar."
+    },
+    {
+     "title": "RBI penalty on Allahabad District Co-operative Bank (order 24 Dec 2026, Rs 5.05 lakh)",
+     "reason": "DEAF and credit information reporting non-compliance — not a cyber-security violation."
+    },
+    {
+     "title": "RBI penalty on Vishwakalyan Sahakara Bank Niyamit, Hubli (order 24 Dec 2026, Rs 10 lakh)",
+     "reason": "Failure to submit FY accounts — not a cyber-security violation."
+    },
+    {
+     "title": "SBI Life Insurance suspicious-IP block report",
+     "reason": "Insurer, not a bank or ledger entity."
+    },
+    {
+     "title": "Info Edge / Jeevansathi / Zwayam unauthorised access report",
+     "reason": "Not a bank or banking entity."
+    },
+    {
+     "title": "Finance Ministry meeting with PSB heads (28 Dec 2026, Reuters)",
+     "reason": "Sector-level review meeting; no bank-specific new incident or disclosure."
+    },
+    {
+     "title": "UPGB cyber-maintenance notice (27 Dec 2026)",
+     "reason": "No new formal confirmation of cause or scope; scheduled maintenance vs cyber-attack conflict unresolved, no new published evidence."
+    },
+    {
+     "title": "Saraswat Bank website returning 504 on 30 Dec",
+     "reason": "Aggregator-only observation (pryv.ai); no primary or bank statement confirming non-restoration, so no status/claim change."
+    },
+    {
+     "title": "Roundup stories on 10-11 banks facing alerts (ANI/HT/Outlook/Fortune)",
+     "reason": "Restatements of previously filed incidents; no new primary evidence."
+    },
+    {
+     "title": "Kotak Mahindra Bank Medusa leak-site listing",
+     "reason": "Pre-existing listing (6 Dec 2026), no new development or bank confirmation."
+    },
+    {
+     "title": "Bank of India digital-channel suspension (Dec 2026)",
+     "reason": "No restoration or new official update found through 30 Dec."
+    },
+    {
+     "title": "Possible new bank incidents on 29-30 Dec 2026 (English and Hindi searches, RBI order pages, leak-site trackers)",
+     "reason": "Nothing beyond Bandhan Bank cleared the bar; leak-site and aggregator items were leads only."
+    }
+   ],
+   "notes": "Lookback 2026-12-26..2026-12-30. New: Bandhan Bank exchange filing (28 Dec). Material updates: SBI (Lok Sabha reply, 4,280 customers), Bank of Maharashtra (two more arrests on 28 Dec, total four; ~Rs 51 crore cash withdrawn across 13 states, ~Rs 17.5 crore frozen/recovered), Saraswat (branch operations resumed 28 Dec, digital channels expected back same evening). No new RBI cyber-security-framework penalty orders in window. Watch items: Bijnor DCCB website (https://dcbbijnor.bank.in/) still served injected casino SEO spam on 30 Dec — item stays open; RSCB FIG restoration, Wardha remand order, Gudivada, NACH S3, JSKB Raipur, CEdge, UPGB — no new primary evidence found, all stay open."
+  }
+ ]
 }
