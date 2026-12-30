@@ -30979,6 +30979,178 @@
     "verifier-b": "85c0a7e56e3e5f73b2710f42150b7c6f9bc59bd984a9962dcfa0dcb31d73ad5b",
     "review": "db2284538c5c128b419ba66aa17d6954e4fcab5aa5aa9dad9f4ef12b1e702735"
    }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks myself: page states 'This List has been updated as on December 21, 2026' and contains the entry 'Jila Sahakari Kendriya Bank Mydt., Dhar,' in the J block; identity tied to packet IFSC JSDX / apex jskbdhar.bank.in and Dhar, MP.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched the Government of Madhya Pradesh District Dhar article (last updated 18.03.2025) myself; it states 'धार सेंट्रल कोऑपरेटिव बैंक के नाम से इस बैंक की स्थापना 16 मार्च 1926 को हुई थी' and that the bank completed 100 years on 16 March 2025. Full date is published, so YYYY-MM-DD is supported.",
+   "value": "1926-03-16",
+   "requested_value": "1926-03-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Same fetched District Dhar article says the bank was founded under the name 'धार सेंट्रल कोऑपरेटिव बैंक'; the source itself writes the name in Devanagari using the English loan-words 'Central Co-operative', so 'Dhar Central Co-operative Bank' is a faithful, non-invented rendering of the founding name. No other former names found.",
+   "value": [
+    "Dhar Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "Dhar Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched District Dhar (Govt of Madhya Pradesh) article myself, which places the bank's 'मुख्यालय परिसर' (headquarters premises) in Dhar district and describes the bank as the district central co-operative bank of Dhar; DICGC list entry gives location 'Dhar'. City+state shape supported.",
+   "value": "Dhar, Madhya Pradesh",
+   "requested_value": "Dhar, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched DICGC list ('Jila Sahakari Kendriya Bank Mydt., Dhar,', 21 Dec 2026) and District Dhar article ('जिला सहकारी केन्द्रीय बैंक मर्यादित, धार') myself; 'Mydt.' is DICGC's abbreviation of मर्यादित (Maryadit), and the article's expansion supports the full transliterated legal name.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Dhar",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Dhar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched District Dhar article myself: it names 'बैंक मुख्य कार्यपालन अधिकारी के.के. रायकवार' (CEO). I also fetched the Naidunia article (29 Mar 2026), which names 'धार जिला सहकारी केंद्रीय बैंक मर्यादित के महाप्रबंधक केके रायकवार' and states the officers remain in post ('यथावत अपने पद पर बने हुए हैं'), so the name is current within the 365-day TTL. Title differs across sources (CEO vs General Manager) but the office-holder named for this bank is the same; the state-appointed administrator holds board powers separately. Transliteration Raikwar/Raykwar accepted as Scout's value.",
+   "value": "K.K. Raikwar",
+   "requested_value": "K.K. Raikwar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
+  },
+  {
+   "at": "2026-12-30T22:11:26.432073+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched District Dhar article myself: the bank is the 'जिला सहकारी केन्द्रीय बैंक मर्यादित' with shareholding societies ('बैंक शैयर धारक संस्थाओं') and a state administrator (उपायुक्त सहकारिता); packet category is dccb and DICGC lists it among co-operative banks. Enum 'cooperative' fits.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dfa093d9",
+    "verifier_a": "verifiera-717fd2bd",
+    "verifier_b": "verifierb-d1f15eeb",
+    "reviewer": "review-bd12c466"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "e30c4d0c3d8e86db717d9fea08fe9ac6ff941daaf0fd3f9faf76175568c38e09",
+    "verifier-a": "42ee2102b5a453de66662d64d4d37d33b34f82d843c7c7738ded5f104c1ad8db",
+    "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
+    "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
+   }
   }
  ]
 }
