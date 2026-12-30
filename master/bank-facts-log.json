@@ -24066,6 +24066,204 @@
     "verifier-b": "10f947fe34a16d58c3d36e13f9bba2d9fd9831b444477f40d32ccb3b9358583a",
     "review": "20f4016a5f0ded535a7c0fc72e930ac0f51e2287dd2ded2ee58e1493043268df"
    }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page is headed 'This List has been updated as on December 21, 2026' and carries the exact entry 'Himachal Pradesh Gramin Bank' in the H section. Both verifiers independently confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.hpgb.bank.in/about-us: 'came into existence with the amalgamation of two RRBs ... vide Government of India Notification dated 15th February 2013 under section 21 of the RRBs Act, 1976'. The published date supports YYYY-MM-DD precision. Both verifiers confirmed.",
+   "value": "2013-02-15",
+   "requested_value": "2013-02-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both names appear verbatim in the amalgamation sentence on the bank's own About Us page I fetched. They are the predecessor RRB names rather than earlier names of the same legal entity, but the schema help covers names 'still relevant to finding records about this bank'; both verifiers confirmed with that caveat noted.",
+   "value": [
+    "Himachal Gramin Bank",
+    "Parvatiya Gramin Bank"
+   ],
+   "requested_value": [
+    "Himachal Gramin Bank",
+    "Parvatiya Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us states 'with its Head Office at Mandi' and area of operation across 12 districts of Himachal Pradesh; the Board of Directors page I fetched shows 'Chairman, Himachal Pradesh Gramin Bank H.O. Mandi'. State derived from the bank's own identity and area of operation. Both verifiers confirmed.",
+   "value": "Mandi, Himachal Pradesh",
+   "requested_value": "Mandi, Himachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Name used on the bank's own About Us page and as the exact entry on the DICGC List of Insured Banks I fetched; matches the packet name and apex hpgb.bank.in. Both verifiers confirmed.",
+   "value": "Himachal Pradesh Gramin Bank",
+   "requested_value": "Himachal Pradesh Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched board page: 'Sh. Bobby Tanwar | Chairman, Himachal Pradesh Gramin Bank H.O. Mandi', and the Chairman Message page signed '(Bobby Tanwar) Chairman' stating 'having assumed charge on 17 July 2026'. For an RRB the Chairman is the chief executive office-holder, current on the 2026 site. Both verifiers confirmed.",
+   "value": "Bobby Tanwar",
+   "requested_value": "Bobby Tanwar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us confirms the bank is an RRB constituted under section 21 of the RRBs Act 1976, and the Chairman Message names Government of India, Government of Himachal Pradesh and Sponsor Bank PNB as stakeholders; schema help states joint includes jointly owned institutions such as RRBs. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
+  },
+  {
+   "at": "2026-12-30T16:13:10.371874+00:00",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us: 'sponsored by Punjab National Bank' and Chairman Message: 'our Sponsor Bank—Punjab National Bank'; board page lists PNB officers. Both verifiers confirmed.",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0d270d96",
+    "verifier_a": "verifiera-7b3cd37c",
+    "verifier_b": "verifierb-9e170703",
+    "reviewer": "review-095f6bbf"
+   },
+   "bundle": "2026-12-30-161042-batch",
+   "bundle_hashes": {
+    "scout": "928c86ec9fcbe1f92434bdf64a7b9dc163a53893d136be593981c363736082cd",
+    "verifier-a": "cd087ca318d7da359642b9dc2e1bc58cc2eedc5c57eed3e2f39caa22d0aa5d21",
+    "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
+    "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
+   }
   }
  ]
 }
