@@ -30115,6 +30115,198 @@
     "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
     "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
    }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected DICGC 'List of Insured Banks' (updated 21 December 2026): entry 'Jila Sah. Kendriya Bank Mydt., Shivpuri,' appears in the Madhya Pradesh DCCB group. Both verifiers independently confirmed the same value; identity tied via name, district and DCCB category.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected National Cooperative Database DCCB table row 286: 'Jilla Sahakari Kendriya Bank Maryadit, Shivpuri | MADHYA PRADESH | SHIVPURI | 18 Dec 1918'. The table is MoC NCD content carried on the ncdc-stqc.php-staging.com host, whose footer states contents are published by state/UT RCS offices. Both verifiers confirmed the same date; identity tied by name, state/district and address.",
+   "value": "1918-12-18",
+   "requested_value": "1918-12-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own contact page gives 'Address: कोर्ट रोड शिवपुरी 473551'; GLEIF record gives legal/headquarters address city SHIVPURI, region IN-MP, postalCode 473551. Both verifiers confirmed; identity tied to apex jskbshivpuri.bank.in.",
+   "value": "Shivpuri, Madhya Pradesh",
+   "requested_value": "Shivpuri, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI 335800BASJCKBVWK2V42 records legal name 'JILA SAHAKARI KENDRIYA BANK MARYADIT, SHIVPURI' (uppercase); RBI press release of 14 Feb 2022 uses the exact title-case form 'Jila Sahakari Kendriya Bank Maryadit, Shivpuri (M.P.)'. Both verifiers confirmed; identity matches.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Shivpuri",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Shivpuri",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the bank's live official home page: 'SHRI R.S. BHADORIYA (मुख्य कार्यपालन अधिकारी) जिला सहकारी केन्द्रीय बैंक मर्यादित' — CEO office-holder. Both verifiers confirmed. The same page lists an administrator/Collector who may be outdated, but that does not contradict the CEO listing.",
+   "value": "R.S. Bhadoriya",
+   "requested_value": "R.S. Bhadoriya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NCDC lists it under 'DISTRICT CENTRAL COOPERATIVE BANKS' with 'Maryadit' in its registered name; the bank's own site states 'Compliant with cooperative banking guidelines.' Both verifiers confirmed; 'cooperative' is the matching schema enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No inspected source names the registering authority verbatim. The NCDC row carries only the registration date and address, and its footer merely says contents are published by state/UT RCS offices; GLEIF's registeredAt/validatedAt authority RA000398 is DICGC, not the state RCS. Both verifiers confirmed but explicitly noted the value is inferred from the MP-prefixed registration number and the NCD's state-RCS-published dataset, not stated by a source. Needs a source that names the Registrar of Co-operative Societies, Madhya Pradesh or a fresh bundle.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
+  },
+  {
+   "at": "2026-12-30T21:11:29.630437+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-shivpuri",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI 335800BASJCKBVWK2V42 entity.registeredAs is '3583 M.P. 37' and registration.validatedAs is '3583 M.P. 37'. Both verifiers confirmed. Caveat: LEI registration status is LAPSED (2022) and conformity NON_CONFORMING, but entity status is ACTIVE and the number is recorded.",
+   "value": "3583 M.P. 37",
+   "requested_value": "3583 M.P. 37",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b6c76501",
+    "verifier_a": "verifiera-56615812",
+    "verifier_b": "verifierb-7c712eef",
+    "reviewer": "review-827ffce3"
+   },
+   "bundle": "2026-12-30-210548-batch",
+   "bundle_hashes": {
+    "scout": "64ba009cea44574119e2ef0bf1d85b855027025938a2583b6d441565c2e5e493",
+    "verifier-a": "e3717c8094d9c4da8a98ff87eb934ad368658bb46fc092e731d3c0d12207dc6b",
+    "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
+    "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
+   }
   }
  ]
 }
