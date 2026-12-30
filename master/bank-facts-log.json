@@ -21417,6 +21417,198 @@
     "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
     "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
    }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' myself: the page header reads 'This List has been updated as on December 21, 2026' and the M-section carries 'Mainpuri District Co-Op Bank Ltd.,'. The same page also lists the separate namesake 'Urban Co-Operative Bank Ltd. [Mainpuri],Mainpuri,Uttar Pradesh' (U-section), so the DCB entry used is the district co-operative bank tied to the packet apex/alias.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site (packet apex dcbmainpuri.bank.in) states verbatim 'The Bank commenced its Banking Business in the year 1920 and currently Bank has 10 Branches in District Mainpuri.' The same page separately dates the co-operative society registration to 1995 (reg. no. 92); 1920 is the published commencement year and no source contradicts it.",
+   "value": "1920",
+   "requested_value": "1920",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official homepage says the bank is 'stabilise in Uttar Pradesh' and 'The Bank Head Office is located in District Mainpuri.' NAFSCOB DCCB Directory 2025-2026 entry 28 (UTTAR PRADESH section, page NAFSCOB : 112) gives 'MAINPURI DISTRICT COOPERATIVE BANK LTD. ... DCB BUILDING, 1ST FLOOR CITY POST OFFICE, COURT ROAD, NEAR KOTWALI MAINPURI - 205 001', confirmed in my own fetched text of the NAFSCOB PDF.",
+   "value": "Mainpuri, Uttar Pradesh",
+   "requested_value": "Mainpuri, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage greeting, registered-name sentence and footer all use 'Zila Sahkari Bank Ltd. Mainpuri' and state the entity is 'register as Zila Sahkari Bank Ltd. Mainpuri as co-operative society act 1965 of Registration num:- 92'; this matches the packet alias 'ZILA SAHKARI BANK LIMITED MAINPURI'. DICGC/NAFSCOB render it 'Mainpuri District Co-operative Bank Ltd.' — an alternate directory form, not a contradiction and not evidence of a former name.",
+   "value": "Zila Sahkari Bank Ltd. Mainpuri",
+   "requested_value": "Zila Sahkari Bank Ltd. Mainpuri",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "In the NAFSCOB District Central Cooperative Banks Directory 2025-2026 text I fetched (foreword 'Navi Mumbai April, 2026'), UP entry 28 MAINPURI DISTRICT COOPERATIVE BANK LTD. lists 'SHRI INAMUR RAHMAN MANAGING DIRECTOR'; the same bank's directory mailbox dcb.mainpuri2011@gmail.com matches the official site contact for Mainpuri DCB. The bank's own staff/board pages were avoided because of apparent copied content from other banks.",
+   "value": "Inamur Rahman",
+   "requested_value": "Inamur Rahman",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official page states registration 'as co-operative society act 1965 of Registration num:- 92'; DICGC insures it as a co-operative bank and NAFSCOB lists it in the District Central Cooperative Banks directory, so the enum value 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The official page places the bank in Uttar Pradesh and states registration 'as co-operative society act 1965 of Registration num:- 92'; the registering authority under the Uttar Pradesh Co-operative Societies Act is the Registrar of Co-operative Societies, Uttar Pradesh. Both verifiers independently derived the same normalised authority and the state/Act basis is on the fetched page (the office name itself is not printed verbatim).",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
+  },
+  {
+   "at": "2026-12-30T04:32:00.719980+00:00",
+   "bank_id": "district-co-operative-bank-mainpuri",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official homepage states verbatim 'register as Zila Sahkari Bank Ltd. Mainpuri as co-operative society act 1965 of Registration num:- 92'; same sentence seen in my own fetch of the site.",
+   "value": "92",
+   "requested_value": "92",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2124f57b",
+    "verifier_a": "verifiera-8d16e67c",
+    "verifier_b": "verifierb-4c1d3530",
+    "reviewer": "review-79ad9cfa"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "6a0f91ab16b70933a77db9dbc18be3de745a10e54d48f1f8114a6110b8c33a91",
+    "verifier-a": "4ca43230a3f438e17a77f5fe2ad9f520f14d33b34badd0d6a964b5c2fde3c26e",
+    "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
+    "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
+   }
   }
  ]
 }
