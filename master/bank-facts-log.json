@@ -28689,6 +28689,174 @@
     "verifier-b": "b9c42f88ae9f8b285556e21c0bb4af0110e5c994a349f1563ba406f97b59c1b1",
     "review": "1625379593fde072113714c977f12d2b755f5116075d1255abbbb80b6e291116"
    }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the DICGC List of Insured Banks myself; header reads 'This List has been updated as on December 21, 2026' and the J block contains 'Jilla Sahakari Kendriya Bank Ltd. Gwalior'. The only other Gwalior entries are distinct urban co-op banks (Dr Ambedkar Nagrik Sahakari Bank, Laxmibai Mahila Nagrik Sahakari Bank, Nagarik Sahakari Bank Maryadit), so the entry matches this DCCB. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site served on the packet apex dccbgwalior.bank.in (email domain dccbgwalior.in) carries its own header line 'पंजीयन क्र.001 Date : 19-07-1918' and body text 'जिला सहकारी केंद्रीय बैंक मर्यादित, ग्वालियर की स्थापना 19-07-1918 को हुई थी', plus 'स्थापना वर्ष 1918'. The stray 'जिला मुख्यालय पन्ना' phrase is boilerplate, but the establishment date is stated for the Gwalior bank in two independent spots. Both verifiers confirm.",
+   "value": "1918-07-19",
+   "requested_value": "1918-07-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact page of the packet apex site gives the head office as 'जिला सहकारी केन्द्रीय बैंक मर्यादित, डीडवाना ओली, लष्कर, ग्वालियर (म. प्र.) - 474001' with a Gwalior landline; homepage adds that the bank's area of operation is limited to Gwalior district. Both verifiers confirm.",
+   "value": "Gwalior, Madhya Pradesh",
+   "requested_value": "Gwalior, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage inspected: 'जिला सहकारी केन्द्रीय बैंक मर्यादित, ग्वालियर (म.प्र)' (site title 'Jila Sahakari Kendriya Bank Gwalior'). The Latin value is a direct transliteration of the official Devanagari legal name, and DICGC renders the same entity as 'Jilla Sahakari Kendriya Bank Ltd. Gwalior'. Packet trade form 'Jila Sahakari Bank Mydt. Gwalior' is the shortened variant. Both verifiers confirm.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Gwalior",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Gwalior",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage names it a 'सहकारी केन्द्रीय बैंक मर्यादित' (registered co-operative society) serving affiliated agricultural co-operative societies; DICGC lists it among co-operative banks; packet category is dccb. Both sources inspected directly; both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched MP Breaking News (2025-04-05), which reports the 'कार्यालय आयुक्त सहकारिता एवं पंजीयक सहकारी संस्थाएं मध्य प्रदेश विंध्याचल भवन भोपाल' (Office of Commissioner Co-operation & Registrar Co-operative Societies, MP) writing to the CEO of जिला सहकारी केन्द्रीय बैंक मर्यादित ग्वालियर — a direct link from the state Registrar to this bank. The MP Co-operation Department framework (DCCBs registered under the MP Co-operative Societies Act 1960, per the Rewa Division government page cited by both verifiers) makes the state Registrar the registering authority for the record; registration no. 001 dates from 1918, predating the Act. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Madhya Pradesh (Co-operation Department, Government of Madhya Pradesh)",
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh (Co-operation Department, Government of Madhya Pradesh)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
+  },
+  {
+   "at": "2026-12-30T20:13:02.573623+00:00",
+   "bank_id": "jila-sahakari-bank-mydt-gwalior",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage inspected: 'पंजीयन क्र.001 Date : 19-07-1918' in the heading and 'जिसका पंजीयन क्र.001 है' in the body. Both verifiers confirm from the same official site.",
+   "value": "001",
+   "requested_value": "001",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08bfa3ab",
+    "verifier_a": "verifiera-e283b521",
+    "verifier_b": "verifierb-54f04c8d",
+    "reviewer": "review-9d1fbba1"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "702ef2d6b3ffd7e056bd8b2a07324f2298863d506200d6e9e2187d6007cd80f4",
+    "verifier-a": "ffa11df9881fcd36aed6d37ad35f1b8617340b69039e19bb992c47d237e3b69a",
+    "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
+    "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
+   }
   }
  ]
 }
