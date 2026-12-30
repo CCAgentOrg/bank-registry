@@ -21609,6 +21609,198 @@
     "verifier-b": "771eaf0a12d66911a7d76b264c786e697d1c74be417da7a0ba3a95d2e1c95241",
     "review": "4b5fa0550e80b76ff89c46e14fa2c510040a380a06abb791f2c09f560f833995"
    }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the sole Jaunpur district central co-operative bank (dcbjaunpur.bank.in, RBI AACS licence R.P.C.D.L.K 29(DCCB)/2012, Sadar Jaunpur). I fetched the archived bank homepage, which names the entity 'District Co-Opreative Bank Ltd. Jaunpur' / footer 'District Co-Operative Bank Ltd. Jaunpur'; both verifiers independently confirmed and neither rejected. The NCD row quoted by the Scout sits on a staging host not re-fetchable by either verifier; the claim does not rest on it.",
+   "value": "District Co-operative Bank Ltd., Jaunpur",
+   "requested_value": "District Co-operative Bank Ltd., Jaunpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the IJSSSR article abstract directly: 'स्थापना \"सहकारी समिति अधिनियम\" 1904 के अन्तर्गत निबन्धन संख्या-2, 14 अगस्त 1907 ई0 को हुई'. Both verifiers independently confirmed the same value. The archived bank homepage's 'commenced Banking Business in the year 1919' is commencement of banking operations, not a contradiction of the 1907 registration date.",
+   "value": "1907-08-14",
+   "requested_value": "1907-08-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched archived bank homepage ('The District Co-operative Bank Ltd. Jaunpur ... one of leading Bank of Uttar Pradesh in Jaunpur District') and Live Hindustan's Jaunpur dateline covering the bank's branches. Both verifiers independently confirmed; no conflict. City+state matches the schema shape.",
+   "value": "Jaunpur, Uttar Pradesh",
+   "requested_value": "Jaunpur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's archived homepage states registration under the U.P. Co-operative Societies Act 1965 and an RBI AACS licence for a DCCB; DICGC lists it among the UP 'Zila Sahakari Bank' co-operatives. Enum value 'cooperative' is correct for a district central co-operative bank. Both verifiers independently confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: page states 'This List has been updated as on December 21, 2026' and the Z section carries 'Zila Sahakari Bank Ltd., (Juanpur)' alongside the other UP zila sahakari banks. Both verifiers independently confirmed the same boolean from the same listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Live Hindustan report (16 Oct 2026, Jaunpur) and it carries verbatim 'महाप्रबंधक जिला सहकारी बैंक आशुतोष पांडे' in the meeting attendees list, within a review of the district co-operative bank branches. The bank's archived site labels the executive head's page 'GM/CEO Message', supporting GM as the CEO office-holder; both verifiers independently confirmed. Earlier 2025/early-2026 names (Tripathi, Chukhan Lal) predate this report and do not conflict as currency evidence only rests on October 2026 regional press.",
+   "value": "Ashutosh Pandey",
+   "requested_value": "Ashutosh Pandey",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived bank homepage states the bank is 'registered under U.P.Co-Op. Societies Act 1965', whose statutory registering authority in Uttar Pradesh is the Registrar of Co-operative Societies, Uttar Pradesh; the fetched Live Hindustan report shows the UP co-operative registrar cadre ('संयुक्त आयुक्त एवं संयुक्त निबंधक सहकारिता, वाराणसी मंडल') reviewing this bank. Both verifiers independently confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
+  },
+  {
+   "at": "2026-12-30T04:37:10.860124+00:00",
+   "bank_id": "district-co-operative-bank-limited-jaunpur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the IJSSSR article and its abstract states 'निबन्धन संख्या-2, 14 अगस्त 1907' — registration number 2 dated 14 August 1907 — which directly supports the value. Both verifiers independently confirmed the same value. Caveat recorded: the primary state RCS register was not accessible online in any pass, so the value rests on this single peer-reviewed Hindi article; it is not contradicted by any inspected source.",
+   "value": "2",
+   "requested_value": "2",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7e16112",
+    "verifier_a": "verifiera-33843ad5",
+    "verifier_b": "verifierb-5e5339f8",
+    "reviewer": "review-7a05124f"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "0e97584d1be0e2dd5edc315480fa545e96fed96e5a7338cf3816adf134f4e85e",
+    "verifier-a": "fcd0632845048f116e90a241fb7566a0f78748bcbd939284fb3098137d537f92",
+    "verifier-b": "a6ee9232f22e5879ac43fe968ee9644dfd8a65e7f5ddf1966377f3643a05f9a9",
+    "review": "27b0ce313495afd850901e3d03409e4e16e6e9988d6857f07359e273f1f79b39"
+   }
   }
  ]
 }
