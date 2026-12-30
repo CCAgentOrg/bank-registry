@@ -31751,6 +31751,102 @@
     "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
     "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
    }
+  },
+  {
+   "at": "2026-12-30T22:24:13.338124+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-narsinghpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the Narsinghpur (M.P.) DCCB via apex dccbnarsinghpur.bank.in and IFSC JNAX. Both verifiers confirmed; I directly fetched the DICGC 'List of Insured Banks' page (updated as on December 21, 2026) and found the entry 'Jila Sah. Kendriya Bank Mydt., Narsingpur,' (spelling variant of the same MP district bank), and the bank's official site states 'Narsinghpur District Central Co-operative Bank is Registered With DICGC.'",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b91cf58",
+    "verifier_a": "verifiera-90939014",
+    "verifier_b": "verifierb-1db1be24",
+    "reviewer": "review-0f2064ba"
+   },
+   "bundle": "2026-12-30-221735-batch",
+   "bundle_hashes": {
+    "scout": "a28dc8c8f54aa2afa9fbb17eca908dbc69bedafe5019d9fad91155d88a5915c7",
+    "verifier-a": "8ba606e3fe057fe8e920e93c0d8707d9e9790fd8dd5ab527c985d76fe636f5e3",
+    "verifier-b": "54b6b0d551498b009618aa89652e9a4e9cde3972538c86bda41f977b0596cda1",
+    "review": "2a43f62ee5ec51ab1f536f74d7d9bcfd08b6e4fa87b4cffef8e5d88c0c1d4be8"
+   }
+  },
+  {
+   "at": "2026-12-30T22:24:13.338124+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-narsinghpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Directly fetched the bank's official homepage ('प्रधान कार्यालय: सतीश टाकिज के पास सिविल लाइन नरसिंहपुर (म.प्र.), 487001') and contact page ('Station Ganj, Narsinghpur, Madhya Pradesh, PIN 487001.INDIA'); both support the city/state value even though the street descriptions differ.",
+   "value": "Narsinghpur, Madhya Pradesh",
+   "requested_value": "Narsinghpur, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b91cf58",
+    "verifier_a": "verifiera-90939014",
+    "verifier_b": "verifierb-1db1be24",
+    "reviewer": "review-0f2064ba"
+   },
+   "bundle": "2026-12-30-221735-batch",
+   "bundle_hashes": {
+    "scout": "a28dc8c8f54aa2afa9fbb17eca908dbc69bedafe5019d9fad91155d88a5915c7",
+    "verifier-a": "8ba606e3fe057fe8e920e93c0d8707d9e9790fd8dd5ab527c985d76fe636f5e3",
+    "verifier-b": "54b6b0d551498b009618aa89652e9a4e9cde3972538c86bda41f977b0596cda1",
+    "review": "2a43f62ee5ec51ab1f536f74d7d9bcfd08b6e4fa87b4cffef8e5d88c0c1d4be8"
+   }
+  },
+  {
+   "at": "2026-12-30T22:24:13.338124+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-narsinghpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Directly fetched RBI press release BS_PressReleaseDisplay.aspx?prid=53415 (14 Mar 2022), which names 'Jila Sahakari Kendriya Bank Maryadit, Narsinghpur (M.P.) (the bank)', matching the packet alias and apex/IFSC anchors; the official site gives the same Hindi legal name. The '(M.P.)' is a state qualifier, not part of the name.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Narsinghpur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Narsinghpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b91cf58",
+    "verifier_a": "verifiera-90939014",
+    "verifier_b": "verifierb-1db1be24",
+    "reviewer": "review-0f2064ba"
+   },
+   "bundle": "2026-12-30-221735-batch",
+   "bundle_hashes": {
+    "scout": "a28dc8c8f54aa2afa9fbb17eca908dbc69bedafe5019d9fad91155d88a5915c7",
+    "verifier-a": "8ba606e3fe057fe8e920e93c0d8707d9e9790fd8dd5ab527c985d76fe636f5e3",
+    "verifier-b": "54b6b0d551498b009618aa89652e9a4e9cde3972538c86bda41f977b0596cda1",
+    "review": "2a43f62ee5ec51ab1f536f74d7d9bcfd08b6e4fa87b4cffef8e5d88c0c1d4be8"
+   }
+  },
+  {
+   "at": "2026-12-30T22:24:13.338124+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-narsinghpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Directly fetched the bank homepage describing itself as a co-operative bank in Narsinghpur district, and the RBI order invoking Section 56 of the Banking Regulation Act, 1949 (co-operative societies); packet category is dccb.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b91cf58",
+    "verifier_a": "verifiera-90939014",
+    "verifier_b": "verifierb-1db1be24",
+    "reviewer": "review-0f2064ba"
+   },
+   "bundle": "2026-12-30-221735-batch",
+   "bundle_hashes": {
+    "scout": "a28dc8c8f54aa2afa9fbb17eca908dbc69bedafe5019d9fad91155d88a5915c7",
+    "verifier-a": "8ba606e3fe057fe8e920e93c0d8707d9e9790fd8dd5ab527c985d76fe636f5e3",
+    "verifier-b": "54b6b0d551498b009618aa89652e9a4e9cde3972538c86bda41f977b0596cda1",
+    "review": "2a43f62ee5ec51ab1f536f74d7d9bcfd08b6e4fa87b4cffef8e5d88c0c1d4be8"
+   }
   }
  ]
 }
