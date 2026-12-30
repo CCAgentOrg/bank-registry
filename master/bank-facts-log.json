@@ -23658,6 +23658,150 @@
     "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
     "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
    }
+  },
+  {
+   "at": "2026-12-30T11:03:24.643143+00:00",
+   "bank_id": "faridabad-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks and read 'This List has been updated as on December 21, 2026' with 'Faridabad Central Co-Op. Bank Ltd.' listed under F; the bank's own about-us and contact-us footers also state 'The Faridabad Central Co-op Bank Ltd is registered with DICGC'. Both verifiers confirmed the same boolean.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5bd059b1",
+    "verifier_a": "verifiera-0c68ddaf",
+    "verifier_b": "verifierb-c34b9372",
+    "reviewer": "review-84a3bec9"
+   },
+   "bundle": "2026-12-30-101922-batch",
+   "bundle_hashes": {
+    "scout": "2a0b142377226630cdc246a11e4b38de48b60ab09389c665596ee1cccc18d607",
+    "verifier-a": "7e21e4038006c3120ec48f0d1ca9fca172b609e59dc3e97988eb6462e4b8bbb1",
+    "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
+    "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
+   }
+  },
+  {
+   "at": "2026-12-30T11:03:24.643143+00:00",
+   "bank_id": "faridabad-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's About Us page fetched in this run reads 'The Faridabad Central Cooperative Bank Ltd; Faridabad came into existence on 17.10.1979 ... The Bank has its jurisdiction throughout the District Faridabad and Palwal. At the time of registration the bank had only 12 branches.' An exact day is published, justifying YYYY-MM-DD. Both verifiers confirmed.",
+   "value": "1979-10-17",
+   "requested_value": "1979-10-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5bd059b1",
+    "verifier_a": "verifiera-0c68ddaf",
+    "verifier_b": "verifierb-c34b9372",
+    "reviewer": "review-84a3bec9"
+   },
+   "bundle": "2026-12-30-101922-batch",
+   "bundle_hashes": {
+    "scout": "2a0b142377226630cdc246a11e4b38de48b60ab09389c665596ee1cccc18d607",
+    "verifier-a": "7e21e4038006c3120ec48f0d1ca9fca172b609e59dc3e97988eb6462e4b8bbb1",
+    "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
+    "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
+   }
+  },
+  {
+   "at": "2026-12-30T11:03:24.643143+00:00",
+   "bank_id": "faridabad-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact Us page (and the site-wide header on every page I fetched) gives the head-office address 'SCO-36 SECTOR 12, FARIDABAD, HARYANA -121007' with head-office phone numbers 0129-4057940 to 4057947. Both verifiers confirmed.",
+   "value": "Faridabad, Haryana",
+   "requested_value": "Faridabad, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5bd059b1",
+    "verifier_a": "verifiera-0c68ddaf",
+    "verifier_b": "verifierb-c34b9372",
+    "reviewer": "review-84a3bec9"
+   },
+   "bundle": "2026-12-30-101922-batch",
+   "bundle_hashes": {
+    "scout": "2a0b142377226630cdc246a11e4b38de48b60ab09389c665596ee1cccc18d607",
+    "verifier-a": "7e21e4038006c3120ec48f0d1ca9fca172b609e59dc3e97988eb6462e4b8bbb1",
+    "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
+    "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
+   }
+  },
+  {
+   "at": "2026-12-30T11:03:24.643143+00:00",
+   "bank_id": "faridabad-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The About Us narrative spells the name out as 'The Faridabad Central Cooperative Bank Ltd'; the site banner and DICGC list use the shortened 'The Faridabad Central Coop Bank Ltd' / 'Faridabad Central Co-Op. Bank Ltd.', which is the same entity at the same Faridabad address. Both verifiers confirmed this value.",
+   "value": "The Faridabad Central Cooperative Bank Ltd",
+   "requested_value": "The Faridabad Central Cooperative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5bd059b1",
+    "verifier_a": "verifiera-0c68ddaf",
+    "verifier_b": "verifierb-c34b9372",
+    "reviewer": "review-84a3bec9"
+   },
+   "bundle": "2026-12-30-101922-batch",
+   "bundle_hashes": {
+    "scout": "2a0b142377226630cdc246a11e4b38de48b60ab09389c665596ee1cccc18d607",
+    "verifier-a": "7e21e4038006c3120ec48f0d1ca9fca172b609e59dc3e97988eb6462e4b8bbb1",
+    "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
+    "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
+   }
+  },
+  {
+   "at": "2026-12-30T11:03:24.643143+00:00",
+   "bank_id": "faridabad-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb; the bank describes itself as a Cooperative/Co-op bank registered with DICGC and DICGC lists it among insured co-operative banks. Both verifiers confirmed the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5bd059b1",
+    "verifier_a": "verifiera-0c68ddaf",
+    "verifier_b": "verifierb-c34b9372",
+    "reviewer": "review-84a3bec9"
+   },
+   "bundle": "2026-12-30-101922-batch",
+   "bundle_hashes": {
+    "scout": "2a0b142377226630cdc246a11e4b38de48b60ab09389c665596ee1cccc18d607",
+    "verifier-a": "7e21e4038006c3120ec48f0d1ca9fca172b609e59dc3e97988eb6462e4b8bbb1",
+    "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
+    "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
+   }
+  },
+  {
+   "at": "2026-12-30T11:03:24.643143+00:00",
+   "bank_id": "faridabad-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Board of Directors/Administrator page: the bank is run by a Board of Administrators with 'Sh. Yaspal Dahiya DRCS, Gurugram' as Chairman and 'Sh. Praveen Kadian ARCS Faridabad, Palwal' as Member, and About Us places its jurisdiction in District Faridabad and Palwal, Haryana; the bank's links point to RCS Haryana. No page states the registering authority in one sentence, so the basis is the Haryana Registrar/DRCS-ARCS apparatus over this registered society, as both verifiers also concluded; accept at the standard label given both verifiers confirmed the exact value.",
+   "value": "Registrar of Cooperative Societies, Haryana",
+   "requested_value": "Registrar of Cooperative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5bd059b1",
+    "verifier_a": "verifiera-0c68ddaf",
+    "verifier_b": "verifierb-c34b9372",
+    "reviewer": "review-84a3bec9"
+   },
+   "bundle": "2026-12-30-101922-batch",
+   "bundle_hashes": {
+    "scout": "2a0b142377226630cdc246a11e4b38de48b60ab09389c665596ee1cccc18d607",
+    "verifier-a": "7e21e4038006c3120ec48f0d1ca9fca172b609e59dc3e97988eb6462e4b8bbb1",
+    "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
+    "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
+   }
   }
  ]
 }
