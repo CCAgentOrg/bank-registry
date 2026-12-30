@@ -24772,6 +24772,201 @@
     "verifier-b": "c6fad95ca23b9c3e882a5db51fd6874c8b4ec0c94cd5f3e995cc63a4cf37ffad",
     "review": "1eeb4867a177e592d29b5452edbc859f4ef104845273898ec849403742e509b2"
    }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page header reads 'This List has been updated as on December 21, 2026' and section H of the List of Insured Banks contains 'Hooghly District Central Co-Op. Bank Ltd.' (the nearby 'Hooghly Co-Operative Credit Bank Ltd.', Hooghly, West Bengal is a distinct bank). That short name is exactly the bank's own footer form on hooghlydccb.bank.in ('© 2018 Hooghly District Central Co-Op. Bank Ltd.'), tying the listing to the packet apex hooghlydccb.bank.in. Both verifiers confirmed on the same primary register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Wayback capture of the West Bengal Co-operation Department page (https://web.archive.org/web/20260611171555/https://cooperation.wb.gov.in/Central-Co-operative-Bank) and it states verbatim: the bank 'with Registration No. 32(HG) date 29.04.1966 has actually established in the year 1922 with the name Hooghly Co-operative Bank Ltd'. Both verifiers confirmed. The same page dates the present merged entity's registration to 29.04.1966; the YYYY value matches the department's establishment statement and the date_year shape.",
+   "value": "1922",
+   "requested_value": "1922",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The exact list value is not supported as 'previous legal or trading names'. I read the cited department page verbatim: 'Hooghly Co-operative Bank Ltd' is indeed the 1922 name of this institution, but 'Arambagh Co-operative Bank Ltd' is introduced as a different bank ('There was another Co-operative Bank at Arambagh named by Arambagh Co-operative Bank Ltd.') that amalgamated into it on 29.04.1966. Both Verifier A and Verifier B confirm the value while explicitly flagging this same nuance (an amalgamating predecessor, not a prior name of this society). Publishing the two-name list would assert the bank was formerly named Arambagh Co-operative Bank Ltd, which the source contradicts. Hold for a fresh bundle with the trimmed value ['Hooghly Co-operative Bank Ltd'] if the amalgamated bank's name is to be captured elsewhere.",
+   "value": null,
+   "requested_value": [
+    "Hooghly Co-operative Bank Ltd",
+    "Arambagh Co-operative Bank Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's own site at the packet apex https://hooghlydccb.bank.in/ : the 'Get in touch' block reads 'Netaji Subhas Road  Chinsurah   Hooghly  West Bengal - 712101' and the footer reads '© 2018 Hooghly District Central Co-Op. Bank Ltd.', confirming identity via the packet apex. The West Bengal Co-operation Department page gives the same registered office ('Netaji Subhash Road, P.O. Chinsurah, Dist Hooghly, PIN -712101'). Both verifiers confirmed; the second Chinsurah address (Amratala Gali, 712102) noted in the bundle is in the same town and does not affect city/state.",
+   "value": "Chinsurah, West Bengal",
+   "requested_value": "Chinsurah, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched West Bengal Co-operation Department page opens the Hooghly entry 'The Hooghly District Central Co-operative Bank Ltd, Netaji Subhash Road, P.O. Chinsurah, Dist Hooghly, PIN -712101 with Registration No. 32(HG) date 29.04.1966'. The bank's own footer and the DICGC entry use the abbreviated 'Hooghly District Central Co-Op. Bank Ltd.'; the hyphenated 'Co-operative' form claimed is the one carried in the department's text. Both verifiers confirmed.",
+   "value": "Hooghly District Central Co-operative Bank Ltd.",
+   "requested_value": "Hooghly District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched department page describes it as 'Hooghly District Central Co-operative Bank Ltd, being a premier Co-operative Institution in Hooghly', and it is a district central co-operative bank registered under the West Bengal co-operative framework (Registration No. 32(HG) dated 29.04.1966). The enum value 'cooperative' is directly supported; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Source check: the fetched Government of West Bengal Co-operation Department page records this society's state registration particulars ('with Registration No. 32(HG) date 29.04.1966'), and under the West Bengal co-operative statute the registering authority for a state-registered society is the Registrar of Co-operative Societies, West Bengal. Verifier A confirmed the same value; Verifier B abstained (not rejected) on the ground that the page does not print the authority's title verbatim, and I treat that as a phrasing caveat, not disagreement. Accepted on the published state registration record plus the statutory office of that name; the value is a designation, not an inferred name of a private party.",
+   "value": "Registrar of Co-operative Societies, West Bengal",
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
+  },
+  {
+   "at": "2026-12-30T16:23:06.207993+00:00",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched West Bengal Co-operation Department page states verbatim 'with Registration No. 32(HG) date 29.04.1966' for the Hooghly District Central Co-operative Bank Ltd at Netaji Subhash Road, P.O. Chinsurah (same entity and address as the packet apex site). Both verifiers confirmed.",
+   "value": "32(HG)",
+   "requested_value": "32(HG)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bbda77eb",
+    "verifier_a": "verifiera-5ec5dc72",
+    "verifier_b": "verifierb-d4393a15",
+    "reviewer": "review-4eaacc9e"
+   },
+   "bundle": "2026-12-30-161415-batch",
+   "bundle_hashes": {
+    "scout": "5eef88d28d584d983bd9888df4ef99fea9dad8cf61b6b9c2b5b98ce280953f16",
+    "verifier-a": "ab39a0dc513fb5e2b278caff9f9e9ff3bd39c92857945383eb0ebf34671332ea",
+    "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
+    "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
+   }
   }
  ]
 }
