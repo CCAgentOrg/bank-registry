@@ -23514,6 +23514,150 @@
     "verifier-b": "633723650b104727efb0341e83a5e7128956af10bfa452dddc0305290453336a",
     "review": "cff8bc8a760db26260a6bf506f98f4287db01bfad5b7dac1dad7253f685b9072"
    }
+  },
+  {
+   "at": "2026-12-30T10:54:41.718157+00:00",
+   "bank_id": "fatehpur-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page states 'This List has been updated as on December 21, 2026' and the entry 'Fatehpur District Co-Operative Bank Ltd.' sits in section F between 'Fatehgarh Sahib Central Coop. Bank Ltd' and 'Fazilka Central Co-Op Bank Ltd'. Both verifiers independently confirmed the same DICGC entry. Identity tied by the packet apex dcbfatehpur.bank.in and the DICGC name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ff3632d3",
+    "verifier_a": "verifiera-82268cc3",
+    "verifier_b": "verifierb-16a65d2a",
+    "reviewer": "review-c29b04e5"
+   },
+   "bundle": "2026-12-30-103810-batch",
+   "bundle_hashes": {
+    "scout": "4cde5ba884e7d4f144f80018e3117b073d603fa962515390aa91c682e4c25957",
+    "verifier-a": "00df8763be560911cdbef1e4450a4d7153b95f86ff3a1577a0c550fd55f07949",
+    "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
+    "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
+   }
+  },
+  {
+   "at": "2026-12-30T10:54:41.718157+00:00",
+   "bank_id": "fatehpur-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dcbfatehpur.bank.in/ directly; the 'हमारे बारे में' block names the bank 'फतेहपुर डिस्ट्रिक्ट को-आपरेटिव बैंक लि० (उ. प्र.)' and states it was registered on '30 जून 1944' under the Uttar Pradesh State Co-operative Societies Act, 1944. Exact date is published, so the YYYY-MM-DD shape is right. Both verifiers independently confirmed.",
+   "value": "1944-06-30",
+   "requested_value": "1944-06-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ff3632d3",
+    "verifier_a": "verifiera-82268cc3",
+    "verifier_b": "verifierb-16a65d2a",
+    "reviewer": "review-c29b04e5"
+   },
+   "bundle": "2026-12-30-103810-batch",
+   "bundle_hashes": {
+    "scout": "4cde5ba884e7d4f144f80018e3117b073d603fa962515390aa91c682e4c25957",
+    "verifier-a": "00df8763be560911cdbef1e4450a4d7153b95f86ff3a1577a0c550fd55f07949",
+    "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
+    "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
+   }
+  },
+  {
+   "at": "2026-12-30T10:54:41.718157+00:00",
+   "bank_id": "fatehpur-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own home page, fetched by me, gives 'Address. H.O.shadipur, fatehpur 212601 U.P.' — head office at Fatehpur, Uttar Pradesh; the same page carries the bank's Hindi name, so identity is the packet bank on apex dcbfatehpur.bank.in. Both verifiers independently confirmed.",
+   "value": "Fatehpur, Uttar Pradesh",
+   "requested_value": "Fatehpur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ff3632d3",
+    "verifier_a": "verifiera-82268cc3",
+    "verifier_b": "verifierb-16a65d2a",
+    "reviewer": "review-c29b04e5"
+   },
+   "bundle": "2026-12-30-103810-batch",
+   "bundle_hashes": {
+    "scout": "4cde5ba884e7d4f144f80018e3117b073d603fa962515390aa91c682e4c25957",
+    "verifier-a": "00df8763be560911cdbef1e4450a4d7153b95f86ff3a1577a0c550fd55f07949",
+    "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
+    "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
+   }
+  },
+  {
+   "at": "2026-12-30T10:54:41.718157+00:00",
+   "bank_id": "fatehpur-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I inspected both sources: DICGC's insured-banks list spells the registered English name exactly 'Fatehpur District Co-Operative Bank Ltd.', and the bank's own site renders it in Hindi as 'फतेहपुर डिस्ट्रिक्ट को-आपरेटिव बैंक लि० (उ. प्र.)'. Both verifiers independently confirmed the same string.",
+   "value": "Fatehpur District Co-Operative Bank Ltd.",
+   "requested_value": "Fatehpur District Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ff3632d3",
+    "verifier_a": "verifiera-82268cc3",
+    "verifier_b": "verifierb-16a65d2a",
+    "reviewer": "review-c29b04e5"
+   },
+   "bundle": "2026-12-30-103810-batch",
+   "bundle_hashes": {
+    "scout": "4cde5ba884e7d4f144f80018e3117b073d603fa962515390aa91c682e4c25957",
+    "verifier-a": "00df8763be560911cdbef1e4450a4d7153b95f86ff3a1577a0c550fd55f07949",
+    "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
+    "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
+   }
+  },
+  {
+   "at": "2026-12-30T10:54:41.718157+00:00",
+   "bank_id": "fatehpur-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The packet category is dccb, DICGC's list places the bank among co-operative banks, and its own home page (fetched by me) states it was registered under the Uttar Pradesh State Co-operative Societies Act, 1944 and that co-operative banks are governed by the B.R. Act 1949 and Banking Laws (Co-operative Societies) Act 1955. Enum value 'cooperative' matches the schema. Both verifiers independently confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ff3632d3",
+    "verifier_a": "verifiera-82268cc3",
+    "verifier_b": "verifierb-16a65d2a",
+    "reviewer": "review-c29b04e5"
+   },
+   "bundle": "2026-12-30-103810-batch",
+   "bundle_hashes": {
+    "scout": "4cde5ba884e7d4f144f80018e3117b073d603fa962515390aa91c682e4c25957",
+    "verifier-a": "00df8763be560911cdbef1e4450a4d7153b95f86ff3a1577a0c550fd55f07949",
+    "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
+    "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
+   }
+  },
+  {
+   "at": "2026-12-30T10:54:41.718157+00:00",
+   "bank_id": "fatehpur-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dcbfatehpur.bank.in/ and the page states registration on 30 June 1944 'उत्तर प्रदेश राज्य सहकारी समिति अधिनियम, 1944 के तहत' (under the Uttar Pradesh State Co-operative Societies Act, 1944), so the registering authority is the Uttar Pradesh Registrar of Co-operative Societies as the schema defines this field. Both verifiers independently confirmed the same value and both noted the registrar's own page (crcs.gov.in) was unreachable, so the authority's exact title is derived from the named statute rather than quoted verbatim; noted for the record, not a conflict.",
+   "value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ff3632d3",
+    "verifier_a": "verifiera-82268cc3",
+    "verifier_b": "verifierb-16a65d2a",
+    "reviewer": "review-c29b04e5"
+   },
+   "bundle": "2026-12-30-103810-batch",
+   "bundle_hashes": {
+    "scout": "4cde5ba884e7d4f144f80018e3117b073d603fa962515390aa91c682e4c25957",
+    "verifier-a": "00df8763be560911cdbef1e4450a4d7153b95f86ff3a1577a0c550fd55f07949",
+    "verifier-b": "ace5c64f048787207efdf83e181ecca8a22be6bd0d075fbfa113eb363891d55a",
+    "review": "5273fb5550854dde44dd181ff50caaba5ddc04e72fb6d2472f61a00afdff567f"
+   }
   }
  ]
 }
