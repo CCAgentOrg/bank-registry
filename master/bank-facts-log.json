@@ -21245,6 +21245,178 @@
     "verifier-b": "c32f12ab38188c4e85e211e409c429e1bf3c659a00543038b32ba05d1614f7ad",
     "review": "5d7356f623ad67f58cd404da4a151145560d6bc7031c901b999e70a718c8dce8"
    }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC 'List of Insured Banks' myself: page states 'This List has been updated as on December 21, 2026' and contains the entry 'District Co-Op. Bank Ltd., (Ayodhya),' in the letter-D section of the active insured-bank list. Both verifiers independently confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Lucknow Tribune (2024-06-03): 'District Cooperative Bank Ltd., Faizabad was established on 14 August 1906', about the same entity renamed Ayodhya. GLEIF record 335800W5137O39DFF669 (which I fetched directly) gives creationDate '1906-08-13T18:30:00Z', i.e. 14 August 1906 IST. Both verifiers confirmed.",
+   "value": "1906-08-14",
+   "requested_value": "1906-08-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record fetched directly lists otherNames '[{\"name\":\"DISTRICT CO-OPERATIVE BANK LIMITED, FAIZABAD\",\"type\":\"PREVIOUS_LEGAL_NAME\"}]' with a COMPLETED CHANGE_LEGAL_NAME event; press confirms RBI licence of 31 May 2024 amended the name from Faizabad to Ayodhya. Both verifiers confirmed.",
+   "value": [
+    "District Co-operative Bank Limited, Faizabad"
+   ],
+   "requested_value": [
+    "District Co-operative Bank Limited, Faizabad"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF headquartersAddress fetched directly: addressLines 'RAM PATH MARG, MOTIBAGAH SUB POST OFFICE, FZD CO-OP BANK LTD BEHIND BAR ASSO FZD FAIZABAD, AYODHYA', city 'AYODHYA', region 'IN-UP', country 'IN', postalCode '224001'. Press: 'the headquarter of the bank is located in Court Compound Ayodhya'. Both verifiers confirmed.",
+   "value": "Ayodhya, Uttar Pradesh",
+   "requested_value": "Ayodhya, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF entity.legalName fetched directly is 'DISTRICT CO-OPERATIVE BANK LIMITED AYODHYA' (record validated as GSTIN 09AALAD7984N1ZO), matching the packet name and DICGC entry; case-normalised only. Both verifiers confirmed.",
+   "value": "District Co-operative Bank Limited Ayodhya",
+   "requested_value": "District Co-operative Bank Limited Ayodhya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-bank list entry fetched directly names it a Co-Op. Bank, and the Uttar Pradesh Commissioner and Registrar of Co-operation portal (asset.uphq.in, fetched directly) lists 'District Cooperative Bank Ltd. Faizabad Branch Sohawal/Amaniganj/Masodha/...' under Society Type 'DCB' with status सक्रिय. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
+  },
+  {
+   "at": "2026-12-30T04:30:13.655242+00:00",
+   "bank_id": "district-co-operative-bank-limited-ayodhya",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched portal asset.uphq.in is headed 'कार्यालय आयुक्त एवं निबंधक सहकारिता / उत्तर प्रदेश, लखनऊ' (Office of the Commissioner and Registrar, Co-operation, Uttar Pradesh) with footer 'कार्यालय आयुक्त एवं निबंधक सहकारिता, उत्तर प्रदेश शासन', and its district report carries this bank's Faizabad/Ayodhya branches as DCB societies; a DCCB in Uttar Pradesh is registered under that registrar. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1e8b2006",
+    "verifier_a": "verifiera-6c25eb3d",
+    "verifier_b": "verifierb-6cebcc2f",
+    "reviewer": "review-f3079c2b"
+   },
+   "bundle": "2026-12-30-040146-batch",
+   "bundle_hashes": {
+    "scout": "89145afc4660f40e236d7dc5ebf6451483451ff83cc8fb67bd6160ccf3b46e9a",
+    "verifier-a": "77caba380688560acfac280e9083d45c8e6fb4c0b53057b3062b73eed681729a",
+    "verifier-b": "62f4faab3a3fc953a24c1486f91ea68f17d9f95f109d0aed53bc30764fc7bfd7",
+    "review": "64710cb6bc9e59f9e9b245baee081cb36dfb948138d15aa2dfd79d08d9260543"
+   }
   }
  ]
 }
