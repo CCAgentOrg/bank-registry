@@ -22305,6 +22305,198 @@
     "verifier-b": "f80ab4de4b395c42995bdce205feb206617725cbdb41fc9c7ebe55099a656bb0",
     "review": "4ce75916b985c5a46e5ae6f7def77ffd716782131da452ea96f919418a7308c3"
    }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself; the page states 'This List has been updated as on December 21, 2026' and contains 'Mahboobnagar Dist. Co-Op. Central Bank Ltd' in the M section, the only district central co-operative bank of that district on the list. Both verifiers confirmed. 'Mahboobnagar' is the older transliteration of Mahabubnagar, Telangana (the same page lists 'The Palamoor Co-Op. Urban Bank Ltd,Mahboobnagar,Telangana').",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's own recruitment notification PDF text: letterhead reads 'Reg No. 20942 / THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., MAHABUBNAGAR / (Govt. Partnered Bank) / Head Office ... Mahabubnagar - 509001, TG / RBI License No. RPCD. (H) COOP /20/05.08.03/2011-12 / (Estd 27.03.1920)'. GLEIF LEI 335800GTJNDDBIF99P22 creationDate 1920-03-26T18:30:00Z is 27 March 1920 in IST, consistent. Both verifiers confirmed.",
+   "value": "1920-03-27",
+   "requested_value": "1920-03-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched GLEIF LEI record 335800GTJNDDBIF99P22 myself: headquartersAddress and legalAddress both give city MAHABUBNAGAR, region IN-TS, country IN, postalCode 509001; the bank's own notification gives Head Office at Mahabubnagar 509001, TG. Street addresses differ between the two sources (Station Road vs Dist. Court Road) but the field asks for city and state only. Both verifiers confirmed.",
+   "value": "Mahabubnagar, Telangana",
+   "requested_value": "Mahabubnagar, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both sources myself. The bank's notification masthead reads 'THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., MAHABUBNAGAR' (body: 'The Mahabubnagar District Cooperative Central Bank Ltd., Mahabubnagar'); GLEIF legalName is 'THE DISTRICT CO-OPERATIVE CENTRAL BANK LIMITED, MAHABUBNAGAR'. The Scout value uses 'Ltd.' as the bank's own notice does, and matches the packet alias. Both verifiers confirmed.",
+   "value": "The District Co-operative Central Bank Ltd., Mahabubnagar",
+   "requested_value": "The District Co-operative Central Bank Ltd., Mahabubnagar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the 17 Oct 2026 Wayback capture of the official apex site page myself. It carries the header 'RBI Licence No. RPCD .CO-OP(H).7/05.08.01/2009-2010', page title 'Board of Directors | DCCB Mahabubnagar' (host mahabubnagardccb.bank.in, the packet apex) and lists 'Mohammad Shafi Ulla Khan — Chief Executive Officer — Mahabubnagar Dccb' under Executive Leadership, alongside 'Ms. Khushboo Gupta, IAS — Person In Charge'. The capture is within the 365-day TTL; live site was unreachable (TLS) to both verifiers. Verifier B's second capture (CeoSeniorOfficers) agrees. Both verifiers confirmed; the older NAFSCOB C.E.O. (I/C) entry and Feb 2026 vacancy note are pre-dated by the Oct 2026 official page.",
+   "value": "Mohammad Shafi Ulla Khan",
+   "requested_value": "Mohammad Shafi Ulla Khan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I confirmed in the bank's own notification that it is 'THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., MAHABUBNAGAR (Govt. Partnered Bank)' with a co-operative society registration number and an RBI co-operative bank licence (RPCD (H) COOP), and in DICGC's insured-bank list the corresponding entry 'Mahboobnagar Dist. Co-Op. Central Bank Ltd'. 'Govt. Partnered Bank' denotes state shareholding/partnership, not government control. Both verifiers confirmed the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://mahabubnagar.telangana.gov.in/co-operative myself (last updated 20.11.2026): the district Co-operative department page states 'Cooperative societies regulatory functionaries under Telangana Coop. Societies Act 1964 and MACS Act 1995. Registration of Cooperative Societies'. The bank is a registered Telangana co-operative society (its own notice: 'Reg No. 20942', head office Mahabubnagar TG), and Telangana societies are registered by the Registrar of Co-operative Societies under that Act. Both verifiers confirmed. Note the value names the current statutory registering authority; no document naming the pre-1956/pre-Telangana historical registrar was found, which is inherent to the field's registry convention.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
+  },
+  {
+   "at": "2026-12-30T07:37:57.048514+00:00",
+   "bank_id": "district-co-operative-central-bank-mahabubnagar",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's own recruitment notification PDF text myself; 'Reg No. 20942' appears at the head of the letterhead immediately above the bank's masthead, head-office address and RBI licence number, so the number is tied to this bank. Both verifiers confirmed. This is the Scout's exact value.",
+   "value": "20942",
+   "requested_value": "20942",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b26b2f6b",
+    "verifier_a": "verifiera-97afdda0",
+    "verifier_b": "verifierb-7a67d892",
+    "reviewer": "review-67464c1a"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "034ffc7115c0747efe970c57233d0c08fd9559be6390b01a71e9b7474248ea7f",
+    "verifier-a": "ca4a3b1ffee85fbf4d9202ebf26ba4bd5e19b73de87e2307ffdaf772dd80bd32",
+    "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
+    "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
+   }
   }
  ]
 }
