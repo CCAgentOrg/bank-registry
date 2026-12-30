@@ -30307,6 +30307,198 @@
     "verifier-b": "6d225eab386d38f542238a1562c5d0d41c1d9129720d2291a226286eddddb12a",
     "review": "fdb899352d628856709a364aba1fe411a6c05dad743417e01ee13ce1cde80ec3"
    }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I inspected the DICGC List of Insured Banks page directly: it states 'This List has been updated as on December 21, 2026' and carries the entry 'Jila Sahakari Kendriya Bank Maryadit, Sagar'. Identity tied to the packet name/apex dccbsagar.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the bank's official homepage header ('पंजीयन क्रमांक : 4 दिनांक : 19-10-1911') and its privacy statement ('Registration No-: 4 Date : 19-10-1911 ... was established in the year 1911'). Exact date is the society registration date, treated as establishment/incorporation for a co-operative bank and consistent with 'established in 1911'.",
+   "value": "1911-10-19",
+   "requested_value": "1911-10-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; official privacy statement gives 'Court Road, Near Municipal Corporation Sagar 470001 (M.P.)' and the RBI press release (prid=51450) names 'Jila Sahakari Kendriya Bank Maryadit, Sagar, Madhya Pradesh'.",
+   "value": "Sagar, Madhya Pradesh",
+   "requested_value": "Sagar, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I read the RBI press release and DICGC listing, which use this exact English name. The official Hindi form (जिला सहकारी केन्द्रीय बैंक मर्यादित, सागर) and the English rendering on the privacy page are translations, not a conflicting legal name.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Sagar",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Sagar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I fetched the 2026-09-23 Teenbatti News report on the bank's 115th AGM, which names 'मुख्य कार्यपालन अधिकारी श्री नीरज दुरेजा'. Corroborated by the June 2026 report. Caveat noted: the bank is under an administrator (Collector Pratibha Pal); the CEO office-holder is separately named and is within the 365-day TTL.",
+   "value": "Neeraj Dureja",
+   "requested_value": "Neeraj Dureja",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; bank's own site identifies it as 'जिला सहकारी केन्द्रीय बैंक मर्या. सागर' (a registered co-operative society, registration no. 4) and the packet category is dccb. No government/private shareholding indicated.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the Rewa Division (Government of Madhya Pradesh) Co-operation Department page, which states the department registers co-operative societies, including district central co-operative banks, under the MP Co-operative Societies Act 1960, and the bank's own site shows its MP society registration (No. 4). Value is the standard designation of that authority; note the 1911 registration predates current state boundaries but the bank is presently an MP society.",
+   "value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
+  },
+  {
+   "at": "2026-12-30T21:12:11.597724+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I verified on the official homepage ('पंजीयन क्रमांक : 4') and the privacy statement ('Registration No-: 4').",
+   "value": "4",
+   "requested_value": "4",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-829eb788",
+    "verifier_a": "verifiera-e4844c05",
+    "verifier_b": "verifierb-3b226032",
+    "reviewer": "review-680cd51c"
+   },
+   "bundle": "2026-12-30-210543-batch",
+   "bundle_hashes": {
+    "scout": "4308409320ff5ff9d3402fe5701bb5cf2030dadb5b8661b19f65daba71e1d44a",
+    "verifier-a": "a3506e87955aa2bccf7cf551624b940109f1fdd1f8d8185cbc2a2d822091f64d",
+    "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
+    "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
+   }
   }
  ]
 }
