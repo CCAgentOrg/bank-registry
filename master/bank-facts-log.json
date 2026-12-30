@@ -31439,6 +31439,174 @@
     "verifier-b": "25cec2eead4fb35c076ec073926e407ed487d08c1e72428140d406b7c598930b",
     "review": "01f5564eeae913f1fe497d894630e7443013c9abc48e37a6645ff58f030621c5"
    }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.dicgc.org.in/insured-banks myself: page states 'This List has been updated as on December 21, 2026' and the fetched body contains the line 'Jila Sah. Kendriya Bank Mydt., Mandsaur,' in the J block, matching packet bank_id/alias (Mydt = Maryadit) and the Mandsaur DCCB; the bank's own site also displays a DICGC QR/logo block.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://dccbmandsaur.bank.in/Home/About on the packet apex: 'जिला सहकारी केन्द्रीय बैंक मर्यादित, मंदसौर की स्थापना वर्ष 1918 में की गई थी।' (same sentence on the homepage). Only the year is published, so YYYY shape is correct; the conflicting LEI date and the unfetched NAFSCOB exact date are not used.",
+   "value": "1918",
+   "requested_value": "1918",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://dccbmandsaur.bank.in/ homepage footer myself: 'प्रधान कार्यालय- संजीत रोड़ इंदिरा सहकारी काम्प्लेक्स, मंदसौर(म.प्र.),458001' — head office labelled as such, city Mandsaur, state Madhya Pradesh.",
+   "value": "Mandsaur, Madhya Pradesh",
+   "requested_value": "Mandsaur, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the RBI press release https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58925 (2024-10-17) directly: it names 'Jila Sahakari Kendriya Bank Maryadit, Mandsaur, Madhya Pradesh (the bank)'. The bank's own site carries the same Hindi name 'ज़िला सहकारी केन्द्रीय बैंक मर्यादित, मंदसौर'.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Mandsaur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Mandsaur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched both cited pages: Free Press Journal (2026-06-16) — 'District Cooperative Bank CEO Sunil Kachhara said the bank has earmarked Rs 50 crore ... in Mandsaur and Neemuch districts'; Abhivadan Express (2026-12-30) — 'बैठक में मुख्य कार्यपालन अधिकारी सुनील कछारा ...' at the Mandasur DCCB headquarters meeting. Office-holder is current as of the bundle date; the Collector-appointed administrator governs the bank but the CEO post remains, so the value stands as the executive office-holder.",
+   "value": "Sunil Kachhara",
+   "requested_value": "Sunil Kachhara",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the bank's own home/About pages (name 'ज़िला सहकारी केन्द्रीय बैंक मर्यादित', banner 'सशक्त सहकारिता') and the FPJ article naming 'Mandsaur District Central Cooperative Bank'; the packet category is dccb, a registered co-operative society. Enum 'cooperative' is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:30.710744+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://dccbmandsaur.bank.in/ myself: its tender notice reads '... 03/08/2026 तक आयुक्त सहकारिता एंव पंजीयक कार्यालय के निर्देशानुसार ...', showing that office issuing directives to this bank; the Oct 2026 reorganisation order quoted by both verifiers is from 'आयुक्त सहकारिता एवं पंजीयक, सहकारी संस्थाएं (मध्यप्रदेश) भोपाल' over this same DCCB. The state co-operative registrar is therefore the statutory registration authority for this MP co-operative society. No registration certificate itself was fetched, so the value rests on the office's documented statutory authority.",
+   "value": "Commissioner and Registrar of Cooperative Societies, Madhya Pradesh",
+   "requested_value": "Commissioner and Registrar of Cooperative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b319d226",
+    "verifier_a": "verifiera-c90d3823",
+    "verifier_b": "verifierb-01273291",
+    "reviewer": "review-8f43204a"
+   },
+   "bundle": "2026-12-30-221315-batch",
+   "bundle_hashes": {
+    "scout": "ce23744c737d899698921124f2148f565fdd51b2359da8a25d25f54539890c0c",
+    "verifier-a": "b222a06ebd88368b79e7da116a9c2161fef2c5aceadc84bc8974b212c90ee2dd",
+    "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
+    "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
+   }
   }
  ]
 }
