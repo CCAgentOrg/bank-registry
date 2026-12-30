@@ -25835,6 +25835,150 @@
     "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
     "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
    }
+  },
+  {
+   "at": "2026-12-30T16:30:40.983624+00:00",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I re-fetched the DICGC List of Insured Banks ('This List has been updated as on December 21, 2026') and the active list contains 'Guntur District Co-Op. Central Bank Ltd.' in the G section, distinct from the separately listed 'Guntur Co-Operative Urban Bank Ltd' and 'Guntur Women Co-Operative Urban Bank Ltd'. Identity tied by apex gunturdccb.bank.in and IFSC prefix GDCX.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-78f860b0",
+    "verifier_a": "verifiera-d3c10234",
+    "verifier_b": "verifierb-67762a4a",
+    "reviewer": "review-4d31cfce"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "49f3a81b1685706547c3782bf2c52f51dbde6c2deed7bbb4495cec758c67bd5a",
+    "verifier-a": "206fcfbc4c9908225d2d4e54c2947558e7138b4e5bb8ca5e40d189ffc2ee1c43",
+    "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
+    "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:40.983624+00:00",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejects the Scout's year-only '1910' (hard block), arguing the schema requires YYYY-MM-DD when an exact registration date is published (23/11/1910 per the Ministry of Cooperation DCCB list for Andhra Pradesh). That reject is about this bank, not a namesake, so it cannot be overridden here. Verifier A confirms only the year from the NAFSCOB 100-years table, and the Ministry of Cooperation page was not directly fetchable in either verifier's run; Verifier A's own note records cooperatives.gov.in as unreachable. Value shape/precision conflict must be resolved by a fresh bundle with the primary register fetched directly.",
+   "value": null,
+   "requested_value": "1910",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-78f860b0",
+    "verifier_a": "verifiera-d3c10234",
+    "verifier_b": "verifierb-67762a4a",
+    "reviewer": "review-4d31cfce"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "49f3a81b1685706547c3782bf2c52f51dbde6c2deed7bbb4495cec758c67bd5a",
+    "verifier-a": "206fcfbc4c9908225d2d4e54c2947558e7138b4e5bb8ca5e40d189ffc2ee1c43",
+    "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
+    "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:40.983624+00:00",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I re-fetched gunturdccb.bank.in (the packet apex) and it states 'The Guntur District Cooperative Central Bank Ltd.,Tenali.' with footer 'Guntur District Cooperative Central Bank Ltd.., Tenali'. Identity is fixed by the apex site, RBI press release and DICGC listing. Noted in bundle that an administrative office is described at Brodipet, Guntur, but the bank's own official site names Tenali; Scout value retained as claimed.",
+   "value": "Tenali, Andhra Pradesh",
+   "requested_value": "Tenali, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-78f860b0",
+    "verifier_a": "verifiera-d3c10234",
+    "verifier_b": "verifierb-67762a4a",
+    "reviewer": "review-4d31cfce"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "49f3a81b1685706547c3782bf2c52f51dbde6c2deed7bbb4495cec758c67bd5a",
+    "verifier-a": "206fcfbc4c9908225d2d4e54c2947558e7138b4e5bb8ca5e40d189ffc2ee1c43",
+    "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
+    "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:40.983624+00:00",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the RBI press release 59844 (24 Feb 2025) which names 'The Guntur District Co-operative Central Bank Ltd., Andhra Pradesh (the bank)', and the official site banner 'Welcome to THE GUNTUR DISTRICT CO-OPERATIVE CENTRAL BANK LTD'. Exact Scout string matches the official usage.",
+   "value": "The Guntur District Co-operative Central Bank Ltd.",
+   "requested_value": "The Guntur District Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-78f860b0",
+    "verifier_a": "verifiera-d3c10234",
+    "verifier_b": "verifierb-67762a4a",
+    "reviewer": "review-4d31cfce"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "49f3a81b1685706547c3782bf2c52f51dbde6c2deed7bbb4495cec758c67bd5a",
+    "verifier-a": "206fcfbc4c9908225d2d4e54c2947558e7138b4e5bb8ca5e40d189ffc2ee1c43",
+    "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
+    "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:40.983624+00:00",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I re-fetched gunturdccb.bank.in/senior-officers/ which lists 'V.V.S.PHANI KUMAR ... CHIEF EXECUTIVE OFFICER' on the bank's own current Senior Officers page. Office-holder only; no other staff data recorded.",
+   "value": "V.V.S. Phani Kumar",
+   "requested_value": "V.V.S. Phani Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-78f860b0",
+    "verifier_a": "verifiera-d3c10234",
+    "verifier_b": "verifierb-67762a4a",
+    "reviewer": "review-4d31cfce"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "49f3a81b1685706547c3782bf2c52f51dbde6c2deed7bbb4495cec758c67bd5a",
+    "verifier-a": "206fcfbc4c9908225d2d4e54c2947558e7138b4e5bb8ca5e40d189ffc2ee1c43",
+    "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
+    "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:40.983624+00:00",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Official site describes the entity as a district cooperative central bank ('A Guntur District Co-operative Central Bank (DCCB) is a rural cooperative bank operating at the district level'); it appears in DICGC's insured co-operative banks list and the name/apex tie to the packet's dccb category. Enum value 'cooperative' is the correct schema value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-78f860b0",
+    "verifier_a": "verifiera-d3c10234",
+    "verifier_b": "verifierb-67762a4a",
+    "reviewer": "review-4d31cfce"
+   },
+   "bundle": "2026-12-30-150147-batch",
+   "bundle_hashes": {
+    "scout": "49f3a81b1685706547c3782bf2c52f51dbde6c2deed7bbb4495cec758c67bd5a",
+    "verifier-a": "206fcfbc4c9908225d2d4e54c2947558e7138b4e5bb8ca5e40d189ffc2ee1c43",
+    "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
+    "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
+   }
   }
  ]
 }
