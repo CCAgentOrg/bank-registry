@@ -27745,6 +27745,198 @@
     "verifier-b": "f172e712003b4975ae7b9be1235c340a5e312fc181105a83174691bf8abea113",
     "review": "e8d07c7eb84bb019f37906b9514e03d76dbc13383d1a6ef90d780ac2421b1d72"
    }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly (page header: 'This List has been updated as on December 21, 2026'); the raw list contains 'Jhalawar Kendriya Sahakari Bank Ltd.,' in the J section, distinct from the namesake urban bank 'Jhalawar Nagrik Sahakari Bank Ltd.' Both verifiers confirmed the same value. Identity tied by official name and Rajasthan DCCB listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I retrieved the live official page https://ccbjhalawar.bank.in/aboutus.php myself: 'Jhalawar Kendriya Sahakari Bank started functioning on 22nd March 1957' and the particulars table gives 'Date of Registration | 22nd March 1957'. Exact date precision supported; both verifiers confirmed (one live, one via a 2025-12-12 archive capture of the same official page).",
+   "value": "1957-03-22",
+   "requested_value": "1957-03-22",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official About us page states 'Head Office is situated at, Sahkar Bhawan, NH 12, Jhalrapatan Road, Jhalawar District'; RSCB's DCCB contact page gives the same head office address at Jhalrapatan-326023, Distt. Jhalawar (Raj). Jhalrapatan is within Jhalawar district, so the district-level value is accurate. Both verifiers confirmed.",
+   "value": "Jhalawar, Rajasthan",
+   "requested_value": "Jhalawar, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official page body (fetched by me) reads 'Jhalawar Kendriya Sahakari Bank Ltd. is registered as co-operative society under Rajasthan Co-operative Societies Act IV of 1953, Registration no is 319/O'; the DICGC insured-bank list uses the identical spelling. Page title/banner variant 'Sahkari' is a transliteration variant of the same bank. Both verifiers confirmed.",
+   "value": "Jhalawar Kendriya Sahakari Bank Ltd.",
+   "requested_value": "Jhalawar Kendriya Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the live official About us page myself and it carries 'SHRI VIKASH JEPH (Managing Director)', alongside the Collector-appointed Administrator. Verifier A confirmed the same value from the live page; Verifier B abstained (not a reject) because its only fetch was an Internet Archive capture of 2025-12-12, which is older than the 365-day TTL for an office-holder field and names a previous MD (Om Prakash Jain) consistent with a leadership change. No verifier rejected; the exact Scout value is supported by the current primary page I inspected.",
+   "value": "Vikash Jeph",
+   "requested_value": "Vikash Jeph",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official page states the bank 'is registered as co-operative society under Rajasthan Co-operative Societies Act IV of 1953' and is 'a RBI Licenced Co-operative bank'; the packet category is dccb. Enum value 'cooperative' fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official page states registration as a co-operative society under the Rajasthan Co-operative Societies Act IV of 1953; that Act is administered by the state Registrar of Co-operative Societies, Rajasthan. The registrar is not named verbatim, but the value is the standard normalisation of the cited statute and the schema requires the field for dccb. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
+  },
+  {
+   "at": "2026-12-30T18:14:04.594496+00:00",
+   "bank_id": "jhalawar-kendriya-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official About us page (fetched by me) reads 'Registration no is 319/O.' Both verifiers confirmed the same value from the official page (verifier B via its 2025-12-12 archive capture; the number is unchanged between capture and live page).",
+   "value": "319/O",
+   "requested_value": "319/O",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5f6fe3c2",
+    "verifier_a": "verifiera-09abb1e0",
+    "verifier_b": "verifierb-10f6fc10",
+    "reviewer": "review-97112d7d"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "53e91b323e0cbe34bffc42b84c763130ac74c3dd9cf95e69c882ecf9930e2efc",
+    "verifier-a": "3c00efc89b4d28559533d670f335aab8e312c822c3d8a9ad5c82bfeb8e427a08",
+    "verifier-b": "594e4208180e8266a7a1c190239b9c26f840f20b3e068d18635adb4794095f42",
+    "review": "e9097fb6c5174828d6c548e38dc244ba5343f97298a85c491ddd8e74b598c89a"
+   }
   }
  ]
 }
