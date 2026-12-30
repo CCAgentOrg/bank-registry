@@ -29895,6 +29895,226 @@
     "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
     "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
    }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched DICGC 'List of Insured Banks' page (stated updated as on 21 December 2026) and found the entry 'Jilla Sahakari Kendriya Bank Mydt Raipur'; the bank's own jskbraipur.bank.in header states 'जिला सहकारी केन्द्रीय बैंक मर्यादित रायपुर DICGC द्वारा पंजीकृत है' alongside the DICGC logo. Both verifiers confirmed the same value with the same sources.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official homepage states '02 जनवरी 1913 को बैंक का पंजीयन प्राप्त हुआ' (registration received 2 January 1913); independently fetched the bank's GeM tender PDF (GEM/2025/B/6879856) via text proxy, whose letterhead reads 'पंजीयन क्रमांक 01 दिनांक 02.01.1913'. Both verifiers confirmed the same date.",
+   "value": "1913-01-02",
+   "requested_value": "1913-01-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched jskbraipur.bank.in/history: 'पूर्व में इस बैंक का नाम दि “रायपुर को-आपरेटिव सेंट्रल बैंक लिमिटेड” था', i.e. the English rendering given (with the Hindi name the Scout noted). Both verifiers confirmed the same single former name.",
+   "value": [
+    "The Raipur Co-operative Central Bank Limited"
+   ],
+   "requested_value": [
+    "The Raipur Co-operative Central Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site footer on homepage/History reads 'प्रधान कार्यालय : जिला सहकारी केंद्रीय बैंक मर्यादित, रायपुर छत्तीसगढ़'; the 2023-24 audit report PDF states 'Head Office, Raipur (C.G)'. Both verifiers confirmed the same value.",
+   "value": "Raipur, Chhattisgarh",
+   "requested_value": "Raipur, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "1950-24 audit report text fetched via proxy states 'We have audited the accompanying financial statements of \"Jila Sahakari Kendriya Bank Maryadit, Raipur\"'; the GeM bid list shows 'Organisation Name Jilla Sahakari Kendriya Bank Maryadit, Raipur'. Both verifiers confirmed the same value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Raipur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Raipur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official Management page lists 'श्री भूपेश चन्द्रवंशी — मुख्य कार्यपालन अधिकारी' (Chief Executive Officer); I fetched the ITDC India report of 20 Nov 2026 which names 'Bhupesh Chandravanshi, CEO of the Raipur District Cooperative Central Bank', confirming the English spelling. Both verifiers confirmed; the older 2023-24 audit signature is superseded.",
+   "value": "Bhupesh Chandravanshi",
+   "requested_value": "Bhupesh Chandravanshi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Audit report refers to compliance with 'the Chhattisgarh Co-operative Societies Act 1960, Chhattisgarh Co-operative Societies rules 1962, the bye laws of the society' and the organisation is a district central co-operative bank under a state Registrar. Both verifiers confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Audit report cites 'guidelines issued by ... the Reserve Bank of India and Registrar of Co-operative societies, Chhattisgarh' and is countersigned 'Commissioner & Registrar Co-op. Socy. (C.G.)'; the tender letterhead references 'पंजीयक सहकारी संस्थाएं (छ.ग.)'. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Chhattisgarh",
+   "requested_value": "Registrar of Co-operative Societies, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
+  },
+  {
+   "at": "2026-12-30T21:06:34.397712+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched the GeM tender PDF (GEM/2025/B/6879856) via text proxy; the bank's letterhead block reads 'पंजीयन क्रमांक 01 दिनांक 02.01.1913' under 'JILA SAHAKARI KENDRIYA BANK MARYADIT'. Both verifiers confirmed '01' from the same document.",
+   "value": "01",
+   "requested_value": "01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1b98ed22",
+    "verifier_a": "verifiera-985abb5b",
+    "verifier_b": "verifierb-47aaa44c",
+    "reviewer": "review-7fbdab52"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "7588b2602d4770e29054f83f6e67316cceec1fecc3c1b1f127c09067390f7db6",
+    "verifier-a": "18677875055211dc468e0458ceb7118cba7077eef64e5de44da058704a6f5d54",
+    "verifier-b": "c20fa37a0089938bcac348172844ec6a87dd174f2c4a87d0fb77d180876ac8b4",
+    "review": "b3344aac1434b575111e36b1884ec0f301f0b4974535211a0c392aa306798b4f"
+   }
   }
  ]
 }
