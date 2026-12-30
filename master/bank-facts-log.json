@@ -28641,6 +28641,54 @@
     "verifier-b": "54771b9ffb2ca96b3b44686f7331e2683db157ef290496cd276042c03d5e9216",
     "review": "1f591b7a58f2702f4516ca30489d94653268f61b833b3a79b125ca25394b1b45"
    }
+  },
+  {
+   "at": "2026-12-30T20:11:32.757415+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity is tied to the packet apex host jskbkhandwa.bank.in (footer 'Jila Sahakari Kendriya Bank Maryadit, Khandwa', Hindi name जिला सहकारी केन्द्रीय बैंक मर्यादित खण्डवा, DICGC registration line, 1911 establishment). I fetched https://jskbkhandwa.bank.in/Chairman's%20Message.php myself; it reads verbatim 'श्री ऐ के हरसोला / मुख्य कार्यपालन अधिकारी / जिला सहकारी केन्द्रीय बैंक मर्यादित खंडवा', naming the CEO. Verifier A independently confirmed on the same page. Verifier B abstained (not a reject) citing conflicting names on the same host, but I inspected the page markup: the 'Management Team.php' table naming 'श्री ए.के. जैन — मुख्य कार्यo अधिकारी' is entirely inside an HTML comment and that page (like 'Our Patrons.php') is commented out of the current navigation and renders no text, so it is retired legacy content rather than published current evidence; the live HQ-officer page ('JSK Bank.php') lists only branch managers and does not contradict the CEO. Caveat recorded for the audit log: the Chairman's Message page is undated and the footer says 'All Rights Reserved 2016-2021', but the same host currently carries 31.03.2023 statements, a 2026-06-22 tender scan and a 2026-27 tender notice, so the site is maintained; recheck at the 365-day TTL.",
+   "value": "A K Harsola",
+   "requested_value": "A K Harsola",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-2fcdd105",
+    "verifier_a": "verifiera-47129249",
+    "verifier_b": "verifierb-051553f7",
+    "reviewer": "review-e981fe9a"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "40e67519837e5894fb06b5f8e3c1fccfcaf14078a9eb88e141a0745a2918c664",
+    "verifier-a": "88ce274b00c80ddaa362ebc30f6a3d7267664f6c7170af2ea6a5c3c4cf9f72a8",
+    "verifier-b": "b9c42f88ae9f8b285556e21c0bb4af0110e5c994a349f1563ba406f97b59c1b1",
+    "review": "1625379593fde072113714c977f12d2b755f5116075d1255abbbb80b6e291116"
+   }
+  },
+  {
+   "at": "2026-12-30T20:11:32.757415+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Ministry of Cooperation National Cooperative Database DCCB list (ncdc-stqc.php-staging.com/dccb-list?page=8) and confirmed row 147 verbatim: 'Jilla Sahakari Kendriya Bank Maryadit, Khandwa | MADHYA PRADESH | Khandwa (East Nimar) | 26 Nov 1911 | 13, RAMESHWAR ROAD KHANDWA M.P.', with the portal footer 'Contents are published by the respective states/UTs RCS offices and other state/national cooperatives'. The Khandwa address matches the bank's own site, so identity is tied to the packet bank rather than the namesake MP DCCB at Khargone (row 157). For a Madhya Pradesh district central co-operative bank the registering authority is the state Registrar of Cooperative Societies (Commissioner Cooperation & Registrar Cooperative Societies, MP), which is the body whose RCS record the portal publishes; both verifiers independently confirmed. Note the authority name is the statutory deducible from the MP registration record, not a verbatim string on the list page.",
+   "value": "Registrar of Cooperative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2fcdd105",
+    "verifier_a": "verifiera-47129249",
+    "verifier_b": "verifierb-051553f7",
+    "reviewer": "review-e981fe9a"
+   },
+   "bundle": "2026-12-30-200147-batch",
+   "bundle_hashes": {
+    "scout": "40e67519837e5894fb06b5f8e3c1fccfcaf14078a9eb88e141a0745a2918c664",
+    "verifier-a": "88ce274b00c80ddaa362ebc30f6a3d7267664f6c7170af2ea6a5c3c4cf9f72a8",
+    "verifier-b": "b9c42f88ae9f8b285556e21c0bb4af0110e5c994a349f1563ba406f97b59c1b1",
+    "review": "1625379593fde072113714c977f12d2b755f5116075d1255abbbb80b6e291116"
+   }
   }
  ]
 }
