@@ -26315,6 +26315,202 @@
     "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
     "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
    }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the packet apex https://jdcc.bank.in/en/ myself: the site banner reads 'Welcome To The Jalgaon District Central Co-Operative Bank Ltd., Jalgaon. IFSC: ICIC00JDCCB.' Registered office footer gives 27, Ring Road, Jalgaon 425001 Maharashtra; the DICGC list entry 'Jalgaon District Central Co-Op. Bank Ltd.' ties identity. Both verifiers confirmed the identical value.",
+   "value": "The Jalgaon District Central Co-operative Bank Ltd., Jalgaon",
+   "requested_value": "The Jalgaon District Central Co-operative Bank Ltd., Jalgaon",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://jdcc.bank.in/en/information.php and /mr/information.php: English page states 'The establishment ... was done on 19th May 1916 in Jalgaon'; Marathi page gives स्थापना दि.१९ मे १९१६. Registration followed 27 May 1916, so the establishment date is the correct one for this field. Homepage 'over 107 years' is consistent. Both verifiers confirmed.",
+   "value": "1916-05-19",
+   "requested_value": "1916-05-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own Marathi history page (fetched this run) names the predecessor 'पूर्व खान्देश डिस्ट्रीक्ट सेंट्रल को. ऑपरेटीव्ह बँक' and 'पूर्व खान्देश जिल्हा मध्यवर्ती सहकारी बँक' (East Khandesh = old name of Jalgaon district); the English page renders it loosely as 'the former Khandesh District Central Co-operative Bank'. The listed value is a faithful English rendering of the source name, not a new fact. Both verifiers confirmed the same value and flagged the translation.",
+   "value": [
+    "The East Khandesh District Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "The East Khandesh District Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site-wide footer on the fetched official pages: 'Registered Office 27, Ring Road, Jalgaon, 425001 Maharashtra, India' (Marathi page: 'नोंदणीकृत कार्यालय 27, रिंग रोड, जळगाव, ४२५००१ महाराष्ट्र, भारत'). City and state directly supported. Both verifiers confirmed.",
+   "value": "Jalgaon, Maharashtra",
+   "requested_value": "Jalgaon, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://jdcc.bank.in/en/management.php this run: 'The Jalgaon DCC Bank's Management Team' lists 'Mr. Jitendra Jaywantrao Deshmukh' first as 'Managing Director'. Office-holder only, within the no-personal-data rule. Page is undated (footer copyright 2024) but it is the live official page and no contradicting source appears in the bundle. Both verifiers confirmed.",
+   "value": "Jitendra Jaywantrao Deshmukh",
+   "requested_value": "Jitendra Jaywantrao Deshmukh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own page records registration as a co-operative society on 27 May 1916 with 147 institution/individual members and 7,534 members as of Nov 2015; packet category is dccb (district central co-operative bank) and the state RCS site (fetched this run) states DCCBs are governed under the Maharashtra Cooperative Societies Act 1960. Enum value 'cooperative' is directly supported. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the J section of the List of Insured Banks contains the exact entry 'Jalgaon District Central Co-Op. Bank Ltd.', distinct from the namesakes 'Jalgaon Janata Sahakari Bank Ltd.' and 'Jalgaon Peoples Co-Operative Bank Ltd.' on the same list; page header states 'updated as on December 21, 2026'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
+  },
+  {
+   "at": "2026-12-30T17:05:39.510119+00:00",
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://sahakarayukta.maharashtra.gov.in/ this run: the office's own page names itself 'Commissioner for Cooperation & Registrar of Cooperative Societies, Maharashtra State, Pune' and states its activities cover 'Banking including District Central Cooperative Banks ... governed under the Maharashtra Cooperative Societies Act 1960 and Rules 1961'. Combined with the bank's Jalgaon/Maharashtra location and its own statement that it was registered in 1916, the statutory registering authority is that office. Evidence is statute/category level (no per-bank registration certificate was retrievable from the RCS portal); both verifiers confirmed the identical value.",
+   "value": "Commissioner for Cooperation and Registrar of Co-operative Societies, Maharashtra State",
+   "requested_value": "Commissioner for Cooperation and Registrar of Co-operative Societies, Maharashtra State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a542428",
+    "verifier_a": "verifiera-827e78a9",
+    "verifier_b": "verifierb-d2395624",
+    "reviewer": "review-319d3df7"
+   },
+   "bundle": "2026-12-30-170147-batch",
+   "bundle_hashes": {
+    "scout": "cf7e1f5e3fd5184bd043bed38e0c60be34b08bc8f3713ac8cc719031a41d5ae8",
+    "verifier-a": "1d2287a73ea3cd94f66df8213cdcdc7f8e8d5a31e4d92e14d8cae21ae950ab19",
+    "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
+    "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
+   }
   }
  ]
 }
