@@ -22718,6 +22718,126 @@
     "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
     "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
    }
+  },
+  {
+   "at": "2026-12-30T08:09:37.704452+00:00",
+   "bank_id": "district-co-operative-central-bank-visakhapatnam",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex visakhapatnamdccb.bank.in: fetched About-us and Mission-and-Vision pages self-identify as 'DCCB-VISAKHAPATNAM' with GST 37AACAT0262C1ZW and a Visakhapatnam head office, matching the packet alias 'THE DISTRICT COOPERATIVE CENTRAL BANK LTD VISAKHAPATNAM'; homepage heading 'District Co-operative Central Bank Ltd' quoted by both verifiers agrees. Namesake UCB Visakhapatnam Co-Op Bank Ltd is a different entity. Both verifiers confirm the same value.",
+   "value": "District Co-operative Central Bank Ltd., Visakhapatnam",
+   "requested_value": "District Co-operative Central Bank Ltd., Visakhapatnam",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8543b9fd",
+    "verifier_a": "verifiera-65cf0e0a",
+    "verifier_b": "verifierb-2502203d",
+    "reviewer": "review-0c5a53d4"
+   },
+   "bundle": "2026-12-30-073801-batch",
+   "bundle_hashes": {
+    "scout": "6294e066272ced828f3f0b1b2f55661f424880b07eb57697e9845cfcfe31fae6",
+    "verifier-a": "a7c727d875685fe1ad6c2a0df9e351cd8252ac78d90585faa27290024678e625",
+    "verifier-b": "c0b0afe7fc7ec3fb82e3c4f99d22d593cf0fb22a16e2f15441aeb170afc07980",
+    "review": "7ce2b339a187f46897338c65a85aba875da9876c410ef25be44eddd6f075f06f"
+   }
+  },
+  {
+   "at": "2026-12-30T08:09:37.704452+00:00",
+   "bank_id": "district-co-operative-central-bank-visakhapatnam",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About-us contact block: 'Head Office, Door No: 58-14-57/2, YSR Sahakara Bhavan, Marripalem, VUDA Layout, Near PF Office, Visakhapatnam – 530009'; Mission-and-Vision page places the bank in 'the State of Andhra Pradesh'. Same head-office block repeats in site footer. Both verifiers confirm.",
+   "value": "Visakhapatnam, Andhra Pradesh",
+   "requested_value": "Visakhapatnam, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8543b9fd",
+    "verifier_a": "verifiera-65cf0e0a",
+    "verifier_b": "verifierb-2502203d",
+    "reviewer": "review-0c5a53d4"
+   },
+   "bundle": "2026-12-30-073801-batch",
+   "bundle_hashes": {
+    "scout": "6294e066272ced828f3f0b1b2f55661f424880b07eb57697e9845cfcfe31fae6",
+    "verifier-a": "a7c727d875685fe1ad6c2a0df9e351cd8252ac78d90585faa27290024678e625",
+    "verifier-b": "c0b0afe7fc7ec3fb82e3c4f99d22d593cf0fb22a16e2f15441aeb170afc07980",
+    "review": "7ce2b339a187f46897338c65a85aba875da9876c410ef25be44eddd6f075f06f"
+   }
+  },
+  {
+   "at": "2026-12-30T08:09:37.704452+00:00",
+   "bank_id": "district-co-operative-central-bank-visakhapatnam",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched pages describe a co-operative credit structure institution ('sound business and co-operative principles for sustainable and equitable growth of member Co-operative Credit Institutions'; 'Cooperatives in the State'), consistent with packet category dccb; no government/private ownership indicated. Both verifiers confirm; enum value 'cooperative' is the applicable one.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8543b9fd",
+    "verifier_a": "verifiera-65cf0e0a",
+    "verifier_b": "verifierb-2502203d",
+    "reviewer": "review-0c5a53d4"
+   },
+   "bundle": "2026-12-30-073801-batch",
+   "bundle_hashes": {
+    "scout": "6294e066272ced828f3f0b1b2f55661f424880b07eb57697e9845cfcfe31fae6",
+    "verifier-a": "a7c727d875685fe1ad6c2a0df9e351cd8252ac78d90585faa27290024678e625",
+    "verifier-b": "c0b0afe7fc7ec3fb82e3c4f99d22d593cf0fb22a16e2f15441aeb170afc07980",
+    "review": "7ce2b339a187f46897338c65a85aba875da9876c410ef25be44eddd6f075f06f"
+   }
+  },
+  {
+   "at": "2026-12-30T08:09:37.704452+00:00",
+   "bank_id": "district-co-operative-central-bank-visakhapatnam",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Mission-and-Vision page directly shows a photo captioned 'Smt. Y. Bindu Pratyusha — Chief Executive Officer (CEO)'. I also fetched Board-of-Management, which lists only 'Sri Kona Tata Rao — Person In Charge' (an in-charge chairperson-style entry, not a CEO designation) and names no alternative CEO; older D.V.S. Varma references are stale pre-2025 directory records not corroborated by any fetched current source. Both verifiers confirm the same value.",
+   "value": "Y. Bindu Pratyusha",
+   "requested_value": "Y. Bindu Pratyusha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8543b9fd",
+    "verifier_a": "verifiera-65cf0e0a",
+    "verifier_b": "verifierb-2502203d",
+    "reviewer": "review-0c5a53d4"
+   },
+   "bundle": "2026-12-30-073801-batch",
+   "bundle_hashes": {
+    "scout": "6294e066272ced828f3f0b1b2f55661f424880b07eb57697e9845cfcfe31fae6",
+    "verifier-a": "a7c727d875685fe1ad6c2a0df9e351cd8252ac78d90585faa27290024678e625",
+    "verifier-b": "c0b0afe7fc7ec3fb82e3c4f99d22d593cf0fb22a16e2f15441aeb170afc07980",
+    "review": "7ce2b339a187f46897338c65a85aba875da9876c410ef25be44eddd6f075f06f"
+   }
+  },
+  {
+   "at": "2026-12-30T08:09:37.704452+00:00",
+   "bank_id": "district-co-operative-central-bank-visakhapatnam",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC FAQ states 'All State, Central and Primary cooperative banks ... are covered under the Deposit Insurance Scheme. At present all co-operative banks are covered by the DICGC', and the bank's own site carries a DICGC display block; this bank is a district central co-operative bank, so coverage applies. DICGC's per-bank insured list does not print an unambiguous Visakhapatnam-labelled row, but nothing contradicts coverage. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8543b9fd",
+    "verifier_a": "verifiera-65cf0e0a",
+    "verifier_b": "verifierb-2502203d",
+    "reviewer": "review-0c5a53d4"
+   },
+   "bundle": "2026-12-30-073801-batch",
+   "bundle_hashes": {
+    "scout": "6294e066272ced828f3f0b1b2f55661f424880b07eb57697e9845cfcfe31fae6",
+    "verifier-a": "a7c727d875685fe1ad6c2a0df9e351cd8252ac78d90585faa27290024678e625",
+    "verifier-b": "c0b0afe7fc7ec3fb82e3c4f99d22d593cf0fb22a16e2f15441aeb170afc07980",
+    "review": "7ce2b339a187f46897338c65a85aba875da9876c410ef25be44eddd6f075f06f"
+   }
   }
  ]
 }
