@@ -155,20 +155,23 @@ for example:
 
 ```bash
 python3 scripts/fact_batch.py --commit --push \
-  --agent-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
+  --agent-cmd 'opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214'
 ```
 
-Run every role on the free TokenRouter model first and treat Go as a last-resort
-fallback: `--fallback-cmd` is tried once for a role only if the primary command
+The default agent command and the scheduled automation run every role on
+JarvisLabs Token Factory DeepSeek (`jarvislabs/deepseek-v4.1-flash-1214`).
+`--fallback-cmd` is tried once for a role only if the primary command
 fails or returns invalid JSON (`_raw-<role>-fallback.txt` preserves the fallback
-output). `--agent-cmd-role role=template` (repeatable) overrides a role for all
-banks; `--go-scout-categories` / `--go-scout-cmd` are retained for legacy
-category-based routing but are no longer used by the scheduled automation:
+output); the scheduled automation keeps `opencode-go/deepseek-v4.1-flash` as
+that last-resort fallback. `--agent-cmd-role role=template` (repeatable)
+overrides a role for all banks; `--go-scout-categories` / `--go-scout-cmd` are
+retained for legacy category-based routing but are no longer used by the
+scheduled automation:
 
 ```bash
 python3 scripts/fact_batch.py --commit --push --limit 8 --workers 3 --sleep 5 --agent-timeout 600 \
   --max-rate-limits-per-run 2 \
-  --agent-cmd 'opencode run --agent {agent} --format default --model console-tokenrouter/deepseek/deepseek-v4.1-flash-1214-free' \
+  --agent-cmd 'opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214' \
   --fallback-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```
 
@@ -182,7 +185,7 @@ quota does not burn through the queue. `fact_agents.py` retries a primary
 rate-limit once with jittered backoff and does **not** invoke `--fallback-cmd`
 (Go) on quota errors unless `--fallback-on-rate-limit` is passed — Go stays a
 fallback for non-quota failures only. Resume later with `--retry-failed` once
-the TokenRouter quota window resets.
+the provider quota window resets.
 
 Each bank run is isolated: an agent error or invalid bundle marks that bank
 `failed` in state and the loop moves on (default stop after 5 consecutive
@@ -222,7 +225,7 @@ comes first. Source checks do not call an agent on every run.
 - **Hourly (OpenCode automation):** `scripts/fact_source_watch.py` checks 200
   oldest sources per run (~3 hours to baseline all ~510) and, when a content
   change is flagged, triggers `fact_batch.py --retry-due --limit 6 --workers 6`
-  with TokenRouter-primary / Go-fallback routing (skipped cleanly if the main
+  with JarvisLabs-primary / Go-fallback routing (skipped cleanly if the main
   fact batch holds its job lock).
 - **Sentry shift (only when changed items exist):** classify a change as
   cosmetic/no-change, research, identity-event or source-replaced. Do not change

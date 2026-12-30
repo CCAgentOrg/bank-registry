@@ -4,7 +4,7 @@
 Runs `fact_ops.py source-check` over a small slice of monitored source URLs
 (gitignored cache only). If the check finds URLs whose content changed since the
 last accepted baseline, triggers a bounded `fact_batch.py --retry-due` run using
-the same TokenRouter-primary / Go-fallback model routing as the main batch, so
+the same JarvisLabs-primary / opencode-go-fallback model routing as the main batch, so
 only affected banks are re-researched.
 
 Skips re-verification cleanly when the main fact_batch job lock is held, so this
@@ -30,8 +30,8 @@ import factlib as F  # noqa: E402
 SCRIPTS = Path(__file__).resolve().parent
 STATE_DIR = F.CACHE / "fact-batch"
 LOG_PATH = STATE_DIR / "source-watch.log"
-FREE_CMD = "opencode run --agent {agent} --format default --model console-tokenrouter/deepseek/deepseek-v4.1-flash-1214-free"
-GO_FALLBACK_CMD = "opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash"
+PRIMARY_CMD = "opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214"
+FALLBACK_CMD = "opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash"
 
 
 def log(msg: str) -> None:
@@ -107,8 +107,8 @@ def main() -> int:
         sys.executable, str(SCRIPTS / "fact_batch.py"), "--retry-due",
         "--limit", str(args.verify_limit),
         "--workers", "6",
-        "--agent-cmd", FREE_CMD,
-        "--fallback-cmd", GO_FALLBACK_CMD,
+        "--agent-cmd", PRIMARY_CMD,
+        "--fallback-cmd", FALLBACK_CMD,
         "--agent-timeout", "900",
         "--max-consecutive-failures", "3",
         "--max-consecutive-rate-limits", "1",

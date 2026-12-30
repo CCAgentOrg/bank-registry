@@ -14,7 +14,7 @@ Examples:
     python3 scripts/fact_agents.py run --bank hdfc-bank-limited --dry-run
     python3 scripts/fact_agents.py run --bank hdfc-bank-limited --apply
     python3 scripts/fact_agents.py run --bank hdfc-bank-limited \
-        --agent-cmd 'opencode run --agent {agent} --format default'
+        --agent-cmd 'opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214'
     python3 scripts/fact_agents.py run --bank hdfc-bank-limited --bundle 2026-12-28-02
 """
 from __future__ import annotations
@@ -35,7 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import factlib as F  # noqa: E402
 import fact_ops  # noqa: E402
 
-DEFAULT_CMD = "opencode run --agent {agent} --format default"
+DEFAULT_CMD = "opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214"
 RATE_LIMIT_RE = re.compile(
     r"too many requests|account request limit|free usage limit|rate limit",
     re.I,
@@ -192,11 +192,11 @@ def cmd_run(args):
 
             primary = role_cmds.get(role, args.agent_cmd)
             obj, err = try_cmd(primary, "")
-            # TokenRouter free-tier 429s are transient: retry the primary once
-            # before spending any Go allowance on the fallback.
+            # Transient provider 429s: retry the primary once
+            # before spending any fallback allowance.
             if obj is None and err and RATE_LIMIT_RE.search(str(err)):
                 backoff = 10 + random.uniform(0, 15)
-                print(f"{role}: transient rate limit; retrying TokenRouter primary in {backoff:.0f}s", flush=True)
+                print(f"{role}: transient rate limit; retrying primary in {backoff:.0f}s", flush=True)
                 time.sleep(backoff)
                 obj, err = try_cmd(primary, "")
             if obj is None:

@@ -500,9 +500,74 @@ def sync_with_origin(args):
     log("git: local branch diverged from origin/main (push disabled; continuing)")
 
 
+ROLE_FILES = ("scout.json", "verifier-a.json", "verifier-b.json", "review.json")
+
+
+def reusable_bundle(bank_id, rec):
+    """Return the previous bundle id if a failed bank already has a complete valid bundle."""
+    if rec.get("status") != "failed":
+        return ""
+    prev = rec.get("bundle") or ""
+    if not prev:
+        return ""
+    prev_dir = F.BUNDLE_ROOT / bank_id / prev
+    if all((prev_dir / name).exists() for name in ROLE_FILES):
+        return prev
+    return ""
+
+
+def dirty_incoming_paths(incoming):
+    """Return locally dirty paths that also changed between HEAD and origin/main."""
+    if not incoming:
+        return []
+    proc = run_git(["status", "--porcelain"])
+    dirty = []
+    for line in proc.stdout.splitlines():
+        if not line.strip():
+            continue
+        rest = line[3:]
+        if " -> " in rest:
+            rest = rest.split(" -> ", 1)[1]
+        path = rest.strip('"')
+        if path in incoming:
+            dirty.append(path)
+    return dirty
+
+
+def preflight_git_sync(args):
+    """Fail before any agent runs if a later fast-forward to origin/main would be blocked."""
+    if staged_paths():
+        raise BatchStop(
+            "index already has staged changes; refusing to start batch:\n  "
+            + "\n  ".join(staged_paths())
+        )
+    fetch_origin(args)
+    head = git_stdout(["rev-parse", "HEAD"])
+    up = git_stdout(["rev-parse", "origin/main"])
+    if head == up or is_ancestor(up, head):
+        return
+    if not is_ancestor(head, up):
+        if args.push:
+            raise BatchStop(
+                "local branch and origin/main diverged; resolve manually (fetch/rebase) before starting"
+            )
+        return
+    incoming = set(git_stdout(["diff", "--name-only", "HEAD", "origin/main"]).splitlines())
+    dirty = dirty_incoming_paths(incoming)
+    if dirty:
+        raise BatchStop(
+            "working tree has uncommitted changes to paths incoming from origin/main; "
+            "commit/discard them before starting:\n  "
+            + "\n  ".join(dirty[:30])
+            + ("\n  ..." if len(dirty) > 30 else "")
+        )
+
+
 def process_bank(row, state, args):
     bank_id = row["bank_id"]
     rec = state["banks"].setdefault(bank_id, {"attempts": 0})
+    prev_status = rec.get("status")
+    prev_bundle = rec.get("bundle") or ""
     rec.update({
         "status": "running",
         "attempts": int(rec.get("attempts", 0) or 0) + 1,
@@ -510,57 +575,71 @@ def process_bank(row, state, args):
         "requested_fields": list(row.get("requested_fields") or []),
         "reasons": list(row.get("reasons") or []),
         "error": "",
+        "failure_kind": "",
     })
     save_state(state)
 
-    bundle_id = unique_bundle_id(bank_id)
-    rec["bundle"] = bundle_id
-    save_state(state)
-    bundle_dir = F.BUNDLE_ROOT / bank_id / bundle_id
+    role_files = ROLE_FILES
+    reuse_bundle = reusable_bundle(bank_id, {"status": prev_status, "bundle": prev_bundle})
 
-    cmd = [
-        sys.executable, str(SCRIPTS / "fact_agents.py"), "run",
-        "--bank", bank_id, "--bundle", bundle_id,
-        "--timeout", str(args.agent_timeout),
-    ]
-    if args.fields:
-        cmd += ["--fields", args.fields]
-    if args.agent_cmd:
-        cmd += ["--agent-cmd", args.agent_cmd]
-    if args.fallback_cmd:
-        cmd += ["--fallback-cmd", args.fallback_cmd]
-    role_cmds = list(args.agent_cmd_role)
-    if args.go_scout_categories and row.get("category") in args.go_scout_categories:
-        role_cmds.append(f"scout={args.go_scout_cmd}")
-    for spec in role_cmds:
-        cmd += ["--role-cmd", spec]
-    log(f"bank {bank_id}: agent chain start (bundle {bundle_id}, "
-        f"scout={', '.join(s for s in role_cmds if s.startswith('scout=')) or 'default'})")
-    try:
-        rc, agent_output = run_streaming(cmd)
-    except Exception as exc:  # noqa: BLE001
-        rec["status"] = "failed"
-        rec["error"] = f"agent chain launch error: {exc}"
-        rec["finished_at"] = now_iso()
+    if reuse_bundle:
+        bundle_id = reuse_bundle
+        bundle_dir = F.BUNDLE_ROOT / bank_id / bundle_id
+        rec["bundle"] = bundle_id
+        rec["bundle_ready"] = True
         save_state(state)
-        log(f"bank {bank_id}: FAILED — {rec['error']}")
-        return "failed"
-
-    if rc != 0:
-        rate_limited = bool(RATE_LIMIT_RE.search(agent_output))
-        rec["status"] = "failed"
-        rec["failure_kind"] = "rate-limit" if rate_limited else "agent-chain"
-        rec["error"] = (
-            f"rate limited by model provider (rc={rc}); bundle={bundle_id}"
-            if rate_limited else
-            f"agent chain failed (rc={rc}); bundle={bundle_id}"
-        )
-        rec["finished_at"] = now_iso()
+        log(f"bank {bank_id}: reusing completed bundle {bundle_id} (skipping agent chain)")
+        rc, agent_output = 0, ""
+    else:
+        bundle_id = unique_bundle_id(bank_id)
+        rec["bundle"] = bundle_id
+        rec["bundle_ready"] = False
         save_state(state)
-        log(f"bank {bank_id}: FAILED — {rec['error']}")
-        return "rate_limited" if rate_limited else "failed"
+        bundle_dir = F.BUNDLE_ROOT / bank_id / bundle_id
 
-    if not all((bundle_dir / name).exists() for name in ("scout.json", "verifier-a.json", "verifier-b.json", "review.json")):
+        cmd = [
+            sys.executable, str(SCRIPTS / "fact_agents.py"), "run",
+            "--bank", bank_id, "--bundle", bundle_id,
+            "--timeout", str(args.agent_timeout),
+        ]
+        if args.fields:
+            cmd += ["--fields", args.fields]
+        if args.agent_cmd:
+            cmd += ["--agent-cmd", args.agent_cmd]
+        if args.fallback_cmd:
+            cmd += ["--fallback-cmd", args.fallback_cmd]
+        role_cmds = list(args.agent_cmd_role)
+        if args.go_scout_categories and row.get("category") in args.go_scout_categories:
+            role_cmds.append(f"scout={args.go_scout_cmd}")
+        for spec in role_cmds:
+            cmd += ["--role-cmd", spec]
+        log(f"bank {bank_id}: agent chain start (bundle {bundle_id}, "
+            f"scout={', '.join(s for s in role_cmds if s.startswith('scout=')) or 'default'})")
+        try:
+            rc, agent_output = run_streaming(cmd)
+        except Exception as exc:  # noqa: BLE001
+            rec["status"] = "failed"
+            rec["error"] = f"agent chain launch error: {exc}"
+            rec["finished_at"] = now_iso()
+            save_state(state)
+            log(f"bank {bank_id}: FAILED — {rec['error']}")
+            return "failed"
+
+        if rc != 0:
+            rate_limited = bool(RATE_LIMIT_RE.search(agent_output))
+            rec["status"] = "failed"
+            rec["failure_kind"] = "rate-limit" if rate_limited else "agent-chain"
+            rec["error"] = (
+                f"rate limited by model provider (rc={rc}); bundle={bundle_id}"
+                if rate_limited else
+                f"agent chain failed (rc={rc}); bundle={bundle_id}"
+            )
+            rec["finished_at"] = now_iso()
+            save_state(state)
+            log(f"bank {bank_id}: FAILED — {rec['error']}")
+            return "rate_limited" if rate_limited else "failed"
+
+    if not all((bundle_dir / name).exists() for name in role_files):
         # fact_agents exits 0 without creating a bundle when nothing is due.
         rec["status"] = "done"
         rec["accepted"] = 0
@@ -570,6 +649,8 @@ def process_bank(row, state, args):
         save_state(state)
         log(f"bank {bank_id}: done — nothing due")
         return "done"
+    rec["bundle_ready"] = True
+    save_state(state)
 
     try:
         with git_pipeline_lock():
@@ -741,7 +822,7 @@ def main():
     ap.add_argument("--go-scout-categories", default="",
                     help="comma-separated bank categories whose scout uses --go-scout-cmd (others stay on --agent-cmd)")
     ap.add_argument("--go-scout-cmd",
-                    default="opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash",
+                    default="opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214",
                     help="scout command template for --go-scout-categories")
     ap.add_argument("--agent-timeout", type=float, default=1800.0, help="per-role agent timeout seconds")
     ap.add_argument("--commit", action="store_true", help="commit one bank at a time (only allowed paths)")
@@ -783,6 +864,11 @@ def main():
         if not candidates:
             log("no candidate banks to process (state may already be complete; use --retry-failed/--retry-due/--force)")
             return 0
+        try:
+            preflight_git_sync(args)
+        except BatchStop as exc:
+            log(f"batch STOPPED (preflight): {exc}")
+            return 1
         log(f"batch start: {len(candidates)} candidate(s), commit={args.commit}, push={args.push}, "
             f"state={STATE_PATH.relative_to(ROOT)}, pid={os.getpid()}")
         stats = {
