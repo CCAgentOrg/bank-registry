@@ -24408,6 +24408,202 @@
     "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
     "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
    }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of https://www.dicgc.org.in/insured-banks (page states 'updated as on December 21, 2026') shows 'Haryana Gramin Bank' in the H section; only one Haryana Gramin entry and no 'Sarva Haryana Gramin Bank', so it is the current renamed entity. Both verifiers confirm; identity tied by name, RRB status and packet apexes.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site about-content API (fetched) states 'Two banks “Haryana Gramin Bank and the Gurgaon Gramin Bank” were merged on November 29, 2013 and Sarva Haryana Gramin Bank was formed having its head office at Rohtak.' Exact published amalgamation date, so YYYY-MM-DD is correct; earlier predecessor entities (1975, 2005, 1976) were merged into this legal entity, not its establishment. Both verifiers confirm.",
+   "value": "2013-11-29",
+   "requested_value": "2013-11-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release 2025-2026/2066 (prid=62182, fetched) lists 'Sl. 6 Old Name of the RRB: Sarva Haryana Gramin Bank / New Name: Haryana Gramin Bank' under the Second Schedule alteration (notification dated Jan 12, 2026, Gazette Feb 03, 2026). Official about-content says 'the name of Sarva Haryana Gramin Bank has been changed to Haryana Gramin Bank.' Merged predecessors are separate entities, correctly excluded. Both verifiers confirm.",
+   "value": [
+    "Sarva Haryana Gramin Bank"
+   ],
+   "requested_value": [
+    "Sarva Haryana Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site contact-directory API (fetched) gives \"headOffice\":{\"name\":\"Head Office — Rohtak\",\"address\":[\"HGB House, Plot 1, Sector 3\",null,\"Rohtak\",\"Haryana\",\"124001\"]} and about-content confirms the head office at Rohtak since formation. Both verifiers confirm.",
+   "value": "Rohtak, Haryana",
+   "requested_value": "Rohtak, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release 2025-2026/2066 (fetched) records the Second Schedule name alteration from Sarva Haryana Gramin Bank to Haryana Gramin Bank; bank's own site and APIs use Haryana Gramin Bank as the current name. Both verifiers confirm.",
+   "value": "Haryana Gramin Bank",
+   "requested_value": "Haryana Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official board-members API (fetched) returns an active record: \"name\":\"Sh. Sumant Kumar\",\"designation\":\"Chairman\",\"organization\":\"Haryana Gramin Bank\"; about-content (fetched) carries \"chairmanName\":\"Sumant Kumar\" in the chairman's message signed 'Sumant Kumar, Chairman, Haryana Gramin Bank'. For an RRB the Chairman is the chief executive, matching the field's MD/CEO office-holder scope; honorific dropped in the value is acceptable. Both verifiers confirm.",
+   "value": "Sumant Kumar",
+   "requested_value": "Sumant Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release 2025-2066 (fetched) places this bank (as Sarva Haryana Gramin Bank) in the Second Schedule list of Regional Rural Banks; official about-content confirms PNB sponsorship and the board API shows DFS/Government of India, RBI, NABARD and PNB nominees, consistent with tripartite RRB ownership. Schema help explicitly classifies jointly owned institutions such as RRBs as 'joint'; the site's marketing phrase 'Government-owned scheduled bank' is promotional and does not override the RRB classification. Both verifiers confirm.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
+  },
+  {
+   "at": "2026-12-30T16:15:21.687629+00:00",
+   "bank_id": "haryana-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official about-content (fetched) states 'Bank was sponsored by Punjab national bank' for the entity formed on 29.11.2013; board-members API lists PNB nominees (Zonal Manager, Punjab National Bank, Chandigarh; DGM, PNB Head Office, New Delhi), and the contact directory's vigilance cell points to PNB. Gurgaon Gramin Bank's former Syndicate Bank sponsorship was superseded by the 2013 amalgamation. Both verifiers confirm.",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b3cbe2bb",
+    "verifier_a": "verifiera-7c17bc44",
+    "verifier_b": "verifierb-9e6ac43d",
+    "reviewer": "review-33143529"
+   },
+   "bundle": "2026-12-30-160955-batch",
+   "bundle_hashes": {
+    "scout": "281d7768331f1ec9db397f8f2fd482d1a70a220bcdafd138370511a384fff728",
+    "verifier-a": "e48791e0bddbab55c9090687f8645494525f7527a01c71a7e7636892082664a1",
+    "verifier-b": "16b00ed7312d2d0b472af40e9f34c7ad20230c358f1ebe6732b18d5651a97f5e",
+    "review": "e593d6dbd787fa94a2253affc9a0f060f77f737f8dff192fe2b3c4acbf7e5cfd"
+   }
   }
  ]
 }
