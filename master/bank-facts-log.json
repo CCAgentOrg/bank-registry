@@ -24967,6 +24967,226 @@
     "verifier-b": "afe94dd6dcadb4e226bc8183b6ad97995e17b694d7cf36752d0f4d0a34fca5e0",
     "review": "898ce0aa913791a0d562b49622745decdaef7d85e3df2e7c24f81e6e17819eab"
    }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (header 'This List has been updated as on December 21, 2026') and directly confirmed the entry 'Gandhibag Sahakari Bank Ltd Nagpur,Nagpur,Maharashtra'. Both verifiers independently confirm against the same page.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank About Us ('established on 6th April, 1963') and History ('8th April 1963') pages; both support the year 1963, and the day conflict justifies year-only value per schema. Both verifiers independently confirm.",
+   "value": "1963",
+   "requested_value": "1963",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched History page states the entity came into existence on 8th April 1963 as Gandhibag Navyug Urban co-operative Credit Society and was converted into a bank after RBI licence of 1 January 1977. Both verifiers independently confirm.",
+   "value": [
+    "Gandhibag Navyug Urban Co-operative Credit Society"
+   ],
+   "requested_value": [
+    "Gandhibag Navyug Urban Co-operative Credit Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched contact page identifies Head Office at Chitnispark Chowk, Ruikar Marg, Mahal, Nagpur-440 032; DICGC list entry places the bank in Nagpur, Maharashtra. Both verifiers independently confirm.",
+   "value": "Nagpur, Maharashtra",
+   "requested_value": "Nagpur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us and site header use 'Gandhibag Sahakari Bank Ltd.'; DICGC list entry uses 'Gandhibag Sahakari Bank Ltd Nagpur'. Both verifiers independently confirm.",
+   "value": "Gandhibag Sahakari Bank Ltd.",
+   "requested_value": "Gandhibag Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Board of Directors page lists 'Shri. Aakash Dnyaneshwar Dambhare | Chief Executive Officer'. Both verifiers independently confirm.",
+   "value": "Aakash Dnyaneshwar Dambhare",
+   "requested_value": "Aakash Dnyaneshwar Dambhare",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us and Board of Directors pages describe a co-operative society registered under the Maharashtra Co-operative Societies Act, 1960, converted into a bank in 1977. Both verifiers independently confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us ('under co-operative Society Act, 1960') and Board of Directors (Maharashtra Co-operative Societies Act, 1960; records maintained as prescribed by 'Registrar of Societies'); with Nagpur, Maharashtra location this supports the state Registrar of Co-operative Societies, Maharashtra. Both verifiers independently confirm.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:21.253457+00:00",
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us states 'bearing registration number BNK-106/63 under co-operative Society Act, 1960'. Both verifiers independently confirm.",
+   "value": "BNK-106/63",
+   "requested_value": "BNK-106/63",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4bfbf273",
+    "verifier_a": "verifiera-0cebdd5d",
+    "verifier_b": "verifierb-a5ad811a",
+    "reviewer": "review-420e95fd"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "14074dbeb6646d216bfc4c29efeb6f3c616a8cf32fb0ef72ee58d02626a8ff87",
+    "verifier-a": "f58bb36632b8b895c6adb554e278eff6e9f7535c90ba98e58f68d4bc633266f3",
+    "verifier-b": "3f39b3241a91616e28f0e5b599ef8d2cffdc17247da2e935522914a7e0edf0bb",
+    "review": "f317a4f5ff76e236e67602717c187dbd5202096b2906546b37e51b911771dee6"
+   }
   }
  ]
 }
