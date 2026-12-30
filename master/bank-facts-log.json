@@ -25667,6 +25667,174 @@
     "verifier-b": "9defb2ec0a3078dfd00c1e9f8402683b09d871773628cdd3537ad0f1d5c3961a",
     "review": "614367da92fd5ee180b99be7213e4f79b60252686663dd5beeaf20f5c9613068"
    }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (updated 21 Dec 2026) directly; it lists 'The Gadchiroli Dist. Central Co-Op Bank'. The bank's own site footer carries 'The Gadchiroli DCC Bank Register with DICGC'. Both verifiers confirm; identity anchored by apex gdccbank.bank.in and IFSC GDCB.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's About page directly; it states 'Since its inception on November 8, 1985, The Gadchiroli District Co-operative Bank Ltd. ...'. Both verifiers confirm the same date.",
+   "value": "1985-11-08",
+   "requested_value": "1985-11-08",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site footer on fetched pages gives head office 'Near ST Bus Stand, Dhanora Road, Gadchiroli, Tal. Gadchiroli, Dist. Gadchiroli - 442605'; state Maharashtra follows from the bank being a Gadchiroli DCCB regulated by the Maharashtra CC & RCS page (fetched). Both verifiers confirm.",
+   "value": "Gadchiroli, Maharashtra",
+   "requested_value": "Gadchiroli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page greets 'Welcome to The Gadchiroli District Central Co-Operative Bank Ltd. Gadchiroli!' and site footer uses 'The Gadchiroli District Central Co-op Bank Ltd. Gadchiroli'; minor capitalization variant of the same registered name. Both verifiers confirm.",
+   "value": "The Gadchiroli District Central Co-operative Bank Ltd.",
+   "requested_value": "The Gadchiroli District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's Administration page directly; it lists 'Mr. Satish P. Ayalwar' as 'Chief Executive Officer' on a currently maintained site (copyright 2026). Both verifiers confirm; public office-holder only.",
+   "value": "Satish P. Ayalwar",
+   "requested_value": "Satish P. Ayalwar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is a registered district central co-operative bank in Maharashtra; fetched About page describes its cooperative banking mandate and the Maharashtra CC & RCS page (fetched) confirms DCCBs are part of the state cooperative network. Both verifiers confirm the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:30:37.035180+00:00",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Maharashtra Department of Cooperation introduction page directly; it states the Commissioner for Cooperation and Registrar of Cooperative Societies regulates District Central Cooperative Banks and handles 'Registration and governance of cooperative societies' under the Maharashtra Cooperative Societies Act, 1960. The bank is a Gadchiroli (Maharashtra) DCCB. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c124b153",
+    "verifier_a": "verifiera-0b72ff7f",
+    "verifier_b": "verifierb-f3f42314",
+    "reviewer": "review-bb949afb"
+   },
+   "bundle": "2026-12-30-120147-batch",
+   "bundle_hashes": {
+    "scout": "cc9f7922acc81df5b472b457ba512d790b9ae1ada75b4f5ade25deb9c0cf2dc1",
+    "verifier-a": "75269ec6d7679ab1e13120ccd84d9f35a1d8b6d3993772dd9d1a585933b1b2a3",
+    "verifier-b": "908f2d88cc3feaea491385f2ddeaaebf799ffcc33e6183305170fadeed4ef87c",
+    "review": "ffe2d6ed326dd594c6d56676779dba3a988dfed4760e6b227df7b025271c4e9a"
+   }
   }
  ]
 }
