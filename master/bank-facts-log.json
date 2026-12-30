@@ -21969,6 +21969,174 @@
     "verifier-b": "67a5d32e4b01e84df3626e73434b7cbdb8e9bba2da0fc57fcfab35bf68977c03",
     "review": "862882b832e5d7f46317d6fb42a7e438da4188f5529dd7fd5b33cf3bfa278421"
    }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied via Sitapur DCCB anchors (IFSC DISX, apex dcbsitapur.bank.in, dcbsitapur.org). I fetched the DICGC 'List of Insured Banks' (page states updated as on December 21, 2026) directly and it lists 'Zila Sahakari Bank Ltd., Sitapur,' under Z. Both verifiers confirmed the same value from the same page.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the NAFSCOB '100 Years Old SCB, DCCBs and PACS' PDF: under UTTAR PRADESH, entry 26 'Zila Sahkari Bank Ltd., Sitapur 28-01-1920' under column 'Date of Establishment / Registration'. I also fetched the Ministry of Cooperation NCDC DCCB list row 350: 'Jilla Sahkari Bank Ltd., Sitapur | UTTAR PRADESH | SITAPUR | 28 Jan 1920'. The bank's own history text says banking business commenced in 1920; the Raebareli 1906 text on its history page is copy-paste residue and correctly disregarded. Both verifiers confirmed.",
+   "value": "1920-01-28",
+   "requested_value": "1920-01-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NCDC DCCB row 350 gives district SITAPUR, state UTTAR PRADESH, address '2 Mall Road Begum Bagh Sitapur'; the NAFSCOB 2025-26 DCCB Directory entry 42 gives 'ZILA SAHAKARI BANK LTD., SITAPUR ... 2-MALL ROAD, BEGUM BAGH (BISWAN) SITAPUR - 261 001'; the bank's own site places the head office in Sitapur. My direct fetch of contact.php hit a JS challenge, but the city/state value is supported by the two fetched directories and the bank homepage. Both verifiers confirmed.",
+   "value": "Sitapur, Uttar Pradesh",
+   "requested_value": "Sitapur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC list (fetched directly) uses 'Zila Sahakari Bank Ltd., Sitapur,' and the NAFSCOB 100-years PDF and 2025-26 directory use 'Zila Sahkari Bank Ltd., Sitapur' (spelling variant Sahakari/Sahkari only); the bank's own site titles itself 'Zila Sahkari Bank Ltd Sitapur' / 'Zila Sahkari Bank Limited Sitapur'. Both verifiers confirmed the same value.",
+   "value": "Zila Sahkari Bank Ltd., Sitapur",
+   "requested_value": "Zila Sahkari Bank Ltd., Sitapur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dcbsitapur.org/about.php?id=25 (CEO Message) which names 'Mr. Suneel Kumar Tripathi' as 'Cheif Executive Officer' in a message addressed to District Co-operative Bank Ltd. Sitapur. Verifier A confirmed the same value; Verifier B abstained (not rejected), flagging that the page is stale (footer (c) 2020) and that the site's head-office staff page names a different CEO with a dcbsultanpur.org e-mail, which is copy-paste residue from Sultanpur DCCB and unusable. Currency is corroborated by the NAFSCOB DCCB Directory 2025-2026 (April 2026) which lists 'SHRI SUNIL TRIPATHI GENERAL MANAGER' at Sitapur (entry 42, Shenil/Sunil variant is the same person); the directory's duplicated phone number is a data-entry oddity, not a contradiction. No verifier rejected the claim.",
+   "value": "Suneel Kumar Tripathi",
+   "requested_value": "Suneel Kumar Tripathi",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dcbsitapur.org/index.php: 'District Co-Opreative Bank Ltd. Sitapur, District Sitapur is registered under U.P.Co-Op. Societies Act 1965 and is Licensed by Reserve Bank of India ... (AACS) License No.:- DCBS.LK.42(DCCB)/2016'. NCDC lists it as a District Central Cooperative Bank. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
+  },
+  {
+   "at": "2026-12-30T06:55:37.753011+00:00",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own history text (fetched via dcbsitapur.org/index.php) states it is registered under the U.P. Co-operative Societies Act 1965, whose registering authority is the Registrar of Co-operative Societies, Uttar Pradesh; the NCDC DCCB record (date of registration 28 Jan 1920) is published by the state RCS office. This is a statutory mapping from the cited Act rather than a printed label, as both verifiers noted, and both confirmed the value. No source supports a more specific office name.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed6acf83",
+    "verifier_a": "verifiera-319fe4d8",
+    "verifier_b": "verifierb-ffa1aeb0",
+    "reviewer": "review-d5ab7d16"
+   },
+   "bundle": "2026-12-30-062448-batch",
+   "bundle_hashes": {
+    "scout": "3c1f0a797c1c2a2c29b61eb11b3acddd1735a459b7a7dda492f70496ef14c6cb",
+    "verifier-a": "c14b4da4d4d02faa5a69001b54dfa9b6e47b4eb665fc7060021dfd86f06c1ffa",
+    "verifier-b": "0373a040fcdf3fdd9257488e20e3abf9de3c0c297dd932e46c3882670d173981",
+    "review": "e227bf6d0899ea4bc020a4396230729c86ae241dd38bc60e224c61815fe86fde"
+   }
   }
  ]
 }
