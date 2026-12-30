@@ -31607,6 +31607,150 @@
     "verifier-b": "cf841d619fbed2608a430995dc5cf6c62d702f71de561d01ecaa6ad88abdea36",
     "review": "8b78dd004b055cd0d7d39ff9a4049695d0ec7c9677818a43e8e0be510ec6aa5f"
    }
+  },
+  {
+   "at": "2026-12-30T22:19:27.881621+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed the same value and I fetched the packet apex https://jskbmorena.bank.in/ and /Home/About myself: page title, header, About page heading and copyright all read 'JILA SAHAKARI KENDRIYA BANK MYDT. MORENA & SHEOPUR'. Identity tied by apex jskbmorena.bank.in, DCCB category and Morena/Sheopur footprint.",
+   "value": "Jila Sahakari Kendriya Bank Mydt. Morena & Sheopur",
+   "requested_value": "Jila Sahakari Kendriya Bank Mydt. Morena & Sheopur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3fe8d7a5",
+    "verifier_a": "verifiera-bd20d765",
+    "verifier_b": "verifierb-dd97f9d2",
+    "reviewer": "review-9f5955ab"
+   },
+   "bundle": "2026-12-30-221715-batch",
+   "bundle_hashes": {
+    "scout": "6491238590b1656ceb56ed6c7a317cc09ed9fd47a4cd410216305f9858978d07",
+    "verifier-a": "c08086eef10444e428617c5c7809603e74a19fdfa1d27dd046267ed88df582e6",
+    "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
+    "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
+   }
+  },
+  {
+   "at": "2026-12-30T22:19:27.881621+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the About page ('Established 15 September 1919', 'JSKB Maryadit, Morena & Sheopur was established on 15th September 1919 as a cooperative bank') and homepage ('Estd: 15 Sept 1919'). Exact date is published, so YYYY-MM-DD is supported.",
+   "value": "1919-09-15",
+   "requested_value": "1919-09-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3fe8d7a5",
+    "verifier_a": "verifiera-bd20d765",
+    "verifier_b": "verifierb-dd97f9d2",
+    "reviewer": "review-9f5955ab"
+   },
+   "bundle": "2026-12-30-221715-batch",
+   "bundle_hashes": {
+    "scout": "6491238590b1656ceb56ed6c7a317cc09ed9fd47a4cd410216305f9858978d07",
+    "verifier-a": "c08086eef10444e428617c5c7809603e74a19fdfa1d27dd046267ed88df582e6",
+    "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
+    "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
+   }
+  },
+  {
+   "at": "2026-12-30T22:19:27.881621+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the fetched homepage and About page footers give 'Contact Head Office: Near Railway Station, Sadar Bazar, Morena (M.P.) 476001' and describe 1 District Head Office in Morena. City and state are supported.",
+   "value": "Morena, Madhya Pradesh",
+   "requested_value": "Morena, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3fe8d7a5",
+    "verifier_a": "verifiera-bd20d765",
+    "verifier_b": "verifierb-dd97f9d2",
+    "reviewer": "review-9f5955ab"
+   },
+   "bundle": "2026-12-30-221715-batch",
+   "bundle_hashes": {
+    "scout": "6491238590b1656ceb56ed6c7a317cc09ed9fd47a4cd410216305f9858978d07",
+    "verifier-a": "c08086eef10444e428617c5c7809603e74a19fdfa1d27dd046267ed88df582e6",
+    "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
+    "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
+   }
+  },
+  {
+   "at": "2026-12-30T22:19:27.881621+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the About page which states the bank was established as a cooperative bank, and the site is a district central co-operative bank ('Maryadit', DCCB) linked to M.P. Rajya Sahakari Bank (Apex Bank) and the co-operative department. Schema enum 'cooperative' applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3fe8d7a5",
+    "verifier_a": "verifiera-bd20d765",
+    "verifier_b": "verifierb-dd97f9d2",
+    "reviewer": "review-9f5955ab"
+   },
+   "bundle": "2026-12-30-221715-batch",
+   "bundle_hashes": {
+    "scout": "6491238590b1656ceb56ed6c7a317cc09ed9fd47a4cd410216305f9858978d07",
+    "verifier-a": "c08086eef10444e428617c5c7809603e74a19fdfa1d27dd046267ed88df582e6",
+    "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
+    "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
+   }
+  },
+  {
+   "at": "2026-12-30T22:19:27.881621+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the homepage which states 'JSKB Maryadit, Morena & Sheopur is registered with DICGC (Deposit Insurance and Credit Guarantee Corporation, a wholly owned subsidiary of RBI). Each depositor's funds up to RS 5,00,000 are fully insured' and shows a 'DICGC Protected - Insured up to RS 5 Lakh' badge.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3fe8d7a5",
+    "verifier_a": "verifiera-bd20d765",
+    "verifier_b": "verifierb-dd97f9d2",
+    "reviewer": "review-9f5955ab"
+   },
+   "bundle": "2026-12-30-221715-batch",
+   "bundle_hashes": {
+    "scout": "6491238590b1656ceb56ed6c7a317cc09ed9fd47a4cd410216305f9858978d07",
+    "verifier-a": "c08086eef10444e428617c5c7809603e74a19fdfa1d27dd046267ed88df582e6",
+    "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
+    "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
+   }
+  },
+  {
+   "at": "2026-12-30T22:19:27.881621+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetched homepage 'Bank Leadership' block and /Home/BODMembers both list 'Shri Shyamveer Singh Gurjar - Chief Executive Officer (CEO) - JSKB Maryadit, Morena & Sheopur', with the Collector (Lokesh Kumar Jangid, IAS) listed separately as Bank Administrator. No conflicting incumbent appears on the live pages; the older snippet name noted by the Scout is not on the site.",
+   "value": "Shyamveer Singh Gurjar",
+   "requested_value": "Shyamveer Singh Gurjar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3fe8d7a5",
+    "verifier_a": "verifiera-bd20d765",
+    "verifier_b": "verifierb-dd97f9d2",
+    "reviewer": "review-9f5955ab"
+   },
+   "bundle": "2026-12-30-221715-batch",
+   "bundle_hashes": {
+    "scout": "6491238590b1656ceb56ed6c7a317cc09ed9fd47a4cd410216305f9858978d07",
+    "verifier-a": "c08086eef10444e428617c5c7809603e74a19fdfa1d27dd046267ed88df582e6",
+    "verifier-b": "028a59728a76514d9fc06e8718ba129caadfaa5553fba598b3a292b6896f04bd",
+    "review": "97d84dda398bad96f39fa6607b259007490a86e2b528f7aa17f81c002e4d685c"
+   }
   }
  ]
 }
