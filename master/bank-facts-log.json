@@ -28857,6 +28857,204 @@
     "verifier-b": "b0e5ceb2c58bcaf886332fb8dc1072ccfb5944cc527bed89b4eded9970c121e3",
     "review": "a33932c100d53098935918e92b58618241b81e97902b36ae32934757610c920d"
    }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched RBI press release prid=63361 (13 Aug 2026) and it names 'Jilla Sahakari Kendriya Bank Maryadit, Bhind, Madhya Pradesh' in an order under BR Act s.26A read with s.56 (co-operative bank) — identity tied to the Bhind DCCB of Madhya Pradesh (category dccb, IFSC JBHX via GLEIF/apex naming). Both verifiers confirmed the same string. Note the spelling variant: GLEIF LEI 3358006VHCKP3PI96G60 currently shows legalName 'JILA ...' (single L) with 'JILLA ...' as PREVIOUS_LEGAL_NAME, and the NCD DCCB list also uses 'Jilla'; RBI is higher in source order and the variant is orthographic, not a different entity.",
+   "value": "Jilla Sahakari Kendriya Bank Maryadit, Bhind",
+   "requested_value": "Jilla Sahakari Kendriya Bank Maryadit, Bhind",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://ncdc-stqc.php-staging.com/dccb-list?page=2 and row 24 is 'Jilla Sahakari Kendriya Bank Maryadit, Bhind | MADHYA PRADESH | BHIND | 11 Mar 1919 | SADAR BAZAR, PARED CHOURAHA, BHIND (M.P.)' under the column header 'DATE OF REGISTRATION'. Both verifiers confirmed. Caveat recorded: the page is served from a staging hostname but presents as the Ministry of Cooperation National Cooperative Database (footer: NCD-PMU, MoC, Govt of India; 351 DCCB rows); the gov.in host was unreachable on this run. GLEIF creationDate 2019-03-10 is the LEI date, not an incorporation contradiction.",
+   "value": "1919-03-11",
+   "requested_value": "1919-03-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NCD DCCB row gives district BHIND, state MADHYA PRADESH and address SADAR BAZAR, PARED CHOURAHA, BHIND (M.P.); I also fetched GLEIF 3358006VHCKP3PI96G60 whose legal/HQ address is 116 Sadar Bazar, city BHIND, region IN-MP, country IN, postcode 477001. Two independent sources agree; both verifiers confirmed.",
+   "value": "Bhind, Madhya Pradesh",
+   "requested_value": "Bhind, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Entity is listed on the National Cooperative Database register of District Central Cooperative Banks as a 'Maryadit' (limited) co-operative society, packet category is dccb, and the RBI order against it runs under BR Act s.26A read with s.56 (co-operative banks). Fetched the NCD page and RBI release myself; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched NCD DCCB page footer states 'Contents are published by the respective states/UTs RCS offices and other state/national cooperatives' and the Bhind DCCB row sits under state MADHYA PRADESH, so the registering/publishing authority for this society is the Madhya Pradesh Registrar of Co-operative Societies. The value is an attribution from the register's provenance plus the state field rather than a verbatim sentence, which both verifiers also noted; no contradicting or alternative authority appears in any fetched source. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/guide-to-deposit-insurance: 'Cooperative Banks: All State, Central and Primary cooperative banks ... are covered under the Deposit Insurance Scheme. At present all co-operative banks are covered by the DICGC.' The Bhind entity is a district central co-operative bank, so it falls within that statement; both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched GLEIF LEI 3358006VHCKP3PI96G60: otherNames contains 'JILLA SAHAKARI KENDRIYA BANK MARYADIT, BHIND' and 'BHIND CENTRAL CO-OPERATIVE BANK LTD', both typed PREVIOUS_LEGAL_NAME, on the record whose address is 116 Sadar Bazar, Bhind (IN-MP) and registeredAs 23AAAAB1172B1ZO — the same entity as the packet's Bhind DCCB. Both strings are verbatim from the record and both verifiers confirmed. Caveats retained in notes: single LEI source; the 'Ltd' form may be a GST/LEI naming artifact; and the first string is also a spelling variant of the RBI/NCD current name.",
+   "value": [
+    "JILLA SAHAKARI KENDRIYA BANK MARYADIT, BHIND",
+    "BHIND CENTRAL CO-OPERATIVE BANK LTD"
+   ],
+   "requested_value": [
+    "JILLA SAHAKARI KENDRIYA BANK MARYADIT, BHIND",
+    "BHIND CENTRAL CO-OPERATIVE BANK LTD"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:23.811561+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched The Cliff News article (Bhind dateline, 20 Nov 2026) on a review meeting of 'भिंड के जिला सहकारी केंद्रीय बैंक' which states 'बैंक के मुख्य कार्यपालन अधिकारी मेहुल पवार' (CEO Mehul Pawar); the June 2026 Aajtak24 piece cited by Scout and both verifiers names the same office-holder for 'जिला सहकारी केन्द्रीय बैंक मर्यादित भिण्ड'. Identity tied by the Bhind DCCB name and the district meeting context. Press-only evidence (bank site jskbbhind.bank.in returned a JS challenge), two independent local outlets, office-holder only; both verifiers confirmed.",
+   "value": "Mehul Pawar",
+   "requested_value": "Mehul Pawar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de47e695",
+    "verifier_a": "verifiera-0cfd4eb6",
+    "verifier_b": "verifierb-e5043f3b",
+    "reviewer": "review-cc9237b3"
+   },
+   "bundle": "2026-12-30-201307-batch",
+   "bundle_hashes": {
+    "scout": "2e2f18efcb6647c175190356ff3f82e3b130b120f85fac40571087c3f53cee07",
+    "verifier-a": "7af1b31be7bdf9073948878231a57af54ea2ac61cf107bee5a6fbbc760223719",
+    "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
+    "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
+   }
   }
  ]
 }
