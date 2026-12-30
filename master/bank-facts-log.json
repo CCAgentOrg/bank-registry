@@ -28301,6 +28301,202 @@
     "verifier-b": "b7ce5149ed9f5b898bec6d571447c412d198555cd2362942415c395733d3af73",
     "review": "65399d9007eae2f6f930baeb6a3830f024ee54c8e584dda1a3db2d156fc63d84"
    }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://jskbkhandwa.bank.in/ (packet apex) and it states 'JILA SAHAKARI KENDARIYA BANK MYDT. KHANDWA is registered with DICGC' beside the DICGC logo; footer IFSC CBIN0MPDCAR and name tie identity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of https://jskbkhandwa.bank.in/ shows the same homepage stating 100 years of establishment were completed on 26 November 2011 and work began in 1911, supporting 1911-11-26.",
+   "value": "1911-11-26",
+   "requested_value": "1911-11-26",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; homepage fetched in this review states the institution was established under the name 'श्री निमाड़ जिला सहकारी केन्द्रीय अधिकोष, खण्डवा', a reasonable transliteration of the Scout value.",
+   "value": [
+    "Shri Nimar Jila Sahakari Kendriya Adhikosh, Khandwa"
+   ],
+   "requested_value": [
+    "Shri Nimar Jila Sahakari Kendriya Adhikosh, Khandwa"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://jskbkhandwa.bank.in/Contact%20Us.php which gives the head office as 'खंडवा (एम.पी.) पिन:-450 001' under the bank's name.",
+   "value": "Khandwa, Madhya Pradesh",
+   "requested_value": "Khandwa, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; homepage fetched in this review carries 'Jila Sahakari Kendriya Bank Maryadit, Khandwa' in the footer and the Hindi legal form जिला सहकारी केन्द्रीय बैंक मर्यादित, खण्डवा in the heading.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Khandwa",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Khandwa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers abstained on currency, not disagreement. My fetch of https://jskbkhandwa.bank.in/Chairman's%20Message.php shows 'श्री ऐ के हरसोला / मुख्य कार्यपालन अधिकारी' but the page is undated, carries 'website under-construction', and the site footer reads '2016-2021'; a 365-day officeholder fact cannot be tied to the current 2026 holder, and the Latin form 'A. K. Harsola' is a transliteration of a Devanagari-only page. Hold for a current source.",
+   "value": null,
+   "requested_value": "A. K. Harsola",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my homepage fetch shows the bank naming itself 'जिला सहकारी केन्द्रीय बैंक मर्यादित' (co-operative central bank limited) operating in Khandwa and Burhanpur districts, matching packet category dccb.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
+  },
+  {
+   "at": "2026-12-30T19:06:13.262730+00:00",
+   "bank_id": "jila-sahakari-kendariya-bank-mydt-khandwa",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers abstained because the only cited source (BALANCE-SHEET-IN-ENGLISH-31.0.03.2023.pdf) could not be fetched; I attempted the same PDF and the audit-report PDF and both returned fetch errors. The homepage only links to 'सहकारिता विभाग, म.प्र. शासन', which does not itself name the registering authority, and the quoted 'Registrar Cooperative Socs.' does not state the state attribution without the primary document. Hold pending a retrievable primary record.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-a3744f99",
+    "verifier_a": "verifiera-c344acb3",
+    "verifier_b": "verifierb-6d90960a",
+    "reviewer": "review-d020963c"
+   },
+   "bundle": "2026-12-30-190147-batch",
+   "bundle_hashes": {
+    "scout": "adc0b66a76e03edb9bc900b051158c39e5c2637f1e74d1415a28db0dd8a08c62",
+    "verifier-a": "dfd9d710ffe02bc3c530d1903ad175031bb73818770099570f7c0dba4cebfd9a",
+    "verifier-b": "b5b99f70ab53720d68b742725e4e2b313f7362817ee10401f0a76870c0573d85",
+    "review": "73e83780cc0679a29330933bb0348ec7fe845005907e85123904534b96148e30"
+   }
   }
  ]
 }
