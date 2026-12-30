@@ -23802,6 +23802,126 @@
     "verifier-b": "aca061cc6d0603d7da21defae7d4e10f6311f5b5d8ac88f9840d46da42b14f6d",
     "review": "d79fd593336ed0dafcfa8c1e43aa8f297a3e58338ee790efe23278917ee681bf"
    }
+  },
+  {
+   "at": "2026-12-30T16:09:50.754005+00:00",
+   "bank_id": "hanumangarh-kendriya-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dicgc.org.in/insured-banks myself: page states 'updated as on December 21, 2026' and the active list contains the single Hanumangarh entry 'Hanumangarh District Central Co-Op Bank Ltd.' between Hamirpur DCCB and Hanumanthanagar UCB. That English variant matches the packet DCCB (Hanumangarh district, apex dccbhanumangarh.bank.in, IFSC HANX) and the RSCB DCCB directory entry. Both verifiers confirmed; identity_ok true in both.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7fb409c",
+    "verifier_a": "verifiera-d6abefca",
+    "verifier_b": "verifierb-90633663",
+    "reviewer": "review-42f86104"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "2bfcabc6e19d9e69dd542ec0e052372cf592f6170750d73e78be2fab23268f01",
+    "verifier-a": "5ac1f82288031c630a62e2630f4c84b128e18f2ccd42e61c05d6c54b2592a8b2",
+    "verifier-b": "caec309a80f059fdced01a2d6775dabc9a09521068e5ec01c859bfc3589adf03",
+    "review": "944f3d769069d4c13374f5390ad5598067234d95afef8cbeff738ca457a2ad20"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:50.754005+00:00",
+   "bank_id": "hanumangarh-kendriya-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RSCB contact page shows 'HANUMANGARH DCCB / Hanumangarh Kendriya Sahakari Bank Ltd. Opp Circuit House, Hanumangarh Jn. – 335512 (Raj)'. Fetched GLEIF LEI 335800R53XEM4EOOHL68 gives 'HANUMANGARH KENDRIYA SAHAKARI BANK LIMITED' with registeredAs 08AAAJH0302C1Z3, HQ Hanumangarh, fully corroborated — the same legal name in all-caps 'LIMITED' form, so the Scout's 'Ltd.' rendering matches the state apex bank's list. Both verifiers confirmed.",
+   "value": "Hanumangarh Kendriya Sahakari Bank Ltd.",
+   "requested_value": "Hanumangarh Kendriya Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7fb409c",
+    "verifier_a": "verifiera-d6abefca",
+    "verifier_b": "verifierb-90633663",
+    "reviewer": "review-42f86104"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "2bfcabc6e19d9e69dd542ec0e052372cf592f6170750d73e78be2fab23268f01",
+    "verifier-a": "5ac1f82288031c630a62e2630f4c84b128e18f2ccd42e61c05d6c54b2592a8b2",
+    "verifier-b": "caec309a80f059fdced01a2d6775dabc9a09521068e5ec01c859bfc3589adf03",
+    "review": "944f3d769069d4c13374f5390ad5598067234d95afef8cbeff738ca457a2ad20"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:50.754005+00:00",
+   "bank_id": "hanumangarh-kendriya-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RSCB contact entry gives address 'Opp Circuit House, Hanumangarh Jn. – 335512 (Raj)' and GLEIF headquartersAddress gives city HANUMANGARH, region IN-RJ, country IN, postalCode 335512, addressLines 'PLOT NO. 53, HKSB OPP CIRCUIT HOUSE' — both fetched by me this run. Both verifiers confirmed.",
+   "value": "Hanumangarh, Rajasthan",
+   "requested_value": "Hanumangarh, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7fb409c",
+    "verifier_a": "verifiera-d6abefca",
+    "verifier_b": "verifierb-90633663",
+    "reviewer": "review-42f86104"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "2bfcabc6e19d9e69dd542ec0e052372cf592f6170750d73e78be2fab23268f01",
+    "verifier-a": "5ac1f82288031c630a62e2630f4c84b128e18f2ccd42e61c05d6c54b2592a8b2",
+    "verifier-b": "caec309a80f059fdced01a2d6775dabc9a09521068e5ec01c859bfc3589adf03",
+    "review": "944f3d769069d4c13374f5390ad5598067234d95afef8cbeff738ca457a2ad20"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:50.754005+00:00",
+   "bank_id": "hanumangarh-kendriya-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched GLEIF LEI record shows entity creationDate '2004-08-18T18:30:00Z' (= 2004-08-19 IST), corroborationLevel FULLY_CORROBORATED, validationDocuments OTHER_OFFICIAL_DOCUMENTS. The conflicting 'formed 12 July 2006' item is a search snippet of a suspended site and is not fetched evidence; a 2004 registration/creation with later reorganisation is not excluded. Year-only precision is appropriate for the date_year schema and supported exactly. Both verifiers confirmed the same value and both flagged the same unresolved snippet.",
+   "value": "2004",
+   "requested_value": "2004",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7fb409c",
+    "verifier_a": "verifiera-d6abefca",
+    "verifier_b": "verifierb-90633663",
+    "reviewer": "review-42f86104"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "2bfcabc6e19d9e69dd542ec0e052372cf592f6170750d73e78be2fab23268f01",
+    "verifier-a": "5ac1f82288031c630a62e2630f4c84b128e18f2ccd42e61c05d6c54b2592a8b2",
+    "verifier-b": "caec309a80f059fdced01a2d6775dabc9a09521068e5ec01c859bfc3589adf03",
+    "review": "944f3d769069d4c13374f5390ad5598067234d95afef8cbeff738ca457a2ad20"
+   }
+  },
+  {
+   "at": "2026-12-30T16:09:50.754005+00:00",
+   "bank_id": "hanumangarh-kendriya-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched RSCB contact page lists the bank among Rajasthan's District Central Co-operative Banks ('HANUMANGARH DCCB'), matching packet category dccb and the 'Sahakari Bank' legal name; a DCCB is a co-operative society-owned bank, so the 'cooperative' enum is the correct value. Both verifiers confirmed with identity_ok true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7fb409c",
+    "verifier_a": "verifiera-d6abefca",
+    "verifier_b": "verifierb-90633663",
+    "reviewer": "review-42f86104"
+   },
+   "bundle": "2026-12-30-160147-batch",
+   "bundle_hashes": {
+    "scout": "2bfcabc6e19d9e69dd542ec0e052372cf592f6170750d73e78be2fab23268f01",
+    "verifier-a": "5ac1f82288031c630a62e2630f4c84b128e18f2ccd42e61c05d6c54b2592a8b2",
+    "verifier-b": "caec309a80f059fdced01a2d6775dabc9a09521068e5ec01c859bfc3589adf03",
+    "review": "944f3d769069d4c13374f5390ad5598067234d95afef8cbeff738ca457a2ad20"
+   }
   }
  ]
 }
