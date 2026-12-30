@@ -29055,6 +29055,174 @@
     "verifier-b": "00bc8a49561e8bfc59ea3487eed7d7fb2f61af1ebc6cb4105b0cd348516ee1be",
     "review": "72ceac568ddba4c791b977786f95358f502f9b9e74a7c9bfc16780208d5eeff4"
    }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected DICGC 'List of Insured Banks' (updated 21 December 2026) directly: it lists 'Jilla Sah. Kendriya Bank Ltd., Balaghat,' in the Madhya Pradesh DCCB block — the only Balaghat entry, matching the packet's Balaghat DCCB; identity also tied by apex site and NCD row. Both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected National Cooperative Database DCCB register directly: row 1 is 'Jilla Sahakari Kendriya Bank Maryadit, Balaghat | MADHYA PRADESH | BALAGHAT | 28 Feb 1911 | DCCB BALAGHAT KALIPUTLI CHOWK BALAGHAT 481001'. Both verifiers independently confirmed the same date. Caveat noted: NCD page was reachable only via the MoC NCD portal mirror host ncdc-stqc.php-staging.com (official cooperatives.gov.in and ncd.nic.in timed out again for me); standard params would prefer a .gov.in capture at next source-check.",
+   "value": "1911-02-28",
+   "requested_value": "1911-02-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NCD DCCB row gives district BALAGHAT, state MADHYA PRADESH and registered address 'DCCB BALAGHAT KALIPUTLI CHOWK BALAGHAT 481001'; packet apex site jskbbalaghat.bank.in self-identifies as 'जिला सहकारी केंद्रीय बैंक' with address 'JSK Balaghat, मुख्य मार्ग, बालाघाट'. Both verifiers independently confirmed.",
+   "value": "Balaghat, Madhya Pradesh",
+   "requested_value": "Balaghat, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "NCD DCCB register name cell reads verbatim 'Jilla Sahakari Kendriya Bank Maryadit, Balaghat'; DICGC's shorter variant 'Jilla Sah. Kendriya Bank Ltd., Balaghat,' is the same bank and not a contradiction. Both verifiers independently confirmed the NCD form.",
+   "value": "Jilla Sahakari Kendriya Bank Maryadit, Balaghat",
+   "requested_value": "Jilla Sahakari Kendriya Bank Maryadit, Balaghat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected both press sources directly: seetimes.in (21 Nov 2026) names 'जिला सहकारी केंद्रीय बैंक के मुख्य कार्यपालन अधिकारी श्री अभिनव सिंह बघेल' at the Balaghat DCCB headquarters workshop; Indian Cooperative (18 Feb 2026) names 'Abhinav Singh Baghel, Chief Executive Officer of the District Central Cooperative Bank', Balaghat. Office-holder current Nov 2026 (within 365-day TTL); the Collector-administrator role is distinct. Both verifiers independently confirmed. Press-only sourcing noted.",
+   "value": "Abhinav Singh Baghel",
+   "requested_value": "Abhinav Singh Baghel",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a district central co-operative bank ('Sahakari Kendriya Bank Maryadit') on the MoC National Cooperative Database DCCB register, in DICGC's insured list and on its apex site identifying as 'जिला सहकारी केंद्रीय बैंक'; 'cooperative' enum is supported and no contrary ownership found. Both verifiers independently confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
+  },
+  {
+   "at": "2026-12-30T20:20:46.420806+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the Government of Madhya Pradesh Rewa Division Cooperatives page (nic.in): registration of cooperative societies, expressly including district central cooperative banks ('03 जिला सहकारी केन्द्रीय बैंक'), is carried out at district/division/state level under the M.P. Co-operative Societies Act 1960 and Rules 1962; the NCD DCCB register footer states its contents are published by the states'/UTs' RCS offices. 'Registrar of Co-operative Societies, Madhya Pradesh' is the standard designation of that state registering authority; both verifiers independently confirmed. No contradicting authority found.",
+   "value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9825c13c",
+    "verifier_a": "verifiera-a0fde8cf",
+    "verifier_b": "verifierb-12fb0965",
+    "reviewer": "review-9e33c953"
+   },
+   "bundle": "2026-12-30-201057-batch",
+   "bundle_hashes": {
+    "scout": "c067fa25fedbb490f784167089f25ee4105a8b184335758749261d7d289d4205",
+    "verifier-a": "099212ce675643351b89cc17feab191dd42cd5e3b09a537d259537f4ff501bcd",
+    "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
+    "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
+   }
   }
  ]
 }
