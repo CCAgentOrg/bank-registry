@@ -25979,6 +25979,198 @@
     "verifier-b": "5090c551b5c8823957801eb920e392c93fa529f61d568ca0141b37cd98b1a8a8",
     "review": "4d560779ad0dfacbe3e128d963b5d151ec79006c6401750cac670117abc42990"
    }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Ifetched howrahdccb.bank.in/ and observed the banner 'Howrah DCCB Ltd. is registered with DICGC' on the official site; the same statement appears on the bank's legacy domain howrahdccb.in/ceos-speech/. Identity tied by packet apex howrahdccb.bank.in and the bank's own name/head office. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched howrahdccb.bank.in/our-branches: 'Registration No: 309 dated 19-09-1919'. For a registered co-operative society the registration date is the incorporation/establishment date; both verifiers confirmed the same value from the same page. The Scout's secondary Foundation-Day homepage quote was not present in my fetch and is not relied upon.",
+   "value": "1919-09-19",
+   "requested_value": "1919-09-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched howrahdccb.bank.in/our-branches: 'Head Office: Uluberia, Dist: Howrah, West Bengal, PIN: 711316'; the homepage/footer of every fetched page repeats 'Head Office Lake View Apartments Bazarpara, Uluberia Howrah, Pin: 711316'. Both verifiers confirmed.",
+   "value": "Uluberia, Howrah, West Bengal",
+   "requested_value": "Uluberia, Howrah, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The official site title and header on fetched howrahdccb.bank.in pages read 'The Howrah District Central Co-operative Bank Ltd'; footer uses the un-hyphenated 'The Howrah District Central Cooperative Bank Ltd'. Matches the packet alias. Both verifiers confirmed.",
+   "value": "The Howrah District Central Co-operative Bank Ltd",
+   "requested_value": "The Howrah District Central Co-operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched howrahdccb.in/ceos-speech/ (bank's own legacy domain, footer email dccbhowrah@howrahdccb.in): the sign-off reads 'Sounak Banerjee Chief Executive Officer The Howrah District Central Cooperative Bank Limited'. Both verifiers confirmed the same name. Caveat recorded: the page is undated and the speech body still carries a '[insert number] years' placeholder, so freshness should be rechecked on the next TTL cycle; no contradicting office-holder appeared on any fetched page.",
+   "value": "Sounak Banerjee",
+   "requested_value": "Sounak Banerjee",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched howrahdccb.in/ceos-speech/ states 'As a cooperative bank, we hold a unique position in the financial ecosystem'; the entity is a registered district central co-operative society under the West Bengal Co-operative Societies Act (Acts & Rules page lists 'WBCS Act, 2006'/Rules, 2011). Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched howrahdccb.bank.in/acts-rules: the bank lists 'WBCS Act, 2006' and 'WBCS Rules, 2011' as its governing co-operative statute; those rules (quoted by both verifiers from howrahdccb.in/wbcs-rules-2011: registration application 'submitted to the Registrar') place registration of a West Bengal co-operative society with the Registrar of Co-operative Societies. The value is derived from the statutory regime the bank itself publishes rather than a certificate naming the authority; both verifiers confirmed and no conflicting source exists.",
+   "value": "Registrar of Co-operative Societies, West Bengal",
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
+  },
+  {
+   "at": "2026-12-30T16:41:54.920470+00:00",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched howrahdccb.bank.in/our-branches: 'Registration No: 309 dated 19-09-1919'. Directly stated on the bank's official site; both verifiers confirmed.",
+   "value": "309",
+   "requested_value": "309",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eaf0c5fc",
+    "verifier_a": "verifiera-77ba6ed4",
+    "verifier_b": "verifierb-9d623ee3",
+    "reviewer": "review-4fa42d45"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "e7fd0f29b9b6f36a24bd9e459557c564c86504fc71e7fe4b51ee8c83263d0b44",
+    "verifier-a": "478e6e034d0d0a6834bf98f4cc0e4506a773a1c9d4ed6fd27efdb9c354162125",
+    "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
+    "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
+   }
   }
  ]
 }
