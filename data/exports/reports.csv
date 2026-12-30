@@ -1,16 +1,16 @@
 metric,value
-reports.date,2026-12-29
-reports.dnssec.registered,1581
+reports.date,2026-12-30
+reports.dnssec.registered,1608
 reports.dnssec.signed,269
-reports.dnssec.pct,17.0
+reports.dnssec.pct,16.7
 reports.dnssec.by_type[O-UCB].type,O-UCB
 reports.dnssec.by_type[O-UCB].n,623
 reports.dnssec.by_type[O-UCB].signed,91
 reports.dnssec.by_type[O-UCB].pct,14.6
 reports.dnssec.by_type[unmapped].type,unmapped
-reports.dnssec.by_type[unmapped].n,399
+reports.dnssec.by_type[unmapped].n,426
 reports.dnssec.by_type[unmapped].signed,64
-reports.dnssec.by_type[unmapped].pct,16.0
+reports.dnssec.by_type[unmapped].pct,15.0
 reports.dnssec.by_type[DCCB].type,DCCB
 reports.dnssec.by_type[DCCB].n,297
 reports.dnssec.by_type[DCCB].signed,4
@@ -55,7 +55,7 @@ reports.dnssec.largest_unsigned[axis.bank.in].d,axis.bank.in
 reports.dnssec.largest_unsigned[axis.bank.in].h,673
 reports.dnssec.largest_unsigned[axis.bank.in].t,Private
 reports.dnssec.largest_unsigned[indusind.bank.in].d,indusind.bank.in
-reports.dnssec.largest_unsigned[indusind.bank.in].h,558
+reports.dnssec.largest_unsigned[indusind.bank.in].h,560
 reports.dnssec.largest_unsigned[indusind.bank.in].t,Private
 reports.dnssec.largest_unsigned[deutsche.bank.in].d,deutsche.bank.in
 reports.dnssec.largest_unsigned[deutsche.bank.in].h,182
@@ -96,9 +96,9 @@ reports.dnssec.largest_unsigned[citi.bank.in].t,Foreign
 reports.dnssec.largest_unsigned[nsdlpayments.bank.in].d,nsdlpayments.bank.in
 reports.dnssec.largest_unsigned[nsdlpayments.bank.in].h,50
 reports.dnssec.largest_unsigned[nsdlpayments.bank.in].t,PB
-reports.dnssec.unsigned_banks,1312
-reports.testestates.hosts,2011
-reports.testestates.banks,124
+reports.dnssec.unsigned_banks,1339
+reports.testestates.hosts,2009
+reports.testestates.banks,125
 reports.testestates.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.testestates.top[hdfcuat.bank.in].n,218
 reports.testestates.top[axis.bank.in].d,axis.bank.in
@@ -129,10 +129,10 @@ reports.testestates.top[dbs.bank.in].d,dbs.bank.in
 reports.testestates.top[dbs.bank.in].n,39
 reports.testestates.top[indusind.bank.in].d,indusind.bank.in
 reports.testestates.top[indusind.bank.in].n,39
-reports.httpsgap.probed,4632
-reports.httpsgap.https,3595
-reports.httpsgap.gap,1037
-reports.httpsgap.banks,263
+reports.httpsgap.probed,4640
+reports.httpsgap.https,3601
+reports.httpsgap.gap,1039
+reports.httpsgap.banks,264
 reports.httpsgap.top[axis.bank.in].d,axis.bank.in
 reports.httpsgap.top[axis.bank.in].n,73
 reports.httpsgap.top[sbiuat.bank.in].d,sbiuat.bank.in
@@ -163,8 +163,8 @@ reports.httpsgap.top[hdfcuat.bank.in].d,hdfcuat.bank.in
 reports.httpsgap.top[hdfcuat.bank.in].n,18
 reports.httpsgap.top[hdfc.bank.in].d,hdfc.bank.in
 reports.httpsgap.top[hdfc.bank.in].n,17
-reports.hosting.hosts,894
-reports.hosting.banks,463
+reports.hosting.hosts,890
+reports.hosting.banks,462
 reports.hosting.top[mrb.bank.in].d,mrb.bank.in
 reports.hosting.top[mrb.bank.in].n,12
 reports.hosting.top[zsblghaziabad.bank.in].d,zsblghaziabad.bank.in
@@ -196,19 +196,19 @@ reports.hosting.top[theadc.bank.in].n,8
 reports.hosting.top[dcbtehri.bank.in].d,dcbtehri.bank.in
 reports.hosting.top[dcbtehri.bank.in].n,7
 reports.hosting.prefixes[mail].p,mail
-reports.hosting.prefixes[mail].n,436
+reports.hosting.prefixes[mail].n,435
 reports.hosting.prefixes[webmail].p,webmail
-reports.hosting.prefixes[webmail].n,143
+reports.hosting.prefixes[webmail].n,142
 reports.hosting.prefixes[cpanel].p,cpanel
 reports.hosting.prefixes[cpanel].n,66
 reports.hosting.prefixes[webdisk].p,webdisk
-reports.hosting.prefixes[webdisk].n,53
+reports.hosting.prefixes[webdisk].n,52
 reports.hosting.prefixes[cpcontacts].p,cpcontacts
 reports.hosting.prefixes[cpcontacts].n,51
 reports.hosting.prefixes[cpcalendars].p,cpcalendars
 reports.hosting.prefixes[cpcalendars].n,50
 reports.hosting.prefixes[autodiscover].p,autodiscover
-reports.hosting.prefixes[autodiscover].n,46
+reports.hosting.prefixes[autodiscover].n,45
 reports.hosting.prefixes[autoconfig].p,autoconfig
 reports.hosting.prefixes[autoconfig].n,23
 reports.hosting.prefixes[smtp].p,smtp
@@ -251,12 +251,12 @@ reports.scoreboard[axis.bank.in].t,Private
 reports.scoreboard[axis.bank.in].n,3
 reports.scoreboard[axis.bank.in].signals,"no DNSSEC,162 test hosts,73 no HTTPS"
 reports.scoreboard[indusind.bank.in].d,indusind.bank.in
-reports.scoreboard[indusind.bank.in].h,558
+reports.scoreboard[indusind.bank.in].h,560
 reports.scoreboard[indusind.bank.in].t,Private
 reports.scoreboard[indusind.bank.in].n,3
 reports.scoreboard[indusind.bank.in].signals,"no DNSSEC,39 test hosts,16 no HTTPS"
 reports.scoreboard[idfcfirst.bank.in].d,idfcfirst.bank.in
-reports.scoreboard[idfcfirst.bank.in].h,395
+reports.scoreboard[idfcfirst.bank.in].h,397
 reports.scoreboard[idfcfirst.bank.in].t,Private
 reports.scoreboard[idfcfirst.bank.in].n,3
 reports.scoreboard[idfcfirst.bank.in].signals,"105 test hosts,10 no HTTPS,1 default hostnames"
@@ -718,7 +718,7 @@ reports.dormant.spoofable_top[dcbuat.bank.in].t,Private
 reports.dormant.spoofable_top[dcbuat.bank.in].dmarc,missing
 reports.dormant.spoofable_top[dcbuat.bank.in].spf,missing
 reports.dormant.spoofable_top[punjabandsind.bank.in].d,punjabandsind.bank.in
-reports.dormant.spoofable_top[punjabandsind.bank.in].h,66
+reports.dormant.spoofable_top[punjabandsind.bank.in].h,67
 reports.dormant.spoofable_top[punjabandsind.bank.in].t,PSB
 reports.dormant.spoofable_top[punjabandsind.bank.in].dmarc,quarantine
 reports.dormant.spoofable_top[punjabandsind.bank.in].spf,-
@@ -1083,159 +1083,159 @@ reports.securitytxt.found_list[mcdcc.bank.in].d,mcdcc.bank.in
 reports.securitytxt.found_list[mcdcc.bank.in].h,4
 reports.securitytxt.found_list[mcdcc.bank.in].contacts,1
 reports.securitytxt.found_list[mcdcc.bank.in].expires,2027-10-25T00:00:00.000Z
-reports.web.hosts,10743
-reports.web.responded,7054
-reports.web.grades.C,601
-reports.web.grades.D,1126
-reports.web.grades.A,1768
-reports.web.grades.F,2903
-reports.web.grades.B,656
-reports.web.hsts,3244
-reports.web.hsts_preload,1360
+reports.web.hosts,10789
+reports.web.responded,6837
+reports.web.grades.C,554
+reports.web.grades.A,1731
+reports.web.grades.D,1153
+reports.web.grades.F,2814
+reports.web.grades.B,585
+reports.web.hsts,3197
+reports.web.hsts_preload,1400
 reports.web.missing_hsts_top[axis.bank.in].d,axis.bank.in
-reports.web.missing_hsts_top[axis.bank.in].n,337
+reports.web.missing_hsts_top[axis.bank.in].n,345
 reports.web.missing_hsts_top[icici.bank.in].d,icici.bank.in
-reports.web.missing_hsts_top[icici.bank.in].n,292
-reports.web.missing_hsts_top[hdfc.bank.in].d,hdfc.bank.in
-reports.web.missing_hsts_top[hdfc.bank.in].n,173
+reports.web.missing_hsts_top[icici.bank.in].n,301
 reports.web.missing_hsts_top[hdfcuat.bank.in].d,hdfcuat.bank.in
-reports.web.missing_hsts_top[hdfcuat.bank.in].n,160
+reports.web.missing_hsts_top[hdfcuat.bank.in].n,179
+reports.web.missing_hsts_top[hdfc.bank.in].d,hdfc.bank.in
+reports.web.missing_hsts_top[hdfc.bank.in].n,175
 reports.web.missing_hsts_top[federal.bank.in].d,federal.bank.in
-reports.web.missing_hsts_top[federal.bank.in].n,153
+reports.web.missing_hsts_top[federal.bank.in].n,157
 reports.web.missing_hsts_top[pnb.bank.in].d,pnb.bank.in
-reports.web.missing_hsts_top[pnb.bank.in].n,130
+reports.web.missing_hsts_top[pnb.bank.in].n,143
 reports.web.missing_hsts_top[idbi.bank.in].d,idbi.bank.in
-reports.web.missing_hsts_top[idbi.bank.in].n,128
+reports.web.missing_hsts_top[idbi.bank.in].n,130
 reports.web.missing_hsts_top[sbiuat.bank.in].d,sbiuat.bank.in
 reports.web.missing_hsts_top[sbiuat.bank.in].n,126
 reports.web.missing_hsts_top[centralbank.bank.in].d,centralbank.bank.in
-reports.web.missing_hsts_top[centralbank.bank.in].n,114
+reports.web.missing_hsts_top[centralbank.bank.in].n,116
+reports.web.missing_hsts_top[sbi.bank.in].d,sbi.bank.in
+reports.web.missing_hsts_top[sbi.bank.in].n,111
 reports.web.missing_hsts_top[bankofindia.bank.in].d,bankofindia.bank.in
 reports.web.missing_hsts_top[bankofindia.bank.in].n,108
 reports.web.missing_hsts_top[indusind.bank.in].d,indusind.bank.in
-reports.web.missing_hsts_top[indusind.bank.in].n,102
-reports.web.missing_hsts_top[sbi.bank.in].d,sbi.bank.in
-reports.web.missing_hsts_top[sbi.bank.in].n,90
+reports.web.missing_hsts_top[indusind.bank.in].n,106
 reports.web.missing_hsts_top[indianbankuat.bank.in].d,indianbankuat.bank.in
 reports.web.missing_hsts_top[indianbankuat.bank.in].n,90
 reports.web.missing_hsts_top[pnbuat.bank.in].d,pnbuat.bank.in
 reports.web.missing_hsts_top[pnbuat.bank.in].n,87
 reports.web.missing_hsts_top[indianbank.bank.in].d,indianbank.bank.in
 reports.web.missing_hsts_top[indianbank.bank.in].n,81
-reports.web.redirect.none,1294
-reports.web.redirect.ok,2673
-reports.web.redirect.err,5474
-reports.web.redirect.http,1302
-reports.web.cert_expired,156
-reports.web.cert_within_14d,215
-reports.web.cert_within_30d,583
-reports.web.chain_invalid,619
-reports.web.san_mismatch,370
+reports.web.redirect.none,1340
+reports.web.redirect.ok,2550
+reports.web.redirect.err,5726
+reports.web.redirect.http,1173
+reports.web.cert_expired,163
+reports.web.cert_within_14d,220
+reports.web.cert_within_30d,657
+reports.web.chain_invalid,589
+reports.web.san_mismatch,357
 reports.web.weak_tls,279
-reports.web.cookies,4612
-reports.web.cookies_unflagged,2446
+reports.web.cookies,4189
+reports.web.cookies_unflagged,2222
 reports.web.issuers[Let's Encrypt].name,Let's Encrypt
-reports.web.issuers[Let's Encrypt].n,2490
+reports.web.issuers[Let's Encrypt].n,2369
 reports.web.issuers[DigiCert Inc].name,DigiCert Inc
-reports.web.issuers[DigiCert Inc].n,1739
+reports.web.issuers[DigiCert Inc].n,1684
 reports.web.issuers[Sectigo Limited].name,Sectigo Limited
-reports.web.issuers[Sectigo Limited].n,1334
+reports.web.issuers[Sectigo Limited].n,1402
 reports.web.issuers[GlobalSign nv-sa].name,GlobalSign nv-sa
-reports.web.issuers[GlobalSign nv-sa].n,906
+reports.web.issuers[GlobalSign nv-sa].n,838
 reports.web.issuers[Google Trust Services].name,Google Trust Services
 reports.web.issuers[Google Trust Services].n,190
-"reports.web.issuers[DigiCert, Inc.].name","DigiCert, Inc."
-"reports.web.issuers[DigiCert, Inc.].n",179
 reports.web.issuers[Amazon].name,Amazon
-reports.web.issuers[Amazon].n,171
+reports.web.issuers[Amazon].n,172
+"reports.web.issuers[DigiCert, Inc.].name","DigiCert, Inc."
+"reports.web.issuers[DigiCert, Inc.].n",167
 reports.web.issuers[GoDaddy.com].name,GoDaddy.com
-reports.web.issuers[GoDaddy.com].n,76
+reports.web.issuers[GoDaddy.com].n,72
 reports.web.issuers[SSL Corporation].name,SSL Corporation
-reports.web.issuers[SSL Corporation].n,43
-reports.web.issuers[GoGetSSL].name,GoGetSSL
-reports.web.issuers[GoGetSSL].n,26
+reports.web.issuers[SSL Corporation].n,39
+reports.web.issuers[SSL2BUY EMEA LLC].name,SSL2BUY EMEA LLC
+reports.web.issuers[SSL2BUY EMEA LLC].n,26
 reports.web.servers[Apache].name,Apache
-reports.web.servers[Apache].n,1644
+reports.web.servers[Apache].n,1521
 reports.web.servers[nginx].name,nginx
-reports.web.servers[nginx].n,585
+reports.web.servers[nginx].n,724
 reports.web.servers[cloudflare].name,cloudflare
-reports.web.servers[cloudflare].n,475
+reports.web.servers[cloudflare].n,472
 reports.web.servers[volt-adc].name,volt-adc
-reports.web.servers[volt-adc].n,380
+reports.web.servers[volt-adc].n,383
 reports.web.servers[LiteSpeed].name,LiteSpeed
-reports.web.servers[LiteSpeed].n,206
+reports.web.servers[LiteSpeed].n,188
 reports.web.servers[Microsoft-IIS/10.0].name,Microsoft-IIS/10.0
-reports.web.servers[Microsoft-IIS/10.0].n,173
+reports.web.servers[Microsoft-IIS/10.0].n,174
 reports.web.servers[awselb/2.0].name,awselb/2.0
-reports.web.servers[awselb/2.0].n,148
+reports.web.servers[awselb/2.0].n,169
 reports.web.servers[AkamaiGHost].name,AkamaiGHost
-reports.web.servers[AkamaiGHost].n,144
-reports.web.servers[nginx/1.31.9].name,nginx/1.31.9
-reports.web.servers[nginx/1.31.9].n,99
+reports.web.servers[AkamaiGHost].n,149
+reports.web.servers[sfdcedge].name,sfdcedge
+reports.web.servers[sfdcedge].n,68
 reports.web.servers[cPanel].name,cPanel
-reports.web.servers[cPanel].n,78
+reports.web.servers[cPanel].n,67
 reports.web.cdn[Cloudflare].name,Cloudflare
-reports.web.cdn[Cloudflare].n,527
+reports.web.cdn[Cloudflare].n,524
 reports.web.cdn[Akamai].name,Akamai
-reports.web.cdn[Akamai].n,250
+reports.web.cdn[Akamai].n,237
 reports.web.cdn[AWS].name,AWS
-reports.web.cdn[AWS].n,194
+reports.web.cdn[AWS].n,195
 reports.web.cdn[Imperva].name,Imperva
-reports.web.cdn[Imperva].n,192
+reports.web.cdn[Imperva].n,193
 reports.web.cdn[Azure].name,Azure
 reports.web.cdn[Azure].n,33
 reports.web.cdn[Sucuri].name,Sucuri
-reports.web.cdn[Sucuri].n,26
+reports.web.cdn[Sucuri].n,25
 reports.web.trackers[0].host,www.googletagmanager.com
-reports.web.trackers[0].n,349
+reports.web.trackers[0].n,310
 reports.web.trackers[1].host,www.youtube.com
-reports.web.trackers[1].n,106
+reports.web.trackers[1].n,103
 reports.web.trackers[2].host,www.facebook.com
-reports.web.trackers[2].n,9
-reports.web.trackers[3].host,pagead2.googlesyndication.com
+reports.web.trackers[2].n,6
+reports.web.trackers[3].host,platform.twitter.com
 reports.web.trackers[3].n,4
-reports.web.trackers[4].host,platform.twitter.com
-reports.web.trackers[4].n,4
+reports.web.trackers[4].host,pagead2.googlesyndication.com
+reports.web.trackers[4].n,3
 reports.web.trackers[5].host,connect.facebook.net
 reports.web.trackers[5].n,2
-reports.web.weak_hosts_top[icici.bank.in].d,icici.bank.in
-reports.web.weak_hosts_top[icici.bank.in].n,173
 reports.web.weak_hosts_top[hdfc.bank.in].d,hdfc.bank.in
-reports.web.weak_hosts_top[hdfc.bank.in].n,172
-reports.web.weak_hosts_top[hdfcuat.bank.in].d,hdfcuat.bank.in
-reports.web.weak_hosts_top[hdfcuat.bank.in].n,149
+reports.web.weak_hosts_top[hdfc.bank.in].n,173
+reports.web.weak_hosts_top[icici.bank.in].d,icici.bank.in
+reports.web.weak_hosts_top[icici.bank.in].n,170
 reports.web.weak_hosts_top[idfcfirst.bank.in].d,idfcfirst.bank.in
-reports.web.weak_hosts_top[idfcfirst.bank.in].n,138
-reports.web.weak_hosts_top[au.bank.in].d,au.bank.in
-reports.web.weak_hosts_top[au.bank.in].n,121
+reports.web.weak_hosts_top[idfcfirst.bank.in].n,159
+reports.web.weak_hosts_top[hdfcuat.bank.in].d,hdfcuat.bank.in
+reports.web.weak_hosts_top[hdfcuat.bank.in].n,156
 reports.web.weak_hosts_top[indusind.bank.in].d,indusind.bank.in
-reports.web.weak_hosts_top[indusind.bank.in].n,100
+reports.web.weak_hosts_top[indusind.bank.in].n,103
+reports.web.weak_hosts_top[au.bank.in].d,au.bank.in
+reports.web.weak_hosts_top[au.bank.in].n,101
 reports.web.weak_hosts_top[axis.bank.in].d,axis.bank.in
-reports.web.weak_hosts_top[axis.bank.in].n,81
+reports.web.weak_hosts_top[axis.bank.in].n,84
 reports.web.weak_hosts_top[yesuat.bank.in].d,yesuat.bank.in
 reports.web.weak_hosts_top[yesuat.bank.in].n,76
 reports.web.weak_hosts_top[idbi.bank.in].d,idbi.bank.in
 reports.web.weak_hosts_top[idbi.bank.in].n,74
 reports.web.weak_hosts_top[deutsche.bank.in].d,deutsche.bank.in
-reports.web.weak_hosts_top[deutsche.bank.in].n,71
-reports.web.weak_hosts_top[federal.bank.in].d,federal.bank.in
-reports.web.weak_hosts_top[federal.bank.in].n,67
+reports.web.weak_hosts_top[deutsche.bank.in].n,70
 reports.web.weak_hosts_top[yes.bank.in].d,yes.bank.in
-reports.web.weak_hosts_top[yes.bank.in].n,66
-reports.web.weak_hosts_top[hsbc.bank.in].d,hsbc.bank.in
-reports.web.weak_hosts_top[hsbc.bank.in].n,60
-reports.web.weak_hosts_top[kotak.bank.in].d,kotak.bank.in
-reports.web.weak_hosts_top[kotak.bank.in].n,55
+reports.web.weak_hosts_top[yes.bank.in].n,68
+reports.web.weak_hosts_top[federal.bank.in].d,federal.bank.in
+reports.web.weak_hosts_top[federal.bank.in].n,66
 reports.web.weak_hosts_top[dbs.bank.in].d,dbs.bank.in
-reports.web.weak_hosts_top[dbs.bank.in].n,49
-reports.exposed.hosts_probed,6485
-reports.exposed.hosts_with_any,90
-reports.exposed.counts.ds_store,19
+reports.web.weak_hosts_top[dbs.bank.in].n,64
+reports.web.weak_hosts_top[hsbc.bank.in].d,hsbc.bank.in
+reports.web.weak_hosts_top[hsbc.bank.in].n,56
+reports.web.weak_hosts_top[kotak.bank.in].d,kotak.bank.in
+reports.web.weak_hosts_top[kotak.bank.in].n,53
+reports.exposed.hosts_probed,6732
+reports.exposed.hosts_with_any,83
+reports.exposed.counts.ds_store,13
 reports.exposed.counts.git,25
 reports.exposed.counts.phpinfo,27
 reports.exposed.counts.env,16
-reports.exposed.counts.server_status,3
-reports.exposed.admin_present,2374
+reports.exposed.counts.server_status,2
+reports.exposed.admin_present,2465
 reports.exposed.by_bank[ponnampettownbank.bank.in].d,ponnampettownbank.bank.in
 reports.exposed.by_bank[ponnampettownbank.bank.in].h,17
 reports.exposed.by_bank[ponnampettownbank.bank.in].t,
@@ -1280,10 +1280,6 @@ reports.exposed.by_bank[bnsb.bank.in].d,bnsb.bank.in
 reports.exposed.by_bank[bnsb.bank.in].h,2
 reports.exposed.by_bank[bnsb.bank.in].t,O-UCB
 reports.exposed.by_bank[bnsb.bank.in].signals.git,2
-reports.exposed.by_bank[axis.bank.in].d,axis.bank.in
-reports.exposed.by_bank[axis.bank.in].h,673
-reports.exposed.by_bank[axis.bank.in].t,Private
-reports.exposed.by_bank[axis.bank.in].signals.ds_store,2
 reports.exposed.by_bank[chikkamagalurudcc.bank.in].d,chikkamagalurudcc.bank.in
 reports.exposed.by_bank[chikkamagalurudcc.bank.in].h,8
 reports.exposed.by_bank[chikkamagalurudcc.bank.in].t,DCCB
@@ -1296,7 +1292,11 @@ reports.exposed.by_bank[dccbsupaul.bank.in].d,dccbsupaul.bank.in
 reports.exposed.by_bank[dccbsupaul.bank.in].h,15
 reports.exposed.by_bank[dccbsupaul.bank.in].t,DCCB
 reports.exposed.by_bank[dccbsupaul.bank.in].signals.phpinfo,2
-reports.exposed.sample,"ammco.bank.in,bariabnsb.bank.in,bds.bank.in,bedkihal.bank.in,bhagyalakshmi.bank.in,bhucb.bank.in,biharscb.bank.in,bilagiurban.bank.in,bnsb.bank.in,cardtoken.axis.bank.in,ccbjhalawar.bank.in,chatbot-api.indusind.bank.in,chikkamagalurudcc.bank.in,cucbl.bank.in,dcbbahraich.bank.in,dccbmotihari.bank.in,dccbsasaram.bank.in,dccbsiwan.bank.in,dccbsupaul.bank.in,gavisiddheshwar.bank.in"
+reports.exposed.by_bank[gdccbank.bank.in].d,gdccbank.bank.in
+reports.exposed.by_bank[gdccbank.bank.in].h,21
+reports.exposed.by_bank[gdccbank.bank.in].t,DCCB
+reports.exposed.by_bank[gdccbank.bank.in].signals.phpinfo,2
+reports.exposed.sample,"ammco.bank.in,bariabnsb.bank.in,bds.bank.in,bedkihal.bank.in,bhagyalakshmi.bank.in,bhucb.bank.in,biharscb.bank.in,bilagiurban.bank.in,bnsb.bank.in,chatbot-api.indusind.bank.in,chikkamagalurudcc.bank.in,cucbl.bank.in,dcbbahraich.bank.in,dccbmotihari.bank.in,dccbsasaram.bank.in,dccbsiwan.bank.in,dccbsupaul.bank.in,gavisiddheshwar.bank.in,gdccbank.bank.in,hrmslogin.sbi.bank.in"
 reports.comparison[O-UCB].type,O-UCB
 reports.comparison[O-UCB].n,623
 reports.comparison[O-UCB].dnssec,14.6
@@ -1307,13 +1307,13 @@ reports.comparison[O-UCB].caa,7.7
 reports.comparison[O-UCB].ipv6,7.1
 reports.comparison[O-UCB].hsts,100.0
 reports.comparison[unmapped].type,unmapped
-reports.comparison[unmapped].n,399
-reports.comparison[unmapped].dnssec,16.0
-reports.comparison[unmapped].dmarc_reject,34.6
-reports.comparison[unmapped].spf_strict,34.8
-reports.comparison[unmapped].mta_sts,0.8
-reports.comparison[unmapped].caa,7.8
-reports.comparison[unmapped].ipv6,5.8
+reports.comparison[unmapped].n,426
+reports.comparison[unmapped].dnssec,15.0
+reports.comparison[unmapped].dmarc_reject,32.4
+reports.comparison[unmapped].spf_strict,32.6
+reports.comparison[unmapped].mta_sts,0.7
+reports.comparison[unmapped].caa,7.3
+reports.comparison[unmapped].ipv6,5.4
 reports.comparison[unmapped].hsts,100.0
 reports.comparison[DCCB].type,DCCB
 reports.comparison[DCCB].n,297
@@ -1426,11 +1426,6 @@ reports.hall_of_fame[jijamatapune.bank.in].t,O-UCB
 reports.hall_of_fame[karnatakabank.bank.in].d,karnatakabank.bank.in
 reports.hall_of_fame[karnatakabank.bank.in].h,2
 reports.hall_of_fame[karnatakabank.bank.in].t,Private
-reports.hall_of_shame[burdwanccb.bank.in].d,burdwanccb.bank.in
-reports.hall_of_shame[burdwanccb.bank.in].h,23
-reports.hall_of_shame[burdwanccb.bank.in].t,DCCB
-reports.hall_of_shame[burdwanccb.bank.in].n,6
-reports.hall_of_shame[burdwanccb.bank.in].signals,"no DNSSEC,DMARC none,no MTA-STS,SPF weak,weak header grade,expired cert"
 reports.hall_of_shame[esaf.bank.in].d,esaf.bank.in
 reports.hall_of_shame[esaf.bank.in].h,23
 reports.hall_of_shame[esaf.bank.in].t,
@@ -1446,6 +1441,11 @@ reports.hall_of_shame[khedapeoples.bank.in].h,10
 reports.hall_of_shame[khedapeoples.bank.in].t,O-UCB
 reports.hall_of_shame[khedapeoples.bank.in].n,6
 reports.hall_of_shame[khedapeoples.bank.in].signals,"no DNSSEC,DMARC missing,no MTA-STS,SPF weak,weak header grade,expired cert"
+reports.hall_of_shame[msc.bank.in].d,msc.bank.in
+reports.hall_of_shame[msc.bank.in].h,8
+reports.hall_of_shame[msc.bank.in].t,SCB
+reports.hall_of_shame[msc.bank.in].n,6
+reports.hall_of_shame[msc.bank.in].signals,"no DNSSEC,DMARC quarantine,no MTA-STS,SPF weak,weak header grade,expired cert"
 reports.hall_of_shame[kempegowdapsstmk.bank.in].d,kempegowdapsstmk.bank.in
 reports.hall_of_shame[kempegowdapsstmk.bank.in].h,6
 reports.hall_of_shame[kempegowdapsstmk.bank.in].t,
@@ -1502,7 +1502,7 @@ reports.hall_of_shame[sataradccb.bank.in].t,DCCB
 reports.hall_of_shame[sataradccb.bank.in].n,6
 reports.hall_of_shame[sataradccb.bank.in].signals,"no DNSSEC,DMARC quarantine,no MTA-STS,SPF weak,weak header grade,expired cert"
 reports.clean_count,7
-reports.scored_count,1572
+reports.scored_count,1599
 reports.benchmark.banks_main.caa,25.0
 reports.benchmark.banks_main.dmarc_reject,90.0
 reports.benchmark.banks_main.dnssec_signed,55.0

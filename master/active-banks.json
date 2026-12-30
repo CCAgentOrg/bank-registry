@@ -29,7 +29,7 @@
 "https://www.hdfc.bank.in/",
 "hdfc.bank.in"
 ],
-"hosts": 1374,
+"hosts": 1376,
 "hosts_alive": 502,
 "first_seen": "2025-07-01",
 "status": "active",
@@ -178,7 +178,7 @@
 "https://www.indusind.bank.in/",
 "indusind.bank.in"
 ],
-"hosts": 558,
+"hosts": 560,
 "hosts_alive": 193,
 "first_seen": "2025-07-21",
 "status": "active",
@@ -213,7 +213,7 @@
 "https://www.idfcfirst.bank.in/",
 "idfcfirst.bank.in"
 ],
-"hosts": 411,
+"hosts": 413,
 "hosts_alive": 241,
 "first_seen": "2025-09-24",
 "status": "active",
@@ -387,8 +387,8 @@
 "https://www.au.bank.in/",
 "au.bank.in"
 ],
-"hosts": 303,
-"hosts_alive": 210,
+"hosts": 304,
+"hosts_alive": 211,
 "first_seen": "2025-07-09",
 "status": "active",
 "rbi_name": "Au Small Finance Bank Limited"
@@ -658,7 +658,7 @@
 "canarabank.bank.in"
 ],
 "hosts": 178,
-"hosts_alive": 107,
+"hosts_alive": 109,
 "first_seen": "2025-07-24",
 "status": "active",
 "rbi_name": "Canara Bank"
@@ -716,7 +716,7 @@
 "https://www.ujjivansfb.bank.in/",
 "ujjivansfb.bank.in"
 ],
-"hosts": 152,
+"hosts": 153,
 "hosts_alive": 53,
 "first_seen": "2025-09-01",
 "status": "active",
@@ -1086,8 +1086,8 @@
 "https://punjabandsind.bank.in/",
 "punjabandsind.bank.in"
 ],
-"hosts": 75,
-"hosts_alive": 44,
+"hosts": 76,
+"hosts_alive": 45,
 "first_seen": "2025-08-20",
 "status": "active",
 "rbi_name": "Punjab & Sind Bank"
@@ -1116,7 +1116,7 @@
 "iob.bank.in"
 ],
 "hosts": 74,
-"hosts_alive": 49,
+"hosts_alive": 50,
 "first_seen": "2025-07-31",
 "status": "active",
 "rbi_name": "Indian Overseas Bank"
@@ -1182,6 +1182,34 @@
 "rbi_name": "Bank of Maharashtra"
 },
 {
+"id": "csb-bank-limited",
+"name": "CSB Bank Limited",
+"aliases": [
+"Catholic Syrian Bank"
+],
+"category": "private",
+"category_label": "Private Sector Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"CSBK"
+],
+"ifsc_branches": 1032,
+"ifsc_states": {},
+"apexes": [
+"csb.bank.in",
+"csbuat.bank.in"
+],
+"websites": [
+"https://www.csb.bank.in/",
+"csb.bank.in"
+],
+"hosts": 70,
+"hosts_alive": 55,
+"first_seen": "2025-09-02",
+"status": "active",
+"rbi_name": "CSB Bank Limited"
+},
+{
 "id": "tamilnad-mercantile-bank-limited",
 "name": "Tamilnad Mercantile Bank Limited",
 "aliases": [
@@ -1211,34 +1239,6 @@
 "first_seen": "2025-09-19",
 "status": "active",
 "rbi_name": "Tamilnad Mercantile Bank Limited"
-},
-{
-"id": "csb-bank-limited",
-"name": "CSB Bank Limited",
-"aliases": [
-"Catholic Syrian Bank"
-],
-"category": "private",
-"category_label": "Private Sector Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"CSBK"
-],
-"ifsc_branches": 1032,
-"ifsc_states": {},
-"apexes": [
-"csb.bank.in",
-"csbuat.bank.in"
-],
-"websites": [
-"https://www.csb.bank.in/",
-"csb.bank.in"
-],
-"hosts": 69,
-"hosts_alive": 54,
-"first_seen": "2025-09-02",
-"status": "active",
-"rbi_name": "CSB Bank Limited"
 },
 {
 "id": "kerala-grameena-bank",
@@ -1341,7 +1341,7 @@
 "sbm.bank.in"
 ],
 "hosts": 52,
-"hosts_alive": 33,
+"hosts_alive": 29,
 "first_seen": "2025-09-04",
 "status": "active",
 "rbi_name": "SBM Bank (India) Limited (Subsidiary of SBM Group)*"
@@ -1456,7 +1456,7 @@
 "uco.bank.in"
 ],
 "hosts": 49,
-"hosts_alive": 48,
+"hosts_alive": 47,
 "first_seen": "2025-08-29",
 "status": "active",
 "rbi_name": "UCO Bank"
@@ -1661,6 +1661,35 @@
 "rbi_name": "Meghalaya Rural Bank"
 },
 {
+"id": "west-bengal-gramin-bank",
+"name": "West Bengal Gramin Bank",
+"aliases": [
+"Bangiya Gramin Vikash Bank"
+],
+"category": "rrb",
+"category_label": "Regional Rural Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"BGVX",
+"PASX",
+"UKGX"
+],
+"ifsc_branches": 3,
+"ifsc_states": {},
+"apexes": [
+"wbgb.bank.in"
+],
+"websites": [
+"https://www.wbgb.bank.in/",
+"wbgb.bank.in"
+],
+"hosts": 32,
+"hosts_alive": 10,
+"first_seen": "2025-09-18",
+"status": "active",
+"rbi_name": "West Bengal Gramin Bank"
+},
+{
 "id": "puducherry-grama-bank",
 "name": "Puducherry Grama Bank",
 "aliases": [
@@ -1762,35 +1791,6 @@
 "first_seen": "2025-08-14",
 "status": "active",
 "rbi_name": "Jana Small finance Bank Limited"
-},
-{
-"id": "west-bengal-gramin-bank",
-"name": "West Bengal Gramin Bank",
-"aliases": [
-"Bangiya Gramin Vikash Bank"
-],
-"category": "rrb",
-"category_label": "Regional Rural Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"BGVX",
-"PASX",
-"UKGX"
-],
-"ifsc_branches": 3,
-"ifsc_states": {},
-"apexes": [
-"wbgb.bank.in"
-],
-"websites": [
-"https://www.wbgb.bank.in/",
-"wbgb.bank.in"
-],
-"hosts": 30,
-"hosts_alive": 12,
-"first_seen": "2025-09-18",
-"status": "active",
-"rbi_name": "West Bengal Gramin Bank"
 },
 {
 "id": "punjab-gramin-bank",
@@ -2084,7 +2084,7 @@
 ],
 "websites": [],
 "hosts": 23,
-"hosts_alive": 17,
+"hosts_alive": 20,
 "first_seen": "2025-10-08",
 "status": "active"
 },
@@ -2251,7 +2251,7 @@
 "ippbonline.bank.in"
 ],
 "hosts": 21,
-"hosts_alive": 7,
+"hosts_alive": 3,
 "first_seen": "2025-09-02",
 "status": "active",
 "rbi_name": "India Post Payments Bank Limited"
@@ -2275,7 +2275,7 @@
 ],
 "websites": [],
 "hosts": 21,
-"hosts_alive": 12,
+"hosts_alive": 11,
 "first_seen": "2026-01-28",
 "status": "active"
 },
@@ -5652,7 +5652,7 @@
 ],
 "websites": [],
 "hosts": 9,
-"hosts_alive": 9,
+"hosts_alive": 8,
 "first_seen": "2025-12-29",
 "status": "active"
 },
@@ -5930,7 +5930,7 @@
 ],
 "websites": [],
 "hosts": 8,
-"hosts_alive": 7,
+"hosts_alive": 1,
 "first_seen": "2026-01-29",
 "status": "active"
 },
@@ -6220,7 +6220,7 @@
 "rgb.bank.in"
 ],
 "hosts": 8,
-"hosts_alive": 1,
+"hosts_alive": 7,
 "first_seen": "2025-08-06",
 "status": "active",
 "rbi_name": "Rajasthan Gramin Bank"
@@ -6576,6 +6576,29 @@
 "hosts": 7,
 "hosts_alive": 2,
 "first_seen": "2025-09-15",
+"status": "active"
+},
+{
+"id": "bharuch-district-central-co-operative-bank-bharuc",
+"name": "Bharuch District Central Co-operative Bank Bharuc",
+"aliases": [
+"THE BHARUCH DIS CENT CO OP BANK LIMITED"
+],
+"category": "dccb",
+"category_label": "District Central Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"BRUX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"bharuchdccb.bank.in"
+],
+"websites": [],
+"hosts": 7,
+"hosts_alive": 3,
+"first_seen": "2025-09-19",
 "status": "active"
 },
 {
@@ -7266,7 +7289,7 @@
 ],
 "websites": [],
 "hosts": 7,
-"hosts_alive": 7,
+"hosts_alive": 6,
 "first_seen": "2025-10-23",
 "status": "active",
 "rbi_name": "The Rajasthan State Co-operative Bank Ltd"
@@ -9033,29 +9056,6 @@
 "status": "active"
 },
 {
-"id": "bharuch-district-central-co-operative-bank-bharuc",
-"name": "Bharuch District Central Co-operative Bank Bharuc",
-"aliases": [
-"THE BHARUCH DIS CENT CO OP BANK LIMITED"
-],
-"category": "dccb",
-"category_label": "District Central Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"BRUX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"bharuchdccb.bank.in"
-],
-"websites": [],
-"hosts": 5,
-"hosts_alive": 3,
-"first_seen": "2025-09-19",
-"status": "active"
-},
-{
 "id": "bhiwani-central-co-operative-bank-bhiwani",
 "name": "Bhiwani Central Co-operative Bank Bhiwani",
 "aliases": [
@@ -9890,6 +9890,29 @@
 "hosts": 5,
 "hosts_alive": 4,
 "first_seen": "2026-01-20",
+"status": "active"
+},
+{
+"id": "kottayam-district-co-operative-bank",
+"name": "Kottayam District Co-operative Bank",
+"aliases": [
+"KOTTAYAM URBAN BANK"
+],
+"category": "dccb",
+"category_label": "District Central Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"KTBX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"kottayamurban.bank.in"
+],
+"websites": [],
+"hosts": 5,
+"hosts_alive": 2,
+"first_seen": "2026-01-01",
 "status": "active"
 },
 {
@@ -10807,7 +10830,7 @@
 ],
 "websites": [],
 "hosts": 5,
-"hosts_alive": 4,
+"hosts_alive": 3,
 "first_seen": "2025-10-29",
 "status": "active"
 },
@@ -12151,7 +12174,7 @@
 ],
 "websites": [],
 "hosts": 4,
-"hosts_alive": 0,
+"hosts_alive": 2,
 "first_seen": "2026-04-07",
 "status": "active"
 },
@@ -17441,29 +17464,6 @@
 "status": "active"
 },
 {
-"id": "kottayam-district-co-operative-bank",
-"name": "Kottayam District Co-operative Bank",
-"aliases": [
-"KOTTAYAM URBAN BANK"
-],
-"category": "dccb",
-"category_label": "District Central Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"KTBX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"kottayamurban.bank.in"
-],
-"websites": [],
-"hosts": 3,
-"hosts_alive": 1,
-"first_seen": "2026-01-01",
-"status": "active"
-},
-{
 "id": "krishna-sahakari-bank-rethare-bk",
 "name": "Krishna Sahakari Bank Rethare Bk",
 "aliases": [],
@@ -17836,7 +17836,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 2,
+"hosts_alive": 0,
 "first_seen": "2026-03-27",
 "status": "active"
 },
@@ -19993,7 +19993,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 3,
+"hosts_alive": 2,
 "first_seen": "2026-03-26",
 "status": "active"
 },
@@ -20853,7 +20853,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 3,
+"hosts_alive": 0,
 "first_seen": "2025-10-06",
 "status": "active"
 },
@@ -22458,7 +22458,7 @@
 "websites": [],
 "hosts": 2,
 "hosts_alive": 1,
-"first_seen": "",
+"first_seen": "2026-10-08",
 "status": "active"
 },
 {
@@ -23406,7 +23406,7 @@
 ],
 "websites": [],
 "hosts": 2,
-"hosts_alive": 2,
+"hosts_alive": 0,
 "first_seen": "2025-10-31",
 "status": "active"
 },
@@ -30640,7 +30640,7 @@
 ],
 "websites": [],
 "hosts": 1,
-"hosts_alive": 1,
+"hosts_alive": 0,
 "first_seen": "2025-10-30",
 "status": "active"
 },
