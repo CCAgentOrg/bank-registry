@@ -22838,6 +22838,174 @@
     "verifier-b": "c0b0afe7fc7ec3fb82e3c4f99d22d593cf0fb22a16e2f15441aeb170afc07980",
     "review": "7ce2b339a187f46897338c65a85aba875da9876c410ef25be44eddd6f075f06f"
    }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the DICGC 'List of Insured Banks' (stated updated as on December 21, 2026) and found the entry 'The Dist. Co Op Central Bank Ltd. Vizianagaram' in the D section; the bank's live homepage states 'The District Co-operative Central Bank Ltd., Vizianagaram is registered with DICGC'. Both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live official site states verbatim 'The District Co-operative Central Bank Ltd., Vizianagaram was established in 1916'. Year-only form matches the schema's date_year rule since no exact date could be fetched (Scout's NAFSCOB PDF and the cooperatives.gov.in DCCB list were unreachable to Scout and both verifiers; not relied on). Both verifiers confirmed.",
+   "value": "1916",
+   "requested_value": "1916",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage states the bank 'is a significant Indian Co-operative Bank Headquartered in Vizianagaram' and gives the office address 'RAJA BAJAR ,NEAR FORT JN VIZIANAGARAM. Andra Pradesh - 535002' (site spells the state 'Andra Pradesh'). Scout's second citation (audit-tender PDF) could not be fetched by either verifier and is not relied on; the homepage alone supports the value. Both verifiers confirmed.",
+   "value": "Vizianagaram, Andhra Pradesh",
+   "requested_value": "Vizianagaram, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Name appears verbatim on the live official homepage ('The District Co-operative Central Bank Ltd., Vizianagaram was established in 1916') and corresponds to the packet alias 'THE DISTRICT COOPERATIVE CENTRAL BANK LIMITED VIZIANAGARAM' and the DICGC entry 'The Dist. Co Op Central Bank Ltd. Vizianagaram'. Identity tied by apex vizianagaramdccb.bank.in and headquarters address. Both verifiers confirmed; the tender PDF citation was unreachable but not needed.",
+   "value": "The District Co-operative Central Bank Ltd., Vizianagaram",
+   "requested_value": "The District Co-operative Central Bank Ltd., Vizianagaram",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live homepage Management block shows 'Shri Ch. Uma Maheswara Rao' with designation 'Chief Executive Officer'; the other named office-bearer 'Shri Kimidi Nagarjuna, MS (USA)' is listed separately as 'person in-charge'. Source is the live official site fetched 2026-12-30, so currency is adequate. Both verifiers confirmed the same value.",
+   "value": "Ch. Uma Maheswara Rao",
+   "requested_value": "Ch. Uma Maheswara Rao",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage describes the bank as 'a significant Indian Co-operative Bank'; packet category is dccb; the entity appears on DICGC's list of insured co-operative banks. Enum member 'cooperative' is valid in the schema. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
+  },
+  {
+   "at": "2026-12-30T08:16:31.926501+00:00",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the CRCS 'List of Registrars of States/UTs' (direct crcs.gov.in fetch failed on TLS, retrieved via text proxy of the same URL) and it lists 'ANDHRA PRADESH Commissioner & Registrar of Cooperative Societies, 5th Floor,Gruhakalpa,Mojam Jahi Road, Hyderabad - 500001,Andhra Pradesh'. Combined with the bank's official Andhra Pradesh address and dccb category, this is the state co-operative registrar for the registering state. Link is by state and category rather than an explicit registration certificate; both verifiers confirmed the same value.",
+   "value": "Commissioner & Registrar of Cooperative Societies, Andhra Pradesh",
+   "requested_value": "Commissioner & Registrar of Cooperative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-636f0b37",
+    "verifier_a": "verifiera-bb548b9a",
+    "verifier_b": "verifierb-bcb29519",
+    "reviewer": "review-89e18f70"
+   },
+   "bundle": "2026-12-30-074804-batch",
+   "bundle_hashes": {
+    "scout": "6744f73a5c48460930eb159cc0b51136ad5338ee95ddc9132c69c326ccec20d9",
+    "verifier-a": "074880df660104b5351c5d541829e0de96788f2559dbe27523ede6cfa2d29656",
+    "verifier-b": "5ef1880adf3b6cfbd5b9c8e32d0db7b0a3cdad61f48e1fa90ef5169fee523e89",
+    "review": "f98ad8a54032f215aa1f4db1e865d6534f59ded6414664826fb5a631e4803125"
+   }
   }
  ]
 }
