@@ -31151,6 +31151,174 @@
     "verifier-b": "35212a140d8bada1610be091d1d21a09ec22449bb1de44e9ba7f5d7ffc4c0101",
     "review": "4ab3991091e6fcd4a874c713c5b80638a8029922a2f8c5995819573981af8978"
    }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks: page states 'This List has been updated as on December 21, 2026' and lists 'Jila Sahakari Kendriya Bank Mydt Durg' among insured banks. Official site bundle https://jskbdurg.bank.in/assets/index-Cw-QP9ea.js carries 'Jila Sahakari Kendriya Bank Maryadit Durg / This bank is insured under ... Deposit Insurance and Credit Guarantee Corporation (DICGC)'. Identity tied by name, apex jskbdurg.bank.in and packet IFSC JMYX. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the official site bundle: 'Established on 19 October 1911, District Cooperative Central Bank Maryadit, Durg provides affordable agricultural loans'. The bank's own archived old site (https://web.archive.org/web/20241222192358/https://www.jskbdurg.in/) states '... दुर्ग का रजिस्ट्रेशन पंजीयन क्रमांक 17 दिनांक 19 अक्टूबर 1911 को हुई', matching the exact date. Both verifiers confirmed.",
+   "value": "1911-10-19",
+   "requested_value": "1911-10-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://shivgarhpress.com/jila-sahkari-kendriya-bank-durg/p-2022/: 'बैंक के प्रधान कार्यालय दुर्ग में' (bank's principal office at Durg). Reviewer fetched https://coop.cg.gov.in/en/apex-societies, which lists 'District Cooperative Central Bank Ltd., Durg' under the Chhattisgarh Cooperation Department (Registrar). Durg is in Chhattisgarh. Both verifiers confirmed.",
+   "value": "Durg, Chhattisgarh",
+   "requested_value": "Durg, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-bank list (fetched) gives 'Jila Sahakari Kendriya Bank Mydt Durg' (Mydt = Maryadit); official site bundle (fetched) renders 'Jila Sahakari Kendriya Bank Maryadit Durg'. Identity tied via apex and IFSC. Both verifiers confirmed.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Durg",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Durg",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://cgmitan.com/... (111th AGM held 28.09.2026, report dated 2026-09-29): 'आमसभा में बैंक के मुख्य कार्यपालन अधिकारी श्री एस.के.वर्मा ने बैंक के वार्षिक लेखा जोखा का वाचन किया'. Official site bundle (fetched) lists 'S K Verma CEO' in its board/management metadata. Current within 365-day TTL; no conflicting inspected source. Both verifiers confirmed.",
+   "value": "S. K. Verma",
+   "requested_value": "S. K. Verma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://coop.cg.gov.in/en/introduction ('Under the Chhattisgarh Cooperative Societies Act, 1960, the Cooperation Department, as the regulatory authority, is responsible for the registration of cooperative societies') and https://coop.cg.gov.in/en/apex-societies listing the Durg District Cooperative Central Bank. The bank is a registered district central cooperative bank. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
+  },
+  {
+   "at": "2026-12-30T22:13:10.358684+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://coop.cg.gov.in/en/introduction (registration of cooperative societies by the Cooperation Department under the Chhattisgarh Cooperative Societies Act, 1960) and https://coop.cg.gov.in/en/apex-societies (publisher footer: 'सहकारी समितियां पंजीयक, छत्तीसगढ़ शासन' = Registrar of Cooperative Societies, Government of Chhattisgarh), which lists the Durg DCCB. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Government of Chhattisgarh",
+   "requested_value": "Registrar of Co-operative Societies, Government of Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a18d5281",
+    "verifier_a": "verifiera-17747a54",
+    "verifier_b": "verifierb-18c4f013",
+    "reviewer": "review-b8be886a"
+   },
+   "bundle": "2026-12-30-220147-batch",
+   "bundle_hashes": {
+    "scout": "90fd9c52c4daf4209799e119e874b4fb005256b06f94a75cd8f828627353d706",
+    "verifier-a": "46b995873fc52390794d8132695fdb7fda9c63f46740c6b755ed0658a1b6b12f",
+    "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
+    "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
+   }
   }
  ]
 }
