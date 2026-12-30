@@ -29223,6 +29223,126 @@
     "verifier-b": "92f59ff0ee81a655e55b83cf3af4323bc1bcd4f5aef8c90c90cd9c4a8ab6c6a9",
     "review": "d713e3cdc3a9016b4bfdedc3b67f15d540c104390ef7d2fd57f3ace6bd8f8e60"
    }
+  },
+  {
+   "at": "2026-12-30T20:26:29.999333+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-betul",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (updated 21 Dec 2026) fetched directly; entry 'Jilla Sah. Kendriya Bank Maryadit., Betul,' present in the J run among MP DCCBs, distinct from Betul Nagrik Sahakari Bank. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f4ce8127",
+    "verifier_a": "verifiera-e582e1cb",
+    "verifier_b": "verifierb-787edaf1",
+    "reviewer": "review-e6858f9a"
+   },
+   "bundle": "2026-12-30-201137-batch",
+   "bundle_hashes": {
+    "scout": "a59aa2aa7aa4d18ea0ac57998dbd02dec8adb9d33f5f176098d975f8ab1120a6",
+    "verifier-a": "6836d10393926b217faba23be9b1f8f697259b99ca0efc2923c33457ab7c1e4f",
+    "verifier-b": "4f8ac466951047c126c3a497ef2eb13d747e635866c954e57317a9c8322baa65",
+    "review": "fce080502a224b0f1ff4058e2c86dbbf2106629ff5743e08077ca940135e2389"
+   }
+  },
+  {
+   "at": "2026-12-30T20:26:29.999333+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-betul",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official contact page heading 'Jila Sahakari Kendriya Bank Maryadit Betul (M.P)' fetched from dccbbetul.bank.in (expired TLS cert, bypassed with -k); identity tied by apex and DICGC entry. Both verifiers confirmed the same value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit Betul",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit Betul",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f4ce8127",
+    "verifier_a": "verifiera-e582e1cb",
+    "verifier_b": "verifierb-787edaf1",
+    "reviewer": "review-e6858f9a"
+   },
+   "bundle": "2026-12-30-201137-batch",
+   "bundle_hashes": {
+    "scout": "a59aa2aa7aa4d18ea0ac57998dbd02dec8adb9d33f5f176098d975f8ab1120a6",
+    "verifier-a": "6836d10393926b217faba23be9b1f8f697259b99ca0efc2923c33457ab7c1e4f",
+    "verifier-b": "4f8ac466951047c126c3a497ef2eb13d747e635866c954e57317a9c8322baa65",
+    "review": "fce080502a224b0f1ff4058e2c86dbbf2106629ff5743e08077ca940135e2389"
+   }
+  },
+  {
+   "at": "2026-12-30T20:26:29.999333+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-betul",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact page address 'Kothi Bazar Betul District : Betul State : Madhya Pradesh Pin : 460001'; management page lists HQ staff under 'मुख्यालय'. Both verifiers confirmed.",
+   "value": "Betul, Madhya Pradesh",
+   "requested_value": "Betul, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f4ce8127",
+    "verifier_a": "verifiera-e582e1cb",
+    "verifier_b": "verifierb-787edaf1",
+    "reviewer": "review-e6858f9a"
+   },
+   "bundle": "2026-12-30-201137-batch",
+   "bundle_hashes": {
+    "scout": "a59aa2aa7aa4d18ea0ac57998dbd02dec8adb9d33f5f176098d975f8ab1120a6",
+    "verifier-a": "6836d10393926b217faba23be9b1f8f697259b99ca0efc2923c33457ab7c1e4f",
+    "verifier-b": "4f8ac466951047c126c3a497ef2eb13d747e635866c954e57317a9c8322baa65",
+    "review": "fce080502a224b0f1ff4058e2c86dbbf2106629ff5743e08077ca940135e2389"
+   }
+  },
+  {
+   "at": "2026-12-30T20:26:29.999333+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-betul",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a Madhya Pradesh district central co-operative bank ('Sahakari Kendriya Bank Maryadit'), homepage describes it serving PACS via NABARD, and it appears on the DICGC insured co-operative banks list. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f4ce8127",
+    "verifier_a": "verifiera-e582e1cb",
+    "verifier_b": "verifierb-787edaf1",
+    "reviewer": "review-e6858f9a"
+   },
+   "bundle": "2026-12-30-201137-batch",
+   "bundle_hashes": {
+    "scout": "a59aa2aa7aa4d18ea0ac57998dbd02dec8adb9d33f5f176098d975f8ab1120a6",
+    "verifier-a": "6836d10393926b217faba23be9b1f8f697259b99ca0efc2923c33457ab7c1e4f",
+    "verifier-b": "4f8ac466951047c126c3a497ef2eb13d747e635866c954e57317a9c8322baa65",
+    "review": "fce080502a224b0f1ff4058e2c86dbbf2106629ff5743e08077ca940135e2389"
+   }
+  },
+  {
+   "at": "2026-12-30T20:26:29.999333+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-betul",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "MP Vidhan Sabha 7 Dec 2026 Q&A names the state office 'आयुक्त सहकारिता एवं पंजीयक सहकारी समितियाँ म.प्र. भोपाल'; bank's site links 'सहकारिता विभाग, म.प्र. शासन' and is a confirmed MP co-operative society. Support is state-level (no bank-specific registration certificate); both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies (Commissioner of Cooperation), Madhya Pradesh",
+   "requested_value": "Registrar of Co-operative Societies (Commissioner of Cooperation), Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f4ce8127",
+    "verifier_a": "verifiera-e582e1cb",
+    "verifier_b": "verifierb-787edaf1",
+    "reviewer": "review-e6858f9a"
+   },
+   "bundle": "2026-12-30-201137-batch",
+   "bundle_hashes": {
+    "scout": "a59aa2aa7aa4d18ea0ac57998dbd02dec8adb9d33f5f176098d975f8ab1120a6",
+    "verifier-a": "6836d10393926b217faba23be9b1f8f697259b99ca0efc2923c33457ab7c1e4f",
+    "verifier-b": "4f8ac466951047c126c3a497ef2eb13d747e635866c954e57317a9c8322baa65",
+    "review": "fce080502a224b0f1ff4058e2c86dbbf2106629ff5743e08077ca940135e2389"
+   }
   }
  ]
 }
