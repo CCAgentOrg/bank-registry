@@ -22497,6 +22497,227 @@
     "verifier-b": "d659195f5cc4a42474327cf34dcfd778da42690971f72e68cbafd44bbaceb0e7",
     "review": "c9c03a09383c4c3cd6135ddda7e69e6e11bf8c68ff9beda452770b9ff49e8854"
    }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page directly: it states 'This List has been updated as on December 21, 2026' and prints 'The District Co-operative Central Bank Ltd Kakinada' in the T section. Identity ties to the packet apex kakinadadccb.bank.in and name; both verifiers confirmed the same boolean.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I downloaded the bank's statutory AUDIT-REPORT-2023-24.pdf (browser user-agent; image-only PDF) and OCR'd pages 1-2 myself: header 'THE DISTRICT COOPERATIVE CENTRAL BANK LTD., No. 2351 KAKINADA 533003, E.G.Dist, A.P.' and form fields 'A. DATE OF REGISTRATION 22.10.1917' and 'B. DATE OF STARTING 22.10.1917'. Both verifiers confirmed the same date citing the same audit report and the Ministry of Cooperation DCCB table (22/10/1917). cooperatives.gov.in was unreachable from this environment. GLEIF's 1917-01-21 differs only on the day; the official registration date governs.",
+   "value": "1917-10-22",
+   "requested_value": "1917-10-22",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "former_names",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejected this claim (identity_ok true, so not a namesake mistake): the fetched bank page says the bank 'was formed as a result of amalgamation of' these four cooperative central banks in 1987, i.e. they are predecessor societies, not names the current bank carried, while the schema help defines former_names as 'previous legal or trading names still relevant to finding records about this bank'. Verifier A confirmed the same list. A verifier reject is a hard block, and the field framing needs a human decision. Relevant evidence for that decision: I fetched the RBI 'List of District Central Co-operative Banks (DCCBs) in Andhra Pradesh' PDF directly, which lists '8. Kakinada Co-operative Central Bank Ltd. No.2351, P.B.No.38 ... Kakinada - 533 003' - the same society number the bank's own 2023-24 audit report prints - so at least the Kakinada name is documented as an earlier name of this society, while the other three have no such tie. Held, not published under former_names.",
+   "value": null,
+   "requested_value": [
+    "The Sree Konaseema Cooperative Central Bank Ltd., Amalapuram",
+    "The Ramachandrapuram Cooperative Central Bank Ltd., Ramachandrapuram",
+    "The Rajahmundry Cooperative Central Bank Ltd., Rajahmundry",
+    "The Kakinada Cooperative Central Bank Ltd., Kakinada"
+   ],
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched kakinadadccb.bank.in directly: 'Pithapuram Road, Nagamallithota Junction, Near Cancer Hospital, Kakinada' and 'The jurisdiction of the Bank extends to the entire East Godavari District'. I downloaded and text-extracted the NAFSCOB 2025-2026 directory PDF: '6. KAKINADA COOPERATIVE CENTRAL BANK LTD. DOOR NO. 70-1-28/1, NAGAMALLITHOTA JUNCTION ... PITHAPURAM ROAD, KAKINADA - 533 003'. My OCR of the 2023-24 audit report gives 'DISTRICT ... EAST GODAVARI' and 'POSTAL ADDRESS ... JUNCTION, KAKINADA'. City, district and state all supported; both verifiers confirmed.",
+   "value": "Kakinada, East Godavari district, Andhra Pradesh",
+   "requested_value": "Kakinada, East Godavari district, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My OCR of the bank's audit report page 1/3 reads 'THE DISTRICT COOPERATIVE CENTRAL BANK LTD., No. 2351 KAKINADA' and 'THE DISTRICT COOPERATIVE CENTRAL BANK LTD., KAKINADA FINAL AUDIT REPORT FOR THE YEAR 2023-24'; the DICGC list I fetched prints 'The District Co-Operative Central Bank Ltd Kakinada'; the bank site prints 'The District Cooperative Central Bank Ltd., Kakinada (DCCB)'. Only hyphenation/punctuation varies, which is not a conflict. Both verifiers confirmed the same string.",
+   "value": "The District Co-operative Central Bank Ltd., Kakinada",
+   "requested_value": "The District Co-operative Central Bank Ltd., Kakinada",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I downloaded and text-extracted the NAFSCOB 'District Central Cooperative Banks in India - Directory 2025-2026' PDF: under '6. KAKINADA COOPERATIVE CENTRAL BANK LTD.' at 70-1-28/1 Nagamallithota Junction, Pithapuram Road, Kakinada 533003, it prints 'SHRI R. V. NARASIMHA RAO  CHIEF EXECUTIVE OFFICER', and the same entry/telefax/email pages give ceo_kkd@apcob.org, which is the e-mail printed on the bank's own fetched homepage - a direct identity tie to this bank. Both verifiers confirmed the same name.",
+   "value": "R. V. Narasimha Rao",
+   "requested_value": "R. V. Narasimha Rao",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site About Us (fetched by me) describes a member-owned DCCB 'catering the needs of around 5,00,000 farmer members'; its 2023-24 statutory audit report (my fetch/OCR) is a cooperative-society audit, and the Kakinada District Cooperation page I fetched states societies are registered under the AP Coop. Societies Act, 1964. Not a company, government-owned or foreign bank; both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched kakinada.ap.gov.in/departments/district-cooperation-department: it lists 'Registration of Coop. Societies - U/s 6 & 8 of APCS Act, 1964' and refers to 'guidelines from the Government and the Commissioner for Cooperation and Registrar of Coop. Societies'. The bank is an AP cooperative society (audit report registration no. 2351, date of registration 22.10.1917, district East Godavari), so the state Registrar of Cooperative Societies is its registering authority. The source is framework-level, not a register entry naming the bank; both verifiers confirmed the same value.",
+   "value": "Registrar of Cooperative Societies, Andhra Pradesh (Commissioner for Cooperation and Registrar of Cooperative Societies)",
+   "requested_value": "Registrar of Cooperative Societies, Andhra Pradesh (Commissioner for Cooperation and Registrar of Cooperative Societies)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
+  },
+  {
+   "at": "2026-12-30T07:47:59.540050+00:00",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I OCR'd the bank's own audit report: page 1 'THE DISTRICT COOPERATIVE CENTRAL BANK LTD., No. 2351 KAKINADA 533003, E.G.Dist, A.P.' and page 2 'NO. 2351' printed in the registration block that also carries 'DATE OF REGISTRATION 22.10.1917'. I also fetched the RBI list of AP DCCBs PDF directly: '8. Kakinada Co-operative Central Bank Ltd. No.2351, P.B.No.38, Engineering College P.O., Temple Street, Kakinada - 533 003' - same number and same Kakinada/P.B.38 address as the audit report. Both verifiers confirmed 2351; no Registrar record was retrievable, but the number is printed by the bank and the RBI against the same society.",
+   "value": "2351",
+   "requested_value": "2351",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-87cb7062",
+    "verifier_a": "verifiera-354350b4",
+    "verifier_b": "verifierb-24217c30",
+    "reviewer": "review-6e5539a6"
+   },
+   "bundle": "2026-12-30-070146-batch",
+   "bundle_hashes": {
+    "scout": "e3346e53662e788dbcf899cd72292d90e071f67c910108e3b568e1e961e96c56",
+    "verifier-a": "3f5c43159eefdb9d754e28c5020dae65e2620ecccd04592b596ecabf18d2fdd0",
+    "verifier-b": "b8edbf95b320d57e6d42ab782a337b0efa503534a60736ee99d5fb9a8e5dff19",
+    "review": "d486e8ff8c480e531a2d5a82eafea3932833c83e80a93c0f3da6dfcbe8f5bfd6"
+   }
   }
  ]
 }
