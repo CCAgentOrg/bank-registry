@@ -31319,6 +31319,126 @@
     "verifier-b": "314b61ac3917569e03866aa91000b47cda35b42ce484bf9607a9bd5a08a3004f",
     "review": "7d6ab587ccd8289847959c9a91b704ee4d54ceac57a3c71fbc8c134acfbf3684"
    }
+  },
+  {
+   "at": "2026-12-30T22:17:10.564458+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandla",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex jskbmandla.bank.in and DCCB category. I directly fetched dicgc.org.in/insured-banks (header: 'This List has been updated as on December 21, 2026') and the entry 'Jila Sah. Kendriya Bank Maryadit., Mandla,' is present among Madhya Pradesh DCCBs, distinct from namesake Mahismati Nagrik Sahakari Bank Ltd., Mandla. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8345a2e5",
+    "verifier_a": "verifiera-eda3d379",
+    "verifier_b": "verifierb-c39ec106",
+    "reviewer": "review-0be56c6e"
+   },
+   "bundle": "2026-12-30-221131-batch",
+   "bundle_hashes": {
+    "scout": "0fb7cc479f0d6a9e07258ca03be0946483dd7a9dd7d7e1ebbf66d9fad8404e82",
+    "verifier-a": "0f742b8b9c56640115a8ef7cb1af11cef2871826deee85a6a21f22ed8f73c1c6",
+    "verifier-b": "25cec2eead4fb35c076ec073926e407ed487d08c1e72428140d406b7c598930b",
+    "review": "01f5564eeae913f1fe497d894630e7443013c9abc48e37a6645ff58f030621c5"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:10.564458+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandla",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site jskbmandla.bank.in: footer gives 'प्रधान कार्यालय- 26,सिविल लाइन मंडला(म.प्र.),481661' and contact info@jskbMandla.bank.in, matching the packet apex. Both verifiers confirm. (Verifier B's noted Khargone text in the About block appears to be template residue; header/footer/contacts/DICGC all place the bank in Mandla.)",
+   "value": "Mandla, Madhya Pradesh",
+   "requested_value": "Mandla, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8345a2e5",
+    "verifier_a": "verifiera-eda3d379",
+    "verifier_b": "verifierb-c39ec106",
+    "reviewer": "review-0be56c6e"
+   },
+   "bundle": "2026-12-30-221131-batch",
+   "bundle_hashes": {
+    "scout": "0fb7cc479f0d6a9e07258ca03be0946483dd7a9dd7d7e1ebbf66d9fad8404e82",
+    "verifier-a": "0f742b8b9c56640115a8ef7cb1af11cef2871826deee85a6a21f22ed8f73c1c6",
+    "verifier-b": "25cec2eead4fb35c076ec073926e407ed487d08c1e72428140d406b7c598930b",
+    "review": "01f5564eeae913f1fe497d894630e7443013c9abc48e37a6645ff58f030621c5"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:10.564458+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandla",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site header reads 'ज़िला सहकारी केन्द्रीय बैंक मर्यादित, मंडला (म.प्र.)' and DICGC insured-banks list (fetched, updated 2026-12-21) carries 'Jila Sah. Kendriya Bank Maryadit., Mandla,'. Claimed value is the standard Latin rendering consistent with the packet alias 'JILA SAHAKARI KENDRIYA BANK MARYADIT MANDLA'. Both verifiers confirm.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Mandla",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Mandla",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8345a2e5",
+    "verifier_a": "verifiera-eda3d379",
+    "verifier_b": "verifierb-c39ec106",
+    "reviewer": "review-0be56c6e"
+   },
+   "bundle": "2026-12-30-221131-batch",
+   "bundle_hashes": {
+    "scout": "0fb7cc479f0d6a9e07258ca03be0946483dd7a9dd7d7e1ebbf66d9fad8404e82",
+    "verifier-a": "0f742b8b9c56640115a8ef7cb1af11cef2871826deee85a6a21f22ed8f73c1c6",
+    "verifier-b": "25cec2eead4fb35c076ec073926e407ed487d08c1e72428140d406b7c598930b",
+    "review": "01f5564eeae913f1fe497d894630e7443013c9abc48e37a6645ff58f030621c5"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:10.564458+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandla",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Conflicting evidence on currency. The official site still captions 'Shri Narednra Kumar Kori (मुख्य कार्यपालन अधिकारी)', but its accompanying image alt text names a different person ('श्री पी एस धनवाल'), indicating the page is unmaintained. A directly fetched regional press report (Reva India News, published 2026-02-04, datelined Mandla 3 Feb 2026) states Smt. Sakshi Pandram assumed charge as मुख्य कार्यपालन अधिकारी (CEO) of the same bank following placement by M.P. State Co-operative Bank, Bhopal. Verifier A abstained citing this conflict; Verifier B confirmed only the stale website caption. Needs a fresher authoritative source before publication.",
+   "value": null,
+   "requested_value": "Narednra Kumar Kori",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-8345a2e5",
+    "verifier_a": "verifiera-eda3d379",
+    "verifier_b": "verifierb-c39ec106",
+    "reviewer": "review-0be56c6e"
+   },
+   "bundle": "2026-12-30-221131-batch",
+   "bundle_hashes": {
+    "scout": "0fb7cc479f0d6a9e07258ca03be0946483dd7a9dd7d7e1ebbf66d9fad8404e82",
+    "verifier-a": "0f742b8b9c56640115a8ef7cb1af11cef2871826deee85a6a21f22ed8f73c1c6",
+    "verifier-b": "25cec2eead4fb35c076ec073926e407ed487d08c1e72428140d406b7c598930b",
+    "review": "01f5564eeae913f1fe497d894630e7443013c9abc48e37a6645ff58f030621c5"
+   }
+  },
+  {
+   "at": "2026-12-30T22:17:10.564458+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandla",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a 'ज़िला सहकारी केन्द्रीय बैंक मर्यादित' (district central co-operative bank) operating through primary agricultural credit co-operative societies, as shown on the fetched official homepage, and is listed in DICGC's insured-banks list under the co-operative name form; packet category dccb. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8345a2e5",
+    "verifier_a": "verifiera-eda3d379",
+    "verifier_b": "verifierb-c39ec106",
+    "reviewer": "review-0be56c6e"
+   },
+   "bundle": "2026-12-30-221131-batch",
+   "bundle_hashes": {
+    "scout": "0fb7cc479f0d6a9e07258ca03be0946483dd7a9dd7d7e1ebbf66d9fad8404e82",
+    "verifier-a": "0f742b8b9c56640115a8ef7cb1af11cef2871826deee85a6a21f22ed8f73c1c6",
+    "verifier-b": "25cec2eead4fb35c076ec073926e407ed487d08c1e72428140d406b7c598930b",
+    "review": "01f5564eeae913f1fe497d894630e7443013c9abc48e37a6645ff58f030621c5"
+   }
   }
  ]
 }
