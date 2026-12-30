@@ -26511,6 +26511,174 @@
     "verifier-b": "59ee94d8e1db715a9bbb1f0e38b82c931edbbc7afef718c568c7c92171961eca",
     "review": "6a74f6a9fef614a639f41f26d5d538ef636ae5b0c6c124132d0c68b48cb85c8b"
    }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage HTML on packet apex jalccb.bank.in shows the 'We are member of' block with img alt='DICGC Logo' and footer 'Regulatory Information' listing 'DICGC / Deposit Insurance'; identity tied by apex and legal name. Both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /bank-history/ states the bank 'had started its journey way back in 1919 at Jalpaiguri'; /ceos-speech/ repeats 'since its inception in 1919'. Year precision matches the schema's date_year rule. Both verifiers confirmed.",
+   "value": "1919",
+   "requested_value": "1919",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /bank-history/ and site footer on every fetched page give the head-office address 'Temple Street, PO & Dist-Jalpaiguri, West Bengal-735101'. Both verifiers confirmed; GLEIF record cited by verifiers agrees on Jalpaiguri, IN-WB.",
+   "value": "Jalpaiguri, West Bengal",
+   "requested_value": "Jalpaiguri, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /bank-history/ and page titles/footer render 'The Jalpaiguri Central Co-operative Bank Ltd.'; the unabbreviated GLEIF name matches the packet alias. Both verifiers confirmed.",
+   "value": "The Jalpaiguri Central Co-operative Bank Ltd.",
+   "requested_value": "The Jalpaiguri Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /ceos-speech/ signed 'BASUDEB SARKAR, DEPUTY REGISTRAR OF CO-OP. SOCIETIES & CHIEF EXECUTIVE OFFICER'; /board-of-directors/ lists 'Sri Basudeb Sarkar, DRCS & Chief Executive Officer, Ex-Officio Director' (page dated June 10, 2026). Both verifiers confirmed.",
+   "value": "Basudeb Sarkar",
+   "requested_value": "Basudeb Sarkar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /bank-history/ confirms registration under the West Bengal Co-operative Societies Act and 789 affiliated co-operative societies; a district central co-operative bank is cooperative-owned. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
+  },
+  {
+   "at": "2026-12-30T17:14:28.144960+00:00",
+   "bank_id": "jalpaiguri-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /bank-history/ states the bank is registered under the West Bengal Co-operative Societies Act, whose statutory registering authority is the Registrar of Co-operative Societies, West Bengal; consistent with the CEO's Deputy Registrar of Co-op. Societies title on fetched /ceos-speech/ and /board-of-directors/ pages. Both verifiers independently confirmed this value on the same basis.",
+   "value": "Registrar of Co-operative Societies, West Bengal",
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-074ca89a",
+    "verifier_a": "verifiera-3aad061b",
+    "verifier_b": "verifierb-6b3c8b21",
+    "reviewer": "review-c1756362"
+   },
+   "bundle": "2026-12-30-171155-batch",
+   "bundle_hashes": {
+    "scout": "f79140069c7d933a372f611f5b50ca82c54dd86728df8e91c41bcf9c09fed96e",
+    "verifier-a": "0c3696b4c1152a32f6b5cd6e4e9a878529f612030eb35e1e868f6bbe51ef36eb",
+    "verifier-b": "df82a2411da737ef5d82c02007505dd214625cda9c928b8c8785292aa2610cc2",
+    "review": "202adf2dbfbd0b28e8cf32bab4d666882bc83a432ed8fb35d782359b2f3e926f"
+   }
   }
  ]
 }
