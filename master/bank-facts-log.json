@@ -29727,6 +29727,174 @@
     "verifier-b": "f5259c2982d9e6b6722e801bc9c8f3d381e98fc8ca97d65f853132c8bde9ae70",
     "review": "7228ba189905f08ece3dd813b8402bb985b372c4b083eb06002ba4e800637db7"
    }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I inspected jskbrjn.bank.in myself and the site-wide footer carries 'JSKB RJN is registered with DICGC.' with the DICGC URL on the packet apex. Identity tied by apex jskbrjn.bank.in and bank name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched history.php and it states 'जिला सहकारी केन्द्रीय बैंक मर्यादित, राजनांदगांव दिनांक 27.09.1975 को दुर्ग से विभाजित हो कर अस्तित्व में आई हैं।' Exact date published, so YYYY-MM-DD is correct.",
+   "value": "1975-09-27",
+   "requested_value": "1975-09-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; contact.php and site footer both read 'हेड ऑफिस : जी.ई. रोड, राजनांदगांव (छत्तीसगढ़) - 491441', independently fetched and verified.",
+   "value": "Rajnandgaon, Chhattisgarh",
+   "requested_value": "Rajnandgaon, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank's own page title and copyright line use this English name, and the Chhattisgarh Gazette (3 Apr 2025) I fetched names the same bank in Hindi as 'जिला सहकारी केन्द्रीय बैंक मर्यादित, राजनांदगांव'.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Rajnandgaon",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Rajnandgaon",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched coop.cg.gov.in/hi/apex-societies, which lists 'जिला सहकारी केन्द्रीय बैंक मर्यादित, राजनांदगांव' among District Central Cooperative Banks, and the state gazette order is issued under the Chhattisgarh Co-operative Societies Act, 1960.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched directors.php and it names 'Mr. Sudhir Soni (Cheif Executive Officer JSKB Rajnandgaon)'. Public office-holder only.",
+   "value": "Sudhir Soni",
+   "requested_value": "Sudhir Soni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
+  },
+  {
+   "at": "2026-12-30T21:05:43.101293+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the Chhattisgarh Gazette of 3 Apr 2025, which names this bank as the district central cooperative bank and defines 'रजिस्ट्रार' as the Registrar of Co-operative Societies under the Chhattisgarh Co-operative Societies Act, 1960, and the Cooperation Department page is published by 'सहकारी समितियां पंजीयक, छत्तीसगढ़ शासन' (Registrar, Co-operative Societies).",
+   "value": "Registrar, Co-operative Societies, Chhattisgarh",
+   "requested_value": "Registrar, Co-operative Societies, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bac5d8ee",
+    "verifier_a": "verifiera-181c419f",
+    "verifier_b": "verifierb-41d0b69e",
+    "reviewer": "review-8afb3c09"
+   },
+   "bundle": "2026-12-30-210147-batch",
+   "bundle_hashes": {
+    "scout": "ab1512d3c8bfc62ddcb899f08c33e9ff9514ad91cb90c6702a5b9fba300357cc",
+    "verifier-a": "74aeb6a534a729154cd5d8c342f4b7be52f73386a03c629128cacf071bc078e6",
+    "verifier-b": "46a8eceabce0a8766e72fbd9720829c94d760641a188978fb42eaaeed0d56cec",
+    "review": "9bf6b7c8975dc7cda1714f9ea2de6d247f64c0694a93d35c3e17877204121169"
+   }
   }
  ]
 }
