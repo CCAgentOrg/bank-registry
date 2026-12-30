@@ -26171,6 +26171,150 @@
     "verifier-b": "2045023233acd9a7dd7c1ab293eb52100483480ea6a1584578718a82473d517f",
     "review": "437e814107f88b549577014605d0b102e45ca31abba12c3c734eed2a3a979b2b"
    }
+  },
+  {
+   "at": "2026-12-30T16:42:24.567231+00:00",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks: page states 'This List has been updated as on December 21, 2026' and lists 'Hyderabad Dist Co-Op Central Bank Ltd' (H section), matching the packet bank/alias and DCCB category. Both verifiers independently confirmed from the same page.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7230706d",
+    "verifier_a": "verifiera-11a593e5",
+    "verifier_b": "verifierb-3bfa420f",
+    "reviewer": "review-8b8cfc7d"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "654af811c6c23aef1a1cddddd23f59294e8ddac96b5f65ec3d99fcc46148619b",
+    "verifier-a": "185c956bd83f5bd5fe3df849a6bc58d47ede99b33da1ae5fdb043d923c09865f",
+    "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
+    "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
+   }
+  },
+  {
+   "at": "2026-12-30T16:42:24.567231+00:00",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the official apex site page https://hyderabaddccb.bank.in/about-us/ (packet apex hyderabaddccb.bank.in), which states 'The Hyderabad District Co-operative Central Bank Ltd., Hyderabad was established on 20-12-1957 with its Registered Office at Hyderabad.' DD-MM-YYYY normalised to ISO 1957-12-20. Both verifiers confirmed.",
+   "value": "1957-12-20",
+   "requested_value": "1957-12-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7230706d",
+    "verifier_a": "verifiera-11a593e5",
+    "verifier_b": "verifierb-3bfa420f",
+    "reviewer": "review-8b8cfc7d"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "654af811c6c23aef1a1cddddd23f59294e8ddac96b5f65ec3d99fcc46148619b",
+    "verifier-a": "185c956bd83f5bd5fe3df849a6bc58d47ede99b33da1ae5fdb043d923c09865f",
+    "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
+    "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
+   }
+  },
+  {
+   "at": "2026-12-30T16:42:24.567231+00:00",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://hyderabaddccb.bank.in/about-us/: 'Head Office situated at Nampally Station Road, Hyderabad – 500001.' Footer gives 'Head Office, Nampally, Station Road, HYDERABAD-500001'. City is directly stated and Telangana is the state of Hyderabad; both verifiers confirmed the same value and identity is tied to the packet apex and legal name.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7230706d",
+    "verifier_a": "verifiera-11a593e5",
+    "verifier_b": "verifierb-3bfa420f",
+    "reviewer": "review-8b8cfc7d"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "654af811c6c23aef1a1cddddd23f59294e8ddac96b5f65ec3d99fcc46148619b",
+    "verifier-a": "185c956bd83f5bd5fe3df849a6bc58d47ede99b33da1ae5fdb043d923c09865f",
+    "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
+    "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
+   }
+  },
+  {
+   "at": "2026-12-30T16:42:24.567231+00:00",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://hyderabaddccb.bank.in/about-us/: 'The Hyderabad District Co-operative Central Bank Ltd., Hyderabad was established on 20-12-1957...' Matching the packet name/alias; both verifiers confirmed the same value.",
+   "value": "The Hyderabad District Co-operative Central Bank Ltd.",
+   "requested_value": "The Hyderabad District Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7230706d",
+    "verifier_a": "verifiera-11a593e5",
+    "verifier_b": "verifierb-3bfa420f",
+    "reviewer": "review-8b8cfc7d"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "654af811c6c23aef1a1cddddd23f59294e8ddac96b5f65ec3d99fcc46148619b",
+    "verifier-a": "185c956bd83f5bd5fe3df849a6bc58d47ede99b33da1ae5fdb043d923c09865f",
+    "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
+    "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
+   }
+  },
+  {
+   "at": "2026-12-30T16:42:24.567231+00:00",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://hyderabaddccb.bank.in/board-of-directors/, which lists 'Sri Bhaskara Subrahmanyam.J' designated 'Chief Executive Officer' (only officer on the page). Minor spacing before the initial differs from the Scout's rendering but is the same name and office; both verifiers confirmed the same value.",
+   "value": "Bhaskara Subrahmanyam J",
+   "requested_value": "Bhaskara Subrahmanyam J",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7230706d",
+    "verifier_a": "verifiera-11a593e5",
+    "verifier_b": "verifierb-3bfa420f",
+    "reviewer": "review-8b8cfc7d"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "654af811c6c23aef1a1cddddd23f59294e8ddac96b5f65ec3d99fcc46148619b",
+    "verifier-a": "185c956bd83f5bd5fe3df849a6bc58d47ede99b33da1ae5fdb043d923c09865f",
+    "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
+    "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
+   }
+  },
+  {
+   "at": "2026-12-30T16:42:24.567231+00:00",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page (fetched by Reviewer) names the entity 'The Hyderabad District Co-operative Central Bank Ltd.' and the Mission text refers to the 'cooperative credit structure and strengthening of PACS'; DICGC lists it as a Co-Op Central Bank. Enum 'cooperative' is supported; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7230706d",
+    "verifier_a": "verifiera-11a593e5",
+    "verifier_b": "verifierb-3bfa420f",
+    "reviewer": "review-8b8cfc7d"
+   },
+   "bundle": "2026-12-30-163058-batch",
+   "bundle_hashes": {
+    "scout": "654af811c6c23aef1a1cddddd23f59294e8ddac96b5f65ec3d99fcc46148619b",
+    "verifier-a": "185c956bd83f5bd5fe3df849a6bc58d47ede99b33da1ae5fdb043d923c09865f",
+    "verifier-b": "ad23a467a3f0aee750ee994b34ba0cdc4c86a81762f3b0a47ad9275275fea3ea",
+    "review": "434ccc9d2a1e7a1e1855b3ab40c87934edaa4aec4736250bffa3373639ca34ec"
+   }
   }
  ]
 }
