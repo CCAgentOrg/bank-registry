@@ -27357,6 +27357,202 @@
     "verifier-b": "ec76d32c63446e5792f5aa6c0128ad042e6a78811c770b11d8003fd987d49b19",
     "review": "7a477144e9ec5130017b8a90b6f0bc870e428cf8295c75ec684f51bcf79328c9"
    }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex/domain jrgbank.bank.in and RBI notification. Fetched RBI press release (prid=62182) explicitly lists Old Name: Jharkhand Rajya Gramin Bank, New Name: Jharkhand Gramin Bank, and the bank's overview page uses Jharkhand Gramin Bank. Both verifiers independently confirmed. Reviewer fetched both sources.",
+   "value": "Jharkhand Gramin Bank",
+   "requested_value": "Jharkhand Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release (prid=62182) directly records the old name Jharkhand Rajya Gramin Bank for the renamed Jharkhand Gramin Bank. Both verifiers confirm; the 2019 amalgamated predecessors (Vananchal Gramin Bank and the pre-2019 Jharkhand Gramin Bank) were separate merged entities, not former names of this legal entity.",
+   "value": [
+    "Jharkhand Rajya Gramin Bank"
+   ],
+   "requested_value": [
+    "Jharkhand Rajya Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official overview page states the bank was constituted on 01 April 2019 through the amalgamation of Vananchal Gramin Bank and Jharkhand Gramin Bank. Both verifiers independently confirm. The page's odd self-reference to the 2026 name does not affect the constitution date.",
+   "value": "2019-04-01",
+   "requested_value": "2019-04-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site footer on overview/board pages gives Head Office: Zila Parishad Market Complex, 3rd Floor, Kutchery Rd, Ranchi, Jharkhand 834001. Both verifiers independently confirm.",
+   "value": "Ranchi, Jharkhand",
+   "requested_value": "Ranchi, Jharkhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched board_of_directors page names Shri Madan Mohan Bariar as Chairman of Jharkhand Gramin Bank; the Team JGB page lists him as Chairman, the RRB chief-executive designation. Both verifiers independently confirm the same office-holder. No conflicting office-holder found.",
+   "value": "Madan Mohan Bariar",
+   "requested_value": "Madan Mohan Bariar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is an RRB (official overview page), and schema help specifies joint includes jointly owned institutions such as RRBs. Fetched board page shows representatives of DFS (Government of India), Government of Jharkhand, sponsor SBI, RBI and NABARD. Both verifiers confirm.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched overview page states the bank is sponsored by the State Bank of India, and the site masthead on the fetched page reads 'JHARKHAND GRAMIN BANK Sponsored by State Bank of India'. Both verifiers confirm.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
+  },
+  {
+   "at": "2026-12-30T18:04:01.380568+00:00",
+   "bank_id": "jharkhand-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks (updated 21 December 2026) contains 'Jharkhand Rajya Gramin Bank', which the RBI press release maps to the current name Jharkhand Gramin Bank; the fetched official site footer states 'Jharkhand Gramin Bank is Registered with DICGC.' Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-633759f4",
+    "verifier_a": "verifiera-87bc5ea7",
+    "verifier_b": "verifierb-fffd5c5f",
+    "reviewer": "review-96be8159"
+   },
+   "bundle": "2026-12-30-180147-batch",
+   "bundle_hashes": {
+    "scout": "a303c6d5936340fc856ee3da5c572ffcf63886b9f04627cd2954d280f4975d15",
+    "verifier-a": "ce5592562b490d554501bfe9c9b709beaebfa160b8ead3b7fea458afe6c8a081",
+    "verifier-b": "434e29e337b0e0c23eea2e370763107caa7565b9b21522f53f787de9ab9e42b4",
+    "review": "bd3f86339aafcd50aad877291134802c7f062a74add5affabf07b8aa969c4bfa"
+   }
   }
  ]
 }
