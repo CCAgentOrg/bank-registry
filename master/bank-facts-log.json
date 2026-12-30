@@ -30499,6 +30499,198 @@
     "verifier-b": "95ad993e5d83d2b24f3623a9e85baa705b2b95539e81e43b874067e3477b0ecb",
     "review": "e24cc1a87aaf1d55c3d52ad44c55390b0268586b52e2d1715eb74d9deed3d790"
    }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: t139 states 'District Co-operative Central Bank Ltd., Chhatarpur is registered with DICGC' and t138/t182 state deposits are insured by DICGC up to Rs 5 lakh per depositor. Both verifiers confirm; identity tied by apex dccbchhatarpur.bank.in and bank name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: \"established\": \"1962\" (label t160 'Established'). Year-only precision matches date_year type; both verifiers confirm.",
+   "value": "1962",
+   "requested_value": "1962",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: hoAddress and en.hoAddress give the head office as Akashwani Tiraha, Jawahar Road, Chhatarpur (M.P.) - 471001, with a Main Branch in Chhatarpur. Both verifiers confirm.",
+   "value": "Chhatarpur, Madhya Pradesh",
+   "requested_value": "Chhatarpur, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the RBI press release (12 Dec 2022) directly: 'Jila Sahakari Kendriya Bank Maryadit, Chhatarpur (Madhya Pradesh)'; Hindi page title on the bank's own site reads जिला सहकारी केन्द्रीय बैंक मर्यादित, छतरपुर (Maryadit = packet's 'Mydt'). Both verifiers confirm.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Chhatarpur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Chhatarpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: officers and people lists carry 'Shri Shivam Shah' as 'General Manager / Chief Executive Officer' (महाप्रबंधक / मुख्य कार्यपालन अधिकारी); file marked updated 24-12-2026. Both verifiers confirm.",
+   "value": "Shivam Shah",
+   "requested_value": "Shivam Shah",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: 'District Co-operative Central Bank Ltd., Chhatarpur is the central co-operative bank of Chhatarpur district, Madhya Pradesh', a district central co-operative bank (packet category dccb). Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: state-level officers list includes 'Commissioner, Co-operation and Registrar, Co-operative Societies, M.P.' (आयुक्त सहकारिता एवं पंजीयक, सहकारी संस्थाएँ, म.प्र.) alongside the bank's registration no. 85; that office is the state Registrar of Co-operative Societies, the registering authority for an M.P. DCCB. Both verifiers confirm the same value.",
+   "value": "Commissioner, Co-operation and Registrar, Co-operative Societies, Madhya Pradesh",
+   "requested_value": "Commissioner, Co-operation and Registrar, Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
+  },
+  {
+   "at": "2026-12-30T21:15:28.718850+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-chhatarpur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jankari.js directly: \"regno\": \"85\" (label t161 'Registration no.' / पंजीयन क्र.). Both verifiers confirm.",
+   "value": "85",
+   "requested_value": "85",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-60d1f889",
+    "verifier_a": "verifiera-777df85d",
+    "verifier_b": "verifierb-6455e294",
+    "reviewer": "review-2527a0a2"
+   },
+   "bundle": "2026-12-30-211216-batch",
+   "bundle_hashes": {
+    "scout": "e6519855d67ff616c279bc64adc1841e4792767ae457967f3f822463adff18a5",
+    "verifier-a": "696773c268154ffd72baf0f1ecf16e0df62a94b36648dc369d0896458bc39ef2",
+    "verifier-b": "eb6ba0a6eaf7c56602e712a404f845499c4de850798036236caaff2a30785466",
+    "review": "8d554d4707a593a643a8889ba73e48d2f4f1ee21fdc61172bfc2f644cde897b8"
+   }
   }
  ]
 }
