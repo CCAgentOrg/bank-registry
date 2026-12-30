@@ -24264,6 +24264,150 @@
     "verifier-b": "cdd11b4bfc0185ff4d55ab0fe0984cfd23567ebcb66ddee6f6f590ae60d12c26",
     "review": "01e6aff718cda86a7c6228a2961d5bcc91ccd7ce690955fee9112b0539254d91"
    }
+  },
+  {
+   "at": "2026-12-30T16:14:10.270757+00:00",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I re-fetched https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026') and the entry 'Hassan District Co-Op Central Bank Ltd' is present in the H section; the bank's own homepage also states 'Hassan DCCBANK is registered with DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9331b421",
+    "verifier_a": "verifiera-20ab5eb5",
+    "verifier_b": "verifierb-d1c9ce05",
+    "reviewer": "review-5d1bd492"
+   },
+   "bundle": "2026-12-30-160959-batch",
+   "bundle_hashes": {
+    "scout": "1b6aca89c66e867ba513dd5b13186f21eed47d45338395c49e24e6bc34dfd8f0",
+    "verifier-a": "b12ee0891b704b623706ce80bd86bd4f0658ca8a775a3b28101973e2ca0b05de",
+    "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
+    "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:14:10.270757+00:00",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://hassandccbank.bank.in/about.html, which reads 'The Bank was registered on 1953.'; homepage repeats 'Since inception in 1953'. No fetched source publishes a day, so the YYYY shape is correct; the 28/10/1953 date seen in a cooperatives.gov.in listing is an unfetched directory lead and was not used to upgrade precision.",
+   "value": "1953",
+   "requested_value": "1953",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9331b421",
+    "verifier_a": "verifiera-20ab5eb5",
+    "verifier_b": "verifierb-d1c9ce05",
+    "reviewer": "review-5d1bd492"
+   },
+   "bundle": "2026-12-30-160959-batch",
+   "bundle_hashes": {
+    "scout": "1b6aca89c66e867ba513dd5b13186f21eed47d45338395c49e24e6bc34dfd8f0",
+    "verifier-a": "b12ee0891b704b623706ce80bd86bd4f0658ca8a775a3b28101973e2ca0b05de",
+    "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
+    "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:14:10.270757+00:00",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The site footer I fetched on hassandccbank.bank.in reads 'Head office, Bm Road, Hassan - 573201 Karnataka', giving city Hassan in Karnataka; site host matches the packet apex.",
+   "value": "Hassan, Karnataka",
+   "requested_value": "Hassan, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9331b421",
+    "verifier_a": "verifiera-20ab5eb5",
+    "verifier_b": "verifierb-d1c9ce05",
+    "reviewer": "review-5d1bd492"
+   },
+   "bundle": "2026-12-30-160959-batch",
+   "bundle_hashes": {
+    "scout": "1b6aca89c66e867ba513dd5b13186f21eed47d45338395c49e24e6bc34dfd8f0",
+    "verifier-a": "b12ee0891b704b623706ce80bd86bd4f0658ca8a775a3b28101973e2ca0b05de",
+    "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
+    "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:14:10.270757+00:00",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The DICGC insured-bank list I fetched carries this exact string, and the bank's own site titles itself 'Welcome to Hassan Dist. Co-op. Central Bank Ltd.'; the packet alias 'THE HASSAN DISTRICT CO OPERATIVE CENTRAL BANK LTD' is the same entity, so the claimed official spelling is supported.",
+   "value": "Hassan District Co-Op Central Bank Ltd",
+   "requested_value": "Hassan District Co-Op Central Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9331b421",
+    "verifier_a": "verifiera-20ab5eb5",
+    "verifier_b": "verifierb-d1c9ce05",
+    "reviewer": "review-5d1bd492"
+   },
+   "bundle": "2026-12-30-160959-batch",
+   "bundle_hashes": {
+    "scout": "1b6aca89c66e867ba513dd5b13186f21eed47d45338395c49e24e6bc34dfd8f0",
+    "verifier-a": "b12ee0891b704b623706ce80bd86bd4f0658ca8a775a3b28101973e2ca0b05de",
+    "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
+    "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:14:10.270757+00:00",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://hassandccbank.bank.in/management.html, which lists 'Sri R J KANTHARAJU KCS' as 'Chief Executive Officer' (no MD post shown); the same page lists President Sri Nagaraju, matching 2025 press on his re-election, so the page is current. The only counter-lead, cooperatives.gov.in naming 'KUMAR H P', is an unfetched directory contact-person field without an MD title, not evidence of a conflicting office-holder.",
+   "value": "R J Kantharaju",
+   "requested_value": "R J Kantharaju",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9331b421",
+    "verifier_a": "verifiera-20ab5eb5",
+    "verifier_b": "verifierb-d1c9ce05",
+    "reviewer": "review-5d1bd492"
+   },
+   "bundle": "2026-12-30-160959-batch",
+   "bundle_hashes": {
+    "scout": "1b6aca89c66e867ba513dd5b13186f21eed47d45338395c49e24e6bc34dfd8f0",
+    "verifier-a": "b12ee0891b704b623706ce80bd86bd4f0658ca8a775a3b28101973e2ca0b05de",
+    "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
+    "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
+   }
+  },
+  {
+   "at": "2026-12-30T16:14:10.270757+00:00",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. About page I fetched states 'The Management of the Bank is vested with Board of Directors consisting of 15 members under the presidentship of the veteran Co-operator Sri Nagaraju'; packet category is dccb and the bank is on DICGC's co-operative insured-bank list, so member-owned co-operative is the correct enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9331b421",
+    "verifier_a": "verifiera-20ab5eb5",
+    "verifier_b": "verifierb-d1c9ce05",
+    "reviewer": "review-5d1bd492"
+   },
+   "bundle": "2026-12-30-160959-batch",
+   "bundle_hashes": {
+    "scout": "1b6aca89c66e867ba513dd5b13186f21eed47d45338395c49e24e6bc34dfd8f0",
+    "verifier-a": "b12ee0891b704b623706ce80bd86bd4f0658ca8a775a3b28101973e2ca0b05de",
+    "verifier-b": "c13743c75861658f105745635822bac19227953805e5bd304d2ef4a9b8806d42",
+    "review": "640c3b1a45f0d2f41ccd40c9353c5730132269feca004953504ab0a5aa557a4a"
+   }
   }
  ]
 }
