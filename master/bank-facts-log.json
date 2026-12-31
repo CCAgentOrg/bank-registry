@@ -40419,6 +40419,198 @@
     "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
     "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
    }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://www.dicgc.org.in/insured-banks (page header 'updated as on December 21, 2026') and found the entry 'Prakasam District Co-Op Central Bank Ltd' in the alphabetical P section between 'Pragati Urban Co-Op. Bank Ltd. (Manmad)' and 'Prakasapuram Co-Operative Urban Bank Ltd'. Identity tied to packet name/apex prakasamdccb.bank.in; only DCCB in Prakasam district. Both verifiers confirm with identity_ok=true, no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/about/ (200) and read 'The DCC Bank PRAKASAM was registered on 27.10.1975 and commenced business on 05.11.1975' plus the summary block 'Date of Registration : 27.10.1975'. The registration/incorporation date 27.10.1975 is consistent in both places (the summary block's commencement line 27.10.1975 vs narrative 05.11.1975 is an internal inconsistency on commencement, not on registration). Schema allows YYYY-MM-DD where exact date is published. Both verifiers confirm, no reject.",
+   "value": "1975-10-27",
+   "requested_value": "1975-10-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/about/ and confirmed the address block 'Central Office: GOVERNOR ROAD, ONGOLE -523001 , (A.P.)' repeated in the site header/footer. Verifier B additionally cites an AP High Court cause title giving the central office as Governor Road, Ongole, Prakasam District, Andhra Pradesh. Both verifiers confirm, no reject.",
+   "value": "Ongole, Andhra Pradesh",
+   "requested_value": "Ongole, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/about/ and the site footer/contact block, which print 'THE PRAKASAM DISTRICT COOPERATIVE CENTRAL BANK LTD., NO. J. 551 ( Post Box No. 38) Central Office: GOVERNOR ROAD, ONGOLE -523001 , (A.P.)'. DICGC lists the same entity as 'Prakasam District Co-Op Central Bank Ltd'; court record uses 'LIMITED'. The claimed 'Ltd.' form matches the bank's own official usage. Both verifiers confirm, no reject.",
+   "value": "THE PRAKASAM DISTRICT COOPERATIVE CENTRAL BANK LTD.",
+   "requested_value": "THE PRAKASAM DISTRICT COOPERATIVE CENTRAL BANK LTD.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/chief-executive-officer/ on 2026-12-31 (200) and read the table row '1 Sri K S D S Siva Vara Prasad CHIF EXCUTIVE OFFICER ceo_pksm@apcob.org'. Both verifiers confirm with identity_ok=true and neither rejects. Verifier B's currency caveat is noted: the NAFSCOB DCCB Directory (April 2026) and an AP High Court writ (July 2026) name a predecessor (P D Venkateswara Sarma) against whom an RBI appointment-rejection order dated 26.03.2026 is referenced, and the search index of this same page shows the older name — i.e. the site was updated to the new incumbent. No source contradicted today's live official page, so the current-office-holder claim is accepted; the 365-day TTL will force re-check.",
+   "value": "K S D S Siva Vara Prasad",
+   "requested_value": "K S D S Siva Vara Prasad",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/about/ ('established in 1975 with Cooperative spirit and serve among the farmers community through Primary Agriculture Cooperative Society') and https://prakasamdccb.bank.in/notifications/ ('in terms of APCS Act,1964'); entity is a district central co-operative bank registered as a co-operative society under the Andhra Pradesh Co-operative Societies Act, 1964, and DICGC lists it among co-operative banks. Enum value 'cooperative' is correct. Both verifiers confirm, no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/notifications/, which cites governance 'in terms of APCS Act,1964' (Andhra Pradesh Co-operative Societies Act, 1964) — the registering authority under that Act is the state Registrar of Cooperative Societies — and https://www.writnote.com/case-law/108180, whose cause title in WP 6678/2023 against this same bank (J-551, Ongole) names 'THE COMMISSIONER FOR COOPERATION AND REGISTRAR OF COOPERATIVE SOCIETIES, GUNTUR, GUNTUR DISTRICT' as a respondent. The state RCS portal could not be fetched (unresolvable per both verifiers), so the value rests on the statute cited by the bank plus the official court cause title, not a quoted registration certificate; recorded here explicitly. Both verifiers confirm, no reject.",
+   "value": "Registrar of Cooperative Societies, Andhra Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
+  },
+  {
+   "at": "2026-12-31T14:12:16.726774+00:00",
+   "bank_id": "prakasam-district-co-operative-central-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://prakasamdccb.bank.in/about/ and the site footer, which print 'THE PRAKASAM DISTRICT COOPERATIVE CENTRAL BANK LTD., NO. J. 551 ( Post Box No. 38)'; the AP High Court cause title fetched by the reviewer renders the same society number as 'J-551' for the same bank (Governor Road, Ongole). Punctuation normalised from 'NO. J. 551'. Both verifiers confirm, no reject.",
+   "value": "J.551",
+   "requested_value": "J.551",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ebd8caf9",
+    "verifier_a": "verifiera-a9addc62",
+    "verifier_b": "verifierb-2ba11d55",
+    "reviewer": "review-67fe371c"
+   },
+   "bundle": "2026-12-31-140914-batch",
+   "bundle_hashes": {
+    "scout": "ed8db475e7c4d8e4ad9bf182f0b70dd5cd66e0d0527dc446bd3fc1987eaa9e39",
+    "verifier-a": "ea1795a904f024ea2fc1757f338092c25d4a3d48ba1375a1332619ac464e1ebe",
+    "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
+    "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
+   }
   }
  ]
 }
