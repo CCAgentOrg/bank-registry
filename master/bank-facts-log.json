@@ -47455,6 +47455,206 @@
     "verifier-b": "983d8edf6c4b2aa8079509e179c0cb779c8c19cf3f5acd9b81cb43e6cfca1d2f",
     "review": "28329f9115b744894be74287a3d792a87f9a78800d1351339ab3966cafbcebd0"
    }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched https://wbstcb.bank.in/pages/dicgc (HTTP 200, site header 'West Bengal State Co-operative Bank Ltd. | WBSTCB', matching packet apex wbstcb.bank.in): 'The West Bengal State Co-operative Bank Ltd. is covered by the Deposit Insurance and Credit Guarantee Corporation (DICGC) . Therefore each depositor is insured upto a maximum of 5,00,000'. Both verifiers confirm; no reject or abstain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched the bank's own pages: wbscb_at_a_glance states 'Year of Registration of the Bank: 19.02.1918' (DD.MM.YYYY) and genesis_mission states 'In pre-Independence day on 19th. February, 1918 a Cooperative society in the name of \" Bengal Provincial Cooperative Federation Ltd. \" was registered'. Exact date published by the bank; both verifiers confirm.",
+   "value": "1918-02-19",
+   "requested_value": "1918-02-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched genesis_mission page carries the full chain verbatim: registered as 'Bengal Provincial Cooperative Federation Ltd.' (1918), 'The Federation was converted into Bankand named \" The Bengal Provincial Cooperative Bank Ltd \" in 1923', 'the name of the Bank was changed to The West Bengal Provincial Cooperative Bank Ltd.' after Partition, then 'The West Bengal State Cooperative Bank Ltd. in 1964'. Both verifiers confirm the same three names.",
+   "value": [
+    "Bengal Provincial Cooperative Federation Ltd.",
+    "The Bengal Provincial Cooperative Bank Ltd",
+    "The West Bengal Provincial Cooperative Bank Ltd"
+   ],
+   "requested_value": [
+    "Bengal Provincial Cooperative Federation Ltd.",
+    "The Bengal Provincial Cooperative Bank Ltd",
+    "The West Bengal Provincial Cooperative Bank Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched contact_us page: 'Head Office Address:- 24A, Waterloo Street, Kolkata- 700069' on the bank's own apex domain; Kolkata is in West Bengal. Both verifiers confirm; no conflict.",
+   "value": "Kolkata, West Bengal",
+   "requested_value": "Kolkata, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched official pages: site header renders 'West Bengal State Co-operative Bank Ltd. | WBSTCB' and the DICGC page uses 'The West Bengal State Co-operative Bank Ltd.'; the only variation across the bank's pages is 'Co-operative' vs 'Cooperative' orthography. Value matches the packet name and alias set; both verifiers confirm.",
+   "value": "The West Bengal State Co-operative Bank Ltd.",
+   "requested_value": "The West Bengal State Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched top_management page: 'THE WEST BENGAL STATE COOPERATIVE BANK TOP MANAGEMENT ... 2. Managing Director Shri Aveek Bhattacharya 24A, Waterloo Street,3rd Floor, Kolkata - 700069', with md@wbstcb.bank.in. The separately listed Special Officer (Vaibhav Chaudhary, IAS) is an RCS-appointed office, not the MD. Current page fetched this run; both verifiers confirm.",
+   "value": "Aveek Bhattacharya",
+   "requested_value": "Aveek Bhattacharya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched genesis_mission page: the institution was registered as a co-operative society under the Cooperative Societies Act II of 1912, and wbscb_at_a_glance lists 17 affiliated CCBs; the enum value 'cooperative' is correct for an apex state co-operative bank. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
+  },
+  {
+   "at": "2026-12-31T22:11:16.097816+00:00",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched genesis_mission page: registered under the Cooperative Societies Act II of 1912, and top_management names the 'RCS Cooperation Department, Govt. of West Bengal' (RCS = Registrar of Co-operative Societies), which is the registering authority under that Act in West Bengal. The value is the institutional name derived directly from the statute cited plus the RCS reference, not a verbatim phrase; both verifiers confirmed with the same derivation and flagged it explicitly.",
+   "value": "Registrar of Co-operative Societies, West Bengal",
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3c4a4f08",
+    "verifier_a": "verifiera-3c43960f",
+    "verifier_b": "verifierb-0bfeb8c5",
+    "reviewer": "review-6703d8be"
+   },
+   "bundle": "2026-12-31-220102-batch",
+   "bundle_hashes": {
+    "scout": "5e99f792a4ca5ba1a7800ef0ce4b6a200c064fda933325b3ad93634993e106a4",
+    "verifier-a": "dd7932b5004befb7a1f12dab517bced4dcf45eb6082acafa9e528876bdf69ff6",
+    "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
+    "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
+   }
   }
  ]
 }
