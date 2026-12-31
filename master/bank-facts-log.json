@@ -43679,6 +43679,150 @@
     "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
     "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
    }
+  },
+  {
+   "at": "2026-12-31T17:08:50.233173+00:00",
+   "bank_id": "sawai-madhopur-kendriya-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the same value. I re-fetched the bank's own About page (direct fetch HTTP 403; page text retrieved via page reader) and its BANK BASIC INFORMATION table reads 'Bank Name | The Sawai Madhopur Kendriya Sahkari Bank Ltd.'; RSCB DCCB contact list (fetched live) lists 'Sawai Madhopur Kendriya Sahakari Bank Ltd.' Identity anchors match packet apex ccbsawaimadhopur.bank.in, category dccb and IFSC RSCB0030099 shown on the same page; distinct from Sawai Madhopur Urban Co-Operative Bank Ltd.",
+   "value": "The Sawai Madhopur Kendriya Sahkari Bank Ltd.",
+   "requested_value": "The Sawai Madhopur Kendriya Sahkari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-195f26ea",
+    "verifier_a": "verifiera-5d5c363d",
+    "verifier_b": "verifierb-32e7b991",
+    "reviewer": "review-2df9bd2e"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "11cec16bef75c64537c76b01858fa0c45a1c5d712d633e2ac20acc5c742d39da",
+    "verifier-a": "68ec4f367597b2e5100cefd08eb17987d33032d0c15c62e1ddc6324665939d80",
+    "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
+    "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
+   }
+  },
+  {
+   "at": "2026-12-31T17:08:50.233173+00:00",
+   "bank_id": "sawai-madhopur-kendriya-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Bank's Contact Us page (re-read this run) gives Head Office: Collectorate Road, Mantown, Near LIC Office, Sawai Madhopur - 322001, Rajasthan, India; the About page repeats the same head-office address; rscb.bank.in/Contact (fetched live) lists the same address.",
+   "value": "Sawai Madhopur, Rajasthan",
+   "requested_value": "Sawai Madhopur, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-195f26ea",
+    "verifier_a": "verifiera-5d5c363d",
+    "verifier_b": "verifierb-32e7b991",
+    "reviewer": "review-2df9bd2e"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "11cec16bef75c64537c76b01858fa0c45a1c5d712d633e2ac20acc5c742d39da",
+    "verifier-a": "68ec4f367597b2e5100cefd08eb17987d33032d0c15c62e1ddc6324665939d80",
+    "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
+    "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
+   }
+  },
+  {
+   "at": "2026-12-31T17:08:50.233173+00:00",
+   "bank_id": "sawai-madhopur-kendriya-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the exact date. Bank's About page (re-read this run) states in Hindi 'The Sawai Madhopur Kendriya Sahkari Bank Ltd. की स्थापना 9 जनवरी 1957 को ...' and its basic-information table gives 'Established | 1957', consistent with the YYYY-MM-DD claim.",
+   "value": "1957-01-09",
+   "requested_value": "1957-01-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-195f26ea",
+    "verifier_a": "verifiera-5d5c363d",
+    "verifier_b": "verifierb-32e7b991",
+    "reviewer": "review-2df9bd2e"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "11cec16bef75c64537c76b01858fa0c45a1c5d712d633e2ac20acc5c742d39da",
+    "verifier-a": "68ec4f367597b2e5100cefd08eb17987d33032d0c15c62e1ddc6324665939d80",
+    "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
+    "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
+   }
+  },
+  {
+   "at": "2026-12-31T17:08:50.233173+00:00",
+   "bank_id": "sawai-madhopur-kendriya-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Bank's About page table reads 'Bank Type | Co-operative Bank'; packet category is dccb and the RSCB DCCB contact list places it in the Rajasthan state co-operative structure.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-195f26ea",
+    "verifier_a": "verifiera-5d5c363d",
+    "verifier_b": "verifierb-32e7b991",
+    "reviewer": "review-2df9bd2e"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "11cec16bef75c64537c76b01858fa0c45a1c5d712d633e2ac20acc5c742d39da",
+    "verifier-a": "68ec4f367597b2e5100cefd08eb17987d33032d0c15c62e1ddc6324665939d80",
+    "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
+    "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
+   }
+  },
+  {
+   "at": "2026-12-31T17:08:50.233173+00:00",
+   "bank_id": "sawai-madhopur-kendriya-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; verifier A additionally cites DICGC's List of Insured Banks (updated 4 Dec 2026) naming 'Sawai Madhopur Kendriya Sah. Bank Ltd.'. My own read of the bank's About page shows 'DICGC Status | Member' and a DICGC member logo on the site header.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-195f26ea",
+    "verifier_a": "verifiera-5d5c363d",
+    "verifier_b": "verifierb-32e7b991",
+    "reviewer": "review-2df9bd2e"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "11cec16bef75c64537c76b01858fa0c45a1c5d712d633e2ac20acc5c742d39da",
+    "verifier-a": "68ec4f367597b2e5100cefd08eb17987d33032d0c15c62e1ddc6324665939d80",
+    "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
+    "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
+   }
+  },
+  {
+   "at": "2026-12-31T17:08:50.233173+00:00",
+   "bank_id": "sawai-madhopur-kendriya-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the same value. I re-read the bank's CEO page this run; it closes the message with 'बिजेन्द्र कुमार शर्मा / प्रबंध निदेशक / सवाई माधोपुर केंद्रीय सहकारी बैंक', i.e. the Managing Director office-holder whose name the Scout transliterated as Bijendra Kumar Sharma. No conflicting current office-holder in the bundle.",
+   "value": "Bijendra Kumar Sharma",
+   "requested_value": "Bijendra Kumar Sharma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-195f26ea",
+    "verifier_a": "verifiera-5d5c363d",
+    "verifier_b": "verifierb-32e7b991",
+    "reviewer": "review-2df9bd2e"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "11cec16bef75c64537c76b01858fa0c45a1c5d712d633e2ac20acc5c742d39da",
+    "verifier-a": "68ec4f367597b2e5100cefd08eb17987d33032d0c15c62e1ddc6324665939d80",
+    "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
+    "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
+   }
   }
  ]
 }
