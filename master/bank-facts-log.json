@@ -48975,6 +48975,212 @@
     "verifier-b": "045832ffd5b799e3ded8ffc28c4f3b13f48bca7e725ba7632e0053cd87407506",
     "review": "b0f0152583673bc6258dc0f61a8bd27d0f87f9eeb7b3b42a50dff02aff2cce7c"
    }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched the DICGC List of Insured Banks (page states updated 2026-12-21) live: 'Uttar Pradesh Gramin Bank' appears between 'Uttarakhand Gramin Bank' and 'Uttersanda Peoples Co-Op. Bank Ltd'. DICGC's de-registered list corroborates that the three transferor RRBs amalgamated into it (estd. w.e.f. 01/05/2025). Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verified in the Wayback capture of upgb.bank.in/about.php (2026-04-19): Gazette Notification CG-DL-E-07042025-262329 dated 7 April 2025 amalgamated Baroda UP Bank, Prathama UP Gramin Bank and Aryavart Bank into 'a single Regional Rural Bank named Uttar Pradesh Gramin Bank ... The merger is effective from 1 May 2025.' DICGC de-registered entries for all three give 'estd. w.e.f. 01/05/2025'. Both verifiers confirmed.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "All six names are on sources I inspected: the bank's own about.php/profile.php captions ('As per Govt of India notification no 3837 dated 26.11.2019, Baroda Uttar Pradesh Gramin Bank, Purvanchal Bank and Kashi Gomti Samyut Gramin Bank has been amalgamated in to Baroda U.P. Bank'; 'Baroda UP Bank ... Prathama UP Gramin Bank ... Aryavart Bank ... into a single Regional Rural Bank named Uttar Pradesh Gramin Bank'), and DICGC de-registered entries '[Amalagmated into Uttar Pradesh Gramin Bank (estd. w.e.f. 01/05/2025)]' and '[Merged With Newly Formed Baroda Up Bank]'. Both verifiers confirmed. As Verifier B flagged, these are amalgamated predecessor RRB names rather than renamings of this entity; the schema help ('previously used names still relevant to finding records about this bank') covers them, and the packet's IFSC anchors BUGX/PURX/SUBX are the legacy predecessor prefixes, so they directly serve record search. Recorded as accept with that qualification, not as a claim that this bank was ever renamed.",
+   "value": [
+    "Baroda U.P. Bank",
+    "Aryavart Bank",
+    "Prathama U.P. Gramin Bank",
+    "Baroda Uttar Pradesh Gramin Bank",
+    "Purvanchal Bank",
+    "Kashi Gomti Samyut Gramin Bank"
+   ],
+   "requested_value": [
+    "Baroda U.P. Bank",
+    "Aryavart Bank",
+    "Prathama U.P. Gramin Bank",
+    "Baroda Uttar Pradesh Gramin Bank",
+    "Purvanchal Bank",
+    "Kashi Gomti Samyut Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both about.php and profile.php captures state 'This new entity is sponsored by Bank of Baroda, and its head office is located in Lucknow.' The state is established by the bank's name, the Gazette amalgamation of Uttar Pradesh RRBs and NABARD's 'U.P. RO-Lucknow' seat on the board. Verifier B correctly excluded the distinct, older 'Aryavrat Kshetriya Gramin Bank, Lucknow'. Both verifiers confirmed.",
+   "value": "Lucknow, Uttar Pradesh",
+   "requested_value": "Lucknow, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Confirmed directly in the DICGC insured-banks list and on the bank's own about.php/profile.php ('into a single Regional Rural Bank named Uttar Pradesh Gramin Bank'); the site header of the board page self-titles 'UTTAR PRADESH GRAMIN BANK'. Both verifiers confirmed.",
+   "value": "Uttar Pradesh Gramin Bank",
+   "requested_value": "Uttar Pradesh Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Wayback capture of upgb.bank.in/board_of_directors.php (2026-04-19) reads 'Shri Yadav S. Thakur Chairman UTTAR PRADESH GRAMIN BANK'; I read the full board list and there is no separate MD/CEO post — for an RRB the Chairman is the chief executive office-holder, which is what the field asks for. Capture is within the 365-day TTL and the live site returns HTTP 403 to automated fetch. Both verifiers confirmed and none rejected.",
+   "value": "Yadav S. Thakur",
+   "requested_value": "Yadav S. Thakur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched the Crisil Bank of Baroda rating rationale (2026-01-02): annexure lists 'Uttar Pradesh Gramin Bank** 35% Associate ... ** w.e.f. 01.05.2025'. The bank's board page carries Government of India (Ministry of Finance), RBI, NABARD, two Bank of Baroda and two Government of Uttar Pradesh nominee directors. The schema's enum help explicitly names jointly owned institutions such as RRBs as 'joint'. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
+  },
+  {
+   "at": "2026-12-31T23:07:28.542511+00:00",
+   "bank_id": "uttar-pradesh-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official about.php/profile.php state 'This new entity is sponsored by Bank of Baroda'; Crisil lists UPGB as a 35% associate of Bank of Baroda w.e.f. 01.05.2025; two sponsor-bank nominees (Bank of Baroda Lucknow Zone head, HO Vadodara GM-Operations) sit on the board. Both verifiers confirmed.",
+   "value": "Bank of Baroda",
+   "requested_value": "Bank of Baroda",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73167c0",
+    "verifier_a": "verifiera-3995da49",
+    "verifier_b": "verifierb-f0053c7a",
+    "reviewer": "review-29ef8dcb"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "171acea44d959e2acf6149df34353289149e3c9bdc8f5a65935871bde953cb11",
+    "verifier-a": "38633cb9c891e42228193e1f56192dadd19449a3ebb878839bdf97110ed8869b",
+    "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
+    "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
+   }
   }
  ]
 }
