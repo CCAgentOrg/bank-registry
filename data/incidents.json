@@ -7,7 +7,7 @@
  },
  "snapshot": "2026-12-31",
  "counts": {
-  "incidents": 241,
+  "incidents": 242,
   "banks": 130,
   "apexes": 145
  },
@@ -42,19 +42,49 @@
    "date_label": "31 Dec 2026",
    "actor": "Not attributed",
    "type": "outage (security-related)",
-   "title": "iMobile app and internet banking disrupted; some users saw a 'DDOS Attack Detected' error; cause undisclosed",
-   "claim": "On 31 Dec 2026 ICICI Bank customers reported login failures, missing account balances, failed or delayed payments (including credit-card bill payments made through third-party platforms such as CRED) and disruption of the iMobile app and internet banking. Downdetector complaints rose from about a dozen around 11:20 IST to roughly 900-1,000 by 12:30 IST, with mobile-app issues the largest share. Some users shared screenshots of an iMobile error reading 'DDOS Attack Detected from Requestor', alongside a second message citing a temporary issue. In replies to customers on social media the bank apologised and said it was taking steps to address the problem, but as of reporting on 31 Dec it had not issued an official statement on the cause, confirmed a cyberattack or given a restoration timeline; the error message alone does not establish a DDoS attack. The disruption occurred on the last day of 2026 amid a month-long wave of cyber incidents and digital outages at Indian banks. No customer data or fund loss is established.",
+   "title": "iMobile app and internet banking disrupted; some users saw a 'DDOS Attack Detected' error; bank attributes outage to internal technical issue and denies cyber breach",
+   "claim": "On 31 Dec 2026 ICICI Bank customers reported login failures, missing account balances, failed or delayed payments (including credit-card bill payments made through third-party platforms such as CRED) and disruption of the iMobile app and internet banking. Downdetector complaints rose from about a dozen around 11:20 IST to roughly 900-1,000 by 12:30 IST, with mobile-app issues the largest share. Some users shared screenshots of an iMobile error reading 'DDOS Attack Detected from Requestor', alongside a second message citing a temporary issue. In early replies to customers on social media the bank apologised and said it was taking steps to address the problem. Later on 31 Dec, in a post on X at about 18:57 IST, ICICI Bank said customers had been unable to access its digital channels due to an internal technical issue, that teams were working to restore services and that 'this incident is not linked to any cyber-breach'; the bank regretted the inconvenience. The statement did not specify the technical fault, explain why some users saw the DDoS-filter error screen, state how many customers were affected, or give a full restoration timeline. The disruption occurred on the last day of 2026 amid a month-long wave of cyber incidents and digital outages at Indian banks. No customer data or fund loss is established.",
    "status": "under-verification",
    "status_label": "Under verification",
    "level": "L4",
-   "verdict": "Customer-visible disruption acknowledged in the bank's customer-care replies; cyber attribution rests on an in-app DDoS-filter error message and is unconfirmed; cause and restoration not formally disclosed.",
+   "verdict": "Customer-visible disruption acknowledged by the bank; the bank now attributes it to an internal technical issue and denies any cyber breach, but the customer-visible 'DDOS Attack Detected' error screen is unexplained and no root cause or restoration timeline has been published, so the entry stays under verification as an outage with an ambiguous, bank-declared technical cause.",
    "page": "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458",
    "sources": [
     "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458",
     "https://moneycontrol.com/banking/icici-bank-mobile-app-internet-banking-face-disruption-amid-spate-of-bank-outages-article-14114663.html",
     "https://hindustantimes.com/india-news/icici-bank-customers-report-app-outage-login-issues-on-new-years-eve-101798716144877.html",
     "https://livemint.com/industry/banking/icici-bank-outage-today-customers-report-imobile-app-issues-what-happened-on-december-31-11798712523652.html",
-    "https://gadgetsnow.indiatimes.com/tech-news/icici-bank-outage-server-down-imobile-app-not-working-customers-report-login-problems/articleshow/137194616.cms"
+    "https://gadgetsnow.indiatimes.com/tech-news/icici-bank-outage-server-down-imobile-app-not-working-customers-report-login-problems/articleshow/137194616.cms",
+    "https://www.cnbctv18.com/personal-finance/icici-bank-clarifies-digital-banking-outage-was-due-to-technical-glitch-rules-out-cyber-breach-20063691.htm",
+    "https://x.com/ICICIBank/status/2138627991811056027",
+    "https://www.financialexpress.com/business/news/icici-bank-latest-to-face-outage-users-report-login-transaction-failures/4423150"
+   ],
+   "updated": "2026-12-31"
+  },
+  "dcb-cyber-security-incident-2026-12-31": {
+   "id": "dcb-cyber-security-incident-2026-12-31",
+   "banks": [
+    "dcb-bank-limited"
+   ],
+   "apexes": [
+    "dcb.bank.in"
+   ],
+   "date": "2026-12-31",
+   "date_label": "31 Dec 2026",
+   "actor": "Not attributed",
+   "type": "confirmed incident",
+   "title": "Exchange filing: cyber security incident detected; remedial measures initiated, no customer impact reported",
+   "claim": "DCB Bank Limited filed a SEBI LODR Regulation 30 disclosure (Ref. No. CO:CS:RC:2026-27:219, signed by the Company Secretary and Compliance Officer) with BSE and NSE on the evening of 31 Dec 2026 stating that the bank has detected a cyber security incident, that it promptly initiated necessary precautionary and remedial measures, and that a detailed assessment is currently underway. The bank said there is no financial impact on any customer account, that all banking services including digital banking and payment services are functional, and that there is no material impact as of now; it described the disclosure as a matter of good governance and said the intimation is also uploaded on the bank's website (dcb.bank.in). The filing did not disclose the nature or extent of the incident, its origin, the systems affected, or whether any customer data was compromised. Press reports on 31 Dec (Economic Times, CNBC-TV18, NDTV Profit) repeated the filing and noted it came the same day as a separate digital outage at ICICI Bank, amid a month-long run of cyber incidents at Indian banks. Scope, attack vector and any data impact are unestablished.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed cyber security incident disclosed to the stock exchanges on 31 Dec 2026; the bank reports no customer financial impact and all services working, while the nature, extent and any data compromise remain undisclosed as assessment continues.",
+   "page": "https://bseindia.com/xml-data/corpfiling/AttachLive/3beb80b8-1c73-48c4-b40d-765a9e0d38b0.pdf",
+   "sources": [
+    "https://bseindia.com/xml-data/corpfiling/AttachLive/3beb80b8-1c73-48c4-b40d-765a9e0d38b0.pdf",
+    "https://nsearchives.nseindia.in/corporate/ujwal727_31122026193513_BSENSecCyberSecurityIncidentDecember2026.pdf",
+    "https://economictimes.indiatimes.com/tech/technology/dcb-bank-detects-cyber-security-incident-says-no-financial-impact-on-customer-accounts/articleshow/137204330.cms",
+    "https://www.cnbctv18.com/business/companies/dcb-bank-detects-cyber-security-incident-says-customer-accounts-unaffected-20063717.htm"
    ],
    "updated": "2026-12-31"
   },
@@ -6061,6 +6091,11 @@
    "icici-sec-20f-ddos-2018-03-31",
    "atm-malware-hitachi-2016-10-01"
   ],
+  "dcb.bank.in": [
+   "dcb-cyber-security-incident-2026-12-31",
+   "dcb-ncdrc-email-theft-2024-11-19",
+   "dcb-rbi-swift-penalty-2019-03-08"
+  ],
   "bandhan.bank.in": [
    "bandhan-bank-cyber-incident-2026-12-28",
    "upguard-nach-leak-2025-08-26",
@@ -6403,10 +6438,6 @@
   "tripuragramin.bank.in": [
    "tripura-website-expect-us-claim-2024-12-06"
   ],
-  "dcb.bank.in": [
-   "dcb-ncdrc-email-theft-2024-11-19",
-   "dcb-rbi-swift-penalty-2019-03-08"
-  ],
   "spcbl.bank.in": [
    "surat-people-s-c-edge-ransomware-2024-07-31"
   ],
@@ -6646,6 +6677,11 @@
    "cyble-darkweb-banking-2020-08-15",
    "icici-sec-20f-ddos-2018-03-31",
    "atm-malware-hitachi-2016-10-01"
+  ],
+  "dcb-bank-limited": [
+   "dcb-cyber-security-incident-2026-12-31",
+   "dcb-ncdrc-email-theft-2024-11-19",
+   "dcb-rbi-swift-penalty-2019-03-08"
   ],
   "bandhan-bank-limited": [
    "bandhan-bank-cyber-incident-2026-12-28",
@@ -6955,10 +6991,6 @@
   ],
   "tripura-gramin-bank": [
    "tripura-website-expect-us-claim-2024-12-06"
-  ],
-  "dcb-bank-limited": [
-   "dcb-ncdrc-email-theft-2024-11-19",
-   "dcb-rbi-swift-penalty-2019-03-08"
   ],
   "surat-people-s-co-operative-bank": [
    "surat-people-s-c-edge-ransomware-2024-07-31"

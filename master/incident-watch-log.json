@@ -266,6 +266,72 @@
     }
    ],
    "notes": "Intraday outage watch 1305 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2026-12-31 13:05Z: 45 matched items from 6 banks. Three genuine new developments verified with direct primary-source fetches: Jio Financial Services' 30 Dec exchange clarification confirming the Jio Payments Bank vendor-system cyber incident (upgrade reported → bank-confirmed), Bank of India's 29 Dec police complaint/FIR over the ~Rs 5.22 crore MFA-bypass fraud from 67 accounts (added to the 24 Dec Universal Application entry), and the Bank of Maharashtra heist probe update (10 arrests, Rs 23 crore frozen). ICICI 31 Dec outage already filed by the earlier run; SBI/PNB/BoB 31 Dec reports are Downdetector complaint spikes with SBI stating internet banking was working normally. ~8 searches/fetches used."
+  },
+  {
+   "run_at": "2026-12-31T16:32:26+00:00",
+   "as_of": "2026-12-31",
+   "batch_sha256": "c50a0b2f281a7bf53f864b6e7e43af06bc4096e10fa5cd7e73114b6b2926beda",
+   "added": [
+    {
+     "id": "dcb-cyber-security-incident-2026-12-31",
+     "date": "2026-12-31",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "banks": [
+      "dcb-bank-limited"
+     ],
+     "apexes": [
+      "dcb.bank.in"
+     ],
+     "title": "Exchange filing: cyber security incident detected; remedial measures initiated, no customer impact reported",
+     "page": "https://bseindia.com/xml-data/corpfiling/AttachLive/3beb80b8-1c73-48c4-b40d-765a9e0d38b0.pdf"
+    }
+   ],
+   "updated": [
+    {
+     "id": "icici-imobile-outage-2026-12-31",
+     "fields": [
+      "claim",
+      "title",
+      "verdict"
+     ],
+     "status_before": "under-verification",
+     "status_after": "under-verification",
+     "sources_added": [
+      "https://www.cnbctv18.com/personal-finance/icici-bank-clarifies-digital-banking-outage-was-due-to-technical-glitch-rules-out-cyber-breach-20063691.htm",
+      "https://x.com/ICICIBank/status/2138627991811056027",
+      "https://www.financialexpress.com/business/news/icici-bank-latest-to-face-outage-users-report-login-transaction-failures/4423150"
+     ],
+     "reason": "ICICI Bank issued an official statement on X at about 18:57 IST on 31 Dec attributing the disruption to an internal technical issue and stating it is not linked to any cyber breach (covered by CNBC-TV18 and Financial Express); the existing entry says the bank had issued no official statement on the cause, so this is a real new development. Status and level are unchanged — cause remains ambiguous and the DDoS error screen is still unexplained."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "Bank of India Rs 5.22 crore cyber fraud, 67 customers, MFA bypass (LawStreet, Business Today, Thekanal, Gridinsoft, OpIndia)",
+     "reason": "Already covered by ledger entry boi-universal-app-2026-12-24 (bank-confirmed, L4), updated 31 Dec with the police complaint, 67 accounts and Rs 5.22 crore figure; today's items add no new development."
+    },
+    {
+     "title": "Bank of Maharashtra fraud probe widens: Rs 23 crore frozen, 10 arrested (India Today, Deccan Herald, Rediff, Hindustan Times)",
+     "reason": "Already in ledger entry bom-disclosure-2026-12-19, whose claim and sources already carry the 30 Dec arrests (10 total) and the 31 Dec Pune Police Commissioner statement on Rs 23 crore frozen and ~1,100 accounts."
+    },
+    {
+     "title": "'Shut down within 32 minutes': Jio Payments Bank flags cyber incident; RBI issues advisory (Livemint)",
+     "reason": "Jio Financial Services' 30 Dec clarification is already captured in jio-pb-vendor-imps-heist-2026-12-19 (bank-confirmed, L4); the RBI advisory is a sector-wide Reuters report, not a new bank-specific event."
+    },
+    {
+     "title": "SBI Services Down? Users Report Issues With App, Funds Transfer And Online Banking (News Arena India)",
+     "reason": "Aggregator/user-complaint item with no bank statement or credible press confirmation fetched; Downdetector-type lead only, and SBI's late-Dec technical outage is a declared glitch already handled."
+    },
+    {
+     "title": "मेबैंक ने साइबर हमले से प्रभावित ग्राहकों का धन लौटाया (IDNFinancials)",
+     "reason": "Refers to an overseas (Indonesian) bank with no India nexus; excluded by the India-nexus rule."
+    },
+    {
+     "title": "ICICI Bank outage coverage round-up (India Today, NDTV, ToI, The Hindu, Business Standard and others)",
+     "reason": "Underlying outage is already filed as icici-imobile-outage-2026-12-31; the one material new element — the bank's official statement attributing it to an internal technical issue and denying cyber breach — is applied as an update rather than a new entry."
+    }
+   ],
+   "notes": "Intraday outage watch 1631 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2026-12-31 1631: verified DCB Bank's 31 Dec exchange filing (new bank-confirmed cyber security incident) and the ICICI Bank official statement denying a cyber breach (update to existing entry). BoI, BoM and Jio Payments Bank leads were repeat coverage of entries already current through 31 Dec."
   }
  ]
 }

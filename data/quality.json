@@ -329,7 +329,7 @@
     "measured": 10673,
     "denominator": 10673,
     "coverage_pct": 100.0,
-    "generated_at": "2026-12-31T16:04:25Z",
+    "generated_at": "2026-12-31T16:28:04Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -337,24 +337,24 @@
     "vantage": "local",
     "metrics": {
      "hosts": 10808,
-     "responded": 7110,
+     "responded": 7076,
      "grades": {
-      "A": 1754,
-      "B": 678,
+      "A": 1752,
+      "B": 658,
       "C": 696,
       "D": 1118,
-      "F": 2864
+      "F": 2852
      },
      "cert_expired": 173,
-     "cert_none": 3362,
-     "cert_within_30d": 676,
-     "cert_within_14d": 235,
-     "chain_invalid": 636,
-     "hsts": 3333,
-     "hsts_preload": 1460,
-     "weak_tls": 276,
-     "cookies": 4608,
-     "cookies_unflagged": 2372,
+     "cert_none": 3391,
+     "cert_within_30d": 673,
+     "cert_within_14d": 236,
+     "chain_invalid": 632,
+     "hsts": 3329,
+     "hsts_preload": 1458,
+     "weak_tls": 273,
+     "cookies": 4600,
+     "cookies_unflagged": 2368,
      "san_mismatch": 376
     }
    }
@@ -371,17 +371,17 @@
      "vantage": "local"
     },
     "web": {
-     "cursor": 9600,
-     "cycle": 11,
+     "cursor": 0,
+     "cycle": 12,
      "hosts_total": 10673,
      "kind": "web",
-     "last_run_at": "2026-12-31T16:04:25+00:00",
-     "slices": 85,
+     "last_run_at": "2026-12-31T16:28:04+00:00",
+     "slices": 86,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2026-12-31T16:22:06+00:00"
+   "updated_at": "2026-12-31T16:28:04+00:00"
   },
   "by_category": {
    "probes": {
@@ -2009,7 +2009,7 @@
    "to": "2026-12-31"
   },
   "counts": {
-   "incidents": 241,
+   "incidents": 242,
    "banks": 130,
    "apexes": 145
   },
@@ -2030,7 +2030,7 @@
     "status": "bank-confirmed",
     "label": "Bank-confirmed",
     "class": "ok",
-    "count": 43
+    "count": 44
    },
    {
     "status": "regulator-confirmed",
@@ -2059,9 +2059,9 @@
   ],
   "by_level": {
    "L1": 46,
-   "L4": 195
+   "L4": 196
   },
-  "verified": 129,
+  "verified": 130,
   "unverified": 112,
   "watch": {
    "count": 9,
