@@ -45085,6 +45085,198 @@
     "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
     "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
    }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks in this run: header reads 'updated as on December 21, 2026' and the alphabetical insured-banks list carries 'Andaman & Nikobar State Coop. Bank Ltd.' between Anantnag Central Co-Operative Bank Ltd and Andarsul Urban Cooperative Bank Ltd. (DICGC spells it 'Nikobar'). Unique name, ties to this co-operative bank; identity anchors (IFSC ANSX, apex anscb.bank.in) consistent. Scout claim plus both verifier confirms (identity_ok true).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://anscb.bank.in/overview in this run; the page states verbatim 'Establishment of the Bank 31 st March, 1966' (and separately 'Registration of the Bank 6 th January, 1965'). The same page's own history is consistent with a 1966 establishment ('1993-1994 ... This was the 28th year of the functioning of the Bank'; 'At the end of year 1995 the Bank has completed 30 years of its working'). Flagged caveat, not a contradiction of the establishment date: the A&N Registrar register shows Reg. No. 46 with Reg Date 11/03/1957 and the Heritage page says the bank was formed by converting a large PACS in South Andaman in January 1965, i.e. earlier registration/conversion dates, not an alternative establishment date. Both verifiers confirm with identity_ok true.",
+   "value": "1966-03-31",
+   "requested_value": "1966-03-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://anscb.bank.in/contact-us: 'Head Office The Andaman & Nicobar State Cooperative Bank Ltd., 98, Maulana Azad Road, P.B No. 289, Port Blair - 744101'; site footer gives 'Andaman & Nicobar Islands (INDIA)'. Registrar grid row fetched this run shows the same 98 Maulana Azad Road address under Sub-Division, Port Blair (Apex & Central). Register now styles the district Sri Vijaya Puram, but the bank's own address uses Port Blair. Both verifiers confirm (identity_ok true).",
+   "value": "Port Blair, Andaman and Nicobar Islands",
+   "requested_value": "Port Blair, Andaman and Nicobar Islands",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://anscb.bank.in/contact-us ('Head Office The Andaman & Nicobar State Cooperative Bank Ltd.') and https://anscb.bank.in/heritage ('The Andaman & Nicobar State Cooperative Bank Ltd. is the apex Bank of two tier cooperative credit structure'). Registrar grid row names the same entity 'Andaman & Nicobar State Cooperative Bank Ltd.'. This is a spelling/punctuation style variant of the packet name ('and Nicobar State Co-operative Bank Ltd'); same legal entity. Both verifiers confirm (identity_ok true).",
+   "value": "The Andaman & Nicobar State Cooperative Bank Ltd.",
+   "requested_value": "The Andaman & Nicobar State Cooperative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://anscb.bank.in/board-of-directors/ in this run: ucaddon team-member markup designation='Managing Director' name='ABHINAV PAL'; https://anscb.bank.in/senior-executives: designation='Managing Director' name='Shri. Abhinav Pal'. Both verifiers confirm (identity_ok true). Currency watch item recorded: the homepage links a 2026-10 recruitment notice for the post of Managing Director (Recruitment-of-MD_Final.pdf, applications due 06.11.2026), so a successor may be appointed; no fetched source names any other incumbent as of 2026-12-31. Re-check at the 365-day TTL or on the next site refresh.",
+   "value": "Abhinav Pal",
+   "requested_value": "Abhinav Pal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://anscb.bank.in/heritage: apex Bank of the two tier cooperative credit structure with PACS at grass root level in the UT of Andaman & Nicobar Islands. Registrar society grid fetched this run lists the bank as Sector Banking, Circle APEX, Functioning, i.e. a registered co-operative society. Enum value 'cooperative' is correct. Both verifiers confirm (identity_ok true).",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://rcs.andamannicobar.gov.in/SocietyList in this run (page header: 'Registrar of Cooperative Societies Andaman & Nicobar Administration'; footer: 'Office of the Registrar Co-operative Societies, VIP Road, Adjacent to Junglighat Post Office, Port Blair, South Andaman District-744103'). The bank's own row appears in that Registrar's register. Self-descriptions differ only in wording ('Administration' vs 'Islands'); same authority. Both verifiers confirm (identity_ok true).",
+   "value": "Registrar of Co-operative Societies, Andaman and Nicobar Islands",
+   "requested_value": "Registrar of Co-operative Societies, Andaman and Nicobar Islands",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
+  },
+  {
+   "at": "2026-12-31T19:07:41.218080+00:00",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Registrar's detail grid myself (POST btndetails on https://rcs.andamannicobar.gov.in/SocietyList; header 'Circle Wise Details of Co-operative Societies as on 01/01/2027'). Row: '43 46 Andaman & Nicobar State Cooperative Bank Ltd., 11/03/1957 Banking General 98, Maulana Azad Road Aberdeen South Andaman Island SRI VIJAYA PURAM SOUTH ANDAMAN Sub-Division, Port Blair (Apex & Central) APEX Functioning'. Distinct from the 'Andaman & Nicobar State Cooperative Bank Employees Welfare Society Ltd.' row (Reg. No. 490), which is a different society. The register's Reg Date 11/03/1957 conflicts with the bank's own 'Registration of the Bank 6th January, 1965' - a date discrepancy only; the number 46 is the register's own. Both verifiers confirm (identity_ok true).",
+   "value": "46",
+   "requested_value": "46",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-96275a37",
+    "verifier_a": "verifiera-965e42c2",
+    "verifier_b": "verifierb-52497d79",
+    "reviewer": "review-2ac6194f"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "5f7a88d4224a715b177148f261565d6f59fb9d1c3dca2371e7dd0b9765ad601c",
+    "verifier-a": "b8d2498762e02424565cba3e10bd92f93a78cbca9f123c242d6b7db62a5ade88",
+    "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
+    "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
+   }
   }
  ]
 }
