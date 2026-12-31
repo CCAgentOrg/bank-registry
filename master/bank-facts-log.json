@@ -48023,6 +48023,208 @@
     "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
     "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
    }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched trichydccb.bank.in/contact.html (packet apex, header shows IFSC-TNSC0011400, +0431 2702441, Fort Station Road address; identity tied to the packet). The contact page and site footer state the exact value. The history page's 1987 narrative wording ('Tiruchirappalli District Co-operative Central bank Limited') is a word-order variant in template text that also contains non-genuine placeholder milestones; current official usage governs the legal name. Both verifiers confirmed the same value.",
+   "value": "Tiruchirappalli District Central Co-Operative Bank Limited",
+   "requested_value": "Tiruchirappalli District Central Co-Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched history.html: the bank was registered as District Urban Co-operative Bank on 25th March 1909 and commenced business on 17th April 1909; consistent with the site banner '117 years of Customer Service'. Exact date published, matching the YYYY-MM-DD shape. Both verifiers confirmed.",
+   "value": "1909-03-25",
+   "requested_value": "1909-03-25",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "All four names appear verbatim in the re-fetched history.html narrative (1909 registration name, 1910 rename, 1932 rename, 1977 rename). The 1987 word-order variant the page calls the present name is not a former name, so its omission is not a contradiction. Both verifiers confirmed the same list.",
+   "value": [
+    "District Urban Co-operative Bank",
+    "Tiruchirappalli District Urban Bank Ltd",
+    "Tiruchirappalli District Central Co-operative Bank Limited",
+    "Tiruchirappalli District Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "District Urban Co-operative Bank",
+    "Tiruchirappalli District Urban Bank Ltd",
+    "Tiruchirappalli District Central Co-operative Bank Limited",
+    "Tiruchirappalli District Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched contact.html gives the registered/head office at No:1 Fort Station Road, Tiruchirappalli 620 002; history.html records the headquarters shifted from Kulithalai to Tiruchirappalli in 1910 and states the bank is a Tamil Nadu DCCB. Both verifiers confirmed.",
+   "value": "Tiruchirappalli, Tamil Nadu",
+   "requested_value": "Tiruchirappalli, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched board.html on the packet apex: 'Thiru. T.Arasu, M.Sc., HDCM., Joint.Registrar/Managing Director' is the sole management entry on the live official board page. Public office-holder only, no personal data. Page is undated but currently served by the bank. Both verifiers confirmed.",
+   "value": "T. Arasu",
+   "requested_value": "T. Arasu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "history.html states the bank is a District Central Co-operative Bank registered under the Co-operative Societies Act of 1904, and the Tamil Nadu RCS page confirms it as one of 23 functioning Central Cooperative Banks; enum value 'cooperative' is correct. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched trichydccb.bank.in/history.html (registration under the Co-operative Societies Act, 1904) and rcs.tn.gov.in/credit_copperative.php, which lists 'Tiruchirapalli ... Trichirappalli' among the 23 Central Cooperative Banks in the State. The registering authority follows from those official sources. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:52.191950+00:00",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched dicgc.org.in/insured-banks: page states 'This List has been updated as on December 21, 2026' and includes 'Tiruchirapalli Central Co-Op Bank Ltd.,' in the Tiruchirapalli/Tamil Nadu block, distinct from 'Tiruchirapalli City Co-Op Bank Ltd.' - the district central co-operative bank. Both verifiers confirmed on the same page; the Scout's balance-sheet PDF corroboration was not independently re-fetched but is not needed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d356f7c4",
+    "verifier_a": "verifiera-07b0399e",
+    "verifier_b": "verifierb-cb182ba9",
+    "reviewer": "review-22c4ccc5"
+   },
+   "bundle": "2026-12-31-221704-batch",
+   "bundle_hashes": {
+    "scout": "95e8354f28b26ae39c4cebeb957c1944c1411abe197b24f5460c62ebae65507b",
+    "verifier-a": "55adf23602050638a5d3454d669c2308c9c122f7175f19ae947c76db67109d2d",
+    "verifier-b": "71dae83e0c7f2040e846466c083ae920ac2522fcbe0f90b56a6e3a32973dc6e4",
+    "review": "e7cc378826b4a54ee614393eaf31b5010f198cc738af84300e4c4dfe796841cb"
+   }
   }
  ]
 }
