@@ -1,17 +1,17 @@
 {
  "schema": 1,
- "snapshot": "2026-12-30",
+ "snapshot": "2026-12-31",
  "generated_at": "2026-12-31T00:00:00Z",
  "scope": {
-  "snapshot": "2026-12-30",
-  "banks": 1646,
-  "hosts": 18575,
-  "alive": 10646,
-  "silent": 7733,
-  "dead": 196,
+  "snapshot": "2026-12-31",
+  "banks": 1647,
+  "hosts": 18595,
+  "alive": 10673,
+  "silent": 7724,
+  "dead": 198,
   "apex_banks": 1573,
   "lookup_banks": 1610,
-  "unmatched_others": 73
+  "unmatched_others": 74
  },
  "freshness_definitions": {
   "fresh_days": 2,
@@ -77,8 +77,8 @@
     "name": "cname-hosts.json",
     "probe": "cname",
     "unit": "alive hosts",
-    "measured": 10436,
-    "denominator": 10646,
+    "measured": 10456,
+    "denominator": 10673,
     "coverage_pct": 98.0,
     "generated_at": "2026-12-16T17:17:10Z",
     "age_days": 15,
@@ -181,19 +181,19 @@
     "name": "exposed.json",
     "probe": "exposed",
     "unit": "alive hosts",
-    "measured": 6685,
-    "denominator": 10646,
-    "coverage_pct": 62.8,
-    "generated_at": "2026-12-31T11:37:50Z",
+    "measured": 6691,
+    "denominator": 10673,
+    "coverage_pct": 62.7,
+    "generated_at": "2026-12-31T11:59:28Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
-     "hosts_probed": 6754,
-     "hosts_with_response": 6754,
-     "hits_total": 4257,
+     "hosts_probed": 6757,
+     "hosts_with_response": 6757,
+     "hits_total": 4261,
      "marker_hits_total": 82,
      "marker_path_types": 9,
      "probed_path_types": 9
@@ -326,10 +326,10 @@
     "name": "web.json",
     "probe": "web",
     "unit": "alive hosts",
-    "measured": 10646,
-    "denominator": 10646,
-    "coverage_pct": 100.0,
-    "generated_at": "2026-12-31T11:17:55Z",
+    "measured": 10662,
+    "denominator": 10673,
+    "coverage_pct": 99.9,
+    "generated_at": "2026-12-31T11:40:55Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -339,49 +339,49 @@
      "hosts": 10797,
      "responded": 6922,
      "grades": {
-      "A": 1665,
-      "B": 546,
+      "A": 1661,
+      "B": 545,
       "C": 645,
       "D": 1126,
-      "F": 2940
+      "F": 2945
      },
      "cert_expired": 164,
-     "cert_none": 3591,
-     "cert_within_30d": 678,
+     "cert_none": 3588,
+     "cert_within_30d": 679,
      "cert_within_14d": 237,
-     "chain_invalid": 607,
-     "hsts": 3181,
-     "hsts_preload": 1390,
-     "weak_tls": 276,
-     "cookies": 4386,
-     "cookies_unflagged": 2220,
-     "san_mismatch": 363
+     "chain_invalid": 604,
+     "hsts": 3180,
+     "hsts_preload": 1389,
+     "weak_tls": 275,
+     "cookies": 4385,
+     "cookies_unflagged": 2226,
+     "san_mismatch": 360
     }
    }
   ],
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 3200,
+     "cursor": 4800,
      "cycle": 10,
      "hosts_total": 10646,
      "kind": "exposed",
-     "last_run_at": "2026-12-31T11:37:50+00:00",
-     "slices": 74,
+     "last_run_at": "2026-12-31T11:59:29+00:00",
+     "slices": 75,
      "vantage": "local"
     },
     "web": {
-     "cursor": 3200,
+     "cursor": 4800,
      "cycle": 10,
      "hosts_total": 10646,
      "kind": "web",
-     "last_run_at": "2026-12-31T11:17:55+00:00",
-     "slices": 74,
+     "last_run_at": "2026-12-31T11:40:55+00:00",
+     "slices": 75,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2026-12-31T11:37:50+00:00"
+   "updated_at": "2026-12-31T11:59:29+00:00"
   },
   "by_category": {
    "probes": {
@@ -468,14 +468,14 @@
     },
     "cname-hosts": {
      "scope": "alive_hosts",
-     "denominator": 1340,
+     "denominator": 1346,
      "method": "eligible banks with at least one alive host; covered if any alive host present in this probe's results maps to one of the bank's apexes (longest-suffix apex match)",
      "mapped": true,
      "by_category": [
       {
        "category": "dccb",
-       "banks": 296,
-       "covered": 296,
+       "banks": 298,
+       "covered": 298,
        "coverage_pct": 100.0
       },
       {
@@ -528,14 +528,14 @@
       },
       {
        "category": "ucb-o",
-       "banks": 836,
-       "covered": 834,
+       "banks": 839,
+       "covered": 837,
        "coverage_pct": 99.8
       },
       {
        "category": "ucb-s",
-       "banks": 58,
-       "covered": 58,
+       "banks": 59,
+       "covered": 59,
        "coverage_pct": 100.0
       }
      ]
@@ -838,15 +838,15 @@
     },
     "exposed": {
      "scope": "alive_hosts",
-     "denominator": 1340,
+     "denominator": 1346,
      "method": "eligible banks with at least one alive host; covered if any alive host present in this probe's results maps to one of the bank's apexes (longest-suffix apex match)",
      "mapped": true,
      "by_category": [
       {
        "category": "dccb",
-       "banks": 296,
-       "covered": 256,
-       "coverage_pct": 86.5
+       "banks": 298,
+       "covered": 257,
+       "coverage_pct": 86.2
       },
       {
        "category": "foreign",
@@ -898,15 +898,15 @@
       },
       {
        "category": "ucb-o",
-       "banks": 836,
-       "covered": 736,
-       "coverage_pct": 88.0
+       "banks": 839,
+       "covered": 739,
+       "coverage_pct": 88.1
       },
       {
        "category": "ucb-s",
-       "banks": 58,
-       "covered": 54,
-       "coverage_pct": 93.1
+       "banks": 59,
+       "covered": 55,
+       "coverage_pct": 93.2
       }
      ]
     },
@@ -1356,14 +1356,14 @@
     },
     "web": {
      "scope": "alive_hosts",
-     "denominator": 1340,
+     "denominator": 1346,
      "method": "eligible banks with at least one alive host; covered if any alive host present in this probe's results maps to one of the bank's apexes (longest-suffix apex match)",
      "mapped": true,
      "by_category": [
       {
        "category": "dccb",
-       "banks": 296,
-       "covered": 296,
+       "banks": 298,
+       "covered": 298,
        "coverage_pct": 100.0
       },
       {
@@ -1416,14 +1416,14 @@
       },
       {
        "category": "ucb-o",
-       "banks": 836,
-       "covered": 836,
+       "banks": 839,
+       "covered": 839,
        "coverage_pct": 100.0
       },
       {
        "category": "ucb-s",
-       "banks": 58,
-       "covered": 58,
+       "banks": 59,
+       "covered": 59,
        "coverage_pct": 100.0
       }
      ]
@@ -1440,9 +1440,9 @@
     "class": "derived",
     "producer": "scripts/alerts.py",
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "as_of_field": "generated",
-    "age_days": 1,
+    "age_days": 0,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1473,9 +1473,9 @@
     "class": "derived",
     "producer": "scripts/changes.py",
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "as_of_field": "updated",
-    "age_days": 1,
+    "age_days": 0,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1506,9 +1506,9 @@
     "class": "derived",
     "producer": "scripts/build_incidents.py",
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "as_of_field": "snapshot",
-    "age_days": 1,
+    "age_days": 0,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1528,9 +1528,9 @@
     "class": "derived",
     "producer": "scripts/build_lookup.py",
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "as_of_field": "snapshot",
-    "age_days": 1,
+    "age_days": 0,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1539,9 +1539,9 @@
     "class": "derived",
     "producer": "scripts/reports.py",
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "as_of_field": "date",
-    "age_days": 1,
+    "age_days": 0,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1550,9 +1550,9 @@
     "class": "derived",
     "producer": "scripts/build.py",
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "as_of_field": "snapshot",
-    "age_days": 1,
+    "age_days": 0,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -2002,7 +2002,7 @@
   }
  },
  "incidents": {
-  "snapshot": "2026-12-30",
+  "snapshot": "2026-12-31",
   "updated": "2026-12-30",
   "window": {
    "from": "2023-12-25",
