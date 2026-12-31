@@ -38293,6 +38293,226 @@
     "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
     "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
    }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://www.dicgc.org.in/insured-banks in this run: page states 'This List has been updated as on December 21, 2026' and the List of Insured Banks contains 'Nalanda Central Co-Op. Bank Ltd' (only Nalanda-named bank in the list). The bank's own apex homepage dccbnalanda.bank.in carries the block 'NCCB Is Registered With DICGC'. Both verifiers independently confirmed; identity tied to packet apex dccbnalanda.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://dccbnalanda.bank.in/about.php: 'Nalanda Central Co-operative Bank ltd came into existence on 28th February 1925, Inaugurated by M/s Excellency Sir Henry Wheeler K.C.S. Governor of Bihar & Orissa.' and 'From 28th feb1925'. The homepage repeats the same sentence. Day-level precision is published by the bank itself; both verifiers confirmed.",
+   "value": "1925-02-28",
+   "requested_value": "1925-02-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched about.php and homepage: 'Nalanda Central Co-operative Bank ltd was previously known as Bihar Barh Fatuha Central Co-operative Bank.' Single documented former name; both verifiers confirmed.",
+   "value": [
+    "Bihar Barh Fatuha Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "Bihar Barh Fatuha Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched homepage/about.php: 'Get In Touch' block gives 'Old Jail Rd, Kaghzi Mohalla, Bihar Sharif, Bihar 803101' and 'Nalanda Central Co-Operative Bank Limited, Bihar Sharif, Nalanda established in 1925.' City and state shape satisfied (Bihar Sharif, Nalanda district, Bihar); both verifiers confirmed.",
+   "value": "Bihar Sharif, Bihar",
+   "requested_value": "Bihar Sharif, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched homepage and about.php: footer '© Nalanda Central Co-Operative Bank Limited . All Rights Reserved.' and heading 'Welcome to Nalanda Central Co-Operative Bank Limited'; DICGC list abbreviates it as 'Nalanda Central Co-Op. Bank Ltd'. Matches packet alias; both verifiers confirmed.",
+   "value": "Nalanda Central Co-Operative Bank Limited",
+   "requested_value": "Nalanda Central Co-Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://dccbnalanda.bank.in/director-executives.php: 'Sh. Anand Kr Chaudhary Managing Director'; homepage Team Members block: 'MD Shri Anand Kumar Chaudhary / Managing Director'. Site carries a 2026 AGM notice, so current for the 365-day TTL; both verifiers confirmed.",
+   "value": "Anand Kumar Chaudhary",
+   "requested_value": "Anand Kumar Chaudhary",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched about.php: 'Nalanda Central Co-operative banks is registered under the Cooperative Societies Act, regulated by the RBI and governed by Banking Regulations Act, 1949 and Banking Laws (Co-operative Societies) Act, (1955).' Packet category dccb; 'cooperative' is the schema enum value. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The only supporting sentence on about.php, re-fetched in this run, names the registering statute and number, not the office: 'The Nalanda Central Co-operative Bank was registered under Bihar & Orissa co-operative Societies Act. (1935) bearing registration number 44 B.' No page on the bank's site names a Registrar; the claimed value 'Registrar of Co-operative Societies, Bihar' is a derivation from the Act, which Verifier A abstained on for exactly that reason (and Verifier B confirmed while flagging it as a statute-based derivation). No source inspected supports the exact string, so this needs a human or a registrar-side source in a fresh bundle.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:48.247324+00:00",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched about.php: '...registered under Bihar & Orissa co-operative Societies Act. (1935) bearing registration number 44 B.' Value appears verbatim and is repeated on the homepage About block; both verifiers confirmed.",
+   "value": "44 B",
+   "requested_value": "44 B",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6ba29fdb",
+    "verifier_a": "verifiera-b8f3c0bb",
+    "verifier_b": "verifierb-ffe12ac0",
+    "reviewer": "review-6b804081"
+   },
+   "bundle": "2026-12-31-121719-batch",
+   "bundle_hashes": {
+    "scout": "461ca53277c0a35e1a1e68234706a4bd2b3c55ef38fc5c7e5f2eeb7342f72b1f",
+    "verifier-a": "28887acc62fc1dd9a61ada5151cf5caff8ec60dedec0db674d4297f345ab26ff",
+    "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
+    "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
+   }
   }
  ]
 }
