@@ -43535,6 +43535,150 @@
     "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
     "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
    }
+  },
+  {
+   "at": "2026-12-31T17:03:26.014024+00:00",
+   "bank_id": "scdcc-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks and confirmed the header 'This List has been updated as on December 21, 2026' and the entry 'South Canara Dist Central Co-Op Bank Ltd' between 'Soubhagya Mahila Souharda Sahakari Bank Niyamitha' and 'South Indian Bank Ltd.'; the bank's own page https://scdcc.bank.in/DICGC-Logo-and-QR-code.html reads 'SCDCC Bank is registered with DICGC'. Both verifiers confirmed with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-563589db",
+    "verifier_a": "verifiera-ff56733e",
+    "verifier_b": "verifierb-3e3a0358",
+    "reviewer": "review-5c9b7431"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "e46ca140575a8d74adcdb856a0f26e935b93be39a6ce2fde8d0322e58804941d",
+    "verifier-a": "aa6acd765b39cb8645ec5bd64f2fa86c47c6a91b80a0f50d2b388ca4587d3a1e",
+    "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
+    "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
+   }
+  },
+  {
+   "at": "2026-12-31T17:03:26.014024+00:00",
+   "bank_id": "scdcc-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://scdcc.bank.in/history.html: 'Thus come into existence on 30th November 1913 the South Canara District Central Co-operative Bank which was formally started on its work on 24th January 1914 with head office at Puttur.' The bank's Profile page independently corroborates 'The Bank was registered on 1913'. Both verifiers confirmed the same date.",
+   "value": "1913-11-30",
+   "requested_value": "1913-11-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-563589db",
+    "verifier_a": "verifiera-ff56733e",
+    "verifier_b": "verifierb-3e3a0358",
+    "reviewer": "review-5c9b7431"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "e46ca140575a8d74adcdb856a0f26e935b93be39a6ce2fde8d0322e58804941d",
+    "verifier-a": "aa6acd765b39cb8645ec5bd64f2fa86c47c6a91b80a0f50d2b388ca4587d3a1e",
+    "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
+    "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
+   }
+  },
+  {
+   "at": "2026-12-31T17:03:26.014024+00:00",
+   "bank_id": "scdcc-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://scdcc.bank.in/contact_us.html: 'The South Canara District Central Co-operative Bank Ltd., H.O: Uthkrushta sahakari soudha, K.S. Rao Road,Kodailbail. Mangaluru - 575003.' The state anchor comes from RBI's 25 Sep 2025 release naming 'The South Canara District Central Co-operative Bank Ltd, Karnataka', fetched in this run, and the History page noting the 1927 shift from Puttur to Mangalore. Both verifiers confirmed.",
+   "value": "Mangaluru, Karnataka",
+   "requested_value": "Mangaluru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-563589db",
+    "verifier_a": "verifiera-ff56733e",
+    "verifier_b": "verifierb-3e3a0358",
+    "reviewer": "review-5c9b7431"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "e46ca140575a8d74adcdb856a0f26e935b93be39a6ce2fde8d0322e58804941d",
+    "verifier-a": "aa6acd765b39cb8645ec5bd64f2fa86c47c6a91b80a0f50d2b388ca4587d3a1e",
+    "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
+    "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
+   }
+  },
+  {
+   "at": "2026-12-31T17:03:26.014024+00:00",
+   "bank_id": "scdcc-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact page on the bank's own apex site gives 'The South Canara District Central Co-operative Bank Ltd.' and the fetched RBI release (prid=61286) uses the identical name (without trailing period); the site footer abbreviates it 'The South Canara DCC bank Ltd'. Both verifiers confirmed.",
+   "value": "The South Canara District Central Co-operative Bank Ltd.",
+   "requested_value": "The South Canara District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-563589db",
+    "verifier_a": "verifiera-ff56733e",
+    "verifier_b": "verifierb-3e3a0358",
+    "reviewer": "review-5c9b7431"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "e46ca140575a8d74adcdb856a0f26e935b93be39a6ce2fde8d0322e58804941d",
+    "verifier-a": "aa6acd765b39cb8645ec5bd64f2fa86c47c6a91b80a0f50d2b388ca4587d3a1e",
+    "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
+    "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
+   }
+  },
+  {
+   "at": "2026-12-31T17:03:26.014024+00:00",
+   "bank_id": "scdcc-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://scdcc.bank.in/management.html: 'Sri Gopalakrishna Bhat K Chief Executive Officer' (Chairman is Sri M. N. Rajendra Kumar; vice-chairman Sri VinayKumar Soorinje). Page is the bank's current management page; office-holder only. Both verifiers confirmed.",
+   "value": "Gopalakrishna Bhat K",
+   "requested_value": "Gopalakrishna Bhat K",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-563589db",
+    "verifier_a": "verifiera-ff56733e",
+    "verifier_b": "verifierb-3e3a0358",
+    "reviewer": "review-5c9b7431"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "e46ca140575a8d74adcdb856a0f26e935b93be39a6ce2fde8d0322e58804941d",
+    "verifier-a": "aa6acd765b39cb8645ec5bd64f2fa86c47c6a91b80a0f50d2b388ca4587d3a1e",
+    "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
+    "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
+   }
+  },
+  {
+   "at": "2026-12-31T17:03:26.014024+00:00",
+   "bank_id": "scdcc-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched history and profile pages confirm a district central co-operative bank ('started in 1914 as 7th Central Coop. Bank in the erstwhile Madras presidency', registered under the Indian Co-operative Societies Act 1912) matching packet category dccb; legal name itself contains 'Co-operative Bank'. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-563589db",
+    "verifier_a": "verifiera-ff56733e",
+    "verifier_b": "verifierb-3e3a0358",
+    "reviewer": "review-5c9b7431"
+   },
+   "bundle": "2026-12-31-170102-batch",
+   "bundle_hashes": {
+    "scout": "e46ca140575a8d74adcdb856a0f26e935b93be39a6ce2fde8d0322e58804941d",
+    "verifier-a": "aa6acd765b39cb8645ec5bd64f2fa86c47c6a91b80a0f50d2b388ca4587d3a1e",
+    "verifier-b": "f4325d060fc10ba14dbe1001add37982bf8186ba65cd234854fb1a56d49478a2",
+    "review": "bd4d24f9693de6b724acdd45b9848b4cbe767f78b7654b81df9e4b9de3d75ce5"
+   }
   }
  ]
 }
