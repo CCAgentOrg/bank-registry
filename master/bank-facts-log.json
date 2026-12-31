@@ -36797,6 +36797,202 @@
     "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
     "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
    }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks and it states the list 'has been updated as on December 21, 2026' with 'Meghalaya Rural Bank' present between 'Meghalaya Co-Operative Apex Bank Ltd.' and 'Meghraj Nagrik Sahakari Bank Ltd'. Both verifiers independently confirmed the same value; no reject or abstain. Identity tied to apex megrb.bank.in and RRB category.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/about: 'Meghalaya Rural Bank (MRB) was set up on 29th December, 1981 under RRB Act 1976'. Exact date is published, so the YYYY-MM-DD form is correct; page also shows '45+ Years of Trust', consistent with 1981. Both verifiers confirmed the identical value.",
+   "value": "1981-12-29",
+   "requested_value": "1981-12-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/about: 'set up on 29th December, 1981 under RRB Act 1976 with the name as \" Ka Bank Nongkyndong Ri Khasi Jaintia\", on 1st May 2007 the bank got renamed as \" Meghalaya Rural Bank\"'. Single prior name only; both verifiers confirmed the same list.",
+   "value": [
+    "Ka Bank Nongkyndong Ri Khasi Jaintia"
+   ],
+   "requested_value": [
+    "Ka Bank Nongkyndong Ri Khasi Jaintia"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/contact-us ('Head Office Meghalaya Rural Bank Head Office KJP conference Center, Barik Point, Shillong Meghalaya - 793001') and https://megrb.bank.in/banking-license (same head office address). City and state are Shillong, Meghalaya. Both verifiers confirmed.",
+   "value": "Shillong, Meghalaya",
+   "requested_value": "Shillong, Meghalaya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/banking-license: 'Name of Bank Meghalaya Rural Bank Type of Bank Regional Rural Bank (RRB)'. Corroborated by the fetched DICGC insured-banks list entry 'Meghalaya Rural Bank'. No namesake ambiguity: packet apexes megrb.bank.in and meghalayaruralbank.bank.in resolve to this bank and IFSC anchor MERX is the RRB prefix. Both verifiers confirmed.",
+   "value": "Meghalaya Rural Bank",
+   "requested_value": "Meghalaya Rural Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/board-of-directors: 'Shri. Ashish Yadav Chairman State Bank of India' (the trailing institution is the nominating-bank column, not SBI's own chair), and https://megrb.bank.in/about carries the Chairman's Message attributed to 'Shri Ashish Yadav Chairman, Meghalaya Rural Bank'. The site publishes no separate MD/CEO; the RRB head is the Chairman, matching existing accepted RRB records in master/bank-facts (e.g. arunachal-pradesh-rural-bank, whose md_ceo is its Chairman). Both verifiers confirmed the same value and flagged the SBI-nominee reading.",
+   "value": "Ashish Yadav",
+   "requested_value": "Ashish Yadav",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/about: 'MRB is owned by Central Government, the State Government and the Sponsor Bank (State Bank of India) ... Central Govt: 50% State Govt: 15 % Sponsor Bank ( SBI ): 35%' and https://megrb.bank.in/banking-license: 'jointly owned by the Government of India, Government of Meghalaya, and State Bank of India (Sponsor Bank)'. Schema places jointly owned RRBs in the 'joint' enum. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
+  },
+  {
+   "at": "2026-12-31T11:14:19.293846+00:00",
+   "bank_id": "meghalaya-rural-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://megrb.bank.in/banking-license: 'State Bank of India (Sponsor Bank)' and https://megrb.bank.in/about: 'It was the first SBI- sponsored Regional Rural Bank to be set up in North-Eastern region', with the 35% sponsor-bank shareholding. Board page lists SBI nominees consistent with SBI sponsorship. Both verifiers confirmed.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea6486d5",
+    "verifier_a": "verifiera-535703f0",
+    "verifier_b": "verifierb-38f6a00b",
+    "reviewer": "review-86340fe0"
+   },
+   "bundle": "2026-12-31-111225-batch",
+   "bundle_hashes": {
+    "scout": "856291502cf03ee57548ad861b27afb3103ca948edb1a1c03b7595be4680bdcd",
+    "verifier-a": "82e9e052ece373449a730bfe9293cca8f6d426d2aa723b259a57db1494e43d9f",
+    "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
+    "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
+   }
   }
  ]
 }
