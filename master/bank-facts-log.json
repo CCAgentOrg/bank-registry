@@ -42593,6 +42593,174 @@
     "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
     "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
    }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page on rohtakdccb.bank.in, re-fetched in this review, renders 'The Rohtak Central Co-operative Bank Ltd. | DCCB Rohtak-124001' in title/header; both verifiers confirmed the same form. Body prose uses the unhyphenated 'Central Cooperative Bank Ltd.' spelling variant of the same name.",
+   "value": "The Rohtak Central Co-operative Bank Ltd.",
+   "requested_value": "The Rohtak Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page (re-fetched): 'The bank has its registered head office at Opp. Bajrang Bhawan, Delhi Road, Rohtak, Haryana' and header line 'Rohtak, Haryana'; footer 'Rohtak-124001'. Both verifiers confirmed.",
+   "value": "Rohtak, Haryana",
+   "requested_value": "Rohtak, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page (re-fetched) states 'Established on 01st Jan 1914' and 'Since its inception on 1st January 1914', so the exact-day shape is published by the bank itself; both verifiers confirmed. Caveat noted: a National Cooperative Database DCCB Haryana listing (search extract only; the page timed out on my fetch and on the verifiers') shows 14/01/1914, evidently a registration date rather than the inception date the field asks for, so it is not treated as a contradiction.",
+   "value": "1914-01-01",
+   "requested_value": "1914-01-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a DCCB; GM Message page (re-fetched) states establishment 'under the Cooperative Societies Act of 1912' and membership of the three-tier Short Term Cooperative Credit Structure; About Us describes 'cooperative values'. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page footer (re-fetched, marked (c) 2026) carries the banner 'Your deposits are DICGC Insured & Protected Up to Rs 5,00,000'; the same footer appears on the GM Message and Board of Directors pages. Both verifiers confirmed from fetched pages. No DICGC list page was fetched in any pass, so the fact rests on the bank's own current official declaration.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "coop.haryana.gov.in (re-fetched) states that co-operative societies in Haryana are registered under Section 8 of The Haryana Cooperative Societies Act, 1984 and names the Registrar, Co-operative Societies, Haryana as the authority; the bank is a Haryana DCCB with registered office in Rohtak. Both verifiers confirmed on the same jurisdiction-level basis; the department page does not name this bank individually.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
+  },
+  {
+   "at": "2026-12-31T16:10:53.508448+00:00",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's live GM Message page (re-fetched, (c) 2026) reads 'Sh. Suresh Pal General Manager Rohtak'; a February 2026 Rohtak district press report (re-fetched in this review) names 'General Manager Suresh Pal' at a meeting covering the Rohtak Central Cooperative Bank. Verifier B confirmed; Verifier A abstained on currency grounds (an abstain is not a reject). The competing leads both predate the current evidence: a HARCO transfer order of April 2025 posting Sh. Chaillu Ram as GM DCCB Rohtak, and an older page on the bank's other domain rccbrohtak.in naming Sh. Piyush Hooda (matches the 31.03.2024 balance sheet). Haryana DCCB executive head is titled General Manager; office-holder only.",
+   "value": "Suresh Pal",
+   "requested_value": "Suresh Pal",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-bffd2e05",
+    "verifier_a": "verifiera-9191398f",
+    "verifier_b": "verifierb-1c34e471",
+    "reviewer": "review-d2764d76"
+   },
+   "bundle": "2026-12-31-160417-batch",
+   "bundle_hashes": {
+    "scout": "1f58f66e513126e22296cbd649fe385e9e00ec33d3046341240f3e96fdd31276",
+    "verifier-a": "9c9e23e1bb5640adbb241f9f324f216a2e1ef39522ec0c0a6486f37d16d9ea78",
+    "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
+    "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
+   }
   }
  ]
 }
