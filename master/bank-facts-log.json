@@ -36629,6 +36629,174 @@
     "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
     "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
    }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself; the page states 'This List has been updated as on December 21, 2026' and the List of Insured Banks carries the entry 'Manipur Rural Bank, Manipur State Co-Operative Bank Ltd., Manipur Woman S Co-Operative Bank Ltd.,,Imphal,Manipur'. Both verifiers confirmed the same boolean from the same register; no rejects.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://manipurrural.bank.in/manipur-rural-bank returns the verbatim sentence 'Manipur Rural Bank was established on 28th May, 1981 as a joint undertaking of Government of India, Government of Manipur and Punjab National Bank (Sponsor Bank)'. Exact day published, so YYYY-MM-DD is correct; both verifiers confirmed the same value; no rejects.",
+   "value": "1981-05-28",
+   "requested_value": "1981-05-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's About page and Board of Directors page; the Contact Us block reads 'Address: Head Office: Keishampat, Imphal West, Manipur-795001 India'. 'Imphal, Manipur' is the correct city/state rendering per the field help; both verifiers confirmed; no rejects.",
+   "value": "Imphal, Manipur",
+   "requested_value": "Imphal, Manipur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by the packet apex manipurrural.bank.in, IFSC prefix MRBX, RRB category and Manipur head office. My fetches show the site titling itself 'Manipur Rural Bank - MRB' and the DICGC list entry 'Manipur Rural Bank' exactly; no alternative registered name appears on any fetched page. Both verifiers confirmed; no rejects.",
+   "value": "Manipur Rural Bank",
+   "requested_value": "Manipur Rural Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://manipurrural.bank.in/board-of-directors, which reads 'Chairman Manipur Rural Bank Shri Abhay Kumar', and https://manipurrural.bank.in/from-the-chairmans-desk, which closes 'With warm regards, Shri Abhay Kumar (Chairman)'. For this RRB the Chairman is the chief executive office-holder and no other chief-executive title is used on the site; both verifiers confirmed the same name; no rejects.",
+   "value": "Abhay Kumar",
+   "requested_value": "Abhay Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the About page states the bank was established 'as a joint undertaking of Government of India, Government of Manipur and Punjab National Bank (Sponsor Bank) by contributing share capital at the ratio 50: 15: 35'. The schema's 'joint' enum explicitly covers jointly owned institutions such as RRBs. The site masthead tagline 'Scheduled Bank Owned By Government' is marketing text and does not override the tripartite shareholding. Both verifiers confirmed; no rejects.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
+  },
+  {
+   "at": "2026-12-31T11:12:20.597108+00:00",
+   "bank_id": "manipur-rural-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both the About page, which names 'Punjab National Bank (Sponsor Bank)', and the Board of Directors page, which lists 'Nominees of Punjab National Bank (Sponsor Bank), under Sec. 9(I) (d) of the Regional Rural Banks Act, 1976'. Sponsor bank named consistently on two official pages; both verifiers confirmed; no rejects.",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c8cda468",
+    "verifier_a": "verifiera-8780ab45",
+    "verifier_b": "verifierb-853ca736",
+    "reviewer": "review-4da37401"
+   },
+   "bundle": "2026-12-31-110936-batch",
+   "bundle_hashes": {
+    "scout": "0c46a738498859e03601c9519944a077a353f4c24247559b730bb8d7fc753e49",
+    "verifier-a": "12611244488e866d7cd3e2b3574750a01e70e01d6e07441a2781b8a7f40a363a",
+    "verifier-b": "4d464cf79a04898fcadcb6c09c1b50d0d80424521beb7f18d122a954115f8773",
+    "review": "e0727efe8f72449fc9a8a6b6a0fce799cfedf55b30f8b547ab2c207680e9e7cb"
+   }
   }
  ]
 }
