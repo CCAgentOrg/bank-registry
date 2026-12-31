@@ -49545,6 +49545,202 @@
     "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
     "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
    }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the active-insured-banks list (page links the workbook '21.12.2026-updated-list-of-active-insured-banks.xlsx') carries the entry 'Vidyasagar Central Co-Op. Bank Ltd.,' (city/state column blank, so identity rests on the exact name plus the bank's own site), and the packet apex site banner states 'VCCB is registered with DICGC'. Both verifiers confirmed the same value with identity_ok=true; no reject. Identity tied to packet apex vidyasagarccb.bank.in and name/alias.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's own Briefs page (https://www.vidyasagarccb.bank.in/briefs/): 'Present Vidyasagar Central Co-operative Bank Ltd., Midnapore is the amalgamated form of three Co-operative Banks' and '... these three Banks amalgamated on 06.02.1965 and named as the Midnapore Khelar balarampur Beliaberah Central Co-operative Bank Ltd.'. The exact day is published, so the YYYY-MM-DD shape is valid; the 1965 amalgamation is the birth of the present legal entity (predecessor societies date from 1905/1912/1919 and the renaming date is not published). Both verifiers confirmed.",
+   "value": "1965-02-06",
+   "requested_value": "1965-02-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched Briefs page verbatim: the three banks amalgamated on 06.02.1965 'and named as the Midnapore Khelar balarampur Beliaberah Central Co-operative Bank Ltd., Head Office at Midnapoer' — the interim name of this same entity (Scout normalised capitalisation only). The three constituent banks (Khelar Balarampur, Beliaberah, Midnapore Central) are separate predecessor societies and correctly excluded. Both verifiers confirmed.",
+   "value": [
+    "Midnapore Khelar Balarampur Beliaberah Central Co-operative Bank Ltd."
+   ],
+   "requested_value": [
+    "Midnapore Khelar Balarampur Beliaberah Central Co-operative Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.vidyasagarccb.bank.in/ ('Address Choto Bazar Main Road, Midnapore, Paschim Medinipur, WB') and https://www.vidyasagarccb.bank.in/functions-developments/ ('The Registered Office of this Bank is at Midnapore Town, the Sadar Town of the Paschim Medinipur District.'). Midnapore, Paschim Medinipur district, West Bengal is the city-and-state form. Both verifiers confirmed.",
+   "value": "Midnapore, West Bengal",
+   "requested_value": "Midnapore, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched site footer/title on vidyasagarccb.bank.in (and the Bengali header 'বিদ্যাসাগর কেন্দ্রীয় সমবায় ব্যাংক লিঃ., মেদিনীপুর') plus the DICGC insured-banks entry 'Vidyasagar Central Co-Op. Bank Ltd.,' (DICGC abbreviates Co-Op.). Name matches the packet name and alias 'VIDYASAGAR CENTRAL COOPERATIVE BANK LTD MIDNAPORE'. Both verifiers confirmed.",
+   "value": "Vidyasagar Central Co-operative Bank Ltd.",
+   "requested_value": "Vidyasagar Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.vidyasagarccb.bank.in/board-members/ myself: 'General Manager: Md Idrish Ali Gazi (Jt.Registrar of Co-operative Societies)' and the card caption 'General Manager MD IDRISH ALI GAZI'. The bank publishes no MD/CEO title; the General Manager (a Joint Registrar of Co-operative Societies) is its executive head, which is what the field covers (office-holder only). Page fetched live 2026-12-31. Both verifiers confirmed.",
+   "value": "Md Idrish Ali Gazi",
+   "requested_value": "Md Idrish Ali Gazi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Briefs page ('... is the amalgamated form of three Co-operative Banks') and the archived Co-operation Department, Government of West Bengal page listing 'Vidyasagar Central Co-operative Bank Ltd., Midnapore is one of the largest Co-operative Banks in West Bengal' among West Bengal DCCBs. Registered co-operative bank, so the enum value 'cooperative' is right. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
+  },
+  {
+   "at": "2026-12-31T23:26:47.023468+00:00",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the cited pages: the bank's Notice for Concurrent Audit (Memo B&D/221, 16/01/2019) requires auditors 'well conversant with BR Act, RBI & NABARD directives, WBCS Act & Rules', the Briefs page gives Bengal co-operative registration numbers for the constituent societies, the board page shows the General Manager is a Jt. Registrar of Co-operative Societies, and the archived Co-operation Department (Govt of West Bengal) page lists this bank among West Bengal DCCBs governed by the West Bengal Co-operative Societies Act, 2006. The registering authority under that Act is the Registrar of Co-operative Societies, Government of West Bengal — the value is the statutory derivation from these fetched facts rather than a verbatim phrase on any page; both verifiers confirmed with the same reasoning and neither rejected.",
+   "value": "Registrar of Co-operative Societies, Government of West Bengal",
+   "requested_value": "Registrar of Co-operative Societies, Government of West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6a78adb",
+    "verifier_a": "verifiera-c5dab592",
+    "verifier_b": "verifierb-d2bec330",
+    "reviewer": "review-e218c3df"
+   },
+   "bundle": "2026-12-31-231902-batch",
+   "bundle_hashes": {
+    "scout": "d4d6f292278ff3014b1963d97295cddf52c9b3f18bc8a8968573ab8c7ca7f362",
+    "verifier-a": "9e373c2919d6cb7e2d766c217007daa6f58e8f8916aa7c2970618879c9671158",
+    "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
+    "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
+   }
   }
  ]
 }
