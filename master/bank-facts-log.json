@@ -44043,6 +44043,198 @@
     "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
     "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
    }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page header reads 'This List has been updated as on December 21, 2026' and the insured-banks listing contains 'Sikar Kendriya Sahakari Bank Ltd.,' (distinct from the namesake 'Sikar Urban Co-Op. Bank Ltd.,,Sikar,Rajasthan' entry). Both verifiers confirmed the same value and identity_ok=true; identity tied by packet name/alias, apex ccbsikar.bank.in and DICGC's co-operative-bank listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ccbsikar.bank.in/Contact_Us.htm and the site footer myself: 'The Sikar Kendriya Sahakari Bank Ltd., Sikar .' is the registered form used on the bank's own site, and the DICGC list carries 'Sikar Kendriya Sahakari Bank Ltd.,'. The page titles 'Central Co-Operative Bank Of Sikar' and the contact-line 'The Sikar Central Cooperative Bank' are English renderings, not a different legal form. Both verifiers confirmed.",
+   "value": "The Sikar Kendriya Sahakari Bank Ltd.",
+   "requested_value": "The Sikar Kendriya Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ccbsikar.bank.in/RBI%20Licance.htm myself: 'RPCD (JPR) CO. OP. -13) पंजीयन संख्या 566 B, दिनांक - 23.07.1951'; ccbsikar.bank.in/About_CCB_Sikar.htm states formation in 1951 with registration number 566 वी and '71 वर्षों' of progress (~2022). Both verifiers confirmed and both flagged the homepage blurb 'वर्ष 1958 में स्थापित ... गत 53 वर्षो में', which I also fetched: that block is demonstrably stale (53 years from 1958 implies ~2011, and the same homepage carries 'w.e.f. 18/12/2020' rate text), so it is stale marketing copy rather than a competing record; the specific registration number + date on the licence page is the stronger documentary anchor. Note recorded for the audit log.",
+   "value": "1951-07-23",
+   "requested_value": "1951-07-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ccbsikar.bank.in/Contact_Us.htm myself: 'Address: The Sikar Central Cooperative Bank, Sikar (Raj.) (H.O.) Basant Vihar, Sikar-332001'; the same host is the packet apex ccbsikar.bank.in. Both verifiers confirmed the same value.",
+   "value": "Sikar, Rajasthan",
+   "requested_value": "Sikar, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ccbsikar.bank.in/MD_Message.htm myself: the live MD's Message page signs 'श्री योगेश शर्मा प्रबंध निदेशक' (Shri Yogesh Sharma, Managing Director). Both verifiers confirmed the same value with identity_ok=true; no verifier rejected. Caveat recorded: the page is undated and its body cites PACS figures '31 मार्च 2023 के आधार पर', so currency rests on the live official site as accessed 2026-12-31 (the site is maintained: it carries a 2023-24 Balance Sheet link); the separate Administrator Message page names only the office 'Administrator — District Collector' and no competing MD, and a Dec 2026 press item on Rajasthan DCCBs still refers to DCCB managing directors. Fact stays on the field's 365-day TTL for re-check at review_after.",
+   "value": "Yogesh Sharma",
+   "requested_value": "Yogesh Sharma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ccbsikar.bank.in/About_CCB_Sikar.htm myself: it describes 'सीकर केन्द्रीय सहकारी बैंक लि.' formed as a co-operative society (registration number 566), and the DICGC insured-banks register lists it among co-operative banks; packet category is dccb. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched ccbsikar.bank.in/RBI%20Licance.htm myself: 'पंजीयन संख्या 566 B, दिनांक - 23.07.1951'; the About page renders the same number as '566 वी', a Hindi transliteration of the same registration number. Both verifiers confirmed the same value.",
+   "value": "566 B",
+   "requested_value": "566 B",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
+  },
+  {
+   "at": "2026-12-31T17:22:02.530716+00:00",
+   "bank_id": "sikar-kendriya-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No fetched source names the Registrar of Co-operative Societies, Rajasthan as this bank's registering authority. I fetched ccbsikar.bank.in/About_CCB_Sikar.htm myself: it says only that the society was formed in 1951 'राज्य सरकार द्वारा' (by the state government) with registration number 566 — the Registrar is not named. my direct fetch of rajsahakar.rajasthan.gov.in timed out, so the Rajasthan registrar page could not be checked. Verifier A confirmed by inference from Rajasthan co-operative law (its own notes flag this); Verifier B abstained for the same gap (abstain is not disagreement, but nothing supports the exact string). The value is a standard characterisation, not a sourced fact about this bank — needs a primary state co-operative department/registration record; hold for a fresh bundle or human resolution.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-9307b159",
+    "verifier_a": "verifiera-bbde5d0a",
+    "verifier_b": "verifierb-978fe877",
+    "reviewer": "review-4d9432e6"
+   },
+   "bundle": "2026-12-31-171554-batch",
+   "bundle_hashes": {
+    "scout": "9abd6ee2aa532dc1234b990db8a0d889f9cd7311e42d24247aaf55853beff349",
+    "verifier-a": "0c5fc805bbe5e5bd63a3134b3a738aabcc6ca9ab9535f841fa79a68b303421ab",
+    "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
+    "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
+   }
   }
  ]
 }
