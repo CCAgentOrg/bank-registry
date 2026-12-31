@@ -36485,6 +36485,150 @@
     "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
     "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
    }
+  },
+  {
+   "at": "2026-12-31T11:09:31.414101+00:00",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page states 'updated as on December 21, 2026' and the active insured-banks table lists 'Malda District Central Co-Op. Bank Ltd.,' between Malappuram DCCB and Malegaon Merchants; the namesake 'Malad Sahakari Bank Ltd., Mumbai' is a separate entry. Identity ties to packet name, category dccb and WBSCB listing. Both verifiers confirmed the same boolean.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4abb1e90",
+    "verifier_a": "verifiera-3e063550",
+    "verifier_b": "verifierb-49ff2ba8",
+    "reviewer": "review-e73ec7fc"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "106ba0c2401fdbb53e0401d1f041e2ddc3da2d42818f8b593f7121e24c4df9ef",
+    "verifier-a": "bfb3878f3f1b979c1401e7c7e2ac75a1f2d5734f44981179ec151959e6032b6b",
+    "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
+    "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
+   }
+  },
+  {
+   "at": "2026-12-31T11:09:31.414101+00:00",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://maldadccb.bank.in/Content.aspx?id=aboutus (packet apex, footer '© Malda District Central Co-operative Bank Ltd.'): 'Founded in 1916, MDCCB Bank is a renowned co-operative bank and a Government of West Bengal Partnered bank', and the same page says 'We are in the Service of Community since 1916.' Year-only precision matches date_year; no exact day is published. Both verifiers confirmed 1916.",
+   "value": "1916",
+   "requested_value": "1916",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4abb1e90",
+    "verifier_a": "verifiera-3e063550",
+    "verifier_b": "verifierb-49ff2ba8",
+    "reviewer": "review-e73ec7fc"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "106ba0c2401fdbb53e0401d1f041e2ddc3da2d42818f8b593f7121e24c4df9ef",
+    "verifier-a": "bfb3878f3f1b979c1401e7c7e2ac75a1f2d5734f44981179ec151959e6032b6b",
+    "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
+    "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
+   }
+  },
+  {
+   "at": "2026-12-31T11:09:31.414101+00:00",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states 'Headquartered in Malda, the Bank has 16 Branches spread all over District.'; the bank's Contact page gives 'Head Office (Sarju Prasad Road,Malda-732101)'; the WBSCB central co-operative banks page (fetched) lists row 10 'Malda District Central Co-Operative Bank Ltd. ... Sarju Prasad Road, P.O. & Dist: Malda-732101' under West Bengal. City is verbatim; state West Bengal follows from the West Bengal district and West Bengal State Co-operative Bank listing. Both verifiers confirmed the same value.",
+   "value": "Malda, West Bengal",
+   "requested_value": "Malda, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4abb1e90",
+    "verifier_a": "verifiera-3e063550",
+    "verifier_b": "verifierb-49ff2ba8",
+    "reviewer": "review-e73ec7fc"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "106ba0c2401fdbb53e0401d1f041e2ddc3da2d42818f8b593f7121e24c4df9ef",
+    "verifier-a": "bfb3878f3f1b979c1401e7c7e2ac75a1f2d5734f44981179ec151959e6032b6b",
+    "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
+    "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
+   }
+  },
+  {
+   "at": "2026-12-31T11:09:31.414101+00:00",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site footer reads '© Malda District Central Co-operative Bank Ltd. 2021. All rights reserved'; the WBSCB central co-operative banks list carries 'Malda District Central Co-Operative Bank Ltd.'; DICGC lists 'Malda District Central Co-Op. Bank Ltd.' (hyphenation/case variants only). The site masthead short form 'Malda District Central Coop Bank Ltd' is a branding variant. Both verifiers confirmed this legal name.",
+   "value": "Malda District Central Co-operative Bank Ltd.",
+   "requested_value": "Malda District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4abb1e90",
+    "verifier_a": "verifiera-3e063550",
+    "verifier_b": "verifierb-49ff2ba8",
+    "reviewer": "review-e73ec7fc"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "106ba0c2401fdbb53e0401d1f041e2ddc3da2d42818f8b593f7121e24c4df9ef",
+    "verifier-a": "bfb3878f3f1b979c1401e7c7e2ac75a1f2d5734f44981179ec151959e6032b6b",
+    "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
+    "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
+   }
+  },
+  {
+   "at": "2026-12-31T11:09:31.414101+00:00",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's about page describes it as 'a renowned co-operative bank' and the WBSCB page lists it among the central co-operative banks of West Bengal; 'Government of West Bengal Partnered bank' indicates partnership, not government ownership. Enum value 'cooperative' is directly supported. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4abb1e90",
+    "verifier_a": "verifiera-3e063550",
+    "verifier_b": "verifierb-49ff2ba8",
+    "reviewer": "review-e73ec7fc"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "106ba0c2401fdbb53e0401d1f041e2ddc3da2d42818f8b593f7121e24c4df9ef",
+    "verifier-a": "bfb3878f3f1b979c1401e7c7e2ac75a1f2d5734f44981179ec151959e6032b6b",
+    "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
+    "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
+   }
+  },
+  {
+   "at": "2026-12-31T11:09:31.414101+00:00",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B abstained on the ground that the only cited excerpt comes from the Salary Earner's Co-operative Societies loan policy page and concerns SECS registration ('SECS should be registered under West Bengal Co-operative Societies Act 2006'), not the bank's own registration authority. I re-fetched the about, SECS and contact pages: none contains 'Registrar', 'Regd' or a registration number for the bank, and the WBSCB list page does not name a registrar; the value is statute-derived inference (WB Co-operative Societies Act, 2006), not a fetched statement about this bank. Charter rule: hold when no source supports the exact value. A fresh bundle should obtain the West Bengal Registrar of Co-operative Societies / cooperation department record (cooperation.wb.gov.in was unreachable in both verifier runs).",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-4abb1e90",
+    "verifier_a": "verifiera-3e063550",
+    "verifier_b": "verifierb-49ff2ba8",
+    "reviewer": "review-e73ec7fc"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "106ba0c2401fdbb53e0401d1f041e2ddc3da2d42818f8b593f7121e24c4df9ef",
+    "verifier-a": "bfb3878f3f1b979c1401e7c7e2ac75a1f2d5734f44981179ec151959e6032b6b",
+    "verifier-b": "cfaa2cb28d38a95d8ad1b53f81207f88c9a59341bb869fbc5d140c17c0cae47c",
+    "review": "ec33ad94057de29b48f065f4858946d72d86264d00ebca84743f821142e0f744"
+   }
   }
  ]
 }
