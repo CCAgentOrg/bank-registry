@@ -32379,6 +32379,174 @@
     "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
     "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
    }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://dicgc.org.in/insured-banks this run ('This List has been updated as on December 21, 2026'); the list contains exactly one Shahdol entry, 'Shahdol Central Co-Operative Bank Ltd.,', in the co-operative banks section. That inverted form ('<District> Central Co-Operative Bank Ltd.') is how DICGC renders district central co-operative banks (e.g. Ajmer, Alwar, Barmer, Udaipur Central Co-Operative Bank Ltd.), and the bank's own site (apex dccbshahdol.bank.in) identifies it as 'District Cooperative Central Bank, Shahdol (M.P.)' with registration no. 71 dated 06-02-1962 and RBI licence RPCD 51/2011-12, so the identity ties to the packet anchor dccbshahdol.bank.in. Both verifiers confirmed with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbshahdol.bank.in/privacy_policy this run: header 'Registration No : 71    Date : 06-02-1962' and text '...District Cooperative Central Bank , Shahdol was established on 06-02-1962...whose registration number is: 71.' Home page (https://dccbshahdol.bank.in/) likewise states '...शहडोल की स्थापना 06-02-1962 को हुई थी जिसका पंजीयन क्रमांक : 71 है।' Exact date published, so YYYY-MM-DD is correct. Both verifiers confirmed.",
+   "value": "1962-02-06",
+   "requested_value": "1962-02-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched contact page this run: 'जिला सहकारी केन्द्रीय बैंक मर्यादित, गंज रोड, न्यू सब्जी मंडी, गांधी चौक शहडोल म॰प्र॰ 484001'; privacy policy gives the same address ('Ganj Road, New Sabzi Mandi, Gandhi Chowk Shahdol M.P. 484001 India'), naming the General Manager as the correspondent. Head office city and state are Shahdol, Madhya Pradesh. Both verifiers confirmed.",
+   "value": "Shahdol, Madhya Pradesh",
+   "requested_value": "Shahdol, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched home page this run shows the registered name in Devanagari: 'जिला सहकारी केन्द्रीय बैंक मर्यादित,शहडोल(म.प्र)' with '(पंजीयन क्रमांक : 71    दिनांक : 06-02-1962)'; the claimed value is its standard transliteration and matches the packet alias 'JILA SAHAKARI KENDRIYA BANK MARYADIT SHAHDOL'. The site's English rendering, 'District Cooperative Central Bank, Shahdol', appears on the privacy policy. Both verifiers confirmed.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Shahdol",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Shahdol",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own pages fetched this run describe a district central co-operative bank registered as a co-operative society under registration no. 71 dated 06-02-1962, and DICGC's insured-banks list carries it in the co-operative banks section. Ownership enum value 'cooperative' is directly supported. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the FAOLEX/UNEP-LEAP record of the Madhya Pradesh Cooperative Societies Act, 1960 (Act No. 17 of 1961) this run; its abstract states verbatim that 'The Act empowers the State Government to appoint a person to be the Registrar of Cooperative Societies for the registration, supervision, assistance, counsel and control of registered societies.' Combined with the bank's own site showing a Madhya Pradesh co-operative society registered as no. 71 dated 06-02-1962, the statutory registering authority for this bank is the Registrar of Cooperative Societies, Madhya Pradesh. Value is derived from the statute rather than a certificate naming the issuing district office; both verifiers confirmed on the same basis and no source contradicts it.",
+   "value": "Registrar of Cooperative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
+  },
+  {
+   "at": "2026-12-31T00:13:37.875328+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Home page fetched this run: '(पंजीयन क्रमांक : 71    दिनांक : 06-02-1962)'; privacy policy fetched this run: 'Registration No : 71    Date : 06-02-1962'. Both official pages agree. Both verifiers confirmed.",
+   "value": "71",
+   "requested_value": "71",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d26373fe",
+    "verifier_a": "verifiera-cac40981",
+    "verifier_b": "verifierb-b6441835",
+    "reviewer": "review-7259effc"
+   },
+   "bundle": "2026-12-31-000937-batch",
+   "bundle_hashes": {
+    "scout": "ef8c25ebcb7f61f1e06bdc94ad72ec912d12691e558489ee254e6502dcae1125",
+    "verifier-a": "5c4401ec1787533008024ad18d306118f94486c57b51bf96b47d59ac1115f8a3",
+    "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
+    "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
+   }
   }
  ]
 }
