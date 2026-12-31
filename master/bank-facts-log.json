@@ -43343,6 +43343,198 @@
     "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
     "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
    }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbsasaram.bank.in/about directly; it states 'The Sasaram Bhabhua Central Co-Operative Bank Ltd. is a trusted financial institution...' and the site is tied to packet apex dccbsasaram.bank.in and IFSC prefix TSBX. Both verifiers confirmed with identity_ok=true.",
+   "value": "The Sasaram Bhabhua Central Co-Operative Bank Ltd.",
+   "requested_value": "The Sasaram Bhabhua Central Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's /about page publishes 'Bank Reg No:-24 SA 1960' (inspected directly), and the NCD DCCB list entry fetched at https://ncdc-stqc.php-staging.com/dccb-list gives '01 Apr 1960' with matching KARGHAR MORE SASARAM ROHTAS address. Both verifiers confirmed; 1960 is the supported year value.",
+   "value": "1960",
+   "requested_value": "1960",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about branch table lists head office '0001 SASARAM KARGHAR MORE SASARAM ROHTAS BIHAR 821115' and site header/footer states 'Sasaram, Bihar, India'. Both verifiers confirmed with identity_ok=true.",
+   "value": "Sasaram, Bihar",
+   "requested_value": "Sasaram, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbsasaram.bank.in/founder directly; the Board of Director page lists 'Arvind Kumar Paswan Managing Director'. Public office-holder only. Both verifiers confirmed.",
+   "value": "Arvind Kumar Paswan",
+   "requested_value": "Arvind Kumar Paswan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's /about page describes a cooperative banking institution; fetched Patna High Court judgment states the bank is 'constituted in terms of the provisions of the Bihar Cooperative Societies Act, 1935'. DCCB category and both verifier confirms support the cooperative enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about page states 'Bank Reg No:-24 SA 1960, RBI Licence No:-RPCD.DCCB/Pat-16/2011-12', and the same number appears in the site ticker/footer. Both verifiers confirmed.",
+   "value": "24 SA 1960",
+   "requested_value": "24 SA 1960",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Patna High Court judgment (CWJC/5023/1997) concerns this bank, states it is constituted under the Bihar Cooperative Societies Act, 1935, names 'THE REGISTRAR, COOPERATIVE SOCIETIES, BIHAR, PATNA' as a respondent, and notes appointment approval of the Registrar, Cooperative Societies was required. Combined with the bank's own published registration number, this supports the value; both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Bihar",
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
+  },
+  {
+   "at": "2026-12-31T16:25:25.914317+00:00",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks directly; the page (updated December 21, 2026) lists 'Sasaram Bhabhua Central Co-Operative' among insured banks in the alphabetical S section. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6f11b75f",
+    "verifier_a": "verifiera-248b0e3f",
+    "verifier_b": "verifierb-937c3190",
+    "reviewer": "review-d9535e01"
+   },
+   "bundle": "2026-12-31-162130-batch",
+   "bundle_hashes": {
+    "scout": "a97cf1d983af9c5dccc4420ddd7a55c629296b06f905070adfc68d1d034d1b9f",
+    "verifier-a": "400ada5bcb49152a00e6987e00d3b16956efc516440d0623daed0796243af458",
+    "verifier-b": "06e30288df075760a1bf8c81f4d7f31379a6c42788239d0fc10fd7fe410c22d6",
+    "review": "9d2fbdacd30677271768f9bb18e428749b5f2a0e1308473d71244ba90d1906f1"
+   }
   }
  ]
 }
