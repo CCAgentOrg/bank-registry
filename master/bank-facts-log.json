@@ -41845,6 +41845,174 @@
     "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
     "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
    }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks directly: page states 'This List has been updated as on December 21, 2026' and lists 'Punjab Gramin Bank Kapurthala' among insured banks. Identity tied by name, Kapurthala HQ and packet apex pgb.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. I fetched https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11985&Mode=0 (RBI notification dated 21 July 2020): 'Notification no. S.O. 6255 (E) dated December 21, 2018, amalgamated Punjab Gramin Bank, Malwa Gramin Bank and Sutlej Gramin Bank ... into a single Regional Rural Bank, which shall be called as Punjab Gramin Bank ... with its head office at Kapurthala, with effect from January 1, 2019'. The archived official bank-profile page agrees: 'came into existence in Punjab State with w.e.f 01-01-2019'. Pre-2019 predecessors are amalgamated entities, not the present transferee RRB.",
+   "value": "2019-01-01",
+   "requested_value": "2019-01-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. My fetches: RBI notification ('with its head office at Kapurthala'); RBI press release prid=59407 ('RBI imposes monetary penalty on Punjab Gramin Bank, Kapurthala, Punjab'); archived official bank profile ('Head Office: Punjab Gramin Bank ,Markfed Road, Kapurthala, Punjab , PIN: 144601'). Kapurthala is in Punjab.",
+   "value": "Kapurthala, Punjab",
+   "requested_value": "Kapurthala, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. RBI amalgamation notification names the transferee 'Punjab Gramin Bank'; DICGC insured-banks list (fetched, as on 2026-12-21) lists 'Punjab Gramin Bank Kapurthala'; RBI penalty release names 'Punjab Gramin Bank, Kapurthala, Punjab'. No alternative registered name appears in any fetched source.",
+   "value": "Punjab Gramin Bank",
+   "requested_value": "Punjab Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. I fetched the archived official Organization Structure page https://web.archive.org/web/20251219120234/https://pgb.bank.in/about-us/organization-structure/ which lists 'Sh. Gajendar Kumar Negi Chairman Punjab Gramin Bank'. Scout's FY2025-26 annual report and RTI disclosure and Verifier B's June 2026 PNB post corroborate the same office-holder; as an RRB the head of the bank is designated Chairman. Live pgb.bank.in timed out from this vantage, so the archived official page was used.",
+   "value": "Gajendar Kumar Negi",
+   "requested_value": "Gajendar Kumar Negi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. India Code RRB Act 1976 s.6 sets issued capital at 50% Central Government, 15% State Government, 35% sponsor bank, and the packet schema's enum help explicitly places 'jointly owned institutions such as RRBs' under joint. Official pages confirm this is an RRB with PNB as sponsor; no source contradicts.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
+  },
+  {
+   "at": "2026-12-31T15:36:01.203095+00:00",
+   "bank_id": "punjab-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No verifier rejected; both verifiers confirmed. My fetch of the archived official bank profile states 'Punjab Gramin Bank is one of the leading Regional Rural Bank in India having Punjab National Bank, one of the premier banks in India as its Sponsor bank'; the RBI amalgamation notification ties the 2019 transferee entity to the same Head Office at Kapurthala, and Verifier B's PNB/PNB corporate disclosures name PNB as sponsor of the post-2019 entity. PNB's IFSC prefix PUNB0PGB003 on the official site is consistent.",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2a4214f9",
+    "verifier_a": "verifiera-79371ea9",
+    "verifier_b": "verifierb-672a6361",
+    "reviewer": "review-58854a1a"
+   },
+   "bundle": "2026-12-31-150714-batch",
+   "bundle_hashes": {
+    "scout": "642c0e844b6c85f83b1169a42fa8f4ccdc0f7b6e8310cdcb4376e80bb870382c",
+    "verifier-a": "bc9c3152d5833e1f35c505431954bfce6d060cac921ee92752d4839646a675b3",
+    "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
+    "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
+   }
   }
  ]
 }
