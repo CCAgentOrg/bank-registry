@@ -40131,6 +40131,150 @@
     "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
     "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
    }
+  },
+  {
+   "at": "2026-12-31T14:06:15.422130+00:00",
+   "bank_id": "panchmahal-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://pdc.bank.in/about: the page <title> is exactly 'The Panchmahal District Co-Operative Bank Limited' and the footer reads 'Copyright The Panchmahal District Co-Operative Bank Ltd'. Same site prints IFSC GSCB0PDC001 and H.O. at Godhra, tying the page to the packet apex pdc.bank.in, name and DCCB category. Both verifiers confirmed the same value; no conflict.",
+   "value": "The Panchmahal District Co-Operative Bank Limited",
+   "requested_value": "The Panchmahal District Co-Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f78e47a",
+    "verifier_a": "verifiera-16b87cbe",
+    "verifier_b": "verifierb-8b738149",
+    "reviewer": "review-11077612"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "cb4cf2149c5528d6b722de0003b421332466fb72f3ccfe3f8b2e6805d4ca5111",
+    "verifier-a": "19cab1653720f56c71b8678d26272e810b69df13119aea6eed890bfc5ce3ac51",
+    "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
+    "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
+   }
+  },
+  {
+   "at": "2026-12-31T14:06:15.422130+00:00",
+   "bank_id": "panchmahal-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://pdc.bank.in/contact: 'H.O. Address GANDHI CHOWK, OPP. CHURCH , GODHRA, DIST PANCHMAHAL 389001 GUJARAT, INDIA.' Same address in site-wide footer and on /about. Verifier B's GSC Bank DCCB table gives the same city/state with a different street line (Prabha Road); city and state agree, and the field asks for city and state only. Both verifiers confirmed.",
+   "value": "Godhra, Gujarat",
+   "requested_value": "Godhra, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f78e47a",
+    "verifier_a": "verifiera-16b87cbe",
+    "verifier_b": "verifierb-8b738149",
+    "reviewer": "review-11077612"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "cb4cf2149c5528d6b722de0003b421332466fb72f3ccfe3f8b2e6805d4ca5111",
+    "verifier-a": "19cab1653720f56c71b8678d26272e810b69df13119aea6eed890bfc5ce3ac51",
+    "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
+    "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
+   }
+  },
+  {
+   "at": "2026-12-31T14:06:15.422130+00:00",
+   "bank_id": "panchmahal-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://pdc.bank.in/page/19: 'બેંકની સ્થાપના સને ૧૯૫૫ માં થઈ હતી ત્યારથી સને ૨૦૨૩ સુધી એટલે કે ૬૮ વર્ષમાં' — the bank was established in 1955 and 1955–2023 is 68 years, internally consistent. No day/month published, so year precision matches the date_year schema. Both verifiers confirmed.",
+   "value": "1955",
+   "requested_value": "1955",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f78e47a",
+    "verifier_a": "verifiera-16b87cbe",
+    "verifier_b": "verifierb-8b738149",
+    "reviewer": "review-11077612"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "cb4cf2149c5528d6b722de0003b421332466fb72f3ccfe3f8b2e6805d4ca5111",
+    "verifier-a": "19cab1653720f56c71b8678d26272e810b69df13119aea6eed890bfc5ce3ac51",
+    "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
+    "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
+   }
+  },
+  {
+   "at": "2026-12-31T14:06:15.422130+00:00",
+   "bank_id": "panchmahal-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer independently checked the regulator: https://www.dicgc.org.in/insured-banks ('List has been updated as on December 21, 2026', linked file 21.12.2026-updated-list-of-active-insured-banks.xlsx) lists 'Panchmahals District Co-Op. Bank Ltd'; the bank's own footer on /about, /contact, /bod and /page/19 states 'DICGC Assurance The Panchmahal District Co-Operative Bank Ltd is registered with DICGC.' Both verifiers confirmed true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f78e47a",
+    "verifier_a": "verifiera-16b87cbe",
+    "verifier_b": "verifierb-8b738149",
+    "reviewer": "review-11077612"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "cb4cf2149c5528d6b722de0003b421332466fb72f3ccfe3f8b2e6805d4ca5111",
+    "verifier-a": "19cab1653720f56c71b8678d26272e810b69df13119aea6eed890bfc5ce3ac51",
+    "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
+    "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
+   }
+  },
+  {
+   "at": "2026-12-31T14:06:15.422130+00:00",
+   "bank_id": "panchmahal-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://pdc.bank.in/page/19: 'રીઝર્વ બેંકનું લાયસન્સ ધરાવતી સહકારી માળખાની ટોચની બેંક છે' (an RBI-licensed apex bank of the co-operative structure); registered name is a co-operative society bank, the About page refers to shareholders, and the bank appears in GSC Bank's Gujarat DCCB list and DICGC's insured list. Fits the 'cooperative' enum. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f78e47a",
+    "verifier_a": "verifiera-16b87cbe",
+    "verifier_b": "verifierb-8b738149",
+    "reviewer": "review-11077612"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "cb4cf2149c5528d6b722de0003b421332466fb72f3ccfe3f8b2e6805d4ca5111",
+    "verifier-a": "19cab1653720f56c71b8678d26272e810b69df13119aea6eed890bfc5ce3ac51",
+    "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
+    "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
+   }
+  },
+  {
+   "at": "2026-12-31T14:06:15.422130+00:00",
+   "bank_id": "panchmahal-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://pdc.bank.in/bod: after the list of directors the page reads 'શ્રી રશેષ પી. શાહ ચીફ એકઝીક્યુટિવ ઓફિસર' — Shri Rashesh P. Shah, Chief Executive Officer, distinct from the Chairman (Shri Jethabhai Ghelabhai Ahir). Chief executive falls inside the md_ceo field help. Value is a transliteration of the Gujarati primary text; both verifiers used the identical spelling and confirmed. Page carries no publication date; treated as current as of access date.",
+   "value": "Rashesh P. Shah",
+   "requested_value": "Rashesh P. Shah",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f78e47a",
+    "verifier_a": "verifiera-16b87cbe",
+    "verifier_b": "verifierb-8b738149",
+    "reviewer": "review-11077612"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "cb4cf2149c5528d6b722de0003b421332466fb72f3ccfe3f8b2e6805d4ca5111",
+    "verifier-a": "19cab1653720f56c71b8678d26272e810b69df13119aea6eed890bfc5ce3ac51",
+    "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
+    "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
+   }
   }
  ]
 }
