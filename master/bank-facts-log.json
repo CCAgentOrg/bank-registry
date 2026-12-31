@@ -47655,6 +47655,202 @@
     "verifier-b": "985aebd34a609f9c339223ff50c0f1b83f9b3dfffb44b92e162dd6132c9dc261",
     "review": "383b561b3c850dbcdb03248227e4e1851c600e24fc4b8fbf1bac557f23411532"
    }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both DICGC lists myself on 2026-12-31: 'List of De-Registered Banks' (page states updated 2026-08-12) contains 'The Thrissur District Co-Operative Bank Ltd.', and 'List of Insured Banks' (updated 2026-12-21) lists 'Kerala State Co-Operative Bank Ltd' and Thrissur-area urban co-op banks but not this DCCB. kerala.bank.in/history.php confirms the 13 DCCBs merged into Kerala Bank from 2019-11-29. Both verifiers confirm; identity tied by name, category dccb and the archived official site IFSC IBKL0269TDC/THRS0000001. Note: verifier notes gave 2026-12-21 as the de-registered page date; the de-registered page reads 2026-08-12 and the insured page 2026-12-21 — date slip only, substance unchanged.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the archived official About Us page (Wayback 2019-08-20, thrissurdcb.com) states 'The Thrissur district cooperative bank ltd, no 60 was registered at the Cochin central cooperative bank ltd.,on 29-06-1918'. Exact registration date is published, so YYYY-MM-DD is appropriate; the 'started functioning on 19-1918' typo is not part of the value. Both verifiers confirm the same date and anchor the page to the packet entity via society No. 60 and IFSC IBKL0269TDC/THRS0000001.",
+   "value": "1918-06-29",
+   "requested_value": "1918-06-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the same archived About Us page gives the sequence: in 1954 'the Cochin central cooperative bank was affiliated as district cooperative bank' and 'Later, in 1961 the area of operation of the bank was restricted to Thrissur revenue district and the bank was renamed as Thrissur District Cooperative Bank Limited' — i.e. this bank was previously the Cochin Central Co-operative Bank. Both verifiers confirm the same value; hyphenation normalised from the page's 'Cochin central cooperative bank'.",
+   "value": [
+    "Cochin Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "Cochin Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the archived official About Us page: 'Now the bank functions with its registered office at Thrissur' and the building 'SAHAKARANA SATHABDHI MANDHIRAM' at Kovilakathumpadam, Thrissur. Thrissur is in Kerala, and the packet anchors the entity to that domain. Both verifiers confirm.",
+   "value": "Thrissur, Kerala",
+   "requested_value": "Thrissur, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's de-registered list ('The Thrissur District Co-Operative Bank Ltd.') and the Government of Kerala rules text on Legitquest ('(22) Thrissur District Co-operative Bank Ltd. No. 60'); the archived official site styles it 'Thrissur District Cooperative Bank Limited'. The Scout value matches the register style with only DICGC's 'Co-Operative' capitalisation differing; not a contradiction. Both verifiers confirm.",
+   "value": "The Thrissur District Co-operative Bank Ltd",
+   "requested_value": "The Thrissur District Co-operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of kerala.bank.in/history.php shows the District Co-operative Banks were amalgamated based on resolutions of their General Bodies under section 14A of the Kerala Co-operative Societies Act, and the archived official page states the bank was registered as 'no 60' co-operative bank. A DCCB is a co-operative society; the enum value is cooperative. Both verifiers confirm, neither relied on the LinkedIn source.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of kerala.bank.in/history.php shows 'The Registrar of Co-operative Societies has approved the resolution passed by 13 District Co-operative Banks ... and issued order for amalgamation'; verifiers also cite cooperation.kerala.gov.in for the Kerala Registrar's office in Thiruvananthapuram. Value reflects the Kerala authority; the 1918 registration sat in the Cochin state system, which the two verifiers noted but did not treat as a contradiction. Both confirm.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
+  },
+  {
+   "at": "2026-12-31T22:17:05.078912+00:00",
+   "bank_id": "thrissur-district-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Legitquest Kerala government rules text ('Thrissur District Co-operative Bank Ltd. No. 60') and the archived official site ('no 60'). Two independent sources agree on 60; both verifiers confirm.",
+   "value": "60",
+   "requested_value": "60",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f3dfd346",
+    "verifier_a": "verifiera-8b54afc0",
+    "verifier_b": "verifierb-1a39598c",
+    "reviewer": "review-4a33117b"
+   },
+   "bundle": "2026-12-31-221122-batch",
+   "bundle_hashes": {
+    "scout": "ab73105b4358e34d4de66fecb6b220f63d02c1ce553c741bbe1794376551845b",
+    "verifier-a": "25b1f850d98cbf1f4fc6edb1041410c9c34b527927682a40b446c34bdc6c047f",
+    "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
+    "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
+   }
   }
  ]
 }
