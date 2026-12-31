@@ -33123,6 +33123,174 @@
     "verifier-b": "c2643564803b633329369c73b86cbfeebc34fd96437e25a1b5b0a1633aa339c0",
     "review": "d76fdc2ed150fed10c5ded8d710819266d2a0daa4e685547b1c87c0f3b07a907"
    }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by apex dccbjabalpur.bank.in (page self-identifies as जिला सहकारी केन्द्रीय बैंक मर्यादित, जबलपुर (म.प्र), email domain dccbjabalpur.in/bank.in, DCCB category, IFSC prefix JKDX). Reviewer re-fetched https://www.dicgc.org.in/insured-banks (header 'This List has been updated as on December 21, 2026') and located the entry 'Jilla Sah. Kendriya Bank Mydt., (Jabalpur)' in the active 'List of Insured Banks'. Both verifiers confirmed the same value; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://dccbjabalpur.bank.in/ — 'जिला सहकारी केंद्रीय बैंक मर्यादित, जबलपुर ... की स्थापना 20-06-1907 को हुई थी जिसका पंजीयन क्रमांक : 8 दिनांक 20.06.1907 है' — and https://dccbjabalpur.bank.in/privacy_policy.html — 'Registration No. 8 Establishment - 20/06/1907'. Exact day published, so YYYY-MM-DD precision is appropriate. Both verifiers confirmed.",
+   "value": "1907-06-20",
+   "requested_value": "1907-06-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://dccbjabalpur.bank.in/contact.html: 'जिला सहकारी केन्द्रीय बैंक मर्यादित, 847,सहकारी सदन - राइट टाउन जबलपुर (म.प्र.) - 482002', and home page states 'बैंक का कार्यक्षेत्र संपूर्ण जबलपुर एवं कटनी जिला'. City and state unambiguous despite minor street-locality variation in the English privacy page (Civil lines). Both verifiers confirmed.",
+   "value": "Jabalpur, Madhya Pradesh",
+   "requested_value": "Jabalpur, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI press release 2021-2022/1369 (https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=52745, 16 Dec 2021): 'monetary penalty of ₹1.00 lakh ... on Jila Sahakari Kendriya Bank Maryadit, Jabalpur (M.P.) (the bank)'; the bank's own Hindi pages carry the same name (मर्यादित = Maryadit). The English privacy page's 'District Cooperative Central Bank Limited' is a translation variant, not a contradiction. Both verifiers confirmed.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Jabalpur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Jabalpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered limited-liability co-operative society ('मर्यादित') functioning as a district central co-operative bank; DICGC entry (reviewer-fetched) lists it among co-operative banks and the RBI order (reviewer-fetched) was issued under Section 47A(1)(c) read with Section 46(4)(i) and Section 56 of the Banking Regulation Act, 1949 — the provision extending the Act to co-operative societies. Both verifiers confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched bank home page states a Madhya Pradesh state co-operative registration ('पंजीयन क्रमांक : 8 दिनांक 20.06.1907'), which under the MP Co-operative Societies Act, 1960 places registration with the state Registrar of Co-operative Societies. Verifier B cited the official Ministry of Cooperation registry (crcs.gov.in/state_registrar: 'MADHYA PRADESH Registrar Co-Operative Societies ... Arera Hills, Bhopal'); that URL was unreachable from the reviewer's vantage, as was cooperatives.mp.gov.in, so the reviewer relies on the bank's own MP registration statement plus the consistent bundle record. No verifier dissent, no conflicting value.",
+   "value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
+  },
+  {
+   "at": "2026-12-31T02:12:27.304207+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-jabalpur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched both bank pages: home page 'पंजीयन क्रमांक : 8 दिनांक 20.06.1907' and privacy page 'Registration No. 8 Establishment - 20/06/1907'. Both verifiers confirmed the same value.",
+   "value": "8",
+   "requested_value": "8",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed8373b5",
+    "verifier_a": "verifiera-2d9e513e",
+    "verifier_b": "verifierb-c5f00d88",
+    "reviewer": "review-1c3f2fe4"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "e9caf4bc6833d17beca83708c415cc7d7f4630a43d8a9c72fae616d3f799c54c",
+    "verifier-a": "5ad29e623ff729239467d2e0b214d853eb878081d89701dda634b32cd459e245",
+    "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
+    "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
+   }
   }
  ]
 }
