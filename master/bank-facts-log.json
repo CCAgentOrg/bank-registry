@@ -35921,6 +35921,202 @@
     "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
     "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
    }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks (updated 21 Dec 2026) and it carries 'Madhya Pradesh Gramin Bank' as an entry; the packet ties the bank to apex mpgb.bank.in, whose site identifies itself as this bank (footer '© 2026 Madhya Pradesh Gramin Bank'). Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of De-Registered Banks, which records both predecessors as 'Amalgamated into Madhya Pradesh Gramin Bank (estd. w.e.f. 01/05/2025)'; the fetched press report gives the same 1 May 2025 effective date for the One State One RRB amalgamation. Matches registry precedent for the other 1 May 2025 amalgamated RRBs (e.g. Jammu and Kashmir Grameen Bank). Both verifiers confirmed.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC de-registered list shows 'MADHYANCHAL GRAMIN BANK [Amalgamated into Madhya Pradesh Gramin Bank (estd. w.e.f. 01/05/2025)]', and the fetched press report names Madhyanchal Gramin Bank as the absorbed bank; the old same-name MPGB and the earlier NJGB/CMPGB absorptions are also on that list, but the Scout value is exactly supported and no more is claimed. Both verifiers confirmed.",
+   "value": [
+    "Madhyanchal Gramin Bank"
+   ],
+   "requested_value": [
+    "Madhyanchal Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official contact page (mpgb.bank.in/contactus.php), fetched in this run, states 'HEAD OFFICE : MADHYA PRADESH GRAMIN BANK ... MR - 10, Indore 452 010' with Indore STD code 0731. Press report also gives Indore. Both verifiers confirmed.",
+   "value": "Indore, Madhya Pradesh",
+   "requested_value": "Indore, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site header and footer on the fetched contact/directors pages read 'MADHYA PRADESH GRAMIN BANK' and '© 2026 Madhya Pradesh Gramin Bank'; the name also matches the DICGC insured-bank entry and the request-chapter name in DICGC's de-registered list. Both verifiers confirmed.",
+   "value": "Madhya Pradesh Gramin Bank",
+   "requested_value": "Madhya Pradesh Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official Board page (mpgb.bank.in/directors.php), fetched in this run, lists 'Shri Ramesh Chandra Behera (Chairman MPGB)' as the first and only executive office-holder; for an RRB the Chairman is the chief executive, consistent with registry treatment of other RRB Chairmen. No conflicting/named MD appears on the page. Both verifiers confirmed.",
+   "value": "Ramesh Chandra Behera",
+   "requested_value": "Ramesh Chandra Behera",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is rrb; the fetched board page shows tripartite presence (DFS Ministry of Finance Govt of India, Directorate of Institutional Finance Madhya Pradesh, Bank of India nominees, plus NABARD/RBI), and the fetched press report states RRBs are jointly owned by Centre (50%), sponsor banks (35%) and state governments (15%). Schema classifies RRBs as 'joint'. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
+  },
+  {
+   "at": "2026-12-31T08:16:24.003424+00:00",
+   "bank_id": "madhya-pradesh-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched press report names Bank of India as sponsor of the amalgamated Madhya Pradesh Gramin Bank, and the official board page I fetched lists two Bank of India nominees (Chief General Manager, Mumbai; Field General Manager, Bhopal). Both verifiers confirmed.",
+   "value": "Bank of India",
+   "requested_value": "Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f304a983",
+    "verifier_a": "verifiera-03999f2f",
+    "verifier_b": "verifierb-ea1a18ad",
+    "reviewer": "review-0649eecb"
+   },
+   "bundle": "2026-12-31-081038-batch",
+   "bundle_hashes": {
+    "scout": "956fad160ff6be20dd9c9586ebce60459d18927d06ec3ed08d7a6c6019c1216e",
+    "verifier-a": "69a564de5678a9a82a11a104e43fe83b0dd5b66fbca0a209fb2159cf8d1f4ba9",
+    "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
+    "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
+   }
   }
  ]
 }
