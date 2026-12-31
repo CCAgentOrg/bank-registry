@@ -35557,6 +35557,174 @@
     "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
     "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
    }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page myself: it states 'This List has been updated as on December 21, 2026' and carries the entry 'Kota Central Co-Operative Bank Ltd.,' in the 'K' block, immediately before 'Kota Mahila Nagrik Sahakir Bank Ltd,,Kota,Rajasthan' and 'Kota Nagrik Sahakari Bank Ltd.,,Kota,Rajasthan', so the district central co-operative bank is distinct from the two Kota urban co-operatives. Both verifiers independently confirmed the same value against the same list; identity anchored on packet apex ccbkota.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ccbkota.bank.in/About_CCB_Kota.htm and the homepage; both carry the Hindi sentence on the bank's establishment on '1 फरवरी 1927' (1 February 1927), and the homepage marquee reads 'The Kota Central Co Operative Bank Ltd., Kota celebrates 100th Foundation Day', corroborating the 1927 founding year. Both verifiers confirmed the same date from the same official page.",
+   "value": "1927-02-01",
+   "requested_value": "1927-02-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ccbkota.bank.in/Contact_Us.htm: the head-office address block reads 'The Kota Central Cooperative Bank Ltd. (H.O.) OCF - 1C, Sector - B,Shrinathpuram, Kota (Raj.) - 324010 India'. City Kota, state Rajasthan. Both verifiers confirmed the same value from the same page.",
+   "value": "Kota, Rajasthan",
+   "requested_value": "Kota, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the About and Contact pages: the site footer on both reads '© 2019 The Kota Central Co-operative Bank Ltd., Kota. All Rights Reserved.', and the Contact page address block uses 'The Kota Central Cooperative Bank Ltd.'. Same registered name, hyphenation variant only (the DICGC list renders it without the leading 'The'). Both verifiers confirmed the same value.",
+   "value": "The Kota Central Co-operative Bank Ltd.",
+   "requested_value": "The Kota Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ccbkota.bank.in/MD_Message.htm: the message signs off 'राय सिंह मोजावत / प्रबंध निदेशक' (Rai Singh Mojawat, Managing Director). The page is undated, so currency rests on the bank's own Instagram post of 30 September 2026 (@kccb_kota) naming 'प्रबन्ध निदेशक श्री राय सिंह मोजावत', which both verifiers fetched; no fetched source names a different current MD. Both verifiers confirmed the same value.",
+   "value": "Rai Singh Mojawat",
+   "requested_value": "Rai Singh Mojawat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the About page, which lists the bank's members (State Government 1, PACS 137, purchase/sale societies 5, other societies 346, total 489) and states total share capital of Rs 35.84 crore of which the state government's contribution is Rs 5.81 crore, i.e. a co-operative society with a minority state stake, so 'cooperative' rather than 'government'. Both verifiers confirmed the same value from the same page.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
+  },
+  {
+   "at": "2026-12-31T07:35:27.861950+00:00",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Rajasthan High Court judgment (Management of Kota Central Co-operative Bank Ltd. vs Judge, Industrial Tribunal, C.W.P. No. 6949 of 1992) cited by the Scout: it treats this bank as a society governed by Rule 67 of the Rajasthan Co-operative Societies Rules, 1966 and records 'instructions have been issued by the Registrar of the Co-operative Societies' binding on it, and the bank's own Contact page and state shareholding tie it to Rajasthan (dccb.kota@rajasthan.gov.in, state government as a member). Evidence is indirect - no registration certificate naming the bank was fetched - but the statutory registering authority for a Rajasthan co-operative society is the state Registrar of Co-operative Societies, which the source names in relation to this bank. Both verifiers confirmed the same value with the same caveat.",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2f633555",
+    "verifier_a": "verifiera-a230bd10",
+    "verifier_b": "verifierb-b5e951ac",
+    "reviewer": "review-a34e6c69"
+   },
+   "bundle": "2026-12-31-072529-batch",
+   "bundle_hashes": {
+    "scout": "8251fe6f389c33b13235ab07ada70739e1af149c1df186e3161a551108c8b28e",
+    "verifier-a": "5f70675c52191f2076a8a3bd50d26b0eda75b9785e556ce03763194514c34859",
+    "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
+    "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
+   }
   }
  ]
 }
