@@ -348,24 +348,30 @@
     "bankofindia.bank.in"
    ],
    "date": "2026-12-24",
-   "date_label": "24\u201327 Dec 2026",
+   "date_label": "24 Dec 2026 (police complaint 29 Dec 2026)",
    "actor": "Unknown",
    "type": "credential compromise (attempted)",
-   "title": "Fund transfers and new beneficiaries remain suspended after Universal Application incident",
-   "claim": "Bank of India's 24 Dec 2026 exchange filing said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA) and that credentials of a few customers were suspected to have been compromised. As a precaution it suspended fund transfers and beneficiary additions across retail internet, retail mobile and corporate internet banking; press reports said Omni Retail Internet Banking and Omni Biz Corporate Internet Banking were unavailable until further notice, the Omni Neo app was limited to account viewing, and QR payments were suspended. The bank reported no material impact or money loss and said a detailed assessment was underway. On 25 Dec the bank's notice said fund transfers and payee additions on internet and mobile banking remained paused while all other services were working normally; tracker checks found no announcement of restored transfers through 27 Dec. This is separate from the 19 Dec Kenya mobile-app disclosure.",
+   "title": "Rs 5.22 crore siphoned from 67 customers in alleged MFA-bypass fraud; transfers suspended after Universal Application incident",
+   "claim": "Bank of India's 24 Dec 2026 exchange filing said an attempted cyber incident was detected in the transaction flow of its Universal Application (UA) and that credentials of a few customers were suspected to have been compromised. As a precaution it suspended fund transfers and beneficiary additions across retail internet, retail mobile and corporate internet banking; press reports said Omni Retail Internet Banking and Omni Biz Corporate Internet Banking were unavailable until further notice, the Omni Neo app was limited to account viewing, and QR payments were suspended. The bank reported no material impact or money loss and said a detailed assessment was underway. On 25 Dec the bank's notice said fund transfers and payee additions on internet and mobile banking remained paused while all other services were working normally; tracker checks found no announcement of restored transfers through 27 Dec. On 29 Dec 2026 the bank's fraud risk management team lodged a complaint with the Maharashtra Nodal Cyber Police and an FIR was registered: according to police and press reports of 29-31 Dec, unidentified cybercriminals attempted 223 unauthorised transactions from about 29 suspicious IP addresses over roughly two hours, of which 175 succeeded, siphoning about Rs 5.22 crore from 67 customer accounts. Preliminary technical findings point to an MFA transaction-binding bypass \u2014 the authentication prompt showed a nominal amount such as Rs 1 while substantially larger sums were transferred \u2014 and beneficiary-detail manipulation, allowing the transfers to clear without step-up verification. Police said the money moved to 113 beneficiary accounts across 33 banks, largely Airtel Payments Bank, Bandhan Bank and IDFC First Bank, and that the fraud came to light on 22 Dec 2026 after a customer reported unauthorised debits. The bank has not publicly confirmed the affected-customer count or the loss figure, and the reporting does not establish whether the police complaint concerns the same incident as the 24 Dec UA disclosure. This is separate from the 19 Dec Kenya mobile-app disclosure.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Bank-confirmed attempted incident and continuing precautionary suspension of transfers and payee additions; no restoration date announced and affected-customer count undisclosed.",
+   "verdict": "Bank-confirmed attempted incident and precautionary suspension of transfers; the bank's 29 Dec police complaint now documents about Rs 5.22 crore siphoned from 67 customer accounts through an alleged MFA transaction-binding bypass, while the bank's own filings have not published a loss figure.",
    "page": "https://nsearchives.nseindia.com/corporate/BANKINDIA2_24122026194751_SKM_36726122414200.pdf",
    "sources": [
     "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/",
     "https://www.indiatoday.in/technology/news/story/bank-of-india-suspends-online-transfers-qr-payments-after-cyberattack-attempt-full-story-in-5-points-3068739-2026-12-25",
     "https://www.thetechbag.com/blog/bank-of-india-online-transfers-stopped-cyber-attempt",
     "https://isitahack.com/incidents/2026-12-bank-of-india-online-transfer-suspension.html",
-    "https://x.com/BankofIndia_IN/status/2136861932586242146"
+    "https://x.com/BankofIndia_IN/status/2136861932586242146",
+    "https://www.hindustantimes.com/business/522-crore-siphoned-from-67-bank-of-india-customers-101798681900924.html",
+    "https://www.hindustantimes.com/cities/mumbai-news/1-authentication-loophole-led-to-5-22-crore-boi-fraud-101798654683927.html",
+    "https://timesofindia.indiatimes.com/city/mumbai/bank-of-india-detects-rs-5-22-crore-cyber-fraud-lodges-complaint-with-maharashtra-cyber-police/articleshow/137148636.cms",
+    "https://www.ndtv.com/business-news/bank-of-india-hit-by-cyberattack-hackers-drain-67-accounts-of-rs-5-22-crore-12529771",
+    "https://www.indiatoday.in/technology/news/story/bank-of-india-reports-rs-522-crore-fraud-mfa-bypass-alleged-as-cyber-police-probe-3071362-2026-12-30",
+    "https://www.businesstoday.in/india/story/cyber-fraud-rs5-22-crore-drained-from-67-bank-of-india-accounts-via-unauthorised-debits-576518-2026-12-31"
    ],
-   "updated": "2026-12-27"
+   "updated": "2026-12-31"
   },
   "rscb-fig-ransomware-outage-2026-12-24": {
    "id": "rscb-fig-ransomware-outage-2026-12-24",
@@ -535,22 +541,26 @@
     "bankofmaharashtra.bank.in"
    ],
    "date": "2026-12-19",
-   "date_label": "14\u201328 Dec 2026",
+   "date_label": "14\u201331 Dec 2026",
    "actor": "not attributed (self-disclosure)",
    "type": "confirmed incident",
    "title": "Cyber-security incident disclosed to exchanges; Rs 92.5 crore heist probe leads to four arrests",
-   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about Rs 92.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. By 20 Dec the bank had restored Rs 86.14 crore to the Mukhya Mantri Gram Sadak Yojana account and Rs 3.92 crore to the BCCI, both of which confirmed no loss. On 27 Dec Pune police arrested a couple in the case \u2014 reported as the first arrests \u2014 and seized cash, bank cards and other items; an FIR had been registered after a complaint by the bank's CGM (IT). On 28 Dec police arrested two more people, taking the total number of arrests to four; officials said funds moved from Bank of Maharashtra to Bandhan Bank accounts and were routed to two Canara Bank accounts in Karnataka. Around Rs 51 crore has reportedly been withdrawn in cash across 13 states and about Rs 17.5 crore frozen or recovered, according to investigation details. The case was raised in Parliament, with a member seeking an independent forensic audit or a CBI/NIA probe; the Finance Minister said the specific incident was under investigation. Scope of any data breach is not established.",
+   "claim": "SEBI LODR Regulation 30 exchange filing (19 Dec 2026): \"a cyber security incident involving Bank of Maharashtra\" \u2014 preliminary findings, no expected material impact on operations or business continuity, detailed assessment underway, remedial measures being implemented. Pune police later said about Rs 92.54 crore was moved in 1,113 transactions across 57 banks between 14 and 17 Dec, with the maker-checker and OTP controls allegedly manipulated; the bank said retail customer accounts were unaffected and an independent cyber agency is assisting. By 20 Dec the bank had restored Rs 86.14 crore to the Mukhya Mantri Gram Sadak Yojana account and Rs 3.92 crore to the BCCI, both of which confirmed no loss. On 27 Dec Pune police arrested a couple in the case \u2014 reported as the first arrests \u2014 and seized cash, bank cards and other items; an FIR had been registered after a complaint by the bank's CGM (IT). On 28 Dec police arrested two more people, taking the total to four; officials said funds moved from Bank of Maharashtra to Bandhan Bank accounts and were routed to two Canara Bank accounts in Karnataka. On 30 Dec police arrested six more suspects, taking the total number of arrests to 10, with the court remanding them to police custody till 4 Jan; investigators said most of the new arrestees acted as middlemen arranging mule accounts and that part of the proceeds was suspected to have been converted into USDT cryptocurrency. Police have traced a 25-layer money trail across 57 banks and more than 500 accounts, identified 19 accounts that received about Rs 55 crore for close monitoring, and by 29 Dec reported about Rs 18.7 crore frozen plus Rs 2.5 crore recovered. On 31 Dec Pune Police Commissioner Amitesh Kumar said Rs 23 crore \u2014 about 25 per cent of the siphoned amount \u2014 had been frozen, that the money had reached about 1,100 accounts, and that suspected IP addresses were being traced through international companies. The case was raised in Parliament, with a member seeking an independent forensic audit or a CBI/NIA probe; the Finance Minister said the specific incident was under investigation. Scope of any data breach is not established.",
    "status": "bank-confirmed",
    "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Incident confirmed by the bank's own filing; police allege a Rs 92.5 crore fund diversion, of which Rs 90.06 crore was restored to the two account holders, with four arrests as of 28 Dec and about Rs 17.5 crore frozen or recovered.",
+   "verdict": "Incident confirmed by the bank's own filing; police allege a Rs 92.5 crore fund diversion (of which Rs 90.06 crore was restored to the two account holders), with 10 arrests as of 30-31 Dec and Rs 23 crore reported frozen on 31 Dec.",
    "page": "https://breachverify.cashlessconsumer.in/pages/bank-of-maharashtra-cyber-disclosure.html",
    "sources": [
     "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-restores-rs-90-crore-siphoned-off-in-cyber-fraud-state-govt-and-bcci-suffer-no-loss/articleshow/136897704.cms",
     "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece/amp",
-    "https://www.cnbctv18.com/india/bank-of-maharashtra-cyber-fraud-arrested-rs-92-54-cr-case-what-ashwini-vaishnaw-had-warned-about-20061699.htm"
+    "https://www.cnbctv18.com/india/bank-of-maharashtra-cyber-fraud-arrested-rs-92-54-cr-case-what-ashwini-vaishnaw-had-warned-about-20061699.htm",
+    "https://www.indiatoday.in/cities/pune/story/bank-of-maharashtra-cyber-fraud-rs-23-crore-frozen-10-arrested-3072567-2026-12-31",
+    "https://www.hindustantimes.com/cities/pune-news/bank-of-maharashtra-cyber-fraud-6-more-arrested-total-reaches-10-101798655043713.html",
+    "https://indianexpress.com/article/cities/pune/bank-of-maharashtra-cyber-heist-six-more-arrested-total-ten-pune-11026599",
+    "https://www.ptinews.com/story/national/rs-92-cr-bank-of-maharashtra-cyber-fraud-cops-untangle-25-layer-trail-freeze-or-recover-rs-21-cr/4408153"
    ],
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "boi-kenya-app-2026-12-19": {
    "id": "boi-kenya-app-2026-12-19",
@@ -583,22 +593,27 @@
     "jiopayments.bank.in"
    ],
    "date": "2026-12-19",
-   "date_label": "19 Dec 2026 (FIR 24 Dec 2026)",
+   "date_label": "19 Dec 2026 (FIR 24 Dec 2026; exchange clarification 30 Dec 2026)",
    "actor": "Unidentified attackers via hacked vendor system",
    "type": "theft (unauthorised IMPS transfers)",
    "title": "Rs 3.63 crore siphoned from virtual accounts in 17 minutes via hacked vendor system",
-   "claim": "Fraudsters siphoned Rs 3.63 crore (Rs 3,63,03,000) from Jio Payments Bank virtual accounts of service-provider agents via 110 unauthorised IMPS transfers in 17 minutes (2:48-3:05 PM) on 19 Dec 2026. Attackers hacked the computer system of vendor EpikInDiFi Software & Solutions Pvt Ltd, whose system was connected to the bank's network; the bank's fraud team attempted to stop the transfers but they continued until the vendor system was shut down. An FIR was registered on 24 Dec 2026 at Navi Mumbai Cyber Police on the bank nodal officer's complaint under the IT Act and BNS; police froze Rs 68 lakh in mule accounts, with early mule accounts traced to Baramulla (J&K) and Rajasthan. No bank or vendor public statement as of 26 Dec 2026; reports differ on 110 vs 111 transactions and on whether only the vendor system or the bank's system was also breached.",
-   "status": "reported",
-   "status_label": "Reported (media / filings)",
+   "claim": "Fraudsters siphoned Rs 3.63 crore (Rs 3,63,03,000) from Jio Payments Bank virtual accounts of service-provider agents via 110 unauthorised IMPS transfers in 17 minutes (2:48-3:05 PM) on 19 Dec 2026. Attackers hacked the computer system of vendor EpikInDiFi Software & Solutions Pvt Ltd, whose system was connected to the bank's network; the bank's fraud team attempted to stop the transfers but they continued until the vendor system was shut down. An FIR was registered on 24 Dec 2026 at Navi Mumbai Cyber Police on the bank nodal officer's complaint under the IT Act and BNS; police froze Rs 68 lakh in mule accounts, with early mule accounts traced to Baramulla (J&K) and Rajasthan. On 30 Dec 2026 Jio Financial Services Ltd, the bank's parent, submitted a news clarification to the stock exchanges confirming that a cyber incident at Jio Payments Bank Limited affecting one of its vendor systems used to manage the Business Correspondence network was identified on 19 Dec 2026; the system was shut down within 32 minutes, all corrective actions including forensic investigation, root cause analysis and remediation have been carried out, and the matter was reported to CERT-In and CSITE-RBI under applicable requirements. The filing said the incident had no material impact on the company and denied any undisclosed information requiring disclosure under SEBI LODR; it did not confirm or deny the reported Rs 3.63 crore loss figure. Reports still differ on 110 vs 111 transactions and on whether only the vendor system or the bank's system was also breached.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
    "level": "L4",
-   "verdict": "Police FIR on the bank's own complaint; vendor-side compromise with network access to the bank, cause not officially attributed.",
+   "verdict": "Incident confirmed by the parent's 30 Dec 2026 exchange filing (vendor-system compromise identified 19 Dec, shut down within 32 minutes, reported to CERT-In and CSITE-RBI); the reported Rs 3.63 crore loss figure is not confirmed by the bank.",
    "page": "https://bfsi.economictimes.indiatimes.com/articles/jio-payments-bank-cyberattack-fraudsters-siphon-rs-3-63-crore-in-110-unauthorised-transactions/137056505",
    "sources": [
     "https://bfsi.economictimes.indiatimes.com/articles/jio-payments-bank-cyberattack-fraudsters-siphon-rs-3-63-crore-in-110-unauthorised-transactions/137056505",
     "https://www.amarujala.com/india-news/bank-of-maharashtra-jio-payments-bank-outsource-company-hacking-transactions-fraud-news-updates-2026-12-26",
-    "https://insight.tmcnet.com/insight/police-freeze-68-lakh-in-363-crore-jio-payments-bank-fraud-33b71a"
+    "https://insight.tmcnet.com/insight/police-freeze-68-lakh-in-363-crore-jio-payments-bank-fraud-33b71a",
+    "https://d162horukp7uyq.cloudfront.net/6ebbff4fb6cab918af33586c0bd6246f64cf02500f478f30c55ef1c857264816.pdf",
+    "https://economictimes.indiatimes.com/industry/banking/finance/banking/jio-financial-services-says-cyber-incident-at-jio-payments-bank-has-no-material-impact-on-company/articleshow/137160585.cms",
+    "https://www.ptinews.com/detail/business/Jio-Payments-Bank-reports-cyber-incident-involving-vendor-system;-no-material-impact-on-company/4409660",
+    "https://www.indiatoday.in/technology/news/story/jio-reports-payments-bank-vendor-cyberattack-says-system-was-shut-down-in-32-minutes-3071491-2026-12-30",
+    "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html"
    ],
-   "updated": "2026-12-26"
+   "updated": "2026-12-31"
   },
   "bob-digital-outage-2026-12-16": {
    "id": "bob-digital-outage-2026-12-16",

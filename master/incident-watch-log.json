@@ -171,6 +171,101 @@
     }
    ],
    "notes": "Targeted check for ICICI Bank and Tamil Nadu Grama Bank on 31 Dec 2026. Added both: ICICI Bank digital-banking outage (31 Dec, cause undisclosed, some users saw a 'DDOS Attack Detected from Requestor' error; under-verification L4) and Tamil Nadu Grama Bank mobile-banking app suspension from 25 Dec after unusually high malicious traffic reported by its service provider (bank-confirmed L4; bank says no cyber-attack; app due back 29 Dec with additional controls). Watch items added for ICICI cause/restoration and TNGB app restoration."
+  },
+  {
+   "run_at": "2026-12-31T13:07:27+00:00",
+   "as_of": "2026-12-31",
+   "batch_sha256": "7cdcd4e44fd7ff315f48afd2c0ce7e7d7b368aa2fce735d227e9398b2f0f65bb",
+   "added": [],
+   "updated": [
+    {
+     "id": "jio-pb-vendor-imps-heist-2026-12-19",
+     "fields": [
+      "claim",
+      "date_label",
+      "status",
+      "verdict"
+     ],
+     "status_before": "reported",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://d162horukp7uyq.cloudfront.net/6ebbff4fb6cab918af33586c0bd6246f64cf02500f478f30c55ef1c857264816.pdf",
+      "https://economictimes.indiatimes.com/industry/banking/finance/banking/jio-financial-services-says-cyber-incident-at-jio-payments-bank-has-no-material-impact-on-company/articleshow/137160585.cms",
+      "https://www.ptinews.com/detail/business/Jio-Payments-Bank-reports-cyber-incident-involving-vendor-system;-no-material-impact-on-company/4409660",
+      "https://www.indiatoday.in/technology/news/story/jio-reports-payments-bank-vendor-cyberattack-says-system-was-shut-down-in-32-minutes-3071491-2026-12-30",
+      "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html"
+     ],
+     "reason": "Jio Financial Services' news-clarification filing dated 30 Dec 2026 (submitted in reply to an exchange query) confirms the cyber incident at Jio Payments Bank affecting a vendor Business Correspondence system, identified 19 Dec, shut down in 32 minutes, forensic/root-cause/remediation completed and reported to CERT-In and CSITE-RBI; the filing PDF was directly fetched and read. Upgrades the entry from reported to bank-confirmed on a new primary source URL."
+    },
+    {
+     "id": "boi-universal-app-2026-12-24",
+     "fields": [
+      "claim",
+      "date_label",
+      "title",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.hindustantimes.com/business/522-crore-siphoned-from-67-bank-of-india-customers-101798681900924.html",
+      "https://www.hindustantimes.com/cities/mumbai-news/1-authentication-loophole-led-to-5-22-crore-boi-fraud-101798654683927.html",
+      "https://timesofindia.indiatimes.com/city/mumbai/bank-of-india-detects-rs-5-22-crore-cyber-fraud-lodges-complaint-with-maharashtra-cyber-police/articleshow/137148636.cms",
+      "https://www.ndtv.com/business-news/bank-of-india-hit-by-cyberattack-hackers-drain-67-accounts-of-rs-5-22-crore-12529771",
+      "https://www.indiatoday.in/technology/news/story/bank-of-india-reports-rs-522-crore-fraud-mfa-bypass-alleged-as-cyber-police-probe-3071362-2026-12-30",
+      "https://www.businesstoday.in/india/story/cyber-fraud-rs5-22-crore-drained-from-67-bank-of-india-accounts-via-unauthorised-debits-576518-2026-12-31"
+     ],
+     "reason": "New published development on the same Bank of India cyber event: the bank's fraud risk management complaint to the Maharashtra Nodal Cyber Police (FIR registered 29 Dec 2026) and press reports of 29-31 Dec document 223 attempted transfers, 175 successful, and about Rs 5.22 crore siphoned from 67 customer accounts via an alleged MFA transaction-binding bypass and beneficiary manipulation; the Hindustan Times article was directly fetched and verified. Status stays bank-confirmed."
+    },
+    {
+     "id": "bom-disclosure-2026-12-19",
+     "fields": [
+      "claim",
+      "date_label",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.indiatoday.in/cities/pune/story/bank-of-maharashtra-cyber-fraud-rs-23-crore-frozen-10-arrested-3072567-2026-12-31",
+      "https://www.hindustantimes.com/cities/pune-news/bank-of-maharashtra-cyber-fraud-6-more-arrested-total-reaches-10-101798655043713.html",
+      "https://indianexpress.com/article/cities/pune/bank-of-maharashtra-cyber-heist-six-more-arrested-total-ten-pune-11026599",
+      "https://www.ptinews.com/story/national/rs-92-cr-bank-of-maharashtra-cyber-fraud-cops-untangle-25-layer-trail-freeze-or-recover-rs-21-cr/4408153"
+     ],
+     "reason": "New published development 30-31 Dec 2026: six more arrests took the total to 10, and Pune Police said Rs 23 crore (about 25 per cent of the Rs 92.54 crore) has been frozen across a 25-layer trail in 57 banks; the India Today report of 31 Dec was directly fetched and verified."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "ICICI Bank faces outage, internet banking, mobile app down; users see 'DDOS Attack Detected' error (NDTV, Indian Express, TOI, DNA, Economic Times, Inshorts, Dainik Bhaskar, ETV Bharat, Amar Ujala, etc., 31 Dec)",
+     "reason": "Already covered by ledger entry icici-imobile-outage-2026-12-31 (under-verification, L4) filed earlier on 31 Dec; today's coverage repeats the same disruption and the in-app DDoS-filter error message, with no new bank statement, cause disclosure or restoration report to warrant an update."
+    },
+    {
+     "title": "SBI Services Down? Users Report Issues With App, Funds Transfer And Online Banking (News Arena India; IANS; Zee Business; AajTak; News18 Hindi; Gujarat Samachar, 31 Dec)",
+     "reason": "Downdetector complaint spike only; SBI replied to customers on X that its internet banking services were working normally and asked for error screenshots, so there is no bank- or press-acknowledged service outage and no cyber nexus. Same pattern as the dropped SBI 28-29 Dec technical outage."
+    },
+    {
+     "title": "New Year's Eve banking snag: ICICI, SBI, PNB and BoB customers report disruptions; no cyberattack confirmed (Inshorts; AajTak, 31 Dec)",
+     "reason": "Aggregator round-up of complaint-tracker spikes across the four banks; no bank statement acknowledging an outage and no cyber cause cited, so it is a lead only."
+    },
+    {
+     "title": "Cyberattack on several banks in Pakistan; mobile banking and online payment services affected (bhaskarhindi, Jagran, 30 Dec)",
+     "reason": "Foreign banks with no India nexus (no Indian entity, customers, data or RBI/CERT-In action involved)."
+    },
+    {
+     "title": "Japan's large bank announces service shutdown ahead of 1 January cyberattack fears (The Lallantop, 30 Dec)",
+     "reason": "Foreign bank, no India nexus."
+    },
+    {
+     "title": "No OTP, 24 transactions and Rs 8.13 crore gone: Cyber fraud hits Dehradun's Graphic Era (India Today, 31 Dec)",
+     "reason": "Fraud against an educational institution, not a bank in the .bank.in registry; no registry bank identified."
+    },
+    {
+     "title": "RBI advisory asking banks to simulate cyberattack scenarios; 'RBI, Govt step up monitoring' (Livemint, News18, Samachar4media)",
+     "reason": "Regulator-wide supervisory advisory and commentary, not an incident at a specific registry bank."
+    }
+   ],
+   "notes": "Intraday outage watch 1305 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2026-12-31 13:05Z: 45 matched items from 6 banks. Three genuine new developments verified with direct primary-source fetches: Jio Financial Services' 30 Dec exchange clarification confirming the Jio Payments Bank vendor-system cyber incident (upgrade reported → bank-confirmed), Bank of India's 29 Dec police complaint/FIR over the ~Rs 5.22 crore MFA-bypass fraud from 67 accounts (added to the 24 Dec Universal Application entry), and the Bank of Maharashtra heist probe update (10 arrests, Rs 23 crore frozen). ICICI 31 Dec outage already filed by the earlier run; SBI/PNB/BoB 31 Dec reports are Downdetector complaint spikes with SBI stating internet banking was working normally. ~8 searches/fetches used."
   }
  ]
 }
