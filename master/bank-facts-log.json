@@ -42761,6 +42761,174 @@
     "verifier-b": "b6783a8db7dc5d3eee85a14387f1bc91a19ae5bfbfce713306efa400d29d3f48",
     "review": "8f286cda633a4e49e23ee4c1fe11df527fe043b849e995ed2c528fbfa9b3fa46"
    }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's live List of Insured Banks page (dicgc.org.in/insured-banks) directly; the co-operative-bank section contains the entry 'Sambalpur Dist. Co-Op. Central Bank Ltd.,', which matches the packet's DICGC alias. Entity identity is tied by that DICGC name, the apex sambalpurdccb.bank.in, IFSC prefix SDTX and the bank's own head-office email. Both verifiers confirmed the same value from the same register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Wayback snapshot (2025-08-03) of the bank's own site sambalpurdccb.com; the About block reads 'The Sambalpur District Co-Operative Central Bank Ltd. is providing financial support to the people of four districts of western odisha since 1956.' Only a year is published, so the YYYY shape is correct for date_year. Both verifiers confirmed from the same snapshot; live apex is a maintenance shell so the official archived page is the best available primary source.",
+   "value": "1956",
+   "requested_value": "1956",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The archived official site (registration.aspx snapshot 2025-02-10 and the 2025-08-03 homepage) shows the registered/head-office address 'Sambalpur DCCB At-Lengu Mishra Chowk Po-Bargarh, Dist-Bargarh Odisha, Pin-768028' and the site header 'Bargarh, Odisha - 768028', with the head-office phone 06646-233157 and email headoffice@sambalpurdccb.com. City and state are Bargarh, Odisha (not Sambalpur town). Both verifiers confirmed the same value.",
+   "value": "Bargarh, Odisha",
+   "requested_value": "Bargarh, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The archived official homepage carries the full form verbatim ('The Sambalpur District Co-Operative Central Bank Ltd.') and it matches the packet alias 'THE SAMBALPUR DISTRICT COOPERATIVE CENTRAL BANK LTD'; DICGC and page titles use shortened variants of the same entity. Scout's cited about.aspx quote was shorter, but the homepage snapshot supports the exact claimed value and both verifiers confirmed it there.",
+   "value": "The Sambalpur District Co-Operative Central Bank Ltd.",
+   "requested_value": "The Sambalpur District Co-Operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the live OSCB table 'Chief Executive Officers of DCCBs' (odishascb.bank.in/chief_executive_officers.php); row 15 reads 'Sri Rabin Kumar Sethi | Manager | Sambalpur CCB | headoffice@sambalpurdccb.com', and the head-office email ties the row to this DCCB. The 2025-08-03 archived page still named Sri Bhakteswar Malik, but the live state apex bank table is the current official incumbency source and supersedes it. Both verifiers confirmed the same value from the live page.",
+   "value": "Rabin Kumar Sethi",
+   "requested_value": "Rabin Kumar Sethi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own Registration/License page (archived 2025-02-10) states 'The Bank is registered under Odisha Cooperative Sociey Act and Licensed by Reserve Bank of India (RBI)'; a district central co-operative bank registered under the state co-operative societies Act is cooperative-owned. Both verifiers confirmed the same enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
+  },
+  {
+   "at": "2026-12-31T16:17:37.928789+00:00",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The same archived page states registration under the Odisha Co-operative Societies Act and displays 'Registration Certificate by State Govt.'; the registering authority under that Act is the state Registrar of Co-operative Societies, Odisha. The page does not print the registrar's title verbatim, so the value is the statutory authority named by the Act the page cites, not an invented body. Both verifiers confirmed the same value with the same reasoning; the certificate image carries no machine-readable registration number, so registration_number remains not_found (no claim to adjudicate).",
+   "value": "Registrar of Co-operative Societies, Odisha",
+   "requested_value": "Registrar of Co-operative Societies, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5dfe59c2",
+    "verifier_a": "verifiera-3e81319e",
+    "verifier_b": "verifierb-dceb6154",
+    "reviewer": "review-fe1c4d25"
+   },
+   "bundle": "2026-12-31-161227-batch",
+   "bundle_hashes": {
+    "scout": "c5491f8e4631b37363218149d9d9e3f7bd9658a8b37b1162b057117cc0cd5657",
+    "verifier-a": "a7de908a0519e9f37a87d544da111769f44ee9eb756b9e96fe0bcc8297501738",
+    "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
+    "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
+   }
   }
  ]
 }
