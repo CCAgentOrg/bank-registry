@@ -34741,6 +34741,174 @@
     "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
     "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
    }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dicgc.org.in/insured-banks myself: header reads 'This List has been updated as on December 21, 2026' and the active insured list carries exactly one entry 'The Karnataka Central Co-Operative Bank Ltd.' (alphabetised under T ignoring the leading 'The'); the only similarly named entry, 'The Karnataka Coop Bank Ltd.,,Bijapur,Karnataka', is a different bank. Both verifiers confirmed the same value with no reject. Entity tied by apex kccbdharwad.bank.in, head office Subhas Road Dharwad and the Karnataka DCCB match.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://kccbdharwad.bank.in/about-our-profile/ myself; the body text and the site-wide 'About The Bank' block both read '...establishing the bank on 23-11-1916 under Reg no. 1258, at Dharwad.' Exact date published, so YYYY-MM-DD is the correct shape. Both verifiers confirmed the same value; no reject.",
+   "value": "1916-11-23",
+   "requested_value": "1916-11-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same official page states 'operating in three potential districts of North Karnataka – Dharwad, Gadag and Haveri through 44 branches with head office at Dharwad'; the Contact Us block on both about-our-profile and management pages gives 'Head Office Subhas Road Dharwad'. City Dharwad and state Karnataka (North Karnataka districts) are directly supported. Both verifiers confirmed; no reject.",
+   "value": "Dharwad, Karnataka",
+   "requested_value": "Dharwad, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered form taken verbatim from the DICGC insured-bank register I fetched; the bank's own site header uses the shortened trading style 'Welcome To Karnataka Central CO-OP Bank Ltd. Dharwad'. The packet's 'Karnatak' spelling (IFSC banknames registry, prefix KCDX) is a spelling variant, not a different entity; the stale '(IFSC code : KSCB0015001)' line on the About page is the state apex prefix and does not affect identity, which rests on the .bank.in apex, head office, districts and DICGC entry. Both verifiers confirmed; no reject.",
+   "value": "The Karnataka Central Co-Operative Bank Ltd.",
+   "requested_value": "The Karnataka Central Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://kccbdharwad.bank.in/management/ myself; the Board of Directors block shows 'ಮುಖ್ಯ ಕಾರ್ಯಾ ನಿರ್ವಹಣಾಧಿಕಾರಿಗಳು ಶ್ರೀಮತಿ ಡಾ|| ಸುನಿತಾ ಸಿದ್ರಾಮ' (Chief Executive Officer, Smt. Dr. Sunita Sidram) at the bank's Dharwad office, with photo assets dated 2025/01 and the page on the live 2026 site. Romanisation of ಹೆಸರು is faithful (Sunita/Sunitha, Sidram/Sidhram variants); no conflicting incumbent on the site. Both verifiers confirmed; no reject.",
+   "value": "Dr. Sunita Sidram",
+   "requested_value": "Dr. Sunita Sidram",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site states 'KCC Bank is a leading Central Co-Operative Bank in the state' and 'Initially bank started with 41 individual share holders and 71 Co-Operative societies'; packet category is dccb and DICGC registers it as a co-operative bank. Member/society-owned co-operative matches the enum. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
+  },
+  {
+   "at": "2026-12-31T07:08:21.899115+00:00",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site (about-our-profile body and site-wide 'About The Bank' footer block, which I fetched) states 'under Reg no. 1258, at Dharwad'. Both verifiers confirmed the same value; no reject.",
+   "value": "1258",
+   "requested_value": "1258",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e33f5a0e",
+    "verifier_a": "verifiera-5f8e928c",
+    "verifier_b": "verifierb-08560de3",
+    "reviewer": "review-07217f86"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "b0a7bd291efe900bda4b147c421b2e83585aac8dd6a13e9d8233104d425c7376",
+    "verifier-a": "54147109dc572598104805cec9f5676a497b0a208f0f8559184cabcac1381141",
+    "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
+    "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
+   }
   }
  ]
 }
