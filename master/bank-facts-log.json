@@ -33003,6 +33003,126 @@
     "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
     "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
    }
+  },
+  {
+   "at": "2026-12-31T02:11:56.515892+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-vidisha",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the DICGC List of Insured Banks (updated as on December 21, 2026) and found 'Jila Sah. Kendriya Bank Maryadit., Vidisha' in the J block among the Madhya Pradesh DCCB entries; it is the only Vidisha DCCB entry. Both verifiers confirmed the same value and identity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-762cfb9d",
+    "verifier_a": "verifiera-22635996",
+    "verifier_b": "verifierb-f0e2884d",
+    "reviewer": "review-1f3f03a9"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "2455f235ecb8eafb3170fa3a6fcbb6245204ce80754d5e5215b86bf29222ba4f",
+    "verifier-a": "3352a0a0dcfd6b34f557284e634654bb1428b3b6d4a25f03b9e111c049a9979a",
+    "verifier-b": "c2643564803b633329369c73b86cbfeebc34fd96437e25a1b5b0a1633aa339c0",
+    "review": "d76fdc2ed150fed10c5ded8d710819266d2a0daa4e685547b1c87c0f3b07a907"
+   }
+  },
+  {
+   "at": "2026-12-31T02:11:56.515892+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-vidisha",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own contact page (fetched 2026-12-31) gives 'HeadOffice: Infront of City Kotwali, Main Road, Vidisha, Madhya Pradesh 464001'; RBI press release 2024-2025/1067 names 'Jila Sahakari Kendriya Bank Maryadit, Vidisha, Madhya Pradesh'. Both verifiers confirmed.",
+   "value": "Vidisha, Madhya Pradesh",
+   "requested_value": "Vidisha, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-762cfb9d",
+    "verifier_a": "verifiera-22635996",
+    "verifier_b": "verifierb-f0e2884d",
+    "reviewer": "review-1f3f03a9"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "2455f235ecb8eafb3170fa3a6fcbb6245204ce80754d5e5215b86bf29222ba4f",
+    "verifier-a": "3352a0a0dcfd6b34f557284e634654bb1428b3b6d4a25f03b9e111c049a9979a",
+    "verifier-b": "c2643564803b633329369c73b86cbfeebc34fd96437e25a1b5b0a1633aa339c0",
+    "review": "d76fdc2ed150fed10c5ded8d710819266d2a0daa4e685547b1c87c0f3b07a907"
+   }
+  },
+  {
+   "at": "2026-12-31T02:11:56.515892+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-vidisha",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched RBI press release 2024-2025/1067 (prid=58665), which names 'Jila Sahakari Kendriya Bank Maryadit, Vidisha, Madhya Pradesh (the bank)'; DICGC abbreviates it as 'Jila Sah. Kendriya Bank Maryadit., Vidisha' and the bank's own site renders 'जिला सहकारी केंद्रीय बैंक मर्यादित विदिशा'. Both verifiers confirmed the identical value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Vidisha",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Vidisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-762cfb9d",
+    "verifier_a": "verifiera-22635996",
+    "verifier_b": "verifierb-f0e2884d",
+    "reviewer": "review-1f3f03a9"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "2455f235ecb8eafb3170fa3a6fcbb6245204ce80754d5e5215b86bf29222ba4f",
+    "verifier-a": "3352a0a0dcfd6b34f557284e634654bb1428b3b6d4a25f03b9e111c049a9979a",
+    "verifier-b": "c2643564803b633329369c73b86cbfeebc34fd96437e25a1b5b0a1633aa339c0",
+    "review": "d76fdc2ed150fed10c5ded8d710819266d2a0daa4e685547b1c87c0f3b07a907"
+   }
+  },
+  {
+   "at": "2026-12-31T02:11:56.515892+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-vidisha",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the bank's Our Committee page (live, footer (c) 2026), which lists 'श्री विनय प्रकाश सिंह — मुख्य कार्यपालन अधिकारी' (Chief Executive Officer); home and contact pages corroborate the CEO post. Both verifiers confirmed. Caveat recorded for maintenance: the bank is currently under a state-appointed Administrator (per the President's Message), but the CEO office-holder published by the bank itself is Vinay Prakash Singh.",
+   "value": "Vinay Prakash Singh",
+   "requested_value": "Vinay Prakash Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-762cfb9d",
+    "verifier_a": "verifiera-22635996",
+    "verifier_b": "verifierb-f0e2884d",
+    "reviewer": "review-1f3f03a9"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "2455f235ecb8eafb3170fa3a6fcbb6245204ce80754d5e5215b86bf29222ba4f",
+    "verifier-a": "3352a0a0dcfd6b34f557284e634654bb1428b3b6d4a25f03b9e111c049a9979a",
+    "verifier-b": "c2643564803b633329369c73b86cbfeebc34fd96437e25a1b5b0a1633aa339c0",
+    "review": "d76fdc2ed150fed10c5ded8d710819266d2a0daa4e685547b1c87c0f3b07a907"
+   }
+  },
+  {
+   "at": "2026-12-31T02:11:56.515892+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-vidisha",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Entity is a district central co-operative bank ('Sahakari Kendriya Bank Maryadit'), penalised by RBI under section 26A read with section 56 of the Banking Regulation Act, 1949 (verified in the RBI press release fetched this run) and listed as an MP DCCB by DICGC. Both verifiers confirmed 'cooperative', which fits the schema enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-762cfb9d",
+    "verifier_a": "verifiera-22635996",
+    "verifier_b": "verifierb-f0e2884d",
+    "reviewer": "review-1f3f03a9"
+   },
+   "bundle": "2026-12-31-020147-batch",
+   "bundle_hashes": {
+    "scout": "2455f235ecb8eafb3170fa3a6fcbb6245204ce80754d5e5215b86bf29222ba4f",
+    "verifier-a": "3352a0a0dcfd6b34f557284e634654bb1428b3b6d4a25f03b9e111c049a9979a",
+    "verifier-b": "c2643564803b633329369c73b86cbfeebc34fd96437e25a1b5b0a1633aa339c0",
+    "review": "d76fdc2ed150fed10c5ded8d710819266d2a0daa4e685547b1c87c0f3b07a907"
+   }
   }
  ]
 }
