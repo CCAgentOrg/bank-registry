@@ -34543,6 +34543,204 @@
     "verifier-b": "04c46098a1f7c99e65cde9585d12a5334b3135e82cefed241fbe02db297a6c4e",
     "review": "fd77fa23e35ea0787e80e20ba38f51c5ee19ec3cb94825b0f1371a94e1890118"
    }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the Canara Bank-sponsored RRB at packet apex karnatakagb.bank.in; import the namesake Pragathi Co-operative Bank (pragathicoop.bank.in) was excluded. I fetched https://dicgc.org.in/insured-banks directly: page header reads 'updated as on December 21, 2026' and the K-section of the active list contains '<li>Karnataka Grameena Bank</li>' between 'Karnataka Bank Ltd.' and 'Karnataka Mahila Sahakara Bank Niyamatha,Chikmagalur,Karnataka'. Neither predecessor name appears separately, consistent with the 2025 amalgamation. Both verifiers confirmed the same value; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://karnatakagb.bank.in/organisational-information/origin and read verbatim: 'Karnataka Grameena Bank with its Head office at Ballari under the sponsorship of Canara Bank came to existence on 01.05.2025 as per the gazette Notification of Government of India No.1604 dated 07-04-2025 with amalgamation of 2 RRBs i.e Karnataka Vikas Grameena Bank & Karnataka Gramin Bank (Sponsored by Canara Bank).' Exact date is published, so the YYYY-MM-DD shape allowed by date_year is justified. Both verifiers confirmed the same value; no reject.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same origin page names exactly these two transferor RRBs ('amalgamation of 2 RRBs i.e Karnataka Vikas Grameena Bank & Karnataka Gramin Bank'). Nuance recorded by both verifiers and confirmed by me: these are predecessor entities folded into the new 01.05.2025 amalgamated RRB rather than prior renamings of one continuing entity, which fits the schema help ('previous legal or trading names still relevant to finding records about this bank') and is corroborated by their absence as separate entries on the current DICGC list. Both verifiers confirmed the same value; no reject.",
+   "value": [
+    "Karnataka Gramin Bank",
+    "Karnataka Vikas Grameena Bank"
+   ],
+   "requested_value": [
+    "Karnataka Gramin Bank",
+    "Karnataka Vikas Grameena Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's origin page: 'Karnataka Grameena Bank with its Head office at Ballari' plus the site-wide footer 'Karnataka Grameena Bank, Head office, Post Box.No.55, 32, Sanganakal Road, Gandhinagar, Ballari-583103, Karnataka, India.' The executives page heading likewise reads 'Executives of the Bank at Head office, Ballari'. City+state form is supported. Both verifiers confirmed the same value; no reject.",
+   "value": "Ballari, Karnataka",
+   "requested_value": "Ballari, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered name on the bank's own origin page ('Karnataka Grameena Bank ... came to existence on 01.05.2025') and site footer ('© 2025 Karnataka Grameena Bank. All Rights Reserved'), matching the DICGC insured-banks entry and the packet bank name. The packet's second alias (Pragathi Co-operative Bank) belongs to a different entity and was not used as evidence. Both verifiers confirmed the same value; no reject.",
+   "value": "Karnataka Grameena Bank",
+   "requested_value": "Karnataka Grameena Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://karnatakagb.bank.in/organisational-information/executives on 2026-12-31: the Chairman table reads '1 | Sri. Shreekant M Bhandiwad | Chairman | 08392-236416'; the page then lists only General Managers, Wing Heads and Regional Managers below. The Chairman is the chief executive office of an RRB (no separate MD/CEO post exists on the page). Public office-holder, in scope. Both verifiers confirmed the same value; no reject.",
+   "value": "Shreekant M Bhandiwad",
+   "requested_value": "Shreekant M Bhandiwad",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Origin page fetched by me states: 'RRBs are jointly owned by Government of India(GOI), Sponsor Bank and the concerned State Government and with share proportion 50%,35% & 15% respectively.' This matches the schema's enum help that jointly owned institutions such as RRBs are 'joint'. Both verifiers confirmed the same value; no reject.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
+  },
+  {
+   "at": "2026-12-31T07:05:19.571859+00:00",
+   "bank_id": "karnataka-grameena-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Origin page fetched by me: the bank came into existence 'under the sponsorship of Canara Bank' and both amalgamated RRBs are marked '(Sponsored by Canara Bank)'; the site's Useful Links block also links Canara Bank. Required field for category rrb. Both verifiers confirmed the same value; no reject.",
+   "value": "Canara Bank",
+   "requested_value": "Canara Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5209558d",
+    "verifier_a": "verifiera-49b84ed5",
+    "verifier_b": "verifierb-b5a3ece5",
+    "reviewer": "review-beae6dd4"
+   },
+   "bundle": "2026-12-31-070256-batch",
+   "bundle_hashes": {
+    "scout": "3719892d5c2916789a0f61d5219419977e60046e072eb0ecda1675ccb81a85c6",
+    "verifier-a": "9aa1ede45b9cc43105b24e0538f5c38ed3c82489cb3c034722d1f50a2b7396fb",
+    "verifier-b": "5234bcff368b1a386042d3e0392fe143449c7e4681c4b4bb007f8fc2559822aa",
+    "review": "c22c8cc95135219cc464352b5dbfc8fb9c8037a6516af8b0489697da86fe5293"
+   }
   }
  ]
 }
