@@ -46117,6 +46117,150 @@
     "verifier-b": "0e3b218cde87b2f94a87ad58e5cdc79083d98d82f028260befb3de93033d18d5",
     "review": "ac294d49cc2d9a18060a43fc5d1e29bb2f2e7503da858673bd0d59fdd025ef57"
    }
+  },
+  {
+   "at": "2026-12-31T20:06:45.624495+00:00",
+   "bank_id": "the-daman-and-diu-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed ddscbl.bank.in (packet apex) directly: 'The Daman & Diu State Co-operative Bank Limited is registered with DICGC (https://www.dicgc.org.in/)' appears in the homepage body next to the DICGC QR-code link. Both verifiers confirmed the same value and identity is tied by domain, name and SCB category.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-525edfeb",
+    "verifier_a": "verifiera-2c905611",
+    "verifier_b": "verifierb-20267a42",
+    "reviewer": "review-d7407e58"
+   },
+   "bundle": "2026-12-31-200102-batch",
+   "bundle_hashes": {
+    "scout": "37ef3b98a328bd6382ecdebf125c8f592240d70f034e99e3f9c915fe853ba438",
+    "verifier-a": "c63d3ffd872328bf71552aa3180421aaa668e02e541eb74e2ffe14203f5ea591",
+    "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
+    "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
+   }
+  },
+  {
+   "at": "2026-12-31T20:06:45.624495+00:00",
+   "bank_id": "the-daman-and-diu-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Extracted the Lok Sabha Unstarred Question No. 279 answer (answered 21st July 2026) myself: 'As per the information provided by the Union Territory of Dadra & Nagar Haveli and Daman & Diu, the Daman & Diu State Cooperative Bank Limited, Daman ... were registered on 17.11.2015'. That is the society registration date; the 01 April 2017 date on the bank's About page is the carve-out from Goa State Cooperative Bank Ltd., not incorporation. Both verifiers confirmed.",
+   "value": "2015-11-17",
+   "requested_value": "2015-11-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-525edfeb",
+    "verifier_a": "verifiera-2c905611",
+    "verifier_b": "verifierb-20267a42",
+    "reviewer": "review-d7407e58"
+   },
+   "bundle": "2026-12-31-200102-batch",
+   "bundle_hashes": {
+    "scout": "37ef3b98a328bd6382ecdebf125c8f592240d70f034e99e3f9c915fe853ba438",
+    "verifier-a": "c63d3ffd872328bf71552aa3180421aaa668e02e541eb74e2ffe14203f5ea591",
+    "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
+    "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
+   }
+  },
+  {
+   "at": "2026-12-31T20:06:45.624495+00:00",
+   "bank_id": "the-daman-and-diu-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About page states 'Head Office, Nani Daman' and that the 'area of operation of the bank covers the entire Union Territory of Dadra & Nagar Haveli and Daman & Diu'; Contact_us page gives 'Head Office ... Dilip Nagar, Nani Daman-Daman-396210'. Both verifiers confirmed the same value; the PIN/door-number variance between pages does not affect city and state.",
+   "value": "Nani Daman, Dadra and Nagar Haveli and Daman and Diu",
+   "requested_value": "Nani Daman, Dadra and Nagar Haveli and Daman and Diu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-525edfeb",
+    "verifier_a": "verifiera-2c905611",
+    "verifier_b": "verifierb-20267a42",
+    "reviewer": "review-d7407e58"
+   },
+   "bundle": "2026-12-31-200102-batch",
+   "bundle_hashes": {
+    "scout": "37ef3b98a328bd6382ecdebf125c8f592240d70f034e99e3f9c915fe853ba438",
+    "verifier-a": "c63d3ffd872328bf71552aa3180421aaa668e02e541eb74e2ffe14203f5ea591",
+    "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
+    "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
+   }
+  },
+  {
+   "at": "2026-12-31T20:06:45.624495+00:00",
+   "bank_id": "the-daman-and-diu-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage body reads 'Welcome to The Daman & Diu State Co-operative Bank Limited' and the footer uses the same registered name; the parliamentary answer also names 'the Daman & Diu State Cooperative Bank Limited, Daman'. Both verifiers confirmed; spelling/hyphenation variants are cosmetic.",
+   "value": "The Daman & Diu State Co-operative Bank Limited",
+   "requested_value": "The Daman & Diu State Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-525edfeb",
+    "verifier_a": "verifiera-2c905611",
+    "verifier_b": "verifierb-20267a42",
+    "reviewer": "review-d7407e58"
+   },
+   "bundle": "2026-12-31-200102-batch",
+   "bundle_hashes": {
+    "scout": "37ef3b98a328bd6382ecdebf125c8f592240d70f034e99e3f9c915fe853ba438",
+    "verifier-a": "c63d3ffd872328bf71552aa3180421aaa668e02e541eb74e2ffe14203f5ea591",
+    "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
+    "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
+   }
+  },
+  {
+   "at": "2026-12-31T20:06:45.624495+00:00",
+   "bank_id": "the-daman-and-diu-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a state co-operative bank; its About page describes operation 'based on Co-operative principles and values', and the Lok Sabha answer records it as a co-operative society governed under the Maharashtra Cooperative Societies Act, 1960 as extended to the erstwhile UT of Daman & Diu, currently administered by an RCS-appointed Administrator (not government-owned). Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-525edfeb",
+    "verifier_a": "verifiera-2c905611",
+    "verifier_b": "verifierb-20267a42",
+    "reviewer": "review-d7407e58"
+   },
+   "bundle": "2026-12-31-200102-batch",
+   "bundle_hashes": {
+    "scout": "37ef3b98a328bd6382ecdebf125c8f592240d70f034e99e3f9c915fe853ba438",
+    "verifier-a": "c63d3ffd872328bf71552aa3180421aaa668e02e541eb74e2ffe14203f5ea591",
+    "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
+    "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
+   }
+  },
+  {
+   "at": "2026-12-31T20:06:45.624495+00:00",
+   "bank_id": "the-daman-and-diu-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Lok Sabha answer I inspected records the UT of Dadra & Nagar Haveli and Daman & Diu furnishing the bank's registration particulars and 'the Registrar of Cooperative Societies (RCS), UT Administration of Dadra & Nagar Haveli and Daman & Diu (DNH&DD)' exercising statutory powers over this bank under the Maharashtra Cooperative Societies Act, 1960 as extended to the erstwhile UT of Daman & Diu (order dated 03.06.2022 appointing an Administrator). Both verifiers confirmed; the value uses the current merged UT name.",
+   "value": "Registrar of Co-operative Societies, Union Territory of Dadra and Nagar Haveli and Daman and Diu",
+   "requested_value": "Registrar of Co-operative Societies, Union Territory of Dadra and Nagar Haveli and Daman and Diu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-525edfeb",
+    "verifier_a": "verifiera-2c905611",
+    "verifier_b": "verifierb-20267a42",
+    "reviewer": "review-d7407e58"
+   },
+   "bundle": "2026-12-31-200102-batch",
+   "bundle_hashes": {
+    "scout": "37ef3b98a328bd6382ecdebf125c8f592240d70f034e99e3f9c915fe853ba438",
+    "verifier-a": "c63d3ffd872328bf71552aa3180421aaa668e02e541eb74e2ffe14203f5ea591",
+    "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
+    "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
+   }
   }
  ]
 }
