@@ -37185,6 +37185,198 @@
     "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
     "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
    }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched dicgc.org.in/insured-banks: list updated 21 December 2026 includes 'Mizoram State Co-Op Apex Bank Ltd', the sole Mizoram state co-operative apex bank (the only SCB in the packet's state), so the value is true. Both verifiers confirmed and neither rejected; identity tied by mizoapex.bank.in, IFSC MIZX and DICGC listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched mizoapex.bank.in/profile: 'started Mizoram Cooperative Apex Bank Ltd. in 1982' and 'The Bank started its operation on 31st July, 1982'. Both verifiers confirmed with the same quotes; no reject. Competing dates are for different legal events (society registration No.R-1/78-79 of 5.12.1978; RBI licence ACD-MS-35-5 dated 6.11.1981) and are recorded in notes rather than treated as a contradiction of the establishment year.",
+   "value": "1982",
+   "requested_value": "1982",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched mizoapex.bank.in/contact: 'MIZORAM COOPERATIVE APEX BANK LTD HEAD OFFICE : TUIKUAL SOUTH, AIZAWL - 796001'. Aizawl is in Mizoram. Both verifiers confirmed on the same page; no reject.",
+   "value": "Aizawl, Mizoram",
+   "requested_value": "Aizawl, Mizoram",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched mizoapex.bank.in/contact ('MIZORAM COOPERATIVE APEX BANK LTD') and the Registrar's state-level societies snapshot ('Mizoram Cooperative Apex Bank Ltd. (MCAB) No.R-1/78-79 of 5.12.1978'), matching the claimed name; the trailing full stop follows the registrar's register form. Both verifiers confirmed the same value; no reject. Packet apex mizoapex.bank.in and IFSC MIZX tie the entity.",
+   "value": "Mizoram Cooperative Apex Bank Ltd.",
+   "requested_value": "Mizoram Cooperative Apex Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched mizoapex.bank.in/board-of-directors: 'Shri A Lallungmuana, CEO Member Secretary' listed in executive leadership. Both verifiers confirmed from the same live official page; no reject. Scout's note about a stale NCD listing naming a different officer is superseded by the bank's own current board page.",
+   "value": "A Lallungmuana",
+   "requested_value": "A Lallungmuana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched mizoapex.bank.in/profile: management vested in a Board elected by 'the Share holder Cooperative Societies', with 1037 share-holder co-operative societies and Government of Mizoram a shareholder; the Registrar's register lists it as a state-level co-operative society. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Internet Archive snapshot of coop.mizoram.gov.in/page/state-level-societies (live URL returns HTTP 403 from this vantage in my run too, as Scout and both verifiers reported): header reads 'OFFICE OF THE REGISTRAR OF COOPERATIVE SOCIETIES Government of Mizoram' and the page is the Registrar's list of state-level societies containing MCAB. Both verifiers independently confirmed the same authority; no reject.",
+   "value": "Office of the Registrar of Cooperative Societies, Government of Mizoram",
+   "requested_value": "Office of the Registrar of Cooperative Societies, Government of Mizoram",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
+  },
+  {
+   "at": "2026-12-31T11:26:10.658179+00:00",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the same Registrar snapshot: '3 Mizoram Cooperative Apex Bank Ltd. (MCAB) No.R-1/78-79 of 5.12.1978'. Both verifiers confirmed the same number from the same official register; no reject. The bank's own profile cites a separate RBI licence date (6.11.1981, ACD-MS-35-5), which is not the society registration number.",
+   "value": "R-1/78-79",
+   "requested_value": "R-1/78-79",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5d0d9ed",
+    "verifier_a": "verifiera-e313cfd0",
+    "verifier_b": "verifierb-479d0d41",
+    "reviewer": "review-b4831065"
+   },
+   "bundle": "2026-12-31-111717-batch",
+   "bundle_hashes": {
+    "scout": "72c0a776772f1e73de2631f705fa50a937a52b8fb8e0bfae88a273c94635c639",
+    "verifier-a": "6be5c70e91cd48a2e6531c06807d4e46abb53e2650c992e58d4b06bd9cf65921",
+    "verifier-b": "44ab11b0267b498503fa77c41382469bcea224daebfea29b54aa3ffd937924b7",
+    "review": "e2296cb9d66f514547bc3a03896d172a69f6b4b053117a6b4746e2f2d68a676a"
+   }
   }
  ]
 }
