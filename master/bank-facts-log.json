@@ -38513,6 +38513,198 @@
     "verifier-b": "364d30125c26fb38980fbbd74c03a74d43e8edc76f6a91843f16a5630aea16ff",
     "review": "1d133d3b01492fcad4082952ffe35d2e4419506fd0b71222f3a708a7a608bc13"
    }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched nandeddcc.bank.in/privacy-policy.html, which defines the bank as 'THE NANDED DISTRICT CENTRAL COOPERATIVE Bank Limited Having Its HEAD Office At ... Nanded-431601' and 'THE NANDED DISTRICT CENTRAL COOPERATIVE Bank LTD, NANDED'; the Maharashtra Gazette of 25 Jun 2026 names 'दि नांदेड जिल्हा मध्यवर्ती सहकारी बँक लि., नांदेड'. Identity tied to packet apex nandeddcc.bank.in and IFSC NANX; both verifiers confirmed.",
+   "value": "The Nanded District Central Co-operative Bank Ltd.",
+   "requested_value": "The Nanded District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Gazette djvu text directly: 'तिचा नोंदणी क्र. २०२९५, दि. २८/०६/१९२३ असा आहे' (registration dated 28/06/1923, the constitution date for a co-operative society), and nandeddcc.org/Default.aspx states 'स्थापना ही १९२३ साली झालेली असून'. Year agrees; exact date comes from the state register. Both verifiers confirmed.",
+   "value": "1923-06-28",
+   "requested_value": "1923-06-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Privacy-policy page gives head office 'Near Shivaji Statue, Railway Station Road, Nanded-431601', and the official site footer on our-team.html / Default.aspx gives 'छत्रपती शिवाजी महाराज पुतळ्याजवळ, स्टेशन रोड, नांदेड ४३१६०१ (महाराष्ट्र)'. Both verifiers confirmed.",
+   "value": "Nanded, Maharashtra",
+   "requested_value": "Nanded, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched nandeddcc.bank.in/our-team.html today: row 1 lists 'डॉ.अजय साहेबराव कदम' with current post (सद्याचे पद) 'मुख्य कार्यकारी अधिकारी' and mailbox ceo@nandeddcc.com; the board page repeats the same officer. Both verifiers confirmed. Caveat recorded: the 25 Jun 2026 Gazette shows the board superseded under s.77-A with an Authorised Officer appointed for day-to-day administration, but no source names a different CEO and the CEO post stands, so the value is not contradicted.",
+   "value": "Dr. Ajay Sahebrao Kadam",
+   "requested_value": "Dr. Ajay Sahebrao Kadam",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Gazette confirms registration under the Maharashtra Co-operative Societies Act, 1960; DICGC lists the bank among insured co-operative banks (not commercial banks). Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks and found '<li>Nanded District Central Co-Op Bank Ltd.,</li>' among the insured co-operative banks; the same page links the 21.12.2026 updated active insured banks list, so the entry is current. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Gazette registration text ties the society to the Maharashtra Co-operative Societies Act, 1960 and rules, 1961, and the sahakarayukta.maharashtra.gov.in site is the office of the Commissioner for Cooperation and Registrar of Co-operative Societies, Maharashtra. Noted: the 2026 orders were issued under delegated powers by the Divisional Deputy Registrar, Co-operative Societies, Latur ('मी, प्रवीण फडणीस, विभागीय सहनिबंधक, सहकारी संस्था, लातूर'), which is consistent with the state Registrar being the registering authority. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
+  },
+  {
+   "at": "2026-12-31T13:04:31.988064+00:00",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Gazette text fetched directly: 'तिचा नोंदणी क्र. २०२९५, दि. २८/०६/१९२३ असा आहे' (Marathi २०२९५ = 20295), in a Government of Maharashtra order naming this bank. Both verifiers confirmed the same value.",
+   "value": "20295",
+   "requested_value": "20295",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd1ffa9b",
+    "verifier_a": "verifiera-36839f53",
+    "verifier_b": "verifierb-da1c9ea1",
+    "reviewer": "review-ed9419ad"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "0d66049b21c19c51467e78b9b034436a891ace3f8a6bde1827a061b40bc5783b",
+    "verifier-a": "cdffc6b40f8d912f94dc515ce4460dceef46bfc5133a9bf9108bbb023dcb35d3",
+    "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
+    "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
+   }
   }
  ]
 }
