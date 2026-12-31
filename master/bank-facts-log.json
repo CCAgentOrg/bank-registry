@@ -39911,6 +39911,226 @@
     "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
     "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
    }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026', active tab 'List of Insured Banks', download 21.12.2026-updated-list-of-active-insured-banks.xlsx) and found the entry 'Dharashiv District Central Co-Operative Bank Limited, Dharashiv,Maharashtra' in the letter-D section. Identity tied to the packet via DICGC's current name, the 2026 Maharashtra GR for Dharashiv DCCB, the archived official site odccbank.com (Osmanabad DCCB) and the press statement that Dharashiv DCC Bank was formerly Osmanabad DCC Bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the archived official About page http://web.archive.org/web/20240516035316/https://odccbank.com/about.html and it reads verbatim: 'उस्मानाबाद जिल्हा मध्यवर्ती सहकारी बँक मर्या. उस्मानाबाद या बँकेची नोंदणी दि. १७/०८/१९८४ रोजी झालेली असून त्याचा नोंदणी क्र. OSM/BNK/(C)26/84.85/Date 17/08/1984 हा आहे.', i.e. registration/establishment 17/08/1984. Scout noted an unfetched cooperatives.gov.in listing with 15/08/1984 for the same pre-rename bank; the bank's own published statement is the primary source and was inspected here, so the day-level value stands (year 1984 agrees in any case).",
+   "value": "1984-08-17",
+   "requested_value": "1984-08-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the cited Indian Cooperative article (2026-03-18) and it states verbatim: 'the Maharashtra-based Dharashiv District Central Cooperative Bank (formerly Osmanabad District Central Cooperative Bank)'. Corroborated by the archived official site (Osmanabad District Central Co-op Bank Ltd) and NAFSCOB directory entry 20 still under the Osmanabad name.",
+   "value": [
+    "Osmanabad District Central Cooperative Bank"
+   ],
+   "requested_value": [
+    "Osmanabad District Central Cooperative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I inspected DICGC's insured-banks list which records the bank as 'Dharashiv District Central Co-Operative Bank Limited, Dharashiv,Maharashtra' (current district/state), and the archived official About page which places the headquarters at Osmanabad ('मुख्यालय उस्मानाबाद येथे आहे'; address सोलापूर रोड, उस्मानाबाद - ४१३५०१). Osmanabad district was renamed Dharashiv, so both sources describe the same place under the old and new name.",
+   "value": "Dharashiv, Maharashtra",
+   "requested_value": "Dharashiv, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks and the active insured-banks list carries exactly 'Dharashiv District Central Co-Operative Bank Limited, Dharashiv,Maharashtra'; the 2026 Maharashtra GR (orgpedia/mahGRs transcription) is headed 'Dharashiv District Central Co-operative Bank'. Identity to the packet (Osmanabad DCCB / apex dharashivdcc.bank.in) is established by the press-confirmed rename.",
+   "value": "Dharashiv District Central Co-Operative Bank Limited",
+   "requested_value": "Dharashiv District Central Co-Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I extracted text from the cited NAFSCOB 'District Central Cooperative Banks in India - Directory 2025-2026' PDF and entry 20 'OSMANABAD DISTRICT CENTRAL COOPERATIVE BANK LTD.', OSMANABAD DCC BANK NEW BLDG., SOLAPUR ROAD, AT & P.O. OSMANABAD - 413 501, email mds@odccbank.com, lists 'SHRI VIJAY S. GHONSE ... MANGING DIRECTOR ... 222819' (office phone). Same bank: address and odccbank.com email match the archived official site. Directory edition is current (file dated 2026-09). Caveat noted for the auditor: the entry still uses the pre-rename district name, and the bank is under state-directed revival, but nothing fetched contradicts Ghonse holding the MD office.",
+   "value": "Vijay S. Ghonse",
+   "requested_value": "Vijay S. Ghonse",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. DICGC lists the entity as a District Central Co-Operative Bank; the archived official site meta description says it 'is registered under the Maharashtra State Co-operative Societies Act, 1960 for Osmanabad district only', and the 2026 Maharashtra GR sanctions government equity of Rs 74.00 crore to revive it, which is state share capital support and not a change of ownership.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the mahGRs transcription of Maharashtra Government Decision No. JIMS 0124 / P.S. 16/2-C dated 30 March 2026 for Dharashiv District Central Co-operative Bank; it cites 'Letter from the Commissioner and Registrar, Pune' and requires 'the approval of the Commissioner and Registrar of Cooperatives, Co-operative Societies, Pune', i.e. the Maharashtra state Registrar of Co-operative Societies is the bank's supervising co-operative authority; the archived official site confirms registration under the Maharashtra State Co-operative Societies Act, 1960.",
+   "value": "Commissioner and Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Commissioner and Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
+  },
+  {
+   "at": "2026-12-31T13:44:40.492122+00:00",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the archived official About page and it gives the number verbatim: 'त्याचा नोंदणी क्र. OSM/BNK/(C)26/84.85/Date 17/08/1984'. The OSM/BNK prefix is consistent with Osmanabad district co-operative registration.",
+   "value": "OSM/BNK/(C)26/84.85",
+   "requested_value": "OSM/BNK/(C)26/84.85",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8bd1114a",
+    "verifier_a": "verifiera-7fa3ae7d",
+    "verifier_b": "verifierb-56b41e81",
+    "reviewer": "review-2201d704"
+   },
+   "bundle": "2026-12-31-133325-batch",
+   "bundle_hashes": {
+    "scout": "04be59bb888d32c7ae9ff63f098fb299b55da3c82190d6494393d47ac983b6e0",
+    "verifier-a": "1da42834c3f319c599f6307adc8a7252e0e5960589dce773224a5fb0abb86305",
+    "verifier-b": "b786525213b07f3bc89e12fa336db40eb7b763e232e3eef2f4da48ab7d4041e5",
+    "review": "2a4084162bd5f6e320d0ffef27eb3c87afcdcba6401b7782390a649f8c86baa8"
+   }
   }
  ]
 }
