@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -6,6 +6,14 @@
 <title>Review → PR — bank.in Active-bank Master</title>
 <meta name="description" content="Review queue for the .bank.in active-bank master: match apexes to banks, bind RBI banks to IFSC codes, flag legacy codes — then raise a PR.">
 <link rel="canonical" href="https://bankregistry.cashlessconsumer.in/review.html">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2307343b'/%3E%3Crect x='9' y='9' width='46' height='46' rx='3' fill='none' stroke='%23d9ece7' stroke-width='2'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fbfdfb'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/style.css">
 <meta property="og:title" content="Review → PR — bank.in Active-bank Master">
 <meta property="og:description" content="Review queue for the .bank.in active-bank master: match apexes to banks, bind RBI banks to IFSC codes, flag legacy codes — then raise a PR.">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/review.html">
@@ -14,7 +22,6 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Review → PR — bank.in Active-bank Master">
 <meta name="twitter:description" content="Review queue for the .bank.in active-bank master: match apexes to banks, bind RBI banks to IFSC codes, flag legacy codes — then raise a PR.">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,30 +45,25 @@
   ]
 }
 </script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
 <style>
   .rv-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 18px; align-items: start; }
   .rv-side { position: sticky; top: 12px; background: var(--paper); border: 1.5px solid var(--ink); border-radius: 12px; padding: 14px 16px; }
   .rv-side h2 { font-family: var(--serif); font-weight: 400; font-size: 22px; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
   .rv-side .cnt { font-family: var(--sans); font-size: 11px; font-weight: 700; background: var(--navy); color: #fff; border-radius: 999px; padding: 1px 8px; }
   .rv-side input[type=password], .rv-side input[type=text] {
-    width: 100%; padding: 7px 9px; border: 1.5px solid var(--line); border-radius: 7px;
-    font: inherit; font-size: 12.5px; background: #fff; margin-bottom: 7px;
+    width: 100%; padding: 7px 9px; border: 1.5px solid var(--line); border-radius: var(--radius-sm);
+    font: inherit; font-size: 12.5px; background: var(--paper); margin-bottom: 7px;
   }
-  .rv-side input[type=search] { width: 100%; padding: 7px 9px; border: 1.5px solid var(--line); border-radius: 7px; font: inherit; font-size: 13px; }
+  .rv-side input[type=search] { width: 100%; padding: 7px 9px; border: 1.5px solid var(--line); border-radius: var(--radius-sm); font: inherit; font-size: 13px; }
   .rv-side .rv-btnrow { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
   .rv-side button, .rv-item button {
     border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink);
-    padding: 5px 10px; border-radius: 7px; font-weight: 600; font-size: 12px; cursor: pointer;
+    padding: 5px 10px; border-radius: var(--radius-sm); font-weight: 600; font-size: 12px; cursor: pointer;
     font-family: var(--sans);
   }
-  .rv-side button:hover, .rv-item button:hover { background: #f2ecdc; }
+  .rv-side button:hover, .rv-item button:hover { background: var(--highlight); }
   .rv-side button:disabled { opacity: 0.4; cursor: default; }
-  .rv-item button.ghost { border-color: var(--line); font-weight: 500; color: #4a4536; }
+  .rv-item button.ghost { border-color: var(--line); font-weight: 500; color: var(--muted); }
   .rv-item button small { color: var(--muted); font-weight: 400; margin-left: 3px; }
   .rv-check { display: flex; gap: 6px; align-items: center; font-size: 11.5px; color: var(--muted); margin-bottom: 8px; }
   .rv-status { font-size: 12px; margin-top: 8px; word-break: break-word; }
@@ -89,23 +91,22 @@
 </style>
 </head>
 <body>
-<header class="masthead">
-  <div class="running">
-    <span>Registry of Records · Master Review</span>
-    <span>CashlessConsumer</span>
-    <span>Review → PR</span>
-  </div>
-  <div class="mh-inner">
-    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>MASTER REVIEW</small></div>
-    <div>
-      <h1>Review → PR</h1>
-      <p class="mh-sub">Close the gaps in the <a href="./">active-bank master</a>: bind <code>.bank.in</code> apexes to banks, bind RBI-listed banks to IFSC codes, flag legacy IFSC entities. Your decisions become a pull request.</p>
-      <p class="mh-meta"><a href="./">← Birth &amp; Death Registry</a> · <a href="bank/incidents/timeline.html">Cyber incidents timeline</a> · <a href="quality.html">Data quality</a> · <a href="intel/">Intel</a> · queue <b id="qcount">…</b></p>
-    </div>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="br-head">
+  <div class="br-head-in">
+    <a class="br-brand" href="./"><span class="br-mark" aria-hidden="true">B</span>Bankregistry</a>
+    <nav class="br-nav" aria-label="Primary"><a href="hosts/">Host scans</a><a href="bank/">Bank Kundli</a><a href="bank/incidents/">Cyber incidents</a><a href="docs/">Docs</a></nav>
   </div>
 </header>
+<div class="br-docket">
+  <div class="br-docket-in">
+    <nav class="br-crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Bankregistry</a></li><li><span aria-current="page">Review → PR</span></li></ol></nav>
+  </div>
+</div>
 
-<main class="wrap">
+<main class="wrap" id="main">
+  <h1>Review → PR</h1>
+  <p class="card-sub">Close the gaps in the <a href="./">active-bank master</a>: bind <code>.bank.in</code> apexes to banks, bind RBI-listed banks to IFSC codes, flag legacy IFSC entities. Your decisions become a pull request. Queue <b id="qcount">…</b>.</p>
   <div class="rv-layout">
     <section>
       <div class="controls">
@@ -134,16 +135,23 @@
       <p class="rv-note">The token stays in this browser and talks straight to <code>api.github.com</code>. The PR adds overrides to <code>master/overrides.json</code>; merging triggers the rebuild. Agentic path: save the downloaded decisions file and run <code>python3 scripts/review_submit.py decisions.json --pr</code>.</p>
     </aside>
   </div>
+  <p class="card-sub">Queue and index: <code>master/review-queue.json</code>, <code>master/banks-index.json</code>. Overrides land in <code>master/overrides.json</code>; see <code>master/README.md</code>.</p>
+  <p class="card-sub"><a href="about.html">About &amp; credits</a> — how this registry is built and the support that powers it.</p>
+  <p class="card-sub"><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> — machine-readable maps for AI assistants.</p>
+  <p class="card-sub">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
-
-<footer class="foot">
-  <p>Queue and index: <code>master/review-queue.json</code>, <code>master/banks-index.json</code>. Overrides land in <code>master/overrides.json</code>; see <code>master/README.md</code>.</p>
-  <p><a href="about.html">About &amp; credits</a> — how this registry is built and the support that powers it.</p>
-  <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> — machine-readable maps for AI assistants.</p>
-  <p>Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</footer>
 
 <script src="assets/review.js" defer></script>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
+<footer class="br-foot">
+  <div class="br-foot-in">
+    <div class="br-foot-cols">
+    <div class="br-fcol"><h2>Registry</h2><ul><li><a href="hosts/">Host scans</a></li><li><a href="bank/">Bank Kundli</a></li><li><a href="bank/incidents/">Cyber incidents</a></li><li><a href="docs/">Docs</a></li></ul></div>
+    <div class="br-fcol"><h2>Reference</h2><ul><li><a href="regulatory.html">RBI rules</a></li><li><a href="quality.html">Data quality</a></li><li><a href="intel/">Intel blog</a></li><li><a href="monthly/">Monthly reports</a></li><li><a href="review.html">Review → PR</a></li></ul></div>
+    <div class="br-fcol"><h2>About</h2><ul><li><a href="about.html">About &amp; credits</a></li><li><a href="docs/data.html">Data &amp; agents</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="llms-full.txt">llms-full.txt</a></li><li><a href="sitemap.xml">sitemap</a></li></ul></div>
+    </div>
+    <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an independent public record of .bank.in domains and Indian bank security posture, published by CashlessConsumer.</p>
+  </div>
+</footer>
 </body>
 </html>

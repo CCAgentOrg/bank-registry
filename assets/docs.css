@@ -1,0 +1,164 @@
+/* ==========================================================================
+   Docs section — assets/docs.css
+   Page styles layered on assets/site.css tokens. No new :root tokens.
+   Layout: page head, section blocks, tables, definition lists, role cards.
+   ========================================================================== */
+
+/* ---- Page head ----------------------------------------------------------- */
+
+.dc-head { margin: 4px 0 18px; }
+
+.dc-lede {
+  max-width: 68ch;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.dc-toc { margin-top: 4px; }
+
+/* ---- Sections ------------------------------------------------------------ */
+
+.dc-section {
+  margin: 0 0 34px;
+  scroll-margin-top: 16px;
+}
+
+.dc-section > h2 {
+  font-size: 1.45rem;
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.dc-section > h3 {
+  font-size: 1.12rem;
+  margin: 22px 0 8px;
+}
+
+.dc-section > p,
+.dc-section > ul,
+.dc-section > ol {
+  max-width: 75ch;
+}
+
+.dc-section > p { margin: 0 0 1em; }
+
+.dc-section > ul,
+.dc-section > ol {
+  margin: 0 0 1em;
+  padding-left: 1.4em;
+}
+
+.dc-section > ul li,
+.dc-section > ol li { margin: 0.35em 0; }
+
+.dc-section > .dc-note,
+.dc-note {
+  max-width: 75ch;
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.dc-section > .br-callout { margin: 0 0 16px; }
+
+/* ---- Tables -------------------------------------------------------------- */
+
+.dc-table-wrap { max-height: 520px; }
+
+.dc-table { font-size: 13px; }
+
+.dc-table td { vertical-align: top; }
+
+.dc-table code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.dc-table-build { max-height: 0; }
+
+.dc-nowrap { white-space: nowrap; }
+
+.dc-muted {
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ---- Definition lists ---------------------------------------------------- */
+
+.dc-kv {
+  max-width: 78ch;
+  margin: 0 0 16px;
+}
+
+.dc-kv dt {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.dc-kv dd { color: var(--ink); }
+
+/* ---- Role cards (Agents we use) ------------------------------------------ */
+
+.dc-roles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 14px;
+  margin: 0 0 16px;
+}
+
+.dc-role { margin: 0; min-width: 0; }
+
+.dc-role h3 {
+  font-size: 1.1rem;
+  margin: 0 0 6px;
+}
+
+.dc-role h3 .br-tag {
+  margin-left: 4px;
+  vertical-align: middle;
+  font-weight: 400;
+}
+
+.dc-role p {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+
+.dc-role dl {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 4px 10px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.dc-role dt {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.dc-role dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.dc-role dd code { white-space: normal; overflow-wrap: anywhere; }
+
+/* ---- Code blocks --------------------------------------------------------- */
+
+.dc-section > pre { margin: 0 0 16px; }
+
+/* ---- Responsive ---------------------------------------------------------- */
+
+@media (max-width: 720px) {
+  .dc-roles { grid-template-columns: 1fr; }
+  .dc-role { padding: 14px 14px; }
+  .dc-table-wrap { max-height: none; }
+  .dc-section > h2 { font-size: 1.3rem; }
+}

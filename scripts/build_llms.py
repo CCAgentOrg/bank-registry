@@ -161,6 +161,8 @@ def main():
     A("")
     A(f"- [Birth & Death Registry]({BASE}/): consumer-facing audit portal — Overview dashboard (seven objective checks), Find your bank lookup (by name, IFSC code or .bank.in domain), Security checks, Email trust, Changes, About, plus detailed records: census explorer, active-bank master, timeline, death registry, states, trivia.")
     A(f"- [Find your bank]({BASE}/?tab=bank): consumer lookup — type a bank name, IFSC code or .bank.in domain to see plain-language results (email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files). Try `{BASE}/?tab=bank&q=HDFC`.")
+    A(f"- [Host scans]({BASE}/hosts/): host estate and trust-check hub — DNSSEC, DMARC, SPF, DKIM, MTA-STS, DANE, BIMI, security.txt, HTTPS/TLS coverage; searchable host explorer with status and flags; links to the per-bank Kundli and Data quality.")
+    A(f"- [Docs]({BASE}/docs/): how the registry is built — [about]({BASE}/about.html), [agents we use]({BASE}/docs/agents.html), [sources]({BASE}/docs/sources.html), [methodology & editorial bar]({BASE}/docs/methodology.html), [data & agents]({BASE}/docs/data.html), [data quality]({BASE}/quality.html), [RBI rules]({BASE}/regulatory.html).")
     A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
     A(f"- [Find your bank — Bank Kundli]({BASE}/?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, cyber incidents, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per apex also exists at `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`); the static A–Z index is at `{BASE}/bank/`.")
     inc_counts = inc.get("counts") or {}
@@ -406,6 +408,42 @@ def main():
     <loc>{BASE}/bank/</loc>
     <lastmod>{snap}</lastmod>
     <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>{BASE}/hosts/</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>{BASE}/docs/</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>{BASE}/docs/agents.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>{BASE}/docs/sources.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>{BASE}/docs/methodology.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>{BASE}/docs/data.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
 __BANK_URLS__

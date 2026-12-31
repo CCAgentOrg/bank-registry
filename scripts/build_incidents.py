@@ -24,7 +24,14 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import theme  # noqa: E402
+
 BASE = "https://bankregistry.cashlessconsumer.in"
+GOAT = (
+    '<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" '
+    'async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>'
+)
 
 STATUS_LABEL = {
     "verified": "Verified by our bench",
@@ -169,30 +176,15 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
     canonical = f"{BASE}/bank/incidents/"
     desc = ("Cyber incidents recorded against Indian banks: breach claims, ransomware, defacements, "
             "cyber heists, confirmed disclosures and regulatory findings in the all-time public record, each with claim status and verification level.")
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cyber incidents per bank — bank.in Birth &amp; Death Registry</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{canonical}">
-<meta property="og:title" content="Cyber incidents per bank">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
-<link rel="stylesheet" href="../../assets/kundli.css">
-</head>
-<body>
-<header class="khead">
-  <a href="../../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a><a href="../../quality.html">Data quality</a><a href="../../intel/">Intel</a></nav>
-  <span class="snap">Snapshot {esc(snapshot)}</span>
-</header>
-<main class="kwrap">
-  <p class="kicker">Bank Kundli · Cyber incidents</p>
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        '<meta property="og:title" content="Cyber incidents per bank">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta name="robots" content="index,follow">'
+    )
+    page_body = f"""  <p class="kicker">Bank Kundli · Cyber incidents</p>
   <h1>Cyber incidents per bank</h1>
   <p class="ksub">{len(rows)} of {total_banks} active banks have a recorded cyber incident in the public record. Every bank has its own incident subpage — banks with no recorded incident carry their deep-sweep status. Ledger updated {esc(seed_updated)}.</p>
   <p class="ksub"><a href="timeline.html"><b>Chronological timeline — all {sum(len(v) for v in rec_by_bank.values())} incidents, newest first →</b></a></p>
@@ -202,13 +194,20 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
     <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data.</p>
     <p class="knote">Browse all <a href="../">bank kundli pages</a> · <a href="../../?tab=bank">Find your bank</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a> · <a href="../../quality.html">data quality</a> · <a href="../../intel/">intel</a> · <a href="../../about.html">about</a></p>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-</body>
-</html>
-"""
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>"""
+    page = theme.document(
+        "Cyber incidents per bank — bank.in Birth & Death Registry",
+        desc,
+        prefix="../../",
+        active="incidents",
+        crumbs=[("Bankregistry", ""), ("Cyber incidents", None)],
+        snapshot=snapshot,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        body=page_body,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
 
 
 def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
@@ -268,40 +267,20 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
     canonical = f"{BASE}/bank/incidents/timeline.html"
     desc = (f"Chronological timeline of all {n} cyber incidents recorded against Indian banks — newest first, "
             "grouped by year, each with claim status, bank and source link.")
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cyber incidents timeline — bank.in Birth &amp; Death Registry</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{canonical}">
-<meta property="og:title" content="Cyber incidents timeline">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
-<link rel="stylesheet" href="../../assets/kundli.css">
-<style>
-.tl-years {{ font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 0 0 18px; line-height: 1.9; }}
-.tl-years a {{ color: var(--navy); }}
-.tl-count {{ font-family: var(--mono); font-size: 11px; color: var(--muted); margin-left: 6px; }}
-.tltxt {{ display: block; }}
-.tltxt > a {{ text-decoration: none; }}
-.tltxt > a:hover {{ text-decoration: underline; }}
-.tl-meta {{ display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }}
-</style>
-</head>
-<body>
-<header class="khead">
-  <a href="../../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a><a href="../../quality.html">Data quality</a><a href="../../intel/">Intel</a></nav>
-  <span class="snap">Snapshot {esc(snapshot)}</span>
-</header>
-<main class="kwrap" id="main">
-  <p class="kicker">Bank Kundli · Cyber incidents · Timeline</p>
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        '<meta property="og:title" content="Cyber incidents timeline">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta name="robots" content="index,follow">\n'
+        '<style>\n'
+        '.tltxt { display: block; }\n'
+        '.tltxt > a { text-decoration: none; }\n'
+        '.tltxt > a:hover { text-decoration: underline; }\n'
+        '</style>'
+    )
+    page_body = f"""  <p class="kicker">Bank Kundli · Cyber incidents · Timeline</p>
   <h1>Cyber incidents timeline</h1>
   <p class="ksub">{n} recorded incidents across {n_banks} banks, newest first · all-time public record · ledger updated {esc(seed_updated)}. <a href="./">Browse by bank</a> · <a href="../">Bank kundli index</a>.</p>
   <div class="tl-filters" role="search">
@@ -323,11 +302,8 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
     <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data. Absence of an entry records what the public record shows — it is not proof that no incident occurred.</p>
     <p class="knote">Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="../">bank kundli pages</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
-  <p class="kfoot"><a href="#main">↑ Back to top</a> · Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a> · <a href="../../quality.html">data quality</a> · <a href="../../intel/">intel</a> · <a href="../../about.html">about</a></p>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-<script>
+  <p class="kfoot"><a href="#main">↑ Back to top</a> · Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+  <script>
 (function () {{
   var q = document.getElementById("tl-q"), st = document.getElementById("tl-st"), out = document.getElementById("tl-count-out");
   var body = document.getElementById("tl-body");
@@ -347,10 +323,20 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
   q.addEventListener("input", apply);
   st.addEventListener("change", apply);
 }})();
-</script>
-</body>
-</html>
-"""
+</script>"""
+    page = theme.document(
+        "Cyber incidents timeline — bank.in Birth & Death Registry",
+        desc,
+        prefix="../../",
+        active="incidents",
+        crumbs=[("Bankregistry", ""), ("Cyber incidents", "bank/incidents/"), ("Timeline", None)],
+        snapshot=snapshot,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        body=page_body,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
 
 
 def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, tickers=None, sweep_state=None):
@@ -412,32 +398,16 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
         "isPartOf": {"@type": "WebSite", "name": "bank.in Birth & Death Registry", "url": BASE + "/"},
         "about": {"@type": "Organization", "name": name},
     }
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{canonical}">
-<meta property="og:title" content="{esc(name)} — Cyber incidents">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:type" content="website">
-<meta name="robots" content="{robots}">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%239b2c2c'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>!</text></svg>">
-<link rel="stylesheet" href="../../assets/kundli.css">
-<script type="application/ld+json">{json.dumps(ld)}</script>
-</head>
-<body>
-<header class="khead">
-  <a href="../../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a><a href="../../quality.html">Data quality</a><a href="../../intel/">Intel</a></nav>
-  <span class="snap">Snapshot {esc(snapshot)}</span>
-</header>
-<main class="kwrap">
-  <p class="kicker">Bank Kundli · Cyber incidents</p>
+    robots_meta = '<meta name="robots" content="index,follow">\n' if n else ""
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f'<meta property="og:title" content="{esc(name)} — Cyber incidents">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        + robots_meta
+    ).rstrip("\n")
+    page_body = f"""  <p class="kicker">Bank Kundli · Cyber incidents</p>
   <h1>{esc(name)}</h1>
   <p class="ksub">{sub}</p>
 {body_cards}
@@ -447,13 +417,22 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
     <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="timeline.html">chronological timeline</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   {cross}
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../../?tab=bank&amp;apex={esc(apex)}">kundli</a> · <a href="./">incident index</a> · <a href="../../quality.html">data quality</a> · <a href="../../intel/">intel</a> · <a href="../../about.html">about</a></p>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-</body>
-</html>
-"""
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>"""
+    page = theme.document(
+        title,
+        desc,
+        prefix="../../",
+        active="incidents",
+        crumbs=[("Bankregistry", ""), ("Cyber incidents", "bank/incidents/"), (name, None)],
+        snapshot=snapshot,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        jsonld=ld,
+        noindex=(not n),
+        body=page_body,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
 
 
 def main() -> int:

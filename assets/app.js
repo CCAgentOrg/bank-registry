@@ -834,7 +834,7 @@ function renderBankDetail(b) {
 }
 
 /* ---------- SVG bar charts ---------- */
-function barChart(data, { color = "#1e3a5f", labelEvery = 2, height = 190, valueKey = "n", labelKey = "m" } = {}) {
+function barChart(data, { color = "#0c4a52", labelEvery = 2, height = 190, valueKey = "n", labelKey = "m" } = {}) {
   const W = 640, H = height, padL = 34, padR = 8, padT = 16, padB = 26;
   const iw = W - padL - padR, ih = H - padT - padB;
   const max = Math.max(...data.map((d) => d[valueKey]), 1);
@@ -871,7 +871,7 @@ function niceCeil(n) {
   return 10 * p;
 }
 
-function hbars(items, color = "#1e3a5f") {
+function hbars(items, color = "#0c4a52") {
   const max = Math.max(...items.map(([, n]) => n), 1);
   return `<div class="bars">${items.map(([lbl, n]) => `
     <div class="brow">
@@ -896,12 +896,12 @@ function renderTimeline() {
     <div class="card">
       <h2>Birth certificates — <span style="color:var(--navy)">WHOIS registration dates</span></h2>
       <p class="card-sub">When each <code>X.bank.in</code> apex was created in the .bank.in registry, from WHOIS <code>created</code> fields: 1,569 registered apexes, 2025-06 → 2026-12. .bank.in opened for registration in 2025. Peak month: <b>${esc(peakBirth.m)}</b> with <b>${fmt(peakBirth.n)}</b> new banks.</p>
-      <div class="chart">${barChart(births, { color: "#1c6b3d", labelEvery: 2 })}</div>
+      <div class="chart">${barChart(births, { color: "#12613c", labelEvery: 2 })}</div>
     </div>
     <div class="card">
       <h2>Our census first sighting — <span style="color:var(--navy)">discovery dates</span></h2>
       <p class="card-sub">When a host first appeared in the bank-in-domains probe ledger (daily git, Jun → Dec 2026). The June baseline holds everything known at census start; the August spike is the CT-log expansion. Peak: <b>${esc(peakDisc.m)}</b> with <b>${fmt(peakDisc.n)}</b> first-sightings. <i>Caveat: the ledger freezes each row's probe result at first sighting, so this is a discovery timeline, not a liveness-over-time timeline.</i></p>
-      <div class="chart">${barChart(disc, { color: "#1e3a5f", labelEvery: 1 })}</div>
+      <div class="chart">${barChart(disc, { color: "#0c4a52", labelEvery: 1 })}</div>
     </div>
     <div class="two-col">
       <div class="card">
@@ -912,7 +912,7 @@ function renderTimeline() {
       <div class="card">
         <h2>Who holds the most apexes</h2>
         <p class="card-sub">Registrant name on registered apexes (WHOIS). Most banks hold a single apex.</p>
-        ${hbars(state.stats.top_registrants.slice(0, 12).map((r) => [r.name, r.n]), "#1c6b3d")}
+        ${hbars(state.stats.top_registrants.slice(0, 12).map((r) => [r.name, r.n]), "#12613c")}
       </div>
     </div>`;
 }

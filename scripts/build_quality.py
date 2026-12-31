@@ -33,6 +33,12 @@ DOCS_DEEP = "https://github.com/CCAgentOrg/bank-registry/blob/main/docs/deep-res
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import factlib as F  # noqa: E402
+import theme  # noqa: E402
+
+GOAT = (
+    '<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" '
+    'async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>'
+)
 
 FRESH_DAYS = 2
 AGING_DAYS = 7
@@ -1080,16 +1086,20 @@ def build_html(q):
             },
         ],
     }
-    ld_json = json.dumps(ld).replace("</", "<\\/")
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        '<meta property="og:title" content="Data quality &amp; verification — bank.in Birth &amp; Death Registry">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta property="og:site_name" content="bank.in Birth &amp; Death Registry">\n'
+        '<meta name="robots" content="index,follow">\n'
+        '<meta name="twitter:card" content="summary">\n'
+        '<meta name="twitter:title" content="Data quality &amp; verification — bank.in Birth &amp; Death Registry">\n'
+        f'<meta name="twitter:description" content="{esc(desc)}">'
+    )
 
-    body = f"""<a class="skip-link" href="#main">Skip to main content</a>
-<header class="khead">
-  <a href="./">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="./?tab=bank">Find your bank</a><a href="bank/incidents/timeline.html">Incidents timeline</a><a href="review.html">Review → PR</a><a href="regulatory.html">RBI rules</a></nav>
-  <span class="snap">Snapshot {esc(snapshot)}</span>
-</header>
-<main class="kwrap" id="main">
-  <p class="kicker">Registry · Data quality</p>
+    body = f"""  <p class="kicker">Registry · Data quality</p>
   <h1>Data quality &amp; verification</h1>
   <p class="ksub">How fresh and complete the registry data is: probe coverage and age, reviewed bank-profile facts, incident verification levels, and master-data hygiene. Built from committed registry data only; the machine-readable version is <a href="data/quality.json"><code>data/quality.json</code></a> (generated {esc(q["generated_at"])}).</p>
 
@@ -1203,41 +1213,22 @@ def build_html(q):
     <p class="knote">Data catalog: <a href="data/catalog.json"><code>data/catalog.json</code></a> · source: <a href="https://github.com/CCAgentOrg/bank-registry" rel="noopener">github.com/CCAgentOrg/bank-registry</a> · <a href="about.html">about &amp; credits</a>.</p>
   </section>
 
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="./">census</a> · <a href="about.html">about</a> · <a href="data/quality.json">quality.json</a></p>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>"""
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>"""
 
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Data quality &amp; verification — bank.in Birth &amp; Death Registry</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{canonical}">
-<meta property="og:title" content="Data quality &amp; verification — bank.in Birth &amp; Death Registry">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
-<meta name="robots" content="index,follow">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Data quality &amp; verification — bank.in Birth &amp; Death Registry">
-<meta name="twitter:description" content="{esc(desc)}">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/kundli.css">
-<script type="application/ld+json">{ld_json}</script>
-</head>
-<body>
-{body}
-</body>
-</html>
-"""
+    page = theme.document(
+        "Data quality & verification — bank.in Birth & Death Registry",
+        desc,
+        prefix="",
+        active="docs",
+        crumbs=[("Bankregistry", ""), ("Docs", "docs/"), ("Data quality", None)],
+        snapshot=snapshot,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        jsonld=ld,
+        body=body,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
 
 
 def main() -> int:

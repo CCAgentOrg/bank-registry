@@ -34,6 +34,9 @@ from urllib.parse import urlparse
 from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import theme  # noqa: E402
+
 DATA = ROOT / "data"
 INTEL_DATA = DATA / "intel"
 POSTS_DIR = INTEL_DATA / "posts"
@@ -357,59 +360,60 @@ FAVICON = (
 )
 
 
+ANALYTICS_NOTE = (
+    '  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) '
+    'counts aggregate page visits only — no cookies, IP addresses, user agents or individual '
+    'pageviews. No advertising or cross-site trackers.</p>'
+)
+
+
 def head_html(*, title, desc, canonical, og_type="website", og_image=None, ld=None, twitter_card="summary"):
-    ld_json = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") if ld is not None else None
     og_image_line = ""
     if og_image:
         og_image_line = (
             f'<meta property="og:image" content="{esc(og_image)}">\n'
-            f'<meta name="twitter:image" content="{esc(og_image)}">'
+            f'<meta name="twitter:image" content="{esc(og_image)}">\n'
         )
-    ld_line = f'<script type="application/ld+json">{ld_json}</script>' if ld_json else ""
-    return f'''<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{esc(canonical)}">
-<meta property="og:title" content="{esc(title)}">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{esc(canonical)}">
-<meta property="og:type" content="{esc(og_type)}">
-<meta property="og:site_name" content="{SITE}">
-{og_image_line}
-<meta name="robots" content="index,follow">
-<meta name="twitter:card" content="{esc(twitter_card)}">
-<meta name="twitter:title" content="{esc(title)}">
-<meta name="twitter:description" content="{esc(desc)}">
-<link rel="alternate" type="application/rss+xml" title="Change intel — bank.in Birth &amp; Death Registry" href="{BASE}/intel/feed.xml">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
-<link rel="icon" href="{FAVICON}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/kundli.css">
-{ld_line}
-</head>
-<body>'''
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f'<meta property="og:title" content="{esc(title)}">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        f'<meta property="og:type" content="{esc(og_type)}">\n'
+        f'<meta property="og:site_name" content="{SITE}">\n'
+        + og_image_line
+        + '<meta name="robots" content="index,follow">\n'
+        f'<meta name="twitter:card" content="{esc(twitter_card)}">\n'
+        f'<meta name="twitter:title" content="{esc(title)}">\n'
+        f'<meta name="twitter:description" content="{esc(desc)}">\n'
+        f'<link rel="alternate" type="application/rss+xml" title="Change intel — bank.in Birth &amp; Death Registry" href="{BASE}/intel/feed.xml">'
+    )
+    return theme.head(
+        title,
+        desc,
+        "../",
+        jsonld=ld,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+    )
 
 
-def header_html(latest_date: str) -> str:
-    snap = f'\n  <span class="snap">Latest finding {esc(latest_date)}</span>' if latest_date else ""
-    return f'''<a class="skip-link" href="#main">Skip to main content</a>
-<header class="khead">
-  <a href="../index.html">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../index.html?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../quality.html">Data quality</a><a href="index.html">Change intel</a></nav>{snap}
-</header>'''
+def header_html(latest_date: str, crumbs=None) -> str:
+    parts = [
+        theme.skip_link(),
+        theme.topbar("../", "", snapshot=latest_date),
+    ]
+    if crumbs:
+        parts.append(theme.docket("../", crumbs))
+    return "\n".join(parts)
 
 
 def footer_html() -> str:
-    return f'''  <p class="kfoot">Generated from published change-intel posts — <a href="../index.html">census</a> · <a href="../quality.html">data quality</a> · <a href="index.html">change intel</a> · <a href="feed.xml">RSS feed</a> · <a href="../about.html">about &amp; credits</a></p>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>'''
+    return (
+        theme.footer("../")
+        + '\n<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" '
+        'async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>'
+    )
 
 
 def _poster_img(src: str, width: int, height: int, alt: str, lazy: bool) -> str:
@@ -508,18 +512,20 @@ def render_index_html(posts) -> str:
   </section>'''
 
     count_line = f" · {len(posts)} published finding{'s' if len(posts) != 1 else ''}" if posts else ""
-    body = f'''{header_html(latest_date)}
+    body = f'''{header_html(latest_date, [("Bankregistry", ""), ("Intel", None)])}
 <main class="kwrap" id="main">
   <p class="kicker">Registry · Change intel</p>
   <h1>Change intel</h1>
   <p class="ksub">Daily change-intel findings on the .bank.in estate — what changed, why it matters and what we could not confirm. Every finding is detected by the daily change-intel scan and published only after a human approves its rendered poster; nothing here is auto-published.</p>
   <p class="knote">Machine-readable index: <a href="../data/intel/index.json"><code>data/intel/index.json</code></a> · RSS: <a href="feed.xml">feed.xml</a>{count_line}</p>
 {listing}
+{ANALYTICS_NOTE}
+</main>
 {footer_html()}
 </body>
 </html>
 '''
-    return head_html(title=title, desc=desc, canonical=canonical, ld=ld) + "\n" + body
+    return head_html(title=title, desc=desc, canonical=canonical, ld=ld) + "\n<body>\n" + body
 
 
 # ---------------------------------------------------------------- post page
@@ -628,7 +634,7 @@ def render_post_html(p) -> str:
     poster = p["poster"]
     approval = p["approval"]
 
-    body = f'''{header_html(p["date"])}
+    body = f'''{header_html(p["date"], [("Bankregistry", ""), ("Intel", "intel/"), (p["slug"], None)])}
 <main class="kwrap" id="main">
   <p class="kicker">Change intel · {esc(p["date"])}</p>
   <h1>{esc(p["headline"])}</h1>
@@ -688,6 +694,8 @@ def render_post_html(p) -> str:
     <p class="knote">Machine-readable post: <a href="../data/intel/posts/{esc(slug)}.json"><code>data/intel/posts/{esc(slug)}.json</code></a> · <a href="../data/intel/index.json"><code>data/intel/index.json</code></a> · <a href="index.html">all change intel</a>.</p>
   </section>
 
+{ANALYTICS_NOTE}
+</main>
 {footer_html()}
 </body>
 </html>
@@ -695,7 +703,7 @@ def render_post_html(p) -> str:
     return head_html(
         title=title, desc=desc, canonical=canonical, og_type="article",
         og_image=og_image, ld=ld, twitter_card="summary_large_image",
-    ) + "\n" + body
+    ) + "\n<body>\n" + body
 
 
 # ---------------------------------------------------------------- rss feed

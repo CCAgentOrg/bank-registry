@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -6,34 +6,38 @@
 <title>Regulatory map — .bank.in obligations &amp; what the registry shows</title>
 <meta name="description" content="Mapping .bank.in domain security signals (DNSSEC, DMARC, HTTPS, test estates, IPv6) to RBI and CERT-In obligations, with live evidence from the bank.in registry.">
 <link rel="canonical" href="https://bankregistry.cashlessconsumer.in/regulatory.html">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2307343b'/%3E%3Crect x='9' y='9' width='46' height='46' rx='3' fill='none' stroke='%23d9ece7' stroke-width='2'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fbfdfb'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/style.css">
 <meta property="og:title" content="Regulatory map — .bank.in obligations &amp; what the registry shows">
 <meta property="og:description" content="Every signal in the registry mapped to the rule that should stop it: RBI .bank.in mandate, RBI 2026 Cybersecurity Directions, CERT-In 2022 Directions.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/regulatory.html">
 <meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
 <meta name="twitter:card" content="summary">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="https://bankregistry.cashlessconsumer.in/llms.txt">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
-<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="running">
-    <span>Registry of Records · .bank.in</span>
-    <span>CashlessConsumer</span>
-    <span>Regulatory map</span>
-  </div>
-  <div class="mh-inner">
-    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
-    <div>
-      <h1>What the rules <em>require</em></h1>
-      <p class="mh-sub">Every security signal in this registry, mapped to the Indian rule that should be stopping it — and the gap our data shows.</p>
-      <p class="mh-meta"><a href="./">← Birth &amp; Death Registry</a> · <a href="?tab=bank">Find your bank</a> · <a href="bank/incidents/timeline.html">Cyber incidents timeline</a> · <a href="review.html">Review → PR</a> · <a href="monthly/">Monthly reports</a> · <a href="quality.html">Data quality</a> · <a href="intel/">Intel</a></p>
-    </div>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="br-head">
+  <div class="br-head-in">
+    <a class="br-brand" href="./"><span class="br-mark" aria-hidden="true">B</span>Bankregistry</a>
+    <nav class="br-nav" aria-label="Primary"><a href="hosts/">Host scans</a><a href="bank/">Bank Kundli</a><a href="bank/incidents/">Cyber incidents</a><a href="docs/">Docs</a></nav>
   </div>
 </header>
+<div class="br-docket">
+  <div class="br-docket-in">
+    <nav class="br-crumbs" aria-label="Breadcrumb"><ol><li><a href="./">Bankregistry</a></li><li><span aria-current="page">Regulatory map</span></li></ol></nav>
+  </div>
+</div>
 
-<main class="wrap">
+<main class="wrap" id="main">
+<h1>What the rules <em>require</em></h1>
+<p class="card-sub">Every security signal in this registry, mapped to the Indian rule that should be stopping it — and the gap our data shows.</p>
 <section class="card">
   <h2>How to read this page</h2>
   <p class="card-sub">This registry is a passive census: public DNS records, WHOIS, and single read-only HTTPS/TLS handshakes. It does not test authentication, does not send payloads, and does not touch customer data. Each row below takes one thing we measured and asks: <b>under which obligation would a bank have to fix it?</b> Where no rule directly mandates the practice, we say so and label it a hygiene gap.</p>
@@ -144,6 +148,11 @@
   <h2>Method &amp; limits</h2>
   <p class="card-sub">Passive and read-only: public DNS queries (A, AAAA, MX, TXT, NS, CAA, DS), WHOIS/registry snapshots from captn3m0/bank.in, and single GET/HEAD probes with TLS handshakes. No authentication attempted, no writes, no payloads, no personal data published. Counts are from the snapshot named above and change daily; the datasets behind every figure are on the <a href="?tab=about">About</a> tab and in <code>data/catalog.json</code>.</p>
 </section>
+
+<section class="card">
+  <p class="card-sub"><a href="about.html">About &amp; credits</a> — how this registry is built and the support that powers it · <a href="quality.html">Data quality</a> · <a href="intel/">Intel</a></p>
+  <p class="card-sub">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+</section>
 </main>
 
 <script>
@@ -174,9 +183,15 @@ Promise.all([
 }).catch(() => {});
 </script>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-<footer class="foot">
-  <p><a href="about.html">About &amp; credits</a> — how this registry is built and the support that powers it · <a href="quality.html">Data quality</a> · <a href="intel/">Intel</a></p>
-  <p>Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+<footer class="br-foot">
+  <div class="br-foot-in">
+    <div class="br-foot-cols">
+    <div class="br-fcol"><h2>Registry</h2><ul><li><a href="hosts/">Host scans</a></li><li><a href="bank/">Bank Kundli</a></li><li><a href="bank/incidents/">Cyber incidents</a></li><li><a href="docs/">Docs</a></li></ul></div>
+    <div class="br-fcol"><h2>Reference</h2><ul><li><a href="regulatory.html">RBI rules</a></li><li><a href="quality.html">Data quality</a></li><li><a href="intel/">Intel blog</a></li><li><a href="monthly/">Monthly reports</a></li><li><a href="review.html">Review → PR</a></li></ul></div>
+    <div class="br-fcol"><h2>About</h2><ul><li><a href="about.html">About &amp; credits</a></li><li><a href="docs/data.html">Data &amp; agents</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="llms-full.txt">llms-full.txt</a></li><li><a href="sitemap.xml">sitemap</a></li></ul></div>
+    </div>
+    <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an independent public record of .bank.in domains and Indian bank security posture, published by CashlessConsumer.</p>
+  </div>
 </footer>
 </body>
 </html>

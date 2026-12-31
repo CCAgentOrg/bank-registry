@@ -1,0 +1,275 @@
+/* ==========================================================================
+   Host scans hub — assets/hosts.css
+   Page styles layered on assets/site.css tokens. No new :root tokens.
+   Layout: hero, stat row, trust-check ledger, estate explorer, gap tables.
+   ========================================================================== */
+
+/* ---- Hero ---------------------------------------------------------------- */
+
+.hs-hero { margin: 4px 0 20px; }
+
+.hs-lede {
+  max-width: 68ch;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.hs-hero .br-subnav { margin: 14px 0 0; }
+
+/* ---- Sections ------------------------------------------------------------ */
+
+.hs-section {
+  margin: 0 0 36px;
+  scroll-margin-top: 16px;
+}
+
+.hs-sec-head { margin: 0 0 12px; }
+
+.hs-sec-head h2 {
+  font-size: 1.45rem;
+  margin: 0 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.hs-sec-note {
+  max-width: 78ch;
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.hs-stats .br-stat .l code { font-size: 0.92em; }
+
+/* ---- Trust-check ledger -------------------------------------------------- */
+
+.hs-ledger {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.hs-check {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 6px 32px;
+  padding: 14px 18px;
+  border-top: 1px solid var(--line-soft);
+}
+.hs-check:first-child { border-top: 0; }
+
+.hs-check h3 {
+  font-size: 1.06rem;
+  margin: 0 0 3px;
+}
+
+.hs-check-main p {
+  max-width: 52ch;
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.hs-measure { align-self: center; min-width: 0; }
+
+.hs-figure {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  margin: 0 0 7px;
+}
+
+.hs-figure strong {
+  font-family: var(--mono);
+  font-size: 16px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.hs-figure span {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.hs-bar {
+  height: 8px;
+  background: var(--line-soft);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.hs-bar > span {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  background: var(--teal);
+  border-radius: 2px;
+}
+
+/* ---- Estate explorer ----------------------------------------------------- */
+
+.hs-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 18px;
+  margin: 0 0 10px;
+}
+.hs-controls[hidden] { display: none; }
+
+.hs-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 280px;
+  min-width: 0;
+  max-width: 460px;
+}
+
+.hs-field-status { flex: 0 1 180px; max-width: 180px; }
+
+.hs-field label {
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+.hs-field .br-search { max-width: none; }
+
+.hs-select {
+  width: 100%;
+  min-height: 42px;
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 8px 10px;
+}
+.hs-select:focus { border-color: var(--teal); }
+
+.hs-count {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.hs-table-wrap { max-height: 560px; }
+
+.hs-table { min-width: 720px; }
+
+.hs-host .mono {
+  font-size: 12.5px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.hs-apex { white-space: nowrap; }
+
+.hs-date { white-space: nowrap; }
+
+.hs-flags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.hs-flags .br-tag {
+  padding: 1px 6px;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.hs-none { color: var(--muted); }
+
+.hs-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 0;
+}
+.hs-pager[hidden] { display: none; }
+
+.hs-page {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.hs-pager .br-btn[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.hs-pager .br-btn.secondary[disabled]:hover {
+  background: var(--paper);
+  color: var(--teal);
+  border-color: var(--line);
+}
+
+/* ---- Gap tables ---------------------------------------------------------- */
+
+.hs-lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.hs-lists .br-card {
+  margin: 0;
+  min-width: 0;
+}
+
+.hs-list h3 {
+  font-size: 1.1rem;
+  margin: 0 0 4px;
+}
+
+.hs-list-note {
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.hs-list-wrap { max-height: 340px; }
+
+.hs-list-wrap .br-table th { font-size: 12px; }
+
+/* ---- Responsive ---------------------------------------------------------- */
+
+@media (max-width: 760px) {
+  .hs-lists { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .hs-check {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 13px 14px;
+  }
+  .hs-table { min-width: 640px; }
+  .hs-field,
+  .hs-field-status {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+  .hs-hero .br-subnav a { padding: 6px 10px; }
+}

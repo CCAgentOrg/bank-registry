@@ -9,14 +9,23 @@ import argparse
 import html
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import theme  # noqa: E402
+
 DATA = ROOT / "data"
 OUT = ROOT / "bank"
 BASE = "https://bankregistry.cashlessconsumer.in"
 
 esc = html.escape
+
+GOAT = (
+    '<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" '
+    'async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>'
+)
 
 
 def load(rel, default):
@@ -520,7 +529,8 @@ def main() -> int:
             timeline.append(("Dead hosts", str(b["dl"])))
         tl_html = "".join(f'<li><span class="tldate">{esc(dt)}</span><span>{esc(lbl)}</span></li>' for lbl, dt in timeline)
 
-        canonical = f"{BASE}/bank/{esc(d)}.html"
+        canonical = f"{BASE}/bank/{d}.html"
+        og_title = f"{d} — Bank Kundli"
         ld = {
             "@context": "https://schema.org",
             "@type": "WebPage",
@@ -529,33 +539,16 @@ def main() -> int:
             "isPartOf": {"@type": "WebSite", "name": "bank.in Birth & Death Registry", "url": BASE + "/"},
             "about": {"@type": "Organization", "name": name or d},
         }
+        extra_head = (
+            f'<link rel="canonical" href="{esc(canonical)}">\n'
+            f'<meta property="og:title" content="{esc(og_title)}">\n'
+            f'<meta property="og:description" content="{esc(desc)}">\n'
+            f'<meta property="og:url" content="{esc(canonical)}">\n'
+            '<meta property="og:type" content="website">\n'
+            '<meta name="robots" content="index,follow">'
+        )
 
-        page = f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{canonical}">
-<meta property="og:title" content="{esc(d)} — Bank Kundli">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
-<link rel="stylesheet" href="../assets/kundli.css">
-<script type="application/ld+json">{json.dumps(ld)}</script>
-</head>
-<body>
-<header class="khead">
-  <a href="../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a><a href="../quality.html">Data quality</a><a href="../intel/">Intel</a></nav>
-  <span class="snap">Snapshot {esc(snapshot)}</span>
-</header>
-<main class="kwrap">
-  <p class="kicker">Bank Kundli</p>
+        body = f"""  <p class="kicker">Bank Kundli</p>
   <h1>{esc(d)}</h1>
   <p class="ksub">{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}{(" · NSE: " + esc(tk.get("symbol", ""))) if tk else ""}</p>
   <div class="kgrid">{kpi_html}</div>
@@ -594,13 +587,22 @@ def main() -> int:
     <p class="table-hint">Swipe the table sideways for more columns →</p>
     {more}
   </section>
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census</a> · <a href="../?q={esc(d)}">search {esc(d)}</a> · <a href="../review.html">review queue</a> · <a href="../quality.html">data quality</a> · <a href="../intel/">intel</a> · <a href="../about.html">about</a></p>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-</body>
-</html>
-"""
+  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>"""
+
+        page = theme.document(
+            title,
+            desc,
+            prefix="../",
+            active="bank",
+            crumbs=[("Bankregistry", ""), ("Bank Kundli", "bank/"), (d, None)],
+            snapshot=snapshot,
+            extra_css=("kundli.css",),
+            extra_head=extra_head,
+            jsonld=ld,
+            body=body,
+            main_class="kwrap",
+        )
+        page = page.replace("</body>", GOAT + "\n</body>")
         (OUT / f"{d}.html").write_text(page)
         written += 1
 
@@ -717,30 +719,6 @@ def build_index(banks, master, snapshot, incidents=None):
         "numberOfItems": total_banks + total_other,
     }
 
-    css = """
-.kcontrols { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0 8px; border-bottom: 1px solid var(--line); }
-#ki-q { width: 100%; padding: 11px 14px; font-size: 15px; border: 1.5px solid var(--ink); border-radius: 8px; background: var(--paper); color: var(--ink); font-family: var(--sans); }
-#ki-q:focus { outline: 2px solid var(--navy); outline-offset: 1px; }
-.kletters { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
-.kletters button { font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); background: transparent; color: var(--muted); border-radius: 999px; padding: 3px 8px; cursor: pointer; }
-.kletters button.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-.kcount { font-family: var(--mono); font-size: 11px; color: var(--muted); margin: 10px 0 0; }
-.kletter { font-family: var(--serif); font-size: 30px; font-weight: 400; margin: 28px 0 8px; border-bottom: 2px solid var(--ink); padding-bottom: 2px; }
-.klist { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-.kbank { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
-.kbmain { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
-.kbname { font-weight: 600; font-size: 15px; }
-.kcat { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
-.krbi { font-family: var(--mono); font-size: 10px; background: rgba(28,107,61,.12); color: var(--green); border-radius: 999px; padding: 1px 7px; }
-.kifsc { font-family: var(--mono); font-size: 11px; color: var(--navy); }
-.kapex { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-.kapexlink { font-family: var(--mono); font-size: 12px; text-decoration: none; background: rgba(30,58,95,.07); padding: 3px 8px; border-radius: 6px; }
-.kapexlink:hover { background: rgba(30,58,95,.16); }
-.kindex [hidden] { display: none !important; }
-.kother-sub { margin: 0 0 10px; font-size: 13px; }
-@media (max-width: 600px) { .kletter { font-size: 24px; } }
-"""
-
     js = """
 (function () {
   var q = document.getElementById('ki-q');
@@ -782,33 +760,16 @@ def build_index(banks, master, snapshot, incidents=None):
 })();
 """
 
-    page = f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>All banks — Bank Kundli index · bank.in Birth &amp; Death Registry</title>
-<meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{canonical}">
-<meta property="og:title" content="All banks — Bank Kundli index">
-<meta property="og:description" content="{esc(desc)}">
-<meta property="og:url" content="{canonical}">
-<meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary" href="{BASE}/llms.txt">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
-<link rel="stylesheet" href="../assets/kundli.css">
-<style>{css}</style>
-<script type="application/ld+json">{json.dumps(ld)}</script>
-</head>
-<body>
-<header class="khead">
-  <a href="../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a><a href="../quality.html">Data quality</a><a href="../intel/">Intel</a></nav>
-  <span class="snap">Snapshot {esc(snapshot)}</span>
-</header>
-<main class="kwrap kindex">
-  <p class="kicker">Bank Kundli · index</p>
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        '<meta property="og:title" content="All banks — Bank Kundli index">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta name="robots" content="index,follow">'
+    )
+
+    body = f"""  <p class="kicker">Bank Kundli · index</p>
   <h1>All banks, A to Z</h1>
   <p class="ksub">{total_banks:,} banks with a Bank Kundli · {total_links:,} .bank.in domains · {total_other:,} other .bank.in domains. One page per domain: birth date, hosts, trust checks, IFSC identity.</p>
   <div class="kcontrols">
@@ -819,14 +780,23 @@ def build_index(banks, master, snapshot, incidents=None):
   <p class="ksub" id="ki-empty" hidden>No bank matched. Try a shorter name or the four-letter IFSC code (e.g. HDFC).</p>
   {''.join(sections)}
   {other_section}
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../">census explorer</a> · <a href="../?tab=bank">find your bank</a> · <a href="../review.html">review queue</a> · <a href="../quality.html">data quality</a> · <a href="../intel/">intel</a> · <a href="../about.html">about</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script>{js}</script>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-</body>
-</html>
-"""
+  <script>{js}</script>"""
+
+    page = theme.document(
+        "All banks — Bank Kundli index · bank.in Birth & Death Registry",
+        desc,
+        prefix="../",
+        active="bank",
+        crumbs=[("Bankregistry", ""), ("Bank Kundli", None)],
+        snapshot=snapshot,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        jsonld=ld,
+        body=body,
+        main_class="kwrap kindex",
+    )
+    page = page.replace("</body>", GOAT + "\n</body>")
     (OUT / "index.html").write_text(page)
     print(f"wrote bank/index.html — {total_banks} banks, {total_links} kundli links, {total_other} other domains")
 

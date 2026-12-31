@@ -11,13 +11,47 @@ data/changes.json (rolling day feed), data/hosts.json (hostnames per month not s
 lists are limited to what the change feed holds).
 """
 import json
+import sys
 from collections import OrderedDict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import theme  # noqa: E402
+
 DATA = ROOT / "data"
 OUT = ROOT / "monthly"
 BASE = "https://bankregistry.cashlessconsumer.in"
+
+GOAT = (
+    '<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" '
+    'async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>'
+)
+ANALYTICS_NOTE = (
+    '<p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) '
+    'counts aggregate page visits only — no cookies, IP addresses, user agents or individual '
+    'pageviews. No advertising or cross-site trackers.</p>'
+)
+
+
+def render_page(*, title, desc, canonical, md, snapshot, crumbs, body):
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f'<link rel="alternate" type="text/markdown" href="{esc(md)}">'
+    )
+    page = theme.document(
+        title,
+        desc,
+        prefix="../",
+        active="incidents",
+        crumbs=crumbs,
+        snapshot=snapshot,
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        body=body + "\n" + ANALYTICS_NOTE,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
 
 
 def load(p, default):
@@ -33,26 +67,6 @@ def fmt(n):
 
 def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-
-
-PAGE = """<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title>
-<meta name="description" content="{desc}">
-<link rel="canonical" href="{canonical}">
-<link rel="stylesheet" href="../assets/kundli.css">
-<link rel="alternate" type="text/markdown" href="{md}">
-</head><body>
-<header class="khead"><a href="../">← bank.in Birth &amp; Death Registry</a><nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a><a href="../quality.html">Data quality</a><a href="../intel/">Intel</a></nav><span class="snap">Snapshot {snap}</span></header>
-<main class="kwrap">
-{body}
-<p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a> · <a href="../intel/">intel</a> · <a href="../about.html">about &amp; credits</a></p>
-<p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
-</main>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
-</body></html>
-"""
 
 
 def main() -> int:
@@ -118,7 +132,16 @@ def main() -> int:
         title = f"bank.in monthly report — {key}"
         desc = f".bank.in namespace in {key}: {fmt(b_n)} registrations, {fmt(d_n)} hosts first seen."
         body = "\n".join(lines_h)
-        (OUT / f"{key}.html").write_text(PAGE.format(title=title, desc=esc(desc), canonical=canon, md=md, snap=esc(snap), body=body))
+        page = render_page(
+            title=title,
+            desc=desc,
+            canonical=canon,
+            md=md,
+            snapshot=snap,
+            crumbs=[("Bankregistry", ""), ("Monthly reports", "monthly/"), (key, None)],
+            body=body,
+        )
+        (OUT / f"{key}.html").write_text(page)
         (OUT / f"{key}.md").write_text("\n".join(mdlines))
         links.append((key, b_n, d_n, new_h, deaths))
 
@@ -128,9 +151,16 @@ def main() -> int:
     for key, b_n, d_n, nh, dt in links:
         idx.append(f"<tr><td><a href=\"{key}.html\">{key}</a> <a href=\"{key}.md\">md</a></td><td>{fmt(b_n)}</td><td>{fmt(d_n)}</td><td>{fmt(nh)}</td><td>{fmt(dt)}</td></tr>")
     idx.append("</tbody></table>")
-    (OUT / "index.html").write_text(PAGE.format(
-        title="bank.in monthly reports", desc="Monthly reports for the .bank.in namespace.",
-        canonical=f"{BASE}/monthly/index.html", md=f"{BASE}/monthly/index.html", snap=esc(snap), body="\n".join(idx)))
+    index_page = render_page(
+        title="bank.in monthly reports",
+        desc="Monthly reports for the .bank.in namespace.",
+        canonical=f"{BASE}/monthly/index.html",
+        md=f"{BASE}/monthly/index.html",
+        snapshot=snap,
+        crumbs=[("Bankregistry", ""), ("Monthly reports", None)],
+        body="\n".join(idx),
+    )
+    (OUT / "index.html").write_text(index_page)
     print(f"monthly: {len(months)} reports")
     return 0
 

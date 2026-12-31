@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -6,6 +6,14 @@
 <title>bank.in Birth &amp; Death Registry</title>
 <meta name="description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
 <link rel="canonical" href="https://bankregistry.cashlessconsumer.in/">
+<link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2307343b'/%3E%3Crect x='9' y='9' width='46' height='46' rx='3' fill='none' stroke='%23d9ece7' stroke-width='2'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fbfdfb'%3EB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/style.css">
 <meta property="og:title" content="bank.in Birth &amp; Death Registry">
 <meta property="og:description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/">
@@ -14,8 +22,6 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="bank.in Birth &amp; Death Registry">
 <meta name="twitter:description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
-<link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
-<link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -105,15 +111,16 @@
   ]
 }
 </script>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231e3a5f'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23fff' font-family='Georgia'>B</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
-<header class="masthead">
+<header class="br-head">
+  <div class="br-head-in">
+    <a class="br-brand" href="./"><span class="br-mark" aria-hidden="true">B</span>Bankregistry</a>
+    <nav class="br-nav" aria-label="Primary"><a href="hosts/">Host scans</a><a href="bank/">Bank Kundli</a><a href="bank/incidents/">Cyber incidents</a><a href="docs/">Docs</a></nav>
+  </div>
+</header>
+<section class="masthead" aria-label="Registry headline">
   <div class="running">
     <span>Registry of Records · .bank.in</span>
     <span>CashlessConsumer</span>
@@ -122,8 +129,8 @@
   <div class="mh-inner">
     <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
     <div>
-      <h1>Birth &amp; Death <em>Registry</em></h1>
-      <p class="mh-sub">CashlessConsumer's continuous audit of India's <code>.bank.in</code> banking domains — every bank, every host, alive or exposed.</p>
+      <h1>Bankregistry</h1>
+      <p class="mh-sub"><strong>The .bank.in Birth &amp; Death Registry</strong> — CashlessConsumer's continuous audit of India's <code>.bank.in</code> banking domains: every bank, every host, alive or exposed.</p>
       <p class="mh-meta">Snapshot <b id="snapshot"></b> · <span id="hero-totals"></span> · sources: bank-in-domains probe ledger + captn3m0/bank.in</p>
   <div class="mh-actions">
     <a class="mh-btn primary" href="?tab=bank">Find your bank →</a>
@@ -131,9 +138,9 @@
   </div>
     </div>
   </div>
-</header>
+</section>
 
-<nav class="tabs tabs-main" aria-label="Primary">
+<nav class="tabs tabs-main" aria-label="Views">
   <button data-tab="overview" class="on">Overview</button>
   <button data-tab="bank">Find your bank</button>
   <button data-tab="reports">Security checks</button>
@@ -141,12 +148,6 @@
   <button data-tab="changes">Changes</button>
   <button data-tab="about">About</button>
   <span class="tab-spacer"></span>
-  <a class="tab-link" href="bank/incidents/timeline.html">Cyber incidents</a>
-  <a class="tab-link" href="regulatory.html">RBI rules</a>
-  <a class="tab-link" href="monthly/">Monthly</a>
-  <a class="tab-link" href="quality.html">Data quality</a>
-  <a class="tab-link" href="intel/">Intel</a>
-  <a class="tab-link" href="review.html">Review → PR</a>
   <button class="tab-link copy-link" type="button" data-copyurl="1" title="Copy a shareable link to the current view" aria-label="Copy a shareable link to the current view">🔗<span class="copy-label"> Copy link</span></button>
 </nav>
 <nav class="tabs tabs-sub" aria-label="Detailed records">
@@ -191,12 +192,23 @@
   <section id="panel-about" class="tab-panel" hidden></section>
 </main>
 
-<footer class="foot">
+<section class="foot" aria-label="Sources and definitions">
   <p>Sources: <a href="https://github.com/CCAgentOrg/bank-in-domains">CCAgentOrg/bank-in-domains</a> daily probe ledger · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS registry + live DNS) · death recheck <span class="js-snapshot"></span>.</p>
   <p>Alive = resolves now or previously probed resolving · Silent = in the ever-seen corpus with no live address · Dead = probed resolving earlier, now answers with no address (NXDOMAIN or empty response) at the <span class="js-snapshot"></span> recheck. DNS has no death certificates; these are the closest thing.</p>
   <p><a href="about.html">About &amp; credits</a> — how this registry is built and the support that powers it.</p>
   <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap</a> — machine-readable maps of this registry for AI assistants.</p>
   <p>Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+</section>
+
+<footer class="br-foot">
+  <div class="br-foot-in">
+    <div class="br-foot-cols">
+    <div class="br-fcol"><h2>Registry</h2><ul><li><a href="hosts/">Host scans</a></li><li><a href="bank/">Bank Kundli</a></li><li><a href="bank/incidents/">Cyber incidents</a></li><li><a href="docs/">Docs</a></li></ul></div>
+    <div class="br-fcol"><h2>Reference</h2><ul><li><a href="regulatory.html">RBI rules</a></li><li><a href="quality.html">Data quality</a></li><li><a href="intel/">Intel blog</a></li><li><a href="monthly/">Monthly reports</a></li><li><a href="review.html">Review → PR</a></li></ul></div>
+    <div class="br-fcol"><h2>About</h2><ul><li><a href="about.html">About &amp; credits</a></li><li><a href="docs/data.html">Data &amp; agents</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="llms-full.txt">llms-full.txt</a></li><li><a href="sitemap.xml">sitemap</a></li></ul></div>
+    </div>
+    <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an independent public record of .bank.in domains and Indian bank security posture, published by CashlessConsumer.</p>
+  </div>
 </footer>
 
 <div id="help-pop" class="help-pop" role="dialog" aria-label="Explanation" hidden></div>
