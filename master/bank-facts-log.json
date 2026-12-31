@@ -38897,6 +38897,126 @@
     "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
     "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
    }
+  },
+  {
+   "at": "2026-12-31T13:16:38.828036+00:00",
+   "bank_id": "nasik-zila-mahila-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page states 'This List has been updated as on December 21, 2026' and carries the entry 'Nashik Jilha Mahila Sahakari Bank Ltd.,,Nashik,Maharashtra' as a distinct row from the namesake 'Nashik Zilla Mahila Vikas Sahakari Bank,Nashik,Maharashtra'. Identity ties to the packet bank (Nasik Zila Mahila Sahakari Bank, IFSC prefix NJSX, single branch, sample IBKL0458NJM per data/ifsc_dir.json; Nasik/Nashik and Zila/Jilha are transliterations; no 'Vikas'). Both verifiers confirmed with identity_ok=true; no reject/abstain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-316df945",
+    "verifier_a": "verifiera-4cbdaadb",
+    "verifier_b": "verifierb-5b83334c",
+    "reviewer": "review-819dcd62"
+   },
+   "bundle": "2026-12-31-130926-batch",
+   "bundle_hashes": {
+    "scout": "c1db9472d3eae4326066664df275c3ab9e5888c2a4b765253525b4bfb396097d",
+    "verifier-a": "45c1714fee2133b0721025cb0e08190b5c98daf34c0fa9062d80e9dbe75320ff",
+    "verifier-b": "5bc008616fdfb955c71ec72fd3148f611994eea8f869f14e1594393fd9489044",
+    "review": "28d8a4991e730d7d611b152afa4ae2683de5ba06846814a84ab6fdf4db364e1c"
+   }
+  },
+  {
+   "at": "2026-12-31T13:16:38.828036+00:00",
+   "bank_id": "nasik-zila-mahila-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://api.gleif.org/api/v1/lei-records/335800GKPU64HUSCLV03 myself: entity.legalName 'THE NASHIK JILHA MAHILA SAHAKARI BANK LIMITED', legal/headquarters address 'BUILDING NO-3, SECOND, STADIUM COMPLEX, M.G.ROAD' (Stadium Complex, M.G. Road = this bank, not the namesake at Old Agra Road), region IN-MH, postal 422001, status ACTIVE, creationDate '1973-07-10T18:30:00Z' (18:30Z = local IST midnight, so the calendar day is offset-ambiguous; year-only precision '1973' is correct for the date_year type). Both verifiers confirmed with identity_ok=true and the same caveat.",
+   "value": "1973",
+   "requested_value": "1973",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-316df945",
+    "verifier_a": "verifiera-4cbdaadb",
+    "verifier_b": "verifierb-5b83334c",
+    "reviewer": "review-819dcd62"
+   },
+   "bundle": "2026-12-31-130926-batch",
+   "bundle_hashes": {
+    "scout": "c1db9472d3eae4326066664df275c3ab9e5888c2a4b765253525b4bfb396097d",
+    "verifier-a": "45c1714fee2133b0721025cb0e08190b5c98daf34c0fa9062d80e9dbe75320ff",
+    "verifier-b": "5bc008616fdfb955c71ec72fd3148f611994eea8f869f14e1594393fd9489044",
+    "review": "28d8a4991e730d7d611b152afa4ae2683de5ba06846814a84ab6fdf4db364e1c"
+   }
+  },
+  {
+   "at": "2026-12-31T13:16:38.828036+00:00",
+   "bank_id": "nasik-zila-mahila-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both cited sources: the DICGC insured-banks row places the bank at Nashik, Maharashtra, and RBI press release prid=58548 (22 Aug 2024) names 'The Nashik Jilha Mahila Sahakari Bank Ltd, Nashik, Maharashtra'. My GLEIF fetch gives the same registered office at M.G. Road, Nashik 422001, region IN-MH (city field misspelt 'MASHIK' in the LEI record). Both verifiers confirmed.",
+   "value": "Nashik, Maharashtra",
+   "requested_value": "Nashik, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-316df945",
+    "verifier_a": "verifiera-4cbdaadb",
+    "verifier_b": "verifierb-5b83334c",
+    "reviewer": "review-819dcd62"
+   },
+   "bundle": "2026-12-31-130926-batch",
+   "bundle_hashes": {
+    "scout": "c1db9472d3eae4326066664df275c3ab9e5888c2a4b765253525b4bfb396097d",
+    "verifier-a": "45c1714fee2133b0721025cb0e08190b5c98daf34c0fa9062d80e9dbe75320ff",
+    "verifier-b": "5bc008616fdfb955c71ec72fd3148f611994eea8f869f14e1594393fd9489044",
+    "review": "28d8a4991e730d7d611b152afa4ae2683de5ba06846814a84ab6fdf4db364e1c"
+   }
+  },
+  {
+   "at": "2026-12-31T13:16:38.828036+00:00",
+   "bank_id": "nasik-zila-mahila-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58548 myself: the order text reads 'imposed a monetary penalty of Rs 50,000 ... on The Nashik Jilha Mahila Sahakari Bank Ltd, Nashik, Maharashtra (the bank)'. DICGC spells it 'Nashik Jilha Mahila Sahakari Bank Ltd.' and GLEIF 'THE NASHIK JILHA MAHILA SAHAKARI BANK LIMITED'; the value is the RBI rendering with a closing period, and spelling variance is transliteration only. Both verifiers confirmed.",
+   "value": "The Nashik Jilha Mahila Sahakari Bank Ltd.",
+   "requested_value": "The Nashik Jilha Mahila Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-316df945",
+    "verifier_a": "verifiera-4cbdaadb",
+    "verifier_b": "verifierb-5b83334c",
+    "reviewer": "review-819dcd62"
+   },
+   "bundle": "2026-12-31-130926-batch",
+   "bundle_hashes": {
+    "scout": "c1db9472d3eae4326066664df275c3ab9e5888c2a4b765253525b4bfb396097d",
+    "verifier-a": "45c1714fee2133b0721025cb0e08190b5c98daf34c0fa9062d80e9dbe75320ff",
+    "verifier-b": "5bc008616fdfb955c71ec72fd3148f611994eea8f869f14e1594393fd9489044",
+    "review": "28d8a4991e730d7d611b152afa4ae2683de5ba06846814a84ab6fdf4db364e1c"
+   }
+  },
+  {
+   "at": "2026-12-31T13:16:38.828036+00:00",
+   "bank_id": "nasik-zila-mahila-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I read the RBI press release myself: the penalty is imposed under section 47A(1)(c) read with section 46(4)(i) and section 56 of the Banking Regulation Act, 1949 (section 56 applies the Act to co-operative societies) for contravention of section 26A(2) read with section 56, and the DICGC list I fetched places the bank among insured co-operative banks. No government, private, foreign or joint ownership shown in any fetched source; GLEIF shows only direct/ultimate-parent reporting exceptions, i.e. no parent. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-316df945",
+    "verifier_a": "verifiera-4cbdaadb",
+    "verifier_b": "verifierb-5b83334c",
+    "reviewer": "review-819dcd62"
+   },
+   "bundle": "2026-12-31-130926-batch",
+   "bundle_hashes": {
+    "scout": "c1db9472d3eae4326066664df275c3ab9e5888c2a4b765253525b4bfb396097d",
+    "verifier-a": "45c1714fee2133b0721025cb0e08190b5c98daf34c0fa9062d80e9dbe75320ff",
+    "verifier-b": "5bc008616fdfb955c71ec72fd3148f611994eea8f869f14e1594393fd9489044",
+    "review": "28d8a4991e730d7d611b152afa4ae2683de5ba06846814a84ab6fdf4db364e1c"
+   }
   }
  ]
 }
