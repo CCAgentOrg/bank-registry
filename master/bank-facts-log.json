@@ -36317,6 +36317,174 @@
     "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
     "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
    }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched mahendragarhdccb.bank.in myself (page titles and footer read 'The Mahendragarh Central Co-operative Bank Ltd.', IFSC UTIB0SMCCB1, GST 06AAAAT9320K1ZD, address Mahendragarh 123029, RBI licence RPCD.CHD.MG.(HR)15), tying the entity to the packet apex; body prose renders 'Cooperative' without the hyphen but the legal form 'Ltd.' and name are consistent.",
+   "value": "The Mahendragarh Central Co-operative Bank Ltd.",
+   "requested_value": "The Mahendragarh Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of the About page and History page shows 'Our Headquarters MCCB Bank Head Office Near Anaj Mandi, Railway Road, Mahendragarh - 123029, Haryana, India' and 'Head Office at Near Anaj Mandi, Railway Road, Mahendragarh -123029 (Haryana)'. Third-party directory mention of Narnaul is not evidence; official source preferred.",
+   "value": "Mahendragarh, Haryana",
+   "requested_value": "Mahendragarh, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched both official pages: About page 'A Legacy of Trust Since 1954 ... since its establishment in 1954' and History page 'was established in 1954'. The unresolved lead of a National Cooperative Database 'date of registration 06/09/1964' was not fetchable by either verifier (cooperatives.gov.in timed out) and, even if accurate, is a society registration date that does not contradict a stated establishment year; year-only value per schema.",
+   "value": "1954",
+   "requested_value": "1954",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of the About page shows 'it has grown to become one of the leading cooperative banks in Haryana' and the History page says it 'has grown as one of the leading bank in the State of Haryana in the co-operative sector'; the entity is a district central co-operative bank, so the 'cooperative' enum applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://mahendragarhdccb.bank.in/page/meet-our-bod myself: the BOD card reads 'Sh. Prafulla Ranjan' with role 'Managing Director'. No page names another person as MD (a General Manager is listed separately on another page, not a conflict). Office-holder only, within the no-personal-data rule.",
+   "value": "Prafulla Ranjan",
+   "requested_value": "Prafulla Ranjan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched DICGC's official list of insured banks (page states updated as on December 21, 2026) and the entry 'Mahendragarh Central Co-Op. Bank Ltd.' appears between Mahboobnagar Dist. Co-Op. Central Bank Ltd and Mahesh Sahakari Bank Ltd; the bank's own site footer also states 'The Mahendragarh Central Co-operative Bank Ltd. is registered with DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
+  },
+  {
+   "at": "2026-12-31T11:07:34.227592+00:00",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm, with a caveat I share and checked. I fetched https://coop.haryana.gov.in/: it names 'Dr. Subhita Dhaka Registrar, Co-operative Societies, Haryana' and states 'Cooperative Societies in Haryana are registered under the provisions of Section 8 of The Haryana Cooperative Societies Act, 1984 ... through the online portal of RCS Department' and that the Registrar 'serves as the chief authority responsible for the registration, regulation, and supervision of cooperative societies'. Identity as a Haryana co-operative society (Haryana DCCB, Mahendragarh address, RBI licence RPCD.CHD.(HR)15) is established by the bank's own site; the value is the statutory registering authority for Haryana societies rather than a bank-specific certificate, which is sufficient for this field.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b93d01c0",
+    "verifier_a": "verifiera-5d4902ba",
+    "verifier_b": "verifierb-8d823c76",
+    "reviewer": "review-13279033"
+   },
+   "bundle": "2026-12-31-110101-batch",
+   "bundle_hashes": {
+    "scout": "60c0304b075f902177b1cd987d2110fdf08f1f588fef91900fda73994da6adb7",
+    "verifier-a": "f6fc1483a8521053eb9fb9f446714563e546a82d69de9eb7ac963e80c55ce698",
+    "verifier-b": "a097883e9e95466abc8a41404c905ef8bb7ddd38b7714ce6b14c0ae1ca92d7de",
+    "review": "86928f4fdd283861da6d61871e0b5da4e31cc5fc4085cf09f0c0a2895df7ec1f"
+   }
   }
  ]
 }
