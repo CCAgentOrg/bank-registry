@@ -40975,6 +40975,150 @@
     "verifier-b": "6120037dfb041d77d3f34884b89ad2105eae4351d0cd8f4083c6d99120b5c19e",
     "review": "783062f31a53ae32886cf1b6e3528cbf1a7309dd316b980b92a2285c2bc25649"
    }
+  },
+  {
+   "at": "2026-12-31T15:20:23.420911+00:00",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I re-fetched https://www.dicgc.org.in/insured-banks myself: the page states 'This List has been updated as on December 21, 2026' and carries the entry 'Purnea Central Co-Op. Bank Ltd.' between Puri Urban Co-Operative Bank and Purulia Central Co-Operative Bank (alphabetical ordering, only such name in the list). Identity is tied by the packet apex dccbpurnea.bank.in, whose site-wide footer reads 'DICGC INSURED PURNEA CENTRAL CO-OPERATIVE BANK LTD is registered with DICGC'. No conflicting verifier verdict.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c4a4c02d",
+    "verifier_a": "verifiera-0d2244ad",
+    "verifier_b": "verifierb-8710bdb1",
+    "reviewer": "review-2941afd9"
+   },
+   "bundle": "2026-12-31-151532-batch",
+   "bundle_hashes": {
+    "scout": "fc7d16359a87018de5cb97284498678c9d2f4fa12d2d04b0a6aabea284d554f9",
+    "verifier-a": "a99efcae8e38ef9bfc5c8e957419f2315925ff452a0a0d0495d6add823d4ebf6",
+    "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
+    "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
+   }
+  },
+  {
+   "at": "2026-12-31T15:20:23.420911+00:00",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the GLEIF LEI record 335800F8TJR2H454YT08 directly (golden copy publishDate 2026-12-31): entity legalName 'THE PURNEA DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED', address Sahakari Bhavan 1st Floor Court Compound District Purnea 854301, region IN-BR, validated by RA000778 (Reserve Bank of India) as 'RPCD.DCCB/PAT-29/2012-13', creationDate '1965-03-29T18:30:00Z' (30 Mar 1965 IST). I also re-fetched the National Cooperative Database DCCB table row 30: 'The Purnea District Central Co-operative Bank Ltd. BIHAR PURNIA 30 Jun 1965 sahkarita bhwan, near court compound purnea'. The two registries agree on the year and differ on the day, so year-only '1965' is the correct precision; the bank's own About/History pages carry no body text, as both verifiers note. Caveat recorded: the NCD table was reachable only on the ncdc-stqc.php-staging.com mirror; the year does not rest on that source alone.",
+   "value": "1965",
+   "requested_value": "1965",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c4a4c02d",
+    "verifier_a": "verifiera-0d2244ad",
+    "verifier_b": "verifierb-8710bdb1",
+    "reviewer": "review-2941afd9"
+   },
+   "bundle": "2026-12-31-151532-batch",
+   "bundle_hashes": {
+    "scout": "fc7d16359a87018de5cb97284498678c9d2f4fa12d2d04b0a6aabea284d554f9",
+    "verifier-a": "a99efcae8e38ef9bfc5c8e957419f2315925ff452a0a0d0495d6add823d4ebf6",
+    "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
+    "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
+   }
+  },
+  {
+   "at": "2026-12-31T15:20:23.420911+00:00",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I checked https://dccbpurnea.bank.in/contact-us/ myself: 'Head Office Address: THE PURNEA DISTRICT CENTRAL CO-OPERATIVE BANK LTD Court Compound, Purnea - 854301'. State Bihar from the GLEIF record's headquartersAddress/city 'PURNEA', region 'IN-BR' (inspected directly) and the NCD DCCB table entry 'BIHAR PURNIA'. No verifier rejection or abstention.",
+   "value": "Purnea, Bihar",
+   "requested_value": "Purnea, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c4a4c02d",
+    "verifier_a": "verifiera-0d2244ad",
+    "verifier_b": "verifierb-8710bdb1",
+    "reviewer": "review-2941afd9"
+   },
+   "bundle": "2026-12-31-151532-batch",
+   "bundle_hashes": {
+    "scout": "fc7d16359a87018de5cb97284498678c9d2f4fa12d2d04b0a6aabea284d554f9",
+    "verifier-a": "a99efcae8e38ef9bfc5c8e957419f2315925ff452a0a0d0495d6add823d4ebf6",
+    "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
+    "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
+   }
+  },
+  {
+   "at": "2026-12-31T15:20:23.420911+00:00",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's own apex domain (inspected) carries the page title 'The Purnea District Central Co-operative Bank Ltd. - Court Compound, Purnea - 854301', the header 'The Purnea District Central Co-operative Bank Ltd. Court Compound, Purnea - 854301' and 'Copyright (c) 2026 The Purnea District Central Co-operative Bank Ltd.'; the Contact Us page uses the same name in capitals. Registry variants (GLEIF 'THE PURNEA DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED'; packet alias without hyphens) are the same entity, so the claimed site styling is supported.",
+   "value": "The Purnea District Central Co-operative Bank Ltd.",
+   "requested_value": "The Purnea District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c4a4c02d",
+    "verifier_a": "verifiera-0d2244ad",
+    "verifier_b": "verifierb-8710bdb1",
+    "reviewer": "review-2941afd9"
+   },
+   "bundle": "2026-12-31-151532-batch",
+   "bundle_hashes": {
+    "scout": "fc7d16359a87018de5cb97284498678c9d2f4fa12d2d04b0a6aabea284d554f9",
+    "verifier-a": "a99efcae8e38ef9bfc5c8e957419f2315925ff452a0a0d0495d6add823d4ebf6",
+    "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
+    "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
+   }
+  },
+  {
+   "at": "2026-12-31T15:20:23.420911+00:00",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; no reject. I fetched https://dccbpurnea.bank.in/management-team/ myself: the table row reads '11 AJIT KUMAR Managing Director', and the identical row text is in the Scout and both verifiers' quotes. Verifier A additionally corroborated with the Bihar Co-operative Department key-contacts listing ('Shri Ajit kumar MD, Dist central Co-operative Bank, Purnea'). The Scout's earlier NAFSCOB lead (different name) was flagged only as a lead and is superseded by the bank's live page; no conflicting current source found. Note: the source page publishes personal mobile numbers for office-holders; only the office-holder's name is published in this fact.",
+   "value": "Ajit Kumar",
+   "requested_value": "Ajit Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c4a4c02d",
+    "verifier_a": "verifiera-0d2244ad",
+    "verifier_b": "verifierb-8710bdb1",
+    "reviewer": "review-2941afd9"
+   },
+   "bundle": "2026-12-31-151532-batch",
+   "bundle_hashes": {
+    "scout": "fc7d16359a87018de5cb97284498678c9d2f4fa12d2d04b0a6aabea284d554f9",
+    "verifier-a": "a99efcae8e38ef9bfc5c8e957419f2315925ff452a0a0d0495d6add823d4ebf6",
+    "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
+    "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
+   }
+  },
+  {
+   "at": "2026-12-31T15:20:23.420911+00:00",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The entity is a District Central Co-operative Bank in the Ministry of Cooperation NCD DCCB register (row 30, inspected: 'The Purnea District Central Co-operative Bank Ltd. BIHAR PURNIA'), carries GLEIF legal form FPZK (co-operative) with RBI validation, and is titled 'The Purnea District Central Co-operative Bank' on its own domain. The 'cooperative' enum is the only applicable value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c4a4c02d",
+    "verifier_a": "verifiera-0d2244ad",
+    "verifier_b": "verifierb-8710bdb1",
+    "reviewer": "review-2941afd9"
+   },
+   "bundle": "2026-12-31-151532-batch",
+   "bundle_hashes": {
+    "scout": "fc7d16359a87018de5cb97284498678c9d2f4fa12d2d04b0a6aabea284d554f9",
+    "verifier-a": "a99efcae8e38ef9bfc5c8e957419f2315925ff452a0a0d0495d6add823d4ebf6",
+    "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
+    "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
+   }
   }
  ]
 }
