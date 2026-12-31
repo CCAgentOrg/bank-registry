@@ -47215,6 +47215,198 @@
     "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
     "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
    }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: header reads 'updated as on December 21, 2026' and the T-section of the active 'List of Insured Banks' carries 'Telangana Grameena Bank Telangana State Cooperative Apex Bank Ltd Tellicherry Co-Operative Urban Bank Ltd.' The name matches the packet bank exactly; the separate De-Registered list is a distinct page. Both verifiers confirmed (they cited the same list and correctly distinguished the neighbouring Telangana Grameena Bank RRB).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's About page (tgcab.bank.in/about-us/about-apex-bank): 'Telangana State Co-operative Apex Bank Limited, Hyderabad is registered under State Cooperative Societies Act on 26.03.2015 (Registration No.TAB.321) and commenced its business from 2nd April, 2015 onwards.' Both verifiers also report the homepage saying 'registered on 25.03.2015'; the exact day is internally inconsistent on the bank's own site, but the year-only value 2015 matches the date_year shape and all cited sources. Publishing an exact date would be unsafe; the year is not contested.",
+   "value": "2015",
+   "requested_value": "2015",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page: 'The Andhra Pradesh State Co-operative Bank Limited (APCOB), with Head Office at Hyderabad' and site-wide footer 'Head Office #4-1-441, Bank Street, Troop Bazar Abids, Hyderabad - 500 001.' The bank is the State Cooperative Bank for Telangana (apex tgcab.bank.in, IFSC prefix TSAB). Both verifiers confirmed with the same footer and homepage quotes.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page registration sentence: 'Telangana State Co-operative Apex Bank Limited, Hyderabad is registered under State Cooperative Societies Act on 26.03.2015 (Registration No.TAB.321)'. This is the bank's own legal form; the unhyphenated 'Telangana State Cooperative Apex Bank Ltd' is the DICGC/packet variant already covered by the packet aliases. Both verifiers confirmed.",
+   "value": "Telangana State Co-operative Apex Bank Limited",
+   "requested_value": "Telangana State Co-operative Apex Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched tgcab.bank.in/about-us/board-of-directors: the MD card renders 'Y K Rao' / 'Managing Director, TGCAB', and the page markup at that same card carries the expanded heading 'Sri Yadla Krishna Rao' (in a commented heading immediately above the rendered name). Fetched tgcab.bank.in/contact/senior-officers-of-apex-bank: 'Sri Y. K. Rao / Managing Director'. Both verifiers confirmed the full name from those same two pages (the Scout's annual-report PDF citation could not be text-extracted by the verifiers, so it is not relied on). Office-holder only; value repeated exactly as claimed.",
+   "value": "Yadla Krishna Rao",
+   "requested_value": "Yadla Krishna Rao",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page verbatim: 'It is owned and controlled by its members, who are also its customers, and operates on a cooperative model.' The banner 'State Govt. Partnered Scheduled Bank' is a partnership label, not a government shareholding, and the bank is a society registered under the State Cooperative Societies Act. Both verifiers confirmed the same quote and enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page: registered 'under State Cooperative Societies Act' at Hyderabad, which fixes the Telangana state society registrar; and the fetched Board page shows 'P S Rahul Raj, IAS / Special CC & RCS, Govt. of Telangana' as the Registrar/Vice-Chair nominee, confirming the Government of Telangana's Commissioner & Registrar of Cooperative Societies is the authority. Both verifiers confirmed with the same page quotes.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
+  },
+  {
+   "at": "2026-12-31T21:44:20.851054+00:00",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page contains the exact string: 'registered under State Cooperative Societies Act on 26.03.2015 (Registration No.TAB.321)'. Both verifiers quoted the identical sentence from the same page. Identity tied by apex tgcab.bank.in, IFSC prefix TSAB and the DICGC listing.",
+   "value": "TAB.321",
+   "requested_value": "TAB.321",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a449887f",
+    "verifier_a": "verifiera-d9bae68b",
+    "verifier_b": "verifierb-617a7c32",
+    "reviewer": "review-7496fe9a"
+   },
+   "bundle": "2026-12-31-213758-batch",
+   "bundle_hashes": {
+    "scout": "3a4a23a3280a89ae398788619d53b05d4cc50a55616beeb955385164e58f27e6",
+    "verifier-a": "626e2a9735ad24d1a380443d4a00bafeca9f523c295af07ec33a62b00f2c9abc",
+    "verifier-b": "12e9c996755c9d25ece7e52ed2a2f400c6c6396cf881daeecec82244e0dadb39",
+    "review": "c4ea864162934ead77e954472a7b07cef6225fdc69c6e0b918670c5e2da18fa6"
+   }
   }
  ]
 }
