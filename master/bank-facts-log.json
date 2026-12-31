@@ -33291,6 +33291,174 @@
     "verifier-b": "c733f1410de1a34338ca4bc298622540b2fea4025dd8e2d4b9493b5e817adf37",
     "review": "f461d28c29e2e8aa2829b9fe6585dfd77a91d82a215ff995fc8216813363d6ac"
    }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I re-fetched the bank's About Us page and its footer carries the DICGC mark with the line 'Your deposits are DICGC Insured'. Identity tied to the packet apex jinddccb.bank.in, heading 'THE JIND CENTRAL CO-OPERATIVE BANK LTD', DCCB Jind — Haryana.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched About Us page states verbatim 'Established on 1st November 1966, with the vision of strengthening the cooperative movement', so the full YYYY-MM-DD form is supported.",
+   "value": "1966-11-01",
+   "requested_value": "1966-11-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched About Us page says the bank has 'its registered Head Office in the heart of Jind' and the site's Locate Us block gives 'Bays No. 1-4, Distt. Shopping Center, Huda Market, Jind-126102 (Haryana)'.",
+   "value": "Jind, Haryana",
+   "requested_value": "Jind, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the fetched site masthead reads 'THE JIND CENTRAL CO-OPERATIVE BANK LTD' and the About Us heading 'The Jind Central Co-Operative Bank Ltd.', matching the packet alias in hyphenated title case. Same entity as the packet DCCB anchors.",
+   "value": "The Jind Central Co-operative Bank Ltd.",
+   "requested_value": "The Jind Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the GM Message page ('Sh. Jai Parkash Soni — General Manager') and the home page 'Our Leadership' block again, which names Sh. Jai Parkash Soni as General Manager (Sh. Om Parkash Dhanda is the elected Chairman). No MD/CEO title is published; the General Manager is the bank's executive head, so the value is accepted with that designation caveat.",
+   "value": "Jai Parkash Soni",
+   "requested_value": "Jai Parkash Soni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched coop.haryana.gov.in contains the quoted Q&A line 'Ownership Owned and controlled by its members, who are also users or beneficiaries' and the bank is a Haryana district central co-operative bank (packet category dccb) whose own site describes it as strengthening the cooperative movement. Enum 'cooperative' applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
+  },
+  {
+   "at": "2026-12-31T02:19:13.200593+00:00",
+   "bank_id": "jind-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the fetched Department of Cooperation, Haryana page carries the quoted line that the Registrar under the Haryana Cooperative Societies Act, 1984 and Rules, 1989 is 'the chief authority responsible for the registration, regulation, and supervision of cooperative societies', and its directory lists 'Registrar, Co-operative Societies, Haryana'. Statutory authority for a Haryana DCCB; no bank-specific registration certificate was fetched.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f13cfc4c",
+    "verifier_a": "verifiera-0e9c4fdb",
+    "verifier_b": "verifierb-c960c7b2",
+    "reviewer": "review-f54fb042"
+   },
+   "bundle": "2026-12-31-021456-batch",
+   "bundle_hashes": {
+    "scout": "5c5348a9350ed2020b64d7a4bd3738254bd3276ec1bff52a3cce56f1603e5f07",
+    "verifier-a": "f601c1f31a24fba314327189d52237e7e4d1c44a75bd32b54352552e59fe1b2f",
+    "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
+    "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
+   }
   }
  ]
 }
