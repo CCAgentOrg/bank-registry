@@ -32859,6 +32859,150 @@
     "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
     "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
    }
+  },
+  {
+   "at": "2026-12-31T00:18:37.561749+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shajapur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dicgc.org.in/insured-banks myself; the page reads 'This List has been updated as on December 21, 2026' and carries 'Jila Sah. Kendriya Bank Mydt., Shajapur,' in the J block among the Madhya Pradesh DCCBs. Both verifiers confirmed the same value from the same primary list. Namesakes Shajapur Nagrik Sahakari Bank Mydt. and Raj Rajeshwari Mahila Nagrik Sahakari Bank are separate entries, so identity is not confused.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd917cd5",
+    "verifier_a": "verifiera-2e53932e",
+    "verifier_b": "verifierb-bcc7f371",
+    "reviewer": "review-bb224566"
+   },
+   "bundle": "2026-12-31-001343-batch",
+   "bundle_hashes": {
+    "scout": "72ce45168ef2589f26f300971274f5d1c21c0cf7291e5519c56cc7962a3b3434",
+    "verifier-a": "e1a76cddd7a0d8d8dea9147c32799a424c3ddf4867fcd69079a0129e2e3564f1",
+    "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
+    "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
+   }
+  },
+  {
+   "at": "2026-12-31T00:18:37.561749+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shajapur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's own profile page http://jskbshajapur.in/about-us/your-bank/; under the heading 'जिला सहकारी केन्द्रीय बैंक मर्या. शाजापुर' it states '(क.) बैंक का नाम:- जिला सहकारी केन्द्रीय बैंक मर्यादित शाजापुर'. The claimed value is a faithful Latin transliteration matching the packet alias 'JILA SAHAKARI KENDRIYA BANK MARYADIT SHAJAPUR' and the DICGC spelling on the list I fetched ('Jila Sah. Kendriya Bank Mydt., Shajapur'; Mydt. = Maryadit). Both verifiers confirmed the identical value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Shajapur",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Shajapur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd917cd5",
+    "verifier_a": "verifiera-2e53932e",
+    "verifier_b": "verifierb-bcc7f371",
+    "reviewer": "review-bb224566"
+   },
+   "bundle": "2026-12-31-001343-batch",
+   "bundle_hashes": {
+    "scout": "72ce45168ef2589f26f300971274f5d1c21c0cf7291e5519c56cc7962a3b3434",
+    "verifier-a": "e1a76cddd7a0d8d8dea9147c32799a424c3ddf4867fcd69079a0129e2e3564f1",
+    "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
+    "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
+   }
+  },
+  {
+   "at": "2026-12-31T00:18:37.561749+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shajapur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The same profile page I fetched records '(घ.) पंजीकृत पता:- जिला सहकारी केन्द्रीय बैंक मर्यादित, शाजापुर (म.प्र.)' and repeats it as the current address '(च.) वर्तमान पता'. The DICGC entry I fetched places the bank in Shajapur, Madhya Pradesh. Both verifiers confirmed. The 'Khargone' text on the new /Home/About mission paragraph is a site copy error, not the address.",
+   "value": "Shajapur, Madhya Pradesh",
+   "requested_value": "Shajapur, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd917cd5",
+    "verifier_a": "verifiera-2e53932e",
+    "verifier_b": "verifierb-bcc7f371",
+    "reviewer": "review-bb224566"
+   },
+   "bundle": "2026-12-31-001343-batch",
+   "bundle_hashes": {
+    "scout": "72ce45168ef2589f26f300971274f5d1c21c0cf7291e5519c56cc7962a3b3434",
+    "verifier-a": "e1a76cddd7a0d8d8dea9147c32799a424c3ddf4867fcd69079a0129e2e3564f1",
+    "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
+    "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
+   }
+  },
+  {
+   "at": "2026-12-31T00:18:37.561749+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shajapur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The profile page I fetched publishes verbatim '(ख.) पंजीयन क्रमांक व दिनांक:- पंजीयन क्र. 35 दिनांक 11 नवम्बर 1949'. Both verifiers confirmed '35' from the same page. The oddity of a 1949 registration date against a September 2026 108th AGM is a caution for the establishment field, not a contradiction of this number.",
+   "value": "35",
+   "requested_value": "35",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd917cd5",
+    "verifier_a": "verifiera-2e53932e",
+    "verifier_b": "verifierb-bcc7f371",
+    "reviewer": "review-bb224566"
+   },
+   "bundle": "2026-12-31-001343-batch",
+   "bundle_hashes": {
+    "scout": "72ce45168ef2589f26f300971274f5d1c21c0cf7291e5519c56cc7962a3b3434",
+    "verifier-a": "e1a76cddd7a0d8d8dea9147c32799a424c3ddf4867fcd69079a0129e2e3564f1",
+    "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
+    "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
+   }
+  },
+  {
+   "at": "2026-12-31T00:18:37.561749+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shajapur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The profile page I fetched records that the bank's registration certificate and registered bye-laws are held at the bank office, and the bank's own name carries 'केन्द्रीय बैंक मर्यादित' (registered co-operative society); the packet category is dccb and the DICGC list I fetched files it among the Madhya Pradesh district central co-operative banks. Both verifiers confirmed the enum value 'cooperative'. The Collector, Shajapur acting as statutory bank administrator (per the AGM report) does not make the bank government-owned.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd917cd5",
+    "verifier_a": "verifiera-2e53932e",
+    "verifier_b": "verifierb-bcc7f371",
+    "reviewer": "review-bb224566"
+   },
+   "bundle": "2026-12-31-001343-batch",
+   "bundle_hashes": {
+    "scout": "72ce45168ef2589f26f300971274f5d1c21c0cf7291e5519c56cc7962a3b3434",
+    "verifier-a": "e1a76cddd7a0d8d8dea9147c32799a424c3ddf4867fcd69079a0129e2e3564f1",
+    "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
+    "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
+   }
+  },
+  {
+   "at": "2026-12-31T00:18:37.561749+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shajapur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Bharat Samvad TV report dated 2026-09-24 on the bank's 108th annual general meeting; the body text reads 'आमसभा में बैंक के मुख्य कार्यपालन अधिकारी सुश्री कोमल डहाके ने बैंक का वार्षिक प्रतिवेदन प्रस्तुत किया' — full form of the Hindi name with the Chief Executive Officer title. Both verifiers confirmed the identical Latin form. The source is regional press and the field is time-bound (board under Collector-administrator, official /Home/BODMembers returns 404), but the value is within the 365-day TTL and no fetched source contradicts it.",
+   "value": "Komal Dahake",
+   "requested_value": "Komal Dahake",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd917cd5",
+    "verifier_a": "verifiera-2e53932e",
+    "verifier_b": "verifierb-bcc7f371",
+    "reviewer": "review-bb224566"
+   },
+   "bundle": "2026-12-31-001343-batch",
+   "bundle_hashes": {
+    "scout": "72ce45168ef2589f26f300971274f5d1c21c0cf7291e5519c56cc7962a3b3434",
+    "verifier-a": "e1a76cddd7a0d8d8dea9147c32799a424c3ddf4867fcd69079a0129e2e3564f1",
+    "verifier-b": "922ae98f9c121f740129b7b98768d7b4d0da59dfcf04e306ec66b08491a693c1",
+    "review": "d6f2af564be29ab250d23b673f18d896ca783f641b33df3dc4322c824b1e4f02"
+   }
   }
  ]
 }
