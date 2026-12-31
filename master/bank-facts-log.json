@@ -46459,6 +46459,230 @@
     "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
     "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
    }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched https://msc.bank.in/about, which titles the bank 'Maharashtra State Co-op. Bank Ltd., Mumbai' on the same apex domain msc.bank.in; Scout's Bank Profile 2026 quote gives 'The Maharashtra State Co-operative Bank Ltd., Mumbai' (city suffix is location, not part of the registered name). Identity tied by packet apex msc.bank.in and IFSC prefix MSCI.",
+   "value": "The Maharashtra State Co-operative Bank Ltd.",
+   "requested_value": "The Maharashtra State Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the Bank Profile 2026 'Date of Establishment 11th October, 1911'; exact day is published so YYYY-MM-DD is correct, and the Brief History supports original 1911 registration with the present name/registration from 1 May 1961.",
+   "value": "1911-10-11",
+   "requested_value": "1911-10-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the same three names from the bank's own Brief History list (1911, 1923, 1952, then Maharashtra from 1961); the 1906 Bombay Urban Co-operative Credit Society is a predecessor body and the Vidarbha merger is inside the current name, so excluding them is consistent with the source.",
+   "value": [
+    "The Bombay Central Co-operative Bank Ltd.",
+    "The Bombay Provincial Co-operative Bank Ltd.",
+    "The Bombay State Co-operative Bank Ltd."
+   ],
+   "requested_value": [
+    "The Bombay Central Co-operative Bank Ltd.",
+    "The Bombay Provincial Co-operative Bank Ltd.",
+    "The Bombay State Co-operative Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://msc.bank.in/about, which gives the registered office at Sir Vithaldas Thackersey Smruti Bhavan, Fort, Mumbai - 400001, matching the Bank Profile 2026 registered office in Fort, Mumbai (Maharashtra); the Vashi office is administrative only.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://msc.bank.in/about today, which lists 'Dilip Dighe - (Managing Director)' separately from Administrator Vidyadhar Anaskar, and the Bank Profile 2026 'Managing Director Shri Dilip N. Dighe' supplies the middle initial. Office-holder only, as permitted.",
+   "value": "Dilip N. Dighe",
+   "requested_value": "Dilip N. Dighe",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The fetched about page describes MSCB as the apex of Maharashtra's three-tier co-operative credit structure above 31 DCCBs, and the Bank Profile 2026 membership/share-capital table shows paid-up capital overwhelmingly held by 1,824 co-operative societies (Rs 544.26 crore of Rs 592.85 crore); registered under the Maharashtra Co-operative Societies Act, 1960. Enum value 'cooperative' fits.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Hold for human review: Verifier A abstained and Verifier B's own note concedes the fetched pages never name the Registrar. The Bank Profile 2026 only states the bank is regulated by the Maharashtra Co-operative Societies Act, 1960 and shows 'Registration No. 359 /1961 Dated 1st May, 1961'. 'Registrar of Co-operative Societies, Maharashtra' is an inference from the statute, not a quoted value, so no fetched source supports the exact value. Needs a Registrar-issued registration certificate, gazette record, or the Act text naming the registering authority before publication.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; Bank Profile 2026 page 2 prints 'Registration No. 359 /1961 Dated 1st May, 1961' and the Brief History repeats 'Registration No. 359' for the 1 May 1961 reorganisation; '359/1961' is a faithful normalisation of the printed number and year.",
+   "value": "359/1961",
+   "requested_value": "359/1961",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
+  },
+  {
+   "at": "2026-12-31T20:23:50.576807+00:00",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched https://www.dicgc.org.in/insured-banks myself: the page states the list was updated as on December 21, 2026, and 'Maharashtra State Co-Operative Bank Ltd.' appears in the M section between Maharashtra Nagarik Sah. Bank Ltd., Aurangabad and Maharashtra Gramin Bank. Identity matches the packet bank; no city suffix on the DICGC entry is not a namesake concern.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08f0edd3",
+    "verifier_a": "verifiera-4470ec2b",
+    "verifier_b": "verifierb-e97e9e58",
+    "reviewer": "review-391784a1"
+   },
+   "bundle": "2026-12-31-201759-batch",
+   "bundle_hashes": {
+    "scout": "ae03b0319915bf492fca4d8ef7656fae283a87f99c8c2d7883af079d97a97aea",
+    "verifier-a": "61722830a91b6c161734994ea4af2ffaf7803c0eac6182716b680bfa57f38720",
+    "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
+    "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
+   }
   }
  ]
 }
