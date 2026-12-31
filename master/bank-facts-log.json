@@ -34087,6 +34087,174 @@
     "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
     "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
    }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed with identity_ok. I re-fetched https://www.dicgc.org.in/insured-banks myself: header 'This List has been updated as on December 21, 2026' and the entry 'Kalna Town Credit Co-Op. Bank Ltd.,,Kalna,West Bengal' under K. Bank's own about.php fetched this run also states 'DICGC Insured — Up to ₹5,00,000 per depositor' and 'The Kalna Town Credit Co-operative Bank Ltd. is registered With DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://www.ktccb.bank.in/about.php myself: site tagline 'The Kalna Town Credit Co-operative Bank Ltd. Kalna • Purba Bardhaman • West Bengal • Est. Since 1917' and the counter '109+ Years of Service' (page footer date Thu, 31 Dec 2026), consistent with 1917. No day/month is published, so the year-only date_year shape is correct.",
+   "value": "1917",
+   "requested_value": "1917",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://www.ktccb.bank.in/about.php myself: office address block 'Kansari Para, Kalna,Purba Bardhaman, West BengalPin — 713409' and the same address in the footer; verifier A also cites the tender page 'Kalna Head Office Kansari Para, Kalna'. City and state match the packet anchors (apex ktccb.bank.in, name, DICGC entry listing Kalna, West Bengal).",
+   "value": "Kalna, Purba Bardhaman, West Bengal",
+   "requested_value": "Kalna, Purba Bardhaman, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched pages carry the exact form: 'Welcome to The Kalna Town Credit Co-operative Bank Ltd.' and '© 2026 The Kalna Town Credit Co-operative Bank Ltd. — All Rights Reserved.' DICGC lists the abbreviated 'Kalna Town Credit Co-Op. Bank Ltd.'; the bank's own pages are the primary form for the legal name.",
+   "value": "The Kalna Town Credit Co-operative Bank Ltd.",
+   "requested_value": "The Kalna Town Credit Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both Verifier A and Verifier B abstained. Fetched https://www.ktccb.bank.in/team.php myself: the single office-holder shown is 'Sri Aloke Ghosh — Secretary — Responsible for administration and compliance across all branches'; no page fetched in this run designates a Managing Director, CEO or Chief Executive. The Scout itself flagged the value as a candidate only, and the schema asks for the MD/CEO office-holder. Whether 'Secretary' of a West Bengal co-operative bank is the equivalent office is unresolved on the sources; not accepted on any basis. A fresh bundle with an explicit MD/CEO designation (or RBI/registrar filing) should resolve it.",
+   "value": null,
+   "requested_value": "Aloke Kumar Ghosh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://www.ktccb.bank.in/about.php myself: 'The Kalna Town Credit Co-operative Bank Ltd. is a trusted Urban Co-operative Bank serving the people of Kalna and surrounding areas'; the same page carries 'RBI Regulated — Urban Co-operative Bank' and 'Enabling — Empowering every member'. Member-owned co-operative maps to the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
+  },
+  {
+   "at": "2026-12-31T03:22:44.337244+00:00",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both Verifier A and Verifier B abstained. My fetch of about.php and team.php shows only 'West Bengal Co-operative Societies Act' and 'guidelines issued by the Reserve Bank of India (RBI) for Urban Co-operative Banks' (team.php); the FAQ page says the bank is 'regulated by the RBI and the West Bengal State Government under the Co-operative Societies Act'. No fetched document names the Registrar of Co-operative Societies, West Bengal verbatim, so the claimed value is an inference about the office name rather than a published value; the Scout also notes West Bengal RCS/CRCS pages could not be loaded. Held pending a registrar or gazette source.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-2caf258c",
+    "verifier_a": "verifiera-57056d28",
+    "verifier_b": "verifierb-fc881b37",
+    "reviewer": "review-0814f4d9"
+   },
+   "bundle": "2026-12-31-031202-batch",
+   "bundle_hashes": {
+    "scout": "e4fa49fe2fca496cb2b8be8093ce6dfc080187ce07df7931dd884eef4ddb600b",
+    "verifier-a": "ede93f920511d3e784854903cc0717be297d226e84783b935259a36d262a190e",
+    "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
+    "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
+   }
   }
  ]
 }
