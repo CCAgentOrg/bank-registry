@@ -33627,6 +33627,126 @@
     "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
     "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
    }
+  },
+  {
+   "at": "2026-12-31T02:31:15.350622+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-myt-seoni",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm (identity_ok true). I fetched RBI press release 2026-2027/260 (14 May 2026) myself; it names 'Jilla Sahakari Kendriya Bank Maryadit, Seoni, Madhya Pradesh (the bank)'. The bank's own apex site jskbseoni.bank.in uses the 'Jila' spelling, which is the same entity (Scout notes the variant); the regulator's spelling is the legal-name form. No namesake Seoni DCCB appears on the NCD DCCB register or the DICGC insured list.",
+   "value": "Jilla Sahakari Kendriya Bank Maryadit, Seoni",
+   "requested_value": "Jilla Sahakari Kendriya Bank Maryadit, Seoni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7f75a7f",
+    "verifier_a": "verifiera-af859cbe",
+    "verifier_b": "verifierb-9f2fd350",
+    "reviewer": "review-33aa0c49"
+   },
+   "bundle": "2026-12-31-021202-batch",
+   "bundle_hashes": {
+    "scout": "0912f111c75877fcf2cf811ca460b35625db43ebcbd078b9beec2b08b3774a62",
+    "verifier-a": "913a3d88da3f28942d70577469987f8013d735f677c302cf416dd15864926833",
+    "verifier-b": "7f092dcbde1a7a05db561d5ff5ed40b56237a41ef801032b1900fb361d9015bc",
+    "review": "6471b5c27e92d778741149cb9479da5ed77724ff6076f535ea40d64456462d3c"
+   }
+  },
+  {
+   "at": "2026-12-31T02:31:15.350622+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-myt-seoni",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm (identity_ok true). My own fetch of RBI press release 2026-2027/260 places the bank at 'Seoni, Madhya Pradesh'; the Ministry of Cooperation National Cooperative Database DCCB register (row 282, fetched in this run) lists it under MADHYA PRADESH / district SEONI with address 'GN ROAD NEAR POLICE STATION SEONI'. Entity tied by apex domain jskbseoni.bank.in and IFSC prefix JSOX.",
+   "value": "Seoni, Madhya Pradesh",
+   "requested_value": "Seoni, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7f75a7f",
+    "verifier_a": "verifiera-af859cbe",
+    "verifier_b": "verifierb-9f2fd350",
+    "reviewer": "review-33aa0c49"
+   },
+   "bundle": "2026-12-31-021202-batch",
+   "bundle_hashes": {
+    "scout": "0912f111c75877fcf2cf811ca460b35625db43ebcbd078b9beec2b08b3774a62",
+    "verifier-a": "913a3d88da3f28942d70577469987f8013d735f677c302cf416dd15864926833",
+    "verifier-b": "7f092dcbde1a7a05db561d5ff5ed40b56237a41ef801032b1900fb361d9015bc",
+    "review": "6471b5c27e92d778741149cb9479da5ed77724ff6076f535ea40d64456462d3c"
+   }
+  },
+  {
+   "at": "2026-12-31T02:31:15.350622+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-myt-seoni",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm (identity_ok true). Fetched RBI order shows action under Section 26A read with Section 56 of the Banking Regulation Act, 1949 (co-operative societies), and the NCD register classifies the entity under 'District Central Cooperative Banks' ('Maryadit' = registered co-operative society). Packet category is dccb, so the enum value 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7f75a7f",
+    "verifier_a": "verifiera-af859cbe",
+    "verifier_b": "verifierb-9f2fd350",
+    "reviewer": "review-33aa0c49"
+   },
+   "bundle": "2026-12-31-021202-batch",
+   "bundle_hashes": {
+    "scout": "0912f111c75877fcf2cf811ca460b35625db43ebcbd078b9beec2b08b3774a62",
+    "verifier-a": "913a3d88da3f28942d70577469987f8013d735f677c302cf416dd15864926833",
+    "verifier-b": "7f092dcbde1a7a05db561d5ff5ed40b56237a41ef801032b1900fb361d9015bc",
+    "review": "6471b5c27e92d778741149cb9479da5ed77724ff6076f535ea40d64456462d3c"
+   }
+  },
+  {
+   "at": "2026-12-31T02:31:15.350622+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-myt-seoni",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm (identity_ok true). I fetched https://dicgc.org.in/insured-banks directly in this run; the page states 'This List has been updated as on December 21, 2026' and carries exactly one Seoni entry, 'Seoni Jilla Sahakari Kendriya Adhikosh' (Adhikosh = bank), matching the alternate transliteration of this bank's name. No other Seoni DCCB exists on the DICGC list or the NCD DCCB register, so no namesake ambiguity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f7f75a7f",
+    "verifier_a": "verifiera-af859cbe",
+    "verifier_b": "verifierb-9f2fd350",
+    "reviewer": "review-33aa0c49"
+   },
+   "bundle": "2026-12-31-021202-batch",
+   "bundle_hashes": {
+    "scout": "0912f111c75877fcf2cf811ca460b35625db43ebcbd078b9beec2b08b3774a62",
+    "verifier-a": "913a3d88da3f28942d70577469987f8013d735f677c302cf416dd15864926833",
+    "verifier-b": "7f092dcbde1a7a05db561d5ff5ed40b56237a41ef801032b1900fb361d9015bc",
+    "review": "6471b5c27e92d778741149cb9479da5ed77724ff6076f535ea40d64456462d3c"
+   }
+  },
+  {
+   "at": "2026-12-31T02:31:15.350622+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-myt-seoni",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A confirmed the value only by inference and flagged it as the bundle's weak point; Verifier B abstained with identity_ok=false, which the gate treats as a hard block on any accept. In my own run both cited/likely primary URLs (crcs.gov.in/public/state_registrar, crcs.gov.in/state_registrar, crcs.gov.in, states.ercs.nic.in/madhyapradesh, cooperatives.mp.gov.in/functions) failed to fetch. The NCD DCCB register I did fetch shows the bank as a Madhya Pradesh society with a state-published registration date, but no page I actually retrieved names the MP Registrar of Co-operative Societies as this bank's registering authority. Value is plausible but not backed by a fetched source inspected in this run; hold for a fresh bundle or human check.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-f7f75a7f",
+    "verifier_a": "verifiera-af859cbe",
+    "verifier_b": "verifierb-9f2fd350",
+    "reviewer": "review-33aa0c49"
+   },
+   "bundle": "2026-12-31-021202-batch",
+   "bundle_hashes": {
+    "scout": "0912f111c75877fcf2cf811ca460b35625db43ebcbd078b9beec2b08b3774a62",
+    "verifier-a": "913a3d88da3f28942d70577469987f8013d735f677c302cf416dd15864926833",
+    "verifier-b": "7f092dcbde1a7a05db561d5ff5ed40b56237a41ef801032b1900fb361d9015bc",
+    "review": "6471b5c27e92d778741149cb9479da5ed77724ff6076f535ea40d64456462d3c"
+   }
   }
  ]
 }
