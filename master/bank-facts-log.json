@@ -41311,6 +41311,174 @@
     "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
     "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
    }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC 'List of Insured Banks' directly (https://www.dicgc.org.in/insured-banks, page states update as on December 21, 2026) and read the entry 'Raiganj Central Co-Operative Bank Ltd.,' under letter R; the bank's own /profile page (fetched via r.jina.ai text proxy of the official URL, direct fetch hit a bot interstitial) states 'Deposits insured by DICGC ( Deposit Insurance and Credit Guarantee Corporation )'. Identity tied by apex rccbltd.bank.in, legal name, Raiganj address and IFSC prefix RJCX.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's /profile page states verbatim 'Established on 21st November 1947, our bank has been a trusted partner in financial services for over 70 years' and its About Us block says '2023 marks the 75th birthday of Raiganj Central Co Operative Bank Ltd.', consistent with 1947. Exact day and month are published, so the YYYY-MM-DD form is correct.",
+   "value": "1947-11-21",
+   "requested_value": "1947-11-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The /profile 'Contact Us' block reads 'RCC Bank Ltd. Ukilpara, Raiganj, Uttar Dinajpur, 733134'; the branch/head-office list on the same page and the DICGC insured-banks address corroborate the Raiganj head office in Uttar Dinajpur district, West Bengal. City plus state is the schema's requested granularity.",
+   "value": "Raiganj, West Bengal",
+   "requested_value": "Raiganj, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The /profile page opens 'Raiganj Central Co-operative Bank Ltd. is an autonomous financial institution' and the DICGC insured-banks list carries 'Raiganj Central Co-Operative Bank Ltd.,' (orthographic case variant only). Legal name matches the packet apex rccbltd.bank.in and IFSC prefix RJCX.",
+   "value": "Raiganj Central Co-operative Bank Ltd.",
+   "requested_value": "Raiganj Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://rccbltd.bank.in/about-us (via r.jina.ai text proxy of the official URL) directly: the 'Incumbency List for Chief Executive Officers' ends with the row '27 | Sri Brajesh Kumar Singh | Special RCS | 20.01.2025 | |' — an open end date, making him the current incumbent. The Special RCS designation matches the /profile statement that 'The Government also deputes its experienced and efficient officer to serve as the Chief Executive Officer (CEO)'. Public office-holder only, in scope.",
+   "value": "Brajesh Kumar Singh",
+   "requested_value": "Brajesh Kumar Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The /profile page describes an 'autonomous financial institution, operating usually under the leadership of a duly elected Board of Directors', registered under the West Bengal Co-operative Act and Rules, with share capital 'including contributions from the Government of West Bengal'. A district central co-operative bank with an elected board is owned/controlled cooperatively; the state share contribution does not make it a government-owned bank under the schema.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
+  },
+  {
+   "at": "2026-12-31T15:24:40.595460+00:00",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The /profile page states the bank is 'Registered with the Co-operation Directorate under Co-operation Department under the West Bengal Co-operative Act and Rules' — the state Registrar/Co-operation Directorate for West Bengal, which is the schema's 'state Registrar of Co-operative Societies or equivalent authority'. The 'Government of West Bengal' attribution is drawn from the same page's West Bengal Co-operative Act and Rules reference; the substance of the value (West Bengal Co-operation Directorate/Department) is verbatim-supported.",
+   "value": "Co-operation Directorate, Co-operation Department, Government of West Bengal",
+   "requested_value": "Co-operation Directorate, Co-operation Department, Government of West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e860bccc",
+    "verifier_a": "verifiera-e8551326",
+    "verifier_b": "verifierb-e5a7c4bd",
+    "reviewer": "review-7dd76b21"
+   },
+   "bundle": "2026-12-31-152028-batch",
+   "bundle_hashes": {
+    "scout": "b6599edd9fd0d9210b380e945f7d4eae8208472189f5d542ad6d55c5b2d1d65c",
+    "verifier-a": "c0b2ce767b1f17ce0849cf5c0d2d99dda5af7e51e5b173b7a66d1185fee4d8a7",
+    "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
+    "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
+   }
   }
  ]
 }
