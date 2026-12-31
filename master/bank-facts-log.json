@@ -37737,6 +37737,174 @@
     "verifier-b": "23ba84e7cf431d6d9870072f8d70bb4314541098b3e1cabf922adbd3f862e357",
     "review": "53d0dcfdc963cad8313a59d956bdb8a86bf99a712635eec09094a1e24ad3f0f4"
    }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed with no reject. I fetched https://www.mumbaidcc.bank.in/about-us/ myself: page title 'About Us | Mumbai District Central Co-operative Bank Ltd.' and body text 'The Mumbai District Central Co-operative Bank Ltd. is a central financing agency of all affiliated co-operative societies in Mumbai district ... registered under MCS Act in the year 1974'. Identity tied to the packet by apex/domain mumbaidcc.bank.in, IFSC prefix MDCB (footer 'MDCC BANK', branch mailboxes @mumbaidcc.bank.in) and Mumbai-only branch list. The Management page heading uses the 'LIMITED' variant, same entity.",
+   "value": "The Mumbai District Central Co-operative Bank Ltd.",
+   "requested_value": "The Mumbai District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of /about-us/ shows verbatim: 'registered under MCS Act in the year 1974 and started its functioning on 12th Feb.1975'. The published exact date is the commencement date, not the incorporation date, and the schema asks for establishment/incorporation, so the registration year 1974 at YYYY precision is the right value. Recorded note for future maintenance: the bank also publishes 1975-02-12 as commencement of functioning.",
+   "value": "1974",
+   "requested_value": "1974",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of https://www.mumbaidcc.bank.in/contact-us/ shows verbatim 'Address Mumbai Bank Bhavan, 207, Dr. D. N. Road, Fort, Mumbai 400001.' and a branch list entirely inside Mumbai. The state is not spelled out on that page but Maharashtra is fixed by the MCS Act registration and the bank's Maharashtra government/sahakarayukta footer links; Verifier B's LEI record (IN-MH) agrees.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of https://www.mumbaidcc.bank.in/management/ shows section-head list row 'Surve Sandeep Chandrakant | CEO / Managing Director' as the senior entry in the SECTION HEAD LIST. The page publishes the name surname-first; 'Sandeep Chandrakant Surve' is the same office-holder reordered, not a substitution. Live page as of 2026-12-31; one person holds both MD and CEO titles.",
+   "value": "Sandeep Chandrakant Surve",
+   "requested_value": "Sandeep Chandrakant Surve",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of /about-us/ shows the bank is a 'central financing agency of all affiliated co-operative societies in Mumbai district ... registered under MCS Act in the year 1974' — a co-operative society under the Maharashtra Co-operative Societies Act with member-society ownership, which maps to the 'cooperative' enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks myself this run: the regulator's 'List of Insured Banks' (page dated 21 December 2026) contains the entry 'Mumbai District Central Co-Op. Bank Ltd' in the district-central co-operative section, and the bank's own site-wide banner on /about-us/, /contact-us/ and /management/ states 'Mumbai District Central Coop Bank Ltd is registered with DICGC ... Rs.5 Lakh'. Regulator list plus bank statement agree; the entry name matches this bank and no other Mumbai-spelled namesake appears.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
+  },
+  {
+   "at": "2026-12-31T12:05:40.810405+00:00",
+   "bank_id": "mumbai-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed, each flagging that the bank page names the Act rather than the office. My own check: /about-us/ states 'registered under MCS Act in the year 1974' and the site footer links the 'Co-operative Process' authority at sahakarayukta.maharashtra.gov.in, the Office of the Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra. Registration of a society under the Maharashtra Co-operative Societies Act is effected by that Registrar, so the value is a single deterministic step from the cited Act, not an invented value; no conflicting authority exists for a Maharashtra DCCB. Accepted, with the derivation recorded here.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-734c1a30",
+    "verifier_a": "verifiera-66ba56db",
+    "verifier_b": "verifierb-34062844",
+    "reviewer": "review-5f1a89c8"
+   },
+   "bundle": "2026-12-31-120101-batch",
+   "bundle_hashes": {
+    "scout": "39b0b7b2ddfaa24b2d95e41e6b2b01ea900bfaaaef7ee0c7a31b4caa437381be",
+    "verifier-a": "b2b5d4f7fd5b01f3eb11ac8b90d15138d79661eb1ea789229552adefb2d1fe2b",
+    "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
+    "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
+   }
   }
  ]
 }
