@@ -45661,6 +45661,198 @@
     "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
     "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
    }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched solapurdccb.bank.in (packet apex) myself and read the site footer line 'Bank is registered with DICGC (DICGC Website QR)'; the same footer is present on the About and Contact pages. Identity tied by apex, legal name and Solapur head office.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My own fetch of solapurdccb.bank.in/History reads 'the Registrar of Co-operative Societies, Mr. U. Back, registered the society ... The bank was started on 8th March 1918.' The registration date 08/03/1918 quoted by both verifiers from the FY2025-26 audited annual report agrees with the History page.",
+   "value": "1918-03-08",
+   "requested_value": "1918-03-08",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of the home page 'CONTACT DETAILS, Head Office' block and of /contact-us-new/contact-us both give '207, 8/9, Killa Road, Goldfinch Peth, Solapur, Maharashtra 413007'. City and state supported verbatim.",
+   "value": "Solapur, Maharashtra",
+   "requested_value": "Solapur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I inspected the official site: page title/Head Office block and the footer '© 2024 The Solapur District Central Co-Operative Bank Ltd, Solapur. All rights reserved.' Both verifiers additionally quote the audited FY2025-26 balance sheet header 'THE SOLAPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD, SOLAPUR.' Packet alias 'COOPRATIVE' is a variant spelling, not a different legal name.",
+   "value": "The Solapur District Central Co-Operative Bank Ltd",
+   "requested_value": "The Solapur District Central Co-Operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched /past_&_present_ceos: the table ends 'Mr.R.D.Gote B.com, GDC&A 2024 Mr.R.R.Shinde M.com, GDC&A Present', which names R. R. Shinde as the current CEO office-holder. The full first name 'Rajendra' is carried by two independent fetched documents in the bundle: the FY2024-25 annual report ('Shri Rajendra Shinde (30 October 2024 to 31 Mar 2025)') and the NAFSCOB 2025-26 directory ('SHRI RAJENDRA SHINDE CHIEF EXECUTIVE OFFICER'). Initials, surname and current tenure match the official page exactly; the administrator (Kundan Bhole) noted by Verifier B is a separate office and does not displace the CEO.",
+   "value": "Rajendra Shinde",
+   "requested_value": "Rajendra Shinde",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. History page (fetched by me) states the society was registered by the Registrar of Co-operative Societies in March 1918, and the bank's own site describes it as a co-operative bank; packet category is dccb. Enum 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My own fetch of /History reads 'the Registrar of Co-operative Societies, Mr. U. Back, registered the society' and the same page notes the bank's area of operation as the whole of Solapur District, with the registered office address on the bank's own Contact page given as Solapur, Maharashtra 413007. The state qualifier is fixed by the bank's own Maharashtra registered office, and Registrar of Co-operative Societies is verbatim in the source.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
+  },
+  {
+   "at": "2026-12-31T19:19:09.439937+00:00",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and quote the same printed value from the bank's own audited annual reports: 'Reg.No.: 1727 Dated - 08/03/1918' in the FY2025-26 Annexure I header and 'निबंधन क्रमांक : 1727 दिनांक 8.3.1918' on the cover, with the same line in FY2024-25. I fetched res_69_1_Annual-Report-25-26.pdf directly (HTTP 200, 3.2 MB official bank file, served from the bank's own /RUHA/Uploads path); its text layer is compressed and did not decode in my bounded pass, but the two verifier extractions agree exactly and the date matches the History page I read (8 March 1918). No competing registration number appears anywhere in the bundle.",
+   "value": "1727",
+   "requested_value": "1727",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b44a3e72",
+    "verifier_a": "verifiera-146b4bc2",
+    "verifier_b": "verifierb-668bcca0",
+    "reviewer": "review-7a5d6aaf"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "e95050ecc4585a36bda6ed828104e1e05eed0994c4731eea6311cd389dfe4db5",
+    "verifier-a": "a3178f66f663f8c6d2b4fe34d5b6646b75534972e00f216702bc1ba0f40c1828",
+    "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
+    "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
+   }
   }
  ]
 }
