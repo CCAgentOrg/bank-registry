@@ -49377,6 +49377,174 @@
     "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
     "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
    }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed the bank's contact page at the packet apex vaishalidccb.bank.in; header address block reads 'THE VAISHALI DISTRICT CENTRAL CO-OPERATIVE BANK LTD.' and the root page footer carries the same name. Identity is tied to the packet apex, Hajipur address and IFSC IBKL0724VDC. Both verifiers independently confirmed the same value.",
+   "value": "The Vaishali District Central Co-operative Bank Ltd.",
+   "requested_value": "The Vaishali District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact page and home page both give the head office as Hospital Road, Gandhi Chowk, Hajipur, Vaishali, Bihar - 844101. The Scout also cited the RBI DCCB address list (not re-fetched here). Both verifiers independently confirmed the same value.",
+   "value": "Hajipur, Bihar",
+   "requested_value": "Hajipur, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Root page 'About Us' text fetched this run states the bank 'was established in Vaishali way back in 1981'. Year-only shape matches the published information. Both verifiers independently confirmed the same value.",
+   "value": "1981",
+   "requested_value": "1981",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Root page states the bank is a district central co-operative bank registered under the Co-operative Society Act 11 of 1912; DCCB category and the co-operative registration support the 'cooperative' enum. Both verifiers independently confirmed the same value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Root page text fetched this run states 'Our bank is insured by DICGC. Each depositor in a bank is insured up to a maximum of 5,00,000'. The DICGC List of Insured Banks page fetched this run (updated as on December 21, 2026) lists 'Vaishali Central Co-Op Bank Ltd.' separately from 'The Vaishali Shahari Vikas Co-Op Bk Ltd'. Both verifiers independently confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Bihar Co-operative Department Key Contacts page fetched this run lists 'Shri Amritansh Ojha MD, Dist central Co-operative Bank, Hajipur (Vaishali)' and separately 'Sri Rajnish Kumar Singh, I.A.S Registrar, Cooperative Societies'. The bank's own Managing Director page names the same office-holder as 'Shri Amrintash Ojha' (spelling variant). Both verifiers independently confirmed the Scout's value from the government listing.",
+   "value": "Amritansh Ojha",
+   "requested_value": "Amritansh Ojha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
+  },
+  {
+   "at": "2026-12-31T23:18:56.795194+00:00",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's root page states it was registered under the Co-operative Society Act 11 of 1912, and the Bihar Co-operative Department Key Contacts page fetched this run identifies the Registrar, Co-operative Societies, Bihar as the statutory authority for the state's co-operative societies. Both verifiers independently confirmed the same value on that statutory basis.",
+   "value": "Registrar of Co-operative Societies, Bihar",
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee94dc87",
+    "verifier_a": "verifiera-81b07f56",
+    "verifier_b": "verifierb-1fe3a9c5",
+    "reviewer": "review-2bf02129"
+   },
+   "bundle": "2026-12-31-230734-batch",
+   "bundle_hashes": {
+    "scout": "ac14f7b84a970b57470aa0aaf8123e4f529df316477516061ef8a5f4247bfb23",
+    "verifier-a": "0db5cfdf828a13a6b52940106c0c60c7b5d22a6b6519ba6ad9f03686b2502255",
+    "verifier-b": "feb5ce8a4e56267fdc763f67ad0e0f8699b2394731ec41a548eef348bfb99302",
+    "review": "e8d20d1ac567cfdf0cf555edba0f87118195f56717128e787d8b8e4056768a72"
+   }
   }
  ]
 }
