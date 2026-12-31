@@ -43823,6 +43823,226 @@
     "verifier-b": "1ef4f88042fe329639b2d5f41afcaf181690e29b23b62d8251234980afd94a6b",
     "review": "ee5963b7fc89236246dafe5bad5d443fe532450a2bde9320de0a98a7320f0435"
    }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks this run; the page ('updated as on December 21, 2026') carries the exact name 'Shri Rajkot District Co-Operative Bank Ltd' between 'Shri Pragati Pattan Sahakari Bk Niyamit' and 'Shri Revanasiddeshwar Pattan Sah. Bank', matching the Scout quote. Both verifiers confirmed. No namesake ambiguity: the other Rajkot entries in the list are distinct entities (Rajkot Nagrik Sahakari Bank, Co-Operative Bank of Rajkot, Citizens Co-Operative Bank (Rajkot)).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own history page (https://rajkotdccb.bank.in/rdc/history.php) fetched this run states the new Central Co-operative Bank 'was borne on 15/05/1959, vide registration no: 24940 dated 15/05/1959'. Both verifiers confirmed. Page header ties the site to the packet apex rajkotdccb.bank.in and Reg. No. 24940/1959.",
+   "value": "1959-05-15",
+   "requested_value": "1959-05-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched history page names the 1959 entity 'THE RAJKOT DISTRICT CENTRAL COOPERATIVE BANK LTD.' and records that at the AGM dated 25/06/2006 the name was changed to 'SHRI RAJKOT DISTRICT CO-OPERATIVE BANK LTD.' (RCS letter 23/08/2006). Both verifiers confirmed. (The page also narrates the earlier Saurashtra State Co-Operative Bank Ltd., but that was a separate society, Reg. No. 15/10/51, and is not part of the claim.)",
+   "value": [
+    "The Rajkot District Central Co-operative Bank Ltd."
+   ],
+   "requested_value": [
+    "The Rajkot District Central Co-operative Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://rajkotdccb.bank.in/rdc/contactus.php gives 'Head Office Shri Rajkot District Co-Operative Bank Ltd. \"VITHALBHAI RADADIYA JILLA BANK BHAVAN\" Kasturba Road, Rajkot -360001. (Gujarat - India)'; the privacy policy page gives the same Registered/Head Office with pincode 360 001, Gujarat. Both verifiers confirmed.",
+   "value": "Rajkot, Gujarat",
+   "requested_value": "Rajkot, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched privacy policy page states 'Name of Bank Shri Rajkot District Co-Operative Bank Ltd. (\"RDC Bank\", \"the Bank\", ...)' alongside 'Registration No. 24940/1959' and 'RBI Licence No. RPCD(AH) 15/2011-12'; the site header carries the same name with 'REG. NO.: 24940/1959'. Both verifiers confirmed.",
+   "value": "Shri Rajkot District Co-Operative Bank Ltd.",
+   "requested_value": "Shri Rajkot District Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers rejected this claim (a hard gate block) and the rejection is about this bank, not a namesake, so it cannot be accepted. The Scout's own cited NAFSCOB 2025-26 directory entry reads 'SHRI VRUJLAL M. SAKHIYA GENERAL MANAGER' while the same entry lists 'SHRI GHANSHYAMBHAI M. KHATARIYA MANAGING DIRECTOR'; the bank's 66th Annual Report (2024-25) signs Ghanshyambhai Khatariya as Managing Director and V. M. Sakhiya as General Manager, and the annual report's KMP note styles Sakhiya 'CEO/GM'. The field help admits 'managing director, chief executive or India head', so the contested point is whether the paid executive (GM/CEO) or the board-level MD is the right office-holder. No fetched source in this bundle settles that ambiguity, so hold and let a fresh bundle record the MD (Khatariya) or justify the GM/CEO reading explicitly.",
+   "value": null,
+   "requested_value": "Vrujlal M. Sakhiya",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched privacy policy page states 'Shri Rajkot District Co-Operative Bank Ltd. is a District Central Co-operative Bank (Registration No. 24940/1959) licensed by the Reserve Bank of India', and the packet category is dccb; enum 'cooperative' is the only applicable value. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The only source (history.php, fetched this run) never names the authority that registered the society on 15/05/1959. It mentions 'The Registrar, Cooperative, Bombay State' solely as the convenor of the 1957 district reorganisation committee meetings, and an unnamed 'RCS' letter dated 23/08/2006 approving the name change. The Scout's quoted excerpt therefore does not support the exact value, and the parenthetical 'now Registrar of Co-operative Societies, Gujarat' is an editorial construction absent from any fetched source. Verifier A abstained on exactly this reasoning; Verifier B confirmed. Since the source I inspected does not state the exact value, hold a fresh bundle to find a direct registrar/RBI record and use a shorter, verbatim-supported form.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Bombay State (now Registrar of Co-operative Societies, Gujarat)",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
+  },
+  {
+   "at": "2026-12-31T17:21:57.795059+00:00",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched site header publishes 'REG. NO.: 24940/1959'; the privacy policy page states 'Registration No. 24940/1959'; the history page gives 'registration no: 24940 dated 15/05/1959'. Both verifiers confirmed. Same registration number as the 1959 constitution, tying the record to this apex.",
+   "value": "24940/1959",
+   "requested_value": "24940/1959",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-655eb13f",
+    "verifier_a": "verifiera-55084e3f",
+    "verifier_b": "verifierb-6f5651f6",
+    "reviewer": "review-a304f393"
+   },
+   "bundle": "2026-12-31-170856-batch",
+   "bundle_hashes": {
+    "scout": "0cb911d71930db754bb4aa67e66e8c62e1aaf523e3d4fc5f68a025209c2c9ee0",
+    "verifier-a": "90dc0ed037c33b6c9310d19784f9a23ad61a8a5e3beda0f31d0dee62b1dc3a6a",
+    "verifier-b": "1dd4686c20f4a17b2a35dde5a888c8e89de14a820b2db8dc0ed9d753e2e57b19",
+    "review": "357c0795aeb30d8c21b1cde5a74e8bd768ddb4342810cd4984140e5469ba3932"
+   }
   }
  ]
 }
