@@ -33747,6 +33747,174 @@
     "verifier-b": "7f092dcbde1a7a05db561d5ff5ed40b56237a41ef801032b1900fb361d9015bc",
     "review": "6471b5c27e92d778741149cb9479da5ed77724ff6076f535ea40d64456462d3c"
    }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched https://www.dicgc.org.in/insured-banks (page marked 'updated as on December 21, 2026'); it lists 'Kachchh District Central Co-Op. Bank Ltd' under the K tab, matching the packet name and apex thekachchhdccb.bank.in. The bank's own homepage carries the 'Registered with DICGC' block reading 'The Kachchh District Central Co-op, Bank Ltd. is registered with DICGC'. Both verifiers confirmed with identity_ok=true; the unfetched namesake 'The Kutch Mecantile Co Op Bank Ltd' was not involved.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://thekachchhdccb.bank.in/ directly; its About Us text reads 'The Kachchh District Central Co-operative Bank was established in year 1958 and registered under the Gujarat State Cooperative Societies Act 1958.' Year precision is what the schema asks for and the site supports it; the 30/03/1959 registration-date lead (cooperatives.gov.in/NCDC listing) was never fetched by any role and is not evidence, so it does not conflict with a YYYY value. Both verifiers confirmed with identity_ok=true.",
+   "value": "1958",
+   "requested_value": "1958",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's homepage, whose footer Contact block gives 'Address: Vijay Nagar Char Rasta, Hospital Road, Bhuj-Kachchh.' and whose site header reads 'The Kachchh District Central Co-Operative Bank Ltd. Bhuj'. Bhuj in Kachchh district is unambiguous and 'Gujarat' is the state normalisation supported by the same page's registration under the Gujarat State Cooperative Societies Act 1958. Both verifiers confirmed with identity_ok=true.",
+   "value": "Bhuj, Gujarat",
+   "requested_value": "Bhuj, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the homepage and the Board of Directors page myself: the site title is 'The Kachchh District Central Co-Operative Bank Ltd. Bhuj', the footer reads 'Copyright (c) The Kachchh District Central Co-Operative Bank Ltd. All Rights Reserved' and the board page heads 'The Kachchh District Central Co-Operative Bank Ltd'. This ties the legal name to the packet apex thekachchhdccb.bank.in and to the DICGC listing entry. Both verifiers confirmed with identity_ok=true.",
+   "value": "The Kachchh District Central Co-Operative Bank Ltd.",
+   "requested_value": "The Kachchh District Central Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://thekachchhdccb.bank.in/Board_of_Directors.php; row 03 reads 'SHRI. INDRAJITSINH J. JADEJA' with designation 'MANAGING DIRECTOR'. The field accepts a managing director as the office-holder and this is the bank's own official page; both verifiers confirmed with identity_ok=true. Two caveats recorded for future re-checks, neither a fetched source: the board page is undated, and unfetched directory leads (NAFSCOB/cooperatives.gov.in) name a separate Chief Executive Officer (Tushar H. Pattani), so a later bundle may prefer to record whichever office is current.",
+   "value": "Indrajitsinh J. Jadeja",
+   "requested_value": "Indrajitsinh J. Jadeja",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The homepage I fetched states the bank is 'registered under the Gujarat State Cooperative Societies Act 1958' and it operates as a district central co-operative bank (category dccb in the packet, IFSC prefix KACX). That is a co-operative society, matching the enum value 'cooperative'. Both verifiers confirmed with identity_ok=true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
+  },
+  {
+   "at": "2026-12-31T03:05:36.780949+00:00",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The homepage I fetched states the bank was 'registered under the Gujarat State Cooperative Societies Act 1958'; the registering authority constituted by that statute is the Gujarat State Registrar of Co-operative Societies, so the value is a statutory normalisation of the cited Act rather than a value printed verbatim (both verifiers flagged this same inference). Identity is tied to the packet apex and name, and both verifiers confirmed with identity_ok=true, so independently-confirmed is supported. If a future bundle fetches a Gujarat registrar or cooperatives.gov.in record naming the office directly, that primary citation should replace this inference.",
+   "value": "Registrar of Co-operative Societies, Gujarat State",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-af6104be",
+    "verifier_a": "verifiera-1fde35f1",
+    "verifier_b": "verifierb-d13550e9",
+    "reviewer": "review-7d464482"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "8c8692a4b90f6fc95325c158bf95fa300941636b060c56358731ec9b837db1d7",
+    "verifier-a": "2b268ba291f28629d31b0ae37026efc516fdf799cbec860d172483ae18edf6cd",
+    "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
+    "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
+   }
   }
  ]
 }
