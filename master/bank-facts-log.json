@@ -43121,6 +43121,228 @@
     "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
     "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
    }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: page states 'This List has been updated as on December 21, 2026' and the S-section entry reads 'Sangli District Central Co-Op Bank Ltd.,' — distinct from namesakes 'Sangli Sahakari Bank Ltd.' and 'Sangli Urban Co-Operative Bank Ltd.' on the same list. The bank's own site states 'Sangli DCC Bank Ltd. is Registered with DICGC.' Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About page (https://sanglidccb.bank.in/about, fetched today) reads 'he established the bank on 28th March 1927 with a share capital of only Rs. 5000/-' and its Banking Details block prints 'Registration No.- 19169 -28/03/1927'. GLEIF LEI 335800UCB426BIOKBV77 fetched by me carries creationDate 1927-03-27T18:30:00Z, i.e. 28 March 1927 IST. Later 1950/1960 events on the history page are re-registration/renaming, not founding. Both verifiers confirmed.",
+   "value": "1927-03-28",
+   "requested_value": "1927-03-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same About page I fetched states 'the bank was duly registered as the South Satara District Central Bank on 27th July 1950' and 'In 1960, Sangli district became independent and its bank started functioning as the Sangli District Central Bank.' Both are documented earlier designations of this institution. Both verifiers confirmed.",
+   "value": [
+    "South Satara District Central Bank",
+    "Sangli District Central Bank"
+   ],
+   "requested_value": [
+    "South Satara District Central Bank",
+    "Sangli District Central Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Address block on the bank's own About page: 'Padma Bhushan Vasantdada Patil Marg, Karmaveer Bhaurao Patil Chowk, Sangli, Maharashtra, India - 416 416'. GLEIF record fetched by me has legalAddress/headquartersAddress city SANGLI, region IN-MH, postal 416416. Both verifiers confirmed.",
+   "value": "Sangli, Maharashtra",
+   "requested_value": "Sangli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record I fetched: legalName 'SANGLI DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED', status ACTIVE, registeredAs 27AAAAS1099Q1ZU; the bank's own site prints 'GST No.- 27AAAAS1099Q1ZU' / 'PAN No.- AAAAS1099Q', tying the site to this LEI. DICGC list row 'Sangli District Central Co-Op Bank Ltd.' consistent. Both verifiers confirmed.",
+   "value": "Sangli District Central Co-operative Bank Limited",
+   "requested_value": "Sangli District Central Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Board of Directors page (https://sanglidccb.bank.in/bod, fetched today) prints the office-holder 'श्री. शिवाजीराव ठ. वाघ Chief Executive Officer'; no separate MD is listed. Value is the same office-holder's Latin name as claimed (site prints middle initial 'ठ.'). Both verifiers confirmed.",
+   "value": "Shivajirao Wagh",
+   "requested_value": "Shivajirao Wagh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered district central co-operative society: the bank's own site gives 'Registration No.- 19169 -28/03/1927' (Maharashtra co-operative society registration) with a Maharashtra address and Maharashtra GST (27...), and the Maharashtra Cooperation department page I fetched confirms co-operative societies are registered under the Maharashtra Cooperative Societies Act, 1960. Category dccb in the packet. Not government, private or foreign owned. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://sahakarayukta.maharashtra.gov.in/SITE/Information/Process.aspx (Office of the Commissioner for Cooperation and Registrar of Co-operative Societies): 'Any Cooperative society should be a registered society under Maharashtra Cooperative Societies Act, 1960' and the Registrar approves byelaws/registration. The bank's own site carries Maharashtra society registration no. 19169 with a Maharashtra address and Maharashtra PAN/GST, so the registering authority is the state Registrar. Jurisdiction-level, not a bank-specific registrar entry (registration of 1927 predates the 1960 Act, Bombay Co-operative Societies Act 1925 era) — noted, but the value is supported and both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:51.062028+00:00",
+   "bank_id": "sangli-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Printed on the bank's own site Banking Details block which I fetched today: 'Registration No.- 19169 -28/03/1927', alongside 'RBI License No.- RPCD(MRO)-1258/18.10.038/28/18'. Both verifiers confirmed. (Note: PAN AAAAS1099Q / GST 27AAAAS1099Q1ZU link this site to the GLEIF record.)",
+   "value": "19169",
+   "requested_value": "19169",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f6349b31",
+    "verifier_a": "verifiera-4dc405f0",
+    "verifier_b": "verifierb-e0fa3084",
+    "reviewer": "review-06fbac8e"
+   },
+   "bundle": "2026-12-31-161743-batch",
+   "bundle_hashes": {
+    "scout": "c6a858e3495df66a4d45d588e7508a1643a32a89105e4ba51704acffaa839105",
+    "verifier-a": "a261cfe227126f5ce7f88652180908d12fe87da87f4fcfee97c2e2cccb164022",
+    "verifier-b": "de67852f8d486c5afdd596ff235fd10ac10adc49716092a1e84bc6f1c2ea5be7",
+    "review": "d21602ba8829d58b815404cfce5c4ba7398b320d68a6d552b277d738eb6eacb9"
+   }
   }
  ]
 }
