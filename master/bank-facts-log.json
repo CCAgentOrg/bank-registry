@@ -36117,6 +36117,206 @@
     "verifier-b": "139d88ec58d982b88ad2775d546a668c66ffd502ccfbc44e8696650e30694d6e",
     "review": "31d307ab7f523ba447475f1128a9c9f008ceda9f2a7838b950e2caa19734a32a"
    }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex mahagramin.bank.in and RRB category; bank's official Bank Profile capture names 'Maharashtra Gramin Bank (MGB)' as a Regional Rural Bank in Maharashtra and the DICGC insured-bank list (updated 21 Dec 2026) carries the same name. Both verifiers confirm; owner inspected both sources.",
+   "value": "Maharashtra Gramin Bank",
+   "requested_value": "Maharashtra Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected Bank Profile capture: 'its Head Office located at Chhatrapati Sambhajinagar' and 'The Head Office of the new amalgamated entity is at Chhatrapati Sambhajinagar'; footer address block repeats Tal-Dist-Chhatrapati Sambhajinagar, Maharashtra. Both verifiers confirm.",
+   "value": "Chhatrapati Sambhajinagar, Maharashtra",
+   "requested_value": "Chhatrapati Sambhajinagar, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected Bank Profile capture: 'erstwhile Maharashtra Gramin Bank ... and erstwhile Vidarbha Konkan Gramin Bank ... amalgamated and a new entity in the name of Maharashtra Gramin Bank has been formed with effect from 01.05.2025'. This is the formation date of the current amalgamated RRB, published as an exact date; both verifiers confirm the same reading.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected both bank pages: the current Bank Profile names erstwhile Maharashtra Gramin Bank and erstwhile Vidarbha Konkan Gramin Bank as merged predecessors, and the Dec 2024 official About Us capture states the bank 'came in to existence on 20th July 2009 after amalgamation of erstwhile Maharashtra Godavari Gramin Bank and Marathawada Gramin Bank' (spelling variant of Marathwada). All three names are merged predecessor RRB names retained for records continuity; both verifiers confirm.",
+   "value": [
+    "Maharashtra Godavari Gramin Bank",
+    "Marathwada Gramin Bank",
+    "Vidarbha Konkan Gramin Bank"
+   ],
+   "requested_value": [
+    "Maharashtra Godavari Gramin Bank",
+    "Marathwada Gramin Bank",
+    "Vidarbha Konkan Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the bank's own Board of Directors capture (08 Jun 2026): 'SHRI. GIRISH MOHANRAO THORAT, Chairman, Maharashtra Gramin Bank'; the Dec 2024 About page still showed Shri. Gharad M B, consistent with a change of office-holder in 2026. For an RRB the Chairman is the chief executive. Both verifiers confirm. The Brickwork 18 Dec 2026 rationale still naming M B Gharad is a lagging secondary source and does not outweigh the bank's own current pages; flagged in notes.",
+   "value": "Girish Mohanrao Thorat",
+   "requested_value": "Girish Mohanrao Thorat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the official About Us capture: 'The share capital of the Bank is contributed by Government of India, Government of Maharashtra and Bank of Maharashtra in proportion of 50:15:35'; the current Bank Profile confirms the RRB structure and Bank of Maharashtra sponsorship continued into the amalgamated entity. Joint ownership matches the schema's 'joint ... such as RRBs'. Both verifiers confirm.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected Bank Profile capture: 'the sponsor bank of new amalgamated entity is Bank of Maharashtra'; the About Us page likewise states 'The Bank is sponsored by Bank of Maharashtra'. Both verifiers confirm.",
+   "value": "Bank of Maharashtra",
+   "requested_value": "Bank of Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
+  },
+  {
+   "at": "2026-12-31T08:27:53.008866+00:00",
+   "bank_id": "maharashtra-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the DICGC 'List of Insured Banks' page headed 'This List has been updated as on December 21, 2026'; 'Maharashtra Gramin Bank' appears in the active list under M between Maharashtra State Co-Operative Bank and Mahatma Phule Dist. Urban Coop. Bank. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f3a0096",
+    "verifier_a": "verifiera-d9d0101a",
+    "verifier_b": "verifierb-6bf25780",
+    "reviewer": "review-a1cf8614"
+   },
+   "bundle": "2026-12-31-082254-batch",
+   "bundle_hashes": {
+    "scout": "42b59808c754dc2e4182776fceb4036536fa7f54d035ca8f1c08d40e34b719c6",
+    "verifier-a": "eff27c73490e099962853da1334110262a02bad50d58a7858c64a998ce67f4f0",
+    "verifier-b": "8e6f02c356fd6d49b79ffc6e98451536b92e043be5be0653af3fa19b3fab98f3",
+    "review": "562fd73ce76756a12215652bcacca2f9134070392c2ac85883d9836395137adb"
+   }
   }
  ]
 }
