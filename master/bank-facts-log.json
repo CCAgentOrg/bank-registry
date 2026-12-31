@@ -40275,6 +40275,150 @@
     "verifier-b": "e08567c831a2428cb89f77e64bebd65a8043ddac9ee63a9c30b1103ff4ccdb8d",
     "review": "a8303ca740bfd55a09f1bb750129eafad653f10b37313588feb892d681033651"
    }
+  },
+  {
+   "at": "2026-12-31T14:07:44.384039+00:00",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks (200) myself: it states 'List of Banks This List has been updated as on December 21, 2026' and carries 'Panchkula Central Co-Op Bank Ltd.' immediately after the separate namesake entry 'Panchakula Urban Co-Op. Bank Ltd.,Panchkula,Haryana', so this DCCB is listed and not confused with the Panchkula urban co-op bank. The bank's own About Us page (archived 2026-06, fetched by me) states 'The Panchkula Central Co-op Bank Ltd is registered with DICGC'. Both verifiers confirmed independently with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be185430",
+    "verifier_a": "verifiera-561894d3",
+    "verifier_b": "verifierb-23df4831",
+    "reviewer": "review-a07bc9b2"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "7d0cc37bbef2a6dc4c6daece657ad971e83b28c1478ad949b6159616d9a11fcd",
+    "verifier-a": "52f90c4d6d40528d7e9bc4baeb0a6f3386f9ea7ce1f683b5578ca2df7f137fa5",
+    "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
+    "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
+   }
+  },
+  {
+   "at": "2026-12-31T14:07:44.384039+00:00",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the archived GM Message page (cbpanchkula.org.in/gm-message/, Wayback capture) and it reads 'The Panchkula Central Cooperative Bank Ltd (PCCB) was formed on 31 December 1995 by bifurcation from Ambala DCCB'. GLEIF LEI 3358002UK1BKOAZG5T67 (fetched by me) gives creationDate 1995-12-30T18:30:00Z = 1995-12-31 IST, and the About Us page gives the year 1995. Both verifiers confirmed. Scout's flagged NCDC 'date of registration 10 Oct 1995' is a registration date, not the stated formation date; recorded as a watch item in notes.",
+   "value": "1995-12-31",
+   "requested_value": "1995-12-31",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be185430",
+    "verifier_a": "verifiera-561894d3",
+    "verifier_b": "verifierb-23df4831",
+    "reviewer": "review-a07bc9b2"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "7d0cc37bbef2a6dc4c6daece657ad971e83b28c1478ad949b6159616d9a11fcd",
+    "verifier-a": "52f90c4d6d40528d7e9bc4baeb0a6f3386f9ea7ce1f683b5578ca2df7f137fa5",
+    "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
+    "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
+   }
+  },
+  {
+   "at": "2026-12-31T14:07:44.384039+00:00",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the archived About Us page: 'The Panchkula Central Coop Bank Ltd Bays 39-40, Sector-2, Panchkula ,Haryana-134109', and the GM Message page: 'head office located at Sector -2 Panchkula, Haryana'. GLEIF (fetched by me) gives headquartersAddress city PANCHKULA, region IN-HR, country IN for THE PANCHKULA CENTRAL COOPERATIVE BANK LTD. Both verifiers confirmed with identity_ok.",
+   "value": "Panchkula, Haryana",
+   "requested_value": "Panchkula, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be185430",
+    "verifier_a": "verifiera-561894d3",
+    "verifier_b": "verifierb-23df4831",
+    "reviewer": "review-a07bc9b2"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "7d0cc37bbef2a6dc4c6daece657ad971e83b28c1478ad949b6159616d9a11fcd",
+    "verifier-a": "52f90c4d6d40528d7e9bc4baeb0a6f3386f9ea7ce1f683b5578ca2df7f137fa5",
+    "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
+    "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
+   }
+  },
+  {
+   "at": "2026-12-31T14:07:44.384039+00:00",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record fetched by me returns legalName 'THE PANCHKULA CENTRAL COOPERATIVE BANK LTD' (matching the packet alias), and the archived About Us page states 'The Panchkula Central Cooperative Bank Ltd was registered under Haryana Cooperative Societies Act, 1984 in the Year 1995 and licensed with RBI'. DICGC's shorter 'Panchkula Central Co-Op Bank Ltd.' is a listing style, not a different legal entity. Both verifiers confirmed.",
+   "value": "The Panchkula Central Cooperative Bank Ltd",
+   "requested_value": "The Panchkula Central Cooperative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be185430",
+    "verifier_a": "verifiera-561894d3",
+    "verifier_b": "verifierb-23df4831",
+    "reviewer": "review-a07bc9b2"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "7d0cc37bbef2a6dc4c6daece657ad971e83b28c1478ad949b6159616d9a11fcd",
+    "verifier-a": "52f90c4d6d40528d7e9bc4baeb0a6f3386f9ea7ce1f683b5578ca2df7f137fa5",
+    "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
+    "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
+   }
+  },
+  {
+   "at": "2026-12-31T14:07:44.384039+00:00",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The archived About Us page states registration under the Haryana Cooperative Societies Act, 1984 and the GM Message page states 'Our bank is at intermediary level of the three tier Cooperative Structure with Haryana StCB at the State /Apex level and PACS at the grass root level' (both fetched by me). A district central co-operative bank is cooperative-owned under the schema enum. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be185430",
+    "verifier_a": "verifiera-561894d3",
+    "verifier_b": "verifierb-23df4831",
+    "reviewer": "review-a07bc9b2"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "7d0cc37bbef2a6dc4c6daece657ad971e83b28c1478ad949b6159616d9a11fcd",
+    "verifier-a": "52f90c4d6d40528d7e9bc4baeb0a6f3386f9ea7ce1f683b5578ca2df7f137fa5",
+    "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
+    "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
+   }
+  },
+  {
+   "at": "2026-12-31T14:07:44.384039+00:00",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The archived About Us page (fetched by me) states the bank 'was registered under Haryana Cooperative Societies Act, 1984' and its own web-links row carries 'RCS Haryana'; the society is therefore registered with the Haryana Registrar of Co-operative Societies. The exact phrase is a normalisation of 'RCS Haryana' rather than a verbatim quote, as both verifiers noted, but it names the same authority. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be185430",
+    "verifier_a": "verifiera-561894d3",
+    "verifier_b": "verifierb-23df4831",
+    "reviewer": "review-a07bc9b2"
+   },
+   "bundle": "2026-12-31-140102-batch",
+   "bundle_hashes": {
+    "scout": "7d0cc37bbef2a6dc4c6daece657ad971e83b28c1478ad949b6159616d9a11fcd",
+    "verifier-a": "52f90c4d6d40528d7e9bc4baeb0a6f3386f9ea7ce1f683b5578ca2df7f137fa5",
+    "verifier-b": "fc7a3b019dc43f4269ec4efbb7f847a4bd204f954d9f7cfd3ab18b81296e0fa2",
+    "review": "464f9b976a29b1a16894cd10084a965cc3d41e33df54d6c9b9683cf347aee791"
+   }
   }
  ]
 }
