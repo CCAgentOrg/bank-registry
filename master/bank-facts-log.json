@@ -39017,6 +39017,198 @@
     "verifier-b": "5bc008616fdfb955c71ec72fd3148f611994eea8f869f14e1594393fd9489044",
     "review": "28d8a4991e730d7d611b152afa4ae2683de5ba06846814a84ab6fdf4db364e1c"
    }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by apex dccbnawada.bank.in, IFSC prefix NWCX and alias; both verifiers confirm. Reviewer fetched http://dccbnawada.bank.in/about-bank directly, which carries verbatim 'NAWADA CENTRAL CO-OPERATIVE BANK LTD is registered with DICGC ... DICGC insures deposit upto Rs 5 Lakh per depositer'; the dccbnawada.com contact page repeats the same statement. Verifier B also cites the DICGC insured-banks list entry ('Navada Central Co-Op. Bank Ltd.', list updated 2026-12-21).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetch of http://dccbnawada.bank.in/about-bank shows 'Estd. Year 1910' and the registration entry 'The Registration No. of the Bank is: 9/29 (14-5-1910)'. Both verifiers confirm 1910, and the site publishes only the year as the established year, so year precision is correct; no source states a separate establishment day, so no finer value is accepted.",
+   "value": "1910",
+   "requested_value": "1910",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched both official domains: page title 'About Us - The Nawada Central Co-operative Bank Ltd.', header address block 'The Nawada Central Co-operative Bank Ltd. Kutchehry Road Nawada - 805110', and body text 'THE NAWADA CENTRAL CO-OPERATIVE BANK LTD.' Both verifiers confirm; the packet alias is 'THE NAWADA CENTRAL COOPERATIVE BANK LTD' and RBI's 2026-07-13 penalty release names 'The Nawada Central Co-operative Bank Limited, Bihar' as the same entity. The 'District Central' wording on the contact page is a variant of the same bank, not a different name.",
+   "value": "The Nawada Central Co-operative Bank Ltd.",
+   "requested_value": "The Nawada Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://dccbnawada.com/contact-us/ ('Head Office Address: ... KUTCHEHRY ROAD NAWADA, BIHAR – 805110') and http://dccbnawada.bank.in/about-bank ('Kutchehry Road Nawada - 805110', site header 'Nawada, Bihar, India'). Both verifiers confirm the same value; entity matched to the packet apex and alias.",
+   "value": "Nawada, Bihar",
+   "requested_value": "Nawada, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched http://dccbnawada.bank.in/m-team (footer '© 2026 DCCB NAWADA'), which lists row '1 Aaruti Kumari MD – DCCB Nawada'. Both verifiers confirm; Verifier A additionally cites a Sept 2026 Live Hindustan report naming the Managing Director as Aaruti Kumari, and notes a Feb 2025 report naming 'Arun Kumar' — the current official page lists Arun Kumar separately as a board member, so the current official listing is followed. Office-holder only; other directors' details excluded per contract.",
+   "value": "Aaruti Kumari",
+   "requested_value": "Aaruti Kumari",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Patna High Court order (CWJC/1792/2016, 2016-02-12) via lawsmos and confirmed the verbatim text 'That the petitioner-Bank is a registered cooperative society is not in dispute.' plus the Bihar Cooperative Societies Act, 1935 framework; the bank's own About page carries its state co-operative registration number 9/29 and RBI DCCB licence RPCD.DCCB/Pat-18/2011-12. Both verifiers confirm; the enum value 'cooperative' is directly supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Patna High Court order and confirmed the respondent list includes '2. Registrar, Co-operative Societies, Bihar, Patna' and that the proceeding is under 'the Bihar Cooperative Societies Act, 1935'; the bank's About page publishes its registration number 9/29 and Bihar DCCB licence. Both verifiers confirm with identity_ok true. Verifier B's caveat that the phrase 'registered by the Registrar' is not verbatim is fair but the authority and statute are both stated in the inspected order, so the value stands as worded by the Scout.",
+   "value": "Registrar of Co-operative Societies, Bihar (Bihar Co-operative Societies Act, 1935)",
+   "requested_value": "Registrar of Co-operative Societies, Bihar (Bihar Co-operative Societies Act, 1935)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
+  },
+  {
+   "at": "2026-12-31T13:26:00.431755+00:00",
+   "bank_id": "nawada-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetch of http://dccbnawada.bank.in/about-bank shows verbatim 'The Registration No. of the Bank is: 9/29 (14-5-1910), RBI Licence No- RPCD.DCCB/Pat-18/2011-12.' Both verifiers confirm the same value; registration number plus the identical Bihar DCCB licence prefix tie it to this entity.",
+   "value": "9/29",
+   "requested_value": "9/29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d9881764",
+    "verifier_a": "verifiera-060059f1",
+    "verifier_b": "verifierb-76ad6542",
+    "reviewer": "review-3032ef20"
+   },
+   "bundle": "2026-12-31-132201-batch",
+   "bundle_hashes": {
+    "scout": "ab953989c5f7d015078682fff9cb580661469135a7c5775b58fcc05cc16b6a9a",
+    "verifier-a": "cb00308b7c0365679a230c67a98d882b1fff6863105ba59abc1b0c7e898c2ba5",
+    "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
+    "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
+   }
   }
  ]
 }
