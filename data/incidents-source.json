@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-30",
- "description": "Curated ledger of public cyber incidents (breach claims, ransomware, defacements, cyber heists, confirmed disclosures, regulatory findings) tied to banks in the .bank.in registry, covering the last three years (25 Dec 2023 \u2013 30 Dec 2026). Feeds data/incidents.json and the bank/incidents/<apex>.html subpages. PII-free: claims are summarised, never samples or records. Verification levels follow our claimbook ladder L0 (uncaptured) to L4 (independently corroborated / bank-confirmed).",
+ "updated": "2026-12-31",
+ "description": "Curated ledger of public cyber incidents (breach claims, ransomware, defacements, cyber heists, confirmed disclosures, regulatory findings) tied to banks in the .bank.in registry, covering the last three years (25 Dec 2023 \u2013 31 Dec 2026). Feeds data/incidents.json and the bank/incidents/<apex>.html subpages. PII-free: claims are summarised, never samples or records. Verification levels follow our claimbook ladder L0 (uncaptured) to L4 (independently corroborated / bank-confirmed).",
  "status_keys": {
   "verified": "Independently verified by our bench (capture, crawl or archive evidence).",
   "defacement-verified": "Defacement verified via archived capture; no data theft evidenced.",
@@ -12,6 +12,33 @@
   "regulator-confirmed": "Confirmed by a regulator's order or disclosure."
  },
  "incidents": [
+  {
+   "id": "icici-imobile-outage-2026-12-31",
+   "banks": [
+    "icici-bank-limited"
+   ],
+   "apexes": [
+    "icici.bank.in"
+   ],
+   "date": "2026-12-31",
+   "date_label": "31 Dec 2026",
+   "actor": "Not attributed",
+   "type": "outage (security-related)",
+   "title": "iMobile app and internet banking disrupted; some users saw a 'DDOS Attack Detected' error; cause undisclosed",
+   "claim": "On 31 Dec 2026 ICICI Bank customers reported login failures, missing account balances, failed or delayed payments (including credit-card bill payments made through third-party platforms such as CRED) and disruption of the iMobile app and internet banking. Downdetector complaints rose from about a dozen around 11:20 IST to roughly 900-1,000 by 12:30 IST, with mobile-app issues the largest share. Some users shared screenshots of an iMobile error reading 'DDOS Attack Detected from Requestor', alongside a second message citing a temporary issue. In replies to customers on social media the bank apologised and said it was taking steps to address the problem, but as of reporting on 31 Dec it had not issued an official statement on the cause, confirmed a cyberattack or given a restoration timeline; the error message alone does not establish a DDoS attack. The disruption occurred on the last day of 2026 amid a month-long wave of cyber incidents and digital outages at Indian banks. No customer data or fund loss is established.",
+   "status": "under-verification",
+   "level": "L4",
+   "verdict": "Customer-visible disruption acknowledged in the bank's customer-care replies; cyber attribution rests on an in-app DDoS-filter error message and is unconfirmed; cause and restoration not formally disclosed.",
+   "page": "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458",
+   "sources": [
+    "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458",
+    "https://moneycontrol.com/banking/icici-bank-mobile-app-internet-banking-face-disruption-amid-spate-of-bank-outages-article-14114663.html",
+    "https://hindustantimes.com/india-news/icici-bank-customers-report-app-outage-login-issues-on-new-years-eve-101798716144877.html",
+    "https://livemint.com/industry/banking/icici-bank-outage-today-customers-report-imobile-app-issues-what-happened-on-december-31-11798712523652.html",
+    "https://gadgetsnow.indiatimes.com/tech-news/icici-bank-outage-server-down-imobile-app-not-working-customers-report-login-problems/articleshow/137194616.cms"
+   ],
+   "updated": "2026-12-31"
+  },
   {
    "id": "bandhan-bank-cyber-incident-2026-12-28",
    "banks": [
@@ -231,6 +258,33 @@
     "https://nsearchives.nseindia.in/corporate/BANKBARODA_25122026214556_SE251226.pdf"
    ],
    "updated": "2026-12-27"
+  },
+  {
+   "id": "tngb-mobile-app-malicious-traffic-2026-12-25",
+   "banks": [
+    "tamil-nadu-grama-bank"
+   ],
+   "apexes": [
+    "tngb.bank.in",
+    "tamilnadugrama.bank.in"
+   ],
+   "date": "2026-12-25",
+   "date_label": "25\u201329 Dec 2026",
+   "actor": "Unknown (malicious traffic)",
+   "type": "outage (security-related)",
+   "title": "Mobile banking app suspended from 25 Dec after unusually high malicious traffic; bank says no cyber-attack",
+   "claim": "Tamil Nadu Grama Bank, a Salem-headquartered regional rural bank sponsored by Indian Bank (about 704 branches, 3.6 lakh mobile banking users on the TNGB TREAT app, total business around Rs 62,000 crore as of Sept 2026), temporarily suspended its mobile banking application from Friday 25 Dec 2026. The bank posted an announcement on its official portal that mobile banking was temporarily unavailable due to 'emergency preventive maintenance'. A bank spokesperson told The Times of India that the service provider observed an unusually high volume of malicious traffic, and that mobile banking was made unavailable as a precautionary measure; the bank clarified there was no cyber-attack on mobile banking services. Internet banking, UPI, ATMs, POS and e-commerce channels remained available, according to the spokesperson. The bank said the app with additional controls would be restored on Tuesday 29 Dec 2026. The suspension was the third cyber-security-related incident at a Tamil Nadu-based bank within 10 days, after Indian Bank's internet-banking shutdown (restored 23 Dec) and Karur Vysya Bank's suspension of the KVB DLite app (26 Dec). No customer data or fund loss was reported.",
+   "status": "bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank-confirmed precautionary suspension of the TNGB TREAT app after its service provider saw unusually high malicious traffic; bank says no cyber-attack and no customer impact reported; app due back 29 Dec with additional controls.",
+   "page": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-grama-bank-suspends-mobile-banking-app-after-high-volume-of-malicious-traffic/articleshow/137131798.cms",
+   "sources": [
+    "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-grama-bank-suspends-mobile-banking-app-after-high-volume-of-malicious-traffic/articleshow/137131798.cms",
+    "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-grama-bank-suspends-mobile-application-over-cyber-threat/articleshow/137120193.cms",
+    "https://newspointapp.com/english/city/tamil-nadu-grama-bank-suspends-mobile-banking-app-after-high-volume-of-malicious-traffic-toi/articleshow/1450482054c6c175154eb43cd5a78b14ee1ae13c",
+    "https://tngb.bank.in/"
+   ],
+   "updated": "2026-12-31"
   },
   {
    "id": "csb-unauthorised-tx-2026-12-24",
@@ -5711,6 +5765,6 @@
  ],
  "window": {
   "from": "2023-12-25",
-  "to": "2026-12-30"
+  "to": "2026-12-31"
  }
 }

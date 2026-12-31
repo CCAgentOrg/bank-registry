@@ -181,19 +181,19 @@
     "name": "exposed.json",
     "probe": "exposed",
     "unit": "alive hosts",
-    "measured": 6691,
+    "measured": 6693,
     "denominator": 10673,
     "coverage_pct": 62.7,
-    "generated_at": "2026-12-31T11:59:28Z",
+    "generated_at": "2026-12-31T12:23:17Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
-     "hosts_probed": 6757,
-     "hosts_with_response": 6757,
-     "hits_total": 4261,
+     "hosts_probed": 6759,
+     "hosts_with_response": 6759,
+     "hits_total": 4264,
      "marker_hits_total": 82,
      "marker_path_types": 9,
      "probed_path_types": 9
@@ -326,62 +326,62 @@
     "name": "web.json",
     "probe": "web",
     "unit": "alive hosts",
-    "measured": 10662,
+    "measured": 10663,
     "denominator": 10673,
     "coverage_pct": 99.9,
-    "generated_at": "2026-12-31T12:05:10Z",
+    "generated_at": "2026-12-31T12:47:44Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
-     "hosts": 10797,
-     "responded": 6907,
+     "hosts": 10798,
+     "responded": 6945,
      "grades": {
-      "A": 1657,
-      "B": 537,
-      "C": 644,
-      "D": 1127,
-      "F": 2942
+      "A": 1684,
+      "B": 514,
+      "C": 655,
+      "D": 1139,
+      "F": 2953
      },
-     "cert_expired": 164,
-     "cert_none": 3596,
-     "cert_within_30d": 679,
+     "cert_expired": 165,
+     "cert_none": 3548,
+     "cert_within_30d": 678,
      "cert_within_14d": 236,
-     "chain_invalid": 590,
-     "hsts": 3177,
-     "hsts_preload": 1386,
-     "weak_tls": 274,
-     "cookies": 4384,
-     "cookies_unflagged": 2228,
-     "san_mismatch": 358
+     "chain_invalid": 601,
+     "hsts": 3214,
+     "hsts_preload": 1396,
+     "weak_tls": 275,
+     "cookies": 4428,
+     "cookies_unflagged": 2265,
+     "san_mismatch": 368
     }
    }
   ],
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 4800,
+     "cursor": 6400,
      "cycle": 10,
-     "hosts_total": 10646,
+     "hosts_total": 10673,
      "kind": "exposed",
-     "last_run_at": "2026-12-31T11:59:29+00:00",
-     "slices": 75,
+     "last_run_at": "2026-12-31T12:23:17+00:00",
+     "slices": 76,
      "vantage": "local"
     },
     "web": {
-     "cursor": 6400,
+     "cursor": 8000,
      "cycle": 10,
-     "hosts_total": 10646,
+     "hosts_total": 10673,
      "kind": "web",
-     "last_run_at": "2026-12-31T12:05:10+00:00",
-     "slices": 76,
+     "last_run_at": "2026-12-31T12:47:44+00:00",
+     "slices": 77,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2026-12-31T12:05:10+00:00"
+   "updated_at": "2026-12-31T12:47:44+00:00"
   },
   "by_category": {
    "probes": {
@@ -2003,15 +2003,15 @@
  },
  "incidents": {
   "snapshot": "2026-12-31",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "window": {
    "from": "2023-12-25",
-   "to": "2026-12-30"
+   "to": "2026-12-31"
   },
   "counts": {
-   "incidents": 239,
-   "banks": 129,
-   "apexes": 143
+   "incidents": 241,
+   "banks": 130,
+   "apexes": 145
   },
   "by_status": [
    {
@@ -2030,7 +2030,7 @@
     "status": "bank-confirmed",
     "label": "Bank-confirmed",
     "class": "ok",
-    "count": 41
+    "count": 42
    },
    {
     "status": "regulator-confirmed",
@@ -2048,7 +2048,7 @@
     "status": "under-verification",
     "label": "Under verification",
     "class": "warn",
-    "count": 5
+    "count": 6
    },
    {
     "status": "claim-unverified",
@@ -2059,14 +2059,14 @@
   ],
   "by_level": {
    "L1": 46,
-   "L4": 193
+   "L4": 195
   },
-  "verified": 127,
-  "unverified": 112,
+  "verified": 128,
+  "unverified": 113,
   "watch": {
-   "count": 7,
-   "with_bank": 4,
-   "with_incident": 5,
+   "count": 9,
+   "with_bank": 6,
+   "with_incident": 7,
    "by_status": {},
    "by_kind": {},
    "by_tier": {},
@@ -2112,6 +2112,18 @@
      "bank": "",
      "incident_id": "surat-people-s-c-edge-ransomware-2024-07-31",
      "note": "Extend the existing C-Edge Jul 2024 shared-vendor entry when new client banks are documented by the bank's own site, Play app, API or press; never duplicate the shared-vendor item per client."
+    },
+    {
+     "id": "icici-imobile-outage-followup",
+     "bank": "icici-bank-limited",
+     "incident_id": "icici-imobile-outage-2026-12-31",
+     "note": "Watch for an ICICI Bank official statement or exchange filing on the 31 Dec 2026 iMobile/internet-banking disruption (cause, whether a DDoS occurred) and confirmed restoration; update the entry if the bank confirms a cyber incident or attributes the outage."
+    },
+    {
+     "id": "tngb-mobile-app-restoration",
+     "bank": "tamil-nadu-grama-bank",
+     "incident_id": "tngb-mobile-app-malicious-traffic-2026-12-25",
+     "note": "Confirm the TNGB TREAT mobile banking app was restored on 29 Dec 2026 with additional controls as announced; update the entry with the restoration confirmation."
     }
    ]
   },

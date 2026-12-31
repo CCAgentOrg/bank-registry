@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "runs": [
   {
    "run_at": "2026-12-30T05:45:09+00:00",
@@ -119,6 +119,58 @@
     }
    ],
    "notes": "Lookback 2026-12-26..2026-12-30. New: Bandhan Bank exchange filing (28 Dec). Material updates: SBI (Lok Sabha reply, 4,280 customers), Bank of Maharashtra (two more arrests on 28 Dec, total four; ~Rs 51 crore cash withdrawn across 13 states, ~Rs 17.5 crore frozen/recovered), Saraswat (branch operations resumed 28 Dec, digital channels expected back same evening). No new RBI cyber-security-framework penalty orders in window. Watch items: Bijnor DCCB website (https://dcbbijnor.bank.in/) still served injected casino SEO spam on 30 Dec — item stays open; RSCB FIG restoration, Wardha remand order, Gudivada, NACH S3, JSKB Raipur, CEdge, UPGB — no new primary evidence found, all stay open."
+  },
+  {
+   "run_at": "2026-12-31T12:52:57+00:00",
+   "as_of": "2026-12-31",
+   "batch_sha256": "d7318b191dc3740b560db2eb358a700b771c1fe46aab078f75e786c2eac2eb4e",
+   "added": [
+    {
+     "id": "icici-imobile-outage-2026-12-31",
+     "date": "2026-12-31",
+     "status": "under-verification",
+     "level": "L4",
+     "banks": [
+      "icici-bank-limited"
+     ],
+     "apexes": [
+      "icici.bank.in"
+     ],
+     "title": "iMobile app and internet banking disrupted; some users saw a 'DDOS Attack Detected' error; cause undisclosed",
+     "page": "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458"
+    },
+    {
+     "id": "tngb-mobile-app-malicious-traffic-2026-12-25",
+     "date": "2026-12-25",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "banks": [
+      "tamil-nadu-grama-bank"
+     ],
+     "apexes": [
+      "tngb.bank.in",
+      "tamilnadugrama.bank.in"
+     ],
+     "title": "Mobile banking app suspended from 25 Dec after unusually high malicious traffic; bank says no cyber-attack",
+     "page": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-grama-bank-suspends-mobile-banking-app-after-high-volume-of-malicious-traffic/articleshow/137131798.cms"
+    }
+   ],
+   "updated": [],
+   "dropped": [
+    {
+     "title": "Roundup stories on the December 2026 Indian bank cyber-incident wave (PTI/HT/Fortune/Moneycontrol)",
+     "reason": "Restatements of previously filed incidents; no new primary evidence beyond the two entries added today."
+    },
+    {
+     "title": "Downdetector spikes for SBI, Bank of Baroda and PNB on 31 Dec 2026",
+     "reason": "Aggregator-only complaint spikes with no primary reporting or bank statement; below the bar."
+    },
+    {
+     "title": "ICICI Bank DDoS attack claim from customer screenshots",
+     "reason": "Screenshots of an in-app 'DDOS Attack Detected from Requestor' error are not proof of an attack; filed as under-verification pending bank statement."
+    }
+   ],
+   "notes": "Targeted check for ICICI Bank and Tamil Nadu Grama Bank on 31 Dec 2026. Added both: ICICI Bank digital-banking outage (31 Dec, cause undisclosed, some users saw a 'DDOS Attack Detected from Requestor' error; under-verification L4) and Tamil Nadu Grama Bank mobile-banking app suspension from 25 Dec after unusually high malicious traffic reported by its service provider (bank-confirmed L4; bank says no cyber-attack; app due back 29 Dec with additional controls). Watch items added for ICICI cause/restoration and TNGB app restoration."
   }
  ]
 }
