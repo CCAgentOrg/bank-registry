@@ -44523,6 +44523,204 @@
     "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
     "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
    }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched DICGC insured-banks list (page states 'updated as on December 21, 2026'); entry 'Tamilnadu Grama Bank' appears between Tamilnad Mercantile Bank Ltd. and Tamilnadu State Co-Operative Ap. Bank Ltd. Identity tied via packet apex tngb.bank.in and the bank's own site name; spelling variant 'Tamilnadu' matches the same Tamil Nadu RRB. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched tngb.bank.in/about/overview: 'Tamil Nadu Grama Bank, Sponsored by Indian Bank was formed on 01-04-2019 by amalgamation of erstwhile Pallavan Grama Bank, & Pandyan Grama Bank, as per GOI Gazette Notification No. 363 dated 28-01-2019'; History section repeats 'with effect from 01.04.2019'. Date supported verbatim; both verifiers confirmed.",
+   "value": "2019-04-01",
+   "requested_value": "2019-04-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same overview page documents the amalgamation of 'both Pallavan Grama Bank and Pandyan Grama Bank ... into a new entity Tamil Nadu Grama Bank with effect from 01.04.2019'; Pallavan Grama Bank is also the packet alias, so the predecessors are the names still relevant for locating records. Both verifiers confirmed.",
+   "value": [
+    "Pallavan Grama Bank",
+    "Pandyan Grama Bank"
+   ],
+   "requested_value": [
+    "Pallavan Grama Bank",
+    "Pandyan Grama Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Overview page: 'operating in 37 Districts of Tamil Nadu except Chennai with its Headquarters at Salem'; tngb.bank.in/contact gives 'Tamil Nadu Grama Bank Head Office, No. 6, Yercaud Road Hasthampatty, Salem 636 007', placing the office in Tamil Nadu. State inferred from the same official page's Tamil Nadu scope; both verifiers confirmed.",
+   "value": "Salem, Tamil Nadu",
+   "requested_value": "Salem, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site on packet apex tngb.bank.in names the entity 'Tamil Nadu Grama Bank' in the gazette-notified amalgamation text and site footer ('© 2026 Tamil Nadu Grama Bank'); DICGC spells it 'Tamilnadu Grama Bank', same entity. Both verifiers confirmed.",
+   "value": "Tamil Nadu Grama Bank",
+   "requested_value": "Tamil Nadu Grama Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched tngb.bank.in/about/bod lists 'SHRI. MANI SUBRAMANIAN (General Manager - Indian Bank) Chairman On Deputation from Indian Bank' as the presiding office-holder; no separate MD/CEO title appears on the page. As an RRB the Chairman is the chief executive office-holder, matching the schema's MD/CEO intent; both verifiers confirmed the same value and noted the title.",
+   "value": "Mani Subramanian",
+   "requested_value": "Mani Subramanian",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Overview page Share Holders section: 'Government of India (50 %) Government of Tamil Nadu (15 %) Indian Bank (35 %)' — a jointly owned regional rural bank, which the schema's help text explicitly places in the 'joint' enum. Both verifiers confirmed.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
+  },
+  {
+   "at": "2026-12-31T18:24:58.055218+00:00",
+   "bank_id": "tamil-nadu-grama-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Overview page: 'Tamil Nadu Grama Bank, Sponsored by Indian Bank', repeated in History ('under the sponsorship of Indian Bank'); Indian Bank is also the 35% shareholder and its General Manager holds the Chairman post on deputation on the fetched BOD page. Both verifiers confirmed.",
+   "value": "Indian Bank",
+   "requested_value": "Indian Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4f0605e",
+    "verifier_a": "verifiera-8c20c90d",
+    "verifier_b": "verifierb-4de6cac7",
+    "reviewer": "review-ecb1d647"
+   },
+   "bundle": "2026-12-31-182317-batch",
+   "bundle_hashes": {
+    "scout": "9551ceeb6eeae6b9474de9a9c29d696af5bafb3fa208243220d4a6b64d4436c2",
+    "verifier-a": "e444432e15244ec8f628a1e109c907c6258cbd79bb0fa8f75886a3b6c4b196e8",
+    "verifier-b": "d621d259dccfb6b92dc2712ee33f5b773dc3317268e9879efb3ca48479de2dcb",
+    "review": "3e85ec954d44bf89dd9169506e049546e4abe05473491e0df938dbdad9e2707f"
+   }
   }
  ]
 }
