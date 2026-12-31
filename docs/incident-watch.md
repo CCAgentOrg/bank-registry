@@ -193,6 +193,13 @@ An empty batch (`"incidents": []`) is valid and is a no-op.
 
 ## Schedule & maintenance
 
+- **Intraday companion:** `docs/outage-watch.md` (Zo automation "Bank Downtime &
+  Cyber Outage Watch", every 3h 07:00–22:00 IST) runs
+  `scripts/outage_watch.py run` — an RSS outage/cyber lead scan plus a bounded
+  verification agent on JarvisLabs DeepSeek — and applies through the same
+  `incident_watch.py validate/apply` gate. It files cyber-linked outages only
+  and stays silent unless it adds or updates an entry. This daily 11:00 IST
+  sweep remains the deeper lookback-4-day pass and owns follow-up watch items.
 - The Zo automation "Daily Bank Cyber Incident Watch"
   (`bb436dbd-478f-43d1-bf80-01eb49b9a8e5`) runs daily at 11:00 IST with
   Telegram delivery. It reads this file as the authoritative procedure; update
