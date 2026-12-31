@@ -32715,6 +32715,150 @@
     "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
     "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
    }
+  },
+  {
+   "at": "2026-12-31T00:17:06.130126+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex dccbrewa.bank.in and IFSC prefix JSRX. I fetched the official site root: it renders the bank as 'जिला सहकारी केन्द्रीय बैंक मर्यादित, रीवा' / 'District Cooperative Central Bank Ltd., Rewa' (मर्यादित = Maryadit), and the DICGC insured-banks list (updated 21 Dec 2026) carries 'Jila Sahakari Kendriya Bank Mydt., Rewa,' in the Madhya Pradesh DCCB block; the claimed spelling is the expanded transliteration of the registered name and matches the packet alias. Both verifiers confirm.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Rewa",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Rewa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4a580ad",
+    "verifier_a": "verifiera-b97f297c",
+    "verifier_b": "verifierb-3177a6c0",
+    "reviewer": "review-7224845e"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "b8807a8e3487ec9f66d94b1bb97b8adf2396faf71334713d9856acdfe8788341",
+    "verifier-a": "30abdd68b4cd260fff4e404ec18e8e5d5f7f0e0a9c1fb6341c33a33246564e98",
+    "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
+    "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
+   }
+  },
+  {
+   "at": "2026-12-31T00:17:06.130126+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbrewa.bank.in/ root ('स्थापना 21/07/1949 में की गई थी') and dccbrewa.bank.in/profile.html ('स्थापना तिथि: 21 जुलाई 1949'); an exact day is published, so YYYY-MM-DD is correct. Both verifiers confirm the same date.",
+   "value": "1949-07-21",
+   "requested_value": "1949-07-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4a580ad",
+    "verifier_a": "verifiera-b97f297c",
+    "verifier_b": "verifierb-3177a6c0",
+    "reviewer": "review-7224845e"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "b8807a8e3487ec9f66d94b1bb97b8adf2396faf71334713d9856acdfe8788341",
+    "verifier-a": "30abdd68b4cd260fff4e404ec18e8e5d5f7f0e0a9c1fb6341c33a33246564e98",
+    "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
+    "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
+   }
+  },
+  {
+   "at": "2026-12-31T00:17:06.130126+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbrewa.bank.in/contact.html: 'प्रधान कार्यालय : E5 AB Civil Lines, Near TRS College, Rewa मध्य प्रदेश - 486001'. Both verifiers confirm.",
+   "value": "Rewa, Madhya Pradesh",
+   "requested_value": "Rewa, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4a580ad",
+    "verifier_a": "verifiera-b97f297c",
+    "verifier_b": "verifierb-3177a6c0",
+    "reviewer": "review-7224845e"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "b8807a8e3487ec9f66d94b1bb97b8adf2396faf71334713d9856acdfe8788341",
+    "verifier-a": "30abdd68b4cd260fff4e404ec18e8e5d5f7f0e0a9c1fb6341c33a33246564e98",
+    "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
+    "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
+   }
+  },
+  {
+   "at": "2026-12-31T00:17:06.130126+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own site styles it 'District Cooperative Central Bank Ltd., Rewa' and the Government of Madhya Pradesh Rewa Division cooperatives page (which I fetched) reports '03 District Cooperative Central Banks ... are registered and functioning' among registered co-operative societies. Schema enum 'cooperative' fits a DCCB. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4a580ad",
+    "verifier_a": "verifiera-b97f297c",
+    "verifier_b": "verifierb-3177a6c0",
+    "reviewer": "review-7224845e"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "b8807a8e3487ec9f66d94b1bb97b8adf2396faf71334713d9856acdfe8788341",
+    "verifier-a": "30abdd68b4cd260fff4e404ec18e8e5d5f7f0e0a9c1fb6341c33a33246564e98",
+    "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
+    "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
+   }
+  },
+  {
+   "at": "2026-12-31T00:17:06.130126+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched rewadivisionmp.nic.in/en/cooperatives/: 'Under the Madhya Pradesh Cooperative Societies Act 1960 and Rules 1962, the cooperative societies are registered at the district / division / state level by the department', on a page that counts the division's 03 District Cooperative Central Banks among registered societies. Confirmation is at the statutory/authority level only — no bank-specific registration certificate was fetched, and both verifiers record the same caveat — but the registering authority for an MP district central co-operative bank is unambiguous. Both verifiers confirm.",
+   "value": "Co-operation Department, Government of Madhya Pradesh (Registrar of Co-operative Societies, Madhya Pradesh)",
+   "requested_value": "Co-operation Department, Government of Madhya Pradesh (Registrar of Co-operative Societies, Madhya Pradesh)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4a580ad",
+    "verifier_a": "verifiera-b97f297c",
+    "verifier_b": "verifierb-3177a6c0",
+    "reviewer": "review-7224845e"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "b8807a8e3487ec9f66d94b1bb97b8adf2396faf71334713d9856acdfe8788341",
+    "verifier-a": "30abdd68b4cd260fff4e404ec18e8e5d5f7f0e0a9c1fb6341c33a33246564e98",
+    "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
+    "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
+   }
+  },
+  {
+   "at": "2026-12-31T00:17:06.130126+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks: header 'This List has been updated as on December 21, 2026' and the entry 'Jila Sahakari Kendriya Bank Mydt., Rewa,' present in the J block of the Madhya Pradesh DCCB entries; the bank's own site footer (board-of-directors.html and the site template) shows the DICGC logo with 'DICGC बीमाकृत'. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a4a580ad",
+    "verifier_a": "verifiera-b97f297c",
+    "verifier_b": "verifierb-3177a6c0",
+    "reviewer": "review-7224845e"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "b8807a8e3487ec9f66d94b1bb97b8adf2396faf71334713d9856acdfe8788341",
+    "verifier-a": "30abdd68b4cd260fff4e404ec18e8e5d5f7f0e0a9c1fb6341c33a33246564e98",
+    "verifier-b": "c1816f7ed4f689d3b750fdb71384b426a7573d5c372ef7104d30cebfe9f4ee5c",
+    "review": "6a0d1cf17026403ae4677ed737d18ad860f936fc9302cfeb266c92c5c452c44f"
+   }
   }
  ]
 }
