@@ -44235,6 +44235,126 @@
     "verifier-b": "0246660a61556cb246c38960a43e72e299291c3f4c35475c3d774a6d306658bd",
     "review": "0c3112ed21675af2dd6a86b0e7e2963f1990f56708e8a02760c4cd87da02e42e"
    }
+  },
+  {
+   "at": "2026-12-31T17:25:51.629836+00:00",
+   "bank_id": "sirohi-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed with identity_ok=true. I re-fetched the packet apex https://ccbsirohi.bank.in/Contact_Us.htm ('Contact The Sirohi Central Cooperative Bank Ltd. (H.O.)', footer 'Copyright © 2016 The Sirohi Central Co-Operative Bank Ltd.') and https://www.dicgc.org.in/insured-banks (list updated as on December 21, 2026), which carries the exact string 'The Sirohi Central Co-Operative Bank Ltd' between The Secunderabad Mercantile Co-Op. Bank and The Sirsi Urban Sahakari Bank Ltd. Identity tied by packet apex ccbsirohi.bank.in and Sirohi, Rajasthan head office; the Sirohi-town namesake Adarsh Co-operative Bank is a different entity.",
+   "value": "The Sirohi Central Co-Operative Bank Ltd.",
+   "requested_value": "The Sirohi Central Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f160d8e",
+    "verifier_a": "verifiera-7f9f203a",
+    "verifier_b": "verifierb-d5186070",
+    "reviewer": "review-79fc2345"
+   },
+   "bundle": "2026-12-31-172208-batch",
+   "bundle_hashes": {
+    "scout": "63e66c3e76c18ca775786598120f863b5164cf7070da217053a89d02a4e82ef4",
+    "verifier-a": "65c93577a58a8b4ca144de777e7772de6c2f661590b827a6afc08aba30de4357",
+    "verifier-b": "62bd55f65421c5b169e473b4cd0d4a3ae888b00ca0e13ebdde748145b7172294",
+    "review": "c4e4494ae3a9c2731c64d605e820b63810d377e9028736806d3a188889030289"
+   }
+  },
+  {
+   "at": "2026-12-31T17:25:51.629836+00:00",
+   "bank_id": "sirohi-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I re-fetched https://ccbsirohi.bank.in/Contact_Us.htm ('Address: Near Anadara Circle, NH14 Bypass road, Sirohi-307001(Raj.)') and https://ccbsirohi.bank.in/ (\"The Sirohi Cooperative Bank's Head-Office premises at CCB Chouraya, NH-14, By Pass Road, Sirohi-307001.\"); '(Raj.)' fixes the state. City and state of the head office are directly stated by the bank on its own pages.",
+   "value": "Sirohi, Rajasthan",
+   "requested_value": "Sirohi, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f160d8e",
+    "verifier_a": "verifiera-7f9f203a",
+    "verifier_b": "verifierb-d5186070",
+    "reviewer": "review-79fc2345"
+   },
+   "bundle": "2026-12-31-172208-batch",
+   "bundle_hashes": {
+    "scout": "63e66c3e76c18ca775786598120f863b5164cf7070da217053a89d02a4e82ef4",
+    "verifier-a": "65c93577a58a8b4ca144de777e7772de6c2f661590b827a6afc08aba30de4357",
+    "verifier-b": "62bd55f65421c5b169e473b4cd0d4a3ae888b00ca0e13ebdde748145b7172294",
+    "review": "c4e4494ae3a9c2731c64d605e820b63810d377e9028736806d3a188889030289"
+   }
+  },
+  {
+   "at": "2026-12-31T17:25:51.629836+00:00",
+   "bank_id": "sirohi-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's own homepage (fetched this run) calls itself 'THE SIROHI CENTRAL CO OPERATIVE BANK LIMITED HEAD OFFICE' with a 'Cooperative Banking Network' mission, and the DICGC insured-banks list (fetched) places this exact name among insured co-operative banks; the packet category is dccb. Cooperative is the only enum value consistent with all of that.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f160d8e",
+    "verifier_a": "verifiera-7f9f203a",
+    "verifier_b": "verifierb-d5186070",
+    "reviewer": "review-79fc2345"
+   },
+   "bundle": "2026-12-31-172208-batch",
+   "bundle_hashes": {
+    "scout": "63e66c3e76c18ca775786598120f863b5164cf7070da217053a89d02a4e82ef4",
+    "verifier-a": "65c93577a58a8b4ca144de777e7772de6c2f661590b827a6afc08aba30de4357",
+    "verifier-b": "62bd55f65421c5b169e473b4cd0d4a3ae888b00ca0e13ebdde748145b7172294",
+    "review": "c4e4494ae3a9c2731c64d605e820b63810d377e9028736806d3a188889030289"
+   }
+  },
+  {
+   "at": "2026-12-31T17:25:51.629836+00:00",
+   "bank_id": "sirohi-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched https://www.dicgc.org.in/insured-banks in this run; the page states 'This List has been updated as on December 21, 2026' and lists 'The Sirohi Central Co-Operative Bank Ltd' in the List of Insured Banks. Exact-name match on a current primary register entry supports true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f160d8e",
+    "verifier_a": "verifiera-7f9f203a",
+    "verifier_b": "verifierb-d5186070",
+    "reviewer": "review-79fc2345"
+   },
+   "bundle": "2026-12-31-172208-batch",
+   "bundle_hashes": {
+    "scout": "63e66c3e76c18ca775786598120f863b5164cf7070da217053a89d02a4e82ef4",
+    "verifier-a": "65c93577a58a8b4ca144de777e7772de6c2f661590b827a6afc08aba30de4357",
+    "verifier-b": "62bd55f65421c5b169e473b4cd0d4a3ae888b00ca0e13ebdde748145b7172294",
+    "review": "c4e4494ae3a9c2731c64d605e820b63810d377e9028736806d3a188889030289"
+   }
+  },
+  {
+   "at": "2026-12-31T17:25:51.629836+00:00",
+   "bank_id": "sirohi-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I re-fetched the Government of Rajasthan 'Rajasthan District Gazetteers – Sirohi' text at https://archive.org/stream/in.ernet.dli.2015.146822/2015.146822.Rajasthan-Distict-Gazetteers-Sirohi_djvu.txt and found verbatim: 'Central Co-operative Bank, Sirohi This Bank was established on 20th March, 1958'; the same chapter dates the office of the Assistant Registrar, Co-operative Societies, Sirohi to 15 May 1957, consistent with the chronology. The gazetteer's Sirohi Central Co-operative Bank is the district central co-operative bank for Sirohi district, matching the packet dccb identity; the bank's own site publishes no establishment year.",
+   "value": "1958-03-20",
+   "requested_value": "1958-03-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f160d8e",
+    "verifier_a": "verifiera-7f9f203a",
+    "verifier_b": "verifierb-d5186070",
+    "reviewer": "review-79fc2345"
+   },
+   "bundle": "2026-12-31-172208-batch",
+   "bundle_hashes": {
+    "scout": "63e66c3e76c18ca775786598120f863b5164cf7070da217053a89d02a4e82ef4",
+    "verifier-a": "65c93577a58a8b4ca144de777e7772de6c2f661590b827a6afc08aba30de4357",
+    "verifier-b": "62bd55f65421c5b169e473b4cd0d4a3ae888b00ca0e13ebdde748145b7172294",
+    "review": "c4e4494ae3a9c2731c64d605e820b63810d377e9028736806d3a188889030289"
+   }
   }
  ]
 }
