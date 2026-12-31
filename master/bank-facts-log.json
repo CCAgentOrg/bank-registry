@@ -47851,6 +47851,178 @@
     "verifier-b": "d9e952539c16b632c934f4429a730e83226a83928e78ed9fc5b25e75fc5663e4",
     "review": "66b627bb4abd4049595323b21058cfa2b355c18838f25b22a9b1c259480cebce"
    }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks in this run; the list contains the entry 'Thoothukudi District Central Coop. Bank Ltd.' (same entity as the packet name/alias). Both verifiers confirm the identical value from the same register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the archived official profile page (web.archive.org capture 2026-01-08 of https://www.thoothukudidccb.bank.in/profile.html, the packet's apex domain); its table states 'வங்கி பதிவு செய்யப்பட்ட நாள் 14.12.1992' (registered 14.12.1992) and commencement 11.01.1993, and the 'தோற்றம்' paragraph repeats registration as two separate DCCBs on 14.12.1992. Registration date is the incorporation date; the 1912 journal lead was not used. Both verifiers confirm the exact value.",
+   "value": "1992-12-14",
+   "requested_value": "1992-12-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same archived official profile page states the bank previously functioned as 'திருநெல்வேலி மாவட்ட மத்திய கூட்டுறவு வங்கியாக' (Tirunelveli District Central Cooperative Bank) and has operated under the Thoothukudi name from 31.12.1994. Both verifiers confirm the same list.",
+   "value": [
+    "Tirunelveli District Central Cooperative Bank"
+   ],
+   "requested_value": [
+    "Tirunelveli District Central Cooperative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the archived official contact page (Wayback 2026-01-08) which gives the head office as '109/5D, Ettayapuram Road Polepettai Thoothukudi - 628002'; the profile page also places headquarters at Thoothukudi, and rcs.tn.gov.in lists 'Thoothukudi Thoothukudi' in the Central Cooperative Banks table. Both verifiers confirm the same value.",
+   "value": "Thoothukudi, Tamil Nadu",
+   "requested_value": "Thoothukudi, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official contact page gives 'தூத்துக்குடி மாவட்ட மத்திய கூட்டுறவு வங்கி லிட்., Thoothukudi District Central Coop Bank Ltd.'; the Tamil legal form expands to Co-operative Bank Ltd., matching the packet alias and DICGC's 'Coop.' entry. Same legal entity; both verifiers confirm.",
+   "value": "Thoothukudi District Central Co-operative Bank Ltd.",
+   "requested_value": "Thoothukudi District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://rcs.tn.gov.in/credit_copperative.php: it lists 23 Central Cooperative Banks including '17 Thoothukudi Thoothukudi 27 27', and DICGC lists the bank among insured co-operative banks. The bank's own profile names it a 'மாவட்ட மத்தியக் கூட்டுறவு வங்கி' (district central co-operative bank). Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
+  },
+  {
+   "at": "2026-12-31T22:20:14.639124+00:00",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RCS Tamil Nadu's official Cooperative Credit Structure page (fetched in this run) lists Thoothukudi (S.No 17) among the state's 23 Central Cooperative Banks, and the bank's own profile gives a state co-operative registration date of 14.12.1992. Both verifiers confirm the same value.",
+   "value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-77128b5f",
+    "verifier_a": "verifiera-dc9d6422",
+    "verifier_b": "verifierb-7d91ed1a",
+    "reviewer": "review-64e2d305"
+   },
+   "bundle": "2026-12-31-220700-batch",
+   "bundle_hashes": {
+    "scout": "f97edfc2a9c6ea14aa30f1663d7f32400f95eb23f5d58985c4d77862d1179fba",
+    "verifier-a": "1bf4363d7e7217286de457449dac0d6349f9e751cd7b9db7f9367fde58356b51",
+    "verifier-b": "269f1130e5d27c0e2ef1fb6a80edb6d974af23a71ffdada2451ea0564473e7b1",
+    "review": "f7683630a9865a2d06ef3b4279a06035e10369e8699b8d269b17f8bef5a94709"
+   }
   }
  ]
 }
