@@ -35221,6 +35221,198 @@
     "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
     "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
    }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Scout claim, both verifiers confirm, and my own fetch of https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026') shows 'Kolhapur District Central Co-Op. Bank Ltd' as a live entry in the K section; the Kolhapur namesakes (Kolhapur Urban Co-Operative Bank Ltd, Kolhapur Mahila Sahakari Bank Ltd) are separate entries, so no namesake confusion.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of the bank's own about-us page (Wayback snapshot 2026-08-13 of kolhapurdccb.bank.in, the packet apex) reads 'कोल्हापूर जिल्हा मध्यवर्ती सहकारी बँक लि.,कोल्हापूर ची स्थापना 1 ऑक्टोंबर 1938 रोजी', and the 2026-08-13 homepage snapshot repeats the same sentence. Exact day is published, so YYYY-MM-DD is the correct shape.",
+   "value": "1938-10-01",
+   "requested_value": "1938-10-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the same official-site snapshot I fetched gives the head office as 'पत्ता : मुख्य कार्यालय १०९२, ई शाहूपुरी, कोल्हापूर, महाराष्ट्र ४१६ ००१' (also in the homepage/board-page footers), i.e. Kolhapur, Maharashtra 416001.",
+   "value": "Kolhapur, Maharashtra",
+   "requested_value": "Kolhapur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and my fetches support it: the DICGC insured-banks list carries 'Kolhapur District Central Co-Op. Bank Ltd' and the bank's own Marathi name is 'कोल्हापूर जिल्हा मध्यवर्ती सहकारी बँक लि.,कोल्हापूर' (लि. = Ltd.). The Scout value is the standard expanded English form of those register forms, not a new name.",
+   "value": "Kolhapur District Central Co-operative Bank Ltd.",
+   "requested_value": "Kolhapur District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of the bank's board page (Wayback 2026-06-12) lists 'मा. श्री. जी. एम. शिंदे प्र.मुख्य कार्यकारी अधिकारी' and the homepage public notice (Wayback 2026-08-13) is signed 'मुख्य कार्यकारी अधिकारी श्री. जी. एम. शिंदे ... कोल्हापूर जिल्हा मध्यवर्ती सहकारी बँक लि,. कोल्हापूर'. Same office-holder, same bank; only the Marathi qualifier differs (प्र. = in-charge/acting on the board page, plain CEO in the notice). Evidence is the latest published official text (2026 snapshots, since the live site's TLS was expired); no later official source contradicts it and it is inside the 365-day TTL.",
+   "value": "G. M. Shinde",
+   "requested_value": "G. M. Shinde",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank's own about-us snapshot states 'ही बँक संपूर्ण जिल्ह्यासाठी सहकारी संस्थांची फेडरल संस्था म्हणून त्रिस्तरीय रचनेमध्ये काम करते' and the homepage membership block records members as 11,936 co-operative societies (655 individuals) as of 31 March 2023. A DCCB registered under the Maharashtra Co-operative Societies Act with a co-operative-society member base is 'cooperative'; the single state-government nominee (District Deputy Registrar) does not make it government-owned.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of https://mahasahakar.maharashtra.gov.in/en/about-department/introduction (Dept of Co-Operation, Marketing and Textiles, Govt of Maharashtra; last updated 31.07.2025) states the Commissioner for Cooperation and Registrar of Cooperative Societies 'supports and regulates a vast cooperative network that includes ... District Central Cooperative Banks' and is responsible for 'Registration and governance of cooperative societies' under the Maharashtra Cooperative Societies Act, 1960. Combined with the bank's Maharashtra society registration number 13197 A and the board seat of the District Deputy Registrar (Co-operative Societies) (seen on the 2026-06-12 board snapshot), the registering authority is the Maharashtra Registrar. Inference from the governing statute and the bank's own registration particulars rather than a fetched certificate; noted as such.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
+  },
+  {
+   "at": "2026-12-31T07:26:59.903978+00:00",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the site footer I fetched on the about-us, homepage and board snapshots reads 'Registration Number: 13197 A' (beside 'IFSC Code: IBKL0463KDC' and 'RBI Banking Licenses Number: RPCD(MRO). 1251/18.01.038').",
+   "value": "13197 A",
+   "requested_value": "13197 A",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3bc517c5",
+    "verifier_a": "verifiera-412e6d2c",
+    "verifier_b": "verifierb-67ea4410",
+    "reviewer": "review-1d6798f9"
+   },
+   "bundle": "2026-12-31-071759-batch",
+   "bundle_hashes": {
+    "scout": "887e9c9f0863815e93b9c91c34ea23a0775b5059eb4e6b30afd7ac7f51584716",
+    "verifier-a": "c6b07dffe86ad028921bdb603f5f3b9e7c50117ae5385bbfc9972c6cd8714d7b",
+    "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
+    "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
+   }
   }
  ]
 }
