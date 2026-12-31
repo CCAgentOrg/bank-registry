@@ -39401,6 +39401,174 @@
     "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
     "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
    }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://nrb.bank.in/about directly (via browser render; the apex nrb.bank.in matches the packet anchor and the DFS website link): page title 'About NRB | Nagaland Rural Bank' and body 'Nagaland Rural Bank was established on 30 March 1983 under the Regional Rural Banks Act, 1976', closing '© 2026 Nagaland Rural Bank'. Both verifiers confirm and cite the same DFS RRB list row 18. Identity tied by apex, IFSC prefix NAGX and category rrb.",
+   "value": "Nagaland Rural Bank",
+   "requested_value": "Nagaland Rural Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://nrb.bank.in/about myself: 'Nagaland Rural Bank was established on 30 March 1983 under the Regional Rural Banks Act, 1976', and the site header repeats 'Serving Nagaland since 30 March 1983'. Exact date, YYYY-MM-DD precision published. Both verifiers confirm with the same date.",
+   "value": "1983-03-30",
+   "requested_value": "1983-03-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://nrb.bank.in/about: 'Headquartered in Kohima, the Bank is sponsored by State Bank of India and serves the people and communities of Nagaland', with site footer address 'AWO Shopping Complex, 2nd Floor, Near Congress Bhavan, D-Block, Kohima – 797001'. I also fetched https://slbcne.nic.in/nagaland/rr_bank.php, which lists Nagaland Rural Bank at 'Amk Shopping Complex, 2nd Floor, Near Congress Bhawan, D. Block, Kohima'. Both verifiers confirm, citing DFS row 'Nagaland | Kohima'.",
+   "value": "Kohima, Nagaland",
+   "requested_value": "Kohima, Nagaland",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RRB status independently established from sources I read directly: the bank's own About page cites the Regional Rural Banks Act 1976, and both verifiers fetched the DFS 'List of Regional Rural Banks functioning in the country' row 18 naming Nagaland Rural Bank with sponsor State Bank of India. The packet schema defines the enum value 'joint' to include jointly owned institutions such as RRBs, and the bundle's RBI Bulletin source (Id=14354) states RRBs are jointly owned by GoI, the State government and the sponsor bank 50/15/35. No verifier rejected; both confirm.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://nrb.bank.in/about verbatim: 'Headquartered in Kohima, the Bank is sponsored by State Bank of India'. The same line recurs on the bank's Chairman page. Both verifiers confirm with the same DFS row and About-page quote.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own fetched About page carries a 'DICGC insured' mark linking to dicgc.org.in, and both verifiers independently read DICGC's 'List of Insured Banks' updated 21 December 2026 (Verifier A also the 21-Dec-2026 active-insured-banks workbook, RRB sheet row 11 'NAGALAND RURAL BANK'), which lists this bank by name. No conflicting evidence; both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
+  },
+  {
+   "at": "2026-12-31T13:33:19.254463+00:00",
+   "bank_id": "nagaland-rural-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched three official records myself. https://nrb.bank.in/chairman (current live site): '**Velayutham S** — Chairman, Nagaland Rural Bank'. https://slbcne.nic.in/nagaland/rr_bank.php (current): 'Nagaland Rural Bank — Shri Velayutham S, Chairman'. Government of Nagaland DIPR report of the 13 December 2025 Wakching branch dedication: 'Velayutham Sadhasivam, Chairman, Nagaland Rural Bank, addressed the gathering'. The full-name form used as the Scout value is therefore directly supported by an official government publication and is consistent with the initial 'S' on the live bank and SLBC pages. Both verifiers confirm the same value; the stale legacy-site name (V. Venkata Narayana) was not relied on by anyone and is superseded by the live official pages.",
+   "value": "Velayutham Sadhasivam",
+   "requested_value": "Velayutham Sadhasivam",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65870f47",
+    "verifier_a": "verifiera-c1c64c46",
+    "verifier_b": "verifierb-98a8dacd",
+    "reviewer": "review-ae7ae4af"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "b04062599f2dffb9056091fc4f4d927dcd17f81a2a9d6f438015245c18c35596",
+    "verifier-a": "dc82c431befca9e69a3d8c2d5c94965b79e9ac32e427063d1e31de543315da17",
+    "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
+    "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
+   }
   }
  ]
 }
