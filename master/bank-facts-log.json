@@ -41479,6 +41479,204 @@
     "verifier-b": "375917e591ed6f75428274b9088aed024608d0d79fc43ac88cb73b3dcbc847e5",
     "review": "bad144c7505e0db3fa1fd278ec667f5ef733e4afb65d51ef1a7a9a73362035e1"
    }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity anchored on packet apex rgb.bank.in and alias Rajasthan Marudhara Gramin Bank. I fetched rgb.bank.in/aboutus myself: the Gazette amalgamation notice names the single new entity 'Rajasthan Gramin Bank', and the RBI Regional Rural Banks list entry reads '22. Rajasthan Gramin Bank Head Office Jaipur'. Both verifiers confirmed the same value.",
+   "value": "Rajasthan Gramin Bank",
+   "requested_value": "Rajasthan Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's About Us page (fetched) states the new RRB 'is effective from 01 May 2025'; DICGC de-registered list (fetched) tags both predecessors '[Amalgamated into Rajasthan Gramin Bank (estd. w.e.f. 01/05/2025)]'. This is the present post-amalgamation entity's establishment date; both verifiers confirmed.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI About Us — Regional Rural Banks page (fetched) lists 'Head Office Jaipur' with a Jodhpur camp office; CARE press release gives Jaipur as head office of the amalgamated entity. State Rajasthan follows from the RBI list section and the bank's area of operation. Both verifiers confirmed.",
+   "value": "Jaipur, Rajasthan",
+   "requested_value": "Jaipur, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI RRB list and the bank's About page (both fetched) establish it as a Regional Rural Bank, and the Board of Directors page I fetched lists nominees of Government of India, RBI, NABARD, State Bank of India and Government of Rajasthan; the schema help states 'joint' covers jointly owned institutions such as RRBs. Both verifiers confirmed the same value.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's About Us page (fetched) states 'This newly formed RRB is sponsored by the State Bank of India'; CARE press release and the bank's /amalgamation page agree (predecessor sponsors SBI and Bank of Baroda). Both verifiers confirmed.",
+   "value": "State Bank of India",
+   "requested_value": "State Bank of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Board of Directors page on rgb.bank.in (fetched in this run, site copyright 2026) lists 'Shri Mukesh Bhartia CHAIRMAN'; the Chairman's Message is signed by him. As an RRB the chief executive office is titled Chairman, and no separate MD/CEO title is published. Both verifiers confirmed the same value.",
+   "value": "Mukesh Bhartia",
+   "requested_value": "Mukesh Bhartia",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks (fetched; page states updated as on December 21, 2026) carries 'Rajasthan Gramin Bank' as its own entry in the R section, while the de-registered list records the two predecessors as amalgamated into it. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
+  },
+  {
+   "at": "2026-12-31T15:27:51.463886+00:00",
+   "bank_id": "rajasthan-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of De-Registered Banks (fetched) carries entries 'RAJASTHAN MARUDHARA GRAMIN BANK [Amalgamated into Rajasthan Gramin Bank (estd. w.e.f. 01/05/2025)]' and 'BARODA RAJASTHAN KSHETRIYA GRAMIN BANK [Amalgamated into Rajasthan Gramin Bank ...]'; the bank's About page names both predecessors. Older ancestor names (e.g. the Alwar-era namesake) are appropriately excluded. Both verifiers confirmed.",
+   "value": [
+    "Rajasthan Marudhara Gramin Bank",
+    "Baroda Rajasthan Kshetriya Gramin Bank"
+   ],
+   "requested_value": [
+    "Rajasthan Marudhara Gramin Bank",
+    "Baroda Rajasthan Kshetriya Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8a338eeb",
+    "verifier_a": "verifiera-7ef30763",
+    "verifier_b": "verifierb-f73438e4",
+    "reviewer": "review-6a2ecfc0"
+   },
+   "bundle": "2026-12-31-152129-batch",
+   "bundle_hashes": {
+    "scout": "f818787f709ebd47c2a703e06a09c5ff638ac590b689e1faedb06e9b59d6df8c",
+    "verifier-a": "7b0ed470c3a8e77e7d5d24d5311ce772f5f3722287b6ea011a4e590a769dbb09",
+    "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
+    "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
+   }
   }
  ]
 }
