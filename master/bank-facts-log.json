@@ -41119,6 +41119,198 @@
     "verifier-b": "dff14ecf8db991e05de00179c004cbc4e9105ff2582c11bd1e5fe27a6467b817",
     "review": "79b9b90e851685c058ea55b51c406595cc5f3d8ff90f1135d7ba2e55aabc8391"
    }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks myself: the list headed 'updated as on December 21, 2026' carries 'Raichur District Co-Op Central Bank Ltd.', matching the packet alias for this DCCB, and the bank's own site footer carries a 'DICGC Assurance The Raichur Koppal District Central Cooperative Bank Ltd. DICGC.' block with a DICGC link. Identity tied to the packet apex raichurdcc.bank.in and Registration No. 21388. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of raichurdcc.bank.in/about contains the section 'REGISTRATION AND COMMENCEMENT OF OPERATIONS' stating the bank 'was registered under the Co-operative Societies Act on 13th July 1956 however Bank has commenced its operations since 01.04.1919'. 1956-07-13 is the verbatim registration (incorporation) date; both verifiers confirmed the same value. The 1919 operations-commencement date is noted as an alternative reading, not a contradiction of the registration date.",
+   "value": "1956-07-13",
+   "requested_value": "1956-07-13",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /contact and site footers myself: address 'Gunj Main Rd, Rajendra Gunj, Raichur, Karnataka 584102' with headoffice@raichurdccb.com and STD 08532; the same address appears on /, /about and /bod. Both verifiers confirmed.",
+   "value": "Raichur, Karnataka",
+   "requested_value": "Raichur, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Page title and footer of every page I fetched (/, /about, /contact, /bod) give 'The Raichur Koppal District Central Cooperative Bank Ltd', and /about states 'Raichur Koppal District Central Cooperative Bank Ltd., Limited (popularly known as Raitaru Bank)'. Both verifiers confirmed. The shorter 'Raichur District Co-Op Central Bank Ltd.' form is the DICGC/packet alias for the same institution, tied by apex raichurdcc.bank.in and Registration No. 21388.",
+   "value": "The Raichur Koppal District Central Cooperative Bank Ltd",
+   "requested_value": "The Raichur Koppal District Central Cooperative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched raichurdcc.bank.in/bod myself; the Board of Directors page lists 'Shri. M R Manohar DRCS Raichur & CEO' and he is the only office-holder carrying a CEO/MD designation. Both verifiers confirmed. Note the role is ex-officio (District Registrar of Co-operative Societies, Raichur, officiating as CEO) and the page carries no publication date.",
+   "value": "M R Manohar",
+   "requested_value": "M R Manohar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "/about describes the bank as a 'premier District Co-operative Banking Institution' registered under the Co-operative Societies Act and citing the Karnataka KCS Act 1959, with objects framed around affiliated co-operative societies; packet category dccb. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "/about states registration 'under the Co-operative Societies Act', cites the Karnataka KCS Act 1959, refers to 'the Registrar of Cooperative Societies' in its objects clause, and places the bank in Karnataka; the registering authority for a Karnataka co-operative society is the state Registrar of Co-operative Societies. Both verifiers independently confirmed and flagged the same modest inference from jurisdiction. Source supports the value as the state registrar under the cited Act.",
+   "value": "Registrar of Co-operative Societies, Karnataka",
+   "requested_value": "Registrar of Co-operative Societies, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
+  },
+  {
+   "at": "2026-12-31T15:21:24.149799+00:00",
+   "bank_id": "raichur-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched / and /about myself: footer 'Banking Details' block reads 'Registration No. 21388 RBI License No. RPCD(BG)DCCB 26/2011-12 Bank's IFSC IBKL0296RDC PAN No. AAGAT5206J'. Both verifiers confirmed the same footer block.",
+   "value": "21388",
+   "requested_value": "21388",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9fc89530",
+    "verifier_a": "verifiera-5e7ac427",
+    "verifier_b": "verifierb-3e9cbc9e",
+    "reviewer": "review-e3813a2a"
+   },
+   "bundle": "2026-12-31-151611-batch",
+   "bundle_hashes": {
+    "scout": "84a2174e82cf98bd6ced90955a059c3bbce37336454f16b92a89299c855ba701",
+    "verifier-a": "6cfbc1f33744207f3c25be21835eca0084b76fd1c0fdccec58994a0601eba081",
+    "verifier-b": "ce0208e86ed10a5eb2bf4d3993bd28108cdca20155cd908d55ea95e5f0bdbcf9",
+    "review": "60785c891fbff4bd496b9c36299b2b0372f1fd1e945f4a38c87262c2c6eb6c56"
+   }
   }
  ]
 }
