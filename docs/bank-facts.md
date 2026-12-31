@@ -170,8 +170,8 @@ retained for legacy category-based routing but are no longer used by the
 scheduled automation:
 
 ```bash
-python3 scripts/fact_batch.py --commit --push --limit 8 --workers 3 --sleep 5 --agent-timeout 600 \
-  --max-rate-limits-per-run 2 \
+python3 scripts/fact_batch.py --commit --push --limit 12 --workers 4 --sleep 5 --agent-timeout 600 \
+  --max-consecutive-failures 10 --max-consecutive-rate-limits 1 --max-rate-limits-per-run 2 \
   --agent-cmd 'opencode run --agent {agent} --format default --model jarvislabs/deepseek-v4.1-flash-1214' \
   --fallback-cmd 'opencode run --agent {agent} --format default --model opencode-go/deepseek-v4.1-flash'
 ```

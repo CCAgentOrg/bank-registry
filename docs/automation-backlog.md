@@ -4,8 +4,8 @@ Scheduled OpenCode automations currently active on this project:
 
 | Automation | Cadence | Scope | Go allowance |
 |---|---|---|---|
-| `bank-facts paced batches` | hourly, :01 | 8 banks/run with 3 parallel workers over the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on JarvisLabs DeepSeek (`jarvislabs/deepseek-v4.1-flash-1214`, with jittered transient 429 retry); Go fallback on non-quota failures only; cumulative rate-limit stop |
-| `full-estate probe swarm` | every 20 min | 1,600 alive hosts/run with 96 workers, alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
+| `bank-facts paced batches` | hourly, :01 | 12 banks/run with 4 parallel workers over the 1,610-bank profile-fact backlog; sealed 4-role chain | all 4 roles on JarvisLabs DeepSeek (`jarvislabs/deepseek-v4.1-flash-1214`, with jittered transient 429 retry); Go fallback on non-quota failures only; cumulative rate-limit stop |
+| `full-estate probe swarm` | every 12 min | 1,600 alive hosts/run with 96 workers, alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
 | `fact source freshness watch` | hourly, :50 | 200 monitored fact-source URLs/run; triggers bounded `--retry-due --limit 6 --workers 6` on changes | JarvisLabs DeepSeek check and primary re-verification; Go fallback on non-quota failures only |
 | Incident watch (Zo runbook, `docs/incident-watch.md`) | daily 11:00 IST | all-time cyber-incident ledger + `master/incident-watch.json` follow-ups | Zo-side |
 | Daily change intel + poster/Telegram approval (`docs/change-intel.md`) | daily 10:00 IST Telegram | `change_intel.py collect` → `intel_agent.py analyze` → Telegram digest → `change_poster.py render --id <id>` preview only → human approval → `intel_publish.py publish --id <id> --approve --push` writes post + rebuilds `/intel/` and pushes intel paths | Zo-side |
