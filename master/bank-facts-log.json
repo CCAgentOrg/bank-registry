@@ -46875,6 +46875,202 @@
     "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
     "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
    }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex odishascb.bank.in and IFSC prefix ORCB. I re-fetched the bank's own pages in this run: index.php carries the DICGC block 'THE ODISHA STATE COOPERATIVE BANK LTD is registered with DICGC' and contactus.php the correspondence address 'Odisha State Cooperative Bank Ltd., Pandit Jawaharlal Nehru Marg, Bhubaneswar - 751 001'. Both verifiers confirmed with identity_ok=true. Orthographic variance (Co-operative vs Cooperative, leading 'The') matches the RBI name-change notification text cited by Scout; the rbidocs PDF itself is bot-blocked/image-only for all three agents, but the bank's own site supports the value.",
+   "value": "The Odisha State Co-operative Bank Ltd",
+   "requested_value": "The Odisha State Co-operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly in this run and the insurer's live list still carries the entry 'Orissa State Co-Operative Bank Ltd.,'; the bank's about.php states it was 'incorporated under the Orissa Cooperative Societies Act'. Together with the current Odisha spelling that documents the Orissa-named predecessor; only one former name is evidenced. Both verifiers confirmed.",
+   "value": [
+    "The Orissa State Co-operative Bank Ltd."
+   ],
+   "requested_value": [
+    "The Orissa State Co-operative Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of https://odishascb.bank.in/about.php in this run returns the verbatim sentence 'The Odisha State Cooperative Bank (OSCB) is one of the Scheduled State Cooperative Banks incorporated under the Orissa Cooperative Societies Act on 2nd April, 1948.' Exact date is published, so the YYYY-MM-DD shape is correct. Both verifiers confirmed.",
+   "value": "1948-04-02",
+   "requested_value": "1948-04-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of contactus.php confirms the registered/correspondence address 'Pandit Jawaharlal Nehru Marg, Bhubaneswar - 751 001' (Bhubaneswar is in Odisha); about.php also refers to its Head Office premises. Both verifiers confirmed with identity_ok=true.",
+   "value": "Bhubaneswar, Odisha",
+   "requested_value": "Bhubaneswar, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "All four pages I fetched show 'Shri Manish Agrawal, IAS, Managing Director' in the current site-wide management banner (index.php, about.php, contactus.php, who_is_who.php), and contactus.php carries the Managing Director contact block (oscbmd@odishascb.bank.in). who_is_who.php additionally lists the same officer as 'Registrar, Cooperative Societies, Odisha', consistent with the statutory arrangement; the older-looking mirror showing a previous incumbent is not the packet apex. Office-holder only. Both verifiers confirmed.",
+   "value": "Manish Agrawal, IAS",
+   "requested_value": "Manish Agrawal, IAS",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "about.php (fetched in this run) states the bank is a Scheduled State Cooperative Bank incorporated under the Orissa Cooperative Societies Act and leads the Short Term Cooperative Credit Structure in Odisha; category scb and IFSC ORCB. State participation does not make it a public-sector bank, so the 'cooperative' enum is the correct fit. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "about.php states incorporation under the Orissa (now Odisha) Cooperative Societies Act, which makes the Registrar of Co-operative Societies, Odisha the statutory registering authority; the Registrar sits on the bank's own board listing on who_is_who.php. rcs.odisha.gov.in timed out for me as it did for both verifiers, so the registrar site was not independently inspected, but the Act named in the bank's own fetched page entails this authority and both verifiers confirmed the same value with identity_ok=true.",
+   "value": "Registrar of Co-operative Societies, Odisha",
+   "requested_value": "Registrar of Co-operative Societies, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
+  },
+  {
+   "at": "2026-12-31T21:18:51.265749+00:00",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks in this run and confirmed the entry 'Orissa State Co-Operative Bank Ltd.,' (the bank's pre-2019 name) on the insurer's live list; index.php separately states 'THE ODISHA STATE COOPERATIVE BANK LTD is registered with DICGC'. Boolean true matches the schema. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-142a9db6",
+    "verifier_a": "verifiera-19bb5121",
+    "verifier_b": "verifierb-1f212ead",
+    "reviewer": "review-dd6efdbd"
+   },
+   "bundle": "2026-12-31-210926-batch",
+   "bundle_hashes": {
+    "scout": "0d77c15f12bd9965fdbed431c6069a7e558efb7d460784c6eb79469f8205ad39",
+    "verifier-a": "61e17d8167233b53ee7b99c84fbd22eeec642c17c9f9ddeb9d5242b9a7999406",
+    "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
+    "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
+   }
   }
  ]
 }
