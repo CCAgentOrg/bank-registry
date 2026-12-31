@@ -35725,6 +35725,202 @@
     "verifier-b": "0f241978429aa05cff2d3f800f9a227be6b5ebd8777debb5ad9aa37754a3f986",
     "review": "cdb14ecd84cbeeeb19141c6c521c3470f5f389707838cab7bed6574d1fe38aa9"
    }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed the same value; I fetched the DICGC List of Insured Banks (page states 'This List has been updated as on December 21, 2026') and 'Kumbakonam Central Co-Op. Bank Ltd.' appears under K, with the distinct namesake 'Kumbakonam Co-Op. Urban Bank Ltd.,Kumbakonam,Tamil Nadu' as a separate entry. Identity tied by apex kumbakonamccb.bank.in, KUMX IFSC, dccb category and the bank's own pages (Head Office No 2 TSR Big Street, Kumbakonam; 46 branches). NOTE the Scout's Privacy Policy PDF https://www.kccbank.in/kccbank.pdf could not be retrieved in my run either (same fetch failure as both verifiers), so the hyphenated 'Co-operative' form rests on the DICGC register entry, the bank's own site wording and the packet alias 'THE KUMBAKONAM CENTRAL CO OPERATIVE BANK LTD', not on the PDF quote.",
+   "value": "The Kumbakonam Central Co-operative Bank Ltd.",
+   "requested_value": "The Kumbakonam Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched https://www.kccbank.in/about.php myself and the table reads '1 | Date of Registration | 08-02-1913' and '2 | Date of Commencement of banking business | 08-02-1913' (DD-MM-YYYY). Exact date is published, so YYYY-MM-DD is the correct form.",
+   "value": "1913-02-08",
+   "requested_value": "1913-02-08",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetch of about.php contains 'The name of the bank was accordingly changed as “Co-operative Central Bank,Limited,Kumbakonam” at the General meeting held on 31.08.1930.' The Scout only normalised comma spacing. The earlier pre-1930 name (which the page says contained 'Tanjore Districts') is not given in full and was correctly not reconstructed.",
+   "value": [
+    "Co-operative Central Bank, Limited, Kumbakonam"
+   ],
+   "requested_value": [
+    "Co-operative Central Bank, Limited, Kumbakonam"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of about.php shows 'Head Office / No 2,TSR Big Street,Kumbakonam' and the site footer gives 'TSR Big St, Karna Kollai Agraharam, Valayapettai Agraharam, Kumbakonam, Tamil Nadu - 612001'. Area of operation (Thanjavur, Thiruvarur, Nagapattinam, Mayiladuthurai) matches the RCS Tamil Nadu Kumbakonam CCB row, tying the site to the packet bank.",
+   "value": "Kumbakonam, Tamil Nadu",
+   "requested_value": "Kumbakonam, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched https://www.rcs.tn.gov.in/credit_copperative.php, which states 'There are 23 Central Cooperative Banks functioning in the State' and lists row 9 'Kumbakonam | Nagapattinam | 10 | 47' (with Mayiladurai 11, Thanjavur 14, Tiruvarur 12) inside the Short Term Cooperative Credit Structure (federation TNSACB). A central cooperative bank is a co-operative society, so the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of https://www.kccbank.in/management.php shows the live table row 'Mr.S.MUTHUKUMAR M.Sc,B.Ed,HDCM | JOINT REGISTRAR /MANAGING DIRECTOR' as the sole MD. Caveat on Scout's currency remark: the site today serves DEAF_FULL_LIST_UP_TO_AUG_2025, not a July 2026 list as the Scout's notes said (Verifier B flagged this correctly); the page itself is undated. The divergence concerns the page's datedness, not the value, and no verifier rejected the value.",
+   "value": "S. Muthukumar",
+   "requested_value": "S. Muthukumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched rcs.tn.gov.in/credit_copperative.php (site headed 'REGISTRAR OF COOPERATIVE SOCIETIES', Government of Tamil Nadu), which lists Kumbakonam as one of the 23 Central Cooperative Banks, and about.php records 'In the year 1930 the Registrar suggested the desirability of removing the words ‘Tanjore Districts’...' i.e. the Registrar is the bank's registering/supervisory authority. No separate registration certificate was located, so the wording of the authority follows the state Registrar's own naming.",
+   "value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
+  },
+  {
+   "at": "2026-12-31T08:10:32.784008+00:00",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I queried the DICGC List of Insured Banks page directly (page states 'This List has been updated as on December 21, 2026') and found 'Kumbakonam Central Co-Op. Bank Ltd.' in the K section, immediately above the separate namesake 'Kumbakonam Co-Op. Urban Bank Ltd.,Kumbakonam,Tamil Nadu'. Positive listing, so true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-259cffcb",
+    "verifier_a": "verifiera-61367a22",
+    "verifier_b": "verifierb-5f02287d",
+    "reviewer": "review-5245abab"
+   },
+   "bundle": "2026-12-31-080102-batch",
+   "bundle_hashes": {
+    "scout": "317dc2488483208b560b679b5fb7f5eea999f9f53e597e3b285657627611878d",
+    "verifier-a": "bdfd1ae3da3fad8433578e24b571ec371cca0eb9b8e8017eea5289c5bc0f05dd",
+    "verifier-b": "d1f0c07af1ec022573159ade37587118cff92ea0b63b7defa5eac88a8d93c9b0",
+    "review": "9e25e325f9c674ac0626b287357f222177bd7def5bc458f0e5bf13372203f5ed"
+   }
   }
  ]
 }
