@@ -36993,6 +36993,198 @@
     "verifier-b": "0811534e2e501b1a59334175d2a25de86bb0dda1518a9e9f0b64733e0e503b00",
     "review": "53dd76bba5f801a3a91198ce6bf0eab38e0d35703d6b6c3774c5343b56ed7c17"
    }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page myself (updated as on December 21, 2026) and found a single entry under M: 'Munger Jamui Central Co-Op Bank Ltd.'; no namesake entry exists, and the Munger/Monghyr spelling variant matches the bank's Munger, Bihar address and packet apex dccbmunger.bank.in. Both verifiers independently confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's site (dccbmunger.bank.in, byte-identical to dccbmunger.org) and read the About us text verbatim: 'registered under Bihar & Orissa co-operative Societies Act. 1935. With registration number 56 on 30th January 1958. The Same day Bank started its operation.' Exact date is published by the bank; verified by both verifiers.",
+   "value": "1958-01-30",
+   "requested_value": "1958-01-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact block on the bank's own site reads 'Our Address Fort Area, Munger, Bihar - 811201' and the footer repeats 'Fort Area Munger, Bihar 811201 India'; area of operation is Munger, Jamui, Lakhisarai and Sheikhpura districts of Bihar. Both verifiers confirmed.",
+   "value": "Munger, Bihar",
+   "requested_value": "Munger, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own site header, page title and footer use 'The Monghyr Jamui Central Co-operative Bank Ltd.' (footer variant 'Central Cooperative'), and the packet alias is the all-caps '...LIMITED' form. DICGC renders it 'Munger Jamui Central Co-Op Bank Ltd.', a transliteration variant of the same name. Both verifiers confirmed.",
+   "value": "The Monghyr Jamui Central Co-operative Bank Ltd.",
+   "requested_value": "The Monghyr Jamui Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Conflict on the bank's own official site, reproduced in my own fetch today: the homepage 'BOARD OF DIRECTORS' widget names 'Sri Birendra Sharma — Managing Director' (the Scout value), while the dedicated Board of Directors page bdirec.php lists '11. Sri Sanjeev Ranjan — Managing Director' with Smt. Mintu Devi still Chairman on both pages; the Head Office Team page (hoteam.php) names no MD. Neither page carries a date, so currency cannot be established. Verifier A abstained on exactly this conflict and Verifier B confirmed the homepage name; the evidence contradicts itself, so it is held for a human with a dated RBI/registrar/board-resolution source rather than published.",
+   "value": null,
+   "requested_value": "Birendra Sharma",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered under the Bihar & Orissa Co-operative Societies Act, 1935, with affiliated PACS, fishermen and weavers co-operative societies as members; packet category is dccb, for which the schema enum 'cooperative' is the correct shape. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The About us text names the registering statute verbatim ('registered under Bihar & Orissa co-operative Societies Act. 1935'), and the Registrar of Co-operative Societies, Bihar is the statutory authority constituted under that Act for a society located in Bihar — as the Scout disclosed, the Registrar title itself is not printed on the page. Both verifiers independently confirmed the same string.",
+   "value": "Registrar of Co-operative Societies, Bihar (Bihar & Orissa Co-operative Societies Act, 1935)",
+   "requested_value": "Registrar of Co-operative Societies, Bihar (Bihar & Orissa Co-operative Societies Act, 1935)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
+  },
+  {
+   "at": "2026-12-31T11:20:35.372300+00:00",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verbatim on the bank's own About us section: 'With registration number 56 on 30th January 1958.' Confirmed independently by both verifiers.",
+   "value": "56",
+   "requested_value": "56",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e73082f3",
+    "verifier_a": "verifiera-e81e0e16",
+    "verifier_b": "verifierb-e17ee188",
+    "reviewer": "review-98d271cd"
+   },
+   "bundle": "2026-12-31-111835-batch",
+   "bundle_hashes": {
+    "scout": "46738428f3fcf65d937b72d49f68518a9647042d70cfdc8664aef4a05ec504db",
+    "verifier-a": "445fee94752e69b585129a34a542fe6359bb09364f244c89729b04d311a4450f",
+    "verifier-b": "55af272fbfb6ca55206d04e349aba8591bf2b685deaa376440372673a0a8afca",
+    "review": "9819570e1961439a17f1b305bbb21e07c1d0af079db9f0965aa2cd0083195684"
+   }
   }
  ]
 }
