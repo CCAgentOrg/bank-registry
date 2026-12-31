@@ -49181,6 +49181,202 @@
     "verifier-b": "aaa0d8e9f498b7a94c7039aa512e2cd069b9b9dd71d282225fd6274de6fe2193",
     "review": "b92836bc0434436de2098f0df218c67bd971aad4aabcfa7ee1a04bb5c35fa5af"
    }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks myself (HTTP 200): the page states 'updated as on December 21, 2026' and the entry 'Uttar Pradesh State Co-Operative Bank Ltd., Lucknow' appears in the U sequence between Utkarsh SFB and Uttarakhand Co-Operative Bank. Both verifiers confirm. Identity tied by name + Lucknow.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's official page upcbl.in/more.html myself and read the verbatim sentence 'उ0प्र0 स्टेट कोआपरेटिव बैंक लि0 की स्थापना ... निबन्धन संख्या 811 के द्वारा दिनांक 20 नवम्बर 1944 को हुई थी' — exact date 20 November 1944. Both verifiers confirm. YYYY-MM-DD precision is justified by the published date.",
+   "value": "1944-11-20",
+   "requested_value": "1944-11-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Indian Cooperative article (28 Oct 2025) myself; it quotes the RBI Second Schedule amendment: the entry 'Uttar Pradesh Cooperative Bank Limited, Lucknow' was replaced with 'Uttar Pradesh State Cooperative Bank Limited, Lucknow' under s.42(6)(c), RBI Act 1934. The bank's own site also still writes 'उ0प्र0 सहकारी बैंक लि0'. No verifier reject. The primary RBI press-release PDF was bot-blocked for both verifiers and for the Scout, so the trade-press report of the gazette notification is the inspected source.",
+   "value": [
+    "Uttar Pradesh Cooperative Bank Limited"
+   ],
+   "requested_value": [
+    "Uttar Pradesh Cooperative Bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched upcbl.in/contactus.html myself: 'कार्यालय मुख्यालय: किसान भवन, 2, महात्मा गांधी मार्ग, लखनऊ।' with branch IFSC UPCB0000001 at the same address, tying the site to the packet's UPCB anchor. more.html also reads 'उ0प्र0 स्टेट कोआपरेटिव बैंक लि0, मुख्यालय, लखनऊ'. DICGC lists 'Lucknow'. Both verifiers confirm.",
+   "value": "Lucknow, Uttar Pradesh",
+   "requested_value": "Lucknow, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of the DICGC List of Insured Banks shows 'Uttar Pradesh State Co-Operative Bank Ltd., Lucknow' and the RBI Second Schedule entry (via the fetched Indian Cooperative report) reads 'Uttar Pradesh State Cooperative Bank Limited, Lucknow'. Residual variance is hyphenation only; the claimed form matches the packet name and the DICGC spelling. Both verifiers confirm, neither rejects.",
+   "value": "Uttar Pradesh State Co-operative Bank Limited",
+   "requested_value": "Uttar Pradesh State Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of upcbl.in/more.html gives the verbatim text that the bank is listed in the Second Schedule of the RBI Act 1934 and 'सहकारी संस्था के रुप में उ0प्र0 सहकारी समिति अधिनियम 1965 एवं ... नियमावली 1968 ... बैंकिंग रेगुलेशन एक्ट 1949 के अधीन' regulated. Apex body of the UP three-tier co-operative credit structure; 'cooperative' is the correct schema enum. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched upcbl.in/more.html and read the verbatim statutory basis 'सहकारी संस्था के रुप में उ0प्र0 सहकारी समिति अधिनियम 1965 एवं ... नियमावली 1968', i.e. the bank is a society registered under the UP Co-operative Societies Act 1965, whose registering authority is the state Registrar of Co-operative Societies — the exact value the schema prescribes for scb, and the same string already carried for UP co-operative banks in master/bank-facts (e.g. district-co-operative-bank-limited-jaunpur). Both verifiers independently confirmed the same value and both transparently recorded that the Registrar's own portals (cooperatives.gov.in, crcs.gov.in) would not load this run; I did not invent or alter the value. No conflict, no reject.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
+  },
+  {
+   "at": "2026-12-31T23:08:03.409661+00:00",
+   "bank_id": "uttar-pradesh-state-co-operative-bank-limited",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verbatim on the official page I fetched: 'निबन्धन संख्या 811' in the same sentence giving the 20 November 1944 establishment of the apex society for district co-operative banks. Both verifiers confirm with the identical quote.",
+   "value": "811",
+   "requested_value": "811",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1f31674f",
+    "verifier_a": "verifiera-b2b0047b",
+    "verifier_b": "verifierb-54ce90ea",
+    "reviewer": "review-1cdb3e53"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "3cfac4c1837e267255dce280162900aa423de70a1a49992d69a6f6d309ff1c34",
+    "verifier-a": "082370ae8535a6918ca9b700d99116f3122f44ae239724bb53675810a7751106",
+    "verifier-b": "edec7e0a50044a15abdf34da78ffdf1fa5a28f39397cf7675f2ae7dd3f0ef443",
+    "review": "962474f542c2b3770913ef28c65ad37e7a4bb1e0c965819b56f882675bb93e56"
+   }
   }
  ]
 }
