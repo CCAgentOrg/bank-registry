@@ -46683,6 +46683,198 @@
     "verifier-b": "3793ef5cb41e4127f6ccfd67276f812532351bdaae895b7100657d0f05d289e8",
     "review": "945b962d248421aa93d3a602ddc2b1763f4ecab79d20c129540cae0865cd5597"
    }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: header reads 'updated as on December 21, 2026' and links 21.12.2026-updated-list-of-active-insured-banks.xlsx; the active insured list contains 'The Nagaland State Co-Operative Bank Ltd'. Bank's own About page (fetched) states 'Enrolled as member of DICGC'. Both verifiers confirm the same value; no reject or abstain.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://nscb.co.in/about-us reads 'Established on 04 November 1966  License granted on 06 April 1967  Commenced Banking Operation - 21 April 1967', supporting the YYYY-MM-DD precision. Both verifiers confirm identically. (An RCS Nagaland page notes a golden-jubilee celebration on 10 Nov 2017; that is a celebration date, not a stated incorporation date, and does not contradict the bank's own establishment date.)",
+   "value": "1966-11-04",
+   "requested_value": "1966-11-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetches show https://nscb.co.in/contact-us 'Head Office NSCB Building, Circular Road, Churches Colony, Dimapur - 797112', the homepage address block repeats the same Dimapur head office, and https://rcs.nagaland.gov.in/nscb heads the entry 'THE NAGALAND STATE COOPERATIVE BANK (NStCB) LTD., DIMAPUR.' Verifier A's note that the address was missing from its contact-us capture is a capture artefact; the text is present on the page I fetched. Both verifiers confirm the value.",
+   "value": "Dimapur, Nagaland",
+   "requested_value": "Dimapur, Nagaland",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks list (fetched by me) spells it 'The Nagaland State Co-Operative Bank Ltd'; the Nagaland RCS NSCB page (fetched) styles it 'THE NAGALAND STATE COOPERATIVE BANK (NStCB) LTD., DIMAPUR' and 'The Nagaland State Cooperative Bank Ltd.'; the bank's own About page uses 'Nagaland State Co-operative Bank Ltd'. Only casing/hyphenation varies. Both verifiers confirm.",
+   "value": "The Nagaland State Co-operative Bank Ltd",
+   "requested_value": "The Nagaland State Co-operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://nscb.co.in/board-of-director shows the table headed 'List of BODs as on 15 January 2026' with entry 17 'Shri Jonah Sema, Managing Director  Member Secy.  NStCB'. I also fetched the Morung Express report of the 57th AGM (16 Oct 2026): 'NStCB Managing Director Jonah Sema'. The stale MD-history/SLBC pages naming the predecessor are superseded by these. Both verifiers confirm; no reject.",
+   "value": "Jonah Sema",
+   "requested_value": "Jonah Sema",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://rcs.nagaland.gov.in/list-of-cooperative-societies lists 'A State Level Societies  1 Nagaland State Cooperative Bank Ltd.'; the RCS NSCB page gives its membership and paid-up share capital (societies 505.38, State Govt. 4,191.30 of 6,904.82 lakhs, 2020-21) and its apex status. Cooperative is the correct enum bucket. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Every nscb.co.in page I fetched carries the meta description 'NSCB is sponsored by Government of Nagaland.'; the homepage adds 'The chairman holding the office is appointed by Govt of Nagaland', and the RCS NSCB page shows the State Govt. as the majority shareholder. No corporate parent exists, so the sponsor is the documented controlling interest. Both verifiers confirm with the same value.",
+   "value": "Government of Nagaland",
+   "requested_value": "Government of Nagaland",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
+  },
+  {
+   "at": "2026-12-31T21:11:14.727984+00:00",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is registered/listed as a state-level co-operative society on https://rcs.nagaland.gov.in/list-of-cooperative-societies and has its own page at https://rcs.nagaland.gov.in/nscb; the site publishes the Nagaland State Cooperative Societies Act 2017 it administers. Both fetches were done by me in this run; both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Nagaland",
+   "requested_value": "Registrar of Co-operative Societies, Nagaland",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7efa1901",
+    "verifier_a": "verifiera-5d475363",
+    "verifier_b": "verifierb-dd7853d6",
+    "reviewer": "review-3a970c55"
+   },
+   "bundle": "2026-12-31-210102-batch",
+   "bundle_hashes": {
+    "scout": "21a623a5f00ddd462166e23936bca59a8efb85690e2e747b7048c3eb17fbfac5",
+    "verifier-a": "2352d9bf798f028103fc1632887085e6768d319e1dc327b412b70bd099bc0dc6",
+    "verifier-b": "fe329be6f883c46f8797416d534e7516041e02771296c27423c90ac3984a7969",
+    "review": "94c1295e5423a1d0a16fcc08e4f151f192d32f3efc6f7c2dc77a85c5141c06bb"
+   }
   }
  ]
 }
