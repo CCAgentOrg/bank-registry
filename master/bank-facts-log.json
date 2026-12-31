@@ -33915,6 +33915,178 @@
     "verifier-b": "051aa8a8b11276c799ab428b79e620781a84a75b391c4cccfd554d3a7d3fc30f",
     "review": "c78a4688b94a271464895fd22cfca59d013a8c4f8d66807b54b7fb06d371bce1"
    }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex thejjs.bank.in and alias THE JUNAGADH JILLA SAHAKARI BANK LTD. I fetched the bank's own contact-us and home pages; both give 'The Junagadh Jilla Sahakari Bank Ltd' (head branch, copyright footer). Both verifiers confirm, no reject; DICGC's insured-banks list (updated 21 Dec 2026) also carries the same name.",
+   "value": "The Junagadh Jilla Sahakari Bank Ltd.",
+   "requested_value": "The Junagadh Jilla Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://thejjs.bank.in/contact-us/ directly: 'Head Office ... Zanzarada Road, Junagadh - 362001, Gujarat - India.' Both verifiers confirm; bank LinkedIn profile linked from its own site footer gives Headquarters Junagadh, Gujarat.",
+   "value": "Junagadh, Gujarat",
+   "requested_value": "Junagadh, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://thejjs.bank.in/about-us/ directly: 'Founded on March 3, 1960, our cooperative bank was established'. Bank-authored LinkedIn history agrees the bank started functioning from 03.03.1960; both verifiers confirm. Note for future research only: the same history dates the earlier registration of the society (as Sorath District Co-operative Bank) to 22.04.1959, which is not the claimed founding date and appears in no fetched primary registrar record.",
+   "value": "1960-03-03",
+   "requested_value": "1960-03-03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC's official List of Insured Banks (page states updated 21 December 2026) and found 'The Junagadh Jilla Sahakari Bank Ltd' listed; the bank's own site footer also states 'The Junagadh Jilla Sahakari Bank Ltd. Registered with DICGC'. Both verifiers confirm; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's About Us page (fetched this run) describes 'our cooperative bank' serving 200+ PACS; packet category dccb and name 'Sahakari' agree. Both verifiers confirm; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://thejjs.bank.in/board-of-directors/ directly: 'Shri Kalpesh Rupapra' listed with designation 'C.E.O' (link /team/shri-kalpesh-rupapra/); Chairman is Shri Kiritbhai Patel, so office-holder attribution is correct. Both verifiers confirm; only the public office-holder is recorded.",
+   "value": "Kalpesh Rupapra",
+   "requested_value": "Kalpesh Rupapra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
+  },
+  {
+   "at": "2026-12-31T03:06:27.391490+00:00",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's LinkedIn company profile (linked from thejjs.bank.in footer and listing website thejjsbank.in) and verified the wording 'Earlier, it was registered as Sorath District Co-operative Bank.' Both verifiers confirm the same single-item list; no reject. Source-order caveat recorded: this is bank-authored history on a third-party platform, not a registrar record; the same passage's alternative English rendering 'The Junagadh District Central Co-operative Bank' was not added by the Scout and I do not invent values.",
+   "value": [
+    "Sorath District Co-operative Bank"
+   ],
+   "requested_value": [
+    "Sorath District Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81f6f74c",
+    "verifier_a": "verifiera-9ed88ade",
+    "verifier_b": "verifierb-5798bc96",
+    "reviewer": "review-bfaa16c9"
+   },
+   "bundle": "2026-12-31-030147-batch",
+   "bundle_hashes": {
+    "scout": "595b7f5ac6d03b9ac79fec8640cf2f9591bd960099872e6b99037d4364ffb800",
+    "verifier-a": "d307f31a6afa395b9bb23e8decabad2e4a48a57f05dc5bb2ef463afad70521a8",
+    "verifier-b": "714c2f6f996a1493d4f297f694397184407e61fb9b39e98c2d72b016fa25abcc",
+    "review": "dc985cf102ae4e8704a76377a1f3a1307001841a7e81fdff91d97bff9ae8e013"
+   }
   }
  ]
 }
