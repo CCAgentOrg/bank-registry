@@ -41677,6 +41677,174 @@
     "verifier-b": "559f2405e0397de3dcb79796ed04efdc4a8e4f64d7c9adbcbbbe972338853892",
     "review": "0a9070e471a4207b2e9653f5cf1ff2ca931df8c4c2cd771c0463ad2fc3f2b6a7"
    }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the packet IFSC anchor RDCB via jskbrjn.bank.in/branch-list.php (Head Office G.E. Road Rajnandgaon, IFSC RDCB0HEAD01, plus RDCB0000002..). I fetched https://jskbrjn.bank.in/ myself on 2026-12-31 and read the footer line verbatim: 'JSKB RJN is registered with DICGC. https://www.dicgc.org.in'. Both verifiers confirmed the same value with identity_ok. Note this rests on the bank's own disclosure, not a fetched DICGC insured-banks register row.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jskbrjn.bank.in/history.php directly: 'अविभाजित राजनांदगांव जिले में जिला सहकारी केन्द्रीय बैंक मर्यादित, राजनांदगांव दिनांक 27.09.1975 को दुर्ग से विभाजित हो कर अस्तित्व में आई हैं।' Both verifiers confirmed. The competing 03.12.1974 / 'Registration No. 141/03.12.1974' figure appears only in unfetched search-index leads (cooperatives.gov.in DCCB dashboard timed out; academic PDF not extractable), so it is not a fetched conflict; treated as a possible society-registration date rather than an establishment date, and recorded in notes for a future registration_number pass.",
+   "value": "1975-09-27",
+   "requested_value": "1975-09-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jskbrjn.bank.in/contact.php: 'हेड ऑफिस जी.ई. रोड, राजनांदगांव (छत्तीसगढ़) - 491441'; branch list places Head Office on G.E Road Rajnandgaon; homepage footer repeats 'हेड ऑफिस : जी.ई. रोड, राजनांदगांव (छत्तीसगढ़) - 491441'. Both verifiers confirmed with identity_ok.",
+   "value": "Rajnandgaon, Chhattisgarh",
+   "requested_value": "Rajnandgaon, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site title of https://jskbrjn.bank.in/ read as 'Jila Sahakari Kendriya Bank Maryadit, Rajnandgaon | JSKB RJN'; the Hindi form 'जिला सहकारी केन्द्रीय बैंक मर्यादित, राजनांदगांव' appears on the history page, and the Chhattisgarh Registrar page lists the same bank as 'District Cooperative Central Bank Ltd., Rajnandgaon'. Both verifiers confirmed. The spelling variant 'राजनांदगाव' on the footer is a Hindi orthography variant of the same name.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Rajnandgaon",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Rajnandgaon",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jskbrjn.bank.in/directors.php: 'Mr. Sudhir Soni (Cheif Executive Officer JSKB Rajnandgaon)'; page is current (site date stamp 31 December 2026). Both verifiers confirmed. Office-holder only, within the no-personal-data rule.",
+   "value": "Sudhir Soni",
+   "requested_value": "Sudhir Soni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://coop.cg.gov.in/en/apex-societies myself: the bank is listed under 'Major Cooperative Societies at Division/District Level' → 'District Cooperative Central Banks' as 'District Cooperative Central Bank Ltd., Rajnandgaon', and its registered-name suffix 'Maryadit' indicates a registered co-operative society. Both verifiers confirmed; enum value 'cooperative' is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
+  },
+  {
+   "at": "2026-12-31T15:34:06.968308+00:00",
+   "bank_id": "rajnandgaon-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The page listing the bank as a Chhattisgarh DCCB (coop.cg.gov.in/en/apex-societies) is published by the Registrar of Co-operative Societies, Government of Chhattisgarh — I read the footer credit directly: 'कॉपीराइट ©2026 सहकारी समितियां पंजीयक, छत्तीसगढ़ शासन सर्वाधिकार सुरक्षित।' (last updated 14-01-2026) — and its menu carries the Chhattisgarh Co-operative Societies Act, 1960 / Rules 1962. Both verifiers confirmed. No separate registration certificate was fetched by any role; the authority is established by the registrar's own listing of the society.",
+   "value": "Registrar, Co-operative Societies, Chhattisgarh",
+   "requested_value": "Registrar, Co-operative Societies, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c24205a9",
+    "verifier_a": "verifiera-b89001f8",
+    "verifier_b": "verifierb-9f2dd438",
+    "reviewer": "review-501169fe"
+   },
+   "bundle": "2026-12-31-152424-batch",
+   "bundle_hashes": {
+    "scout": "859118915b0957ea2454cccb4988f0f6c2125b8f9cac28c4725e70243c5ea28a",
+    "verifier-a": "f2f238516eb264fcf858908b030c41452f5f64ec5a950c2ab16c9beb2e416ee9",
+    "verifier-b": "37dce1852001302bc6a292883a75195c5c9f71edd90f9897aeae27d5a5ec49c5",
+    "review": "0f141d575a9562da40f8933fdbf4bdbdea2126f1088602992384765b2e86ebfd"
+   }
   }
  ]
 }
