@@ -35413,6 +35413,150 @@
     "verifier-b": "76a4226d6db0452b45b8f7ced58fff87657dcdd334be85ed37b5ae0d56965360",
     "review": "4581ee1fe6bf4775cd8c8d9bc7861c4e380bfdafce5278ec6667b42733f387df"
    }
+  },
+  {
+   "at": "2026-12-31T07:28:54.759384+00:00",
+   "bank_id": "kollam-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.kollamdcb.com/ this run: the page heading reads 'Official Website of The Kollam District Co-Operative Bank Ltd' and the body reads 'THE KOLLAM DISTRICT CO-OPERATIVE BANK LTD is one of the leading District Co-operative Banks in Kerala state.' Government of Kerala district portal kollam.nic.in lists 'Kollam District Co-Operative Bank' with Website Link http://www.kollamdcb.com and Head Office Kollam-691001, tying the domain to the packet's DCCB name, matching both verifiers' confirms (no rejects, no abstains on claims). Caveat noted: the live site carries injected third-party casino links ('Our Partners'), so only the bank-identifying text corroborated by the NIC page is relied on.",
+   "value": "The Kollam District Co-Operative Bank Ltd",
+   "requested_value": "The Kollam District Co-Operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-88a98656",
+    "verifier_a": "verifiera-c25a2576",
+    "verifier_b": "verifierb-2fe66bd3",
+    "reviewer": "review-0ae4408b"
+   },
+   "bundle": "2026-12-31-072304-batch",
+   "bundle_hashes": {
+    "scout": "70e4b31542e4ac7dd4643f223b7ffab01b3a41d2a9234c25ca362d495152acb4",
+    "verifier-a": "b3c51685ac312ac3e11d244bc88bba36bc3d1543f3bd257654a7a3391a3730ed",
+    "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
+    "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
+   }
+  },
+  {
+   "at": "2026-12-31T07:28:54.759384+00:00",
+   "bank_id": "kollam-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched root page states verbatim 'The bank is registered under the Travancore-Cochin  Co-operative Societies Act 1951, in the year 1958.' No day or month is published, so the year-only date_year value is correct; the only other date on the page (18/04/1980) is the RBI banking licence, correctly not used. Both verifiers confirmed the same value from the same page.",
+   "value": "1958",
+   "requested_value": "1958",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-88a98656",
+    "verifier_a": "verifiera-c25a2576",
+    "verifier_b": "verifierb-2fe66bd3",
+    "reviewer": "review-0ae4408b"
+   },
+   "bundle": "2026-12-31-072304-batch",
+   "bundle_hashes": {
+    "scout": "70e4b31542e4ac7dd4643f223b7ffab01b3a41d2a9234c25ca362d495152acb4",
+    "verifier-a": "b3c51685ac312ac3e11d244bc88bba36bc3d1543f3bd257654a7a3391a3730ed",
+    "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
+    "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
+   }
+  },
+  {
+   "at": "2026-12-31T07:28:54.759384+00:00",
+   "bank_id": "kollam-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.kollamdcb.com/contact-us.html this run: 'KOLLAM DISTRICT CO-OPERATIVE BANK, HEAD OFFICE : KOLLAM- 691001 PHONE 0474 2742301-305'; the root page places the bank among 'District Co-operative Banks in Kerala state'; kollam.nic.in (District Administration, Kollam) repeats 'Head Office : Kollam- 691001'. City and state supported by the bank's own site plus the state district portal; both verifiers confirmed.",
+   "value": "Kollam, Kerala",
+   "requested_value": "Kollam, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-88a98656",
+    "verifier_a": "verifiera-c25a2576",
+    "verifier_b": "verifierb-2fe66bd3",
+    "reviewer": "review-0ae4408b"
+   },
+   "bundle": "2026-12-31-072304-batch",
+   "bundle_hashes": {
+    "scout": "70e4b31542e4ac7dd4643f223b7ffab01b3a41d2a9234c25ca362d495152acb4",
+    "verifier-a": "b3c51685ac312ac3e11d244bc88bba36bc3d1543f3bd257654a7a3391a3730ed",
+    "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
+    "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
+   }
+  },
+  {
+   "at": "2026-12-31T07:28:54.759384+00:00",
+   "bank_id": "kollam-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Root page (fetched this run) states the bank is a registered co-operative society under the Travancore-Cochin Co-operative Societies Act 1951 and Kerala Co-operative Societies Act 1969 operating as a District Co-operative Bank; that fixes the schema enum 'cooperative'. The Board page shows a Part-Time Administrator from the office of the Joint Registrar of Co-operative Societies, Kollam (committee supersession), which does not change the ownership class. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-88a98656",
+    "verifier_a": "verifiera-c25a2576",
+    "verifier_b": "verifierb-2fe66bd3",
+    "reviewer": "review-0ae4408b"
+   },
+   "bundle": "2026-12-31-072304-batch",
+   "bundle_hashes": {
+    "scout": "70e4b31542e4ac7dd4643f223b7ffab01b3a41d2a9234c25ca362d495152acb4",
+    "verifier-a": "b3c51685ac312ac3e11d244bc88bba36bc3d1543f3bd257654a7a3391a3730ed",
+    "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
+    "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
+   }
+  },
+  {
+   "at": "2026-12-31T07:28:54.759384+00:00",
+   "bank_id": "kollam-district-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the legitimquest reproduction of Government of Kerala G.O.(P) No. 41/98/Co-op. dt. 9-3-1998 (Kerala Gazette SRO 241/98) this run and read the entry verbatim: '(17) Kollam District Co-operative Bank Ltd. No. 4311.' in the same numbering family as the other Kerala DCCBs (Thiruvananthapuram 4312, Alappuzha 4310, Kottayam 4309, etc.), matching the packet's entity and the exact claimed value. Both verifiers confirmed with the same quote. Caveat recorded: the evidence is a legal-database transcription of the 1998 gazette notification rather than the gazette PDF, and dates from 1998; a society registration number is a permanent identifier, so currency is not in doubt.",
+   "value": "4311",
+   "requested_value": "4311",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-88a98656",
+    "verifier_a": "verifiera-c25a2576",
+    "verifier_b": "verifierb-2fe66bd3",
+    "reviewer": "review-0ae4408b"
+   },
+   "bundle": "2026-12-31-072304-batch",
+   "bundle_hashes": {
+    "scout": "70e4b31542e4ac7dd4643f223b7ffab01b3a41d2a9234c25ca362d495152acb4",
+    "verifier-a": "b3c51685ac312ac3e11d244bc88bba36bc3d1543f3bd257654a7a3391a3730ed",
+    "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
+    "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
+   }
+  },
+  {
+   "at": "2026-12-31T07:28:54.759384+00:00",
+   "bank_id": "kollam-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own root page (fetched this run) states it is registered under the Travancore-Cochin Co-operative Societies Act 1951 and 'comes under Banking Regulation Act 1949 and Kerala Co-operative Societies Act 1969'; under those Acts the registering authority is the state Registrar of Co-operative Societies, and both verifiers fetched the Government of Kerala Department of Co-operation site confirming the 'Office of the Registrar of Co-operative Societies, Jawahar Sahakarana Bhavan, Thycaud P.O, Thiruvananthapuram' as that authority. No source contradicts it. Confirmation rests on the Act reference plus the department's existence rather than a bank-specific citation; noted, but the value is the only authority constituted under the named Acts and both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-88a98656",
+    "verifier_a": "verifiera-c25a2576",
+    "verifier_b": "verifierb-2fe66bd3",
+    "reviewer": "review-0ae4408b"
+   },
+   "bundle": "2026-12-31-072304-batch",
+   "bundle_hashes": {
+    "scout": "70e4b31542e4ac7dd4643f223b7ffab01b3a41d2a9234c25ca362d495152acb4",
+    "verifier-a": "b3c51685ac312ac3e11d244bc88bba36bc3d1543f3bd257654a7a3391a3730ed",
+    "verifier-b": "6a4f99c973fd62bf498ece8698e005fdce52f4ab519f4420b45a3f0f919240ae",
+    "review": "ec9a32af8582a9c2426352deb1a1952d0361ee2796cd84aa2f5f91a89042a10f"
+   }
   }
  ]
 }
