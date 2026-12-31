@@ -42373,6 +42373,226 @@
     "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
     "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
    }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks on 2026-12-31: the active 'List of Insured Banks' page states 'This List has been updated as on December 21, 2026' and contains exactly one 'Rohika Central Co-Op. Bank Ltd.' entry, in the R run of central co-operative banks between 'Rewari Central Co-Op. Bank Ltd.' and 'Rohtak Central Co-Op. Bank Ltd.' Both verifiers independently confirmed the same value from the same primary register; identity tied to the packet's DCCB (Madhubani, Bihar) by name and category.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dccbrohika.bank.in/about (packet apex) on 2026-12-31 and read verbatim: 'The Rohika Central Co-Operative Bank Is A Co-Operative Institution Situated In Madhubani Bihar Established In 1909.' The homepage repeats 'Situated in Madhubani,Bihar established in 1909.' Only the year is published, so the YYYY shape is correct; both verifiers confirmed the same value.",
+   "value": "1909",
+   "requested_value": "1909",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same /about page fetched by me states: 'The Bank Got Registered In The Office Societies, Bengal Act (X Of 1904) In 1909 As \"The Rohika Union Of Co-Operative Credit Societies Ltd.\"' before the later registration as 'The Rohika Central Co-Operative Bank Ltd.' Both verifiers confirmed this single-element list from the same page.",
+   "value": [
+    "The Rohika Union Of Co-Operative Credit Societies Ltd."
+   ],
+   "requested_value": [
+    "The Rohika Union Of Co-Operative Credit Societies Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched /about, /contact and / on 2026-12-31: /contact states 'Our Address Thana Chowk Madhubani Bihar - 847211', /about states the bank is 'Situated In Madhubani Bihar' with 'Area Of Operation ... Confined Only To The Madhubani District Of Bihar'. Both verifiers confirmed the same city/state value.",
+   "value": "Madhubani, Bihar",
+   "requested_value": "Madhubani, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The /about page I fetched records: 'The Bank Got Registered In The Office Of The Registrar Of Co-Operative Societies Bihar, Patna, Under Section 25 Clause(2) Of The Co-Operative Societies (Act Of 1935) As \"The Rohika Central Co-Operative Bank Ltd.\"' The site title and footer I fetched read 'The Rohika Central Co-Operative Bank Ltd.' Both verifiers confirmed the exact same string; the packet alias differs only in case and hyphenation.",
+   "value": "The Rohika Central Co-Operative Bank Ltd.",
+   "requested_value": "The Rohika Central Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://biharscb.bank.in/dccb-managing-director on 2026-12-31: the visible rendered table under the header 'Sl.No. Name of DCCBS Managing Director Contact Detail' lists '11. Rohika (Madhubani) Sudarshan Kumar'; this is a DCCB-specific row naming this bank, not a generic shared portal entry, and identity is anchored independently by the packet apex. The bank's own homepage team block I fetched shows 'श्री सुदर्शन कुमार प्रबंध'. Two independent sites agree on the current office-holder; both verifiers confirmed. The BSCB page is not relied on for identity alone, and the deliberately unquoted phone number is excluded.",
+   "value": "Sudarshan Kumar",
+   "requested_value": "Sudarshan Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb and the /about page I fetched describes 'A Co-Operative Institution' registered under the Co-operative Societies Act 1935 (Section 25(2)) with the Bihar Registrar; both verifiers confirmed the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dccbrohika.bank.in/ on 2026-12-31 and read verbatim: 'The Rohika Central Co-Operative Bank is sponsored by IDBI Bank Ltd. Situated in Madhubani,Bihar established in 1909.' This is the bank's own statement of its sponsor bank, so the 'parent_or_sponsor' field is filled with the sponsor; ownership remains 'cooperative' (no controlling parent is claimed). Both verifiers confirmed the same value. Noted for the schema steward: the field help text for non-RRB/non-foreign banks speaks of 'a controlling parent if one exists', while the field is labelled 'Parent / sponsor'.",
+   "value": "IDBI Bank Ltd.",
+   "requested_value": "IDBI Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
+  },
+  {
+   "at": "2026-12-31T16:08:50.576743+00:00",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The /about page I fetched states: 'Further, The Bank Got Registered In The Office Of The Registrar Of Co-Operative Societies Bihar, Patna, Under Section 25 Clause(2) Of The Co-Operative Societies (Act Of 1935)'. The same page shows earlier registrations (Bengal Act X of 1904 in 1909; Registrar of Co-Operative Society Bihar & Orissa, 14 Sep 1923), so the operative current authority is the Bihar Registrar; both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Bihar",
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e23b3666",
+    "verifier_a": "verifiera-1de8148d",
+    "verifier_b": "verifierb-f10992c4",
+    "reviewer": "review-9d55e765"
+   },
+   "bundle": "2026-12-31-160353-batch",
+   "bundle_hashes": {
+    "scout": "b7c22a92847cab205c588e8fe7db161da7950cddd6b861472f2b757c83f6dc1d",
+    "verifier-a": "626145adfd9a414aa51e71c5b390bebd5eaa0933d06fd8128406743d388e2dc8",
+    "verifier-b": "59d8c0df2c411155168b2fc6a5bd500e0f750f32ad0a64e07788db641c3a1f1c",
+    "review": "a0c2947e6078ca98c5736faf2b7013d74b3b5d0bdecbe679b67a77cd9104ba8e"
+   }
   }
  ]
 }

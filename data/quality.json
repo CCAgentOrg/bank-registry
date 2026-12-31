@@ -1621,10 +1621,10 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 241,
+   "with_reviewed_facts": 242,
    "full_fact_profile": 131,
    "full_core_profile": 76,
-   "missing_required_fact_instances": 11082,
+   "missing_required_fact_instances": 11075,
    "cin_found": 43,
    "gstin_found": 784,
    "listed_nse_bse": 41
@@ -1636,10 +1636,10 @@
     "with_apex": 303,
     "website_on_record": 302,
     "contact_complete": 187,
-    "with_reviewed_facts": 137,
+    "with_reviewed_facts": 138,
     "full_fact_profile": 33,
     "full_core_profile": 20,
-    "missing_required_fact_instances": 1740,
+    "missing_required_fact_instances": 1733,
     "cin_found": 0,
     "gstin_found": 137,
     "listed_nse_bse": 0
@@ -1790,7 +1790,7 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 241,
+   "with_reviewed_facts": 242,
    "full_fact_profile": 131,
    "full_core_profile": 76
   }
@@ -1798,13 +1798,13 @@
  "facts": {
   "as_of": "2026-12-31",
   "banks_in_scope": 1607,
-  "banks_with_facts": 241,
-  "facts_accepted": 1707,
+  "banks_with_facts": 242,
+  "facts_accepted": 1716,
   "holds": 39,
   "rejects": 0,
-  "audit_events": 1746,
+  "audit_events": 1755,
   "log_by_decision": {
-   "accept": 1707,
+   "accept": 1716,
    "hold": 39
   },
   "stale": 0,
@@ -1814,60 +1814,60 @@
     "label": "Legal name",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 241,
+    "accepted": 242,
     "stale": 0,
-    "missing_required": 1366,
-    "coverage_pct": 15.0
+    "missing_required": 1365,
+    "coverage_pct": 15.1
    },
    {
     "field": "established",
     "label": "Established",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 224,
+    "accepted": 225,
     "stale": 0,
-    "missing_required": 1383,
-    "coverage_pct": 13.9
+    "missing_required": 1382,
+    "coverage_pct": 14.0
    },
    {
     "field": "headquarters",
     "label": "Headquarters",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 241,
+    "accepted": 242,
     "stale": 0,
-    "missing_required": 1366,
-    "coverage_pct": 15.0
+    "missing_required": 1365,
+    "coverage_pct": 15.1
    },
    {
     "field": "ownership",
     "label": "Ownership",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 241,
+    "accepted": 242,
     "stale": 0,
-    "missing_required": 1366,
-    "coverage_pct": 15.0
+    "missing_required": 1365,
+    "coverage_pct": 15.1
    },
    {
     "field": "parent_or_sponsor",
     "label": "Parent / sponsor",
     "applicable": 1607,
     "required": 72,
-    "accepted": 79,
+    "accepted": 80,
     "stale": 0,
     "missing_required": 13,
-    "coverage_pct": 4.9
+    "coverage_pct": 5.0
    },
    {
     "field": "md_ceo",
     "label": "MD / CEO",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 201,
+    "accepted": 202,
     "stale": 0,
-    "missing_required": 1406,
-    "coverage_pct": 12.5
+    "missing_required": 1405,
+    "coverage_pct": 12.6
    },
    {
     "field": "registration_number",
@@ -1884,9 +1884,9 @@
     "label": "Registration authority",
     "applicable": 1483,
     "required": 1483,
-    "accepted": 99,
+    "accepted": 100,
     "stale": 0,
-    "missing_required": 1384,
+    "missing_required": 1383,
     "coverage_pct": 6.7
    },
    {
@@ -1894,9 +1894,9 @@
     "label": "DICGC insured",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 239,
+    "accepted": 240,
     "stale": 0,
-    "missing_required": 1368,
+    "missing_required": 1367,
     "coverage_pct": 14.9
    },
    {
@@ -1904,18 +1904,18 @@
     "label": "Former names",
     "applicable": 1607,
     "required": 0,
-    "accepted": 89,
+    "accepted": 90,
     "stale": 0,
     "missing_required": 0,
-    "coverage_pct": 5.5
+    "coverage_pct": 5.6
    }
   ],
   "by_category": [
    {
     "category": "dccb",
     "banks": 332,
-    "missing_required": 1740,
-    "accepted": 939,
+    "missing_required": 1733,
+    "accepted": 948,
     "stale": 0
    },
    {
