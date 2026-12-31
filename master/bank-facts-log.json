@@ -37905,6 +37905,174 @@
     "verifier-b": "2dfe40d83cdf69f4548da73ff31b696764a21480bcf83a1962ce4de7848b1c05",
     "review": "1f4092cc8b9a8ecae266613253f3a287800a7300fe14e0a7a94e72de22f0768f"
    }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://nagaurccb.bank.in/Contact_Us.htm myself: 'The Nagaur Central Co-operative Bank Ltd., Nagaur (Raj.)'; the About page footer reads 'All Rights Reserved - The Nagaur Central Cooperative Bank Ltd.' Both verifiers confirm the same value with identity_ok, and the packet apex nagaurccb.bank.in is the site fetched, so the entity is the packet bank, not the distinct 'Nagaur Urban Co-Operative Bank Ltd.'",
+   "value": "The Nagaur Central Co-operative Bank Ltd.",
+   "requested_value": "The Nagaur Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://nagaurccb.bank.in/About_CCB_Nagaur.htm shows 'The Nagaur Central Co-operative Bank was established on 24th January 1957 under Reg. No. 245/S.'; the homepage corroborates 'Bank is giving its service in Nagaur since 1957.' Exact date is published, so the date_year form is satisfied. Both verifiers confirm.",
+   "value": "1957-01-24",
+   "requested_value": "1957-01-24",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Contact page: 'Address: Gandhi Chowk, Nagaur-341001 (Raj.)'; homepage branch table: 'Head Office-Nagaur Gandhi Chowk, Nagaur ... 341822500 RSCB0028099'. City and state (Raj. = Rajasthan) both published. Both verifiers confirm the identical value.",
+   "value": "Nagaur, Rajasthan",
+   "requested_value": "Nagaur, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://nagaurccb.bank.in/ directly: the welcome block reads 'Shri Jaipal Godara Managing Director Welcome all of you on the website of The Nagaur Central Co-operative Bank Ltd.' Current homepage carries Balance Sheet 2025-26 links; office-holder only, no other personal data. Both verifiers confirm with identity_ok.",
+   "value": "Jaipal Godara",
+   "requested_value": "Jaipal Godara",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is a state-registered co-operative society (Reg. No. 245/S) operating as a district central co-operative bank; About page describes a 'Cooperative Banking Network ... cooperative credit structure' and a 'RBI- License No. RPCD. (JPR) Co-op. 11/12' for commercial banking. Consistent with packet category dccb; both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page myself: 'established on 24th January 1957 under Reg. No. 245/S'; the same Reg. No. 245/S appears in the site-wide footer block shown on both the homepage and About page. Both verifiers confirm the same string verbatim.",
+   "value": "245/S",
+   "requested_value": "245/S",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
+  },
+  {
+   "at": "2026-12-31T12:15:04.754695+00:00",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly and found the standalone list entry 'Nagaur Central Co-Operative Bank Ltd.,' (adjacent entries are Nagarik Samabay Bank and the separate 'Nagaur Urban Co-Operative Bank Ltd.', which I did not use). The bank's own About and Contact pages state 'The Nagaur Central Cooperative Bank Ltd is registered with DICGC.' Both verifiers confirm true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05aebf7c",
+    "verifier_a": "verifiera-7b4a4092",
+    "verifier_b": "verifierb-6918aa72",
+    "reviewer": "review-30f93bce"
+   },
+   "bundle": "2026-12-31-121127-batch",
+   "bundle_hashes": {
+    "scout": "e400853d9ae9fb837476819726018807c3955828a38cf8194c61a03a01e86ea5",
+    "verifier-a": "7d40560c58be3efd776a3cdd08b5d29c9ff8910db1379356b58581d525b78888",
+    "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
+    "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
+   }
   }
  ]
 }
