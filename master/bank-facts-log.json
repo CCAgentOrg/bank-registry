@@ -39209,6 +39209,198 @@
     "verifier-b": "63929a76e05219a962b796861ae249ae07519f9d0b4d95a2475efba70ec26a95",
     "review": "dc9ce874e00017ea97a0e03f759e2cf1973ff20039959603eba349f61e1e9f98"
    }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed the same value. I fetched RBI press release prid=59126 directly: it is headlined 'RBI imposes monetary penalty on The National Central Co-operative Bank Ltd., Bettiah, Bihar' (18 Nov 2024), which is the primary-source register form of the legal name. Bank's own About page renders it unhyphenated as 'The National Central Cooperative Bank Ltd.'; the hyphenated form is the RBI legal rendering of the same Bettiah DCCB.",
+   "value": "The National Central Co-operative Bank Ltd.",
+   "requested_value": "The National Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the archived official About page (Wayback 20260409205921 of nccbank.co.in/about/): footer address 'Near Civil Court, Ujjain Tola, Bettiah, Bihar' (postcode 845438 elsewhere on the page). NAFSCOB 2025-26 directory gives a different street line (Janata Cinema Road, West Champaran, Bettiah 845438, same email nccbbettiah@gmail.com) but the city and state match; field asks city and state only.",
+   "value": "Bettiah, Bihar",
+   "requested_value": "Bettiah, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed 1921 and flagged the page's own 'Founded: 1935' registration box. From the snapshot I fetched, the page's heritage timeline distinguishes the two events explicitly: '1921 Foundation The National Central Cooperative Bank Ltd. was established' and '1935 Legal Registration Registered under the Bihar and Orissa Cooperative Societies Act of 1935 with Registration Number 666'; the masthead also reads 'since 1921'/'Est. 1921' and the 2024 timeline entry is a centenary. The bank itself publishes 1921 as its establishment year and 1935 as the registration year, so the two statements are complementary rather than contradictory for a field asking when the bank was established.",
+   "value": "1921",
+   "requested_value": "1921",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Verbatim on the official About page snapshot I fetched: 'The Bank is established under the Bihar and Orissa Cooperative Societies Act of 1935, with Registration Number 666.', repeated in the Registration Details box as 'Registration Number: 666'.",
+   "value": "666",
+   "requested_value": "666",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A abstained because no fetched source names the registering office; Verifier B confirmed but stated in its own notes that the office name is derived from the statute, not quoted on the page. My read of the snapshot confirms this: the page names only the statute ('Act: Bihar and Orissa Cooperative Societies Act of 1935') and the registration number, never the Registrar of Co-operative Societies, Bihar. The Scout's value is a correct-seeming inference from the named Act, but no source in the bundle states the exact value, so it cannot be accepted here; hold for a fresh bundle or a source that names the registering authority (registrar/gazette record). Verifier A's abstain is not a reject, so the block is the missing source support, not a disagreement.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Snapshot of the official About page: 'The Bank is established under the Bihar and Orissa Cooperative Societies Act of 1935, with Registration Number 666. This legal foundation represents the start of a legacy based on the values of cooperation...' The bank is a registered co-operative society and the packet category is dccb; enum value 'cooperative' is consistent.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://dicgc.org.in/insured-banks directly: it states the list is 'updated as on December 21, 2026' and contains one entry 'National Central Co-Operative Bank Ltd.' (its city/state columns are blank, and the name block is flat-alphabetical, so name match is the only DICGC anchor; the nearest distinct lookup is 'National Co-Operative Bank Ltd., Bombay'). Identity is corroborated by the bank's own About page, which I fetched, carrying 'Member of DICGC Licensed by RBI' in its header and a DICGC mark in the regulator strip.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
+  },
+  {
+   "at": "2026-12-31T13:27:26.041194+00:00",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts on the current office-holder. The bank's own site names Ajay Kumar Bharti as Managing Director ('Ajay Kumar Bharti Managing Director' on the 2026-04-09 Wayback snapshot I fetched; live contact page indexed as md@nccbank.co.in, +91 7070290199), and Verifier B confirmed that. Verifier A abstained, citing the NAFSCOB DCCB Directory 2025-2026, which lists for entry 22, The National Central Cooperative Bank Ltd., Bettiah: 'SHRI MITHLESH KUMAR MANAGING DIRECTOR' with phone 7070290199 - the same number the bank's site assigns to Ajay Kumar Bharti, which ties the NAFSCOB record to this very bank rather than a namesake, and the directory PDF is more recent (2025-26 edition, server last-modified 2026-10-15). Both verifiers flagged it, and Verifier A explicitly held for human review. A documented conflict between two bank-identified sources about a person's name cannot be resolved by majority or by recency alone; hold for human review or a fresh bundle with a decisive source (e.g. RBI/registrar appointment order or a current bank notice).",
+   "value": null,
+   "requested_value": "Ajay Kumar Bharti",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-a583d66b",
+    "verifier_a": "verifiera-1294c1dd",
+    "verifier_b": "verifierb-edb521e2",
+    "reviewer": "review-ee006602"
+   },
+   "bundle": "2026-12-31-131644-batch",
+   "bundle_hashes": {
+    "scout": "a13cdb332621af77e181ea2f7a41d10b6bc759f063c3ac48f7398edb8d0f3789",
+    "verifier-a": "7311442815b3286307a4fc9b2f32eafee908e1d09bee98f08b33f77e14f381cb",
+    "verifier-b": "2db90e72e4858bb8580097cb124825fb09bf9e663e368ad42d278742090882f5",
+    "review": "f1344040a5e15be5c587d78110c91f912d4f726a5f85206269d410dfa8f56ead"
+   }
   }
  ]
 }
