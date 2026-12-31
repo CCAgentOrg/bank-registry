@@ -42205,6 +42205,174 @@
     "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
     "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
    }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC insured-banks list (page states 'This List has been updated as on December 21, 2026') and the row 'Rewari Central Co-Op. Bank Ltd.' is present between Revdanda Co-Operative Urban Bank and Rohika Central Co-Op. Bank; the bank's own site footer on rewaridccb.bank.in repeats 'The Rewari Central Co-operative Bank Ltd. is registered with DICGC'. Identity anchored on apex rewaridccb.bank.in and exact name. Both verifiers confirm, no rejects.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched rewaridccb.bank.in/read/about-us-rccb-bank: 'A Legacy of Trust Since 1922' and 'since its establishment in 1922'; homepage About block agrees. The /page/history heading reads 'A Legacy of Trust Since 1954' but the same paragraph says 'since its establishment in 1922', so the 1954 heading is a template artifact, not a competing founding year. Year-only precision matches the date_year schema; no exact day is asserted. Both verifiers confirm (A adds a gazetteer excerpt 'October, 1922'), no rejects.",
+   "value": "1922",
+   "requested_value": "1922",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page shows 'Our Headquarters / RCCB Bank Head Office 1652/QZ, 1st Floor, Circular Road, Opp. Main Post Office, Rewari, 123401' and homepage footer repeats the same address; the page also states the bank covers 'the entire Rewari district in Haryana'. City and state = Rewari, Haryana. Both verifiers confirm, no rejects.",
+   "value": "Rewari, Haryana",
+   "requested_value": "Rewari, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage title and copyright line 'Copyright (c) 2024 The Rewari Central Co-operative Bank Ltd.' and the About page header 'RCCB Bank- The Rewari Central Co-operative Bank Ltd.'; the hyphenated form matches the packet alias in substance and the DICGC entry. Running prose drops the hyphen, which is a site style variation, not a different entity. Both verifiers confirm, no rejects.",
+   "value": "The Rewari Central Co-operative Bank Ltd.",
+   "requested_value": "The Rewari Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage leadership panel lists 'Sh. Ajay Pal Chairman' and 'Sh. Jitender Yadav General Manager' (Chairman is the board head, the 'Hon'ble Cooperation Minister' shown is the state minister). The General Manager is the bank's executive/chief office-holder for a Haryana DCCB and the site carries a dedicated GM page; the value is the plain name without an invented title. Both verifiers confirm, no rejects.",
+   "value": "Jitender Yadav",
+   "requested_value": "Jitender Yadav",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb and the fetched About page describes it as 'one of the leading cooperative banks in Haryana'; the homepage labels it a District Central Co-operative Bank. Enum value 'cooperative' is the only fitting one. Both verifiers confirm, no rejects.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
+  },
+  {
+   "at": "2026-12-31T16:06:12.632875+00:00",
+   "bank_id": "rewari-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched coop.haryana.gov.in: 'Cooperative Societies in Haryana are registered under the provisions of Section 8 of The Haryana Cooperative Societies Act, 1984' and 'Registrar or persons exercising the powers of the Registrar ... serves as the chief authority responsible for the registration, regulation, and supervision of cooperative societies'; the page names Dr. Subhita Dhaka as Registrar, Co-operative Societies, Haryana. The bank is an operative Rewari-district (Haryana) DCCB, so its registering authority is the Haryana RCS. Note: derived from the state department and governing Act rather than a registration certificate; no society number was published. Both verifiers confirm, no rejects.",
+   "value": "Registrar of Co-operative Societies, Haryana",
+   "requested_value": "Registrar of Co-operative Societies, Haryana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fdc0e411",
+    "verifier_a": "verifiera-28ed76a6",
+    "verifier_b": "verifierb-0aa43455",
+    "reviewer": "review-1c16763d"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "6cd079abda59c74d561851464c28a33d81aa654783b8cb48636dc1dd86ca6c50",
+    "verifier-a": "c0f2011ab1a9a46f381f4714d80a7faace3f232d5e95b015d8f6cf36ca0770a4",
+    "verifier-b": "5ea45ad9168fcd0deb378166a038b34773cd5c77717a1d0f1536fd482f81c2bf",
+    "review": "9ecf6d68c2069c154ea7f51cac6c01230bdd0809e918a44a4f2bc9eb737ced71"
+   }
   }
  ]
 }
