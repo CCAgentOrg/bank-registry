@@ -33459,6 +33459,174 @@
     "verifier-b": "092c9a924d88ac2c7f43bdc488b82fd93aed006169781f288e07d334e478b367",
     "review": "a01072cd383ad15448ffd6df25f85d945a03045a42a1be60a687b039fe7a70df"
    }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex jcc.bank.in and to DICGC's insured-banks list. I fetched the bank's own About Us page this run: heading 'Jogindra Central Cooperative Bank Ltd. (JCCB)' and site footer 'Jogindra Central Cooperative Bank Ltd'. DICGC's List of Insured Banks (page header 'This List has been updated as on December 21, 2026') carries 'Jogindra Central Co-Operative Bank Ltd'. Both verifiers independently confirmed.",
+   "value": "Jogindra Central Cooperative Bank Ltd.",
+   "requested_value": "Jogindra Central Cooperative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About Us page fetched this run states verbatim: 'The bank was established on August 20, 1924, in Nalagarh.' Consistent with the same page's 'Serving the community since 1924'. Both verifiers independently confirmed the exact date.",
+   "value": "1924-08-20",
+   "requested_value": "1924-08-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us, Contact Us and site footer all give 'Head Office: New Kather, Near HRTC Workshop, PO Chambaghat, Tehsil & District Solan H.P. -173213' (administrative hub at Solan). A ratescan aggregator listing Mandi is not evidence and is contradicted by the bank's own pages. Both verifiers independently confirmed.",
+   "value": "Solan, Himachal Pradesh",
+   "requested_value": "Solan, Himachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb (IFSC prefix JGCX); the fetched About Us page states the bank 'operates under the cooperative principles of mutual aid and community growth, and it is officially registered under the Himachal Pradesh Cooperative Societies Act, 1968', and DICGC's list includes it among co-operative banks. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Management Team page (jcc.bank.in/agms/, page dated June 1, 2026, within the 365-day TTL) row 2 reads 'Managing Director | Managing Director Bank | Sh. Pankaj Sood (HAS)'. Office-holder only recorded; other names/phone numbers on the page ignored. Both verifiers confirmed, one also citing the Board of Directors page.",
+   "value": "Pankaj Sood",
+   "requested_value": "Pankaj Sood",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page states the bank 'is officially registered under the Himachal Pradesh Cooperative Societies Act, 1968', the statute whose registering authority is the state Registrar of Co-operative Societies, Himachal Pradesh (the schema asks for that authority, not a named officer). Both verifiers confirmed on the same basis and noted no registrar certificate was fetched. The value rests on the named statute rather than a registrar-issued document, so it should be re-checked if a registration certificate is ever sourced.",
+   "value": "Registrar of Co-operative Societies, Himachal Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Himachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
+  },
+  {
+   "at": "2026-12-31T02:27:53.858800+00:00",
+   "bank_id": "jogindra-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks this run (header 'This List has been updated as on December 21, 2026') and located 'Jogindra Central Co-Operative Bank Ltd' in the J section, between 'Jodhpur Nagarik Sahakari Bank Ltd.' and 'Jolarpet Co-Operative Urban Bank Ltd.'. The bank's own site displays 'We are member of' with the DICGC logo on every page fetched. Both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a8836fb8",
+    "verifier_a": "verifiera-8cfdaac5",
+    "verifier_b": "verifierb-bd634cbb",
+    "reviewer": "review-c59f1fb1"
+   },
+   "bundle": "2026-12-31-022106-batch",
+   "bundle_hashes": {
+    "scout": "1e1c6033f411b06428269b32d3263c069e85b8c39749ecd1748417782a3c7f90",
+    "verifier-a": "136f52f0735668ae92239f65d85446478d0169b34b2b208649e5fb95e79c88a1",
+    "verifier-b": "3ade2df13c38627d165c8ac90f68f2a57365eba090303fcf67d5fbf985ae2628",
+    "review": "d7f53514bfc049ca645dd46feb6c03279f896908a67bd686d0b52070ebbb98b6"
+   }
   }
  ]
 }
