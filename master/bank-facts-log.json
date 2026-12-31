@@ -40611,6 +40611,202 @@
     "verifier-b": "a8616652833920565936a452c7a2644a9602adfb341b0d1a4e2ecd78e453b268",
     "review": "a6a698ff6a268d49196a2532d77654c951c03c5f8e793152dad58b133646becd"
    }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks this run: header reads 'updated as on December 21, 2026' and the list carries the entry 'Puduvai Bharathiar Grama Bank'. That entry is tied to this bank by its own homepage, which states 'Puducherry Grama Bank (formerly known as Puduvai Bharathiar Grama Bank)', matching the packet alias; single RRB entity. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://pygb.bank.in/about-us and https://pygb.bank.in/ this run; both state verbatim 'established on 26 March 2008' (homepage: 'Established on March 26, 2008'). About page adds inauguration 1 June 2008 and RBI scheduled-status notification dated 03.04.2008. Both verifiers confirm the same date.",
+   "value": "2008-03-26",
+   "requested_value": "2008-03-26",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run states 'Puducherry Grama Bank (formerly known as Puduvai Bharathiar Grama Bank)'; DICGC's insured-banks list fetched this run still carries 'Puduvai Bharathiar Grama Bank'. Both verifiers confirm.",
+   "value": [
+    "Puduvai Bharathiar Grama Bank"
+   ],
+   "requested_value": [
+    "Puduvai Bharathiar Grama Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://pygb.bank.in/contact-us: 'Head Office Address Puducherry Grama Bank, No.415, Kamaraj Salai, Saram, Puducherry - 605 013' (same address in the site footer). City Puducherry, Union Territory of Puducherry. Both verifiers confirm.",
+   "value": "Puducherry, Puducherry",
+   "requested_value": "Puducherry, Puducherry",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site pages fetched this run (/about-us, /contact-us, /board-of-directors and copyright footer) uniformly name the entity 'Puducherry Grama Bank' and present the older name as former. DICGC's list lags with the former name; the bank's own published name governs. Both verifiers confirm.",
+   "value": "Puducherry Grama Bank",
+   "requested_value": "Puducherry Grama Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://pygb.bank.in/board-of-directors this run: 'Shri. Rathinavel D Chairman, Puducherry Grama Bank, Puducherry. Chairman' — the only chief-executive office listed (other seats are GoI, Govt of Puducherry, Indian Bank, NABARD and RBI nominees). The site publishes no separate MD/CEO title; for RRBs the Chairman is the chief executive and the registry stores it as md_ceo (precedent: master/bank-facts/arunachal-pradesh-rural-bank.json uses the Chairman quote for md_ceo). Both verifiers confirm and neither rejects.",
+   "value": "Rathinavel D",
+   "requested_value": "Rathinavel D",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run: 'sponsored by Indian Bank & jointly owned by the Government of India (50%), the Government of Puducherry (15%), & Indian Bank (35%)'. /about-us share-capital table fetched this run gives GoI 50% (Rs 6.75 cr), Indian Bank 35% (Rs 4.725 cr), Govt of Puducherry 15% (Rs 2.025 cr). Jointly owned RRB as the schema's 'joint' enum describes. Both verifiers confirm.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
+  },
+  {
+   "at": "2026-12-31T15:05:18.046822+00:00",
+   "bank_id": "puducherry-grama-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://pygb.bank.in/about-us: 'Established by the Government of India and sponsored by Indian Bank'; homepage and footer repeat 'sponsored by Indian Bank'. /board-of-directors lists two 'Sponsor Bank Nominee' seats from Indian Bank Corporate Office, Chennai, corroborating the sponsor relationship. Both verifiers confirm.",
+   "value": "Indian Bank",
+   "requested_value": "Indian Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-876cc741",
+    "verifier_a": "verifiera-1d6d5327",
+    "verifier_b": "verifierb-45eacf22",
+    "reviewer": "review-22eb7bfb"
+   },
+   "bundle": "2026-12-31-150102-batch",
+   "bundle_hashes": {
+    "scout": "4c04bbf80593f3a7d591814e2dd91ec7b5b9caa8977d2864a205af1c8ad33449",
+    "verifier-a": "33196a4ef81bb3937b63eb14a9d50c21e8246e706e5e1df692cec123dc7ede37",
+    "verifier-b": "8590973bef4920dfdb195c4507ef9f07e5be3c4a21520d20121ba1d07da733c2",
+    "review": "9bf8d78e7a0ebe68beca871a567f3cf3523a8ce9fce304be9162e537fbfbdd23"
+   }
   }
  ]
 }
