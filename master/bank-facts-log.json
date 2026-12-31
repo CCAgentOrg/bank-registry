@@ -44355,6 +44355,174 @@
     "verifier-b": "62bd55f65421c5b169e473b4cd0d4a3ae888b00ca0e13ebdde748145b7172294",
     "review": "c4e4494ae3a9c2731c64d605e820b63810d377e9028736806d3a188889030289"
    }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://dccbsitamarhi.bank.in/ (packet apex, HTTP 200): page title and header read 'The Sitamarhi Central Co-operative Bank Ltd.'; /contactus.cshtml gives 'Branch Address :Sitamarhi Central Co-Operative Bank Ltd, Beside Post Office, Dumra, Sitamarhi'. Footer also renders 'THE SITAMARHI CENTRAL COOPERATIVE BANK LTD'. Both verifiers confirmed the same value with identity_ok.",
+   "value": "The Sitamarhi Central Co-operative Bank Ltd.",
+   "requested_value": "The Sitamarhi Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://dccbsitamarhi.bank.in/ carries verbatim 'registered under Bihar & Orissa co-operative Societies Act. 1935 bearing registration number 44 M on 30th January 1958. Bank commenced its banking operation on the same day.' Exact date published, so YYYY-MM-DD is justified; both verifiers confirmed.",
+   "value": "1958-01-30",
+   "requested_value": "1958-01-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /contactus.cshtml: 'Branch Address :Sitamarhi Central Co-Operative Bank Ltd, Beside Post Office, Dumra, Sitamarhi'; homepage states 'The area of operation of bank covered two districts viz Sitamarhi & Sheohar of Bihar State', fixing the state. Both verifiers confirmed; no separate registered-office address is published, so the published single office address is the best available basis.",
+   "value": "Dumra, Sitamarhi, Bihar",
+   "requested_value": "Dumra, Sitamarhi, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About block (fetched): registered under the Bihar & Orissa Co-operative Societies Act 1935 with '326 PACS (Primary Agriculture Credit Co-operative Societies) are affiliated with the bank'; packet category is dccb. Matches the 'cooperative' enum. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and flagged that the bank's page names only the registering statute ('registered under Bihar & Orissa co-operative Societies Act. 1935', verified in my own fetch) while 'Registrar of Co-operative Societies, Bihar' is the schema-normalised authority constituted under that Bihar statute; the site's Important Links list the 'Dept. of Co-operative Gov. Of Bihar' / COOPERATIVE DEPARTMENT. This is the same basis on which the Bihar DCCB monghyr-jamui-central-co-operative-bank was previously accepted; no conflicting source found.",
+   "value": "Registrar of Co-operative Societies, Bihar",
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verbatim on the fetched homepage and repeated in the site-wide About block on /contactus.cshtml: 'bearing registration number 44 M on 30th January 1958'. Both verifiers confirmed with the same verbatim source.",
+   "value": "44 M",
+   "requested_value": "44 M",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
+  },
+  {
+   "at": "2026-12-31T17:29:30.175263+00:00",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently inspected https://www.dicgc.org.in/insured-banks (HTTP 200): page links '/sites/default/files/2026-12/21.12.2026-updated-list-of-active-insured-banks.xlsx' and the insured list contains 'The Sitamadhi Central Co-Opt Bank Ltd' with no separate 'Sitamarhi' entry, placed among the Bihar DCCB entries (Sirohi/Solapur Central Co-Operative entries adjacent) — a spelling variant of this bank, matching the packet apex and alias. Bank's own site (fetched) also states 'The despositor's money is Insured by deposit guarantee scheme by RBI.' Both verifiers confirmed using the DICGC list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-30d9a0d1",
+    "verifier_a": "verifiera-bfe864db",
+    "verifier_b": "verifierb-8ba311f3",
+    "reviewer": "review-b496f066"
+   },
+   "bundle": "2026-12-31-172557-batch",
+   "bundle_hashes": {
+    "scout": "c9e70bacf740f25f60b3455c9eb957f2390bb8ff3950252daac97b807636393f",
+    "verifier-a": "19eadbb6701e19229435a2485ea2389f03a7ea1e551f73fc9037ab7aed53fb64",
+    "verifier-b": "7cb6dbcb0f138295c889301e7016bec6fc9c805c576c8b221a4e1d12de81c21a",
+    "review": "f42c694313de200f54d1af2167e2ee493c5b67e285129b06566efb7014dfc2c8"
+   }
   }
  ]
 }
