@@ -38705,6 +38705,198 @@
     "verifier-b": "ab3ee996aae55b2da94520980287985ac587e3cc13aa2a9b80c6271038d7a873",
     "review": "d6e39fa6569f24bba7e51dcddaca0276d415d8b814500a4cc5e29ddd65aa6b18"
    }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both Verifier A and Verifier B confirm. I fetched the bank's own apex site https://nalgondadccb.bank.in/ (homepage banner 'DICGC Insures Your Deposits Up to ₹ 5 Lakh') and extracted the text of the leaflet hosted on the same official domain, which states 'THE NALGONDA DISTRICT CO-OPERATIVE CENTRAL BANK LTD., NALGONDA IS REGISTERED WITH DICGC'. Identity tied to the packet apex nalgondadccb.bank.in and legal name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://tgcab.bank.in/our-network/dccbs/nalgonda, which reads 'The Nalgonda District Co-operative Central Bank was established during the year 1917 and the Reserve Bank of India has granted banking license on 20-09-2011', and the bank's own DICGC leaflet, which prints 'Established: 1917'. Year-only precision matches the date_year shape; no exact date is published.",
+   "value": "1917",
+   "requested_value": "1917",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the homepage, which gives 'NALGONDA DISTRICT COOPERATIVE CENTRAL BANK LTD. H. NO. 6-2-4, GD. & 1ST. FLOOR HYDERABAD ROAD, NEAR CLOCK TOWER, H. P. O. NALGONDA – 508 001'; the official DICGC leaflet prints 'HEAD OFFICE: NALGONDA.'; and the RBI release of 2025-08-11 places the bank in Telangana.",
+   "value": "Nalgonda, Telangana",
+   "requested_value": "Nalgonda, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the RBI press release (Id=3799, dated 11/08/2025), titled 'RBI imposes monetary penalty on The Nalgonda District Co-operative Central Bank Ltd., Telangana' and naming the same entity in the penalty text; the bank's own leaflet uses the same legal name ('THE NALGONDA DISTRICT CO-OPERATIVE CENTRAL BANK LTD., NALGONDA'), the short form being a letterhead abbreviation, not a different entity.",
+   "value": "The Nalgonda District Co-operative Central Bank Ltd.",
+   "requested_value": "The Nalgonda District Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My own fetch of https://nalgondadccb.bank.in/ shows 'Chief Executive Officer' over 'Sri. Ravoolapati Shankar Rao' on an office-holder box; the page carries dateModified 2026-11-28, so currency is adequate for a 365-day TTL. Verifier A additionally cited /senior-officers/ and Verifier B /ceo-message/ ('R Shankar Rao, Chief Executive Officer'), both consistent. Public office-holder only, no personal data.",
+   "value": "Ravoolapati Shankar Rao",
+   "requested_value": "Ravoolapati Shankar Rao",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the Telangana High Court order (Kollu Sanjeeva Reddy v. The Nalgonda District Cooperative Central Bank Limited), which records the Registrar of Cooperative Societies issuing proceedings dated 10-05-2013 under Section 4(2) of the APCS Act, 1964 to this bank, and the TSCAB DCCB page describing a District Co-operative Central Bank. A society registered under the Co-operative Societies Act 1964 fits the 'cooperative' enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetches show the statutory authority in the correct state: the Telangana High Court order names 'the 2nd respondent-Registrar of Cooperative Societies' directing this bank under the APCS Act, 1964, and the Office of the District Cooperative Officer, Nalgonda RTI 4(1)(b) PDF (fetched) shows that office's 'Establishment, Supervision of Cooperative Societies and implementation and supervision of Telangana Cooperative Act and Rules 1964' with the Joint Registrar/District Cooperative Officer holding 'District Registrar of Cooperative Societies ... All the powers assigned by the Govt. under the Co-operative Societies Act'. The value names the state-level Registrar, which is the registration authority; the DCO Nalgonda acts as District Registrar beneath it. Both verifiers flagged this district/state nuance but confirmed the value.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
+  },
+  {
+   "at": "2026-12-31T13:06:09.390906+00:00",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the DICGC leaflet from the bank's official apex domain and extracted its page text myself, which shows the letterhead 'THE NALGONDA DIST. CO. CENTRAL BANK LTD., NALGONDA (Regd. No. 20953)' alongside 'HEAD OFFICE: NALGONDA.' and 'Established: 1917', so the registration number is attached to this entity.",
+   "value": "20953",
+   "requested_value": "20953",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e2957b5c",
+    "verifier_a": "verifiera-3db2fa21",
+    "verifier_b": "verifierb-51eacb04",
+    "reviewer": "review-2cb6c3f1"
+   },
+   "bundle": "2026-12-31-130102-batch",
+   "bundle_hashes": {
+    "scout": "7be50a186e9915e3911f80e5e834ea828b00367b4ccbb51e802f6c77b92abfa0",
+    "verifier-a": "6bfe27abed66426c09e32ed3b6397a0c7242d6b360c8840c23126b51e3e6ea44",
+    "verifier-b": "e4649e591de7fa9915e28c2bc6698988dff81cca1d5714fe087c0ae8cf2f1cd5",
+    "review": "deecc251103ff506625d4f4af0e8874c01e55b142cd8a60f59a0f2c2227f2502"
+   }
   }
  ]
 }
