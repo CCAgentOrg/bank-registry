@@ -47071,6 +47071,150 @@
     "verifier-b": "96f546ab60d5dd9a2612f7e5aae15e3942b0256f7a27034e8e447a4cef622848",
     "review": "95eddee1ed71db01075d1189db538f228ce3f5082fe6960856418a6e1e45c368"
    }
+  },
+  {
+   "at": "2026-12-31T21:41:50.634933+00:00",
+   "bank_id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity is valid (apex tnsc.bank.in serves www.tnsc.bank.in, IFSC prefix TNSC, packet name). I fetched https://www.tnsc.bank.in/about/overview/ myself: the header, body and footer all print 'The Tamil Nadu State Apex Co-operative Bank Ltd.'. Both verifiers confirmed the same value; no reject.",
+   "value": "The Tamil Nadu State Apex Co-operative Bank Ltd.",
+   "requested_value": "The Tamil Nadu State Apex Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02b6651d",
+    "verifier_a": "verifiera-1a673f40",
+    "verifier_b": "verifierb-72c586db",
+    "reviewer": "review-159489e2"
+   },
+   "bundle": "2026-12-31-213104-batch",
+   "bundle_hashes": {
+    "scout": "d25fb16e137492938cf544b83e01b3175e24de6b31d93bcc04802457b24f3f6b",
+    "verifier-a": "ec46117b5a54c1d68a0474ed52ad9b3c799a88a389c84bf366f1269a7e50447a",
+    "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
+    "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
+   }
+  },
+  {
+   "at": "2026-12-31T21:41:50.634933+00:00",
+   "bank_id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://www.tnsc.bank.in/about/overview/ shows 'The Tamil Nadu State Apex Co-operative Bank Ltd. commenced its business during November 1905 as an Urban Co-operative Bank' and the timeline '1905 – Commenced business as an Urban Co-operative Bank in November 1905'. No day is published, so YYYY is the correct shape per schema. Both verifiers confirmed; no reject.",
+   "value": "1905",
+   "requested_value": "1905",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02b6651d",
+    "verifier_a": "verifiera-1a673f40",
+    "verifier_b": "verifierb-72c586db",
+    "reviewer": "review-159489e2"
+   },
+   "bundle": "2026-12-31-213104-batch",
+   "bundle_hashes": {
+    "scout": "d25fb16e137492938cf544b83e01b3175e24de6b31d93bcc04802457b24f3f6b",
+    "verifier-a": "ec46117b5a54c1d68a0474ed52ad9b3c799a88a389c84bf366f1269a7e50447a",
+    "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
+    "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
+   }
+  },
+  {
+   "at": "2026-12-31T21:41:50.634933+00:00",
+   "bank_id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://www.tnsc.bank.in/about/overview/ shows 'At present, the Bank is functioning at Chennai with 51 branches, an and the Head Office' and the site's Reach Us footer 'No.4, N.S.C Bose Road, Chennai – 600 001, Tamil Nadu' on that page and the management page. Both verifiers confirmed the same city/state; no reject.",
+   "value": "Chennai, Tamil Nadu",
+   "requested_value": "Chennai, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02b6651d",
+    "verifier_a": "verifiera-1a673f40",
+    "verifier_b": "verifierb-72c586db",
+    "reviewer": "review-159489e2"
+   },
+   "bundle": "2026-12-31-213104-batch",
+   "bundle_hashes": {
+    "scout": "d25fb16e137492938cf544b83e01b3175e24de6b31d93bcc04802457b24f3f6b",
+    "verifier-a": "ec46117b5a54c1d68a0474ed52ad9b3c799a88a389c84bf366f1269a7e50447a",
+    "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
+    "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
+   }
+  },
+  {
+   "at": "2026-12-31T21:41:50.634933+00:00",
+   "bank_id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch shows 'TNSC Bank is a Scheduled Co-operative Bank and has been listed under the Second Schedule of the RBI Act' and 'apex of the State's short-term co-operative credit structure'. Government of Tamil Nadu share-capital participation does not convert it to government ownership, so the enum value collaborative/cooperative (cooperative) is right. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02b6651d",
+    "verifier_a": "verifiera-1a673f40",
+    "verifier_b": "verifierb-72c586db",
+    "reviewer": "review-159489e2"
+   },
+   "bundle": "2026-12-31-213104-batch",
+   "bundle_hashes": {
+    "scout": "d25fb16e137492938cf544b83e01b3175e24de6b31d93bcc04802457b24f3f6b",
+    "verifier-a": "ec46117b5a54c1d68a0474ed52ad9b3c799a88a389c84bf366f1269a7e50447a",
+    "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
+    "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
+   }
+  },
+  {
+   "at": "2026-12-31T21:41:50.634933+00:00",
+   "bank_id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://www.tnsc.bank.in/about/overview/ shows 'The Bank is a member of the Deposit Insurance and Credit Guarantee Corporation (DICGC) and is an insured co-operative bank as per the DICGC Act' and the page footer 'Deposits insured up to ₹5 lakh per depositor under DICGC'. Verifier A additionally cites DICGC's own List of Insured Banks. Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02b6651d",
+    "verifier_a": "verifiera-1a673f40",
+    "verifier_b": "verifierb-72c586db",
+    "reviewer": "review-159489e2"
+   },
+   "bundle": "2026-12-31-213104-batch",
+   "bundle_hashes": {
+    "scout": "d25fb16e137492938cf544b83e01b3175e24de6b31d93bcc04802457b24f3f6b",
+    "verifier-a": "ec46117b5a54c1d68a0474ed52ad9b3c799a88a389c84bf366f1269a7e50447a",
+    "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
+    "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
+   }
+  },
+  {
+   "at": "2026-12-31T21:41:50.634933+00:00",
+   "bank_id": "the-tamil-nadu-state-apex-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://www.tnsc.bank.in/about/management/ shows the Executives table 'Tmt. R. Brindha Managing Director · 044-2534 0706' and the Managing Directors list entry 'Tmt. R. Brindha Aug. 2026 –' as the sitting office-holder. Public office-holder only; honorific dropped. Both verifiers confirmed; no reject.",
+   "value": "R. Brindha",
+   "requested_value": "R. Brindha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02b6651d",
+    "verifier_a": "verifiera-1a673f40",
+    "verifier_b": "verifierb-72c586db",
+    "reviewer": "review-159489e2"
+   },
+   "bundle": "2026-12-31-213104-batch",
+   "bundle_hashes": {
+    "scout": "d25fb16e137492938cf544b83e01b3175e24de6b31d93bcc04802457b24f3f6b",
+    "verifier-a": "ec46117b5a54c1d68a0474ed52ad9b3c799a88a389c84bf366f1269a7e50447a",
+    "verifier-b": "e17247fb4f43266cc3e2fcbdfd2f76aa8ebd8c1394db59d625bf612832b232eb",
+    "review": "27a3f8b8dbcc39ae4a3d225d0758ad679985f21cbcd793bab8040e8e94f16c93"
+   }
   }
  ]
 }
