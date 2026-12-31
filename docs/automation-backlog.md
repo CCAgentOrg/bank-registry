@@ -8,6 +8,7 @@ Scheduled OpenCode automations currently active on this project:
 | `full-estate probe swarm` | every 20 min | 1,600 alive hosts/run with 96 workers, alternating `webprobe.py` / `exposed.py`, resumable cursor over 10,617 hosts | none |
 | `fact source freshness watch` | hourly, :50 | 200 monitored fact-source URLs/run; triggers bounded `--retry-due --limit 6 --workers 6` on changes | JarvisLabs DeepSeek check and primary re-verification; Go fallback on non-quota failures only |
 | Incident watch (Zo runbook, `docs/incident-watch.md`) | daily 11:00 IST | all-time cyber-incident ledger + `master/incident-watch.json` follow-ups | Zo-side |
+| Daily change intel + poster/Telegram approval (`docs/change-intel.md`) | daily 10:00 IST Telegram | `change_intel.py collect` → `intel_agent.py analyze` → Telegram digest → `change_poster.py render --id <id>` preview only → human approval → `intel_publish.py publish --id <id> --approve --push` writes post + rebuilds `/intel/` and pushes intel paths | Zo-side |
 
 Backlog items below are **not scheduled yet**. All must use bounded batches, resumable state under gitignored `cache/`, the shared `cache/.git-pipeline.lock` (serialized with `scripts/refresh.sh`), `scripts/check_catalog.py` after any `data/` write, JarvisLabs DeepSeek
 (`jarvislabs/deepseek-v4.1-flash-1214`) for every role, and Go strictly as

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Change intel poster</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&amp;family=Inter:wght@700;800;900&amp;display=block">
+<style>
+  :root {
+    --color-ground: #0b1526;
+    --color-card: #122036;
+    --color-border: #2f4668;
+    --color-ink: #eef2f8;
+    --color-muted: #aec1da;
+    --color-dim: #93a9c6;
+    --color-accent: #ffd447;
+    --color-alert: #ff5d5d;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1080px; height:1350px; overflow:hidden; background: var(--color-ground); }
+  body { font-family:'Inter', sans-serif; color: var(--color-ink); }
+  #root {
+    position:relative; width:1080px; height:1350px; overflow:hidden;
+    background: var(--color-ground);
+  }
+  .wrap { height:100%; padding:40px 52px 34px; display:flex; flex-direction:column; overflow:hidden; }
+  .mono { font-family:'IBM Plex Mono', monospace; font-weight:700; }
+
+  /* masthead */
+  .mast { display:flex; justify-content:space-between; align-items:center; gap:16px; flex:none; }
+  .brand { font-family:'Inter', sans-serif; font-size:22px; line-height:1.25; font-weight:900; letter-spacing:1.8px; color: var(--color-accent); white-space:nowrap; }
+  .brand span { color: var(--color-dim); font-weight:700; letter-spacing:0.5px; }
+  .stamp { font-size:19px; line-height:1.2; font-weight:900; letter-spacing:1px; color: var(--color-ground); background: var(--color-accent); padding:6px 15px; border-radius:6px; white-space:nowrap; flex:none; }
+  .stamp.s-corroborated { background: var(--color-ink); }
+  .stamp.s-unverified { background: var(--color-alert); }
+
+  /* headline + bank line */
+  h1 {
+    font-family:'Inter', sans-serif; font-size:48px; line-height:1.07; font-weight:900; letter-spacing:-0.4px;
+    margin-top:18px; flex:none; overflow-wrap:anywhere;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:4; overflow:hidden;
+  }
+  h1.long { font-size:42px; line-height:1.08; letter-spacing:-0.3px; }
+  .bank { margin-top:10px; font-size:21px; line-height:1.3; color: var(--color-muted); flex:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .bank b { color: var(--color-ink); font-weight:700; }
+
+  /* evidence card */
+  .card { margin-top:16px; background: var(--color-card); border:2px solid var(--color-border); border-radius:14px; padding:13px 24px; flex:none; }
+  .row { display:flex; align-items:flex-start; padding:7px 0; border-bottom:1px solid var(--color-border); }
+  .row:first-child { padding-top:0; }
+  .row:last-child { padding-bottom:0; border-bottom:none; }
+  .tick { width:9px; height:24px; background: var(--color-alert); border-radius:2px; margin:2px 14px 0 0; flex:none; }
+  .ev { flex:1; min-width:0; }
+  .ev-label {
+    font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:22px; line-height:1.22;
+    color: var(--color-accent); word-break:break-all;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:1; overflow:hidden;
+  }
+  .ev-sub {
+    font-size:17px; line-height:1.3; color: var(--color-muted); margin-top:2px; overflow-wrap:anywhere;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden;
+  }
+
+  /* timeline / context boxes */
+  .tl { margin-top:14px; display:flex; gap:14px; align-items:stretch; flex:none; }
+  .tlbox { flex:1 1 0; min-width:0; background: var(--color-card); border:2px solid var(--color-border); border-radius:14px; padding:11px 16px 12px; display:flex; flex-direction:column; }
+  .tlbox .k { flex:none; font-size:14px; line-height:1.3; letter-spacing:1.1px; color: var(--color-dim); text-transform:uppercase; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .tlbox .v { flex:none; font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:24px; line-height:1.22; margin-top:4px; color: var(--color-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .tlbox .n {
+    font-size:16px; line-height:1.3; color: var(--color-muted); margin-top:4px; overflow-wrap:anywhere;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden;
+  }
+
+  /* why it matters + caveat */
+  .why {
+    margin-top:12px; flex:none; font-size:22px; line-height:1.32; font-weight:800; overflow-wrap:anywhere;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden;
+  }
+  .why .why-k { font-size:14px; line-height:1; letter-spacing:1px; color: var(--color-accent); font-weight:900; text-transform:uppercase; margin-right:6px; white-space:nowrap; }
+  .cav {
+    margin-top:10px; flex:none; border-left:4px solid var(--color-alert); padding:1px 0 1px 12px;
+    font-size:16px; line-height:1.32; color: var(--color-muted); overflow-wrap:anywhere;
+    display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden;
+  }
+  .cav .cav-k { font-size:13px; line-height:1; letter-spacing:0.8px; color: var(--color-alert); font-weight:800; text-transform:uppercase; margin-right:4px; white-space:nowrap; }
+
+  /* tags card */
+  .tags { margin-top:12px; flex:none; background: var(--color-card); border:2px solid var(--color-border); border-radius:14px; padding:10px 20px 11px; }
+  .tags .k { font-size:14px; line-height:1.3; letter-spacing:1.1px; color: var(--color-dim); text-transform:uppercase; font-weight:700; }
+  .trow { display:flex; align-items:baseline; margin-top:3px; }
+  .trow .tk { flex:none; max-width:220px; font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:16px; line-height:1.28; letter-spacing:0.4px; text-transform:uppercase; color: var(--color-accent); margin-right:10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .trow .tv { flex:1; min-width:0; font-size:17.5px; line-height:1.28; font-weight:600; color: var(--color-ink); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+  /* ribbon */
+  .ribbon { margin-top:12px; flex:none; background: var(--color-accent); color: var(--color-ground); border-radius:10px; padding:10px 20px; display:flex; align-items:center; justify-content:space-between; gap:14px; }
+  .ribbon .rl { min-width:0; font-size:15px; line-height:1.3; font-weight:900; letter-spacing:0.9px; text-transform:uppercase; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ribbon .ru { flex:0 1 auto; min-width:0; font-family:'IBM Plex Mono', monospace; font-size:21px; line-height:1.3; font-weight:700; letter-spacing:0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; text-align:right; }
+
+  /* footer */
+  .foot { margin-top:auto; flex:none; padding-top:10px; border-top:2px solid var(--color-border); display:flex; justify-content:space-between; align-items:flex-end; gap:18px; }
+  .src { min-width:0; font-size:16px; line-height:1.36; color: var(--color-muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .src b { color: var(--color-ink); }
+  .handle { flex:none; display:flex; flex-direction:column; align-items:flex-end; font-family:'IBM Plex Mono', monospace; font-size:18px; line-height:1.25; font-weight:700; color: var(--color-accent); white-space:nowrap; }
+  .handle .site { font-size:12.5px; line-height:1.3; font-weight:700; letter-spacing:0.2px; color: var(--color-dim); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="change-poster" data-no-timeline data-start="0" data-duration="1" data-width="1080" data-height="1350">
+  <div class="wrap">
+    <div class="mast">
+      <div class="brand">CASHLESSCONSUMER <span>· .bank.in registry</span></div>
+      <div class="stamp {{STAMP_CLASS}}">{{STAMP_TEXT}}</div>
+    </div>
+
+    <h1 class="{{H1_CLASS}}" data-layout-allow-overflow>{{HEADLINE}}</h1>
+    <div class="bank" data-layout-allow-overflow>{{BANK_HTML}}</div>
+
+{{EVIDENCE_BLOCK}}{{TIMELINE_BLOCK}}{{WHY_BLOCK}}{{CAVEATS_BLOCK}}{{TAGS_BLOCK}}{{RIBBON_BLOCK}}
+    <div class="foot">
+      <div class="src" data-layout-allow-overflow>{{FOOTER_SOURCES}}</div>
+      <div class="handle">@cashlessconsumer<span class="site">bankregistry.cashlessconsumer.in</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

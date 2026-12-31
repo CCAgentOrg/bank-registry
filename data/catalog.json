@@ -290,6 +290,28 @@
    "cadence": "after refresh, fact apply, incident watch, and probe sweep (after build_lookup.py, before build_llms.py)",
    "consumer": "quality.html (static Data quality & verification page); data/quality.json is the machine-readable snapshot it embeds",
    "schema": "{schema,snapshot,generated_at,scope,freshness_definitions,probes:{reference_date,files:[{name,probe,unit,measured,denominator,coverage_pct,generated_at,age_days,status,status_class,cadence,vantage,metrics}],sweep,by_category:{probes:{<name>:{scope,denominator,method,mapped,by_category:[{category,banks,covered,coverage_pct}]}}}},datasets:{reference_date,definition,files:[{path,class,producer,cadence,as_of,as_of_field,age_days,status,status_class}]},completeness:{as_of,definition,totals:{banks,with_apex,website_on_record,contact_complete,with_reviewed_facts,full_fact_profile,full_core_profile,missing_required_fact_instances,cin_found,gstin_found,listed_nse_bse},by_category:[...],tiers:{banks,with_apex,website_on_record,contact_complete,with_reviewed_facts,full_fact_profile,full_core_profile}},facts:{as_of,banks_in_scope,banks_with_facts,facts_accepted,holds,rejects,audit_events,log_by_decision,stale,fields:[{field,label,applicable,required,accepted,stale,missing_required,coverage_pct}],by_category,registry_coverage},incidents:{snapshot,updated,window,counts,by_status,by_level,verified,unverified,watch:{count,with_bank,with_incident,by_status,by_kind,by_tier,items:[{id,bank,incident_id,note}]},swept:{updated,total_banks,swept_banks,unswept_banks,findings_total,by_tier,by_date,by_month}},hygiene:{master,review_queue}}"
+  },
+  {
+   "path": "intel/index.json",
+   "class": "derived",
+   "moves": true,
+   "role": "data/intel/index.json (catalog paths are relative to data/): machine index of published change-intel blog posts, newest published_at/date first: slug, id, headline, status, confidence, bank/category, dek, tags, poster path and canonical URL; the public blog itself lives at root intel/ (intel/index.html, intel/<slug>.html, intel/feed.xml)",
+   "source": "data/intel/posts/*.json (published change-intel posts)",
+   "producer": "scripts/build_intel_blog.py",
+   "cadence": "on intel publish (scripts/intel_publish.py) + daily refresh rebuild",
+   "consumer": "intel/index.html, scripts/build_llms.py (llms.txt/sitemap.xml), intel consumers",
+   "schema": "{schema:1,updated,count,posts:[{slug,id,title,headline,status,status_label,confidence,published_at,date,bank,category,dek,tags:[{key,value}],poster,url}]}"
+  },
+  {
+   "path": "intel/posts/*.json",
+   "class": "static",
+   "moves": false,
+   "role": "data/intel/posts/*.json (catalog paths are relative to data/): published change-intel posts, one record per finding after a human approved its rendered poster: poster sha256 and approval record, bank, evidence, timeline, why_it_matters, caveats, tags, ribbon, sources",
+   "source": "cache/change-intel/posters/<id>.json + cache/change-intel/<date>/analyzed.json written by scripts/intel_publish.py only after human poster approval",
+   "producer": "scripts/intel_publish.py",
+   "cadence": "manual/publish — only after a human approves the rendered poster (Telegram `publish <id>`)",
+   "consumer": "scripts/build_intel_blog.py (intel/index.html, intel/<slug>.html, intel/feed.xml, data/intel/index.json)",
+   "schema": "{schema:1,slug,id,date,title,headline,dek,status,status_label,confidence,published_at,bank:{id,name,category,apex},evidence:[{label,text,source_url?}],timeline:[{label,value,note?}],why_it_matters,caveats,tags:[{key,value}],ribbon:{label,value},sources:[{title,url}],poster:{png,sha256,width,height},approval:{poster_approved:true,by:'human',via,approved_at},scan:{date,model?}}"
   }
  ]
 }

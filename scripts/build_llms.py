@@ -4,9 +4,12 @@
 Writes to the repo root (all served by GitHub Pages):
   llms.txt        — concise LLM-friendly map (https://llmstxt.org spec)
   llms-full.txt   — expanded plain-text digest of every headline dataset
-  sitemap.xml     — sitemap for the two public pages
+  sitemap.xml     — sitemap for the public pages, bank/monthly pages and /intel/ posts
 
-Run after build.py / reports.py / build_master.py so numbers match the snapshot.
+Run after build.py / reports.py / build_master.py (and build_intel_blog.py) so numbers and
+intel posts match the snapshot. Intel sources (data/intel/index.json or
+data/intel/posts/*.json) are optional: with none present the intel surfaces degrade to
+the static /intel/ entry point when intel/index.html exists and never fail.
 """
 import json
 import sys
@@ -28,12 +31,75 @@ def load(rel):
     return json.loads(p.read_text())
 
 
+def load_intel_posts():
+    """Return intel posts newest-first: [{slug, url, title, date}].
+
+    Reads data/intel/index.json when present (posts list or slug-keyed map); falls
+    back to data/intel/posts/*.json. Missing/partial intel data yields [] — never
+    raises.
+    """
+    def norm(post, slug_hint=None):
+        if not isinstance(post, dict):
+            return None
+        slug = post.get("slug") or slug_hint
+        if not slug:
+            return None
+        title = post.get("headline") or post.get("title") or str(slug)
+        date = str(post.get("published_at") or post.get("date") or post.get("date_iso") or "")[:10]
+        url = post.get("url") or f"{BASE}/intel/{slug}.html"
+        if isinstance(url, str) and url.startswith("/"):
+            url = BASE + url
+        return {"slug": str(slug), "url": url, "title": str(title), "date": date}
+
+    posts = []
+    idx_path = ROOT / "data/intel/index.json"
+    raw = None
+    if idx_path.exists():
+        try:
+            raw = json.loads(idx_path.read_text())
+        except Exception:  # noqa: BLE001
+            raw = None
+    items = raw.get("posts") if isinstance(raw, dict) else raw
+    if isinstance(items, list):
+        for p in items:
+            n = norm(p)
+            if n:
+                posts.append(n)
+    elif isinstance(items, dict):
+        for k, p in items.items():
+            n = norm(p, k)
+            if n:
+                posts.append(n)
+    if not posts:
+        posts_dir = ROOT / "data/intel/posts"
+        if posts_dir.exists():
+            for p in sorted(posts_dir.glob("*.json")):
+                try:
+                    n = norm(json.loads(p.read_text()), p.stem)
+                except Exception:  # noqa: BLE001
+                    n = None
+                if n:
+                    posts.append(n)
+    seen = set()
+    uniq = []
+    for p in posts:
+        if p["slug"] in seen:
+            continue
+        seen.add(p["slug"])
+        uniq.append(p)
+    uniq.sort(key=lambda p: (p["date"] or "", p["slug"]), reverse=True)
+    return uniq
+
+
 def main():
     stats = load("data/stats.json")
     reports = load("data/reports.json")
     master = load("master/summary.json")
     catalog = load("data/catalog.json")
     inc = load("data/incidents.json") or {}
+    intel_posts = load_intel_posts()
+    intel_index_html = (ROOT / "intel/index.html").exists()
+    intel_index_json = (ROOT / "data/intel/index.json").exists()
     if not stats:
         print("build_llms: data/stats.json missing", file=sys.stderr)
         return 1
@@ -105,6 +171,9 @@ def main():
     A(f"- [About & credits]({BASE}/about.html): who publishes the registry, how it is built, sources, and the support from Jarvislabs (Token Factory inference for the bank-facts and source-watch agents).")
     A(f"- [Regulatory map]({BASE}/regulatory.html): each registry signal mapped to the RBI / CERT-In / SEBI obligation it bears on.")
     A(f"- [Data quality & verification]({BASE}/quality.html): probe coverage and freshness, plus the verification status of reviewed bank facts and the incident ledger, with links to `{BASE}/data/quality.json`.")
+    A(f"- [Change intel]({BASE}/intel/): curated explainer posts on what changed in the .bank.in registry (editorial, evidence-backed, published only after human approval). Feed at `{BASE}/intel/feed.xml`, machine index at `{BASE}/data/intel/index.json`.")
+    for p in intel_posts[:20]:
+        A(f"  - [{p['title']}]({p['url']})" + (f" — {p['date']}" if p["date"] else ""))
     A(f"- [Monthly reports]({BASE}/monthly/): monthly births, deaths and first-seen report pages.")
     A("")
     A("## Datasets (JSON/CSV, same origin)")
@@ -119,6 +188,8 @@ def main():
     A(f"- [data/lookup.json]({BASE}/data/lookup.json): consumer lookup index — active banks with their .bank.in apexes, plain-language trust checks (DMARC, SPF, DKIM, DNSSEC, HTTPS, test hosts, exposed files, web grade), standard contact details (website, email, support numbers), and legal & listing details (CIN, GSTINs, NSE/BSE ticker, ISIN, exchange/SEBI filing links).")
     A(f"- [data/incidents-source.json]({BASE}/data/incidents-source.json): hand-curated seed of bank cyber incidents (breach claims, defacements, extortion listings, bank-confirmed disclosures) with claim status and verification level.")
     A(f"- [data/incidents.json]({BASE}/data/incidents.json): normalised incident index grouped by bank and .bank.in apex, with claim-status labels (a leak-site listing is never treated as proof of breach).")
+    if intel_index_json:
+        A(f"- [data/intel/index.json]({BASE}/data/intel/index.json): change-intel post index (slug, url, title, headline, published_at); per-post source records at `{BASE}/data/intel/posts/<slug>.json`, RSS at `{BASE}/intel/feed.xml`.")
     A(f"- [data/contacts.json]({BASE}/data/contacts.json): bank contact directory — one record per active bank in standard form: website, emails[{{value,label,source}}], phones[{{value,label,source}}], status, fetched_at.")
     A(f"- [data/legal.json]({BASE}/data/legal.json): per-bank legal and listing record — CIN (value or not_applicable/not_found with note), GSTINs on record by state, and for listed banks NSE symbol, BSE scrip code, ISIN and links to NSE/BSE filings and SEBI pages.")
     A(f"- [data/exports/banks.csv]({BASE}/data/exports/banks.csv) · [hosts.csv]({BASE}/data/exports/hosts.csv) · [reports.csv]({BASE}/data/exports/reports.csv) · [summary.csv]({BASE}/data/exports/summary.csv) · [contacts.csv]({BASE}/data/exports/contacts.csv) · [legal.csv]({BASE}/data/exports/legal.csv): flat downloads.")
@@ -263,6 +334,12 @@ def main():
         for f in catalog.get("files", []):
             B(f"  {f['path']} [{f.get('class')}] — {f.get('role')} (producer: {f.get('producer')}; cadence: {f.get('cadence')})")
         B("")
+    if intel_posts:
+        B("CHANGE INTEL (intel/)")
+        B(f"  index: {BASE}/intel/ · feed: {BASE}/intel/feed.xml · machine index: {BASE}/data/intel/index.json")
+        for p in intel_posts:
+            B(f"  {p['date'] or 'undated'} — {p['title']} — {p['url']}")
+        B("")
     B("DEFINITIONS")
     B("  Apex bank: a registered X.bank.in domain.")
     B("  Alive: resolves now or in our probe ledger.")
@@ -345,6 +422,11 @@ __BANK_URLS__
     bank_urls.append(f"  <url><loc>{BASE}/bank/incidents/timeline.html</loc><lastmod>{snap}</lastmod></url>")
     for p in sorted((ROOT / "monthly").glob("2*.html")) if (ROOT / "monthly").exists() else []:
         bank_urls.append(f"  <url><loc>{BASE}/monthly/{p.name}</loc><lastmod>{snap}</lastmod><changefreq>monthly</changefreq></url>")
+    if intel_index_html or intel_posts:
+        latest_intel = max((p["date"] for p in intel_posts if p["date"]), default=snap)
+        bank_urls.append(f"  <url><loc>{BASE}/intel/</loc><lastmod>{latest_intel}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>")
+        for p in intel_posts:
+            bank_urls.append(f"  <url><loc>{p['url']}</loc><lastmod>{p['date'] or snap}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>")
     sm = sm.replace("__BANK_URLS__", "\n".join(bank_urls))
     (ROOT / "sitemap.xml").write_text(sm, encoding="utf-8")
 

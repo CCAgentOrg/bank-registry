@@ -44,10 +44,10 @@ PAGE = """<!doctype html>
 <link rel="stylesheet" href="../assets/kundli.css">
 <link rel="alternate" type="text/markdown" href="{md}">
 </head><body>
-<header class="khead"><a href="../">← bank.in Birth &amp; Death Registry</a><nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a><a href="../quality.html">Data quality</a></nav><span class="snap">Snapshot {snap}</span></header>
+<header class="khead"><a href="../">← bank.in Birth &amp; Death Registry</a><nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a><a href="../quality.html">Data quality</a><a href="../intel/">Intel</a></nav><span class="snap">Snapshot {snap}</span></header>
 <main class="kwrap">
 {body}
-<p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a> · <a href="../about.html">about &amp; credits</a></p>
+<p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a> · <a href="../intel/">intel</a> · <a href="../about.html">about &amp; credits</a></p>
 <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
