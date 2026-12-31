@@ -39569,6 +39569,150 @@
     "verifier-b": "38b023df41c2ba8432b099a00cd94103bab22ba9ff29e8cbad3dc7af0789ec37",
     "review": "c861452bddbee696b28bb027d07c7915e317a5070bab809564d1cff2ec2a68d9"
    }
+  },
+  {
+   "at": "2026-12-31T13:40:57.980503+00:00",
+   "bank_id": "nilgiris-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Re-fetched https://www.dicgc.org.in/insured-banks myself: the co-operative banks list contains the entry 'Nilgiris Central Co-Operative Bank Ltd.,' between 'Nileshwar Co-Op Urban Bank' and 'Niphad Urban Co-Operative Bank'. The only other Nilgiris entry on the page is the separate 'Coonoor Co-Operative Urban Bank Ltd.,,Nilgirisn,Tamil Nadu', so this is the packet's Nilgiris DCCB (identity anchored on IFSC NDCX, TN RCS Nilgris CCB listing and GLEIF name).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-060aa71e",
+    "verifier_a": "verifiera-fe95cca6",
+    "verifier_b": "verifierb-875394b5",
+    "reviewer": "review-c3b9fcad"
+   },
+   "bundle": "2026-12-31-132606-batch",
+   "bundle_hashes": {
+    "scout": "fefc7988313bfcf194fe8c26ae1c678bf1b77fdb61849ee71474adcaa9396871",
+    "verifier-a": "2d89f2e9a741cd61cbd6550793876665cff6dd519df0bf790f80353fb6d4a627",
+    "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
+    "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
+   }
+  },
+  {
+   "at": "2026-12-31T13:40:57.980503+00:00",
+   "bank_id": "nilgiris-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed the year. My own fetch of https://api.gleif.org/api/v1/lei-records/335800UGMCCEPO48QZ88 gives creationDate 1954-05-13T18:30:00Z (= 1954-05-14 IST) for legal name 'THE NILGIRIS DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED' (status ACTIVE, Udhagamandalam address); my fetch of https://cdcc.bank.in/about-us/history-of-the-bank contains the verbatim text 'the formation and inauguration of the Nilgirist District Central Bank by His Exellency Sri. Prakasa, Governor of Madras on 15.05.1954' (the same sentence opens with a 'year 1956' typo, and the preceding paragraph dates CDCC's Nilgiris financing 'till 1954'). Year-level value 1954 is safe; verifier-a's finer 1954-05-14 is an alternative precision, not this decision's value.",
+   "value": "1954",
+   "requested_value": "1954",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-060aa71e",
+    "verifier_a": "verifiera-fe95cca6",
+    "verifier_b": "verifierb-875394b5",
+    "reviewer": "review-c3b9fcad"
+   },
+   "bundle": "2026-12-31-132606-batch",
+   "bundle_hashes": {
+    "scout": "fefc7988313bfcf194fe8c26ae1c678bf1b77fdb61849ee71474adcaa9396871",
+    "verifier-a": "2d89f2e9a741cd61cbd6550793876665cff6dd519df0bf790f80353fb6d4a627",
+    "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
+    "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
+   }
+  },
+  {
+   "at": "2026-12-31T13:40:57.980503+00:00",
+   "bank_id": "nilgiris-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed (verifier-b via 2026-05-14 Wayback snapshots of the bank's own contact/branch pages, since the live legacy site sits behind a bot challenge). My own GLEIF fetch gives legalAddress lines '55, NDCCBANK, COMMERCIAL ROAD,' / 'CHARRING CROSS UTHAGAMAANDALAM,' with city NILGIRIS, region IN-TN, postalCode 643001, i.e. Udhagamandalam in Tamil Nadu, matching the bank's stated Head Office ('Commercial Road, Charing Cross, Udhagamandalam, The Nilgiris-643001').",
+   "value": "Udhagamandalam, Tamil Nadu",
+   "requested_value": "Udhagamandalam, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-060aa71e",
+    "verifier_a": "verifiera-fe95cca6",
+    "verifier_b": "verifierb-875394b5",
+    "reviewer": "review-c3b9fcad"
+   },
+   "bundle": "2026-12-31-132606-batch",
+   "bundle_hashes": {
+    "scout": "fefc7988313bfcf194fe8c26ae1c678bf1b77fdb61849ee71474adcaa9396871",
+    "verifier-a": "2d89f2e9a741cd61cbd6550793876665cff6dd519df0bf790f80353fb6d4a627",
+    "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
+    "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
+   }
+  },
+  {
+   "at": "2026-12-31T13:40:57.980503+00:00",
+   "bank_id": "nilgiris-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My own GLEIF LEI 335800UGMCCEPO48QZ88 fetch returns \"legalName\":{\"name\":\"THE NILGIRIS DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED\",\"language\":\"en\"} (status ACTIVE, legalForm FPZK); the bank's own site uses the shortened 'NILGIRIS DISTRICT CENTRAL COOPERATIVE BANK LTD.' and the DICGC entry the short 'Nilgiris Central Co-Operative Bank Ltd.' form. Same entity across all three anchors.",
+   "value": "The Nilgiris District Central Co-operative Bank Limited",
+   "requested_value": "The Nilgiris District Central Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-060aa71e",
+    "verifier_a": "verifiera-fe95cca6",
+    "verifier_b": "verifierb-875394b5",
+    "reviewer": "review-c3b9fcad"
+   },
+   "bundle": "2026-12-31-132606-batch",
+   "bundle_hashes": {
+    "scout": "fefc7988313bfcf194fe8c26ae1c678bf1b77fdb61849ee71474adcaa9396871",
+    "verifier-a": "2d89f2e9a741cd61cbd6550793876665cff6dd519df0bf790f80353fb6d4a627",
+    "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
+    "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
+   }
+  },
+  {
+   "at": "2026-12-31T13:40:57.980503+00:00",
+   "bank_id": "nilgiris-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My own fetch of https://www.rcs.tn.gov.in/credit_copperative.php (title 'RCS - Office of The Registrar of Cooperative Societies') contains the 'Central Cooperative Banks(CCBs)' section and the district table row '11 / Nilgris / Nilgris / 22 / 22'. GLEIF legalForm FPZK and the DICGC co-operative banks listing point the same way. Enum value 'cooperative' is supported by the source class, not inferred.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-060aa71e",
+    "verifier_a": "verifiera-fe95cca6",
+    "verifier_b": "verifierb-875394b5",
+    "reviewer": "review-c3b9fcad"
+   },
+   "bundle": "2026-12-31-132606-batch",
+   "bundle_hashes": {
+    "scout": "fefc7988313bfcf194fe8c26ae1c678bf1b77fdb61849ee71474adcaa9396871",
+    "verifier-a": "2d89f2e9a741cd61cbd6550793876665cff6dd519df0bf790f80353fb6d4a627",
+    "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
+    "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
+   }
+  },
+  {
+   "at": "2026-12-31T13:40:57.980503+00:00",
+   "bank_id": "nilgiris-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My own fetch of the Tamil Nadu RCS Cooperative Credit Structure page (rcs.tn.gov.in/credit_copperative.php, page title 'RCS - Office of The Registrar of Cooperative Societies') lists Nilgris among the state's 23 Central Cooperative Banks, establishing the bank sits on the Tamil Nadu Registrar of Co-operative Societies register. No registration number was found by anyone in the bundle, so only the authority field is claimed here.",
+   "value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-060aa71e",
+    "verifier_a": "verifiera-fe95cca6",
+    "verifier_b": "verifierb-875394b5",
+    "reviewer": "review-c3b9fcad"
+   },
+   "bundle": "2026-12-31-132606-batch",
+   "bundle_hashes": {
+    "scout": "fefc7988313bfcf194fe8c26ae1c678bf1b77fdb61849ee71474adcaa9396871",
+    "verifier-a": "2d89f2e9a741cd61cbd6550793876665cff6dd519df0bf790f80353fb6d4a627",
+    "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
+    "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
+   }
   }
  ]
 }
