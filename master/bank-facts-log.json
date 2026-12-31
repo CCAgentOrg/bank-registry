@@ -46261,6 +46261,204 @@
     "verifier-b": "10de34e2d864aa2706e595278813c3fc242ca889b5d7865b28bc177e30af4433",
     "review": "13ea1775846d1e47ebe10c258ab989b20b8282d3c05129832c0933834d955b11"
    }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.dicgc.org.in/insured-banks directly and it lists 'Kerala State Co-Operative Bank Ltd' among insured banks; the bank's own https://kerala.bank.in/insurance_deposits.php states 'DEPOSIT INSURANCE COVERAGE UP TO 5 LAKHS THROUGH DEPOSIT INSURANCE AND CREDIT GUARANTEE CORPORATION (DICGC)'. Scout's quoted sentence is a paraphrase, but the substance (DICGC cover of Rs 5 lakh) and the exact DICGC register entry support the boolean true. Identity tied by the packet apex kerala.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://kerala.bank.in/headoffice.php: 'Kerala State Co-operative Bank was started as Trivandrum Central Co-operative Bank on 1915 November 23. On 1916 January 18 official functioning was started.' https://kerala.bank.in/history.php ('registered in the year 1915') is consistent; the exact date is the registration date, so YYYY-MM-DD precision is supported.",
+   "value": "1915-11-23",
+   "requested_value": "1915-11-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://kerala.bank.in/history.php: 'registered in the year 1915 as the \"Trivandrum Central Co-operative Bank\"' and 'In 1943, it was converted into the Travancore Central Co-operative Bank'. 'Kerala Bank' is the current brand (2019/2020), not a former name.",
+   "value": [
+    "Trivandrum Central Co-operative Bank",
+    "Travancore Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "Trivandrum Central Co-operative Bank",
+    "Travancore Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://kerala.bank.in/headoffice.php address block: 'Head Office, COBANK Towers ... Palayam, Thiruvananthapuram, Pin - 695 033, Thiruvananthapuram District Kerala State'. City and state match the claimed value.",
+   "value": "Thiruvananthapuram, Kerala",
+   "requested_value": "Thiruvananthapuram, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://kerala.bank.in/history.php: 'it became \"The Kerala State Co-operative Bank Ltd.\"', and the site footer on fetched pages reads 'KERALA STATE CO-OPERATIVE BANK LTD (KERALA BANK)'. Verifier A noted Scout's balance-sheet PDF source was not text-extractable, but the history page is direct support.",
+   "value": "The Kerala State Co-operative Bank Ltd",
+   "requested_value": "The Kerala State Co-operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://kerala.bank.in/keypersonnel.php: 'Sri. JORTY M. CHACKO Chief Executive Officer, Kerala State Co-operative Bank (Kerala Bank), Head Office, CoBank Towers...'. Office-holder is the CEO; no other personal details recorded.",
+   "value": "Jorty M. Chacko",
+   "requested_value": "Jorty M. Chacko",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://kerala.bank.in/history.php: 'This Bank is a financing bank as defined in the Kerala Co-operative Societies Act, 1969 and is a Co-operative Society which has only other Co-operative Societies as its members.' Matches the schema enum value cooperative for an apex state co-operative bank.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
+  },
+  {
+   "at": "2026-12-31T20:17:53.673345+00:00",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Scout's audit-manual PDF source now returns HTTP 404 (I re-checked: 404), so that quote is no longer verifiable, but the bank's own fetched https://kerala.bank.in/history.php documents the Registrar of Co-operative Societies approving member co-operative banks and issuing the s.14A Kerala Co-operative Societies Act amalgamation order for this bank, which supports the Kerala Registrar of Co-operative Societies as the registering/controlling authority for this registered co-operative society.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44790baa",
+    "verifier_a": "verifiera-5178a91c",
+    "verifier_b": "verifierb-a432355f",
+    "reviewer": "review-8716f5c8"
+   },
+   "bundle": "2026-12-31-201312-batch",
+   "bundle_hashes": {
+    "scout": "2719895a4167ac8069c68d0c30777642b5ed3b9f2e86af1748a0b94326003574",
+    "verifier-a": "6399b34b40df3662cff2b1046016622f242f40cdff9d7061d0125d1b845f7ec7",
+    "verifier-b": "dccd090cf792fa465d858285d924524267e07f04d2e7c1ed35797b4752f47d1e",
+    "review": "bab96f32d27af8acb5a26a40792e5c123457055f817773bbe5f0180b0ced94f4"
+   }
   }
  ]
 }
