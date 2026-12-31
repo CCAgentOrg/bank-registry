@@ -34255,6 +34255,150 @@
     "verifier-b": "7eb310971f04ce0f1df764129db2f851e9334397562d03d1fb5d8be6ef4343c9",
     "review": "3e790a0de3d1ede003cdea2a9843622e36f7899adced8242fe37cc4d4516a5e3"
    }
+  },
+  {
+   "at": "2026-12-31T05:09:56.861119+00:00",
+   "bank_id": "kanara-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the DICGC List of Insured Banks page directly and found 'Kanara District Central Co-Op Bank Ltd' in the list; the bank's own homepage footer carries the DICGC Assurance block ('The Kanara DCC Bank Ltd, is Registered With DICGC'). Identity tied by packet apex kanaradcc.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4dd5620d",
+    "verifier_a": "verifiera-14b6c77a",
+    "verifier_b": "verifierb-72e5985b",
+    "reviewer": "review-b52b5453"
+   },
+   "bundle": "2026-12-31-050147-batch",
+   "bundle_hashes": {
+    "scout": "0b9457850e788d44cb68f46d193aa68850cb9f616fb734926a4dd88cc3441780",
+    "verifier-a": "be0522083ca0d3b330af8dd963aa6063bbc9107ad87d6947edbc6d2d69c8b1ea",
+    "verifier-b": "5a7099c5c706bb384a3a971b544dafd96a0554b37965c709da796bf123db4b70",
+    "review": "84d45c2d8ce2497a0beb5dc09e7c69b685c281e225543e9d96a1f5fd2061af42"
+   }
+  },
+  {
+   "at": "2026-12-31T05:09:56.861119+00:00",
+   "bank_id": "kanara-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kanaradcc.bank.in/about and the Kannada history text records registration on 14-06-1920 ('ದಿನಾಂಕಃ 14-06-1920 ರಂದು ... ನೋಂದಣಿ ಮಾಡಲಾಯಿತು'); the GLEIF LEI 335800KSANWDG6DSSS39 record I fetched directly gives creationDate 1920-06-13T18:30:00Z, which is 14 June 1920 IST, and is tied to this bank via registeredAs 29AAAAT7777J1ZQ matching the site GST No.",
+   "value": "1920-06-14",
+   "requested_value": "1920-06-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4dd5620d",
+    "verifier_a": "verifiera-14b6c77a",
+    "verifier_b": "verifierb-72e5985b",
+    "reviewer": "review-b52b5453"
+   },
+   "bundle": "2026-12-31-050147-batch",
+   "bundle_hashes": {
+    "scout": "0b9457850e788d44cb68f46d193aa68850cb9f616fb734926a4dd88cc3441780",
+    "verifier-a": "be0522083ca0d3b330af8dd963aa6063bbc9107ad87d6947edbc6d2d69c8b1ea",
+    "verifier-b": "5a7099c5c706bb384a3a971b544dafd96a0554b37965c709da796bf123db4b70",
+    "review": "84d45c2d8ce2497a0beb5dc09e7c69b685c281e225543e9d96a1f5fd2061af42"
+   }
+  },
+  {
+   "at": "2026-12-31T05:09:56.861119+00:00",
+   "bank_id": "kanara-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The official homepage footer I fetched states 'Head Office - New Market yard, Sirsi - Uttara Kannara - Karnataka (581402)'; GLEIF legal/headquarters address confirms Uttara Kannada, IN-KA, 581402, TSS ROAD, NEW MARKET YARD.",
+   "value": "Sirsi, Karnataka",
+   "requested_value": "Sirsi, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4dd5620d",
+    "verifier_a": "verifiera-14b6c77a",
+    "verifier_b": "verifierb-72e5985b",
+    "reviewer": "review-b52b5453"
+   },
+   "bundle": "2026-12-31-050147-batch",
+   "bundle_hashes": {
+    "scout": "0b9457850e788d44cb68f46d193aa68850cb9f616fb734926a4dd88cc3441780",
+    "verifier-a": "be0522083ca0d3b330af8dd963aa6063bbc9107ad87d6947edbc6d2d69c8b1ea",
+    "verifier-b": "5a7099c5c706bb384a3a971b544dafd96a0554b37965c709da796bf123db4b70",
+    "review": "84d45c2d8ce2497a0beb5dc09e7c69b685c281e225543e9d96a1f5fd2061af42"
+   }
+  },
+  {
+   "at": "2026-12-31T05:09:56.861119+00:00",
+   "bank_id": "kanara-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The GLEIF LEI record I fetched directly shows legalName 'THE KANARA DISTRICT CENTRAL COOPERATIVE BANK LIMITED' with otherNames empty, registeredAs 29AAAAT7777J1ZQ (matching the bank's own site footer GST No.) and Sirsi 581402 address; matches packet alias.",
+   "value": "THE KANARA DISTRICT CENTRAL COOPERATIVE BANK LIMITED",
+   "requested_value": "THE KANARA DISTRICT CENTRAL COOPERATIVE BANK LIMITED",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4dd5620d",
+    "verifier_a": "verifiera-14b6c77a",
+    "verifier_b": "verifierb-72e5985b",
+    "reviewer": "review-b52b5453"
+   },
+   "bundle": "2026-12-31-050147-batch",
+   "bundle_hashes": {
+    "scout": "0b9457850e788d44cb68f46d193aa68850cb9f616fb734926a4dd88cc3441780",
+    "verifier-a": "be0522083ca0d3b330af8dd963aa6063bbc9107ad87d6947edbc6d2d69c8b1ea",
+    "verifier-b": "5a7099c5c706bb384a3a971b544dafd96a0554b37965c709da796bf123db4b70",
+    "review": "84d45c2d8ce2497a0beb5dc09e7c69b685c281e225543e9d96a1f5fd2061af42"
+   }
+  },
+  {
+   "at": "2026-12-31T05:09:56.861119+00:00",
+   "bank_id": "kanara-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Official About page describes a co-operative institution founded on self-help and mutual co-operation; GLEIF legalForm code FPZK (co-operative) and the DICGC listing as a District Central Co-op Bank corroborate; category dccb in packet.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4dd5620d",
+    "verifier_a": "verifiera-14b6c77a",
+    "verifier_b": "verifierb-72e5985b",
+    "reviewer": "review-b52b5453"
+   },
+   "bundle": "2026-12-31-050147-batch",
+   "bundle_hashes": {
+    "scout": "0b9457850e788d44cb68f46d193aa68850cb9f616fb734926a4dd88cc3441780",
+    "verifier-a": "be0522083ca0d3b330af8dd963aa6063bbc9107ad87d6947edbc6d2d69c8b1ea",
+    "verifier-b": "5a7099c5c706bb384a3a971b544dafd96a0554b37965c709da796bf123db4b70",
+    "review": "84d45c2d8ce2497a0beb5dc09e7c69b685c281e225543e9d96a1f5fd2061af42"
+   }
+  },
+  {
+   "at": "2026-12-31T05:09:56.861119+00:00",
+   "bank_id": "kanara-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The official homepage footer I fetched states 'Registration No. 2693/ 1920' (alongside RBI License No. RPCD.KAR.46-C dated 07-11-1989 and GST No. 29AAAAT7777J1ZQ); value normalised only by removing the stray space.",
+   "value": "2693/1920",
+   "requested_value": "2693/1920",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4dd5620d",
+    "verifier_a": "verifiera-14b6c77a",
+    "verifier_b": "verifierb-72e5985b",
+    "reviewer": "review-b52b5453"
+   },
+   "bundle": "2026-12-31-050147-batch",
+   "bundle_hashes": {
+    "scout": "0b9457850e788d44cb68f46d193aa68850cb9f616fb734926a4dd88cc3441780",
+    "verifier-a": "be0522083ca0d3b330af8dd963aa6063bbc9107ad87d6947edbc6d2d69c8b1ea",
+    "verifier-b": "5a7099c5c706bb384a3a971b544dafd96a0554b37965c709da796bf123db4b70",
+    "review": "84d45c2d8ce2497a0beb5dc09e7c69b685c281e225543e9d96a1f5fd2061af42"
+   }
   }
  ]
 }
