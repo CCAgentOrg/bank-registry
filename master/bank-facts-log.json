@@ -45997,6 +45997,126 @@
     "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
     "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
    }
+  },
+  {
+   "at": "2026-12-31T19:50:28.723225+00:00",
+   "bank_id": "the-burdwan-central-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched burdwanccb.bank.in/about-us.html and the legacy bank-profile page myself: the heading reads 'The Burdwan Central Co-operative Bank Ltd.' and the DICGC insured-banks list (fetched directly, 2026-12-31) carries 'Burdwan Central Co-Operative Bank Ltd.,'. Identity tied by packet name, dccb category and IFSC prefix BUCB. Both verifiers confirmed with identity_ok true.",
+   "value": "The Burdwan Central Co-operative Bank Ltd.",
+   "requested_value": "The Burdwan Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dbb09746",
+    "verifier_a": "verifiera-410626e4",
+    "verifier_b": "verifierb-2375898a",
+    "reviewer": "review-8504deab"
+   },
+   "bundle": "2026-12-31-192715-batch",
+   "bundle_hashes": {
+    "scout": "f847767f992359516b6e0475cf84f29d54135207d4f8faa00df469d5ba57daed",
+    "verifier-a": "a0fd576d28bf51bf558d875c1d5abac7157e4714afa3633e5a3d213eecef95de",
+    "verifier-b": "0e3b218cde87b2f94a87ad58e5cdc79083d98d82f028260befb3de93033d18d5",
+    "review": "ac294d49cc2d9a18060a43fc5d1e29bb2f2e7503da858673bd0d59fdd025ef57"
+   }
+  },
+  {
+   "at": "2026-12-31T19:50:28.723225+00:00",
+   "bank_id": "the-burdwan-central-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of about-us.html shows 'It was established on the 26th January, 1917 with a paid up share capital of just Rs. 8000/-' and bank-profile.php shows the same date. The 25-01-1917 figure on the branch table is the Burdwan Main branch establishment date, not the bank's; no contradiction of the claimed value. Both verifiers confirmed.",
+   "value": "1917-01-26",
+   "requested_value": "1917-01-26",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dbb09746",
+    "verifier_a": "verifiera-410626e4",
+    "verifier_b": "verifierb-2375898a",
+    "reviewer": "review-8504deab"
+   },
+   "bundle": "2026-12-31-192715-batch",
+   "bundle_hashes": {
+    "scout": "f847767f992359516b6e0475cf84f29d54135207d4f8faa00df469d5ba57daed",
+    "verifier-a": "a0fd576d28bf51bf558d875c1d5abac7157e4714afa3633e5a3d213eecef95de",
+    "verifier-b": "0e3b218cde87b2f94a87ad58e5cdc79083d98d82f028260befb3de93033d18d5",
+    "review": "ac294d49cc2d9a18060a43fc5d1e29bb2f2e7503da858673bd0d59fdd025ef57"
+   }
+  },
+  {
+   "at": "2026-12-31T19:50:28.723225+00:00",
+   "bank_id": "the-burdwan-central-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Legacy head-office page I fetched lists 'Address : 64, G.T.Road, P.O. & Dist.- Burdwan, PIN Code - 713101' under the Head Office heading; the about-us page places the bank in Burdwan, West Bengal (Bengali banner name, Governor of West Bengal references). Both verifiers confirmed, Verifier B also citing the WBSCC central co-operative banks list.",
+   "value": "Burdwan, West Bengal",
+   "requested_value": "Burdwan, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dbb09746",
+    "verifier_a": "verifiera-410626e4",
+    "verifier_b": "verifierb-2375898a",
+    "reviewer": "review-8504deab"
+   },
+   "bundle": "2026-12-31-192715-batch",
+   "bundle_hashes": {
+    "scout": "f847767f992359516b6e0475cf84f29d54135207d4f8faa00df469d5ba57daed",
+    "verifier-a": "a0fd576d28bf51bf558d875c1d5abac7157e4714afa3633e5a3d213eecef95de",
+    "verifier-b": "0e3b218cde87b2f94a87ad58e5cdc79083d98d82f028260befb3de93033d18d5",
+    "review": "ac294d49cc2d9a18060a43fc5d1e29bb2f2e7503da858673bd0d59fdd025ef57"
+   }
+  },
+  {
+   "at": "2026-12-31T19:50:28.723225+00:00",
+   "bank_id": "the-burdwan-central-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-us.html describes a District Central Co-operative Bank issuing A/B/C class shares (government holdings, affiliated societies, nominal members) with voting rights to B class shareholders, and bank-profile.php describes founding membership of 17 Primary Agriculture Credit Societies. Category dccb in the packet. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dbb09746",
+    "verifier_a": "verifiera-410626e4",
+    "verifier_b": "verifierb-2375898a",
+    "reviewer": "review-8504deab"
+   },
+   "bundle": "2026-12-31-192715-batch",
+   "bundle_hashes": {
+    "scout": "f847767f992359516b6e0475cf84f29d54135207d4f8faa00df469d5ba57daed",
+    "verifier-a": "a0fd576d28bf51bf558d875c1d5abac7157e4714afa3633e5a3d213eecef95de",
+    "verifier-b": "0e3b218cde87b2f94a87ad58e5cdc79083d98d82f028260befb3de93033d18d5",
+    "review": "ac294d49cc2d9a18060a43fc5d1e29bb2f2e7503da858673bd0d59fdd025ef57"
+   }
+  },
+  {
+   "at": "2026-12-31T19:50:28.723225+00:00",
+   "bank_id": "the-burdwan-central-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC 'List of Insured Banks' page directly on 2026-12-31 and found the entry 'Burdwan Central Co-Operative Bank Ltd.,' in the B section; the bank's about-us footer also states 'BCCB registered with DICGC'. Both verifiers confirmed against the same register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dbb09746",
+    "verifier_a": "verifiera-410626e4",
+    "verifier_b": "verifierb-2375898a",
+    "reviewer": "review-8504deab"
+   },
+   "bundle": "2026-12-31-192715-batch",
+   "bundle_hashes": {
+    "scout": "f847767f992359516b6e0475cf84f29d54135207d4f8faa00df469d5ba57daed",
+    "verifier-a": "a0fd576d28bf51bf558d875c1d5abac7157e4714afa3633e5a3d213eecef95de",
+    "verifier-b": "0e3b218cde87b2f94a87ad58e5cdc79083d98d82f028260befb3de93033d18d5",
+    "review": "ac294d49cc2d9a18060a43fc5d1e29bb2f2e7503da858673bd0d59fdd025ef57"
+   }
   }
  ]
 }
