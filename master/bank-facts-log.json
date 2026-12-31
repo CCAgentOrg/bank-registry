@@ -35053,6 +35053,174 @@
     "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
     "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
    }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied: the packet apex kodagudccbank.bank.in serves the official site of THE KODAGU DISTRICT COOPERATIVE CENTRAL BANK. Fetched the homepage myself; its footer states verbatim that the bank 'is registered with DICGC' and links dicgc.org.in. Both verifiers confirmed; Verifier A also cites the DICGC List of Insured Banks entry 'Kodagu District Co-Op Central Bank Ltd'. No rejections.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched both kodagudccbank.bank.in/aboutus.html and the homepage; both carry the sentence 'The Bank was originally registered on 28th June 1921 and started working from 1st Febuary 1922.' The schema allows YYYY-MM-DD when the exact date is published. Both verifiers confirmed the same date; no rejections.",
+   "value": "1921-06-28",
+   "requested_value": "1921-06-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched contact_us.html: 'The Kodagu District Co-Operative Central Bank Ltd. General Thimaiah Circle,Madikeri.' The bank is a Kodagu district co-operative bank in Karnataka (Kodagu district Co-operation Department page, Madikeri, fetched). City and state both supported; both verifiers confirmed; no rejections.",
+   "value": "Madikeri, Karnataka",
+   "requested_value": "Madikeri, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched contact_us.html, which prints the name as 'The Kodagu District Co-Operative Central Bank Ltd.' — the only difference from the Scout value is capitalisation of 'Co-Operative'; the truncated form matches the packet name/alias and DICGC listing. Both verifiers confirmed; no rejections.",
+   "value": "The Kodagu District Co-operative Central Bank Ltd.",
+   "requested_value": "The Kodagu District Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched management.html myself: under the heading 'CHIEF EXECUTIVE OFFICER' the page lists 'SHRI. M K BELLIAPPA'. The field definition covers the chief executive, so the designation is in scope. Both verifiers confirmed with identity_ok and neither rejected. The NAFSCOB directory item naming H. D. Ravikumar as Managing Director was never fetched by either verifier and is a lead only; a fresh bundle should recheck this office-holder at TTL expiry (note: the Kodagu district Co-operation Department page currently lists Ravikumar H.D as Assistant Registrar, which suggests the directory entry may be stale or a namesake).",
+   "value": "M K Belliappa",
+   "requested_value": "M K Belliappa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched aboutus.html: the bank 'began with 45 Co-operative societies and 16 individual members with a paid up share capital of Rs.4400.00' and today has '286 Co-operative member societies'; packet category is dccb. Member-owned co-operative bank; enum 'cooperative'. Both verifiers confirmed; no rejections.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
+  },
+  {
+   "at": "2026-12-31T07:16:27.540198+00:00",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kodagu.nic.in Department of Co-operation page: its regulatory functions include 'To organize and register various types of cooperative societies' and it implements the 'Karnataka Co-operative Societies Act, 1959 and Rules, 1960', with a Deputy Registrar of Co-operative Societies for Kodagu District, Madikeri. The bank's own management.html seats a 'DIRECTOR – In charge DEPUTY REGISTRAR OF COOP SOCIETIES' (Assistant Registrar of Coop Societies) as a State Government director. Support is convergent rather than a verbatim registration certificate, but it names the Karnataka Registrar as the registering authority for this Kodagu DCCB; both verifiers confirmed the same value and neither rejected.",
+   "value": "Registrar of Co-operative Societies, Karnataka",
+   "requested_value": "Registrar of Co-operative Societies, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b2913756",
+    "verifier_a": "verifiera-e74b7dc3",
+    "verifier_b": "verifierb-e46f0322",
+    "reviewer": "review-ffae568b"
+   },
+   "bundle": "2026-12-31-070827-batch",
+   "bundle_hashes": {
+    "scout": "adbd8e999fa52288c6c7f5b9e77a92212ceb5a6dd2162006edea648193fdde9e",
+    "verifier-a": "14eb39bbbfd931bcb1ca21cf91a87fc80353f85d932f0a40d6928dafc5c40a45",
+    "verifier-b": "6ee840b52cc1a84fb5d23e8bf88e16edbd4eb64eba437f073847a57c51f6fff1",
+    "review": "371b373d8817e49c1b99f42da763de63a6592a956cca7d847d4f47a89a5bed3c"
+   }
   }
  ]
 }
