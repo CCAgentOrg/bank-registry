@@ -32211,6 +32211,174 @@
     "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
     "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
    }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked https://api.gleif.org/api/v1/lei-records/335800IK3RKPYX6RII80 myself: legalName.name = 'JILA SAHAKARI KENDRIYA BANK MARYADIT, SATNA', legal/HQ address 'SAHKAR BHAVAN, FIRST FLOOR, NEAR KHAJURAHO HOTAL, STATION ROAD', SATNA, IN-MP, 485001, validatedAs 'LICENSE NO. RPCD.53 /2011-12'. Fetched https://dccbsatna.bank.in/ myself: banner 'जिला सहकारी केन्द्रीय बैंक मर्यादित,सतना(म.प्र) (पंजीयन क्र. 56 दिनांक 16-11-1959)' and 'RBI क्रं. ग्राआऋवि. 53/2011-12'. The Scout value is the title-cased English rendering of that Hindi legal name and matches GLEIF exactly; identity tied to apex dccbsatna.bank.in and licence RPCD.53/2011-12. Both verifiers confirm with the same value; no reject or abstain.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Satna",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Satna",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbsatna.bank.in/contact myself: 'जिला सहकारी केन्द्रीय बैंक मर्यादित, होटल खजुराहो के पास, सहकार भवन, सतना (म.प्र.) 485001'. GLEIF LEI record fetched this run gives headquartersAddress city SATNA, region IN-MP, country IN, postalCode 485001. Both verifiers confirm the same value; no disagreement.",
+   "value": "Satna, Madhya Pradesh",
+   "requested_value": "Satna, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run states 'जिला सहकारी केंद्रीय बैंक मर्यादित, सतना की स्थापना 16 नवम्बर 1959 को हुई थी जिसका पंजीयन क्र. 56 है।' and the banner prints '(पंजीयन क्र. 56 दिनांक 16-11-1959)'. GLEIF creationDate fetched this run is 1959-11-15T18:30:00Z, which is 16 November 1959 IST. Both verifiers confirm the same date; the two sources agree.",
+   "value": "1959-11-16",
+   "requested_value": "1959-11-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run prints '(पंजीयन क्र. 56 दिनांक 16-11-1959)' and the body text '...स्थापना 16 नवम्बर 1959 को हुई थी जिसका पंजीयन क्र. 56 है।' This is the co-operative society registration number, distinct from the RBI banking licence 'ग्राआऋवि. 53/2011-12 दिनांक 01 फरवरी 2012' (GLEIF registeredAs 'LICENSE NO. RPCD.53 /2011-12') printed on the same banner. Both verifiers confirm '56' and neither confused it with the licence number.",
+   "value": "56",
+   "requested_value": "56",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Patrika report (1 Mar 2019) myself: the bank's संचालक मंडल was declared vacant 'म.प्र. सहकारी सोसायटी अधिनियम के तहत... कोरम के अभाव में प्रविरत माना गया है', and 'संयुक्त रजिस्ट्रार सहकारी सोसायटी रीवा संभाग जगदीश कनोज ने जिला सहकारी केन्द्रीय बैंक सतना को बोर्ड को भंग करते हुए... उप रजिस्ट्रार सहकारी सोसायटी सतना नरेश सिन्हा को प्रशासक नियुक्त कर दिया है'. Together with the bank's own registration no. 56 under the M.P. Co-operative Societies Act on its homepage, this supports the MP Registrar of Co-operative Societies as the registering/oversight authority for this society. Both verifiers confirmed the same value. Caveat recorded: the citation is press (the registrar's own department page, cooperatives.mp.gov.in, was unreachable in all three runs); I also could not reach a primary registrar page this run, so the basis is a supported inference of the statutory authority, not a quoted registrar register entry.",
+   "value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run describes a registered co-operative society ('मर्यादित', पंजीयन क्र. 56, established 1959, 'समय-समय पर निर्वाचित संचालक मंडल द्वारा नीतिगत निर्णय') operating as a district central co-operative bank with a share-capital/board structure; packet category is dccb. DICGC list entry 'Jila Sah. Kendriya Bank Maryadit., Satna,' confirms the co-operative society form. Matches schema enum 'cooperative'. Both verifiers confirm; the 2019 board dissolution is a governance event, not a change of ownership form.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
+  },
+  {
+   "at": "2026-12-31T00:09:32.549434+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-satna",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks myself; the page states 'This List has been updated as on December 21, 2026' and the J block of the 'List of Insured Banks' contains 'Jila Sah. Kendriya Bank Maryadit., Satna,' immediately alongside the Madhya Pradesh DCCB entries Damoh, Dewas, Guna, Khandwa, Mandla, Panna, Rajgarh, Sehore, Vidisha. Both verifiers confirm the same value; the similarly named Satna urban co-op is a different entity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2df2d188",
+    "verifier_a": "verifiera-57ced527",
+    "verifier_b": "verifierb-bd17a7ad",
+    "reviewer": "review-da4d30c6"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "55f17137bb4add9a315c1ebf25d6956c3b2a023fbc55e078ad780842e06064a6",
+    "verifier-a": "71879a36e3db73fd0916117e2f2a25d1b5e13cfb3b03568dbad0b67b7c6246b6",
+    "verifier-b": "c8d50d34b4f130745e9ba8cb930158fa0fe3223d5a9579512f608bfb0638a0ec",
+    "review": "b67f02ef651e2b70457f7f1d3f11ec8e638bb6c520bc1c2a46f3039bcb4b7c8b"
+   }
   }
  ]
 }
