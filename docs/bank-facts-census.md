@@ -1,6 +1,6 @@
 # Bank profile facts — census
 
-Generated from the local registry on **2026-12-30** by `python3 scripts/fact_ops.py census`. Do not hand-edit.
+Generated from the local registry on **2026-12-31** by `python3 scripts/fact_ops.py census`. Do not hand-edit.
 
 The profile-facts store supplements the existing contact and legal stores; it does not duplicate them.
 
@@ -14,27 +14,27 @@ The profile-facts store supplements the existing contact and legal stores; it do
 
 ## Reviewed profile facts
 
-- Canonical facts accepted: **1289** across **181** banks.
+- Canonical facts accepted: **1296** across **182** banks.
 - Facts past their review date (stale): **0**.
 
 | Field | Required banks | Accepted | Stale | Missing required | Coverage |
 |---|---:|---:|---:|---:|---:|
-| Legal name (`legal_name`) | 1607 | 181 | 0 | 1426 | 11.3% |
-| Established (`established`) | 1607 | 168 | 0 | 1439 | 10.5% |
-| Headquarters (`headquarters`) | 1607 | 181 | 0 | 1426 | 11.3% |
-| Ownership (`ownership`) | 1607 | 181 | 0 | 1426 | 11.3% |
+| Legal name (`legal_name`) | 1607 | 182 | 0 | 1425 | 11.3% |
+| Established (`established`) | 1607 | 169 | 0 | 1438 | 10.5% |
+| Headquarters (`headquarters`) | 1607 | 182 | 0 | 1425 | 11.3% |
+| Ownership (`ownership`) | 1607 | 182 | 0 | 1425 | 11.3% |
 | Parent / sponsor (`parent_or_sponsor`) | 72 | 68 | 0 | 24 | 4.2% |
 | MD / CEO (`md_ceo`) | 1607 | 158 | 0 | 1449 | 9.8% |
-| Registration number (`registration_number`) | 1483 | 29 | 0 | 1454 | 2.0% |
-| Registration authority (`registration_authority`) | 1483 | 66 | 0 | 1417 | 4.5% |
-| DICGC insured (`dicgc_insured`) | 1607 | 180 | 0 | 1427 | 11.2% |
+| Registration number (`registration_number`) | 1483 | 30 | 0 | 1453 | 2.0% |
+| Registration authority (`registration_authority`) | 1483 | 67 | 0 | 1416 | 4.5% |
+| DICGC insured (`dicgc_insured`) | 1607 | 181 | 0 | 1426 | 11.3% |
 | Former names (`former_names`) | 0 | 77 | 0 | 0 | 4.8% |
 
 ## By category
 
 | Category | Banks | Missing required field-instances | Accepted | Stale |
 |---|---:|---:|---:|---:|
-| dccb | 332 | 2061 | 613 | 0 |
+| dccb | 332 | 2054 | 620 | 0 |
 | foreign | 44 | 40 | 297 | 0 |
 | lab | 2 | 0 | 12 | 0 |
 | pb | 5 | 6 | 30 | 0 |

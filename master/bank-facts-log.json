@@ -32043,6 +32043,174 @@
     "verifier-b": "e46f9f88fa91a99e0972c625916233455024e458793f2431cd053ae4f5795327",
     "review": "1a6979bd55d84d99375b6c3084ed751b4623ede9efd83ece5f619911fc91553a"
    }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by apex dccbpanna.bank.in, IFSC prefix JPAX and Panna district. I fetched dicgc.org.in/insured-banks (updated 21 December 2026) and confirmed the single Panna entry 'Jila Sah. Kendriya Bank Maryadit., Panna,'; the bank's own homepage renders 'जिला सहकारी केन्द्रीय बैंक मर्यादित,पन्ना (म.प्र)' and its privacy policy the English 'District Cooperative Central Bank Limited, Panna (M.P.)'. The claimed value is the faithful expansion of the bilingual official name; both verifiers confirmed the same value.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Panna",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Panna",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbpanna.bank.in/contact, which gives 'जिला सहकारी केन्द्रीय बैंक मर्यादित, कालेज रोड, पन्ना - 488001', and the homepage states 'जिला मुख्यालय पन्ना में'; the privacy policy also gives College Road, Panna (M.P.) 488001. Panna is in Madhya Pradesh. Both verifiers confirmed the same value.",
+   "value": "Panna, Madhya Pradesh",
+   "requested_value": "Panna, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbpanna.bank.in/ and read the homepage header 'PNA/H.O./86 Date 30.03.1962' and the narrative 'स्थापना 30.03.1962 को हुई थी'; the privacy policy repeats 'Establishment - Date 30.03.1962'. Exact date is published, so YYYY-MM-DD is appropriate. Both verifiers confirmed the same value.",
+   "value": "1962-03-30",
+   "requested_value": "1962-03-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dccbpanna.bank.in/ ('जिसका पंजीयन क्र.PNA/H.O./86 है' and the header 'PNA/H.O./86 Date 30.03.1962') and the privacy policy ('Registration No.-PNA/H.O./86'). Two pages of the bank's own site agree; both verifiers confirmed the same value.",
+   "value": "PNA/H.O./86",
+   "requested_value": "PNA/H.O./86",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the M.P. High Court judgment (Writ Appeal No. 1065 of 2011, Sanjay Nagayach v. State of M.P.): it identifies the 'District Cooperative Central Bank Ltd., Panna (Madhya Pradesh)' and records supersession by the Joint Registrar, Cooperative Societies, Sagar Division, M.P. under Section 53 of the M.P. Cooperative Societies Act 1960, quoting Section 53(1) as a power of 'the Registrar (Cooperative Societies)'. Together with the state-format registration number PNA/H.O./86 on the bank's own site, this supports the state Registrar of Cooperative Societies, Madhya Pradesh as the registering authority for this society. Both verifiers confirmed the same value; note the caveat that the authority is established by the statute rather than a verbatim 'registered by' sentence.",
+   "value": "Registrar of Cooperative Societies, Madhya Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks myself; the page states 'This List has been updated as on December 21, 2026' and contains exactly one Panna entry, 'Jila Sah. Kendriya Bank Maryadit., Panna,' under J. Insured status for this bank is therefore current. Both verifiers confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
+  },
+  {
+   "at": "2026-12-31T00:05:14.008028+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the M.P. High Court judgment, which states 'It is not disputed that the aforesaid Bank is a Cooperative Bank' and refers to supersession under Section 53 of the M.P. Cooperative Societies Act 1960; the bank's own site and registration number PNA/H.O./86 confirm a registered co-operative society, and the DICGC entry uses 'Maryadit'. Enum value 'cooperative' fits. Both verifiers confirmed the same value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21936d03",
+    "verifier_a": "verifiera-8bfbbbf5",
+    "verifier_b": "verifierb-e555f488",
+    "reviewer": "review-dddd4faf"
+   },
+   "bundle": "2026-12-31-000147-batch",
+   "bundle_hashes": {
+    "scout": "113b2d1dd04ec8cd26c54069e3de13575a4e25121fdc3f02b1971faa0bddf213",
+    "verifier-a": "654d609f35f16de26cd9db68baec56ce5d31310353f62d9f3b6c849860f269d8",
+    "verifier-b": "68159cfd5b817efe377eda3fd387c97efacad48f475a23f8d4c2aa6fb3e8e483",
+    "review": "4291cccd42a0ebc2fa8f13dab04dccb2bcb14301c11348462e4f94ace797cb19"
+   }
   }
  ]
 }
