@@ -104,6 +104,7 @@ def main():
     A(f"- [Cyber incidents per bank]({BASE}/bank/incidents/): index of banks with recorded cyber incidents (all-time public record; {fmt(n_inc)} incidents across {fmt(n_banks)} banks as of {inc_updated}), with a chronological cross-bank timeline at `{BASE}/bank/incidents/timeline.html` (newest first, grouped by year). Every .bank.in apex has its own incident subpage (`{BASE}/bank/incidents/<apex>.html`, e.g. `{BASE}/bank/incidents/sbi.bank.in.html`); banks with no recorded incident show an explicit clean-for-window page. Each incident carries a claim status and claimbook verification level. Linked from every Bank Kundli and the bank index.")
     A(f"- [About & credits]({BASE}/about.html): who publishes the registry, how it is built, sources, and the support from Jarvislabs (Token Factory inference for the bank-facts and source-watch agents).")
     A(f"- [Regulatory map]({BASE}/regulatory.html): each registry signal mapped to the RBI / CERT-In / SEBI obligation it bears on.")
+    A(f"- [Data quality & verification]({BASE}/quality.html): probe coverage and freshness, plus the verification status of reviewed bank facts and the incident ledger, with links to `{BASE}/data/quality.json`.")
     A(f"- [Monthly reports]({BASE}/monthly/): monthly births, deaths and first-seen report pages.")
     A("")
     A("## Datasets (JSON/CSV, same origin)")
@@ -296,6 +297,12 @@ def main():
   </url>
   <url>
     <loc>{BASE}/review.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>{BASE}/quality.html</loc>
     <lastmod>{snap}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>

@@ -111,6 +111,7 @@ python3 scripts/fact_ops.py source-check --limit 50
 python3 scripts/fact_ops.py resolve-source --url URL --reason "Sentry: cosmetic footer change, fact unchanged"
 python3 scripts/build_bank_facts.py
 python3 scripts/build_kundli.py
+python3 scripts/build_quality.py
 ```
 
 `fact_agents.py run` prepares the packet, runs Scout → Verifier A and B →
@@ -193,9 +194,12 @@ failures); a failure only commits nothing and leaves the sealed outputs for
 inspection. The deterministic apply still writes nothing until the bundle
 passes the gate. A bank with only holds/rejects logs the audit event; a bank
 with accepted facts also rebuilds `data/bank-facts.json`, its own
-`bank/<apex>.html` page(s), `docs/bank-facts-census.md`, and runs the catalog
-check. The commit stages only that bank's canonical file, `master/bank-facts-log.json`,
-`data/bank-facts.json`, `docs/bank-facts-census.md`, and its own Kundli page(s);
+`bank/<apex>.html` page(s), `docs/bank-facts-census.md`, and runs
+`python3 scripts/build_quality.py` (producing `data/quality.json` +
+`quality.html`), then runs the catalog check. The commit stages only that bank's
+canonical file, `master/bank-facts-log.json`, `data/bank-facts.json`,
+`data/quality.json`, `quality.html`, `docs/bank-facts-census.md`, and its own
+Kundli page(s);
 the runner refuses to commit if the index already has staged changes or any
 unexpected path would be included. `--commit` is optional (without it changes
 are left uncommitted); `--push` requires `--commit` and retries/rebase-recovers

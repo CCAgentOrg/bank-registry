@@ -227,6 +227,8 @@ def allowed_paths(bank_id, banks=None):
         f"master/bank-facts/{bank_id}.json",
         "master/bank-facts-log.json",
         "data/bank-facts.json",
+        "data/quality.json",
+        "quality.html",
         "docs/bank-facts-census.md",
     ]
     for apex in bank.get("apexes") or []:
@@ -341,6 +343,18 @@ def run_tool(cmd, label):
     return proc
 
 
+def run_build_quality():
+    """Best-effort quality rebuild: a failure must not stop a fact commit."""
+    proc = subprocess.run(
+        [sys.executable, str(SCRIPTS / "build_quality.py")],
+        cwd=ROOT, capture_output=True, text=True, check=False,
+    )
+    log_captured("build_quality", proc)
+    if proc.returncode != 0:
+        log(f"WARNING: build_quality failed (rc={proc.returncode}); continuing without fresh quality data")
+    return proc
+
+
 def run_streaming(cmd):
     """Run a long agent command, echo output live while capturing it."""
     proc = subprocess.Popen(
@@ -385,6 +399,7 @@ def rebuild_generated_for_bank(bank_id, accepted):
             [sys.executable, str(SCRIPTS / "fact_ops.py"), "census", "--write", "docs/bank-facts-census.md"],
             "census",
         )
+        run_build_quality()
         run_tool([sys.executable, str(SCRIPTS / "check_catalog.py")], "check_catalog")
 
 
@@ -402,6 +417,8 @@ def resolve_rebase_conflicts(bank_id):
     generated_ok = (
         "data/bank-facts.json",
         "docs/bank-facts-census.md",
+        "data/quality.json",
+        "quality.html",
     )
     canonical = f"master/bank-facts/{bank_id}.json"
     for path in unmerged:
@@ -703,6 +720,7 @@ def process_bank(row, state, args):
                     [sys.executable, str(SCRIPTS / "fact_ops.py"), "census", "--write", "docs/bank-facts-census.md"],
                     "census",
                 )
+                run_build_quality()
                 run_tool([sys.executable, str(SCRIPTS / "check_catalog.py")], "check_catalog")
 
             changed = [p for p in allowed if changed_paths([p])]

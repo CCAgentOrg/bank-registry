@@ -95,6 +95,8 @@ MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", 
 STAGE_PATHS = [
     "data/incidents-source.json",
     "data/incidents.json",
+    "data/quality.json",
+    "quality.html",
     "bank",
     "llms.txt",
     "llms-full.txt",
@@ -106,6 +108,7 @@ BUILD_SCRIPTS = [
     "build_incidents.py",
     "build_kundli.py",
     "build_exports.py",
+    "build_quality.py",
     "build_llms.py",
     "check_catalog.py",
 ]
@@ -591,6 +594,8 @@ def rebuild_artifacts():
 GUARD_PATHS = [
     "data/incidents-source.json",
     "data/incidents.json",
+    "data/quality.json",
+    "quality.html",
     "bank",
     "llms.txt",
     "llms-full.txt",

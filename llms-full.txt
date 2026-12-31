@@ -222,6 +222,7 @@ DATA CATALOG (data/)
   incidents.json [derived] — Normalised bank cyber-incident index: validated against data/lookup.json bank ids, grouped by apex and bank id, with claim-status labels/classes (producer: scripts/build_incidents.py; cadence: daily (refresh.sh / GHA 04:00 UTC))
   sweep-state.json [static] — Per-bank deep public-record sweep state (docs/deep-research.md): swept date, tier, batch, search rounds and findings added per bank; drives the clean-page/kundli sweep status lines (producer: hand-curated via sweep merge script (edit to mark banks swept); cadence: manual, per sweep batch)
   bank-facts.json [derived] — Independently reviewed bank-profile facts keyed by active-bank id: legal name, establishment, headquarters, ownership, sponsor/parent, MD/CEO, co-operative registration, DICGC cover, former names, each with as-of/review dates and sources (producer: scripts/build_bank_facts.py; cadence: after fact_ops.py apply or a periodic maintenance bundle; rebuilt before Kundli)
+  quality.json [derived] — Data quality & verification summary: probe freshness/coverage, reviewed bank-facts coverage, incident verification status, and registry/master hygiene (generated from committed data only) (producer: scripts/build_quality.py; cadence: after refresh, fact apply, incident watch, and probe sweep (after build_lookup.py, before build_llms.py))
 
 DEFINITIONS
   Apex bank: a registered X.bank.in domain.

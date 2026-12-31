@@ -54,12 +54,13 @@ python3 scripts/fact_ops.py source-check --limit 25 --timeout 15 || log "WARNING
 python3 scripts/build_bank_facts.py || log "WARNING: build_bank_facts failed"
 python3 scripts/build_kundli.py || log "WARNING: build_kundli failed"
 python3 scripts/build_lookup.py || log "WARNING: build_lookup failed"
+python3 scripts/build_quality.py || log "WARNING: build_quality failed"
 python3 scripts/build_monthly.py || log "WARNING: build_monthly failed"
 python3 scripts/build_llms.py || log "WARNING: build_llms failed"
 python3 scripts/check_catalog.py || { log "FATAL: catalog check failed"; exit 1; }
 
 # 5. commit + push if anything changed
-TRACKED="data/ master/ bank/ monthly/ llms.txt llms-full.txt sitemap.xml"
+TRACKED="data/ master/ bank/ monthly/ llms.txt llms-full.txt sitemap.xml quality.html"
 if git diff --quiet -- $TRACKED && [ -z "$(git status --porcelain -- $TRACKED)" ]; then
   log "no data changes"
 else

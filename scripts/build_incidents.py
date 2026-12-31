@@ -188,7 +188,7 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
 <body>
 <header class="khead">
   <a href="../../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a></nav>
+  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a><a href="../../quality.html">Data quality</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap">
@@ -202,7 +202,7 @@ def _apex_index_page(meta, rec_by_bank, snapshot, seed_updated, window, tickers=
     <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data.</p>
     <p class="knote">Browse all <a href="../">bank kundli pages</a> · <a href="../../?tab=bank">Find your bank</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a> · <a href="../../about.html">about</a></p>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a> · <a href="../../quality.html">data quality</a> · <a href="../../about.html">about</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
@@ -297,7 +297,7 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
 <body>
 <header class="khead">
   <a href="../../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a></nav>
+  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a><a href="../../quality.html">Data quality</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap" id="main">
@@ -323,7 +323,7 @@ def _timeline_page(meta, incidents, by_bank, snapshot, seed_updated):
     <p class="kiclaim">Public cyber incidents tied to Indian banks: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, confirmed disclosures and regulatory findings. Every row carries a claim-status pill and a claimbook verification level; a leak-site listing is never proof of a breach. Claims are summarised without personal data. Absence of an entry records what the public record shows — it is not proof that no incident occurred.</p>
     <p class="knote">Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="../">bank kundli pages</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
-  <p class="kfoot"><a href="#main">↑ Back to top</a> · Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a> · <a href="../../about.html">about</a></p>
+  <p class="kfoot"><a href="#main">↑ Back to top</a> · Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../">bank index</a> · <a href="../../quality.html">data quality</a> · <a href="../../about.html">about</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
@@ -433,7 +433,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
 <body>
 <header class="khead">
   <a href="../../">← bank.in Birth &amp; Death Registry</a>
-  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a></nav>
+  <nav class="knav" aria-label="Site"><a href="../../?tab=bank">Find your bank</a><a href="./timeline.html">Incidents timeline</a><a href="../../regulatory.html">RBI rules</a><a href="../../quality.html">Data quality</a></nav>
   <span class="snap">Snapshot {esc(snapshot)}</span>
 </header>
 <main class="kwrap">
@@ -447,7 +447,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
     <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="timeline.html">chronological timeline</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   {cross}
-  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../../?tab=bank&amp;apex={esc(apex)}">kundli</a> · <a href="./">incident index</a> · <a href="../../about.html">about</a></p>
+  <p class="kfoot">Generated from the daily bank.in registry — <a href="../../">census</a> · <a href="../../?tab=bank&amp;apex={esc(apex)}">kundli</a> · <a href="./">incident index</a> · <a href="../../quality.html">data quality</a> · <a href="../../about.html">about</a></p>
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
 </main>
 <script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>

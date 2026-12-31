@@ -279,6 +279,17 @@
    "cadence": "after fact_ops.py apply or a periodic maintenance bundle; rebuilt before Kundli",
    "consumer": "assets/app.js (Bank profile facts), scripts/build_kundli.py",
    "schema": "{schema,snapshot,generated_at,fields,banks:{<bank_id>:{name,category,facts:{<field>:{value,basis,as_of,reviewed_at,review_after,stale,sources:[{url,publisher,title,published_at,accessed_at,quote}]}}}}}"
+  },
+  {
+   "path": "quality.json",
+   "class": "derived",
+   "moves": true,
+   "role": "Data quality & verification summary: probe freshness/coverage, reviewed bank-facts coverage, incident verification status, and registry/master hygiene (generated from committed data only)",
+   "source": "committed registry data: data/stats.json, data/lookup.json, data/probes/*.json (incl. sweep-status.json when present), data/incidents.json, data/sweep-state.json, data/contacts.json, data/legal.json, master/active-banks.json, master/bank-facts-schema.json, master/bank-facts/*.json, master/bank-facts-log.json, master/summary.json, master/review-queue.json (via scripts/factlib.py census helpers)",
+   "producer": "scripts/build_quality.py",
+   "cadence": "after refresh, fact apply, incident watch, and probe sweep (after build_lookup.py, before build_llms.py)",
+   "consumer": "quality.html (static Data quality & verification page); data/quality.json is the machine-readable snapshot it embeds",
+   "schema": "{schema,snapshot,generated_at,scope,freshness_definitions,probes:{reference_date,files:[{name,probe,unit,measured,denominator,coverage_pct,generated_at,age_days,status,status_class,cadence,vantage,metrics}],sweep},facts:{as_of,banks_in_scope,banks_with_facts,facts_accepted,holds,rejects,audit_events,log_by_decision,stale,fields:[{field,label,applicable,required,accepted,stale,missing_required,coverage_pct}],by_category,registry_coverage},incidents:{snapshot,updated,window,counts,by_status,by_level,verified,unverified,swept},hygiene:{master,review_queue}}"
   }
  ]
 }

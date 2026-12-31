@@ -44,7 +44,7 @@ PAGE = """<!doctype html>
 <link rel="stylesheet" href="../assets/kundli.css">
 <link rel="alternate" type="text/markdown" href="{md}">
 </head><body>
-<header class="khead"><a href="../">← bank.in Birth &amp; Death Registry</a><nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a></nav><span class="snap">Snapshot {snap}</span></header>
+<header class="khead"><a href="../">← bank.in Birth &amp; Death Registry</a><nav class="knav" aria-label="Site"><a href="../?tab=bank">Find your bank</a><a href="../bank/incidents/timeline.html">Incidents timeline</a><a href="../regulatory.html">RBI rules</a><a href="../quality.html">Data quality</a></nav><span class="snap">Snapshot {snap}</span></header>
 <main class="kwrap">
 {body}
 <p class="kfoot"><a href="../">census</a> · <a href="../?tab=changes">daily changes</a> · <a href="../about.html">about &amp; credits</a></p>

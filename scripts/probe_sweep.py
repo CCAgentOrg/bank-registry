@@ -30,6 +30,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
 DATA = ROOT / "data"
 PROBES = DATA / "probes"
+SWEEP_STATUS_PATH = PROBES / "sweep-status.json"
 STATE_DIR = ROOT / "cache" / "probe-sweep"
 STATE_PATH = STATE_DIR / "state.json"
 LOCK_PATH = STATE_DIR / "job.lock"
@@ -104,6 +105,43 @@ def state_key(kind: str, vantage: str) -> str:
 def out_path(kind: str, vantage: str) -> Path:
     name = f"{kind}.json" if vantage == "local" else f"{kind}-{vantage}.json"
     return PROBES / name
+
+
+def parse_state_key(key: str) -> tuple[str, str]:
+    """Invert state_key(): return (kind, vantage) for a probe state key."""
+    for kind in KINDS:
+        if key == kind:
+            return kind, "local"
+        prefix = f"{kind}-"
+        if key.startswith(prefix):
+            return kind, key[len(prefix):]
+    kind, _, vantage = key.partition("-")
+    return kind, vantage or "local"
+
+
+def build_sweep_status(st: dict, hosts_total: int, updated_at: str | None = None) -> dict:
+    """Build the committed sweep-status mirror from cache state (no IO)."""
+    probes = {}
+    for key in sorted(st.get("probes", {})):
+        rec = st["probes"][key] or {}
+        kind, vantage = parse_state_key(key)
+        probes[key] = {
+            "kind": kind,
+            "vantage": vantage,
+            "cursor": int(rec.get("cursor", 0) or 0),
+            "hosts_total": int(hosts_total),
+            "cycle": int(rec.get("cycles", 0) or 0),
+            "slices": int(rec.get("slices", 0) or 0),
+            "last_run_at": rec.get("last_run_at", "") or "",
+        }
+    return {"schema": 1, "updated_at": updated_at or now_iso(), "probes": probes}
+
+
+def write_sweep_status(path: Path, status: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(status, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    tmp.replace(path)
 
 
 def summarize(kind: str, results: dict) -> dict:
@@ -198,6 +236,13 @@ def main() -> int:
         merged["host_count"] = len(results)
         merged["summary"] = summarize(kind, results)
 
+        nxt = cursor + len(slice_hosts)
+        wrapped = nxt >= len(hosts)
+        rec["cursor"] = 0 if wrapped else nxt
+        rec["cycles"] = int(rec.get("cycles", 0) or 0) + (1 if wrapped else 0)
+        rec["slices"] = int(rec.get("slices", 0) or 0) + 1
+        rec["last_run_at"] = now_iso()
+
         with exclusive_lock(GIT_PIPELINE_LOCK):
             if args.commit:
                 try:
@@ -212,14 +257,16 @@ def main() -> int:
                 log(f"{key}: catalog check FAILED: {(cat.stdout or cat.stderr)[-600:]}")
                 return 1
             if args.commit:
-                git(["add", target.relative_to(ROOT).as_posix()])
+                status = build_sweep_status(st, len(hosts), updated_at=rec.get("last_run_at"))
+                write_sweep_status(SWEEP_STATUS_PATH, status)
+                git(["add", target.relative_to(ROOT).as_posix(),
+                     SWEEP_STATUS_PATH.relative_to(ROOT).as_posix()])
                 staged = git(["diff", "--cached", "--quiet"], check=False)
                 if staged.returncode == 0:
                     log(f"{key}: no probe changes to commit")
                 else:
-                    nxt = cursor + len(slice_hosts)
-                    cycle = int(rec.get("cycles", 0) or 0) + (1 if nxt >= len(hosts) else 0)
-                    msg = f"probes: {key} cycle {cycle} slice {cursor}-{nxt} ({len(results)}/{len(hosts)} hosts)"
+                    msg = (f"probes: {key} cycle {rec['cycles']} slice {cursor}-{nxt} "
+                           f"({len(results)}/{len(hosts)} hosts)")
                     git(["commit", "-m", msg])
                     head = git(["rev-parse", "--short", "HEAD"]).stdout.strip()
                     if args.push:
@@ -228,14 +275,6 @@ def main() -> int:
                     else:
                         log(f"{key}: committed {head} ({msg})")
 
-        nxt = cursor + len(slice_hosts)
-        rec["slices"] = int(rec.get("slices", 0) or 0) + 1
-        rec["last_run_at"] = now_iso()
-        if nxt >= len(hosts):
-            rec["cursor"] = 0
-            rec["cycles"] = int(rec.get("cycles", 0) or 0) + 1
-        else:
-            rec["cursor"] = nxt
         save_state(st)
         log(f"{key}: merged {len(slice_results)} host(s) -> {len(results)}/{len(hosts)} "
             f"(hits={merged['summary'].get('hits_total', 'n/a')})")

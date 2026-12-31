@@ -25,8 +25,10 @@ Every run performs four stages:
    script writes `data/incidents-source.json` (idempotent dedupe by id),
    appends an audit record to `master/incident-watch-log.json`, rebuilds
    `build_incidents.py` → `build_kundli.py` → `build_exports.py` →
+   `build_quality.py` (producing `data/quality.json` + `quality.html`) →
    `build_llms.py` → `check_catalog.py`, and commits/pushes only the
-   incident-related paths. No changes = no seed write, no commit.
+   incident-related paths (including `data/quality.json` and `quality.html`).
+   No changes = no seed write, no commit.
 
 Manual run (same commands the agent uses):
 
