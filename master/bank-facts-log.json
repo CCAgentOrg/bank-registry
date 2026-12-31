@@ -34909,6 +34909,150 @@
     "verifier-b": "af2c68d24749bbffd5d1a574fe00ea86a8c2f216d25ac251c430569c4dca02c8",
     "review": "b82928cb5d730dddfcb65f0613ddfd0a939b7b6419284dcf23a7bc972e3dcb2a"
    }
+  },
+  {
+   "at": "2026-12-31T07:12:50.379172+00:00",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://dccbkhagaria.bank.in/ myself: the ticker line 'The Khagaria District Central Cooperative Bank Ltd is registered with DICGC' appears verbatim on the bank's own site at the packet apex, with a DICGC badge linking to dicgc.org.in. Both verifiers independently confirmed the same value; identity tied by name, PAN AABTT3809K and Khagaria Bihar 851204 address. Caveat noted: the statement is the bank's own, not the DICGC register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2c502e39",
+    "verifier_a": "verifiera-8aa45f8f",
+    "verifier_b": "verifierb-a0e8903f",
+    "reviewer": "review-2d8915cc"
+   },
+   "bundle": "2026-12-31-070612-batch",
+   "bundle_hashes": {
+    "scout": "e1f2ab9e5321b26794726c6a44e2a9981e2c75e31e151672f52a0d7ef7a88c8d",
+    "verifier-a": "c884ec8dbdcb4d703cf3e812a5aaacfce27703dbb2fe0662bd8e89c79a8dccb8",
+    "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
+    "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
+   }
+  },
+  {
+   "at": "2026-12-31T07:12:50.379172+00:00",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Conflicting evidence. Scout's '1980' rests only on the masthead tagline 'सन् 1980 से विश्‍वास का प्रतीक' (marketing copy, confirmed on my own fetch of the homepage and board page). The GLEIF LEI record for this entity (3358006WTBAIF7PIYU44, legal name THE KHAGARIA DISTRICT CENTRAL CO OPERATIVE BANK LIMITED, registeredAs RPCD.DCCB/PAT-10/2011-12, Khagaria IN-BR 851204), which I fetched directly, gives creationDate 1981-09-04T18:30:00Z (i.e. 1981-09-05 IST), matching a National Cooperative Database DCCB-Bihar search lead of 05/09/1981. Both verifiers abstained and neither confirmed '1980'; no registrar/cooperative-database record was fetchable to settle 1980 vs 1981. Hold for a fresh bundle that fetches the Bihar Registrar / National Cooperative Database record.",
+   "value": null,
+   "requested_value": "1980",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-2c502e39",
+    "verifier_a": "verifiera-8aa45f8f",
+    "verifier_b": "verifierb-a0e8903f",
+    "reviewer": "review-2d8915cc"
+   },
+   "bundle": "2026-12-31-070612-batch",
+   "bundle_hashes": {
+    "scout": "e1f2ab9e5321b26794726c6a44e2a9981e2c75e31e151672f52a0d7ef7a88c8d",
+    "verifier-a": "c884ec8dbdcb4d703cf3e812a5aaacfce27703dbb2fe0662bd8e89c79a8dccb8",
+    "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
+    "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
+   }
+  },
+  {
+   "at": "2026-12-31T07:12:50.379172+00:00",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of the bank homepage shows the 'DCCB KHAGARIA Address' block: 'Near krishna Cinema , murgiya chak , Khagaria, Bihar Pin code- 851204'. The GLEIF record I fetched independently gives city KHAGARIA, region IN-BR, country IN, postalCode 851204 with HQ address Murgia Chak, Khagaria. Both verifiers confirmed the same value.",
+   "value": "Khagaria, Bihar",
+   "requested_value": "Khagaria, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2c502e39",
+    "verifier_a": "verifiera-8aa45f8f",
+    "verifier_b": "verifierb-a0e8903f",
+    "reviewer": "review-2d8915cc"
+   },
+   "bundle": "2026-12-31-070612-batch",
+   "bundle_hashes": {
+    "scout": "e1f2ab9e5321b26794726c6a44e2a9981e2c75e31e151672f52a0d7ef7a88c8d",
+    "verifier-a": "c884ec8dbdcb4d703cf3e812a5aaacfce27703dbb2fe0662bd8e89c79a8dccb8",
+    "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
+    "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
+   }
+  },
+  {
+   "at": "2026-12-31T07:12:50.379172+00:00",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The exact string appears verbatim in the homepage welcome text I re-fetched ('The Khagaria District Central Co-operative Bank Ltd. Our Bank is also registered under Banking Regulation Act 1949 ... vide Registration No-RPCD.DCCB/Pat-10/2011-12.'), and the GLEIF legal name (THE KHAGARIA DISTRICT CENTRAL CO OPERATIVE BANK LIMITED) is the same entity. Both verifiers confirmed; spelling variants (Cooperative / CO OPERATIVE BANK LIMITED) are the same bank at apex dccbkhagaria.bank.in.",
+   "value": "The Khagaria District Central Co-operative Bank Ltd.",
+   "requested_value": "The Khagaria District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2c502e39",
+    "verifier_a": "verifiera-8aa45f8f",
+    "verifier_b": "verifierb-a0e8903f",
+    "reviewer": "review-2d8915cc"
+   },
+   "bundle": "2026-12-31-070612-batch",
+   "bundle_hashes": {
+    "scout": "e1f2ab9e5321b26794726c6a44e2a9981e2c75e31e151672f52a0d7ef7a88c8d",
+    "verifier-a": "c884ec8dbdcb4d703cf3e812a5aaacfce27703dbb2fe0662bd8e89c79a8dccb8",
+    "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
+    "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
+   }
+  },
+  {
+   "at": "2026-12-31T07:12:50.379172+00:00",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Conflict inside the bank's own live site, confirmed by my own fetches: the homepage sidebar shows 'Shri Mithilesh kumar — Managing Director' while the Board page (board_of_Director_dccb_khagaria.php) row 3 shows 'श्री राजीव कुमार यादव — प्रबंध निदेशक' (phone 9560939400); both pages list the same Chairman, श्री अखिलेश कुमार विद्यार्थी, so identity is fine but the office-holder is undated. Verifier A also reports the apex Bihar State Co-operative Bank's live DCCB MD list showing 'Khagaria — SIDHARTH SINHA' and a stale NAFSCOB directory showing Mithilesh Kumar. Both verifiers abstained; three candidates across sources with no dated confirmation. Hold for human/documented resolution.",
+   "value": null,
+   "requested_value": "Mithilesh Kumar",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-2c502e39",
+    "verifier_a": "verifiera-8aa45f8f",
+    "verifier_b": "verifierb-a0e8903f",
+    "reviewer": "review-2d8915cc"
+   },
+   "bundle": "2026-12-31-070612-batch",
+   "bundle_hashes": {
+    "scout": "e1f2ab9e5321b26794726c6a44e2a9981e2c75e31e151672f52a0d7ef7a88c8d",
+    "verifier-a": "c884ec8dbdcb4d703cf3e812a5aaacfce27703dbb2fe0662bd8e89c79a8dccb8",
+    "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
+    "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
+   }
+  },
+  {
+   "at": "2026-12-31T07:12:50.379172+00:00",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of dccbkhagaria.bank.in shows the cooperative motto 'The motto of the cooperative is - \"One for all, all for one\"' and the legal name 'The Khagaria District Central Co-operative Bank Ltd.'; the packet category is dccb and the bank is a Bihar district central co-operative bank. Both verifiers confirmed the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2c502e39",
+    "verifier_a": "verifiera-8aa45f8f",
+    "verifier_b": "verifierb-a0e8903f",
+    "reviewer": "review-2d8915cc"
+   },
+   "bundle": "2026-12-31-070612-batch",
+   "bundle_hashes": {
+    "scout": "e1f2ab9e5321b26794726c6a44e2a9981e2c75e31e151672f52a0d7ef7a88c8d",
+    "verifier-a": "c884ec8dbdcb4d703cf3e812a5aaacfce27703dbb2fe0662bd8e89c79a8dccb8",
+    "verifier-b": "950348111a979f0acb076e99b67c77981c605bb49d77c4122c514a84cbd9dc7b",
+    "review": "d66c4236ed69321fbe3e22eb215ea97b99adf8cd62f8ee40fa39c3ab1a785abe"
+   }
   }
  ]
 }
