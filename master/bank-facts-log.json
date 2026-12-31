@@ -32547,6 +32547,174 @@
     "verifier-b": "9b61807890d8dbd88970d590c8a391b17792ba1872f4e5346026b50dc44d72a0",
     "review": "cfcbc9a01b34d53b85e9153fff57e519ed0463a4e91beae404de75fb77306b95"
    }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm, identity_ok=true. I inspected the bank's About page (rendered copy of https://dccbsehore.bank.in/about), whose legal name is printed as 'जिला सहकारी केंद्रीय बैंक मर्यादित, सीहोर' — the exact transliteration of the claimed value — and the DICGC insured-banks list I fetched directly, which carries the abbreviated form 'Jila Sah. Kendriya Bank Maryadit., Sehore,'. Identity tied by the packet apex dccbsehore.bank.in and the dccb category. The RBI press-release PDF cited by Scout was captcha-blocked from my environment, but the value rests on the bank's own name and the DICGC register I read.",
+   "value": "Jila Sahakari Kendriya Bank Maryadit, Sehore",
+   "requested_value": "Jila Sahakari Kendriya Bank Maryadit, Sehore",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The bank's About page states 'The bank was established on 15th April 1982. Registration No. 175, Year 1982.' and 'स्थापना तिथि / Establishment Date: 15 अप्रैल 1982 (15th April 1982)'. An exact date is published, so YYYY-MM-DD precision is justified.",
+   "value": "1982-04-15",
+   "requested_value": "1982-04-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The About page's 'मुख्य कार्यालय / Head Office' block reads 'Old Collector Road, Sehore, in front of water tank, Sehore (M.P.) - 466001'; the site footer repeats 'Head Office: Old Collector Road, Sehore (M.P.)'. City and state are Sehore, Madhya Pradesh.",
+   "value": "Sehore, Madhya Pradesh",
+   "requested_value": "Sehore, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The About page 'Management Team' block lists 'Shri Sourabh Junwal — मुख्य कार्यकारी अधिकारी / Chief Executive Officer' (page dated 2026-07-03, within the 365-day TTL). Office-holder only, no personal contact details. Verifier B's note about a National Cooperative Database contact entry naming a different person at ceo@dccbsehore.in is a directory contact, not an office-holder designation, and does not contradict the bank's own site.",
+   "value": "Sourabh Junwal",
+   "requested_value": "Sourabh Junwal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The About page describes a district central co-operative bank registered as a society ('District Central Cooperative Bank, Sehore - Prosperity through Cooperation'; registration 175 of 1982), and the DICGC insured-banks list I fetched places the bank in the co-operative banks list. The cooperative enum value is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The About page prints 'पंजीयन क्रमांक : 175, स्थापना वर्ष 1982' and 'Registration No. 175, Year 1982' — the state co-operative society registration number 175.",
+   "value": "175",
+   "requested_value": "175",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
+  },
+  {
+   "at": "2026-12-31T00:14:15.398127+00:00",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-sehore",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched https://www.dicgc.org.in/insured-banks directly: the page states 'This List has been updated as on December 21, 2026' and the List of Insured Banks contains 'Jila Sah. Kendriya Bank Maryadit., Sehore,' in the J section, distinct from the separate 'Sehore Nagrik Sahakari Bank Ltd.,,Sehore,Madhya Pradesh' entry under S. Membership of the insured-banks list supports the boolean value true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bad30c35",
+    "verifier_a": "verifiera-6035cadd",
+    "verifier_b": "verifierb-9a46fdd1",
+    "reviewer": "review-bfdf569e"
+   },
+   "bundle": "2026-12-31-000519-batch",
+   "bundle_hashes": {
+    "scout": "9a13b2d79474828a7a476864d31c604c1182a3eaa9cad6422ed0b36f10663da8",
+    "verifier-a": "8b9566a790df3ee275721249198da4ed32f2cdb7897dcf388aebd8426cf75d13",
+    "verifier-b": "38cce1711babaf6ba88eb2f017a1c81b6cf73ed598876b65b0eff9ca9d684e7f",
+    "review": "857ab494b0ae7f9a7e4f1017beb4fba16cb96c2dad70e12b5970c40db3d7efec"
+   }
   }
  ]
 }
