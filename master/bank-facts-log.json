@@ -48417,6 +48417,174 @@
     "verifier-b": "b7a08484475c4614e26e99ca47eaa81f586908513c9aeab58d08e760dbffe422",
     "review": "d3e9117908c26758ff8611131d1e7f1e2e590e032927b596f0e3651540bb1cd8"
    }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched the bank's own homepage (apex tirunelveliccb.bank.in): 'திருநெல்வேலி மாவட்டம் முழுவதும் 30 கிளைகளுடன் உங்கள் வைப்புகள் DICGS நிறுவனத்தின் காப்பீடு பெற்றுள்ளன.' (deposits insured by DICGC, printed 'DICGS'), and re-fetched DICGC's FAQ page, which states 'At present all co-operative banks are covered by the DICGC.' Both verifiers confirmed the same value; a named entry on DICGC's insured-banks list was not parsed, so the basis rests on the bank's own official statement plus the DICGC rule for all co-operative banks.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Downloaded and text-extracted the NAFSCOB PDF myself: the District Central Cooperative Banks table headed 'Date of Establishment / Registration' has 'TAMIL NADU - 12' row 9 'The Tirunelveli District Central Coop. Bank Ltd. 12-04-1918' (DD-MM-YYYY, so 1918-04-12). Independently, the GLEIF LEI record 335800QBG33T6PE5OR25 gives creationDate 1918-04-11T18:30:00Z, i.e. 1918-04-12 00:00 IST. Both verifiers confirmed.",
+   "value": "1918-04-12",
+   "requested_value": "1918-04-12",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched tirunelveliccb.bank.in/contact.html: 'Vannarpet TIRUNELVELI - 627 003' on the bank's letterhead block; state confirmed by GLEIF legal address (city TIRUNELVELI, region IN-TN, postal 627003) and by the RCS Tamil Nadu listing of Tirunelveli among the state's Central Cooperative Banks. Both verifiers confirmed the same value.",
+   "value": "Tirunelveli, Tamil Nadu",
+   "requested_value": "Tirunelveli, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched contact.html: 'THE TIRUNELVELI DISTRICT CENTRAL COOPERATIVE BANK LTD., A.314/2690' in the official letterhead block (English and Tamil). GLEIF carries the variant 'THE TIRUNELVELI DISTRICT CENTRAL CO-OPERATIVE BANK LIMITED' for the same LEI/GST 33AAAAT7955J1Z5, i.e. the same entity; the Scout value is the bank's own official form. Both verifiers confirmed, entity tied by apex tirunelveliccb.bank.in, IFSC TNSC0011500 (TIRX) and GST 33AAAAT7955J1Z5 seen on profile.html.",
+   "value": "The Tirunelveli District Central Cooperative Bank Ltd.",
+   "requested_value": "The Tirunelveli District Central Cooperative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched contact.html (registered name 'COOPERATIVE BANK LTD.'), the bank's profile/home pages, and rcs.tn.gov.in/credit_copperative.php, which states 'There are 23 Central Cooperative Banks functioning in the State' and lists 'Tirunelveli Tirunelveli 18 34 Tenkasi 16' as row 19 — a district central co-operative bank in the Tamil Nadu short-term co-operative credit structure, not a company or government bank. Note: the Scout's cited Tamil quote attributed to profile.html was not present verbatim in my re-fetch of that page (which shows the Tamil narrative and GST No), but the value is supported by the independently fetched sources and both verifiers confirmed it.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched rcs.tn.gov.in/credit_copperative.php — the Office of the Registrar of Cooperative Societies, Government of Tamil Nadu — whose Central Cooperative Banks table lists Tirunelveli (branches in Tirunelveli and Tenkasi districts) among the state's 23 CCBs, all of which hold RBI banking licences. The Registrar of Cooperative Societies is the registering authority for Tamil Nadu co-operative societies under the TN Cooperative Societies Act, and the bank is a registered society (society number printed on its letterhead). Neither source uses the verb 'registered by', so this rests on the registrar's statutory role plus an official registrar listing of this bank; both verifiers confirmed.",
+   "value": "Registrar of Cooperative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Cooperative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
+  },
+  {
+   "at": "2026-12-31T22:27:14.468120+00:00",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched tirunelveliccb.bank.in/contact.html: 'THE TIRUNELVELI DISTRICT CENTRAL COOPERATIVE BANK LTD., A.314/2690' and the Tamil line 'A.314 / 2690' printed immediately after the registered name in the bank's official letterhead block — the conventional position for a Tamil Nadu co-operative society registration number. Both verifiers independently confirmed the same value and flagged the same caveat: the page does not print the label 'Reg. No.' and no RCS register entry carrying the number could be fetched (a targeted web check for the string returned no labelling source). Recorded as accepted on the bank's own official publication of the number; if a future pass finds an RCS/GST record confirming the number's meaning, it can be upgraded.",
+   "value": "A.314/2690",
+   "requested_value": "A.314/2690",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fe3f66ae",
+    "verifier_a": "verifiera-59f8bb76",
+    "verifier_b": "verifierb-15d19deb",
+    "reviewer": "review-05b595d2"
+   },
+   "bundle": "2026-12-31-221711-batch",
+   "bundle_hashes": {
+    "scout": "75ed3e9d65fbf706d824c556190303e77099c47e969536d513f07d62ffbc91c3",
+    "verifier-a": "52c20d29c6bb24b8e5cb8c944542e802cdc54cbbb8170b42762778e5d3eb8e01",
+    "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
+    "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
+   }
   }
  ]
 }
