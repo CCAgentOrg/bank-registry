@@ -39713,6 +39713,204 @@
     "verifier-b": "32f797e6159b3adeed03257de511555fed04e6d827b4a6baea7bcda85c3ee9c8",
     "review": "36c28d5ccbd52a7b372f06b2c2af814bccc8fdcb3e20e83dc7f394d0d3f91c0e"
    }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I re-extracted the Gazette notification CG-DL-E-07042025-262329 embedded in IOB's LODR intimation (iob.bank.in) and read 'are hereby amalgamated into a single Regional Rural Bank, which shall be called as Odisha Grameen Bank ... with its head office at Bhubaneswar under the sponsorship of Indian Overseas Bank'. Identity tied to packet anchors: RRB category, apex odishabank.bank.in, IFSC ODGB/UGBX; the packet alias 'THE UTKAL COOPERATIVE BANK LTD' is a separate co-operative bank (also listed separately in the DICGC list) and was correctly excluded.",
+   "value": "Odisha Grameen Bank",
+   "requested_value": "Odisha Grameen Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Gazette text I extracted: 'shall come into effect on and from the 1st day of May, 2025 (hereinafter referred to as the effective date of amalgamation)'; IOB's intimation states 'shall come into effect from the 01.05.2025'. This is the formation/effective date of the transferee RRB; verified as the date the entity came into existence.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Gazette: 'Odisha Gramya Bank and Utkal Grameen Bank (hereinafter referred to as the transferor Regional Rural Banks) ... are hereby amalgamated into a single Regional Rural Bank, which shall be called as Odisha Grameen Bank'. Both transferor names are relevant for finding earlier records. The packet alias 'THE UTKAL COOPERATIVE BANK LTD' is a different entity and rightly not included.",
+   "value": [
+    "Odisha Gramya Bank",
+    "Utkal Grameen Bank"
+   ],
+   "requested_value": [
+    "Odisha Gramya Bank",
+    "Utkal Grameen Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Gazette and IOB intimation: 'with its head office at Bhubaneswar'; same notification anchors both transferor banks 'in the State of Odisha'. Official-site head-office page (Gandamunda, Khandagiri, Bhubaneswar) could not be fetched directly by me (odishabank.bank.in timed out), but the gazette suffices.",
+   "value": "Bhubaneswar, Odisha",
+   "requested_value": "Bhubaneswar, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://slbcorissa.com/rrbs directly (HTTP 200), which lists 'Odisha Gramya Bank | Shri Rishi Singh | Chairman' with email chairman@odishabank.in, i.e. this bank's domain; appointment date 01.05.2025 ties currency to the amalgamated entity. Caveat recorded: the SLBC row still uses the pre-amalgamation trading name and RRB chief executives are titled Chairman (no separate MD/CEO), which falls inside the field's chief-executive scope. odishabank.bank.in itself was unreachable from this runtime and from Zo.",
+   "value": "Rishi Singh",
+   "requested_value": "Rishi Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Gazette paragraph 3 for the Odisha transferee gives share capital: Central Government Rs 1,708.54 cr, State Government Rs 512.56 cr, Sponsor Bank Rs 1,195.98 cr (≈ 50:15:35), i.e. jointly held by Government of India, Government of Odisha and Indian Overseas Bank; schema help states joint includes jointly owned institutions such as RRBs.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Gazette and IOB's intimation: 'with its head office at Bhubaneswar under the sponsorship of Indian Overseas Bank'. SBI sponsored the transferor Utkal Grameen Bank; IOB sponsors the transferee Odisha Grameen Bank.",
+   "value": "Indian Overseas Bank",
+   "requested_value": "Indian Overseas Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
+  },
+  {
+   "at": "2026-12-31T13:41:58.329641+00:00",
+   "bank_id": "odisha-grameen-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://dicgc.org.in/insured-banks directly (HTTP 200); the page states 'This List has been updated as on December 21, 2026' and the letter-O list contains '<li>Odisha Grameen Bank</li>'. A similarly named 'Utkal Co-Operative Banking Society Ltd., Bhubaneswar,Odisha' also appears in the same list but is a distinct co-operative bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-83164a0c",
+    "verifier_a": "verifiera-c6ad8a34",
+    "verifier_b": "verifierb-b7480f28",
+    "reviewer": "review-c19991ff"
+   },
+   "bundle": "2026-12-31-132731-batch",
+   "bundle_hashes": {
+    "scout": "0f5e6e7bafac214328c77f6efa1cd0a7406c9f471d8e05496c31ab92473248c9",
+    "verifier-a": "31dcd8c090e7426014d2c2b9de2ebc5a0b32717d74371823d7b4395d0449860e",
+    "verifier-b": "2b165ddbfe93edc02a1a557ed66c88e94d228aa5b351339a85e8b21e1a1c8c7d",
+    "review": "c578736634ae468bfc6e0b465ea0a8f96a878b9d33ab948d4f3f82ae24a63068"
+   }
   }
  ]
 }
