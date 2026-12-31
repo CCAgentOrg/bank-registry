@@ -1954,7 +1954,7 @@ function setBankApex(d, scroll) {
   const a = b && (b.apexes || []).find((x) => x.d === d);
   const k = $("#bank-kundli");
   if (k && a && b) {
-    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact, legal: b.legal });
+    k.innerHTML = kundliCard(a, { bankName: b.name, cat: b.cat, rbi: b.rbi, ticker: b.ticker, isin: b.isin, contact: b.contact, legal: b.legal, bankId: b.id });
     if (scroll) scrollToEl(k);
   }
 }
@@ -2205,7 +2205,7 @@ function kundliCard(a, opts = {}) {
         <h2 class="kc-domain">${esc(d)}</h2>
         <p class="card-sub">${esc(a.ifn || a.name || bankName || "—")}${(a.ift || opts.cat) ? " · " + esc(a.ift || opts.cat) : ""}${a.ic ? " · IFSC " + esc(a.ic) : ""} · snapshot ${esc(snapshot)}</p>
       </div>
-      <div class="kc-actions"><a class="kc-staticlink" href="bank/${esc(d)}.html">Standalone page ↗</a></div>
+      <div class="kc-actions"><a class="kc-staticlink" href="bank/${opts.bankId ? esc(opts.bankId) + ".html#apex-" + esc(d) : esc(d) + ".html"}">Standalone page ↗</a></div>
     </div>
     <div class="kgrid">${kpis}</div>
     ${opts.contact ? contactBlock(opts.contact) : ""}

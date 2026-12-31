@@ -717,8 +717,8 @@ def page_methodology():
         "<p>The active-bank master (<code>master/active-banks.json</code>) is built "
         "by <code>scripts/build_master.py</code> from the RBI List of Banks in "
         "India and the razorpay/ifsc directory, then matched to apexes through "
-        "registrant names and IFSC codes. Matched apexes get a Bank Kundli page; "
-        "unmatched apexes stay in the <code>others</code> bucket of "
+        "registrant names and IFSC codes. Matched banks get a Bank Kundli page "
+        "covering all of their apexes; unmatched apexes stay in the <code>others</code> bucket of "
         "<code>data/lookup.json</code>. Gaps are queued in "
         "<code>master/review-queue.json</code>.</p>"
         "<p>Human decisions on ambiguous matches live in "
@@ -964,7 +964,8 @@ def page_data():
     )
 
     url_rows = [
-        ("bank/&lt;apex&gt;.html", "Static per-apex page (Bank Kundli); for example <code>bank/sbi.bank.in.html</code>. Index at <code>bank/</code>."),
+        ("bank/&lt;bank-id&gt;.html", "Bank Kundli — one page per bank, with each .bank.in domain anchored at <code>#apex-&lt;apex&gt;</code>; for example <code>bank/state-bank-of-india.html</code>. Index at <code>bank/</code>."),
+        ("bank/&lt;apex&gt;.html", "Unmatched .bank.in domain kundli pages; legacy apex URLs for matched banks are <code>noindex</code> redirect stubs to the bank page anchor."),
         ("bank/incidents/&lt;apex&gt;.html", "Per-apex incident subpage for every apex; clean pages are <code>noindex,follow</code>."),
         ("bank/incidents/timeline.html", "Cross-bank chronological timeline of recorded incidents."),
         ("hosts/", 'The <a href="../hosts/">Host scans</a> hub; the table reads <code>data/hosts.json</code> in the browser.'),
@@ -1027,7 +1028,8 @@ def page_data():
         '<h2 id="dt-stability">Stability notes</h2>'
         "<ul>"
         "<li><strong>Page URLs are stable.</strong> Paths such as "
-        "<code>bank/&lt;apex&gt;.html</code>, "
+        "<code>bank/&lt;bank-id&gt;.html</code> (legacy <code>bank/&lt;apex&gt;.html</code> redirects "
+        "to the bank page anchor), "
         "<code>bank/incidents/&lt;apex&gt;.html</code>, <code>hosts/</code> and "
         "<code>docs/</code> do not change between snapshots.</li>"
         "<li><strong>JSON is derived, never hand-edited.</strong> Files marked "

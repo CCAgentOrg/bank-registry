@@ -8,7 +8,7 @@ For each bank selected from `scripts/fact_ops.py plan` (or --bank):
   2. gates and applies the bundle with `fact_ops.py apply --log-holds --rebuild`;
   3. rebuilds the affected Kundli page(s), census and catalog check;
   4. commits only that bank's fact store, audit log, derived payload, census,
-     and its own `bank/<apex>.html` page(s), then optionally pushes to main.
+     and its own `bank/<bank-id>.html` page, then optionally pushes to main.
 
 State, lock and logs live under gitignored `cache/fact-batch/`. The job is
 resumable: completed banks are skipped, failed banks are logged and skipped
@@ -231,10 +231,9 @@ def allowed_paths(bank_id, banks=None):
         "quality.html",
         "docs/bank-facts-census.md",
     ]
-    for apex in bank.get("apexes") or []:
-        rel = f"bank/{apex}.html"
-        if (ROOT / rel).exists():
-            paths.append(rel)
+    rel = f"bank/{bank_id}.html"
+    if (ROOT / rel).exists():
+        paths.append(rel)
     # Preserve order while deduping.
     out = []
     seen = set()

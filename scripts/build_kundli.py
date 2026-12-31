@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""Generate per-bank 'Bank Kundli' pages: bank/<apex>.html (static, ~1,611 pages).
+"""Generate the Bank Kundli static pages.
+
+One page per active bank at bank/<bank-id>.html: bank-level profile, contact,
+legal & listing, cyber incidents and facts, then one section per .bank.in apex
+(id="apex-<apex>") with its KPI grid, trust signals, domain facts, life record
+and host estate. bank/<apex>.html stays as a tiny noindex redirect stub for
+every apex owned by a bank; unmatched apexes keep single-domain pages there.
+bank/index.html is the A–Z index of all active banks.
 
 Each page is self-contained server-rendered HTML pulling facts from the
-committed datasets: banks.json, hosts.json, master/active-banks.json and
-data/probes/*.json. Read-only, no JS required.
+committed datasets: banks.json, hosts.json, lookup.json, master/active-banks.json
+and data/probes/*.json. Read-only, no JS required.
 """
 import argparse
 import html
@@ -152,7 +159,7 @@ def _fact_value(field, value):
 
 
 def profile_block(bf, bank_id):
-    """Reviewed bank-profile facts: shared by apex pages for the same bank id."""
+    """Reviewed bank-profile facts: shown once on the bank's page."""
     rec = ((bf.get("banks") or {}).get(bank_id) or {})
     facts = rec.get("facts") or {}
     if not facts:
@@ -202,44 +209,233 @@ def profile_block(bf, bank_id):
     )
 
 
-def incidents_section_html(d, master_row, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep=None):
-    """Short 'Cyber incidents' block for a kundli page; empty when the bank has none."""
-    ids = inc_by_apex.get(d)
-    if not ids and master_row:
-        ids = inc_by_bank.get(master_row.get("id") or "")
-    recs = [inc_recs[i] for i in (ids or []) if i in inc_recs]
-    if not recs:
-        sw = (sweep or {}).get("banks", {}).get(master_row.get("id") or "") if master_row else None
-        status = (
-            f"deep public-record sweep completed {esc(sw.get('swept', ''))} ({esc(str(sw.get('searches', '?')))} search rounds)"
-            if sw else "not yet deep-swept"
+def kpi_grid(pairs):
+    cells = "".join(
+        f'<div class="kpi"><span class="n">{v}</span><span class="l">{esc(k)}</span></div>'
+        for k, v in pairs
+    )
+    return f'<div class="kgrid">{cells}</div>'
+
+
+def facts_table(rows):
+    return '<table class="kfacts">' + "".join(
+        f'<tr><th>{esc(k)}</th><td>{esc(v) if v not in (None, "") else "—"}</td></tr>'
+        for k, v in rows
+    ) + '</table>'
+
+
+def glossary_html():
+    items = ''.join(f'<li><b>{esc(k)}</b> — {esc(v)}</li>' for k, v in PILL_TIPS)
+    return (
+        f'<details class="kgloss"><summary>What do these checks mean? (?)</summary><ul>{items}</ul></details>\n'
+        '    <p class="knote">Probes are read-only DNS/HTTP checks. Grade is the web-header grade '
+        '(HSTS/CSP/XFO/XCTO/Referrer-Policy/Permissions-Policy).</p>'
+    )
+
+
+def timeline_html(rec):
+    timeline = []
+    if rec.get("created"):
+        timeline.append(("Birth certificate (WHOIS created)", rec["created"]))
+    if rec.get("first"):
+        timeline.append(("First seen in corpus", rec["first"]))
+    if rec.get("ourfirst"):
+        timeline.append(("First live in our probe ledger", rec["ourfirst"]))
+    if rec.get("dl"):
+        timeline.append(("Dead hosts", str(rec["dl"])))
+    items = "".join(
+        f'<li><span class="tldate">{esc(dt)}</span><span>{esc(lbl)}</span></li>'
+        for lbl, dt in timeline
+    )
+    return f'<ul class="ktimeline">{items or "<li>No dates recorded</li>"}</ul>'
+
+
+def estate_table_html(d, hs, web):
+    order = {"a": 0, "s": 1, "d": 2}
+    hsorted = sorted(hs, key=lambda h: (order.get(h.get("s"), 3), h.get("f", ""), h.get("d", "")))
+    hrows = []
+    for h in hsorted[:50]:
+        w = web.get(h.get("d")) or {}
+        g = GRADE_LETTER(w.get("g", 0)) if w.get("s") is not None else ""
+        hrows.append(
+            f'<tr><td class="mono">{esc(h.get("d", ""))}</td>'
+            f'<td><span class="dot {badge_cls(h.get("s"))}"></span>{esc({"a": "alive", "s": "silent", "d": "dead"}.get(h.get("s"), h.get("s") or ""))}</td>'
+            f'<td>{esc(h.get("f", ""))}</td>'
+            f'<td>{esc(g)}</td>'
+            f'<td class="tcap">{esc((h.get("t") or "")[:60])}</td></tr>'
         )
+    more = ""
+    if len(hs) > 50:
+        more = f'<p class="knote">+ {len(hs) - 50} more hosts — <a href="../?q={esc(d)}#panel-census">browse all in the census</a></p>'
+    return (
+        f'    <div class="ktable-wrap" tabindex="0" role="region" aria-label="Hosts of {esc(d)}">\n'
+        '      <table class="khosts">\n'
+        '        <thead><tr><th>Host</th><th>Status</th><th>First seen</th><th>Grade</th><th>Title</th></tr></thead>\n'
+        f'        <tbody>{"".join(hrows) or "<tr><td colspan=\"5\">No hosts recorded</td></tr>"}</tbody>\n'
+        '      </table>\n'
+        '    </div>\n'
+        '    <p class="table-hint">Swipe the table sideways for more columns →</p>\n'
+        f'    {more}'
+    )
+
+
+def apex_view(d, rec, ctx):
+    web = ctx["web"] or {}
+    wb_apex = web.get(d) or {}
+    wb_www = web.get("www." + d) or {}
+    wb = wb_apex if (wb_apex.get("s") is not None) else wb_www
+    grade = GRADE_LETTER(wb.get("g", 0)) if (wb and wb.get("s") is not None) else ""
+    return {
+        "d": d,
+        "rec": rec,
+        "wb": wb,
+        "grade": grade,
+        "dn": (ctx["dnssec"] or {}).get(d) or {},
+        "dm": (ctx["dmarc"] or {}).get(d) or {},
+        "sp": (ctx["spf"] or {}).get(d) or {},
+        "dk": (ctx["dkim"] or {}).get(d) or {},
+        "ml": (ctx["mail"] or {}).get(d) or {},
+        "ca": (ctx["caa"] or {}).get(d) or {},
+        "ip": (ctx["ipv6"] or {}).get(d) or {},
+        "nsv": ((ctx["ns"] or {}).get(d) or {}).get("ns") or [],
+        "st": (ctx["sectxt"] or {}).get(d) or {},
+    }
+
+
+def pills_html(view):
+    dn, dm, sp, dk = view["dn"], view["dm"], view["sp"], view["dk"]
+    ml, ca, ip, st, wb = view["ml"], view["ca"], view["ip"], view["st"], view["wb"]
+    dkim_sel = dk.get("selectors") or (list((dk.get("records") or {}).keys()))
+    ps = [
+        pill("DNSSEC signed", dn.get("state") == "signed"),
+        pill("DMARC " + (dm.get("policy") or "missing"), dm.get("policy") in ("reject", "quarantine")),
+        pill("SPF strict", sp.get("qualifier") == "-"),
+        pill("DKIM", bool(dkim_sel)),
+        pill("MTA-STS", bool(ml.get("mta_sts"))),
+        pill("DANE", bool(ml.get("dane"))),
+        pill("BIMI", bool(ml.get("bimi"))),
+        pill("CAA", bool(ca.get("records"))),
+        pill("IPv6 apex", bool(ip.get("apex"))),
+        pill("security.txt", bool(st.get("found"))),
+        pill("HTTPS responses", True if (wb and wb.get("s") is not None) else None),
+    ]
+    return "".join(ps)
+
+
+def apex_kpis(view):
+    rec = view["rec"]
+    return [
+        ("hosts", fmtint(rec.get("h", 0))),
+        ("alive", fmtint(rec.get("a", 0))),
+        ("silent", fmtint(rec.get("s", 0))),
+        ("dead", fmtint(rec.get("dl", 0))),
+        ("HTTPS hosts", fmtint(rec.get("ht", 0))),
+        ("web grade", view["grade"] or "—"),
+    ]
+
+
+def apex_facts_rows(rec, nsv):
+    return [
+        ("Registrant", rec.get("regr") or "—"),
+        ("Born (WHOIS created)", rec.get("created") or "—"),
+        ("First seen", rec.get("first") or "—"),
+        ("Our first probe", rec.get("ourfirst") or "—"),
+        ("Registered", yn(rec.get("reg"))),
+        ("Delegated", yn(rec.get("del"))),
+        ("DNSSEC signed (WHOIS)", yn(rec.get("sig"))),
+        ("Nameservers", ", ".join(nsv[:4]) if nsv else f"{rec.get('nsc', 0)} known"),
+        ("In-zone NS", yn(rec.get("inz"))),
+    ]
+
+
+def _sweep_sentence(bank_id, ctx):
+    sw = ((ctx["sweep"] or {}).get("banks") or {}).get(bank_id)
+    if sw:
         return (
-            f'  <section class="kcard kincidents-card">\n'
-            f'    <h2>Cyber incidents (0)</h2>\n'
-            f'    <p class="knote">No cyber incidents recorded against this bank in the public record '
-            f'({status}). Absence of an entry is not proof of safety. '
-            f'<a href="incidents/{esc(d)}.html">Full incident page →</a> · '
-            f'<a href="incidents/timeline.html">All incidents timeline →</a></p>\n'
-            f'  </section>\n'
+            f"deep public-record sweep completed {esc(sw.get('swept', ''))} "
+            f"({esc(str(sw.get('searches', '?')))} search rounds)"
         )
+    return "not yet deep-swept"
+
+
+def incidents_card_html(recs, status_html, full_link_html, inc_classes):
+    if not recs:
+        return (
+            '  <section class="kcard kincidents-card">\n'
+            '    <h2>Cyber incidents (0)</h2>\n'
+            '    <p class="knote">No cyber incidents recorded against this bank in the public record '
+            f'({status_html}). Absence of an entry is not proof of safety. '
+            f'{full_link_html}<a href="incidents/timeline.html">All incidents timeline →</a></p>\n'
+            '  </section>\n'
+        )
+    inc_classes = inc_classes or {}
     rows = "".join(
         f'<li><span class="tldate">{esc(r.get("date_label") or r.get("date", ""))}</span>'
         f'<span>{esc(r.get("title", ""))} <span class="kp {inc_classes.get(r.get("status"), "warn")}">'
         f'{esc(r.get("status_label") or r.get("status", ""))} · {esc(r.get("level", ""))}</span></span></li>'
         for r in recs
     )
-    link_apex = (recs[0].get("apexes") or [d])[0]
     return (
-        f'  <section class="kcard kincidents-card">\n'
+        '  <section class="kcard kincidents-card">\n'
         f'    <h2>Cyber incidents ({len(recs)})</h2>\n'
         f'    <ul class="ktimeline">{rows}</ul>\n'
-        f'    <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status '
-        f'(bank-confirmed / verified by our bench / under verification / unverified claim). '
-        f'<a href="incidents/{esc(link_apex)}.html">Full incident page →</a> · '
-        f'<a href="incidents/timeline.html">All incidents timeline →</a></p>\n'
-        f'  </section>\n'
+        '    <p class="knote">A leak-site listing is never proof of a breach — every row carries our claim status '
+        '(bank-confirmed / verified by our bench / under verification / unverified claim). '
+        f'{full_link_html}<a href="incidents/timeline.html">All incidents timeline →</a></p>\n'
+        '  </section>\n'
     )
+
+
+def bank_incident_records(bank_id, apexes, ctx):
+    inc_recs = ctx["inc_recs"] or {}
+    ids = []
+    seen = set()
+
+    def add(i):
+        if i in inc_recs and i not in seen:
+            seen.add(i)
+            ids.append(i)
+
+    for i in (ctx["inc_by_bank"] or {}).get(bank_id) or []:
+        add(i)
+    for a in apexes:
+        for i in (ctx["inc_by_apex"] or {}).get(a) or []:
+            add(i)
+    recs = [inc_recs[i] for i in ids]
+    recs.sort(key=lambda r: (r.get("date") or "", r.get("id") or ""), reverse=True)
+    return recs
+
+
+def bank_incidents_html(bank_id, apexes, recs, ctx):
+    if not recs:
+        full = ""
+        if apexes:
+            full = f'<a href="incidents/{esc(apexes[0])}.html">Full incident page →</a> · '
+        return incidents_card_html([], _sweep_sentence(bank_id, ctx), full, ctx["inc_classes"])
+    link_apexes = []
+    for r in recs:
+        for a in r.get("apexes") or []:
+            if a and a not in link_apexes:
+                link_apexes.append(a)
+    if not link_apexes:
+        link_apexes = apexes[:1]
+    if len(link_apexes) == 1:
+        full = f'<a href="incidents/{esc(link_apexes[0])}.html">Full incident page →</a> · '
+    elif link_apexes:
+        full = "Full incident pages: " + " · ".join(
+            f'<a href="incidents/{esc(a)}.html">{esc(a)} →</a>' for a in link_apexes[:4]
+        ) + " · "
+    else:
+        full = ""
+    return incidents_card_html(recs, "", full, ctx["inc_classes"])
+
+
+def other_incidents_html(d, ctx):
+    inc_recs = ctx["inc_recs"] or {}
+    ids = (ctx["inc_by_apex"] or {}).get(d) or []
+    recs = [inc_recs[i] for i in ids if i in inc_recs]
+    full = f'<a href="incidents/{esc(d)}.html">Full incident page →</a> · '
+    return incidents_card_html(recs, "not yet deep-swept", full, ctx["inc_classes"])
 
 
 def legal_rows(l) -> tuple[str, str]:
@@ -343,38 +539,424 @@ def legal_rows(l) -> tuple[str, str]:
     return rows, note
 
 
+def _uniq(values):
+    out = []
+    for v in values:
+        if v and v not in out:
+            out.append(v)
+    return out
+
+
+def merged_ifsc_states(apexes, lb, ifsc_states):
+    counts = {}
+
+    def add_rows(rows):
+        for x in rows or []:
+            if not isinstance(x, (list, tuple)) or len(x) < 2:
+                continue
+            try:
+                n = int(x[1])
+            except (TypeError, ValueError):
+                continue
+            state = str(x[0])
+            counts[state] = max(counts.get(state, 0), n)
+
+    apex_states = (ifsc_states or {}).get("apex_states") or {}
+    for a in apexes:
+        add_rows(apex_states.get(a))
+    if not counts:
+        for ap in (lb or {}).get("apexes") or []:
+            add_rows(ap.get("states"))
+    ordered = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))
+    return ", ".join(f"{esc(s)} ({n})" for s, n in ordered[:8])
+
+
+def bank_facts_rows(mb, lb, recs, apexes, ctx):
+    bid = mb.get("id") or lb.get("id") or ""
+    name = mb.get("name") or lb.get("name") or bid
+    category = mb.get("category_label") or mb.get("category") or lb.get("cat") or ""
+    rbi = bool(mb.get("rbi_listed")) if "rbi_listed" in (mb or {}) else bool(lb.get("rbi"))
+    tk = (ctx["tickers"] or {}).get(bid)
+    if not tk and lb.get("ticker"):
+        tk = {"symbol": lb.get("ticker"), "isin": lb.get("isin") or ""}
+    stock = f"NSE: {tk.get('symbol')} · ISIN {tk.get('isin', '')}" if tk else "Not listed on NSE"
+
+    codes = _uniq(list(mb.get("ifsc_codes") or lb.get("ifsc") or []) + [r.get("ic") for r in recs])
+    ifsc_dir = ctx.get("ifsc_dir") or {}
+    meta = ifsc_dir.get(codes[0]) if codes and isinstance(ifsc_dir.get(codes[0]), dict) else {}
+    banks = _uniq([r.get("ifn") for r in recs]) or ([meta.get("name")] if meta.get("name") else [])
+    types = _uniq([r.get("ift") for r in recs]) or ([meta.get("type")] if meta.get("type") else [])
+    branches = mb.get("ifsc_branches") or lb.get("branches") or 0
+    if not branches:
+        branches = next((r.get("ifb") for r in recs if r.get("ifb")), 0) or meta.get("branches") or 0
+    sample = next((r.get("ifs") for r in recs if r.get("ifs")), "") or meta.get("sample") or ""
+    states = merged_ifsc_states(apexes, lb, ctx.get("ifsc_states") or {})
+    webs = [w for w in (lb.get("web") or mb.get("websites") or []) if w]
+    web_str = " · ".join(str(w) for w in webs) or "—"
+
+    return [
+        ("Active-bank master", name),
+        ("Bank id", bid),
+        ("Category", category or "—"),
+        ("RBI listed", yn(rbi) if rbi is not None else "—"),
+        ("Stock listing", stock),
+        ("IFSC code(s)", ", ".join(codes) or "—"),
+        ("IFSC bank", ", ".join(banks) or "—"),
+        ("IFSC type", ", ".join(types) or "—"),
+        ("IFSC branches", fmtint(branches) if branches else "—"),
+        ("Sample IFSC", sample or "—"),
+        ("IFSC states", states or "—"),
+        ("Website(s)", web_str),
+        ("Primary apex", apexes[0] if apexes else "—"),
+        ("Apex count", str(len(apexes))),
+    ]
+
+
+def apex_section_html(apex, bank_id, view, hs, other_owners, ctx):
+    rec = view["rec"]
+    sub_parts = []
+    if rec.get("regr"):
+        sub_parts.append(esc(rec["regr"]))
+    if rec.get("ic"):
+        sub_parts.append("IFSC " + esc(rec["ic"]))
+    if rec.get("ifn"):
+        sub_parts.append("IFSC bank " + esc(rec["ifn"]))
+    for o in other_owners:
+        oid = o.get("id") or ""
+        oname = o.get("name") or oid
+        if oid and oid != bank_id:
+            sub_parts.append(
+                f'Also listed under <a href="{esc(oid)}.html#apex-{esc(apex)}">{esc(oname)}</a>'
+            )
+    sub = " · ".join(sub_parts) or "—"
+    return (
+        f'  <section class="kcard kdomain" id="apex-{esc(apex)}">\n'
+        f'    <h2><span class="mono">{esc(apex)}</span> '
+        f'<a class="kapexlink" href="#apex-{esc(apex)}" aria-label="Permalink to {esc(apex)}">#</a></h2>\n'
+        f'    <p class="ksub" style="margin-bottom:12px">{sub}</p>\n'
+        f'    {kpi_grid(apex_kpis(view))}\n'
+        '    <h3>Trust signals</h3>\n'
+        f'    <div class="kpills">{pills_html(view)}</div>\n'
+        '    <h3>Domain facts</h3>\n'
+        f'    {facts_table(apex_facts_rows(rec, view["nsv"]))}\n'
+        '    <h3>Life record</h3>\n'
+        f'    {timeline_html(rec)}\n'
+        f'    <h3>Estate ({len(hs)} hosts)</h3>\n'
+        f'{estate_table_html(apex, hs, ctx["web"] or {})}\n'
+        '  </section>\n'
+    )
+
+
+def build_bank_page(mb, lb, apex_owners, ctx):
+    bid = mb.get("id") or lb.get("id") or ""
+    name = mb.get("name") or lb.get("name") or bid
+    category = mb.get("category_label") or mb.get("category") or lb.get("cat") or ""
+    rbi = bool(mb.get("rbi_listed")) if "rbi_listed" in (mb or {}) else bool(lb.get("rbi"))
+    tk = (ctx["tickers"] or {}).get(bid)
+    if not tk and lb.get("ticker"):
+        tk = {"symbol": lb.get("ticker"), "isin": lb.get("isin") or ""}
+    apexes = [a.get("d") for a in (lb.get("apexes") or []) if a.get("d")]
+    lb_apex_map = {a.get("d"): a for a in (lb.get("apexes") or []) if a.get("d")}
+    recs = []
+    for d in apexes:
+        rec = (ctx["banks_by_d"] or {}).get(d) or lb_apex_map.get(d) or {}
+        recs.append(rec)
+
+    ifsc_codes = _uniq(list(mb.get("ifsc_codes") or lb.get("ifsc") or []) + [r.get("ic") for r in recs])
+    sub_parts = []
+    if category:
+        sub_parts.append(esc(category))
+    if rbi:
+        sub_parts.append("RBI-listed")
+    if tk:
+        sub_parts.append("NSE: " + esc(tk.get("symbol", "")))
+    if ifsc_codes:
+        sub_parts.append("IFSC " + esc(", ".join(ifsc_codes)))
+    sub = " · ".join(sub_parts)
+
+    totals = {
+        "h": sum(int(r.get("h") or 0) for r in recs),
+        "a": sum(int(r.get("a") or 0) for r in recs),
+        "s": sum(int(r.get("s") or 0) for r in recs),
+        "dl": sum(int(r.get("dl") or 0) for r in recs),
+        "ht": sum(int(r.get("ht") or 0) for r in recs),
+    }
+    kpi_pairs = [
+        ("domains", str(len(apexes))),
+        ("hosts", fmtint(totals["h"])),
+        ("alive", fmtint(totals["a"])),
+        ("silent", fmtint(totals["s"])),
+        ("dead", fmtint(totals["dl"])),
+        ("HTTPS hosts", fmtint(totals["ht"])),
+    ]
+
+    title = f"{name} — Bank Kundli · bank.in Birth & Death Registry"
+    desc = (
+        f"{name}: {len(apexes)} .bank.in domain{'s' if len(apexes) != 1 else ''}, "
+        f"{fmtint(totals['h'])} hosts ({fmtint(totals['a'])} alive, "
+        f"{fmtint(totals['s'])} silent, {fmtint(totals['dl'])} dead)."
+        + (f" IFSC {', '.join(ifsc_codes)}." if ifsc_codes else "")
+    )
+    canonical = f"{BASE}/bank/{bid}.html"
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": f"{name} — Bank Kundli",
+        "url": canonical,
+        "isPartOf": {"@type": "WebSite", "name": "bank.in Birth & Death Registry", "url": BASE + "/"},
+        "about": {"@type": "Organization", "name": name},
+    }
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f'<meta property="og:title" content="{esc(name)} — Bank Kundli">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta name="robots" content="index,follow">'
+    )
+
+    contact = (ctx["contacts"] or {}).get(bid) or {}
+    contact_facts_html, contact_note_html = contact_rows(contact)
+    legal_facts_html, legal_note_html = legal_rows((ctx["legals"] or {}).get(bid) or {})
+    profile_html = profile_block(ctx["bank_facts"] or {}, bid)
+    recs_inc = bank_incident_records(bid, apexes, ctx)
+    inc_html = bank_incidents_html(bid, apexes, recs_inc, ctx)
+    facts_html = facts_table(bank_facts_rows(mb, lb, recs, apexes, ctx))
+
+    callout = ""
+    if not apexes:
+        callout = (
+            '  <section class="kcard kempty">\n'
+            '    <h2>No .bank.in apex yet</h2>\n'
+            '    <p class="knote">No .bank.in apex is assigned in the active-bank master yet. '
+            'The estate is empty. If this bank operates a .bank.in domain, bind it in the '
+            '<a href="../review.html">active-bank master review</a>.</p>\n'
+            '  </section>\n'
+        )
+
+    domains_html = []
+    for d, rec in zip(apexes, recs):
+        view = apex_view(d, rec, ctx)
+        owners = apex_owners.get(d) or [lb]
+        domains_html.append(
+            apex_section_html(d, bid, view, ctx["hosts_by_apex"].get(d, []), owners, ctx)
+        )
+    glossary_card = ""
+    if apexes:
+        glossary_card = (
+            '  <section class="kcard">\n'
+            '    <h2>Trust signals</h2>\n'
+            f'    {glossary_html()}\n'
+            '  </section>\n'
+        )
+
+    body = (
+        '  <p class="kicker">Bank Kundli</p>\n'
+        f'  <h1>{esc(name)}</h1>\n'
+        f'  <p class="ksub">{sub or "—"}</p>\n'
+        f'  {kpi_grid(kpi_pairs)}\n'
+        f'{profile_html}'
+        '  <section class="kcard kcontact">\n'
+        '    <h2>Contact</h2>\n'
+        f'    <table class="kfacts">{contact_facts_html}</table>\n'
+        f'    {contact_note_html}\n'
+        '  </section>\n'
+        '  <section class="kcard klegal">\n'
+        '    <h2>Legal &amp; listing</h2>\n'
+        f'    <table class="kfacts">{legal_facts_html}</table>\n'
+        f'    {legal_note_html}\n'
+        '  </section>\n'
+        f'{inc_html}'
+        f'{callout}'
+        '  <section class="kcard">\n'
+        '    <h2>Bank facts</h2>\n'
+        f'    {facts_html}\n'
+        '  </section>\n'
+        f'{"".join(domains_html)}'
+        f'{glossary_card}'
+        '  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>'
+    )
+
+    page = theme.document(
+        title,
+        desc,
+        prefix="../",
+        active="bank",
+        crumbs=[("Bankregistry", ""), ("Bank Kundli", "bank/"), (name, None)],
+        snapshot=ctx["snapshot"],
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        jsonld=ld,
+        body=body,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
+
+
+def build_other_page(o, ctx):
+    d = o.get("d") or ""
+    rec = (ctx["banks_by_d"] or {}).get(d) or o
+    view = apex_view(d, rec, ctx)
+    name = rec.get("ifn") or rec.get("regr") or ""
+    cat = rec.get("ift") or o.get("cat") or ""
+    ifsc = rec.get("ic") or ""
+    title = f"{d} — Bank Kundli · bank.in Birth & Death Registry"
+    desc = (
+        f"{d}: {rec.get('h', 0)} hosts ({rec.get('a', 0)} alive, {rec.get('s', 0)} silent, "
+        f"{rec.get('dl', 0)} dead). DNSSEC {view['dn'].get('state', 'unknown')}; "
+        f"DMARC {view['dm'].get('policy', 'none') or 'none'}; IFSC {ifsc or '—'}."
+    )
+    if name:
+        desc = f"{name} ({d}): " + desc
+
+    canonical = f"{BASE}/bank/{d}.html"
+    ld = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": f"{name or d} — Bank Kundli",
+        "url": canonical,
+        "isPartOf": {"@type": "WebSite", "name": "bank.in Birth & Death Registry", "url": BASE + "/"},
+        "about": {"@type": "Organization", "name": name or d},
+    }
+    extra_head = (
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f'<meta property="og:title" content="{esc(d)} — Bank Kundli">\n'
+        f'<meta property="og:description" content="{esc(desc)}">\n'
+        f'<meta property="og:url" content="{esc(canonical)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta name="robots" content="index,follow">'
+    )
+
+    state_list = ((ctx["ifsc_states"] or {}).get("apex_states") or {}).get(d) or []
+    st_html = ", ".join(f"{esc(x[0])} ({x[1]})" for x in state_list[:8]) if state_list else ""
+    nsv = view["nsv"]
+    facts = apex_facts_rows(rec, nsv) + [
+        ("IFSC code", ifsc or "—"),
+        ("IFSC bank", rec.get("ifn") or "—"),
+        ("IFSC type", rec.get("ift") or "—"),
+        ("IFSC branches", fmtint(rec.get("ifb") or 0) if rec.get("ifb") else "—"),
+        ("Sample IFSC", rec.get("ifs") or "—"),
+        ("IFSC states", st_html or "—"),
+        ("Active-bank master", "—"),
+        ("Category", "—"),
+        ("RBI listed", "—"),
+        ("Stock listing", "—"),
+    ]
+    sub = f'{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}{(" · IFSC " + esc(ifsc)) if ifsc else ""}'
+    hs = ctx["hosts_by_apex"].get(d, [])
+
+    body = (
+        '  <p class="kicker">Bank Kundli · Unmatched .bank.in domain</p>\n'
+        f'  <h1>{esc(d)}</h1>\n'
+        f'  <p class="ksub">{sub}</p>\n'
+        f'  {kpi_grid(apex_kpis(view))}\n'
+        '  <section class="kcard">\n'
+        '    <h2>Trust signals</h2>\n'
+        f'    <div class="kpills">{pills_html(view)}</div>\n'
+        f'    {glossary_html()}\n'
+        '  </section>\n'
+        '  <section class="kcard">\n'
+        '    <h2>Facts</h2>\n'
+        f'    {facts_table(facts)}\n'
+        '  </section>\n'
+        '  <section class="kcard">\n'
+        '    <h2>Life record</h2>\n'
+        f'    {timeline_html(rec)}\n'
+        '  </section>\n'
+        f'{other_incidents_html(d, ctx)}'
+        '  <section class="kcard">\n'
+        f'    <h2>Estate ({len(hs)} hosts)</h2>\n'
+        f'{estate_table_html(d, hs, ctx["web"] or {})}\n'
+        '  </section>\n'
+        '  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>'
+    )
+    page = theme.document(
+        title,
+        desc,
+        prefix="../",
+        active="bank",
+        crumbs=[("Bankregistry", ""), ("Bank Kundli", "bank/"), (d, None)],
+        snapshot=ctx["snapshot"],
+        extra_css=("kundli.css",),
+        extra_head=extra_head,
+        jsonld=ld,
+        body=body,
+        main_class="kwrap",
+    )
+    return page.replace("</body>", GOAT + "\n</body>")
+
+
+def build_redirect_stub(apex, owner):
+    bid = owner.get("id") or ""
+    href = f"{bid}.html#apex-{apex}"
+    name = owner.get("name") or bid
+    canonical = f"{BASE}/bank/{bid}.html"
+    return (
+        '<!DOCTYPE html>\n'
+        '<html lang="en">\n'
+        '<head>\n'
+        '<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
+        f'<title>Moved: {esc(apex)} — Bank Kundli</title>\n'
+        '<meta name="robots" content="noindex,follow">\n'
+        f'<link rel="canonical" href="{esc(canonical)}">\n'
+        f'<meta http-equiv="refresh" content="0; url={esc(href)}">\n'
+        '</head>\n'
+        '<body>\n'
+        f'<p>The Bank Kundli moved to <a href="{esc(href)}">{esc(name)}</a>.</p>\n'
+        f'<script>location.replace({json.dumps(href)});</script>\n'
+        '</body>\n'
+        '</html>\n'
+    )
+
+
+def stub_owner(owners):
+    return sorted(
+        owners,
+        key=lambda lb: (
+            "subsidiary" in (str(lb.get("id", "")) + " " + str(lb.get("name", ""))).lower(),
+            lb.get("id") or "",
+        ),
+    )[0]
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Generate per-bank Bank Kundli pages.")
+    ap = argparse.ArgumentParser(description="Generate Bank Kundli pages (one per bank).")
     ap.add_argument(
         "--bank-id", action="append", default=[],
-        help="only rebuild bank/<apex>.html for this master bank id (repeatable); skips the index",
+        help="only rebuild bank/<bank-id>.html for this master bank id (repeatable); skips the index",
     )
     args = ap.parse_args()
     only_ids = set(args.bank_id)
 
-    banks = load("banks.json", [])
+    banks_list = load("banks.json", [])
+    banks_by_d = {b.get("d"): b for b in banks_list if b.get("d")}
     hosts = load("hosts.json", [])
     stats = load("stats.json", {})
     snapshot = stats.get("snapshot", "")
 
-    dnssec = probe("dnssec")
-    dmarc = probe("dmarc")
-    spf = probe("spf")
-    dkim = probe("dkim")
-    mail = probe("mail")
-    caa = probe("caa")
-    ipv6 = probe("ipv6")
-    ns = probe("ns")
-    sectxt = probe("securitytxt")
-    web = probe("web")
-    exposed = probe("exposed")
-    ifsc_states = load("ifsc_states.json", {})
-
     master = load("../master/active-banks.json", {})
-    apex_master = {}
-    for b in master.get("banks", []) if isinstance(master, dict) else []:
-        for a in b.get("apexes", []) or []:
-            apex_master[a] = b
+    lookup = load("lookup.json", {})
+    master_banks = master.get("banks") or [] if isinstance(master, dict) else []
+    lookup_banks = lookup.get("banks") or [] if isinstance(lookup, dict) else []
+    master_ids = {b.get("id") for b in master_banks if b.get("id")}
+    lookup_ids = {b.get("id") for b in lookup_banks if b.get("id")}
+    if master_ids != lookup_ids:
+        print(
+            "build_kundli: bank id sets differ between master/active-banks.json and data/lookup.json "
+            f"(master-only: {sorted(master_ids - lookup_ids)}; lookup-only: {sorted(lookup_ids - master_ids)})",
+            file=sys.stderr,
+        )
+        return 1
+    lookup_by_id = {b.get("id"): b for b in lookup_banks}
+
+    apex_owners = {}
+    for lb in lookup_banks:
+        for a in lb.get("apexes") or []:
+            d = a.get("d")
+            if d:
+                apex_owners.setdefault(d, []).append(lb)
+
     contacts = (load("contacts.json", {}) or {}).get("banks", {}) or {}
     incidents = load("incidents.json", {}) or {}
     inc_recs = incidents.get("incidents", {}) or {}
@@ -385,261 +967,123 @@ def main() -> int:
     tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
     legals = (load("legal.json", {}) or {}).get("banks", {}) or {}
     bank_facts = load("bank-facts.json", {}) or {}
+    ifsc_states = load("ifsc_states.json", {}) or {}
+    ifsc_dir = load("ifsc_dir.json", {}) or {}
 
     by_apex = {}
     for h in hosts:
         by_apex.setdefault(h.get("a", ""), []).append(h)
 
+    ctx = {
+        "banks_by_d": banks_by_d,
+        "hosts_by_apex": by_apex,
+        "dnssec": probe("dnssec"),
+        "dmarc": probe("dmarc"),
+        "spf": probe("spf"),
+        "dkim": probe("dkim"),
+        "mail": probe("mail"),
+        "caa": probe("caa"),
+        "ipv6": probe("ipv6"),
+        "ns": probe("ns"),
+        "sectxt": probe("securitytxt"),
+        "web": probe("web"),
+        "ifsc_states": ifsc_states,
+        "ifsc_dir": ifsc_dir,
+        "contacts": contacts,
+        "inc_recs": inc_recs,
+        "inc_by_apex": inc_by_apex,
+        "inc_by_bank": inc_by_bank,
+        "inc_classes": inc_classes,
+        "sweep": sweep,
+        "tickers": tickers,
+        "legals": legals,
+        "bank_facts": bank_facts,
+        "snapshot": snapshot,
+    }
+
     OUT.mkdir(exist_ok=True)
+    if only_ids:
+        unknown = sorted(only_ids - master_ids)
+        if unknown:
+            print(f"build_kundli: unknown bank id(s): {', '.join(unknown)}", file=sys.stderr)
 
-    written = 0
-    for b in banks:
-        d = b.get("d", "")
-        if not d:
+    written_bank = 0
+    written_other = 0
+    written_stub = 0
+
+    for mb in master_banks:
+        bid = mb.get("id")
+        if not bid or (only_ids and bid not in only_ids):
             continue
-        hs = by_apex.get(d, [])
-        m = apex_master.get(d) or {}
-        if only_ids and m.get("id") not in only_ids:
-            continue
-        tk = tickers.get(m.get("id") or "") if m else None
-        wb_apex = web.get(d) or {}
-        wb_www = web.get("www." + d) or {}
-        wb = wb_apex if (wb_apex.get("s") is not None) else wb_www
-        grade = ""
-        if wb and wb.get("s") is not None:
-            grade = GRADE_LETTER(wb.get("g", 0))
+        lb = lookup_by_id.get(bid) or {}
+        page = build_bank_page(mb, lb, apex_owners, ctx)
+        (OUT / f"{bid}.html").write_text(page)
+        written_bank += 1
+        if only_ids:
+            for a in lb.get("apexes") or []:
+                d = a.get("d")
+                if not d:
+                    continue
+                stub_path = OUT / f"{d}.html"
+                if not stub_path.exists():
+                    owners = apex_owners.get(d) or [lb]
+                    stub_path.write_text(build_redirect_stub(d, stub_owner(owners)))
+                    written_stub += 1
 
-        dn = dnssec.get(d) or {}
-        dm = dmarc.get(d) or {}
-        sp = spf.get(d) or {}
-        dk = dkim.get(d) or {}
-        ml = mail.get(d) or {}
-        ca = caa.get(d) or {}
-        ip = ipv6.get(d) or {}
-        nsv = (ns.get(d) or {}).get("ns") or []
-        st = sectxt.get(d) or {}
-        ex = exposed.get(d) or {}
-        ex_hit = sum(1 for v in ex.values() if isinstance(v, dict) and v.get("m")) if isinstance(ex, dict) else 0
-
-        name = m.get("name") or b.get("ifn") or ""
-        cat = m.get("category_label") or m.get("category") or b.get("ift") or ""
-        ifsc = b.get("ic") or ""
-        ifsc_branches = b.get("ifb") or 0
-        ifsc_sample = b.get("ifs") or ""
-
-        title = f"{d} — Bank Kundli · bank.in Birth & Death Registry"
-        desc = (f"{d}: {b.get('h', 0)} hosts ({b.get('a', 0)} alive, {b.get('s', 0)} silent, "
-                f"{b.get('dl', 0)} dead). DNSSEC {dn.get('state', 'unknown')}; DMARC {dm.get('policy', 'none') or 'none'}; "
-                f"IFSC {ifsc or '—'}.")
-        if name:
-            desc = f"{name} ({d}): " + desc
-
-        # Host table rows (alive first, then by first seen)
-        order = {"a": 0, "s": 1, "d": 2}
-        hsorted = sorted(hs, key=lambda h: (order.get(h.get("s"), 3), h.get("f", ""), h.get("d", "")))
-        hrows = []
-        for h in hsorted[:50]:
-            w = web.get(h.get("d")) or {}
-            g = GRADE_LETTER(w.get("g", 0)) if w.get("s") is not None else ""
-            hrows.append(
-                f'<tr><td class="mono">{esc(h.get("d", ""))}</td>'
-                f'<td><span class="dot {badge_cls(h.get("s"))}"></span>{esc({"a": "alive", "s": "silent", "d": "dead"}.get(h.get("s"), h.get("s") or ""))}</td>'
-                f'<td>{esc(h.get("f", ""))}</td>'
-                f'<td>{esc(g)}</td>'
-                f'<td class="tcap">{esc((h.get("t") or "")[:60])}</td></tr>'
-            )
-        more = ""
-        if len(hs) > 50:
-            more = f'<p class="knote">+ {len(hs) - 50} more hosts — <a href="../?q={esc(d)}#panel-census">browse all in the census</a></p>'
-
-        # Probe summary
-        dkim_sel = dk.get("selectors") or (list((dk.get("records") or {}).keys()))
-        ps = []
-        ps.append(pill("DNSSEC signed", dn.get("state") == "signed"))
-        ps.append(pill("DMARC " + (dm.get("policy") or "missing"),
-                       dm.get("policy") in ("reject", "quarantine")))
-        ps.append(pill("SPF strict", sp.get("qualifier") == "-"))
-        ps.append(pill("DKIM", bool(dkim_sel)))
-        ps.append(pill("MTA-STS", bool(ml.get("mta_sts"))))
-        ps.append(pill("DANE", bool(ml.get("dane"))))
-        ps.append(pill("BIMI", bool(ml.get("bimi"))))
-        ps.append(pill("CAA", bool(ca.get("records"))))
-        ps.append(pill("IPv6 apex", bool(ip.get("apex"))))
-        ps.append(pill("security.txt", bool(st.get("found"))))
-        ps.append(pill("HTTPS responses", True if (wb and wb.get("s") is not None) else None))
-
-        st_rows = []
-        if isinstance(ifsc_states.get("states"), list):
-            for s in ifsc_states["states"][:0]:
-                pass
-        state_list = (ifsc_states.get("apex_states") or {}).get(d) or []
-        if state_list:
-            st_html = ", ".join(f"{esc(x[0])} ({x[1]})" for x in state_list[:8])
-        else:
-            st_html = ""
-
-        kpis = [
-            ("hosts", fmtint(b.get("h", 0))),
-            ("alive", fmtint(b.get("a", 0))),
-            ("silent", fmtint(b.get("s", 0))),
-            ("dead", fmtint(b.get("dl", 0))),
-            ("HTTPS hosts", fmtint(b.get("ht", 0))),
-            ("web grade", grade or "—"),
-        ]
-        kpi_html = "".join(f'<div class="kpi"><span class="n">{v}</span><span class="l">{esc(k)}</span></div>' for k, v in kpis)
-
-        facts = [
-            ("Registrant", b.get("regr") or "—"),
-            ("Born (WHOIS created)", b.get("created") or "—"),
-            ("First seen", b.get("first") or "—"),
-            ("Our first probe", b.get("ourfirst") or "—"),
-            ("Registered", yn(b.get("reg"))),
-            ("Delegated", yn(b.get("del"))),
-            ("DNSSEC signed (WHOIS)", yn(b.get("sig"))),
-            ("Nameservers", ", ".join(nsv[:4]) if nsv else f"{b.get('nsc', 0)} known"),
-            ("In-zone NS", yn(b.get("inz"))),
-            ("IFSC code", ifsc or "—"),
-            ("IFSC bank", b.get("ifn") or "—"),
-            ("IFSC type", b.get("ift") or "—"),
-            ("IFSC branches", fmtint(ifsc_branches) if ifsc_branches else "—"),
-            ("Sample IFSC", ifsc_sample or "—"),
-            ("IFSC states", st_html or "—"),
-            ("Active-bank master", m.get("name") or "—"),
-            ("Category", m.get("category_label") or m.get("category") or "—"),
-            ("RBI listed", yn(m.get("rbi_listed")) if m else "—"),
-            ("Stock listing", (f"NSE: {tk.get('symbol')} · ISIN {tk.get('isin', '')}" if tk else "Not listed on NSE") if m else "—"),
-        ]
-        facts_html = "".join(
-            f'<tr><th>{esc(k)}</th><td>{esc(v) if v not in (None, "") else "—"}</td></tr>' for k, v in facts
-        )
-        contact = contacts.get(m.get("id")) or {}
-        contact_facts_html, contact_note_html = contact_rows(contact)
-        inc_html = incidents_section_html(d, m, inc_recs, inc_by_apex, inc_by_bank, inc_classes, sweep)
-        legal_facts_html, legal_note_html = legal_rows(legals.get(m.get("id")) or {})
-        profile_html = profile_block(bank_facts, m.get("id") or "")
-
-        timeline = []
-        if b.get("created"):
-            timeline.append(("Birth certificate (WHOIS created)", b["created"]))
-        if b.get("first"):
-            timeline.append(("First seen in corpus", b["first"]))
-        if b.get("ourfirst"):
-            timeline.append(("First live in our probe ledger", b["ourfirst"]))
-        if b.get("dl"):
-            timeline.append(("Dead hosts", str(b["dl"])))
-        tl_html = "".join(f'<li><span class="tldate">{esc(dt)}</span><span>{esc(lbl)}</span></li>' for lbl, dt in timeline)
-
-        canonical = f"{BASE}/bank/{d}.html"
-        og_title = f"{d} — Bank Kundli"
-        ld = {
-            "@context": "https://schema.org",
-            "@type": "WebPage",
-            "name": f"{name or d} — Bank Kundli",
-            "url": canonical,
-            "isPartOf": {"@type": "WebSite", "name": "bank.in Birth & Death Registry", "url": BASE + "/"},
-            "about": {"@type": "Organization", "name": name or d},
-        }
-        extra_head = (
-            f'<link rel="canonical" href="{esc(canonical)}">\n'
-            f'<meta property="og:title" content="{esc(og_title)}">\n'
-            f'<meta property="og:description" content="{esc(desc)}">\n'
-            f'<meta property="og:url" content="{esc(canonical)}">\n'
-            '<meta property="og:type" content="website">\n'
-            '<meta name="robots" content="index,follow">'
-        )
-
-        body = f"""  <p class="kicker">Bank Kundli</p>
-  <h1>{esc(d)}</h1>
-  <p class="ksub">{esc(name or "—")}{(" · " + esc(cat)) if cat else ""}{(" · NSE: " + esc(tk.get("symbol", ""))) if tk else ""}</p>
-  <div class="kgrid">{kpi_html}</div>
-{profile_html}  <section class="kcard kcontact">
-    <h2>Contact</h2>
-    <table class="kfacts">{contact_facts_html}</table>
-    {contact_note_html}
-  </section>
-  <section class="kcard klegal">
-    <h2>Legal &amp; listing</h2>
-    <table class="kfacts">{legal_facts_html}</table>
-    {legal_note_html}
-  </section>
-  <section class="kcard">
-    <h2>Life record</h2>
-    <ul class="ktimeline">{tl_html or '<li>No dates recorded</li>'}</ul>
-  </section>
-  <section class="kcard">
-    <h2>Trust signals</h2>
-    <div class="kpills">{''.join(ps)}</div>
-    <details class="kgloss"><summary>What do these checks mean? (?)</summary><ul>{''.join(f'<li><b>{esc(k)}</b> — {esc(v)}</li>' for k, v in PILL_TIPS)}</ul></details>
-    <p class="knote">Probes are read-only DNS/HTTP checks. Grade is the web-header grade (HSTS/CSP/XFO/XCTO/Referrer-Policy/Permissions-Policy).</p>
-  </section>
-{inc_html}  <section class="kcard">
-    <h2>Facts</h2>
-    <table class="kfacts">{facts_html}</table>
-  </section>
-  <section class="kcard">
-    <h2>Estate ({len(hs)} hosts)</h2>
-    <div class="ktable-wrap" tabindex="0" role="region" aria-label="Hosts of {esc(d)}">
-      <table class="khosts">
-        <thead><tr><th>Host</th><th>Status</th><th>First seen</th><th>Grade</th><th>Title</th></tr></thead>
-        <tbody>{''.join(hrows) or '<tr><td colspan="5">No hosts recorded</td></tr>'}</tbody>
-      </table>
-    </div>
-    <p class="table-hint">Swipe the table sideways for more columns →</p>
-    {more}
-  </section>
-  <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>"""
-
-        page = theme.document(
-            title,
-            desc,
-            prefix="../",
-            active="bank",
-            crumbs=[("Bankregistry", ""), ("Bank Kundli", "bank/"), (d, None)],
-            snapshot=snapshot,
-            extra_css=("kundli.css",),
-            extra_head=extra_head,
-            jsonld=ld,
-            body=body,
-            main_class="kwrap",
-        )
-        page = page.replace("</body>", GOAT + "\n</body>")
-        (OUT / f"{d}.html").write_text(page)
-        written += 1
-
-    print(f"wrote {written} kundli pages → bank/")
     if not only_ids:
-        build_index(banks, master, snapshot, incidents)
+        for d, owners in sorted(apex_owners.items()):
+            (OUT / f"{d}.html").write_text(build_redirect_stub(d, stub_owner(owners)))
+            written_stub += 1
+        others = [o for o in (lookup.get("others") or []) if o.get("d")]
+        for o in others:
+            (OUT / f"{o['d']}.html").write_text(build_other_page(o, ctx))
+            written_other += 1
+        expected = {"index.html"}
+        expected.update(f"{b.get('id')}.html" for b in master_banks if b.get("id"))
+        expected.update(f"{d}.html" for d in apex_owners)
+        expected.update(f"{o['d']}.html" for o in others)
+        for p in OUT.glob("*.html"):
+            if p.name not in expected:
+                p.unlink()
+
+    print(
+        f"wrote {written_bank} bank kundli pages, {written_other} other-domain pages, "
+        f"{written_stub} redirect stubs → bank/"
+    )
+    if not only_ids:
+        build_index(master, lookup, ctx, snapshot)
     return 0
 
 
-def build_index(banks, master, snapshot, incidents=None):
-    """Write bank/index.html — an A–Z, searchable index of every bank and its kundli pages."""
-    pages = {b.get("d") for b in banks if b.get("d")}
+def build_index(master, lookup, ctx, snapshot):
+    """Write bank/index.html — an A–Z, searchable index of every active bank."""
     master_banks = master.get("banks", []) if isinstance(master, dict) else []
-    incidents = incidents or {}
-    inc_recs = incidents.get("incidents", {}) or {}
-    inc_by_bank = incidents.get("by_bank", {}) or {}
-    tickers = (load("tickers.json", {}) or {}).get("tickers", {}) or {}
+    lookup_by_id = {b.get("id"): b for b in (lookup.get("banks") or []) if b.get("id")}
+    tickers = ctx["tickers"] or {}
     rows = []
-    covered = set()
     for b in master_banks:
-        apexes = [a for a in (b.get("apexes") or []) if a in pages]
-        if not apexes:
+        bid = b.get("id") or ""
+        if not bid:
             continue
-        covered.update(apexes)
-        inc_ids = inc_by_bank.get(b.get("id") or "") or []
+        lb = lookup_by_id.get(bid) or {}
+        apexes = [a.get("d") for a in (lb.get("apexes") or []) if a.get("d")]
+        inc_recs = bank_incident_records(bid, apexes, ctx)
         inc_link = ""
-        if inc_ids and inc_ids[0] in inc_recs:
-            inc_link = f"incidents/{(inc_recs[inc_ids[0]].get('apexes') or apexes)[0]}.html"
+        if inc_recs:
+            la = (inc_recs[0].get("apexes") or apexes or [""])[0]
+            inc_link = f"incidents/{la}.html" if la else "incidents/"
+        name = b.get("name") or lb.get("name") or bid
+        tk = tickers.get(bid) or {}
         rows.append({
-            "name": b.get("name") or apexes[0],
-            "cat": b.get("category_label") or b.get("category") or "",
-            "rbi": bool(b.get("rbi_listed")),
-            "ticker": (tickers.get(b.get("id") or "") or {}).get("symbol", ""),
-            "ifsc": b.get("ifsc_codes") or [],
-            "aliases": b.get("aliases") or [],
+            "id": bid,
+            "name": name,
+            "cat": b.get("category_label") or b.get("category") or lb.get("cat") or "",
+            "rbi": bool(b.get("rbi_listed")) if "rbi_listed" in b else bool(lb.get("rbi")),
+            "ticker": tk.get("symbol") or lb.get("ticker") or "",
+            "ifsc": b.get("ifsc_codes") or lb.get("ifsc") or [],
+            "aliases": b.get("aliases") or lb.get("aliases") or [],
             "apexes": apexes,
-            "inc_n": len(inc_ids),
+            "inc_n": len(inc_recs),
             "inc_link": inc_link,
         })
 
@@ -648,37 +1092,52 @@ def build_index(banks, master, snapshot, incidents=None):
         return c if "A" <= c <= "Z" else "#"
 
     rows.sort(key=lambda r: (letter(r["name"]) == "#", letter(r["name"]), r["name"].lower()))
+
     unmatched = sorted(
-        [b for b in banks if b.get("d") and b.get("d") not in covered],
-        key=lambda b: (letter(b.get("d", "")) == "#", b.get("d", "").lower()),
+        [o for o in (lookup.get("others") or []) if o.get("d")],
+        key=lambda o: (letter(o.get("d", "")) == "#", o.get("d", "").lower()),
     )
 
     groups = {}
     for r in rows:
         groups.setdefault(letter(r["name"]), []).append(r)
 
-    letters = sorted(set(groups) | {letter(b.get("d", "")) for b in unmatched},
-                     key=lambda x: (x == "#", x))
+    letters = sorted(
+        set(groups) | {letter(o.get("d", "")) for o in unmatched},
+        key=lambda x: (x == "#", x),
+    )
 
     def bank_item(r):
-        q = " ".join([r["name"]] + list(r["aliases"]) + list(r["ifsc"]) + list(r["apexes"]) + ([r["ticker"]] if r.get("ticker") else [])).lower()
+        q = " ".join(
+            [r["name"]] + list(r["aliases"]) + list(r["ifsc"]) + list(r["apexes"])
+            + ([r["ticker"]] if r.get("ticker") else [])
+        ).lower()
         cat = f'<span class="kcat">{esc(r["cat"])}</span>' if r["cat"] else ""
         rbi = ' <span class="krbi">RBI-listed</span>' if r["rbi"] else ""
         tkb = f' <span class="kcat mono" title="NSE stock ticker (listed bank)">NSE: {esc(r["ticker"])}</span>' if r.get("ticker") else ""
         ifsc = f'<span class="kifsc">IFSC {esc(", ".join(r["ifsc"]))}</span>' if r["ifsc"] else ""
-        apexes = "".join(f'<a class="kapexlink" href="{esc(a)}.html">{esc(a)}</a>' for a in r["apexes"])
-        inc = (f' <a class="kincbadge" href="{esc(r["inc_link"])}" title="Cyber incidents recorded for this bank">'
-               f'⚠ {r["inc_n"]} incident{"s" if r["inc_n"] != 1 else ""}</a>') if r.get("inc_n") else ""
+        if r["apexes"]:
+            apexes = "".join(
+                f'<a class="kapexlink" href="{esc(r["id"])}.html#apex-{esc(a)}">{esc(a)}</a>'
+                for a in r["apexes"]
+            )
+        else:
+            apexes = '<span class="kcat">no .bank.in apex</span>'
+        inc = (
+            f' <a class="kincbadge" href="{esc(r["inc_link"])}" title="Cyber incidents recorded for this bank">'
+            f'⚠ {r["inc_n"]} incident{"s" if r["inc_n"] != 1 else ""}</a>'
+        ) if r.get("inc_n") else ""
         return (
             f'<li class="kbank" data-q="{esc(q)}" data-letter="{letter(r["name"])}">'
-            f'<div class="kbmain"><span class="kbname">{esc(r["name"])}</span>{rbi}{tkb} {cat} {ifsc}{inc}</div>'
+            f'<div class="kbmain"><a class="kbname" href="{esc(r["id"])}.html">{esc(r["name"])}</a>{rbi}{tkb} {cat} {ifsc}{inc}</div>'
             f'<div class="kapex">{apexes}</div></li>'
         )
 
-    def other_item(b):
-        d = b.get("d", "")
-        label = b.get("ifn") or b.get("regr") or ""
-        q = " ".join([d, label, b.get("ift") or ""]).lower()
+    def other_item(o):
+        d = o.get("d", "")
+        oname = o.get("name") or ""
+        label = oname if oname and oname != d else (o.get("cat") or "")
+        q = " ".join([d, oname, o.get("cat") or ""]).lower()
         meta = f'<span class="kcat">{esc(label)}</span>' if label else ""
         return (
             f'<li class="kbank" data-q="{esc(q)}" data-letter="{letter(d)}">'
@@ -692,9 +1151,11 @@ def build_index(banks, master, snapshot, incidents=None):
             f'<section class="kgroup"><h2 class="kletter" id="l-{esc(L)}">{esc(L)}</h2>'
             f'<ul class="klist">{items}</ul></section>'
         )
-    other_items = "".join(other_item(b) for b in unmatched)
+    other_items = "".join(other_item(o) for o in unmatched)
+    total_other = len(unmatched)
     other_section = (
-        f'<section class="kgroup" id="ki-other-sec"><h2 class="kletter" id="other">Other .bank.in domains</h2>'
+        f'<section class="kgroup" id="ki-other-sec">'
+        f'<h2 class="kletter" id="other">Unmatched .bank.in domains ({total_other})</h2>'
         f'<p class="ksub kother-sub">Domains with a kundli page not yet tied to an active bank in the master register.</p>'
         f'<ul class="klist" id="ki-other">{other_items}</ul></section>'
     ) if unmatched else ""
@@ -705,11 +1166,13 @@ def build_index(banks, master, snapshot, incidents=None):
 
     total_banks = len(rows)
     total_links = sum(len(r["apexes"]) for r in rows)
-    total_other = len(unmatched)
 
     canonical = f"{BASE}/bank/"
-    desc = (f"A–Z index of Bank Kundli pages: {total_banks} banks, {total_links} .bank.in domains, "
-            f"plus {total_other} other .bank.in domains. Search by bank name, IFSC code or domain.")
+    desc = (
+        f"A–Z index of Bank Kundli pages: {total_banks} banks, {total_links} .bank.in domains, "
+        f"plus {total_other} unmatched .bank.in domains. One page per bank; search by bank name, "
+        "IFSC code or domain."
+    )
     ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -771,7 +1234,7 @@ def build_index(banks, master, snapshot, incidents=None):
 
     body = f"""  <p class="kicker">Bank Kundli · index</p>
   <h1>All banks, A to Z</h1>
-  <p class="ksub">{total_banks:,} banks with a Bank Kundli · {total_links:,} .bank.in domains · {total_other:,} other .bank.in domains. One page per domain: birth date, hosts, trust checks, IFSC identity.</p>
+  <p class="ksub">{total_banks:,} banks with a Bank Kundli · {total_links:,} .bank.in domains · {total_other:,} unmatched .bank.in domains. One page per bank; each of its .bank.in domains has its own section — birth date, hosts, trust checks, IFSC identity.</p>
   <div class="kcontrols">
     <input id="ki-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search bank name, IFSC code or .bank.in domain…" aria-label="Search banks">
     <div class="kletters" id="ki-letters">{chips}</div>
@@ -798,7 +1261,7 @@ def build_index(banks, master, snapshot, incidents=None):
     )
     page = page.replace("</body>", GOAT + "\n</body>")
     (OUT / "index.html").write_text(page)
-    print(f"wrote bank/index.html — {total_banks} banks, {total_links} kundli links, {total_other} other domains")
+    print(f"wrote bank/index.html — {total_banks} banks, {total_links} kundli links, {total_other} unmatched domains")
 
 
 def fmtint(n):

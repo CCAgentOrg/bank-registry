@@ -164,7 +164,7 @@ def main():
     A(f"- [Host scans]({BASE}/hosts/): host estate and trust-check hub — DNSSEC, DMARC, SPF, DKIM, MTA-STS, DANE, BIMI, security.txt, HTTPS/TLS coverage; searchable host explorer with status and flags; links to the per-bank Kundli and Data quality.")
     A(f"- [Docs]({BASE}/docs/): how the registry is built — [about]({BASE}/about.html), [agents we use]({BASE}/docs/agents.html), [sources]({BASE}/docs/sources.html), [methodology & editorial bar]({BASE}/docs/methodology.html), [data & agents]({BASE}/docs/data.html), [data quality]({BASE}/quality.html), [RBI rules]({BASE}/regulatory.html).")
     A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
-    A(f"- [Find your bank — Bank Kundli]({BASE}/?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, cyber incidents, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per apex also exists at `{BASE}/bank/<apex>.html` (e.g. `{BASE}/bank/sbi.bank.in.html`); the static A–Z index is at `{BASE}/bank/`.")
+    A(f"- [Find your bank — Bank Kundli]({BASE}/?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, cyber incidents, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per bank exists at `{BASE}/bank/<bank-id>.html` (e.g. `{BASE}/bank/state-bank-of-india.html`), with each of its .bank.in domains anchored at `#apex-<apex>`; legacy apex URLs (`{BASE}/bank/<apex>.html`) redirect to the bank page. The static A–Z index is at `{BASE}/bank/`.")
     inc_counts = inc.get("counts") or {}
     n_inc = inc_counts.get("incidents", len(inc.get("incidents") or {}))
     n_banks = inc_counts.get("banks", len(inc.get("by_bank") or {}))
@@ -450,10 +450,16 @@ __BANK_URLS__
 </urlset>
 """
     bank_urls = []
-    for p in sorted((ROOT / "bank").glob("*.html")) if (ROOT / "bank").exists() else []:
-        if p.name == "index.html":
-            continue
-        bank_urls.append(f"  <url><loc>{BASE}/bank/{p.name}</loc><lastmod>{snap}</lastmod></url>")
+    master_doc = load("master/active-banks.json") or {}
+    lookup_doc = load("data/lookup.json") or {}
+    for b in sorted(master_doc.get("banks") or [], key=lambda x: x.get("id") or ""):
+        bid = b.get("id")
+        if bid:
+            bank_urls.append(f"  <url><loc>{BASE}/bank/{bid}.html</loc><lastmod>{snap}</lastmod></url>")
+    for o in sorted(lookup_doc.get("others") or [], key=lambda x: x.get("d") or ""):
+        d = o.get("d")
+        if d:
+            bank_urls.append(f"  <url><loc>{BASE}/bank/{d}.html</loc><lastmod>{snap}</lastmod></url>")
     for apex in sorted((inc.get("by_apex") or {}).keys()):
         bank_urls.append(f"  <url><loc>{BASE}/bank/incidents/{apex}.html</loc><lastmod>{snap}</lastmod></url>")
     bank_urls.append(f"  <url><loc>{BASE}/bank/incidents/</loc><lastmod>{snap}</lastmod></url>")

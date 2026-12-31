@@ -361,6 +361,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
             f'<a href="{esc(a)}.html">{esc(a)}</a>' for a in other_apexes
         )
         cross = f'<p class="knote">Incident pages for the other domains of this bank: {links}</p>'
+    kundli_href = f"../{bank_id}.html#apex-{apex}" if bank_id else f"../{apex}.html"
     if n:
         title = f"{apex} — Cyber incidents ({n})"
         desc = (
@@ -371,7 +372,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
         tk_sub = (f' · NSE: <span class="mono">{esc(tk.get("symbol", ""))}</span>'
                   + (f' · ISIN <span class="mono">{esc(tk.get("isin", ""))}</span>' if tk.get("isin") else "")) if tk else ""
         sw = f" · {sweep_note}" if sweep else ""
-        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>){tk_sub}{sw} · last updated {esc(updated)}"
+        sub = f"{n} recorded incident{n if n == 1 else 's'} · domain <a href=\"{esc(kundli_href)}\">{esc(apex)}</a> (its <a href=\"{esc(kundli_href)}\">Bank Kundli</a>){tk_sub}{sw} · last updated {esc(updated)}"
         robots = "index,follow"
         body_cards = cards
     else:
@@ -381,12 +382,12 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
             f"public record swept by the bank.in Birth & Death Registry ({sweep_note}). "
             f"Part of the Bank Kundli."
         )
-        sub = f"No cyber incidents recorded · {sweep_note} · domain <a href=\"../{esc(apex)}.html\">{esc(apex)}</a> (its <a href=\"../{esc(apex)}.html\">Bank Kundli</a>) · checked {esc(updated)}"
+        sub = f"No cyber incidents recorded · {sweep_note} · domain <a href=\"{esc(kundli_href)}\">{esc(apex)}</a> (its <a href=\"{esc(kundli_href)}\">Bank Kundli</a>) · checked {esc(updated)}"
         robots = "noindex,follow"
         body_cards = f"""  <section class="kcard kempty">
     <h2>No cyber incidents recorded</h2>
     <p class="kiclaim">We found no publicly reported cyber incident tied to {esc(name)} and its .bank.in domain {esc(apex)} in the public record: regulator orders, news reporting, breach-claim trackers and exchange filings ({esc(sweep_note)}). Absence of an entry records what was publicly reported and verified — it is not proof that no incident occurred.</p>
-    <p class="knote">Check the <a href="../{esc(apex)}.html">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a> · <a href="timeline.html">chronological timeline</a>.</p>
+    <p class="knote">Check the <a href="{esc(kundli_href)}">Bank Kundli</a> for day-to-day security posture (DNS, email authentication, TLS, exposed files), or browse <a href="./">banks with recorded incidents</a> · <a href="timeline.html">chronological timeline</a>.</p>
   </section>
 """
     canonical = f"{BASE}/bank/incidents/{apex}.html"
@@ -414,7 +415,7 @@ def build_page(apex, bank_id, meta, incidents, snapshot, seed_updated, window, t
   <section class="kcard">
     <h2>What this page tracks</h2>
     <p class="kiclaim">Public cyber incidents tied to this bank across the public record, all years: breach and extortion claims, ransomware, defacements, cyber heists, unauthorised digital transfers, bot/DDoS outages, incidents the bank itself disclosed and regulatory findings. Every row carries a claim-status pill — bank-confirmed, regulator-confirmed, verified by our bench, reported, under verification, or unverified claim — and links to the source. Claims are summarised without any personal data; a leak-site listing is never proof of a breach.</p>
-    <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="../{esc(apex)}.html">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="timeline.html">chronological timeline</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
+    <p class="knote">Routine probe findings (exposed files, missing DNSSEC, weak headers) are not incidents; they live on the <a href="{esc(kundli_href)}">kundli's trust signals</a> and in the <a href="../../?tab=reports">reports</a>. Curated by CashlessConsumer's security desk — <a href="./">all banks with incidents</a> · <a href="timeline.html">chronological timeline</a> · <a href="https://cyber.cashlessconsumer.in/pages/incidents.html" rel="noopener">our incident ledger</a>.</p>
   </section>
   {cross}
   <p class="kfoot">Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>"""
