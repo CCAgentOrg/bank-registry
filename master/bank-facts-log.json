@@ -45853,6 +45853,150 @@
     "verifier-b": "ebc4348cb2245bdb41892375d2e4d55c04dd9b18a069933b7f92e567d63a5e54",
     "review": "998a69a03de7a11aa7b7122d922a4341f34b02fb44c1cb922349dfeb3d034b93"
    }
+  },
+  {
+   "at": "2026-12-31T19:32:58.376030+00:00",
+   "bank_id": "the-berhampore-cooperative-central-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: page states 'updated as on December 21, 2026' and carries the row 'Berhampore Co-Op Central Bank Ltd.,' immediately before the separate namesake row 'Berhampur Co-Operative Urban Bank Ltd.,,Ganjam,Odisha'. Both verifiers confirmed (identity_ok=true) on the same list, so the entry ties to the packet's legal name and not the namesake.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-927b9f6b",
+    "verifier_a": "verifiera-0fe990c8",
+    "verifier_b": "verifierb-67740cbd",
+    "reviewer": "review-a522f9aa"
+   },
+   "bundle": "2026-12-31-191915-batch",
+   "bundle_hashes": {
+    "scout": "e1d02c264ae35b3e9f8899177da25c1fa956e6c8d025d648b0c3cbf31f7fb220",
+    "verifier-a": "a1557b870826f5ea4221b87270ba179b6a485e2f7c351f677d1855682a419aa9",
+    "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
+    "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
+   }
+  },
+  {
+   "at": "2026-12-31T19:32:58.376030+00:00",
+   "bank_id": "the-berhampore-cooperative-central-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://berhampurccb.bank.in/about.html (packet apex): 'The Berhampore Co-op. Central Bank Ltd., Berhampur ... with its registered office at: Telephone Bhawan Road, Berhampur, Post- Berrhampur, Dist- Ganjam PIN- 760001'; site header reads 'Berhampur,Ganjam,Odisha'. Both verifiers confirmed the same value with identity_ok=true.",
+   "value": "Berhampur, Odisha",
+   "requested_value": "Berhampur, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-927b9f6b",
+    "verifier_a": "verifiera-0fe990c8",
+    "verifier_b": "verifierb-67740cbd",
+    "reviewer": "review-a522f9aa"
+   },
+   "bundle": "2026-12-31-191915-batch",
+   "bundle_hashes": {
+    "scout": "e1d02c264ae35b3e9f8899177da25c1fa956e6c8d025d648b0c3cbf31f7fb220",
+    "verifier-a": "a1557b870826f5ea4221b87270ba179b6a485e2f7c351f677d1855682a419aa9",
+    "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
+    "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
+   }
+  },
+  {
+   "at": "2026-12-31T19:32:58.376030+00:00",
+   "bank_id": "the-berhampore-cooperative-central-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same About page I fetched gives the registered name verbatim ('The Berhampore Co-op. Central Bank Ltd., Berhampur is registered as \"Co-operative Society\" under the Odisha Co-operative Societies Act, 1962'), and the bank's own incumbency page reads 'THE BERHAMPORE CO-OPERATIVE CENTRAL BANK LTD., BRAHMAPUR, GANJAM'. DICGC lists 'Berhampore Co-Op Central Bank Ltd.' The trading form 'Berhampur Central Cooperative Bank Ltd.' is site branding, not the registered name. Both verifiers confirmed.",
+   "value": "The Berhampore Co-op. Central Bank Ltd.",
+   "requested_value": "The Berhampore Co-op. Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-927b9f6b",
+    "verifier_a": "verifiera-0fe990c8",
+    "verifier_b": "verifierb-67740cbd",
+    "reviewer": "review-a522f9aa"
+   },
+   "bundle": "2026-12-31-191915-batch",
+   "bundle_hashes": {
+    "scout": "e1d02c264ae35b3e9f8899177da25c1fa956e6c8d025d648b0c3cbf31f7fb220",
+    "verifier-a": "a1557b870826f5ea4221b87270ba179b6a485e2f7c351f677d1855682a419aa9",
+    "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
+    "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
+   }
+  },
+  {
+   "at": "2026-12-31T19:32:58.376030+00:00",
+   "bank_id": "the-berhampore-cooperative-central-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://odishascb.bank.in/chief_executive_officers.php shows row 5 'Sri Pradeep Kumar parida, CCB Cadre-DGM, Berhampur CCB, adminsection@berhampurccb.com' (bank's own domain), while row 4 assigns Sri Bharata Chandra Sahoo to Banki CCB. The apparent conflict is the bank's own secretary incumbency page, which I also fetched: its series ends at 'Sri BHARATA CHANDRA SAHOO,D.G.M,OSCB 10-07-2024 Till Date' — a 2024-dated entry not updated since. The state apex's live list (page copyright 2026) is the current deputation record and names the same officer elsewhere, so the conflict resolves in favour of Parida. Both verifiers confirmed with identity_ok=true and flagged the same stale page.",
+   "value": "Pradeep Kumar Parida",
+   "requested_value": "Pradeep Kumar Parida",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-927b9f6b",
+    "verifier_a": "verifiera-0fe990c8",
+    "verifier_b": "verifierb-67740cbd",
+    "reviewer": "review-a522f9aa"
+   },
+   "bundle": "2026-12-31-191915-batch",
+   "bundle_hashes": {
+    "scout": "e1d02c264ae35b3e9f8899177da25c1fa956e6c8d025d648b0c3cbf31f7fb220",
+    "verifier-a": "a1557b870826f5ea4221b87270ba179b6a485e2f7c351f677d1855682a419aa9",
+    "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
+    "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
+   }
+  },
+  {
+   "at": "2026-12-31T19:32:58.376030+00:00",
+   "bank_id": "the-berhampore-cooperative-central-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page I fetched states the bank is 'registered as \"Co-operative Society\" under the Odisha Co-operative Societies Act, 1962 (Orissa Act- 2 of 1963)'; the packet categorises it as dccb. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-927b9f6b",
+    "verifier_a": "verifiera-0fe990c8",
+    "verifier_b": "verifierb-67740cbd",
+    "reviewer": "review-a522f9aa"
+   },
+   "bundle": "2026-12-31-191915-batch",
+   "bundle_hashes": {
+    "scout": "e1d02c264ae35b3e9f8899177da25c1fa956e6c8d025d648b0c3cbf31f7fb220",
+    "verifier-a": "a1557b870826f5ea4221b87270ba179b6a485e2f7c351f677d1855682a419aa9",
+    "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
+    "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
+   }
+  },
+  {
+   "at": "2026-12-31T19:32:58.376030+00:00",
+   "bank_id": "the-berhampore-cooperative-central-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page I fetched places the bank under the Odisha Co-operative Societies Act, 1962 and refers to prior sanction of 'the Registrar, of Co-operative Societies'; the site's own useful-links block points to 'RCS, ODISHA' (rcsodisha.nic.in). The registering authority is therefore the Odisha state RCS. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Odisha",
+   "requested_value": "Registrar of Co-operative Societies, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-927b9f6b",
+    "verifier_a": "verifiera-0fe990c8",
+    "verifier_b": "verifierb-67740cbd",
+    "reviewer": "review-a522f9aa"
+   },
+   "bundle": "2026-12-31-191915-batch",
+   "bundle_hashes": {
+    "scout": "e1d02c264ae35b3e9f8899177da25c1fa956e6c8d025d648b0c3cbf31f7fb220",
+    "verifier-a": "a1557b870826f5ea4221b87270ba179b6a485e2f7c351f677d1855682a419aa9",
+    "verifier-b": "dca314e2a00837e877a2875d600a3966bb553d84df5132cedb349bcdb25cca79",
+    "review": "2d17949f3ce3066c60ea9711fefff5f1fc746f78e397d0d1f6d83a5ea5a35a3d"
+   }
   }
  ]
 }
