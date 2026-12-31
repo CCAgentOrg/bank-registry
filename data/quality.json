@@ -382,6 +382,1406 @@
    },
    "schema": 1,
    "updated_at": "2026-12-31T00:42:08+00:00"
+  },
+  "by_category": {
+   "probes": {
+    "benchmark": {
+     "scope": "comparison_sample",
+     "denominator": 0,
+     "method": "comparison sample of non-.bank.in main-bank and gov.in sites; not mapped to registry banks",
+     "mapped": false,
+     "by_category": []
+    },
+    "caa": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "cname-hosts": {
+     "scope": "alive_hosts",
+     "denominator": 1340,
+     "method": "eligible banks with at least one alive host; covered if any alive host present in this probe's results maps to one of the bank's apexes (longest-suffix apex match)",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 296,
+       "covered": 296,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 836,
+       "covered": 834,
+       "coverage_pct": 99.8
+      },
+      {
+       "category": "ucb-s",
+       "banks": 58,
+       "covered": 58,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "cname": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "dkim": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "dmarc": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "dnssec": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "exposed": {
+     "scope": "alive_hosts",
+     "denominator": 1340,
+     "method": "eligible banks with at least one alive host; covered if any alive host present in this probe's results maps to one of the bank's apexes (longest-suffix apex match)",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 296,
+       "covered": 256,
+       "coverage_pct": 86.5
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 36,
+       "coverage_pct": 92.3
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 29,
+       "coverage_pct": 90.6
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 836,
+       "covered": 735,
+       "coverage_pct": 87.9
+      },
+      {
+       "category": "ucb-s",
+       "banks": 58,
+       "covered": 54,
+       "coverage_pct": 93.1
+      }
+     ]
+    },
+    "ipv6": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "mail": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "mx": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "ns": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "securitytxt": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "spf": {
+     "scope": "bank_apexes",
+     "denominator": 1384,
+     "method": "eligible banks with at least one apex in data/lookup.json; covered if any of their apexes is a key in this probe's results",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 303,
+       "covered": 303,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 871,
+       "covered": 866,
+       "coverage_pct": 99.4
+      },
+      {
+       "category": "ucb-s",
+       "banks": 60,
+       "covered": 60,
+       "coverage_pct": 100.0
+      }
+     ]
+    },
+    "web": {
+     "scope": "alive_hosts",
+     "denominator": 1340,
+     "method": "eligible banks with at least one alive host; covered if any alive host present in this probe's results maps to one of the bank's apexes (longest-suffix apex match)",
+     "mapped": true,
+     "by_category": [
+      {
+       "category": "dccb",
+       "banks": 296,
+       "covered": 296,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "foreign",
+       "banks": 39,
+       "covered": 39,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "lab",
+       "banks": 2,
+       "covered": 2,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "pb",
+       "banks": 5,
+       "covered": 5,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "private",
+       "banks": 21,
+       "covered": 21,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "psb",
+       "banks": 12,
+       "covered": 12,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "rrb",
+       "banks": 28,
+       "covered": 28,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "scb",
+       "banks": 32,
+       "covered": 32,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "sfb",
+       "banks": 11,
+       "covered": 11,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-o",
+       "banks": 836,
+       "covered": 836,
+       "coverage_pct": 100.0
+      },
+      {
+       "category": "ucb-s",
+       "banks": 58,
+       "covered": 58,
+       "coverage_pct": 100.0
+      }
+     ]
+    }
+   }
+  }
+ },
+ "datasets": {
+  "reference_date": "2026-12-31",
+  "definition": "Moving datasets from data/catalog.json with a concrete on-disk path. Wildcard catalog entries (probes/*.json, badges/*.json, exports/*.csv), static files, and this report (data/quality.json) are excluded. as_of is taken from an explicit top-level metadata field in the committed file (generated_at, snapshot, updated, date, generated, fetched_at, as_of or created); files without one are reported as no timestamp, never from filesystem mtime. Age is measured against reference_date.",
+  "files": [
+   {
+    "path": "alerts.json",
+    "class": "derived",
+    "producer": "scripts/alerts.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-30",
+    "as_of_field": "generated",
+    "age_days": 1,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "bank-facts.json",
+    "class": "derived",
+    "producer": "scripts/build_bank_facts.py",
+    "cadence": "after fact_ops.py apply or a periodic maintenance bundle; rebuilt before Kundli",
+    "as_of": "2026-12-31",
+    "as_of_field": "generated_at",
+    "age_days": 0,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "banks.json",
+    "class": "derived",
+    "producer": "scripts/build.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "",
+    "as_of_field": "",
+    "age_days": null,
+    "status": "no timestamp",
+    "status_class": ""
+   },
+   {
+    "path": "changes.json",
+    "class": "derived",
+    "producer": "scripts/changes.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-30",
+    "as_of_field": "updated",
+    "age_days": 1,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "hosts.json",
+    "class": "derived",
+    "producer": "scripts/build.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "",
+    "as_of_field": "",
+    "age_days": null,
+    "status": "no timestamp",
+    "status_class": ""
+   },
+   {
+    "path": "ifsc_states.json",
+    "class": "derived",
+    "producer": "scripts/build_ifsc_states.py",
+    "cadence": "on IFSC refresh (manual) + rebuild; state totals from cache",
+    "as_of": "2026-12-17",
+    "as_of_field": "updated",
+    "age_days": 14,
+    "status": "stale",
+    "status_class": "bad"
+   },
+   {
+    "path": "incidents.json",
+    "class": "derived",
+    "producer": "scripts/build_incidents.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-30",
+    "as_of_field": "snapshot",
+    "age_days": 1,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "lookup.json",
+    "class": "derived",
+    "producer": "scripts/build_lookup.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-30",
+    "as_of_field": "snapshot",
+    "age_days": 1,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "reports.json",
+    "class": "derived",
+    "producer": "scripts/reports.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-30",
+    "as_of_field": "date",
+    "age_days": 1,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "stats.json",
+    "class": "derived",
+    "producer": "scripts/build.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-30",
+    "as_of_field": "snapshot",
+    "age_days": 1,
+    "status": "fresh",
+    "status_class": "ok"
+   },
+   {
+    "path": "upstream/domains.csv",
+    "class": "upstream",
+    "producer": "scripts/fetch_upstream.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "",
+    "as_of_field": "",
+    "age_days": null,
+    "status": "no timestamp",
+    "status_class": ""
+   },
+   {
+    "path": "upstream/domains.txt",
+    "class": "upstream",
+    "producer": "scripts/fetch_upstream.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "",
+    "as_of_field": "",
+    "age_days": null,
+    "status": "no timestamp",
+    "status_class": ""
+   },
+   {
+    "path": "upstream/hostnames-live.txt",
+    "class": "upstream",
+    "producer": "scripts/fetch_upstream.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "",
+    "as_of_field": "",
+    "age_days": null,
+    "status": "no timestamp",
+    "status_class": ""
+   },
+   {
+    "path": "upstream/hostnames.txt",
+    "class": "upstream",
+    "producer": "scripts/fetch_upstream.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "",
+    "as_of_field": "",
+    "age_days": null,
+    "status": "no timestamp",
+    "status_class": ""
+   },
+   {
+    "path": "upstream/rbi-banklist.json",
+    "class": "upstream",
+    "producer": "scripts/fetch_rbi_banklist.py",
+    "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
+    "as_of": "2026-12-16",
+    "as_of_field": "fetched_at",
+    "age_days": 15,
+    "status": "stale",
+    "status_class": "bad"
+   }
+  ]
+ },
+ "completeness": {
+  "as_of": "2026-12-31",
+  "definition": "Scope mirrors scripts/fact_ops.py census: active banks in master/active-banks.json whose category is in master/bank-facts-schema.json categories (category 'other' excluded). with_apex = bank has at least one apex in master/active-banks.json. website_on_record = non-empty website in data/contacts.json. contact_complete = contacts.json status 'complete'. with_reviewed_facts = at least one accepted profile fact in master/bank-facts/*.json. full_fact_profile = every schema-required field applicable to the bank's category has an accepted fact (optional fields are not required). full_core_profile = full_fact_profile plus website_on_record plus contact_complete. missing_required_fact_instances = required field-instances without a reviewed fact across the category. CIN/GSTIN/listed mirror data/legal.json status/listed flags and are not part of the core profile because CIN and listing do not apply to most co-operatives.",
+  "totals": {
+   "banks": 1607,
+   "with_apex": 1390,
+   "website_on_record": 1388,
+   "contact_complete": 911,
+   "with_reviewed_facts": 187,
+   "full_fact_profile": 109,
+   "full_core_profile": 64,
+   "missing_required_fact_instances": 11448,
+   "cin_found": 43,
+   "gstin_found": 784,
+   "listed_nse_bse": 41
+  },
+  "by_category": [
+   {
+    "category": "dccb",
+    "banks": 332,
+    "with_apex": 303,
+    "website_on_record": 302,
+    "contact_complete": 187,
+    "with_reviewed_facts": 95,
+    "full_fact_profile": 23,
+    "full_core_profile": 15,
+    "missing_required_fact_instances": 2021,
+    "cin_found": 0,
+    "gstin_found": 137,
+    "listed_nse_bse": 0
+   },
+   {
+    "category": "foreign",
+    "banks": 44,
+    "with_apex": 44,
+    "website_on_record": 44,
+    "contact_complete": 13,
+    "with_reviewed_facts": 39,
+    "full_fact_profile": 35,
+    "full_core_profile": 13,
+    "missing_required_fact_instances": 40,
+    "cin_found": 2,
+    "gstin_found": 34,
+    "listed_nse_bse": 0
+   },
+   {
+    "category": "lab",
+    "banks": 2,
+    "with_apex": 2,
+    "website_on_record": 2,
+    "contact_complete": 1,
+    "with_reviewed_facts": 2,
+    "full_fact_profile": 2,
+    "full_core_profile": 1,
+    "missing_required_fact_instances": 0,
+    "cin_found": 2,
+    "gstin_found": 2,
+    "listed_nse_bse": 0
+   },
+   {
+    "category": "pb",
+    "banks": 5,
+    "with_apex": 5,
+    "website_on_record": 5,
+    "contact_complete": 3,
+    "with_reviewed_facts": 4,
+    "full_fact_profile": 4,
+    "full_core_profile": 3,
+    "missing_required_fact_instances": 6,
+    "cin_found": 5,
+    "gstin_found": 5,
+    "listed_nse_bse": 1
+   },
+   {
+    "category": "private",
+    "banks": 22,
+    "with_apex": 22,
+    "website_on_record": 22,
+    "contact_complete": 14,
+    "with_reviewed_facts": 19,
+    "full_fact_profile": 18,
+    "full_core_profile": 13,
+    "missing_required_fact_instances": 19,
+    "cin_found": 22,
+    "gstin_found": 22,
+    "listed_nse_bse": 20
+   },
+   {
+    "category": "psb",
+    "banks": 12,
+    "with_apex": 12,
+    "website_on_record": 12,
+    "contact_complete": 7,
+    "with_reviewed_facts": 10,
+    "full_fact_profile": 10,
+    "full_core_profile": 6,
+    "missing_required_fact_instances": 12,
+    "cin_found": 1,
+    "gstin_found": 12,
+    "listed_nse_bse": 12
+   },
+   {
+    "category": "rrb",
+    "banks": 28,
+    "with_apex": 28,
+    "website_on_record": 28,
+    "contact_complete": 17,
+    "with_reviewed_facts": 9,
+    "full_fact_profile": 9,
+    "full_core_profile": 7,
+    "missing_required_fact_instances": 133,
+    "cin_found": 0,
+    "gstin_found": 23,
+    "listed_nse_bse": 0
+   },
+   {
+    "category": "scb",
+    "banks": 34,
+    "with_apex": 32,
+    "website_on_record": 32,
+    "contact_complete": 25,
+    "with_reviewed_facts": 2,
+    "full_fact_profile": 1,
+    "full_core_profile": 1,
+    "missing_required_fact_instances": 257,
+    "cin_found": 0,
+    "gstin_found": 19,
+    "listed_nse_bse": 0
+   },
+   {
+    "category": "sfb",
+    "banks": 11,
+    "with_apex": 11,
+    "website_on_record": 11,
+    "contact_complete": 7,
+    "with_reviewed_facts": 7,
+    "full_fact_profile": 7,
+    "full_core_profile": 5,
+    "missing_required_fact_instances": 24,
+    "cin_found": 11,
+    "gstin_found": 11,
+    "listed_nse_bse": 8
+   },
+   {
+    "category": "ucb-o",
+    "banks": 1054,
+    "with_apex": 871,
+    "website_on_record": 871,
+    "contact_complete": 590,
+    "with_reviewed_facts": 0,
+    "full_fact_profile": 0,
+    "full_core_profile": 0,
+    "missing_required_fact_instances": 8432,
+    "cin_found": 0,
+    "gstin_found": 484,
+    "listed_nse_bse": 0
+   },
+   {
+    "category": "ucb-s",
+    "banks": 63,
+    "with_apex": 60,
+    "website_on_record": 59,
+    "contact_complete": 47,
+    "with_reviewed_facts": 0,
+    "full_fact_profile": 0,
+    "full_core_profile": 0,
+    "missing_required_fact_instances": 504,
+    "cin_found": 0,
+    "gstin_found": 35,
+    "listed_nse_bse": 0
+   }
+  ],
+  "tiers": {
+   "banks": 1607,
+   "with_apex": 1390,
+   "website_on_record": 1388,
+   "contact_complete": 911,
+   "with_reviewed_facts": 187,
+   "full_fact_profile": 109,
+   "full_core_profile": 64
   }
  },
  "facts": {
@@ -652,16 +2052,76 @@
   },
   "verified": 127,
   "unverified": 112,
+  "watch": {
+   "count": 7,
+   "with_bank": 4,
+   "with_incident": 5,
+   "by_status": {},
+   "by_kind": {},
+   "by_tier": {},
+   "items": [
+    {
+     "id": "wardha-remand-order",
+     "bank": "wardha-nagari-sahakari-adhikosh-bank-mydt-wardha",
+     "incident_id": "wardha-nagari-adhikosh-yesbank-rtgs-fraud-2023-05-24",
+     "note": "Watch for a fresh Maharashtra IT adjudicating officer order after the TDSAT remand (29 May 2026); update the existing entry if a new order/reimbursement is published."
+    },
+    {
+     "id": "gudivada-global-secret-group",
+     "bank": "",
+     "incident_id": "",
+     "note": "Global Secret Group Sep 2026 ransomware listing (41.3 GB / 125,988 files) claimed against 'CO-OP URBAN BANK' reportedly Gudivada; verify the target domain/entity before any filing — repeated watch-list trap. Do not file until the bank identity is confirmed."
+    },
+    {
+     "id": "rscb-fig-restoration",
+     "bank": "the-rajasthan-state-co-operative-bank-ltd",
+     "incident_id": "rscb-fig-ransomware-outage-2026-12-24",
+     "note": "Watch restoration, timeline and loss updates for the RSCB-run Financial Inclusion Gateway outage affecting 29 DCCBs; update the existing shared-apex entry, do not duplicate it per member bank."
+    },
+    {
+     "id": "nach-s3-t1-banks",
+     "bank": "",
+     "incident_id": "nach-mandate-s3-leak-2025-08-26",
+     "note": "The UpGuard NACH S3 exposure named further institutions in press (SBI, BoB, Axis, HDFC, PNB, Unity SFB, Muthoot etc.). Attach only after per-bank primary-source verification; do not file on secondary mentions alone."
+    },
+    {
+     "id": "jskbraipur-passive-check",
+     "bank": "jila-sahakari-kendriya-bank-maryadit-raipur",
+     "incident_id": "",
+     "note": "[domain] indexed pages showed TEST_NEWS_INJECTION/test-SQL strings in earlier sweeps; run a passive Narasimha A0/A1 check before any claim or new entry."
+    },
+    {
+     "id": "bijnor-injection-recheck",
+     "bank": "zila-sahakari-bank-bijnor",
+     "incident_id": "bijnor-dccb-casino-spam-injection-2026-12-26",
+     "note": "Recheck whether the injected casino SEO spam on [domain] persists or was removed; update the existing entry if cleanup/restoration is confirmed."
+    },
+    {
+     "id": "cedge-new-clients",
+     "bank": "",
+     "incident_id": "surat-people-s-c-edge-ransomware-2024-07-31",
+     "note": "Extend the existing C-Edge Jul 2024 shared-vendor entry when new client banks are documented by the bank's own site, Play app, API or press; never duplicate the shared-vendor item per client."
+    }
+   ]
+  },
   "swept": {
    "updated": "2026-12-27",
    "total_banks": 1610,
    "swept_banks": 1610,
+   "unswept_banks": 0,
    "findings_total": 188,
    "by_tier": {
     "T1": 50,
     "T2": 141,
     "T3": 360,
     "T4": 1059
+   },
+   "by_date": {
+    "2026-12-26": 1031,
+    "2026-12-27": 579
+   },
+   "by_month": {
+    "2026-12": 1610
    }
   }
  },
