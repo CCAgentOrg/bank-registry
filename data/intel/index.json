@@ -1,6 +1,41 @@
 {
  "schema": 1,
- "updated": "",
- "count": 0,
- "posts": []
+ "updated": "2026-12-31T09:47:23Z",
+ "count": 1,
+ "posts": [
+  {
+   "slug": "coastal-bank-in-demo-named-certificates",
+   "id": "ci-2026-12-30-01",
+   "title": "Let's Encrypt certificates were issued for two demo-named hosts under coastal.bank.in, bracketing the bank's internet-banking host",
+   "headline": "Three certificates in five minutes: demo names under coastal.bank.in and the bank's internet-banking host",
+   "status": "verified",
+   "status_label": "Verified",
+   "confidence": "high",
+   "published_at": "2026-12-31T09:47:23Z",
+   "date": "2026-12-30",
+   "bank": "Coastal Local Area Bank Ltd",
+   "category": "Local Area Bank",
+   "dek": "Certificate-transparency logs show certificates issued on 28 Dec 2026 UTC for hijack-demo-7f3a.coastal.bank.in and dns-proof-4b3ad9.online.coastal.bank.in, either side of online.coastal.bank.in. Both demo names are now NXDOMAIN; who requested the certificates is unknown.",
+   "tags": [
+    {
+     "key": "kind",
+     "value": "ct-log-certificates"
+    },
+    {
+     "key": "hosts",
+     "value": "demo-named"
+    },
+    {
+     "key": "zone",
+     "value": "no-caa-no-dnssec"
+    },
+    {
+     "key": "status",
+     "value": "nxdomain"
+    }
+   ],
+   "poster": "intel/posters/coastal-bank-in-demo-named-certificates.png",
+   "url": "https://bankregistry.cashlessconsumer.in/intel/coastal-bank-in-demo-named-certificates.html"
+  }
+ ]
 }

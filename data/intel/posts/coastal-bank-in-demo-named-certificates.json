@@ -1,0 +1,101 @@
+{
+ "schema": 1,
+ "slug": "coastal-bank-in-demo-named-certificates",
+ "id": "ci-2026-12-30-01",
+ "date": "2026-12-30",
+ "title": "Let's Encrypt certificates were issued for two demo-named hosts under coastal.bank.in, bracketing the bank's internet-banking host",
+ "headline": "Three certificates in five minutes: demo names under coastal.bank.in and the bank's internet-banking host",
+ "dek": "Certificate-transparency logs show certificates issued on 28 Dec 2026 UTC for hijack-demo-7f3a.coastal.bank.in and dns-proof-4b3ad9.online.coastal.bank.in, either side of online.coastal.bank.in. Both demo names are now NXDOMAIN; who requested the certificates is unknown.",
+ "status": "verified",
+ "status_label": "Verified",
+ "confidence": "high",
+ "published_at": "2026-12-31T09:47:23Z",
+ "bank": {
+  "id": "coastal-local-area-bank-ltd",
+  "name": "Coastal Local Area Bank Ltd",
+  "category": "Local Area Bank",
+  "apex": "coastal.bank.in"
+ },
+ "evidence": [
+  {
+   "label": "CT log, re-fetched 2026-12-31",
+   "text": "Cert Spotter lists three certificates issued 2026-12-28 UTC with these names: dns-proof-4b3ad9.online.coastal.bank.in (not_before 22:31:17Z), online.coastal.bank.in (22:32:57Z) and hijack-demo-7f3a.coastal.bank.in (22:36:17Z), all expiring 2027-03-28 and not revoked.",
+   "source_url": "https://api.certspotter.com/v1/issuances?domain=coastal.bank.in&include_subdomains=true&expand=dns_names"
+  },
+  {
+   "label": "Zone posture (packet DNS checks, 2026-12-31)",
+   "text": "Both demo names return NXDOMAIN; coastal.bank.in has no CAA and no DNSSEC (no DNSKEY, no DS); online.coastal.bank.in is a separately delegated subzone resolving to 142.79.249.246."
+  },
+  {
+   "label": "Registry record (data/hosts.json, data/changes.json)",
+   "text": "hijack-demo-7f3a.coastal.bank.in and dns-proof-4b3ad9.online.coastal.bank.in were both first recorded 2026-12-29, status silent, in our ledger."
+  },
+  {
+   "label": "Bank and apex posture (data/lookup.json)",
+   "text": "Coastal Local Area Bank Ltd · Local Area Bank · RBI-listed · 3 branches · 22 hosts / 11 alive; apex coastal.bank.in created 2025-09-02; no entry for this bank in data/incidents.json."
+  }
+ ],
+ "timeline": [
+  {
+   "label": "Observed",
+   "value": "2026-12-28",
+   "note": "Three certificates issued within five minutes UTC (early hours of 29 Dec IST): two demo-named hosts and the internet-banking host between them."
+  },
+  {
+   "label": "Published",
+   "value": "2026-12-30",
+   "note": "Finding posted publicly on X with the question put to the bank."
+  },
+  {
+   "label": "Current state",
+   "value": "2026-12-31",
+   "note": "Both demo names NXDOMAIN; certificates unrevoked and valid to 2027-03-28; zone still without CAA or DNSSEC."
+  }
+ ],
+ "why_it_matters": "Issuing a certificate required proof of control over those names at that moment, and the naming reads like a demonstration. With no CAA and no DNSSEC on the zone and the certificates unrevoked until 2027-03-28, nothing in DNS would prevent a repeat.",
+ "caveats": "Who requested the certificates is unknown and the bank has not confirmed anything; this is not evidence of a breach, of customer-data exposure, or of any change to the bank's real site. Certificate names, validity dates and unrevoked status were re-fetched from Cert Spotter on 2026-12-31; the NXDOMAIN, CAA and DNSSEC figures come from our DNS checks the same day.",
+ "tags": [
+  {
+   "key": "kind",
+   "value": "ct-log-certificates"
+  },
+  {
+   "key": "hosts",
+   "value": "demo-named"
+  },
+  {
+   "key": "zone",
+   "value": "no-caa-no-dnssec"
+  },
+  {
+   "key": "status",
+   "value": "nxdomain"
+  }
+ ],
+ "ribbon": {
+  "label": "Verified issuance",
+  "value": "requester unknown"
+ },
+ "sources": [
+  {
+   "title": "Cert Spotter API — CT issuances for coastal.bank.in",
+   "url": "https://api.certspotter.com/v1/issuances?domain=coastal.bank.in&include_subdomains=true&expand=dns_names"
+  }
+ ],
+ "poster": {
+  "png": "intel/posters/coastal-bank-in-demo-named-certificates.png",
+  "sha256": "8842fb489a77c686b0194727c5bec2e5c89fae441043cee3cce1b75ee312141e",
+  "width": 1080,
+  "height": 1350
+ },
+ "approval": {
+  "poster_approved": true,
+  "by": "human",
+  "via": "telegram",
+  "approved_at": "2026-12-31T09:47:23Z"
+ },
+ "scan": {
+  "date": "2026-12-30",
+  "model": "jarvislabs/deepseek-v4.1-flash-1214"
+ }
+}
