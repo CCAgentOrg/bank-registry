@@ -38073,6 +38073,226 @@
     "verifier-b": "bbfca3c8e3de48f84228af258dc1a958537498f3fcf185bf5ff96b75c1b5b086",
     "review": "8806450ed205d7390b8861e3a7dbc1395ac89984e7679b8f74cc3a0951cb873e"
    }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://www.dicgc.org.in/insured-banks: page states 'This List has been updated as on December 21, 2026' and the active insured-banks table contains 'Nainital District Co-Op. Bank Ltd.,' as a distinct entry from the separate namesake 'Nainital Bank Ltd.'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched ndcb.bank.in/the-bank/ ('दिनांक 21.09.1957 को इसे नैनीताल डिस्ट्रिक्ट को-आपरेटिव बैंक लिo, हल्द्वानी का स्वरूप प्रदान किया गया') and ndcb.bank.in/history/ ('21-9-57 को पंजीयन संख्या -64 के अन्तर्गत बैंक का पंजीयन किया गया'); the present legal entity was registered on that date, earlier district institutions (1906/1913/1920) being predecessors. Both verifiers confirmed.",
+   "value": "1957-09-21",
+   "requested_value": "1957-09-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "ndcb.bank.in/the-bank/ states the 1920-formed 'तराई भाबर सेंण्ट्रल को आपरेटिव बैंक' (into which Khatima Central was merged) had its head office shifted to Haldwani and on 21.09.1957 was given the Nainital District Co-operative Bank form; the English string is a transliteration of that name. Both verifiers confirmed.",
+   "value": [
+    "Tarai Bhabar Central Co-operative Bank"
+   ],
+   "requested_value": [
+    "Tarai Bhabar Central Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "ndcb.bank.in/contact/ reads 'Nainital District Cooperative Bank Ltd Head Office Haldwani ... Near S.D.M Court, Haldwani, Distt. Nainital(Uttrakhand)'. Both verifiers confirmed.",
+   "value": "Haldwani, Nainital, Uttarakhand",
+   "requested_value": "Haldwani, Nainital, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "ndcb.bank.in/the-general-manager/ reads 'The Nainital District Co-operative Bank Ltd, Haldwani (Nainital)'; the Contact page uses 'Nainital District Cooperative Bank Ltd' and DICGC renders it 'Nainital District Co-Op. Bank Ltd.' — punctuation variants of one entity. Both verifiers confirmed.",
+   "value": "Nainital District Co-operative Bank Ltd.",
+   "requested_value": "Nainital District Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live homepage (re-fetched) shows 'Mr. Digvijay Singh, General Manager' beside the Balance Sheet 2025-26 link, and ndcb.bank.in/contact/ lists 'Mr. Digvijay Singh Sec./Gen.Manager'; the elected Chairman is a separate office. Both verifiers confirmed, both noting the ageing of some page content.",
+   "value": "Digvijay Singh",
+   "requested_value": "Digvijay Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Entity is a District Central Co-operative Bank in the DICGC insured list; ndcb.bank.in/the-general-manager/ describes it as 'one of the leading District Cooperative Bank ... in Uttarakhand' paying 'dividend ... to its share holders', i.e. member/shareholder-owned. No government, private or foreign control indicated. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "ndcb.bank.in/history/ records registration on 21-9-57 under 'उoप्रo के सहकारिता विभाग के अन्तर्गत' (the Uttar Pradesh Co-operative Department, the state then containing Nainital). The parenthetical naming the present Uttarakhand registrar is contextual and consistent with the Contact page address in Uttarakhand; it is not contradicted by any source. Both verifiers confirmed the exact value.",
+   "value": "Co-operative Department, Uttar Pradesh (now Registrar of Co-operative Societies, Uttarakhand)",
+   "requested_value": "Co-operative Department, Uttar Pradesh (now Registrar of Co-operative Societies, Uttarakhand)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
+  },
+  {
+   "at": "2026-12-31T12:19:31.042636+00:00",
+   "bank_id": "nainital-district-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "ndcb.bank.in/history/ states the bank was registered on 21-9-57 under 'पंजीयन संख्या -64' (registration number 64), repeated twice on the page; matches the establishment date. Both verifiers confirmed.",
+   "value": "64",
+   "requested_value": "64",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-22e50c31",
+    "verifier_a": "verifiera-27896c9f",
+    "verifier_b": "verifierb-0f60237e",
+    "reviewer": "review-9c2b36f9"
+   },
+   "bundle": "2026-12-31-121510-batch",
+   "bundle_hashes": {
+    "scout": "12175500cffeaa1380ea0e2ae7062c6442c91f3ce8691f22a15fffb4a1f3350c",
+    "verifier-a": "302a8ced7351a3b023bcc88b1f0a92a2d4c74f8d289f9dc051b2d9a07b4588c6",
+    "verifier-b": "33dc03fecfbd9f73f19951a359aece710f0d23206bcbad227acf7e53f92305b3",
+    "review": "6ca5ac8f61880f5739895894bc3f9ee0919c7f6a801e36c299ed5b1e27bb5ea9"
+   }
   }
  ]
 }
