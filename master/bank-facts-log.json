@@ -48585,6 +48585,198 @@
     "verifier-b": "25683d42018a2499cd4f29bc82b6bf73175490391d141aaa7907bb25108078d7",
     "review": "769961102fa7b92bbb39779f576b076f8594bbf214998f5feb931de4120fc48f"
    }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://usndcb.bank.in/contact.php myself (HTTP 200): the corporate-office block states 'Udham SIngh Nagar DCB is Registered With DICGC', repeated in the site footer of the About and Management pages. Identity tied by apex usndcb.bank.in, registered name and Rudrapur address. DICGC registration of a co-operative bank carries deposit-insurance cover; both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://usndcb.bank.in/about.php reads 'Udham Singh Nagar District Co-operative Bank Ltd., Rudrapur established on 23-11-2004 under Uttarakhand Cooperative Societies Act, 2003 registration no. 48 and the bank was start working on 01-01-2005'. Exact date is published on the bank's own page; both verifiers confirmed.",
+   "value": "2004-11-23",
+   "requested_value": "2004-11-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched contact.php and about.php: contact gives 'SRA-03, Kashipur Bypass Road, Rudrapur-263153 Distt - Udham Singh Nagar, State - Uttarakhand' and about says 'Head Office Located at Rudrapur in Udham Singh Nagar District'. Both verifiers confirmed the same city/state.",
+   "value": "Rudrapur, Uttarakhand",
+   "requested_value": "Rudrapur, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The registered-office heading on https://usndcb.bank.in/contact.php and the About page sentence both spell the entity 'Udham Singh Nagar District Co-operative Bank Ltd', matching the packet name and apex usndcb.bank.in. Both verifiers confirmed.",
+   "value": "Udham Singh Nagar District Co-operative Bank Ltd.",
+   "requested_value": "Udham Singh Nagar District Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts on the only office-holder evidence available. My own fetch of https://usndcb.bank.in/board_of_management.php (HTTP 200) names 'Secretary/ General Manager Mr. S S Napalchyal' (undated page), while the Indian Cooperative report of 2026-12-29 (which I fetched; 15th AGM at Rudrapur) names 'Secretary/General Manager Sandeep Kumar' and a Chairperson Mamta Mehrotra. Verifier A confirmed the press value, Verifier B abstained precisely because the Management page cannot be shown to be stale (about.php still lists Yogendra Singh Rawat as Chairman while board_of_director.php lists Mamta Mehrotra, so the site's board pages are of mixed vintage). Scout also noted unfetched leads of an Administrator (Manish Kumar IAS / Joint Registrar M P Tripathi). Conflicting sources plus a per-claim TTL of 365 days make this a human adjudication: hold pending a dated official source.",
+   "value": null,
+   "requested_value": "Sandeep Kumar",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page (fetched this run) states the board is constituted 'through the bank representatives elected by the public representatives of various societies of district' and the bank was registered under the Uttarakhand Cooperative Societies Act, 2003; packet category is dccb. Enum value 'cooperative' is correct and both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://usndcb.bank.in/about.php shows the bank was 'established on 23-11-2004 under Uttarakhand Cooperative Societies Act, 2003 registration no. 48' and that a board seat is held by the 'Assistant District Registrar on the behalf of Registrar of Uttarakhand Co-operative societies'. The Registrar of Co-operative Societies, Uttarakhand is the registering authority under that Act; the separate RBI licence RPCD 10/2012 is not the society registration. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Uttarakhand",
+   "requested_value": "Registrar of Co-operative Societies, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
+  },
+  {
+   "at": "2026-12-31T23:03:34.017033+00:00",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly stated on https://usndcb.bank.in/about.php which I fetched: 'registration no. 48'. Not to be confused with RBI licence RPCD 10/2012 also shown on that page. Both verifiers confirmed.",
+   "value": "48",
+   "requested_value": "48",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-50e9e0d1",
+    "verifier_a": "verifiera-39581806",
+    "verifier_b": "verifierb-c9ebb491",
+    "reviewer": "review-137324d6"
+   },
+   "bundle": "2026-12-31-230102-batch",
+   "bundle_hashes": {
+    "scout": "236ca1d224a519e75e669798df64c26bc1971f2e062f27ad2351444ee0353840",
+    "verifier-a": "4f15a40741eaadd6c14d3d3a2c81da8bb12b21a28a32202d4b8ffa23f4a77428",
+    "verifier-b": "0b33fd5b19430dd239ead44b97678206801419d0816f653e96ac911144c06012",
+    "review": "86d41f5e4cb6fb088609644da0b655a8aaa5a3fe7556d654751009e62fdb32e4"
+   }
   }
  ]
 }
