@@ -45277,6 +45277,198 @@
     "verifier-b": "0effd33a04c9167ffe08c56ae10292c5ab8a83032b03a39cfb15130859ce2ca9",
     "review": "892989680c7cf05974e0db3ec32c711731b2898102a59d79fb8d166daf3c9170"
    }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched DICGC 'List of Insured Banks' (updated as on December 21, 2026); entry 'Anantnag Central Co-Operative Bank Ltd' appears in the list. Both verifiers confirmed and identity is tied to the packet bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's official site (accbank.bank.in / accbank.co.in) states 'The Bank was established in December 1923 under Registration No. C/294'. Both verifiers confirmed. No day published, so YYYY per schema is correct.",
+   "value": "1923",
+   "requested_value": "1923",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site footer gives 'ACC BANK Mehandi Kadal, Anantnag, Jammu and Kashmir 192101'; both verifiers confirmed. City and state match the claim.",
+   "value": "Anantnag, Jammu and Kashmir",
+   "requested_value": "Anantnag, Jammu and Kashmir",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site and DICGC insured-banks entry use the same name with only hyphenation/case and leading-'The' variants; packets anchors tie the entity. Both verifiers confirmed.",
+   "value": "The Anantnag Central Co-operative Bank Ltd.",
+   "requested_value": "The Anantnag Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's Chief Executive page states 'Name of the Managing Director & CEO Mr. Muzafar Sultan Dar' (exact value). Verifier B confirmed and cited a June 2026 Daily Excelsior report naming 'Muzaffar Sultan' as MD & Member Secretary, corroborating the sitting officeholder (spelling variant). Verifier A abstained over source age and 2025 MD recruitment notices, not a contradicting value; abstain is not disagreement. No verifier rejected.",
+   "value": "Muzafar Sultan Dar",
+   "requested_value": "Muzafar Sultan Dar",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site states it is registered under the Co-operative Societies Act and is a District Central Cooperative Bank whose members are PACS/SLCs, with Government only a nominal member. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site states 'Registrar Cooperative Societies J&K is the Controller' and that it is registered under the Co-operative Societies Act. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Jammu and Kashmir",
+   "requested_value": "Registrar of Co-operative Societies, Jammu and Kashmir",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
+  },
+  {
+   "at": "2026-12-31T19:11:05.220283+00:00",
+   "bank_id": "the-anantnag-central-co-operative-bank-limited",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official bank site states 'established in December 1923 under Registration No. C/294'. Both verifiers confirmed.",
+   "value": "C/294",
+   "requested_value": "C/294",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66ab6c18",
+    "verifier_a": "verifiera-af0ed22e",
+    "verifier_b": "verifierb-c2cb6a5f",
+    "reviewer": "review-7fac44e8"
+   },
+   "bundle": "2026-12-31-190102-batch",
+   "bundle_hashes": {
+    "scout": "340cefb70eabaad89a03e958dd5b725258381c4725ddba354659679a6f0f9158",
+    "verifier-a": "3085d3c998fb1f2d1c3ef4723116de2f3f4c67a4c57fe45005da346ccc91fdec",
+    "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
+    "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
+   }
   }
  ]
 }
