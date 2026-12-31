@@ -42013,6 +42013,198 @@
     "verifier-b": "67a2fbd0d050c5ce74486f8d99ad4f9284d71565fa9844a48751485e8c2ee0a5",
     "review": "4bc1482cecfbd7514d38d4acfdf8a0c880b77f2ae64375cf4a999d78c47d9a66"
    }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched https://www.dicgc.org.in/insured-banks (200): header reads 'This List has been updated as on December 21, 2026' and the R section carries 'Ratnagiri Dist. Central Co-Op Bank Ltd.,' between Ranuj/Ratanchand Shaha and Ratnagiri Urban Coop. Bank. The bank's own homepage footer states 'The Ratnagiri District Central Co-op Bank Ltd. is registered with DICGC'. Both verifiers confirm. Identity tied by packet apex ratnagiridccb.bank.in and matching name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://ratnagiridccb.bank.in/About reads verbatim: 'The Ratnagiri District Central Co-operative Bank was established on May 24, 1957, and was inaugurated on December 5, 1957'. MSCBA member-bank page gives the same 24 May 1957 registration date and 5 Dec 1957 start. Both verifiers confirm. Both sources also record a post-bifurcation re-establishment on 1 July 1983 (Reg. No. 1427); the schema asks for the establishment year/date, so 1957-05-24 stands.",
+   "value": "1957-05-24",
+   "requested_value": "1957-05-24",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the homepage and /About both show 'Head Office : Sahakar Bhavan, Jawahar Path, Ratnagiri 415612'; the state follows from the Maharashtra GSTIN prefix 27AAAAR7920B1ZS printed on the same page and the bank's listing by the Maharashtra Registrar and MSCBA. Both verifiers confirm.",
+   "value": "Ratnagiri, Maharashtra",
+   "requested_value": "Ratnagiri, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The site header and page title on my own fetch read 'Ratnagiri District Central Co-operative Bank Ltd., Ratnagiri' (with the Marathi counterpart 'रत्नागिरी जिल्हा मध्यवर्ती सहकारी बँक लि., रत्नागिरी'); DICGC renders it 'Ratnagiri Dist. Central Co-Op Bank Ltd.'. Both verifiers confirm the same value.",
+   "value": "Ratnagiri District Central Co-operative Bank Ltd., Ratnagiri",
+   "requested_value": "Ratnagiri District Central Co-operative Bank Ltd., Ratnagiri",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of /About shows the live block 'Main Officers of the Bank Dr. Sudhir Prabhakar Gimhavanekar Cheif Executive Officer' (site spelling 'Cheif'; title is Chief Executive Officer), immediately above the General Manager lines, with the historical officer list ending 2025. Both verifiers confirm the same office-holder.",
+   "value": "Dr. Sudhir Prabhakar Gimhavanekar",
+   "requested_value": "Dr. Sudhir Prabhakar Gimhavanekar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The entity is a district central co-operative bank registered as a co-operative society: my fetch of https://sahakarayukta.maharashtra.gov.in/ states the Commissioner's office handles 'Banking including District Central Cooperative Banks ... governed under the Maharashtra Cooperative Societies Act 1960 and Rules 1961', and the bank's site publishes a co-operative registration number RTJ/BNK/1427. No government, private or foreign control appears in any fetched source. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://sahakarayukta.maharashtra.gov.in/ returns the office title 'Welcome to CC & RCS, Maharashtra State, Pune' — the Commissioner for Cooperation & Registrar of Cooperative Societies, Maharashtra State — which is the state registrar for co-operative societies including DCCBs under the Maharashtra Cooperative Societies Act 1960. The bank's registration number RTJ/BNK/1427 is in that state district-registrar series. Both verifiers confirm.",
+   "value": "Commissioner for Cooperation & Registrar of Cooperative Societies, Maharashtra State",
+   "requested_value": "Commissioner for Cooperation & Registrar of Cooperative Societies, Maharashtra State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
+  },
+  {
+   "at": "2026-12-31T16:03:46.637561+00:00",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the bank homepage shows 'Bank Details : Registration No : RTJ/BNK/1427 Date: 1/7/1983'; /About corroborates 're-established on July 1, 1983 (Registration No. 1427)'. MSCBA gives 'RTG/BNK/1427' for the same 1 July 1983 registration — a district-code spelling variant of the same number, noted by both verifiers, who confirm the Scout's rendering from the bank's own site.",
+   "value": "RTJ/BNK/1427",
+   "requested_value": "RTJ/BNK/1427",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0764ecf9",
+    "verifier_a": "verifiera-b472a5e8",
+    "verifier_b": "verifierb-3422789d",
+    "reviewer": "review-a35130ff"
+   },
+   "bundle": "2026-12-31-160101-batch",
+   "bundle_hashes": {
+    "scout": "479421d3885cf210c12a8c6fe779d79a017eb88480f6c4978f95eef46e8761d8",
+    "verifier-a": "61fc694478db75d22304338411b589092b696eec7bc7775f12fe70d69b0e273b",
+    "verifier-b": "5cb8518c8130d1dfddcba474e1fdcbe70908da80e8d2af24e6fdbbf36e656954",
+    "review": "a208475ae195257acd965ffa75f72d8a07cdec590068a2622199fd696b9ac16f"
+   }
   }
  ]
 }
