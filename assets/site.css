@@ -515,6 +515,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
   font-size: 12.5px;
   color: var(--muted);
 }
+.br-foot-note a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.br-foot-note a:hover { color: var(--teal-ink); }
 
 /* ---- Components ---------------------------------------------------------- */
 
@@ -844,17 +850,48 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
 @media (max-width: 640px) {
   :root { --gutter: 16px; }
 
-  .br-head-in { gap: 0 12px; min-height: 0; }
+  /* Top bar: brand + theme toggle on row 1, one scrollable nav row below. */
+  .br-head-in {
+    gap: 0 10px;
+    min-height: 0;
+    padding: 0 var(--gutter);
+  }
+  .br-brand {
+    order: 1;
+    min-width: 0;
+    padding: 11px 0;
+    font-size: 20px;
+  }
+  .br-head .br-snap { display: none; }
+  .br-head .br-head-in .br-theme-toggle {
+    order: 2;
+    margin-left: auto;
+  }
   .br-nav {
     order: 3;
+    flex: 1 0 100%;
     width: 100%;
+    max-width: 100%;
+    min-width: 0;
     margin-left: 0;
-    padding: 4px 0 6px;
-    gap: 2px;
+    padding: 6px 0 8px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    gap: 0 2px;
     border-top: 1px solid var(--on-deep-faint);
   }
-  .br-nav a { padding: 8px 10px; }
-  .br-head .br-snap { margin-left: auto; }
+  .br-nav::-webkit-scrollbar { display: none; }
+  .br-nav a {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 8px 9px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
 
   .br-docket-in { padding-top: 8px; padding-bottom: 8px; }
   .br-crumbs { font-size: 12.5px; }
@@ -862,10 +899,48 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 24px 0; }
 
   .br-main { padding-bottom: 44px; }
   .br-card { padding: 16px 14px; }
-  .br-foot-in { padding: 24px var(--gutter) 32px; }
-  .br-foot { margin-top: 32px; }
+
+  /* Footer: two compact columns of tap-sized links, credits wrap cleanly. */
+  .br-foot { margin-top: 28px; }
+  .br-foot-in { padding: 20px var(--gutter) 28px; }
+  .br-foot-cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 20px;
+    margin-bottom: 16px;
+  }
+  .br-fcol:last-child { grid-column: 1 / -1; }
+  .br-fcol:last-child ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+  .br-fcol h2 { margin-bottom: 2px; font-size: 12.5px; }
+  .br-fcol ul { gap: 0; }
+  .br-fcol a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 6px 0;
+  }
+  .br-foot-note {
+    padding-top: 14px;
+    font-size: 12px;
+    line-height: 1.55;
+  }
 
   .br-kv { grid-template-columns: 104px 1fr; }
+  .br-kv.dc-kv { grid-template-columns: 1fr; }
+  .br-kv.dc-kv dt {
+    padding: 8px 0 0;
+    border-bottom: 0;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .br-kv.dc-kv dd { padding: 2px 0 10px; }
+
+  .br-subnav { gap: 5px; margin-bottom: 14px; }
+  .br-subnav a { min-height: 40px; padding: 6px 10px; font-size: 13px; }
+
   .br-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
   .br-index-grid { grid-template-columns: 1fr; }
 }

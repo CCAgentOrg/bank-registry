@@ -652,32 +652,50 @@ table.khosts,
 /* ---- Mobile -------------------------------------------------------------- */
 
 @media (max-width: 640px) {
-  .kwrap { padding: 16px 16px 48px; }
+  .kwrap { padding: 14px 16px 44px; }
+  .kwrap h1 { font-size: 28px; overflow-wrap: anywhere; }
+  .ksub { margin-bottom: 16px; font-size: 14.5px; }
   .khead { padding: 12px 16px; }
   .khead nav.knav { order: 3; width: 100%; }
 
-  .kgrid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-  .kpi { padding: 10px 8px; }
-  .kpi .n { font-size: 21px; }
+  .kgrid { grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 16px; }
+  .kpi { padding: 9px 6px; }
+  .kpi .n { font-size: 20px; }
+  .kpi .l { font-size: 10.5px; }
 
   .kcard { padding: 16px 14px; margin-bottom: 14px; }
-  .kcard h2 { font-size: 18px; }
+  .kcard h2 { font-size: 18px; overflow-wrap: anywhere; }
   .kcard.kincident h2 { font-size: 17px; }
 
-  .ktimeline li { flex-wrap: wrap; gap: 2px 12px; }
-  .tldate { min-width: 0; }
+  .ktimeline li { flex-wrap: wrap; gap: 2px 10px; font-size: 13.5px; }
+  .tldate { min-width: 0; max-width: 100%; }
 
-  .kfacts th { width: 104px; padding-right: 8px; }
+  .kfacts th { width: 86px; padding-right: 8px; }
+  .kfacts td { padding-top: 8px; padding-bottom: 8px; }
   .kfacts { font-size: 13px; }
-  .klbl { white-space: normal; }
+  .klbl { display: block; margin-left: 0; margin-top: 2px; white-space: normal; }
 
   .kgst-list { max-height: 180px; }
   .table-hint { display: block; }
+  .ktable-wrap .khosts { min-width: 560px; }
+
+  .tl-filters { gap: 8px; margin-bottom: 12px; }
+  .tl-filters input,
+  .tl-filters select {
+    flex: 1 1 100%;
+    max-width: none;
+    width: 100%;
+    min-height: 42px;
+    font-size: 16px;
+  }
+  .tl-filters .tl-count-out { flex: 1 1 100%; }
+  .tl-years a { display: inline-block; padding: 5px 4px; }
 
   .kletter { font-size: 22px; }
-  .kletters button { min-height: 36px; padding: 5px 10px; }
+  .kletters button { min-height: 40px; padding: 5px 10px; }
   .kcontrols { padding: 10px 0 8px; }
-  .ktimeline li { font-size: 13.5px; }
-  .tl-filters input { max-width: none; }
+  .kcontrols input[type="search"],
+  #ki-q { font-size: 16px; }
+  .kapexlink { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 10px; }
   .kfoot { font-size: 12px; }
 }

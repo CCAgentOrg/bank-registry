@@ -238,7 +238,10 @@ def footer(prefix=""):
         + "\n    </div>\n"
         '    <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an '
         "independent public record of .bank.in domains and Indian bank security "
-        "posture, published by CashlessConsumer.</p>\n"
+        "posture. Published by "
+        '<a href="https://cashlessconsumer.in/" target="_blank" rel="noopener">CashlessConsumer</a>. '
+        "Supported by "
+        '<a href="https://jarvislabs.ai/" target="_blank" rel="noopener">Jarvislabs</a>.</p>\n'
         "  </div>\n"
         "</footer>"
     )

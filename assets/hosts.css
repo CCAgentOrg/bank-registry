@@ -273,3 +273,20 @@
   }
   .hs-hero .br-subnav a { padding: 6px 10px; }
 }
+
+@media (max-width: 640px) {
+  .hs-hero { margin-bottom: 16px; }
+  .hs-lede { font-size: .98rem; }
+  .hs-hero .br-subnav { margin-top: 10px; }
+  .hs-section { margin-bottom: 28px; }
+  .hs-sec-head h2 { font-size: 1.3rem; }
+  .hs-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .hs-stats .br-stat { padding: 12px; }
+  .hs-check { padding: 12px; }
+  .hs-controls { gap: 10px; margin-bottom: 8px; }
+  .hs-field .br-search,
+  .hs-select { font-size: 16px; }
+  .hs-pager { gap: 8px; }
+  .hs-pager .br-btn { flex: 1 1 auto; min-height: 42px; }
+  .hs-list-wrap { max-height: none; }
+}

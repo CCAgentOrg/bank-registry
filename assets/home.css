@@ -129,6 +129,8 @@
   line-height: 1.6;
   color: var(--muted);
 }
+/* Snapshot repeats in the hero note on mobile, where the top bar hides its chip. */
+.hm-snap { display: none; }
 
 /* ---- Quiet stat strip ---------------------------------------------------- */
 
@@ -336,15 +338,40 @@
 }
 
 @media (max-width: 640px) {
-  .hm-main { padding-top: 28px; padding-bottom: 36px; }
-  .hm-hero h1 { margin-bottom: 12px; }
-  .hm-lede { margin-bottom: 20px; }
+  .hm-main { padding-top: 22px; padding-bottom: 32px; }
+  .hm-hero { padding-bottom: 0; }
+  .hm-hero h1 {
+    font-size: clamp(2.25rem, 9vw, 2.5rem);
+    margin-bottom: 10px;
+    max-width: none;
+  }
+  .hm-lede { font-size: 15px; line-height: 1.5; margin-bottom: 16px; }
+  .hm-snap { display: inline; }
+  .hm-quick { gap: 6px; margin: 12px 0 8px; }
+  .hm-chip { min-height: 40px; padding: 6px 12px; font-size: 13px; }
+  .hm-hero-note { font-size: 11.5px; line-height: 1.5; }
+
+  .hm-stats { margin-top: 24px; padding: 12px 0; }
+  .hm-stats > div { padding: 0 12px; }
+  .hm-stats dt { font-size: 11.5px; }
+  .hm-stats dd { font-size: 1.45rem; }
+
+  .hm-sec, .hm-how { margin-top: 30px; }
+  .hm-sec-head { margin-bottom: 12px; }
+  .hm-sec-head h2 { font-size: 1.35rem; }
   .hm-hubs { grid-template-columns: 1fr; }
-  .hm-hub { padding: 18px 16px; }
+  .hm-hub { padding: 16px 14px; }
   .hm-hub:nth-child(even) { border-left: 0; }
   .hm-hub:nth-child(n+2) { border-top: 1px solid var(--line-soft); }
-  .hm-how-grid { grid-template-columns: 1fr; gap: 16px; }
-  .hm-sec, .hm-how { margin-top: 36px; }
+  .hm-hub h3 { font-size: 1.15rem; }
+
+  .hm-inc { grid-template-columns: 1fr; gap: 2px; padding: 12px 0; }
+  .hm-inc-date { padding-top: 0; }
+
+  .hm-how { padding-top: 18px; }
+  .hm-how-grid { grid-template-columns: 1fr; gap: 14px; }
+  .hm-jl { margin-top: 30px; }
+  .hm-explore { margin-top: 22px; font-size: 13.5px; }
 }
 
 @media (max-width: 560px) {
@@ -357,9 +384,4 @@
     min-height: 44px;
     padding: 10px 16px;
   }
-  .hm-inc {
-    grid-template-columns: 1fr;
-    gap: 2px;
-  }
-  .hm-inc-date { padding-top: 0; }
 }

@@ -162,3 +162,18 @@
   .dc-table-wrap { max-height: none; }
   .dc-section > h2 { font-size: 1.3rem; }
 }
+
+@media (max-width: 640px) {
+  .dc-head { margin: 0 0 14px; }
+  .dc-lede { font-size: .98rem; line-height: 1.5; }
+  .dc-section { margin-bottom: 26px; }
+  .dc-section > h2 { font-size: 1.25rem; }
+  .dc-section > h3 { font-size: 1.05rem; margin-top: 18px; }
+  .dc-roles { gap: 10px; }
+  .dc-role { padding: 14px 12px; }
+  .dc-role dl { grid-template-columns: 1fr; gap: 0; }
+  .dc-role dt { margin-top: 8px; font-size: 12px; }
+  .dc-role dt:first-child { margin-top: 0; }
+  .dc-role dd { margin-bottom: 2px; }
+  .dc-table { font-size: 12.5px; }
+}

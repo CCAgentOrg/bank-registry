@@ -89,6 +89,16 @@
   .rv-pager button { border: 1.5px solid var(--ink); background: var(--paper); color: var(--ink); padding: 6px 14px; border-radius: 7px; font-weight: 600; font-size: 12.5px; cursor: pointer; }
   .rv-pager button:disabled { opacity: 0.35; cursor: default; }
   @media (max-width: 900px) { .rv-layout { grid-template-columns: 1fr; } .rv-side { position: static; } }
+  @media (max-width: 640px) {
+    .rv-side { padding: 12px; border-radius: var(--radius); }
+    .rv-side input[type=password], .rv-side input[type=text], .rv-side input[type=search],
+    .rv-actions input { font-size: 16px; }
+    .rv-side button, .rv-item button, .rv-pager button { min-height: 40px; padding: 8px 12px; }
+    .rv-item { padding: 10px 12px; }
+    .rv-actions, .rv-res { gap: 8px; }
+    .rv-actions input { flex: 1 1 180px; min-width: 0; width: 100%; }
+    .rv-decision button { width: 36px; height: 36px; padding: 0; }
+  }
 </style>
 </head>
 <body>
@@ -151,7 +161,7 @@
     <div class="br-fcol"><h2>Reference</h2><ul><li><a href="regulatory.html">RBI rules</a></li><li><a href="quality.html">Data quality</a></li><li><a href="intel/">Intel blog</a></li><li><a href="monthly/">Monthly reports</a></li><li><a href="review.html">Review → PR</a></li></ul></div>
     <div class="br-fcol"><h2>About</h2><ul><li><a href="about.html">About &amp; credits</a></li><li><a href="docs/data.html">Data &amp; agents</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="llms-full.txt">llms-full.txt</a></li><li><a href="sitemap.xml">sitemap</a></li></ul></div>
     </div>
-    <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an independent public record of .bank.in domains and Indian bank security posture, published by CashlessConsumer.</p>
+    <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an independent public record of .bank.in domains and Indian bank security posture. Published by <a href="https://cashlessconsumer.in/" target="_blank" rel="noopener">CashlessConsumer</a>. Supported by <a href="https://jarvislabs.ai/" target="_blank" rel="noopener">Jarvislabs</a>.</p>
   </div>
 </footer>
 </body>

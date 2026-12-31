@@ -796,38 +796,90 @@ table.apex-table { min-width: 780px; }
 }
 
 @media (max-width: 640px) {
-  .running { padding: 6px var(--gutter) 0; gap: 6px; }
-  .mh-inner { padding: 16px var(--gutter) 14px; }
-  .masthead h1 { font-size: 30px; }
-  .mh-sub { font-size: 13.5px; line-height: 1.4; margin-bottom: 4px; }
-  .mh-meta { font-size: 11px; }
+  /* Masthead: drop the running meta row, compact the hero. */
+  .masthead .running { display: none; }
+  .mh-inner { padding: 14px var(--gutter) 12px; gap: 0; }
+  .masthead h1 { font-size: 28px; margin-bottom: 5px; }
+  .mh-sub { font-size: 13.5px; line-height: 1.45; margin-bottom: 5px; max-width: none; }
+  .mh-meta { font-size: 11px; line-height: 1.55; }
   .mh-meta + .mh-meta { display: none; }
-  .mh-actions { margin-top: 10px; }
-  .mh-btn { padding: 7px 11px; font-size: 12.5px; }
+  .mh-actions { margin-top: 10px; gap: 8px; }
+  .mh-btn {
+    flex: 1 1 auto;
+    justify-content: center;
+    min-height: 42px;
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+  .br-docket-in { padding: 8px var(--gutter); gap: 2px 10px; }
+  .br-docket .mh-sub { flex: 1 1 100%; margin: 0; font-size: 12px; line-height: 1.4; }
 
-  .wrap { padding: 14px var(--gutter) 18px; }
+  .wrap { padding: 12px var(--gutter) 18px; }
   .card { padding: 16px 14px; margin-bottom: 14px; }
   .card h2 { font-size: 18px; }
   .bank-head h2 { font-size: 23px; }
-  .stats-strip { width: 100%; max-width: none; margin: 0; border-left: 0; border-right: 0; border-radius: 0; }
-  .stat { padding: 12px 6px 10px; }
-  .stat .num { font-size: 24px; }
 
+  /* Stats strip: compact 3 x 2 grid. */
+  .stats-strip {
+    width: 100%;
+    max-width: none;
+    margin: 10px 0 0;
+    border-left: 0;
+    border-right: 0;
+    border-radius: 0;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .stat { padding: 10px 4px 8px; min-height: 52px; }
+  .stat .num { font-size: 21px; }
+  .stat .lbl { margin-top: 3px; font-size: 10.5px; gap: 4px; }
+
+  /* Tab bars scroll horizontally on one row. */
+  .tabs { padding-left: var(--gutter); padding-right: var(--gutter); }
+  .tabs-main { padding-top: 4px; scrollbar-width: none; }
+  .tabs-sub {
+    padding-top: 6px;
+    padding-bottom: 4px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 6px;
+  }
+  .tabs-main::-webkit-scrollbar,
+  .tabs-sub::-webkit-scrollbar { display: none; }
   .tabs-main, .tabs-sub { scroll-snap-type: x proximity; }
-  .tabs-main > *, .tabs-sub > * { scroll-snap-align: start; }
+  .tabs-main > *, .tabs-sub > * { scroll-snap-align: start; flex: none; }
+  .tabs-main button, .tabs-main .tab-link { min-height: 44px; }
+  .tabs-sub button { min-height: 40px; padding: 6px 10px; }
   .tabs-main .tab-link.copy-link { padding-left: 9px; padding-right: 3px; }
+
+  /* Controls & inputs: full width, comfortable tap targets. */
+  .controls { gap: 8px; }
+  #search, #m-search, #bank-search, .controls input[type="search"],
+  .controls select, .ov-search input {
+    flex: 1 1 100%;
+    min-width: 0;
+    width: 100%;
+  }
+  #sort, #m-sort, .controls select { flex: 1 1 100%; min-width: 0; width: 100%; }
+  .seg button { min-height: 40px; padding: 8px 12px; }
+  .chip { min-height: 40px; padding: 7px 12px; }
+  .pager button, .btn-ghost, .btn-primary { min-height: 40px; }
+  .foot { margin-top: 20px; padding: 14px var(--gutter) 28px; }
 
   .table-hint { display: block; }
   .ktable-wrap .khosts { min-width: 560px; }
   .ktitle, .tcap { display: none; }
-  .kfacts th { width: 30%; padding-right: 8px; }
+  .kfacts th { width: 86px; padding-right: 8px; }
+  .kfacts td { padding-top: 8px; padding-bottom: 8px; }
   .kfacts { font-size: 13px; }
+  .klbl { display: block; margin-left: 0; margin-top: 2px; white-space: normal; }
   .kgrid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
   .kpi { padding: 8px 6px; }
-  .kpi .n { font-size: 19px; }
+  .kpi .n { font-size: 20px; }
   .kgst-list { max-height: 180px; }
   .ktimeline li { gap: 2px 10px; }
-  .ktimeline .tldate, .tldate { min-width: 0; }
+  .ktimeline .tldate, .tldate { min-width: 0; max-width: 100%; }
   .kundli-card .kc-staticlink { display: inline-block; padding: 6px 0; }
 
   .bank-reslist { padding: 8px 6px; }
@@ -856,7 +908,6 @@ table.apex-table { min-width: 780px; }
 
 @media (max-width: 560px) {
   .trivia-grid { grid-template-columns: 1fr; }
-  .stats-strip { grid-template-columns: repeat(2, 1fr); }
   .tabs-main .tab-spacer { display: none; }
 }
 

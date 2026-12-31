@@ -230,6 +230,7 @@ def build_body(stats, lookup, inc_doc, reports):
         f'<time datetime="{esc(snapshot)}">{esc(snap_human)}</time>'
         if snapshot else esc(snap_human)
     )
+    snap_mobile = f'<span class="hm-snap">Snapshot {snap_html} \u00b7 </span>' if snapshot else ""
 
     return f"""<section class="hm-hero" aria-labelledby="hm-title">
   <h1 id="hm-title">Check your bank.</h1>
@@ -242,7 +243,7 @@ def build_body(stats, lookup, inc_doc, reports):
   <nav class="hm-quick" aria-label="Quick checks">
     <span class="hm-quick-label">Try</span>{chips}
   </nav>
-  <p class="hm-hero-note">{fmt(banks_n)} banks \u00b7 {fmt(domains_n)} .bank.in domains checked daily. Free, public, no tracking.</p>
+  <p class="hm-hero-note">{snap_mobile}{fmt(banks_n)} banks \u00b7 {fmt(domains_n)} .bank.in domains checked daily. Free, public, no tracking.</p>
 </section>
 
 <dl class="hm-stats" aria-label="Registry at a glance">
