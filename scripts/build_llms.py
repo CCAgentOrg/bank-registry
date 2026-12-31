@@ -159,12 +159,12 @@ def main():
     A("")
     A("## Pages")
     A("")
-    A(f"- [Birth & Death Registry]({BASE}/): consumer-facing audit portal — Overview dashboard (seven objective checks), Find your bank lookup (by name, IFSC code or .bank.in domain), Security checks, Email trust, Changes, About, plus detailed records: census explorer, active-bank master, timeline, death registry, states, trivia.")
-    A(f"- [Find your bank]({BASE}/?tab=bank): consumer lookup — type a bank name, IFSC code or .bank.in domain to see plain-language results (email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files). Try `{BASE}/?tab=bank&q=HDFC`.")
-    A(f"- [Host scans]({BASE}/hosts/): host estate and trust-check hub — DNSSEC, DMARC, SPF, DKIM, MTA-STS, DANE, BIMI, security.txt, HTTPS/TLS coverage; searchable host explorer with status and flags; links to the per-bank Kundli and Data quality.")
+    A(f"- [Birth & Death Registry]({BASE}/): plain-language homepage — search any Indian bank by name, IFSC code or .bank.in domain, with the four hubs (Bank Kundli, Host scans, Cyber incidents, Docs), the latest recorded cyber incidents, and the Jarvislabs support note. The full interactive dashboard lives at [{BASE}/explore.html]({BASE}/explore.html) — Overview, Find your bank, Security checks, Email trust, Changes, About, plus census explorer, active-bank master, timeline, death registry, states and trivia. `?tab=` deep links remain valid on `{BASE}/explore.html` (for example `{BASE}/explore.html?tab=reports`).")
+    A(f"- [Find your bank]({BASE}/bank/): search the Bank Kundli index by bank name, IFSC code or .bank.in domain; each bank opens its static page with plain-language results (email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files). Try `{BASE}/bank/?q=HDFC`. The interactive inline lookup is at `{BASE}/explore.html?tab=bank`.")
+    A(f"- [Host scans]({BASE}/hosts/): host estate and trust-check hub — DNSSEC, DMARC, SPF, DKIM, MTA-STS, DANE, BIMI, security.txt, HTTPS/TLS coverage; searchable host explorer with status and flags; links to the per-bank Kundli, Data quality and the explorer's [email trust]({BASE}/explore.html?tab=email) and [security checks]({BASE}/explore.html?tab=reports) tables.")
     A(f"- [Docs]({BASE}/docs/): how the registry is built — [about]({BASE}/about.html), [agents we use]({BASE}/docs/agents.html), [sources]({BASE}/docs/sources.html), [methodology & editorial bar]({BASE}/docs/methodology.html), [data & agents]({BASE}/docs/data.html), [data quality]({BASE}/quality.html), [RBI rules]({BASE}/regulatory.html).")
     A(f"- [Review → PR]({BASE}/review.html): review queue for the active-bank master (apex↔bank matching, IFSC binding) that raises PRs.")
-    A(f"- [Find your bank — Bank Kundli]({BASE}/?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, cyber incidents, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per bank exists at `{BASE}/bank/<bank-id>.html` (e.g. `{BASE}/bank/state-bank-of-india.html`), with each of its .bank.in domains anchored at `#apex-<apex>`; legacy apex URLs (`{BASE}/bank/<apex>.html`) redirect to the bank page. The static A–Z index is at `{BASE}/bank/`.")
+    A(f"- [Find your bank — Bank Kundli]({BASE}/explore.html?tab=bank): search or browse every active bank A–Z by name, IFSC code or .bank.in domain. Each bank opens its Bank Kundli inline in the tab — life record, trust signals, cyber incidents, IFSC identity, facts, estate hosts — plus other unmatched .bank.in domains. A standalone static page per bank exists at `{BASE}/bank/<bank-id>.html` (e.g. `{BASE}/bank/state-bank-of-india.html`), with each of its .bank.in domains anchored at `#apex-<apex>`; legacy apex URLs (`{BASE}/bank/<apex>.html`) redirect to the bank page. The static A–Z index is at `{BASE}/bank/`.")
     inc_counts = inc.get("counts") or {}
     n_inc = inc_counts.get("incidents", len(inc.get("incidents") or {}))
     n_banks = inc_counts.get("banks", len(inc.get("by_bank") or {}))
@@ -373,6 +373,12 @@ def main():
     <lastmod>{snap}</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>{BASE}/explore.html</loc>
+    <lastmod>{snap}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>{BASE}/review.html</loc>

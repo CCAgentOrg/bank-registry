@@ -46,7 +46,7 @@ def notify(items) -> None:
     for it in items[:15]:
         lines.append(f"- [{it['severity']}] {it['kind']}: `{it['d']}` — {it['detail']}")
     if len(items) > 15:
-        lines.append(f"… and {len(items) - 15} more — https://bankregistry.cashlessconsumer.in/?tab=changes")
+        lines.append(f"… and {len(items) - 15} more — https://bankregistry.cashlessconsumer.in/explore.html?tab=changes")
     body = json.dumps({"content": "\n".join(lines)[:1900]}).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
     try:

@@ -59,11 +59,12 @@ python3 scripts/build_intel_blog.py || log "WARNING: build_intel_blog failed"
 python3 scripts/build_monthly.py || log "WARNING: build_monthly failed"
 python3 scripts/build_hosts.py || log "WARNING: build_hosts failed"
 python3 scripts/build_docs.py || log "WARNING: build_docs failed"
+python3 scripts/build_home.py || log "WARNING: build_home failed"
 python3 scripts/build_llms.py || log "WARNING: build_llms failed"
 python3 scripts/check_catalog.py || { log "FATAL: catalog check failed"; exit 1; }
 
 # 5. commit + push if anything changed
-TRACKED="data/ master/ bank/ monthly/ intel/ hosts/ docs/ 404.html llms.txt llms-full.txt sitemap.xml quality.html"
+TRACKED="data/ master/ bank/ monthly/ intel/ hosts/ docs/ index.html explore.html 404.html llms.txt llms-full.txt sitemap.xml quality.html"
 if git diff --quiet -- $TRACKED && [ -z "$(git status --porcelain -- $TRACKED)" ]; then
   log "no data changes"
 else

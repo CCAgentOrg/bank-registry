@@ -147,6 +147,9 @@ GUIDES = (
 )
 
 REFERENCE = (
+    ("../explore.html", "Registry explorer",
+     "The full interactive dashboard behind the four hubs: find a bank, detailed "
+     "security checks, email trust, changes and the detailed records."),
     ("../about.html", "About &amp; credits",
      "Who publishes the registry, the daily build pipeline, sources and credits."),
     ("../quality.html", "Data quality",
@@ -979,7 +982,8 @@ def page_data():
         ("data/probes/&lt;kind&gt;.json",
          "Probe output: <code>{probe, schema, generated_at, vantage, apex_count, summary, results}</code>, results keyed by apex or host."),
         ("data/exports/*.csv", "Flat CSV exports of the main datasets (see the exports table above)."),
-        ("?tab=bank&amp;q=&lt;query&gt;", 'SPA deep link into the bank search; other tabs follow <code>?tab=bank|reports|email|census|changes|states|master</code>, for example <a href="../?tab=reports">?tab=reports</a>.'),
+        ("bank/?q=&lt;query&gt;", 'Search the <a href="../bank/">Bank Kundli</a> index by bank name, IFSC code or .bank.in domain, for example <a href="../bank/?q=hdfc">bank/?q=hdfc</a>.'),
+        ("explore.html?tab=&lt;tab&gt;", 'Deep link into the <a href="../explore.html">Registry explorer</a> (the full interactive dashboard): <code>bank|reports|email|census|changes|states|master|timeline|deaths|trivia|about</code>, for example <a href="../explore.html?tab=reports">explore.html?tab=reports</a>.'),
     ]
     url_table = table_wrap(
         "URL patterns for entities and datasets",
@@ -1077,8 +1081,10 @@ def page_data():
         "for b in matches:\n"
         "    print(b[\"id\"], b[\"name\"], b[\"hosts\"], \"hosts\")</code></pre>"
         '<p class="dc-note">For a human-facing search use '
-        '<code>https://bankregistry.cashlessconsumer.in/?tab=bank&amp;q=hdfc</code> '
-        '(the SPA page, not JSON).</p>'
+        '<code>https://bankregistry.cashlessconsumer.in/bank/?q=hdfc</code> '
+        '(the Bank Kundli index, not JSON), or '
+        '<code>https://bankregistry.cashlessconsumer.in/explore.html?tab=bank&amp;q=hdfc</code> '
+        'for the interactive explorer.</p>'
         "</section>"
     )
     return render(
@@ -1122,8 +1128,8 @@ def page_404():
         '<div class="br-prose">'
         "<h2>Looking for a bank or a host?</h2>"
         "<p>Search by bank name, IFSC code or <code>.bank.in</code> domain on "
-        '<a href="./?tab=bank&amp;q=">Find your bank</a>, or browse every hostname '
-        'in <a href="./?tab=census&amp;view=hosts">the census explorer</a>. '
+        '<a href="./bank/?q=">Find your bank</a>, or browse every hostname '
+        'in <a href="./explore.html?tab=census&amp;view=hosts">the census explorer</a>. '
         "The four primary sections are also in the top bar of every page.</p>"
         "</div>"
     )

@@ -834,14 +834,14 @@ function renderBankDetail(b) {
 }
 
 /* ---------- SVG bar charts ---------- */
-function barChart(data, { color = "#0c4a52", labelEvery = 2, height = 190, valueKey = "n", labelKey = "m" } = {}) {
+function barChart(data, { color = "var(--teal)", labelEvery = 2, height = 190, valueKey = "n", labelKey = "m", label = "Bar chart" } = {}) {
   const W = 640, H = height, padL = 34, padR = 8, padT = 16, padB = 26;
   const iw = W - padL - padR, ih = H - padT - padB;
   const max = Math.max(...data.map((d) => d[valueKey]), 1);
   const step = iw / data.length;
   const bw = Math.max(4, step * 0.72);
   const niceMax = niceCeil(max);
-  let out = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img">`;
+  let out = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(label)}">`;
   for (let i = 0; i <= 4; i++) {
     const y = padT + ih - (ih * i) / 4;
     const v = Math.round((niceMax * i) / 4);
@@ -853,7 +853,7 @@ function barChart(data, { color = "#0c4a52", labelEvery = 2, height = 190, value
     const h = (v / niceMax) * ih;
     const x = padL + i * step + (step - bw) / 2;
     const y = padT + ih - h;
-    out += `<rect class="bar" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" fill="${color}"><title>${esc(d[labelKey])}: ${fmt(v)}</title></rect>`;
+    out += `<rect class="bar" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${h.toFixed(1)}" rx="1.5" style="fill:${color}"><title>${esc(d[labelKey])}: ${fmt(v)}</title></rect>`;
     if (i % labelEvery === 0 || i === data.length - 1) {
       out += `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle">${esc(String(d[labelKey]).slice(2))}</text>`;
     }
@@ -871,7 +871,7 @@ function niceCeil(n) {
   return 10 * p;
 }
 
-function hbars(items, color = "#0c4a52") {
+function hbars(items, color = "var(--teal)") {
   const max = Math.max(...items.map(([, n]) => n), 1);
   return `<div class="bars">${items.map(([lbl, n]) => `
     <div class="brow">
@@ -896,12 +896,12 @@ function renderTimeline() {
     <div class="card">
       <h2>Birth certificates — <span style="color:var(--navy)">WHOIS registration dates</span></h2>
       <p class="card-sub">When each <code>X.bank.in</code> apex was created in the .bank.in registry, from WHOIS <code>created</code> fields: 1,569 registered apexes, 2025-06 → 2026-12. .bank.in opened for registration in 2025. Peak month: <b>${esc(peakBirth.m)}</b> with <b>${fmt(peakBirth.n)}</b> new banks.</p>
-      <div class="chart">${barChart(births, { color: "#12613c", labelEvery: 2 })}</div>
+      <div class="chart">${barChart(births, { color: "var(--ok)", labelEvery: 2, label: "New .bank.in apex registrations per month (WHOIS created dates)" })}</div>
     </div>
     <div class="card">
       <h2>Our census first sighting — <span style="color:var(--navy)">discovery dates</span></h2>
       <p class="card-sub">When a host first appeared in the bank-in-domains probe ledger (daily git, Jun → Dec 2026). The June baseline holds everything known at census start; the August spike is the CT-log expansion. Peak: <b>${esc(peakDisc.m)}</b> with <b>${fmt(peakDisc.n)}</b> first-sightings. <i>Caveat: the ledger freezes each row's probe result at first sighting, so this is a discovery timeline, not a liveness-over-time timeline.</i></p>
-      <div class="chart">${barChart(disc, { color: "#0c4a52", labelEvery: 1 })}</div>
+      <div class="chart">${barChart(disc, { color: "var(--teal)", labelEvery: 1, label: "Hosts first seen per month in the probe ledger" })}</div>
     </div>
     <div class="two-col">
       <div class="card">
@@ -912,7 +912,7 @@ function renderTimeline() {
       <div class="card">
         <h2>Who holds the most apexes</h2>
         <p class="card-sub">Registrant name on registered apexes (WHOIS). Most banks hold a single apex.</p>
-        ${hbars(state.stats.top_registrants.slice(0, 12).map((r) => [r.name, r.n]), "#12613c")}
+        ${hbars(state.stats.top_registrants.slice(0, 12).map((r) => [r.name, r.n]), "var(--ok)")}
       </div>
     </div>`;
 }
@@ -2485,6 +2485,10 @@ function wire() {
     }
   });
   wireHelp();
+  // Scrollable table regions must be keyboard focusable (axe: scrollable-region-focusable).
+  const markScrollRegions = () => document.querySelectorAll(".table-wrap:not([tabindex])").forEach((el) => { el.tabIndex = 0; });
+  markScrollRegions();
+  new MutationObserver(markScrollRegions).observe(document.getElementById("main") || document.body, { childList: true, subtree: true });
 }
 
 init().catch((e) => {

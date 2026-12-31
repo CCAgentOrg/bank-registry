@@ -3,9 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>bank.in Birth &amp; Death Registry</title>
-<meta name="description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
-<link rel="canonical" href="https://bankregistry.cashlessconsumer.in/">
+<title>Bankregistry — check your bank</title>
+<meta name="description" content="Every Indian bank&#x27;s .bank.in website and email protection, and the public record of bank cyber incidents. Search by bank name, IFSC code or .bank.in domain. Free, public, no tracking.">
 <link rel="alternate" type="text/markdown" title="LLM-friendly summary (llms.txt)" href="https://bankregistry.cashlessconsumer.in/llms.txt">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://bankregistry.cashlessconsumer.in/sitemap.xml">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2307343b'/%3E%3Crect x='9' y='9' width='46' height='46' rx='3' fill='none' stroke='%23d9ece7' stroke-width='2'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='34' font-weight='700' text-anchor='middle' fill='%23fbfdfb'%3EB%3C/text%3E%3C/svg%3E">
@@ -13,104 +12,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/style.css">
-<meta property="og:title" content="bank.in Birth &amp; Death Registry">
-<meta property="og:description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
+<link rel="stylesheet" href="assets/home.css">
+<script src="assets/theme.js"></script>
+<link rel="canonical" href="https://bankregistry.cashlessconsumer.in/">
+<meta property="og:title" content="Bankregistry — check your bank">
+<meta property="og:description" content="Every Indian bank&#x27;s .bank.in website and email protection, and the public record of bank cyber incidents. Search by bank name, IFSC code or .bank.in domain. Free, public, no tracking.">
 <meta property="og:url" content="https://bankregistry.cashlessconsumer.in/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="bank.in Birth &amp; Death Registry">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bankregistry">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="bank.in Birth &amp; Death Registry">
-<meta name="twitter:description" content="CashlessConsumer's continuous public audit of India's .bank.in banking domains. Check your bank: email spoofing protection, DNSSEC, HTTPS, public test portals, exposed files — plus the full census of every apex and host. Refreshed daily.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://bankregistry.cashlessconsumer.in/#website",
-      "name": "bank.in Birth & Death Registry",
-      "url": "https://bankregistry.cashlessconsumer.in/",
-      "description": "A daily census of India's .bank.in namespace: every apex bank, every host, alive or gone.",
-      "inLanguage": "en",
-      "publisher": { "@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in/" },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": { "@type": "EntryPoint", "urlTemplate": "https://bankregistry.cashlessconsumer.in/?q={search_term_string}" },
-        "query-input": "required name=search_term_string"
-      }
-    },
-    {
-      "@type": "Dataset",
-      "@id": "https://bankregistry.cashlessconsumer.in/#dataset",
-      "name": "bank.in Birth & Death Registry",
-      "description": "Daily census of India's .bank.in namespace: every apex bank and every host with WHOIS registration date, DNSSEC signing status, alive/silent/dead lifecycle state, registrant, IFSC bank identity, and consumer/regulatory hygiene reports (DNSSEC gap, public test/UAT estates, HTTPS gap, default hosting hostnames).",
-      "url": "https://bankregistry.cashlessconsumer.in/",
-      "creator": { "@type": "Organization", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in/" },
-      "license": "https://github.com/CCAgentOrg/bank-registry",
-      "isBasedOn": [
-        "https://github.com/CCAgentOrg/bank-in-domains",
-        "https://github.com/captn3m0/bank.in",
-        "https://github.com/razorpay/ifsc"
-      ],
-      "keywords": [".bank.in", "Indian banks", "DNS", "DNSSEC", "WHOIS", "IFSC", "bank domains", "public test UAT hosts", "HTTPS", "consumer protection"],
-      "temporalCoverage": "2026/..",
-      "distribution": [
-        { "@type": "DataDownload", "name": "Apex banks (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/banks.json" },
-        { "@type": "DataDownload", "name": "Hosts (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/hosts.json" },
-        { "@type": "DataDownload", "name": "Stats and trivia (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/stats.json" },
-        { "@type": "DataDownload", "name": "Hygiene reports (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/reports.json" },
-        { "@type": "DataDownload", "name": "Active-bank master (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/master/active-banks.json" },
-        { "@type": "DataDownload", "name": "Active-bank master (CSV)", "encodingFormat": "text/csv", "contentUrl": "https://bankregistry.cashlessconsumer.in/master/active-banks.csv" }
-      ]
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://bankregistry.cashlessconsumer.in/#webpage",
-      "url": "https://bankregistry.cashlessconsumer.in/",
-      "name": "bank.in Birth & Death Registry",
-      "isPartOf": { "@id": "https://bankregistry.cashlessconsumer.in/#website" },
-      "about": { "@id": "https://bankregistry.cashlessconsumer.in/#dataset" }
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://bankregistry.cashlessconsumer.in/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the .bank.in namespace?",
-          "acceptedAnswer": { "@type": "Answer", "text": ".bank.in is the de-facto namespace for Indian banking on the web. RBI's IDRBT runs the exclusive registry (registrar.idrbt.ac.in), yet no registry publishes a complete list of what lives in the zone." }
-        },
-        {
-          "@type": "Question",
-          "name": "What does 'alive', 'silent' and 'dead' mean in this registry?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Alive: resolves now (captn3m0 live DNS) or in our probe ledger. Silent: in the ever-seen corpus with no live address at the latest recheck. Dead: probed resolving earlier, now answers with no address (NXDOMAIN or empty answer after an AAAA check) at the latest recheck." }
-        },
-        {
-          "@type": "Question",
-          "name": "How often is the registry refreshed?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Daily. A GitHub Actions workflow rebuilds the registry every day at 04:00 UTC (09:30 IST), re-checks suspect deaths with DNS, and republishes the JSON datasets." }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I check my own bank?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Open the Find your bank tab (https://bankregistry.cashlessconsumer.in/?tab=bank) and search by bank name, IFSC code or .bank.in domain. You get a plain-language checklist of its email protection, DNSSEC, HTTPS, public test portals and exposed files." }
-        },
-        {
-          "@type": "Question",
-          "name": "What do checks like DNSSEC or dangling CNAME mean?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Every technical check on the portal has a question-mark button that explains it in plain language. DNSSEC signs a domain's DNS answers so they cannot be silently altered; a dangling CNAME is a hostname pointing at a name that no longer exists, which someone else could register." }
-        },
-        {
-          "@type": "Question",
-          "name": "Where does the data come from?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The CCAgentOrg/bank-in-domains daily DNS and HTTPS probe ledger, captn3m0/bank.in WHOIS/delegation snapshots and passive hostname corpus, and razorpay/ifsc for IFSC bank identity." }
-        }
-      ]
-    }
-  ]
-}
-</script>
+<meta name="twitter:title" content="Bankregistry — check your bank">
+<meta name="twitter:description" content="Every Indian bank&#x27;s .bank.in website and email protection, and the public record of bank cyber incidents. Search by bank name, IFSC code or .bank.in domain. Free, public, no tracking.">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;800&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://bankregistry.cashlessconsumer.in/#website", "name": "Bankregistry — bank.in Birth & Death Registry", "url": "https://bankregistry.cashlessconsumer.in/", "description": "Every Indian bank's .bank.in website and email protection, and the public record of bank cyber incidents. Search by bank name, IFSC code or .bank.in domain. Free, public, no tracking.", "inLanguage": "en", "publisher": {"@id": "https://bankregistry.cashlessconsumer.in/#publisher"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://bankregistry.cashlessconsumer.in/bank/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}, {"@type": "Organization", "@id": "https://bankregistry.cashlessconsumer.in/#publisher", "name": "CashlessConsumer", "url": "https://cashlessconsumer.in/"}, {"@type": "Dataset", "@id": "https://bankregistry.cashlessconsumer.in/#dataset", "name": "bank.in Birth & Death Registry", "description": "Every Indian bank's .bank.in website and email protection, and the public record of bank cyber incidents. Search by bank name, IFSC code or .bank.in domain. Free, public, no tracking.", "url": "https://bankregistry.cashlessconsumer.in/", "creator": {"@id": "https://bankregistry.cashlessconsumer.in/#publisher"}, "license": "https://github.com/CCAgentOrg/bank-registry", "isBasedOn": ["https://github.com/CCAgentOrg/bank-in-domains", "https://github.com/captn3m0/bank.in", "https://github.com/razorpay/ifsc"], "keywords": [".bank.in", "Indian banks", "DNS", "DNSSEC", "WHOIS", "IFSC", "HTTPS", "email security", "cyber incidents"], "distribution": [{"@type": "DataDownload", "name": "Apex banks (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/banks.json"}, {"@type": "DataDownload", "name": "Hosts (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/hosts.json"}, {"@type": "DataDownload", "name": "Stats (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/stats.json"}, {"@type": "DataDownload", "name": "Cyber incidents (JSON)", "encodingFormat": "application/json", "contentUrl": "https://bankregistry.cashlessconsumer.in/data/incidents.json"}]}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -118,88 +33,91 @@
   <div class="br-head-in">
     <a class="br-brand" href="./"><span class="br-mark" aria-hidden="true">B</span>Bankregistry</a>
     <nav class="br-nav" aria-label="Primary"><a href="hosts/">Host scans</a><a href="bank/">Bank Kundli</a><a href="bank/incidents/">Cyber incidents</a><a href="docs/">Docs</a></nav>
+    <span class="br-snap">Snapshot 2026-12-30</span>
   </div>
 </header>
-<section class="masthead" aria-label="Registry headline">
-  <div class="running">
-    <span>Registry of Records · .bank.in</span>
-    <span>CashlessConsumer</span>
-    <span>Snapshot <b class="js-snapshot"></b></span>
+<main id="main" class="br-main hm-main"><section class="hm-hero" aria-labelledby="hm-title">
+  <h1 id="hm-title">Check your bank.</h1>
+  <p class="hm-lede">Every Indian bank's <code>.bank.in</code> website and email protection, and the public record of bank cyber incidents — in one place. Search by bank name, IFSC code or <code>.bank.in</code> domain.</p>
+  <form class="hm-search" role="search" method="get" action="bank/">
+    <label class="sr-only" for="hm-q">Bank name, IFSC code or .bank.in domain</label>
+    <input class="hm-search-input" id="hm-q" type="search" name="q" placeholder="Bank name, IFSC code or .bank.in domain…" autocomplete="off" spellcheck="false">
+    <button class="hm-search-btn" type="submit">Check a bank</button>
+  </form>
+  <nav class="hm-quick" aria-label="Quick checks">
+    <span class="hm-quick-label">Try</span><a class="hm-chip" href="bank/?q=SBI">SBI</a><a class="hm-chip" href="bank/?q=HDFC">HDFC</a><a class="hm-chip" href="bank/?q=ICICI">ICICI</a><a class="hm-chip" href="bank/?q=Axis">Axis</a><a class="hm-chip" href="bank/?q=PNB">PNB</a>
+  </nav>
+  <p class="hm-hero-note">1,610 banks · 1,646 .bank.in domains checked daily. Free, public, no tracking.</p>
+</section>
+
+<dl class="hm-stats" aria-label="Registry at a glance">
+  <div><dt>Active banks</dt><dd>1,610</dd></div>
+  <div><dt>.bank.in domains</dt><dd>1,646</dd></div>
+  <div><dt>Hostnames checked</dt><dd>18,575</dd></div>
+  <div><dt>Incidents recorded</dt><dd>239</dd></div>
+</dl>
+
+<section class="hm-sec" aria-labelledby="hm-hubs">
+  <div class="hm-sec-head">
+    <h2 id="hm-hubs">Where to look</h2>
   </div>
-  <div class="mh-inner">
-    <div class="stamp" aria-hidden="true"><span>.BANK.IN</span><small>REGISTRY OF RECORDS</small></div>
+  <div class="hm-hubs">
+    <a class="hm-hub" href="bank/">
+      <h3>Bank Kundli</h3>
+      <p>One page for each Indian bank: its <code>.bank.in</code> domains, email protection, website security and recorded incidents.</p>
+    </a>
+    <a class="hm-hub" href="hosts/">
+      <h3>Host scans</h3>
+      <p>Email, website and DNS checks across every <code>.bank.in</code> domain, and every hostname found under them.</p>
+    </a>
+    <a class="hm-hub" href="bank/incidents/">
+      <h3>Cyber incidents</h3>
+      <p>The public record of bank cyber incidents — breaches, outages and regulator findings, with how each one was verified.</p>
+    </a>
+    <a class="hm-hub" href="docs/">
+      <h3>Docs</h3>
+      <p>Where the records come from, how each check is measured, and the open data behind every number.</p>
+    </a>
+  </div>
+</section>
+
+<section class="hm-sec" aria-labelledby="hm-inc">
+  <div class="hm-sec-head">
+    <h2 id="hm-inc">Latest cyber incidents</h2>
+    <a class="hm-more" href="bank/incidents/timeline.html">See the full incident record →</a>
+  </div>
+  <ol class="hm-inc-list"><li class="hm-inc"><span class="hm-inc-date">28 Dec 2026</span><div class="hm-inc-body"><p class="hm-inc-head"><span class="hm-inc-bank">Bandhan Bank Limited</span><span class="br-tag ok">Bank-confirmed</span></p><p class="hm-inc-title"><a href="bank/incidents/bandhan.bank.in.html#bandhan-bank-cyber-incident-2026-12-28">Cyber-security incident disclosed to exchanges; digital and payment services reported unimpacted</a></p></div></li><li class="hm-inc"><span class="hm-inc-date">27 Dec 2026</span><div class="hm-inc-body"><p class="hm-inc-head"><span class="hm-inc-bank">Uttar Pradesh Gramin Bank</span><span class="br-tag warn">Under verification</span></p><p class="hm-inc-title"><a href="bank/incidents/upgb.bank.in.html#upgb-cyber-maintenance-2026-12-27">Digital services under maintenance after reported cyber attack; bank replies conflict with &#x27;scheduled maintenance&#x27; report</a></p></div></li><li class="hm-inc"><span class="hm-inc-date">27–28 Dec 2026</span><div class="hm-inc-body"><p class="hm-inc-head"><span class="hm-inc-bank">Saraswat Co-operative Bank</span><span class="br-tag ok">Bank-confirmed</span></p><p class="hm-inc-title"><a href="bank/incidents/saraswat.bank.in.html#saraswat-cyber-outage-2026-12-27">Cyber incident: mobile, internet banking and website put on hold; no customer account impact reported</a></p></div></li><li class="hm-inc"><span class="hm-inc-date">27 Dec 2026</span><div class="hm-inc-body"><p class="hm-inc-head"><span class="hm-inc-bank">Axis Bank Limited</span><span class="br-tag ok">Bank-confirmed</span></p><p class="hm-inc-title"><a href="bank/incidents/axis.bank.in.html#axis-bank-cyber-incident-2026-12-27">Exchange filing discloses cyber-security incident; banking, digital and payment services reported uninterrupted</a></p></div></li><li class="hm-inc"><span class="hm-inc-date">26 December 2026</span><div class="hm-inc-body"><p class="hm-inc-head"><span class="hm-inc-bank">Karur Vysya Bank Limited</span><span class="br-tag ok">Bank-confirmed</span></p><p class="hm-inc-title"><a href="bank/incidents/kvb.bank.in.html#kvb-dlite-suspension-2026-12-26">Karur Vysya Bank suspended its DLite mobile app after suspicious-IP activity; restored same day</a></p></div></li></ol>
+</section>
+
+<section class="hm-how" aria-labelledby="hm-how">
+  <div class="hm-sec-head">
+    <h2 id="hm-how">How this works</h2>
+  </div>
+  <div class="hm-how-grid">
     <div>
-      <h1>Bankregistry</h1>
-      <p class="mh-sub"><strong>The .bank.in Birth &amp; Death Registry</strong> — CashlessConsumer's continuous audit of India's <code>.bank.in</code> banking domains: every bank, every host, alive or exposed.</p>
-      <p class="mh-meta">Snapshot <b id="snapshot"></b> · <span id="hero-totals"></span> · sources: bank-in-domains probe ledger + captn3m0/bank.in</p>
-  <div class="mh-actions">
-    <a class="mh-btn primary" href="?tab=bank">Find your bank →</a>
-    <a class="mh-btn" href="bank/incidents/timeline.html">Cyber incidents timeline →</a>
-  </div>
+      <h3>Public data</h3>
+      <p>Built from public WHOIS registrations, DNS answers, HTTPS responses and email records (DMARC, SPF, DKIM). No logins, no private data. Right now, 675 of 1,569 apex banks probed set DMARC to reject spoofed mail.</p>
+    </div>
+    <div>
+      <h3>Rebuilt every day</h3>
+      <p>Every check runs again each day and the whole registry is republished. Snapshot <time datetime="2026-12-30">30 Dec 2026</time>.</p>
+    </div>
+    <div>
+      <h3>Open method</h3>
+      <p>Read <a href="docs/methodology.html">how each check is measured</a> and <a href="docs/sources.html">where the data comes from</a>, or browse the open data on <a href="docs/data.html">Data &amp; agents</a>.</p>
     </div>
   </div>
 </section>
 
-<nav class="tabs tabs-main" aria-label="Views">
-  <button data-tab="overview" class="on">Overview</button>
-  <button data-tab="bank">Find your bank</button>
-  <button data-tab="reports">Security checks</button>
-  <button data-tab="email">Email trust</button>
-  <button data-tab="changes">Changes</button>
-  <button data-tab="about">About</button>
-  <span class="tab-spacer"></span>
-  <button class="tab-link copy-link" type="button" data-copyurl="1" title="Copy a shareable link to the current view" aria-label="Copy a shareable link to the current view">🔗<span class="copy-label"> Copy link</span></button>
-</nav>
-<nav class="tabs tabs-sub" aria-label="Detailed records">
-  <span class="tabs-label">Detailed records</span>
-  <button data-tab="census">Census explorer</button>
-  <button data-tab="master">Active banks</button>
-  <button data-tab="timeline">Timeline</button>
-  <button data-tab="deaths">Death registry</button>
-  <button data-tab="states">States</button>
-  <button data-tab="trivia">Trivia</button>
-</nav>
-
-<section id="stats-strip" class="stats-strip" aria-label="Headline numbers"></section>
-
-<main class="wrap" id="main">
-  <section id="panel-overview" class="tab-panel"></section>
-  <section id="panel-bank" class="tab-panel" hidden></section>
-  <section id="panel-census" class="tab-panel" hidden>
-    <div class="controls">
-      <div class="seg" id="view-seg">
-        <button data-view="banks" class="on">Banks</button>
-        <button data-view="hosts">Hosts</button>
-      </div>
-      <label class="sr-only" for="search">Search census</label>
-      <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search banks, hosts, IFSC…">
-      <select id="sort" aria-label="Sort"></select>
-    </div>
-    <div id="status-chips" class="chips"></div>
-    <div id="results-meta" class="meta"></div>
-    <div id="table-wrap" class="table-wrap"></div>
-    <div id="pager" class="pager"></div>
-  </section>
-
-  <section id="panel-master" class="tab-panel" hidden></section>
-  <section id="panel-timeline" class="tab-panel" hidden></section>
-  <section id="panel-deaths" class="tab-panel" hidden></section>
-  <section id="panel-trivia" class="tab-panel" hidden></section>
-  <section id="panel-email" class="tab-panel" hidden></section>
-  <section id="panel-changes" class="tab-panel" hidden></section>
-  <section id="panel-states" class="tab-panel" hidden></section>
-  <section id="panel-reports" class="tab-panel" hidden></section>
-  <section id="panel-about" class="tab-panel" hidden></section>
-</main>
-
-<section class="foot" aria-label="Sources and definitions">
-  <p>Sources: <a href="https://github.com/CCAgentOrg/bank-in-domains">CCAgentOrg/bank-in-domains</a> daily probe ledger · <a href="https://github.com/captn3m0/bank.in">captn3m0/bank.in</a> (WHOIS registry + live DNS) · death recheck <span class="js-snapshot"></span>.</p>
-  <p>Alive = resolves now or previously probed resolving · Silent = in the ever-seen corpus with no live address · Dead = probed resolving earlier, now answers with no address (NXDOMAIN or empty response) at the <span class="js-snapshot"></span> recheck. DNS has no death certificates; these are the closest thing.</p>
-  <p><a href="about.html">About &amp; credits</a> — how this registry is built and the support that powers it.</p>
-  <p><a href="llms.txt">llms.txt</a> · <a href="llms-full.txt">llms-full.txt</a> · <a href="sitemap.xml">sitemap</a> — machine-readable maps of this registry for AI assistants.</p>
-  <p>Cookieless analytics: GoatCounter (self-hosted by CashlessConsumer) counts aggregate page visits only — no cookies, IP addresses, user agents or individual pageviews. No advertising or cross-site trackers.</p>
+<section class="jl-card hm-jl" aria-labelledby="jl-title">
+  <img class="jl-logo" src="assets/brand/jarvislabs-logo-dark.png" alt="Jarvislabs" height="32" width="229">
+  <p class="jl-kicker">Support</p>
+  <h2 id="jl-title">Support by Jarvislabs</h2>
+  <p>Jarvislabs Token Factory inference powers the automated bank-facts and source-watch agents behind the registry.</p>
+  <p class="jl-links"><a href="about.html">About the support →</a> <a href="https://jarvislabs.ai/" target="_blank" rel="noopener">jarvislabs.ai →</a></p>
 </section>
 
+<p class="hm-explore">Prefer the full dashboard? <a href="explore.html">Open the Registry explorer</a></p></main>
 <footer class="br-foot">
   <div class="br-foot-in">
     <div class="br-foot-cols">
@@ -210,9 +128,5 @@
     <p class="br-foot-note">The bank.in Birth &amp; Death Registry is an independent public record of .bank.in domains and Indian bank security posture, published by CashlessConsumer.</p>
   </div>
 </footer>
-
-<div id="help-pop" class="help-pop" role="dialog" aria-label="Explanation" hidden></div>
-<script src="assets/app.js" defer></script>
-<script data-goatcounter="https://stats.cashlessconsumer.in/bankregistry/count" async src="https://stats.cashlessconsumer.in/bankregistry/count.js"></script>
 </body>
 </html>

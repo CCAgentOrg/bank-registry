@@ -572,7 +572,7 @@ def render_post_html(p) -> str:
         named = isinstance(bank.get("name"), str) and bank["name"].strip() != ""
         apex_note = f' (<span class="mono">{esc(apex)}</span>)' if named else ""
         bank_html = (
-            f'<a href="../index.html?tab=bank&amp;apex={esc(apex)}">{esc(display)}</a>'
+            f'<a href="../explore.html?tab=bank&amp;apex={esc(apex)}">{esc(display)}</a>'
             f'{apex_note} · '
             f'<a href="../bank/{esc(apex)}.html">static kundli</a>'
         )

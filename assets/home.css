@@ -1,0 +1,365 @@
+/* ==========================================================================
+   Bankregistry homepage — assets/home.css
+   Loads AFTER assets/site.css and relies only on its tokens, so the
+   dark-mode token overrides apply automatically. One light, calm front door:
+   big serif headline, one search plate, a four-entry directory plate, the
+   latest incident record and a short method strip. The Jarvislabs brand card
+   at the end is the single exception: its fixed brand surface is duplicated
+   verbatim from assets/style.css.
+   ========================================================================== */
+
+.hm-main {
+  max-width: 1060px;
+  padding-top: 44px;
+  padding-bottom: 56px;
+}
+
+/* ---- Hero ---------------------------------------------------------------- */
+
+.hm-hero { padding-bottom: 4px; }
+
+.hm-hero h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin: 0 0 16px;
+  max-width: 12ch;
+}
+
+.hm-lede {
+  font-size: clamp(1.02rem, 1.6vw, 1.18rem);
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 58ch;
+  margin: 0 0 26px;
+}
+
+.hm-search {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  max-width: 720px;
+  padding: 8px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.hm-search:focus-within {
+  border-color: var(--teal);
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.hm-search-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  padding: 10px 12px;
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: transparent;
+  border-radius: var(--radius-sm);
+}
+.hm-search-input::placeholder { color: var(--muted); opacity: 1; }
+.hm-search-input:focus { outline: none; }
+
+.hm-search-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 0 20px;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--paper);
+  background: var(--teal);
+  border: 1px solid var(--teal);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.hm-search-btn:hover {
+  background: var(--teal-deep);
+  border-color: var(--teal-deep);
+  color: var(--on-deep);
+}
+
+.hm-quick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 720px;
+  margin: 14px 0 10px;
+}
+.hm-quick-label {
+  font-size: 13px;
+  color: var(--muted);
+  margin-right: 2px;
+}
+.hm-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 12px;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--teal);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.hm-chip:hover {
+  color: var(--teal-ink);
+  background: var(--highlight);
+  border-color: var(--teal);
+}
+
+.hm-hero-note {
+  max-width: 72ch;
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* ---- Quiet stat strip ---------------------------------------------------- */
+
+.hm-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 32px 0 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.hm-stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 0 18px;
+  border-left: 1px solid var(--line-soft);
+  min-width: 0;
+}
+.hm-stats > div:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+.hm-stats dt {
+  margin-top: 4px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.hm-stats dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  line-height: 1.05;
+  color: var(--teal-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Sections ------------------------------------------------------------ */
+
+.hm-sec { margin-top: 48px; }
+
+.hm-sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-bottom: 16px;
+}
+.hm-sec-head h2 {
+  font-size: clamp(1.45rem, 2.4vw, 1.8rem);
+  margin: 0;
+}
+.hm-more {
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+/* ---- Four-hub directory plate -------------------------------------------- */
+
+.hm-hubs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.hm-hub {
+  display: block;
+  padding: 22px 24px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.hm-hub:nth-child(even) { border-left: 1px solid var(--line-soft); }
+.hm-hub:nth-child(n+3) { border-top: 1px solid var(--line-soft); }
+.hm-hub:hover { background: var(--highlight); }
+.hm-hub h3 {
+  margin: 0 0 6px;
+  font-size: 1.22rem;
+  color: var(--teal);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+.hm-hub:hover h3 { color: var(--teal-ink); }
+.hm-hub p {
+  margin: 0;
+  max-width: 42ch;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---- Latest incidents ---------------------------------------------------- */
+
+.hm-inc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.hm-inc {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  gap: 4px 20px;
+  align-items: start;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.hm-inc:last-child { border-bottom: 0; }
+.hm-inc-date {
+  padding-top: 3px;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.hm-inc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 0 0 4px;
+}
+.hm-inc-bank {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.hm-inc-title {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+
+/* ---- How this works ------------------------------------------------------ */
+
+.hm-how {
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.hm-how-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px 28px;
+}
+.hm-how h3 {
+  margin: 0 0 5px;
+  font-size: 1.05rem;
+}
+.hm-how p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ---- Registry explorer line ---------------------------------------------- */
+
+.hm-explore {
+  margin: 28px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.hm-explore a { font-weight: 500; }
+
+/* ---- Jarvislabs support card (brand rules duplicated verbatim) ---------- */
+
+.hm-jl {
+  margin-top: 44px;
+  max-width: 780px;
+}
+
+/* ---- About page: Jarvislabs support card (Jarvislabs brand guidelines) ---- */
+.jl-card { background: #0a0a0f; color: #ffffff; border: 1px solid #4477e0; border-radius: 12px; padding: 24px; margin-bottom: 16px; font-family: "Geist", Inter, system-ui, -apple-system, sans-serif; font-size: 16px; line-height: 1.55; }
+.jl-card h2 { font-family: "Geist", Inter, system-ui, -apple-system, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: 26px; color: #ffffff; margin: 0 0 6px; }
+.jl-logo { display: block; height: 32px; width: auto; margin: 0 0 16px; }
+.jl-kicker { font-family: "Geist Mono", "JetBrains Mono", ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #8f97a8; margin: 0 0 6px; }
+.jl-card p { margin: 0 0 12px; max-width: 760px; color: #ffffff; }
+.jl-card a { color: #6b93e8; text-decoration: underline; text-underline-offset: 2px; }
+.jl-card a:hover { color: #ffffff; }
+.jl-card code { font-family: "Geist Mono", "JetBrains Mono", ui-monospace, monospace; font-size: 0.86em; background: #14141f; color: #ffffff; padding: 1px 5px; border-radius: 4px; }
+.jl-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0 14px; }
+.jl-stat { background: #14141f; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 8px; padding: 12px 14px; }
+.jl-stat .n { display: block; font-family: "Geist Mono", "JetBrains Mono", ui-monospace, monospace; font-size: 22px; font-weight: 500; color: #ffffff; line-height: 1.15; }
+.jl-stat .l { display: block; margin-top: 3px; font-size: 12px; color: #8f97a8; }
+.jl-fine { font-size: 12px; color: #8f97a8; margin: 14px 0 0; }
+.jl-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 12px 0 0; font-size: 14px; }
+@media (max-width: 640px) {
+  .jl-card { padding: 18px 16px; }
+  .jl-logo { height: 28px; }
+  .jl-stats { grid-template-columns: 1fr; gap: 8px; }
+}
+
+/* ---- Responsive ---------------------------------------------------------- */
+
+@media (max-width: 700px) {
+  .hm-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 0; }
+  .hm-stats > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .hm-stats > div:nth-child(n+3) { padding-top: 12px; border-top: 1px solid var(--line-soft); }
+}
+
+@media (max-width: 640px) {
+  .hm-main { padding-top: 28px; padding-bottom: 36px; }
+  .hm-hero h1 { margin-bottom: 12px; }
+  .hm-lede { margin-bottom: 20px; }
+  .hm-hubs { grid-template-columns: 1fr; }
+  .hm-hub { padding: 18px 16px; }
+  .hm-hub:nth-child(even) { border-left: 0; }
+  .hm-hub:nth-child(n+2) { border-top: 1px solid var(--line-soft); }
+  .hm-how-grid { grid-template-columns: 1fr; gap: 16px; }
+  .hm-sec, .hm-how { margin-top: 36px; }
+}
+
+@media (max-width: 560px) {
+  .hm-search {
+    flex-direction: column;
+    padding: 10px;
+  }
+  .hm-search-btn {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 16px;
+  }
+  .hm-inc {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .hm-inc-date { padding-top: 0; }
+}

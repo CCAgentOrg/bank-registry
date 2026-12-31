@@ -117,7 +117,7 @@ def main() -> int:
             lines_h.append("<section class=\"kcard\"><h2>Daily feed</h2><table class=\"khosts\"><thead><tr><th>Date</th><th>New hosts</th><th>Deaths</th><th>Revived</th><th>New banks</th><th>Cert soon</th></tr></thead><tbody>")
             for x in dayrows:
                 lines_h.append(
-                    f"<tr><td><a href=\"../?tab=changes\">{esc(x.get('date'))}</a></td>"
+                    f"<tr><td><a href=\"../explore.html?tab=changes\">{esc(x.get('date'))}</a></td>"
                     f"<td>{x.get('new_hosts_n', 0)}</td><td>{x.get('deaths_n', 0)}</td>"
                     f"<td>{x.get('revived_n', 0)}</td><td>{x.get('new_banks_n', 0)}</td>"
                     f"<td>{x.get('cert_expiring_30d_n', 0)}</td></tr>")

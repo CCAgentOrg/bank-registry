@@ -154,6 +154,7 @@ def head(title, description, prefix="", *, canonical_path="", jsonld=None,
     lines.append(f'<link rel="stylesheet" href="{_esc(prefix)}assets/site.css">')
     for name in extra_css:
         lines.append(f'<link rel="stylesheet" href="{_esc(prefix)}assets/{_esc(name)}">')
+    lines.append(f'<script src="{_esc(prefix)}assets/theme.js"></script>')
     if extra_head:
         lines.append(extra_head)
     if jsonld is not None:

@@ -281,8 +281,8 @@ def build_trust(reports, probes, quality, web_probe):
             '(see <a href="../quality.html">Data quality</a>)'
         )
     note_html = " \u00b7 ".join(notes) + " \u00b7 Per-apex results: " \
-        '<a href="../?tab=email">Email trust</a> and ' \
-        '<a href="../?tab=reports">Security checks</a>.'
+        '<a href="../explore.html?tab=email">Email trust</a> and ' \
+        '<a href="../explore.html?tab=reports">Security checks</a>.'
 
     head = (
         '<section class="hs-section" id="trust" aria-labelledby="trust-h">'
@@ -442,12 +442,12 @@ def build_onward():
         ("../docs/methodology.html", "Methodology",
          "How a host gets its status and flags, and what each trust check "
          "measures."),
-        ("../?tab=reports", "Security checks",
-         "The SPA report tab: DNSSEC gap, public test estates, HTTPS gap and "
-         "default hosting."),
-        ("../?tab=email", "Email trust",
-         "The SPA email-trust tab: DMARC, SPF, DKIM, MTA-STS, DANE and BIMI by "
-         "apex."),
+        ("../explore.html?tab=reports", "Security checks",
+         "Detailed security checks in the Registry explorer: DNSSEC gap, public "
+         "test estates, HTTPS gap and default hosting."),
+        ("../explore.html?tab=email", "Email trust",
+         "Detailed email-trust tables in the Registry explorer: DMARC, SPF, "
+         "DKIM, MTA-STS, DANE and BIMI by apex."),
     )
     cards = "".join(
         f'<li><h2><a href="{href}">{label}</a></h2><p>{esc(desc)}</p></li>'

@@ -63,6 +63,7 @@ jobs:
           python3 scripts/build_monthly.py || echo "WARNING: build_monthly failed"
           python3 scripts/build_hosts.py || echo "WARNING: build_hosts failed"
           python3 scripts/build_docs.py || echo "WARNING: build_docs failed"
+          python3 scripts/build_home.py || echo "WARNING: build_home failed"
           python3 scripts/build_llms.py || echo "WARNING: build_llms failed"
           python3 scripts/check_catalog.py
 
@@ -71,7 +72,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ master/ bank/ monthly/ intel/ data/intel/ hosts/ docs/ 404.html llms.txt llms-full.txt sitemap.xml quality.html
+          git add data/ master/ bank/ monthly/ intel/ data/intel/ hosts/ docs/ index.html explore.html 404.html llms.txt llms-full.txt sitemap.xml quality.html
           if git diff --cached --quiet; then
             echo "no data changes"
           else

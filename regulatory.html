@@ -14,6 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/style.css">
+<script src="assets/theme.js"></script>
 <meta property="og:title" content="Regulatory map — .bank.in obligations &amp; what the registry shows">
 <meta property="og:description" content="Every signal in the registry mapped to the rule that should stop it: RBI .bank.in mandate, RBI 2026 Cybersecurity Directions, CERT-In 2022 Directions.">
 <meta property="og:type" content="website">
@@ -116,7 +117,7 @@
 <section class="card">
   <h2>3. Incident reporting &amp; logs <span class="count-pill">CERT-In · 28 April 2022</span></h2>
   <p class="card-sub">CERT-In Directions under §70B(6) of the IT Act, dated 28 April 2022 (No. 20(3)/2022-CERT-In), bind service providers, intermediaries, data centres, body corporates and government organisations to report listed cyber incidents <b>within 6 hours</b> of noticing, keep ICT logs for a rolling <b>180 days within Indian jurisdiction</b>, sync clocks to NIC/NPL time servers and name a point of contact. Explainer: <a href="https://www.tcsa.in/learn/cert-in-directions-2022-explained" target="_blank" rel="noopener">TCSA</a> · regulator: <a href="https://www.cert-in.org.in/" target="_blank" rel="noopener">cert-in.org.in</a>.</p>
-  <p class="card-sub">The registry cannot see whether a bank complies with incident reporting or log retention — those are internal processes. What it can see is the surface an incident would start from: exposed configuration paths, stale certificates and forgotten estates. Use the <a href="?tab=changes">Changes</a> alerts and the <a href="?tab=exposed">Reports</a> exposure section as early-warning signals, not as proof of compromise.</p>
+  <p class="card-sub">The registry cannot see whether a bank complies with incident reporting or log retention — those are internal processes. What it can see is the surface an incident would start from: exposed configuration paths, stale certificates and forgotten estates. Use the <a href="explore.html?tab=changes">Changes</a> alerts and the <a href="explore.html?tab=reports">Reports</a> exposure section as early-warning signals, not as proof of compromise.</p>
 </section>
 
 <section class="card">
@@ -128,7 +129,7 @@
       <tbody>
         <tr><td>DMARC policy</td><td>Hygiene — spoofing prevention</td><td><b id="mail-spoofable">…</b> apexes are spoofable (p=none or no record); <b id="mail-reject">…</b> publish p=reject.</td></tr>
         <tr><td>SPF strictness</td><td>Hygiene</td><td><b id="spf-weak">…</b> apexes lack a strict <code>-all</code>.</td></tr>
-        <tr><td>DKIM, MTA-STS, DANE, BIMI</td><td>Hygiene</td><td><b id="mail-mtasts">…</b> apexes publish MTA-STS; DKIM selector discovery is a lower bound (see <a href="?tab=email">Email trust</a>).</td></tr>
+        <tr><td>DKIM, MTA-STS, DANE, BIMI</td><td>Hygiene</td><td><b id="mail-mtasts">…</b> apexes publish MTA-STS; DKIM selector discovery is a lower bound (see <a href="explore.html?tab=email">Email trust</a>).</td></tr>
       </tbody>
     </table>
   </div>
@@ -146,7 +147,7 @@
 
 <section class="card">
   <h2>Method &amp; limits</h2>
-  <p class="card-sub">Passive and read-only: public DNS queries (A, AAAA, MX, TXT, NS, CAA, DS), WHOIS/registry snapshots from captn3m0/bank.in, and single GET/HEAD probes with TLS handshakes. No authentication attempted, no writes, no payloads, no personal data published. Counts are from the snapshot named above and change daily; the datasets behind every figure are on the <a href="?tab=about">About</a> tab and in <code>data/catalog.json</code>.</p>
+  <p class="card-sub">Passive and read-only: public DNS queries (A, AAAA, MX, TXT, NS, CAA, DS), WHOIS/registry snapshots from captn3m0/bank.in, and single GET/HEAD probes with TLS handshakes. No authentication attempted, no writes, no payloads, no personal data published. Counts are from the snapshot named above and change daily; the datasets behind every figure are on the <a href="explore.html?tab=about">About</a> tab and in <code>data/catalog.json</code>.</p>
 </section>
 
 <section class="card">

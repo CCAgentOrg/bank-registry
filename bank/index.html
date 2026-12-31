@@ -13,6 +13,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Zilla+Slab:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="stylesheet" href="../assets/kundli.css">
+<script src="../assets/theme.js"></script>
 <link rel="canonical" href="https://bankregistry.cashlessconsumer.in/bank/">
 <meta property="og:title" content="All banks — Bank Kundli index">
 <meta property="og:description" content="A–Z index of Bank Kundli pages: 1610 banks, 1574 .bank.in domains, plus 73 unmatched .bank.in domains. One page per bank; search by bank name, IFSC code or domain.">
@@ -39,7 +40,7 @@
   <h1>All banks, A to Z</h1>
   <p class="ksub">1,610 banks with a Bank Kundli · 1,574 .bank.in domains · 73 unmatched .bank.in domains. One page per bank; each of its .bank.in domains has its own section — birth date, hosts, trust checks, IFSC identity.</p>
   <div class="kcontrols">
-    <input id="ki-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search bank name, IFSC code or .bank.in domain…" aria-label="Search banks">
+    <input id="ki-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search bank name, IFSC code or .bank.in domain…" aria-label="Search banks">
     <div class="kletters" id="ki-letters"><button type="button" class="on" data-letter="all">All</button><button type="button" data-letter="A">A</button><button type="button" data-letter="B">B</button><button type="button" data-letter="C">C</button><button type="button" data-letter="D">D</button><button type="button" data-letter="E">E</button><button type="button" data-letter="F">F</button><button type="button" data-letter="G">G</button><button type="button" data-letter="H">H</button><button type="button" data-letter="I">I</button><button type="button" data-letter="J">J</button><button type="button" data-letter="K">K</button><button type="button" data-letter="L">L</button><button type="button" data-letter="M">M</button><button type="button" data-letter="N">N</button><button type="button" data-letter="O">O</button><button type="button" data-letter="P">P</button><button type="button" data-letter="Q">Q</button><button type="button" data-letter="R">R</button><button type="button" data-letter="S">S</button><button type="button" data-letter="T">T</button><button type="button" data-letter="U">U</button><button type="button" data-letter="V">V</button><button type="button" data-letter="W">W</button><button type="button" data-letter="Y">Y</button><button type="button" data-letter="Z">Z</button><button type="button" data-letter="#">#</button></div>
   </div>
   <p class="kcount" id="ki-count"></p>
@@ -84,6 +85,9 @@
     });
   });
   q.addEventListener('input', apply);
+  var params = new URLSearchParams(window.location.search);
+  var initial = params.get('q');
+  if (initial) { q.value = initial; }
   apply();
 })();
 </script></main>

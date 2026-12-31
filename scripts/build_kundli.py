@@ -266,7 +266,7 @@ def estate_table_html(d, hs, web):
         )
     more = ""
     if len(hs) > 50:
-        more = f'<p class="knote">+ {len(hs) - 50} more hosts — <a href="../?q={esc(d)}#panel-census">browse all in the census</a></p>'
+        more = f'<p class="knote">+ {len(hs) - 50} more hosts — <a href="../explore.html?tab=census&amp;view=hosts&amp;q={esc(d)}">browse all in the census</a></p>'
     return (
         f'    <div class="ktable-wrap" tabindex="0" role="region" aria-label="Hosts of {esc(d)}">\n'
         '      <table class="khosts">\n'
@@ -1219,6 +1219,9 @@ def build_index(master, lookup, ctx, snapshot):
     });
   });
   q.addEventListener('input', apply);
+  var params = new URLSearchParams(window.location.search);
+  var initial = params.get('q');
+  if (initial) { q.value = initial; }
   apply();
 })();
 """
@@ -1236,7 +1239,7 @@ def build_index(master, lookup, ctx, snapshot):
   <h1>All banks, A to Z</h1>
   <p class="ksub">{total_banks:,} banks with a Bank Kundli · {total_links:,} .bank.in domains · {total_other:,} unmatched .bank.in domains. One page per bank; each of its .bank.in domains has its own section — birth date, hosts, trust checks, IFSC identity.</p>
   <div class="kcontrols">
-    <input id="ki-q" type="search" autocomplete="off" spellcheck="false" placeholder="Search bank name, IFSC code or .bank.in domain…" aria-label="Search banks">
+    <input id="ki-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search bank name, IFSC code or .bank.in domain…" aria-label="Search banks">
     <div class="kletters" id="ki-letters">{chips}</div>
   </div>
   <p class="kcount" id="ki-count"></p>
