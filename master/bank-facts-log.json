@@ -45469,6 +45469,198 @@
     "verifier-b": "dbe2bb02df652d57f1885a687b949cfbfaaba904cc6fb0d9ff96019ff248c071",
     "review": "32a669d4ee12fe1c3c45adf04d9feaec76a1ee19c8aa283265e508babc1d5277"
    }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC List of Insured Banks myself and found the entry 'The Arunachal Pradesh State Co-Op. Apex Bank Ltd.' (between 'The Arcot Co-Op Rural Bank Ltd' and 'The Associate Co Op Bank Ltd, Surat'), and the bank's own overview.php footer says 'DICGC Registered Deposits insured by the Deposit Insurance & Credit Guarantee Corporation'; lohit.nic.in adds 'Arunachal StCBis a member of DICGC'. Both verifiers confirmed. Scout's quote concatenated neighbouring entries, but the identity of the entry is unambiguous.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "history.php (fetched by me) reads 'On 3rd May 1977, Arunachal Pradesh State Cooperative Apex Bank Ltd. was registered under the Arunachal Pradesh State Cooperative Societies Act, 1977, vide Registration No. COOP (G) 46/77.'; overview.php has 'Registration No. COOP (G) 46/77 Dated 03-05-1977' under the milestone '1977 Establishment & Registration'; lohit.nic.in states 'was established vide Regd. No.COOP(G)46/77Dated 03.05.1977'. Both verifiers confirmed. Noted (not a conflict): the same pages separately show 'Established 1978' and 'Banking Business Began 11 September 1978', i.e. commencement of banking business; 1977-05-03 is the documented registration/incorporation date.",
+   "value": "1977-05-03",
+   "requested_value": "1977-05-03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank site (overview.php/history.php/management.php) shows 'Head Office, D-Sector, Naharlagun' and 'Head Office, D-Sector, Naharlagun – 791 110 Arunachal Pradesh'; the RBI 'State Co-operative Banks' page (fetched by me) lists '3. The Arunachal Pradesh State co-operative Apex Bank Ltd. P.O.& T. Naharlagun \"D\" Sector Near Gen. Hospital District - Papum Pare Naharlagun - 791 110 Arunachal Pradesh'. Both verifiers confirmed.",
+   "value": "Naharlagun, Arunachal Pradesh",
+   "requested_value": "Naharlagun, Arunachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI State Co-operative Banks register (fetched by me) lists the bank as 'The Arunachal Pradesh State co-operative Apex Bank Ltd.'; DICGC List of Insured Banks gives 'The Arunachal Pradesh State Co-Op. Apex Bank Ltd.'. Both verifiers confirmed. The bank's own site writes 'Arunachal Pradesh State Cooperative Apex Bank Ltd.' (no 'The', unhyphenated); the value follows the regulator's form and matches the packet name.",
+   "value": "The Arunachal Pradesh State Co-operative Apex Bank Ltd.",
+   "requested_value": "The Arunachal Pradesh State Co-operative Apex Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "management.php (fetched by me) lists 'Shri Bittu Kri, APCS  Managing Director -cum- CEO  Head Office'; overview.php leadership block repeats 'Shri Bittu Kri, APCS Managing Director -cum- CEO'; incumbency.php row 10 shows 'Sri. Bittu Kri, APCS  Current  30-10-2021  Present  Current'. Both verifiers confirmed. Incumbency also shows an RBI-appointed Administrator, Shri Kanto Danggen, IAS, Current since 24-07-2026, which supersedes board functions but does not displace the MD-cum-CEO office-holder listed as current.",
+   "value": "Bittu Kri",
+   "requested_value": "Bittu Kri",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "overview.php (fetched by me) states 'Arunachal Pradesh State Cooperative Apex Bank Ltd. The apex institution of cooperative banking in Arunachal Pradesh' and the two-tier cooperative credit structure (Apex Bank + LAMPS); history.php gives registration under the Arunachal Pradesh State Cooperative Societies Act, 1977. Both verifiers confirmed; enum value 'cooperative' fits.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "history.php (fetched by me) states registration 'under the Arunachal Pradesh State Cooperative Societies Act, 1977', whose registering authority is the state Registrar of Co-operative Societies; the bank's own pages name that office ('Registrar of Cooperative Societies, Govt of AP', venue 'RCS Office') and footer 'Regulated by RBI & Cooperative Department'. Both verifiers confirmed and flagged the same statutory inference; no source names a different authority, and the value matches the schema's wording for the state Registrar.",
+   "value": "Registrar of Co-operative Societies, Government of Arunachal Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Government of Arunachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
+  },
+  {
+   "at": "2026-12-31T19:12:23.267250+00:00",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "history.php (fetched by me) gives 'Registration No. COOP (G) 46/77'; overview.php gives 'Registration No. COOP (G) 46/77 Dated 03-05-1977'; lohit.nic.in gives 'Regd. No.COOP(G)46/77Dated 03.05.1977' (spacing only). Both verifiers confirmed.",
+   "value": "COOP (G) 46/77",
+   "requested_value": "COOP (G) 46/77",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-26cbc4bd",
+    "verifier_a": "verifiera-794c354e",
+    "verifier_b": "verifierb-9d2f505d",
+    "reviewer": "review-5345ccee"
+   },
+   "bundle": "2026-12-31-190747-batch",
+   "bundle_hashes": {
+    "scout": "a8e50937d9a3a9fad4f46df8efb627dc735a2f2ae532ff0975930c56e1843514",
+    "verifier-a": "7f3d791b9982deb4fe6b0904a697db9484be7d175b14f56aea0863e3273abd6d",
+    "verifier-b": "c5b4eb6d8970883b6c803bf53ab62ae139748f8c4be8ce611d02a599198732b7",
+    "review": "93b930138fc72eff47ad8495feb9c53f32cd73dea445fc7ad2693e6114b6908b"
+   }
   }
  ]
 }
