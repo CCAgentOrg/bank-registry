@@ -44917,6 +44917,174 @@
     "verifier-b": "f03fddfeb9e8c23bc0851cf5b06c748983bb150ed474b9ebd527b52a94ea2ee5",
     "review": "4b629d488dd336e6fb878e66d9462e9950b9c99aa8c44b159960d6e08c0a5b9a"
    }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://dicgc.org.in/insured-banks in this run: page states 'This List has been updated as on December 21, 2026' and lists 'Thana District Central Co-Op Bank Ltd.' under T (historic 'Thana' spelling; the same list separately carries Thane Janata Sahakari Bank and Thane Bharat Sahakari Bank, so this entry is the DCCB). Identity tied to packet anchors thanedcc.bank.in / IFSC TDCB via the bank's own site. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://thanedcc.bank.in/about-us/: verbatim 'From 7 branches in 1958, We have grown to a network of 91 branches all over Thane District'. Re-fetched GLEIF LEI record 335800XHGFHPA42DBU39 for THE THANE DIST CENTRAL COOPERATIVE BANK LIMITED at Chhatrapati Shivaji Path, Thane West: creationDate 1958-03-13T18:30:00Z (= 14 Mar 1958 IST), consistent. Year precision matches the schema (exact date not published by the bank), so no day-level value is asserted. Both verifiers confirmed.",
+   "value": "1958",
+   "requested_value": "1958",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About page footer/contact block fetched this run reads 'Shivaji Path. P. B. No. 19, Thane (W). 400 601'; GLEIF legal/headquarters address is city THANE, region IN-MH, postalCode 400601. Identity tied by domain, IFSC prefix TDCB and DICGC listing. Both verifiers confirmed.",
+   "value": "Thane, Maharashtra",
+   "requested_value": "Thane, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own site (fetched this run) uses 'The Thane District Central Co-Op Bank Ltd.' in About text and site copyright; GLEIF legalName for the same Thane-based entity (PAN 27AAAAT0739N1Z6) expands it to 'THE THANE DIST CENTRAL COOPERATIVE BANK LIMITED', an abbreviation expansion, not a conflict. Both verifiers confirmed the identical Scout value.",
+   "value": "The Thane District Central Co-Op Bank Ltd.",
+   "requested_value": "The Thane District Central Co-Op Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://thanedcc.bank.in/board/ this run: the page lists 'Staff CEO - Shrikant Patare' (with Chairman and Deputy CEOs separately). Office-holder only, in scope. Both verifiers confirmed the same value; the 'Pathare' spelling appears only in an unverified directory lead and is not used.",
+   "value": "Shrikant Patare",
+   "requested_value": "Shrikant Patare",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page fetched this run: 'The Thane District Central Co-op. Bank Ltd., Thane is the Bank registered under Maharashtra Co-op. Societies Act 1960 and licensed to carry on the Banking business from Reserve Bank of India.' A district central co-operative bank; DICGC listing corroborates the entity. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
+  },
+  {
+   "at": "2026-12-31T18:35:55.000707+00:00",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page fetched this run confirms the bank is registered under the Maharashtra Co-op. Societies Act 1960, whose registering authority is the state Registrar of Co-operative Societies (the department site sahakarayukta.maharashtra.gov.in is headed 'Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra State' and is cited by both verifiers, who confirmed the same value). No source names a different authority for this bank. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-67470863",
+    "verifier_a": "verifiera-44d4d3de",
+    "verifier_b": "verifierb-402364c5",
+    "reviewer": "review-b8bc3b82"
+   },
+   "bundle": "2026-12-31-183014-batch",
+   "bundle_hashes": {
+    "scout": "7a3f11c764201416e60a1fffbff81b6f10c2e75781de0981f8014ff4c8e09513",
+    "verifier-a": "9a4f955e115cbf3ff3d2242afcb3eaeca6b90d3245a020eed9a2acfd6ed9ef45",
+    "verifier-b": "ac461e2ec90726b7f89937e06c88a2b323fb85f89ece2a91764b3627a70e9a7b",
+    "review": "be0d52548813995c6b1ff9dd2ced7bc053d98ac0b8557076b0af7d5d1fabbef0"
+   }
   }
  ]
 }
