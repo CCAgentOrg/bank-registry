@@ -42929,6 +42929,198 @@
     "verifier-b": "a3bbfce4acb1eacc1ee1483910ab20a9c6a08c5f0b7dd626b13d480d61709660",
     "review": "7eac255d8a8ff8fd7771f1d0e5d8ff788c3606a240db755409bca81ca429aae2"
    }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the bank's own About page (apex dccbsamastipur.bank.in = packet apex): 'The Samastipur District Central Co-operative Bank Ltd. is registered with DICGC' and 'The depositor's money is Insured by deposit guarantee scheme by RBI'; I also fetched the DICGC List of Insured Banks and it lists 'Samastipur Central Co-Op Bank Ltd.' Identity tied by name, Samastipur address, PAN AABAT8937B and reg. no. 7HQ/1981.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed from the National Cooperative Database DCCB table; I re-fetched that page and matched the exact row 'The Samastipur District Central Co-operative Bank Ltd. BIHAR SAMASTIPUR 18 Apr 1981 COURT COMPOUND, SAMASTIPUR' under the 'NCD - DISTRICT CENTRAL COOPERATIVE BANKS' header (Government of India, Ministry of Cooperation). Caveat recorded: the canonical ncdc.gov.in timed out for me as well and the reachable URL is the NCD staging host, already used for other accepted DCCB records; the 1981 year is independently corroborated by the bank's own registration no. 7HQ/1981 on its About page. No conflicting date from an official source.",
+   "value": "1981-04-18",
+   "requested_value": "1981-04-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of the official About page gives the registered/head office 'Court Campus, At + PO- Kasipur, Samastipur - 848101' and own premises at Samastipur, Daulatpur, Dalsinghsarai, Tajpur, Kalyanpur, Patori and Singhia; the NCD table gives state BIHAR, district SAMASTIPUR with the same Court Compound address.",
+   "value": "Samastipur, Bihar",
+   "requested_value": "Samastipur, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Official About page body and footer ('Copyright © The Samastipur District Central Co-operative Bank Ltd.') and the NCD DCCB row use the hyphenated 'Co-operative' form; the site <title> renders 'Cooperative'. Value matches the bank's legal style and the packet alias.",
+   "value": "The Samastipur District Central Co-operative Bank Ltd.",
+   "requested_value": "The Samastipur District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and both flagged the bank's stale /bod page; I adjudicated it myself. I fetched https://betastate.bihar.gov.in/cooperative/KeyContacts and it lists '19 Shri Anil Kumar Gupta MD, Dist central Co-operative Bank ,Samastipur 6274-223282 8084339588' (phone matches the bank's own listed 06274-223282), and the same live government page lists 'Babu Raza - Joint Registrar' (row 21) and 'Bikash Kumar Bariyar - Additional Registrar', i.e. the two officers named on the bank's undated /bod page ('JRCs Darbhanga Bikash Bariyar', 'Babu Raza Managing Director') have since been posted back to the department, which explains the outdated listing. A dated 2026-09-27 AGM press report independently names 'प्रबंध निदेशक अनिल कुमार गुप्ता' as MD. State co-operative authority (state registrar/department) ranks above the bank's own undated page in the source order, so the conflict is resolved rather than split; refresh flag: the bank's /bod page should be re-checked on the next 365-day review.",
+   "value": "Anil Kumar Gupta",
+   "requested_value": "Anil Kumar Gupta",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The entity is a district central co-operative bank holding a state co-operative registration number (7HQ/1981) on its official About page and listed under NCD's 'DISTRICT CENTRAL COOPERATIVE BANKS'; the cooperative enum applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the Government of Bihar Co-operative Department key-contacts page, which lists 'Sri Rajnish Kumar Singh, I.A.S Registrar, Cooperative Societies' as the state registrar, and the bank's own About page states 'The Registration No. of the Bank is 7HQ/1981' under the Bihar series (the bank links Dept of Cooperative, Govt of Bihar). A Bihar-registered co-operative society's registering authority is the state Registrar of Co-operative Societies; consistent with the 102 existing accepted records using this exact '<state>' form.",
+   "value": "Registrar of Co-operative Societies, Bihar",
+   "requested_value": "Registrar of Co-operative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
+  },
+  {
+   "at": "2026-12-31T16:21:23.469838+00:00",
+   "bank_id": "samastipur-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the official About page and it states 'The Registration No. of the Bank is 7HQ/1981' (repeated in the Banking Details block as 'Registration No. 7HQ/1981' alongside RBI Licence No. RPCD.DCCB/Pat-11/2011-12, PAN AABAT8937B, IFSC IBKL0065SDC).",
+   "value": "7HQ/1981",
+   "requested_value": "7HQ/1981",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c92eebcf",
+    "verifier_a": "verifiera-a75a3fb0",
+    "verifier_b": "verifierb-67952b12",
+    "reviewer": "review-fbe33db2"
+   },
+   "bundle": "2026-12-31-161059-batch",
+   "bundle_hashes": {
+    "scout": "c575c5294aa4703bc966616508c0bad1eb1ae252332e69524adb70ef56835b38",
+    "verifier-a": "671b8240ea42a1ac7ec4981d73378f6eba82b0716f885c079efcdf7bcaef3b33",
+    "verifier-b": "fa654bc93c9312d83331af437e1eb75351f7c68b3e14f0b46f1009861c4cf079",
+    "review": "f067cfc6fd27b351b5a9ca5fa5050e50e41ee3863a7b618fe6d6d592179e3fe5"
+   }
   }
  ]
 }
