@@ -52215,6 +52215,126 @@
     "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
     "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
    }
+  },
+  {
+   "at": "2027-01-01T01:29:00.316390+00:00",
+   "bank_id": "zila-sahakari-bank-lalitpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://www.dicgc.org.in/insured-banks and found exactly one Lalitpur entry, '<li>Jila Sahakari Bank Ltd., Lalitpur</li>', among the list of insured banks. Identity tied to the Uttar Pradesh Lalitpur DCCB (not Nepal namesakes or directory entries mislabelling the state) by the GLEIF LEI record 3358006WHZIDRIYUX981 (legal address Lalitpur, region IN-UP, PIN 284403, GSTIN 09AAALZ0075E1ZX, state code 09 = Uttar Pradesh) and the packet alias 'ZILA SAHKARI BANK LTD LALITPUR'. Both verifiers confirmed with the same source; listing establishes deposit insurance.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1028975",
+    "verifier_a": "verifiera-846fb217",
+    "verifier_b": "verifierb-99259069",
+    "reviewer": "review-467a1dc1"
+   },
+   "bundle": "2027-01-01-011754-batch",
+   "bundle_hashes": {
+    "scout": "0bcb7d925efdcc9ca94741afeffefce2557ecdcb3c8e47cab66c655bb73d5afd",
+    "verifier-a": "9ca276841b50739d605ac0f9a1fd08c3dd35267676fbcf37117ab7921459141b",
+    "verifier-b": "f659e60fbacca006934135cee611db637edf3c7fd630372cdc31a0a2fb932537",
+    "review": "eb6486d630de854a12f1461b731fa9aa7eb9060ed3d102ac1f9c68475c18a318"
+   }
+  },
+  {
+   "at": "2027-01-01T01:29:00.316390+00:00",
+   "bank_id": "zila-sahakari-bank-lalitpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://api.gleif.org/api/v1/lei-records/3358006WHZIDRIYUX981 (status ACTIVE, golden copy publishDate 2026-12-31, last update 2026-12-07): \"legalName\":{\"name\":\"ZILA SAHKARI BANK LIMITED, LALITPUR\",\"language\":\"en\"}, which matches the Scout's title-cased value. DICGC lists the transliteration 'Jila Sahakari Bank Ltd., Lalitpur'. Both verifiers confirmed the same value.",
+   "value": "Zila Sahkari Bank Limited, Lalitpur",
+   "requested_value": "Zila Sahkari Bank Limited, Lalitpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1028975",
+    "verifier_a": "verifiera-846fb217",
+    "verifier_b": "verifierb-99259069",
+    "reviewer": "review-467a1dc1"
+   },
+   "bundle": "2027-01-01-011754-batch",
+   "bundle_hashes": {
+    "scout": "0bcb7d925efdcc9ca94741afeffefce2557ecdcb3c8e47cab66c655bb73d5afd",
+    "verifier-a": "9ca276841b50739d605ac0f9a1fd08c3dd35267676fbcf37117ab7921459141b",
+    "verifier-b": "f659e60fbacca006934135cee611db637edf3c7fd630372cdc31a0a2fb932537",
+    "review": "eb6486d630de854a12f1461b731fa9aa7eb9060ed3d102ac1f9c68475c18a318"
+   }
+  },
+  {
+   "at": "2027-01-01T01:29:00.316390+00:00",
+   "bank_id": "zila-sahakari-bank-lalitpur",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers rejected the Scout's value 1985-06-27, which is a hard block. Reviewer's own check of the GLEIF record shows \"creationDate\":\"1985-06-27T18:30:00Z\", i.e. 1985-06-28 00:00 IST; the Indian LEI issuer (managingLou 335800FVH4MOKZS9VH40) serialises date-only local dates as local midnight in UTC (verified: LEI 5493001JZ37UBBZF6L49, State Bank of India formed 1 July 1955, shows creationDate 1955-06-30T18:30:00Z). The Scout's date is the UTC date portion, one day earlier than the local creation date. No RBI, state registrar or bank-website record of the registration date was reachable (apex dcblalitpur.bank.in is parked/broken), so the true registration date is not established by an independent primary source. Hold for a fresh bundle that can address the 1985-06-28 local date; the reviewer does not substitute a new value.",
+   "value": null,
+   "requested_value": "1985-06-27",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-c1028975",
+    "verifier_a": "verifiera-846fb217",
+    "verifier_b": "verifierb-99259069",
+    "reviewer": "review-467a1dc1"
+   },
+   "bundle": "2027-01-01-011754-batch",
+   "bundle_hashes": {
+    "scout": "0bcb7d925efdcc9ca94741afeffefce2557ecdcb3c8e47cab66c655bb73d5afd",
+    "verifier-a": "9ca276841b50739d605ac0f9a1fd08c3dd35267676fbcf37117ab7921459141b",
+    "verifier-b": "f659e60fbacca006934135cee611db637edf3c7fd630372cdc31a0a2fb932537",
+    "review": "eb6486d630de854a12f1461b731fa9aa7eb9060ed3d102ac1f9c68475c18a318"
+   }
+  },
+  {
+   "at": "2027-01-01T01:29:00.316390+00:00",
+   "bank_id": "zila-sahakari-bank-lalitpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the GLEIF LEI record 3358006WHZIDRIYUX981: legal and headquarters address both ELITE CHAURAHA, city LALITPUR, region IN-UP, country IN, postalCode 284403. City and state rendered as 'Lalitpur, Uttar Pradesh' match the source. Both verifiers confirmed the same value.",
+   "value": "Lalitpur, Uttar Pradesh",
+   "requested_value": "Lalitpur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1028975",
+    "verifier_a": "verifiera-846fb217",
+    "verifier_b": "verifierb-99259069",
+    "reviewer": "review-467a1dc1"
+   },
+   "bundle": "2027-01-01-011754-batch",
+   "bundle_hashes": {
+    "scout": "0bcb7d925efdcc9ca94741afeffefce2557ecdcb3c8e47cab66c655bb73d5afd",
+    "verifier-a": "9ca276841b50739d605ac0f9a1fd08c3dd35267676fbcf37117ab7921459141b",
+    "verifier-b": "f659e60fbacca006934135cee611db637edf3c7fd630372cdc31a0a2fb932537",
+    "review": "eb6486d630de854a12f1461b731fa9aa7eb9060ed3d102ac1f9c68475c18a318"
+   }
+  },
+  {
+   "at": "2027-01-01T01:29:00.316390+00:00",
+   "bank_id": "zila-sahakari-bank-lalitpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the GLEIF LEI record (legalForm id FPZK) and the GLEIF legal-form code https://api.gleif.org/api/v1/entity-legal-forms/FPZK, which gives 'Banking Company - Scheduled Urban Cooperative Bank' for India — a co-operative bank legal form (the 'Scheduled Urban' caption is a GLEIF mislabel; the packet category is dccb). DICGC lists it among the co-operative ('Jila Sahakari Bank') insured banks. Both verifiers confirmed the same value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1028975",
+    "verifier_a": "verifiera-846fb217",
+    "verifier_b": "verifierb-99259069",
+    "reviewer": "review-467a1dc1"
+   },
+   "bundle": "2027-01-01-011754-batch",
+   "bundle_hashes": {
+    "scout": "0bcb7d925efdcc9ca94741afeffefce2557ecdcb3c8e47cab66c655bb73d5afd",
+    "verifier-a": "9ca276841b50739d605ac0f9a1fd08c3dd35267676fbcf37117ab7921459141b",
+    "verifier-b": "f659e60fbacca006934135cee611db637edf3c7fd630372cdc31a0a2fb932537",
+    "review": "eb6486d630de854a12f1461b731fa9aa7eb9060ed3d102ac1f9c68475c18a318"
+   }
   }
  ]
 }
