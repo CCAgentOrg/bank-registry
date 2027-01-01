@@ -65639,6 +65639,198 @@
     "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
     "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
    }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks directly: the page states 'This List has been updated as on December 21, 2026' and lists 'Balotra Urban Co-Operative Bank Ltd.,,Balotra,Rajasthan' among the B-section insured banks; the bank's own site (home and /about) states deposits up to Rs. 5.00 lac are insured with DICGC. Both verifiers confirmed the same value with identity_ok; identity tied by name, apex and registration 1010/C.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://balotraurban.bank.in/ and /about verbatim: 'Balotra Urban Co-op. Bank Ltd. was established and registered with the Registrar of Co-op. Societies, Rajasthan State vide registration number 1010/C dated 24th November 1990.' Later dates on the same page (RBI licence UBD.RJ.1048-P 02 August 1991; commencement 05 Sept 1991) confirm 24 November 1990 is the establishment date. Exact date published, so YYYY-MM-DD is correct. Both verifiers confirmed the same value.",
+   "value": "1990-11-24",
+   "requested_value": "1990-11-24",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-bank register row (fetched this run) gives city/state 'Balotra,Rajasthan' for this bank; the bank's own header and /contact page give 'Balotra-344022, Rajasthan' and 'टेलीफोन एक्सचेंज के पास औधोगिक क्षैत्र, बालोतरा-344022 (राज.)'. City and state supported. Both verifiers confirmed the same value.",
+   "value": "Balotra, Rajasthan",
+   "requested_value": "Balotra, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-bank register (fetched) spells the row exactly 'Balotra Urban Co-Operative Bank Ltd.'; the bank's own site <title> and header read 'BALOTRA URBAN CO-OPERATIVE BANK LTD.' Identical legal name; body text uses the abbreviation 'Co-op.' but that is not a different name. Both verifiers confirmed the same value.",
+   "value": "Balotra Urban Co-Operative Bank Ltd.",
+   "requested_value": "Balotra Urban Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://balotraurban.bank.in/team this run; it lists 'गौतमसिंह जैन प्रबन्घ संचालक' (Gautamsinh Jain, Managing Director) in both the board and staff blocks. The claimed value is the standard transliteration of the Devanagari 'गौतमसिंह जैन'; the site is the bank's live current site (fetched 2027-01-01) and carries registration 1010/C, RBI licence UBD RJ 1048 P and PAN AAALB0003C tying it to the packet entity. Office-holder only, no other personal data. Both verifiers confirmed the same value with identity_ok.",
+   "value": "Gautam Singh Jain",
+   "requested_value": "Gautam Singh Jain",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About text (fetched) states it was 'established and registered with the Registrar of Co-op. Societies, Rajasthan State', and DICGC's insured-bank register lists it among co-operative banks. Packet category is ucb-o (urban co-operative bank). No government, private or foreign controlling stake found. Both verifiers confirmed the same value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About text reads 'registered with the Registrar of Co-op. Societies, Rajasthan State'. The claimed value is the expanded form of the same authority name (Co-op. = Co-operative), not a different authority. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:18.694337+00:00",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://balotraurban.bank.in/ and /contact: About text gives 'registration number 1010/C dated 24th November 1990' and the site's Banking Details block reads 'Registration No. - 1010/C' alongside RBI License No. UBD RJ 1048 P, IFSC ICIC00BALUC, PAN AAALB0003C, GST 08AAALB0003C3Z5. Both verifiers confirmed the same value.",
+   "value": "1010/C",
+   "requested_value": "1010/C",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-900ff62b",
+    "verifier_a": "verifiera-f6a6b4c0",
+    "verifier_b": "verifierb-423f93cc",
+    "reviewer": "review-a05abf8c"
+   },
+   "bundle": "2027-01-01-153339-batch",
+   "bundle_hashes": {
+    "scout": "9b087feddbfe2da0102d426a64dd6ab6b3c70adbdc60c587d725271ef6098abd",
+    "verifier-a": "1e8b50eed746ded2112e4dde2054df4e6c7465cf0adb6e0b93a274745ab18dc4",
+    "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
+    "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
+   }
   }
  ]
 }
