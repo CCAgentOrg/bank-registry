@@ -63663,6 +63663,150 @@
     "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
     "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
    }
+  },
+  {
+   "at": "2027-01-01T11:36:00.347743+00:00",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the list ('updated as on December 21, 2026') carries the entry 'Ankola Urban Co-Op Bank Ltd,Ankola,Karnataka' among active insured banks (the namesake 'Akola Urban Co-Operative Bank Ltd.,,Akola,Maharashtra' is a separate entry). The bank's own site footer states 'The Ankola Urban Co-Operative Bank LTD. is registered with DICGC.' Both verifiers independently confirmed the same value and identity.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61ee2d69",
+    "verifier_a": "verifiera-df94da26",
+    "verifier_b": "verifierb-6af823bb",
+    "reviewer": "review-f75f4918"
+   },
+   "bundle": "2027-01-01-112520-batch",
+   "bundle_hashes": {
+    "scout": "dd31eff3d217bf7fadfb0e97a2a4ef09a9e17dc026e0a45deae4001930b25de3",
+    "verifier-a": "d85214844e42d76b58dce511af71428160fe5bf6b90576eb4c465c40f132a70f",
+    "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
+    "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
+   }
+  },
+  {
+   "at": "2027-01-01T11:36:00.347743+00:00",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://ankolaurbanbank.com/about directly: 'We have been a part of the cooperative banking world since 1913. For over 111 years...' — the bank's own official site, and 'over 111 years' is internally consistent with the 2025 copyright. Both verifiers confirmed. Caveat recorded, not a conflict on a fetched source: the same site prints 'RBI License No. UBD KA.528P/03-09-1986' and the NCDB snippet shows 03/09/1986, which is the licence/registration date, not a published founding date; no fetched register states a different founding year.",
+   "value": "1913",
+   "requested_value": "1913",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61ee2d69",
+    "verifier_a": "verifiera-df94da26",
+    "verifier_b": "verifierb-6af823bb",
+    "reviewer": "review-f75f4918"
+   },
+   "bundle": "2027-01-01-112520-batch",
+   "bundle_hashes": {
+    "scout": "dd31eff3d217bf7fadfb0e97a2a4ef09a9e17dc026e0a45deae4001930b25de3",
+    "verifier-a": "d85214844e42d76b58dce511af71428160fe5bf6b90576eb4c465c40f132a70f",
+    "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
+    "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
+   }
+  },
+  {
+   "at": "2027-01-01T11:36:00.347743+00:00",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank's own pages: page title 'The Ankola Urban Co-operative Bank Ltd.', footer 'The Ankola Urban Co-Operative Bank LTD.', PAN AAAAT5110D, GSTIN 29AAAAT5110D1ZW. DICGC list gives the short form 'Ankola Urban Co-Op Bank Ltd,Ankola,Karnataka'. Identity tied to the packet by the registry legal record (master/gstin-registry.json: GSTIN 29AAAAT5110D1ZW, registered name 'THE ANKOLA URBAN CO OPERATIVE BANK LTD.', Karnataka) and the apex ankolaurban.bank.in. Both verifiers confirmed.",
+   "value": "The Ankola Urban Co-operative Bank Ltd.",
+   "requested_value": "The Ankola Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61ee2d69",
+    "verifier_a": "verifiera-df94da26",
+    "verifier_b": "verifierb-6af823bb",
+    "reviewer": "review-f75f4918"
+   },
+   "bundle": "2027-01-01-112520-batch",
+   "bundle_hashes": {
+    "scout": "dd31eff3d217bf7fadfb0e97a2a4ef09a9e17dc026e0a45deae4001930b25de3",
+    "verifier-a": "d85214844e42d76b58dce511af71428160fe5bf6b90576eb4c465c40f132a70f",
+    "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
+    "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
+   }
+  },
+  {
+   "at": "2027-01-01T11:36:00.347743+00:00",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://ankolaurbanbank.com/contact directly: 'H.O. Address NO 2959,POST BOX NO 1,MAIN ROAD, ANKOLA 581314'; DICGC list entry 'Ankola Urban Co-Op Bank Ltd,Ankola,Karnataka'. Both verifiers confirmed the same value.",
+   "value": "Ankola, Karnataka",
+   "requested_value": "Ankola, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61ee2d69",
+    "verifier_a": "verifiera-df94da26",
+    "verifier_b": "verifierb-6af823bb",
+    "reviewer": "review-f75f4918"
+   },
+   "bundle": "2027-01-01-112520-batch",
+   "bundle_hashes": {
+    "scout": "dd31eff3d217bf7fadfb0e97a2a4ef09a9e17dc026e0a45deae4001930b25de3",
+    "verifier-a": "d85214844e42d76b58dce511af71428160fe5bf6b90576eb4c465c40f132a70f",
+    "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
+    "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
+   }
+  },
+  {
+   "at": "2027-01-01T11:36:00.347743+00:00",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own site describes 'the cooperative banking world' and the entity is a non-scheduled urban co-operative bank (category ucb-o) with an elected Board of Directors (President Shri Rajendra Shamba Shetti) published on /bod; no government, private-company or foreign control appears on any fetched page. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61ee2d69",
+    "verifier_a": "verifiera-df94da26",
+    "verifier_b": "verifierb-6af823bb",
+    "reviewer": "review-f75f4918"
+   },
+   "bundle": "2027-01-01-112520-batch",
+   "bundle_hashes": {
+    "scout": "dd31eff3d217bf7fadfb0e97a2a4ef09a9e17dc026e0a45deae4001930b25de3",
+    "verifier-a": "d85214844e42d76b58dce511af71428160fe5bf6b90576eb4c465c40f132a70f",
+    "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
+    "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
+   }
+  },
+  {
+   "at": "2027-01-01T11:36:00.347743+00:00",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The fetched /bod page lists 'Shri Uday Ramadas Shenvi General Manager' after the directors, and the employee page lists him as General Manager — the site publishes no 'Managing Director', 'Chief Executive' or 'CEO' title anywhere. The claimed md_ceo value therefore rests on an inference that a General Manager is the bank's chief executive; Verifier A confirmed on that inference while Verifier B abstained on exactly this point ('cannot verify the MD/CEO title without inference'). Not published as MD/CEO on any source I inspected; held for a human decision on whether GM qualifies for md_ceo (the candidate value is 'Uday Ramadas Shenvi' per /bod and /page/34).",
+   "value": null,
+   "requested_value": "Uday Ramadas Shenvi",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-61ee2d69",
+    "verifier_a": "verifiera-df94da26",
+    "verifier_b": "verifierb-6af823bb",
+    "reviewer": "review-f75f4918"
+   },
+   "bundle": "2027-01-01-112520-batch",
+   "bundle_hashes": {
+    "scout": "dd31eff3d217bf7fadfb0e97a2a4ef09a9e17dc026e0a45deae4001930b25de3",
+    "verifier-a": "d85214844e42d76b58dce511af71428160fe5bf6b90576eb4c465c40f132a70f",
+    "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
+    "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
+   }
   }
  ]
 }
