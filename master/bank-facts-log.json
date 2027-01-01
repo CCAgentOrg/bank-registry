@@ -63519,6 +63519,150 @@
     "verifier-b": "a55103e747ebfb1b3e7230059e65d57a95b60dad46cb400c1651f7b6c60c352f",
     "review": "eda420bbf657f1986fafee7406cd7e0984a84223026a5295da24b835b9666548"
    }
+  },
+  {
+   "at": "2027-01-01T11:34:05.179464+00:00",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my own fetch of the DICGC insured-banks list carries the exact row 'Ambika Mahila Sahakari Bank Ltd.,,Ahmednagar,Maharashtra' (Ahmednagar = former name of Ahilyanagar), matching the packet apex ambikamahila.bank.in and IFSC AMSX; the bank's own site footer at ambikamahila.bank.in/about states 'The Ambika Mahila Sahakari Bank Ltd. Is registered with DICGC.'",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fff644ba",
+    "verifier_a": "verifiera-f8d915e3",
+    "verifier_b": "verifierb-54598abf",
+    "reviewer": "review-02db5198"
+   },
+   "bundle": "2027-01-01-111101-batch",
+   "bundle_hashes": {
+    "scout": "9253f199fc2b0169d390cc977edf84ae6d05a31c007e95f71b0de24d51db9772",
+    "verifier-a": "302abbf7bb32415c4e86f5d02d947bdd5f1c015cee562a63ffd54b9d25f134de",
+    "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
+    "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
+   }
+  },
+  {
+   "at": "2027-01-01T11:34:05.179464+00:00",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A rejects this claim (shape/precision, not identity): the schema requires YYYY-MM-DD when the exact date is published, and the official About page I fetched states 'The bank received its license on 9th December 1987 ... On 4th January 1988, a grand inauguration ceremony was held, and the bank officially began operations.' Verifier B confirmed the year 1988 and flagged 1988-01-04/1987-12-09 for the Reviewer. The year value is source-supported but a verifier reject is a hard block and the published-precision choice (1988 vs 1988-01-04 commencement) must be settled by a fresh bundle or a human.",
+   "value": null,
+   "requested_value": "1988",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-fff644ba",
+    "verifier_a": "verifiera-f8d915e3",
+    "verifier_b": "verifierb-54598abf",
+    "reviewer": "review-02db5198"
+   },
+   "bundle": "2027-01-01-111101-batch",
+   "bundle_hashes": {
+    "scout": "9253f199fc2b0169d390cc977edf84ae6d05a31c007e95f71b0de24d51db9772",
+    "verifier-a": "302abbf7bb32415c4e86f5d02d947bdd5f1c015cee562a63ffd54b9d25f134de",
+    "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
+    "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
+   }
+  },
+  {
+   "at": "2027-01-01T11:34:05.179464+00:00",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetch of ambikamahila.bank.in/contact gives 'House No:4638, Panchpir Chavadi, Maliwada, Ahilyanagar' and the site footer 'The Ambika Mahila Sahakari Bank Ltd., Ahilyanagar', while the DICGC list row 'Ambika Mahila Sahakari Bank Ltd.,,Ahmednagar,Maharashtra' supplies the state (Ahilyanagar is the renamed Ahmednagar).",
+   "value": "Ahilyanagar, Maharashtra",
+   "requested_value": "Ahilyanagar, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fff644ba",
+    "verifier_a": "verifiera-f8d915e3",
+    "verifier_b": "verifierb-54598abf",
+    "reviewer": "review-02db5198"
+   },
+   "bundle": "2027-01-01-111101-batch",
+   "bundle_hashes": {
+    "scout": "9253f199fc2b0169d390cc977edf84ae6d05a31c007e95f71b0de24d51db9772",
+    "verifier-a": "302abbf7bb32415c4e86f5d02d947bdd5f1c015cee562a63ffd54b9d25f134de",
+    "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
+    "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
+   }
+  },
+  {
+   "at": "2027-01-01T11:34:05.179464+00:00",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetches of ambikamahila.bank.in/about, /contact and /board-of-director all render the name 'The Ambika Mahila Sahakari Bank Ltd.' (page titles, header/footer and copyright line), matching the packet alias THE AMBIKA MAHILA SAHAKARI BANK LTD and the DICGC list entry.",
+   "value": "The Ambika Mahila Sahakari Bank Ltd.",
+   "requested_value": "The Ambika Mahila Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fff644ba",
+    "verifier_a": "verifiera-f8d915e3",
+    "verifier_b": "verifierb-54598abf",
+    "reviewer": "review-02db5198"
+   },
+   "bundle": "2027-01-01-111101-batch",
+   "bundle_hashes": {
+    "scout": "9253f199fc2b0169d390cc977edf84ae6d05a31c007e95f71b0de24d51db9772",
+    "verifier-a": "302abbf7bb32415c4e86f5d02d947bdd5f1c015cee562a63ffd54b9d25f134de",
+    "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
+    "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
+   }
+  },
+  {
+   "at": "2027-01-01T11:34:05.179464+00:00",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetch of ambikamahila.bank.in/board-of-director shows two entries on the live official page: 'Mr. Ankush Dhondiba Gaikwad C.E.O., M.Com., G.D.C.& A., D.C.M.' and 'MR GAIKWAD ANKUSH DHONDIBA CEO'. Office-holder only, no personal details beyond the public C.E.O. designation.",
+   "value": "Ankush Dhondiba Gaikwad",
+   "requested_value": "Ankush Dhondiba Gaikwad",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fff644ba",
+    "verifier_a": "verifiera-f8d915e3",
+    "verifier_b": "verifierb-54598abf",
+    "reviewer": "review-02db5198"
+   },
+   "bundle": "2027-01-01-111101-batch",
+   "bundle_hashes": {
+    "scout": "9253f199fc2b0169d390cc977edf84ae6d05a31c007e95f71b0de24d51db9772",
+    "verifier-a": "302abbf7bb32415c4e86f5d02d947bdd5f1c015cee562a63ffd54b9d25f134de",
+    "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
+    "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
+   }
+  },
+  {
+   "at": "2027-01-01T11:34:05.179464+00:00",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the fetched About page describes 'Ambika Mahila Co-operative Bank is founded by Prof. Mrs. Meghatai Kale' and formation routed through co-operative registrar offices (District Deputy Registrar Office, Ahilyanagar; co-operative offices at Nashik and Pune), and the bank's legal name is a Sahakari (co-operative) bank. No government, foreign or joint ownership indicator.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fff644ba",
+    "verifier_a": "verifiera-f8d915e3",
+    "verifier_b": "verifierb-54598abf",
+    "reviewer": "review-02db5198"
+   },
+   "bundle": "2027-01-01-111101-batch",
+   "bundle_hashes": {
+    "scout": "9253f199fc2b0169d390cc977edf84ae6d05a31c007e95f71b0de24d51db9772",
+    "verifier-a": "302abbf7bb32415c4e86f5d02d947bdd5f1c015cee562a63ffd54b9d25f134de",
+    "verifier-b": "1e147528558292ae1a3d3e514cdc0ba58784e63cdbee4f29b775889f426de5ed",
+    "review": "317259526862b4eee46aa4baf9555e4ffd1a7b2ce8d4957c25eec5720edf4448"
+   }
   }
  ]
 }
