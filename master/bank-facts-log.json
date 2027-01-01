@@ -66743,6 +66743,150 @@
     "verifier-b": "6e3c10c287b4cb450252bd69e068749d164297e4f226191f7605f367220c41db",
     "review": "d9db93d9d946e5f5a60133f152dad3874fe94371a7c587b037940a33d4dcb4d6"
    }
+  },
+  {
+   "at": "2027-01-01T16:24:16.657693+00:00",
+   "bank_id": "bapuji-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the DICGC insured-bank list itself (page states 'updated as on December 21, 2026') and found the entry 'Bapuji Co-Operative Bank Ltd,Davanagere,Karnataka'; the bank's own site (bcb.bank.in, IFSC IBKL0364BCB) repeats 'Bapuji Co-Operative Bank Ltd. is registered with DICGC'. Both verifiers confirmed with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b87da53f",
+    "verifier_a": "verifiera-58bbccca",
+    "verifier_b": "verifierb-23d89dc0",
+    "reviewer": "review-c0eb27da"
+   },
+   "bundle": "2027-01-01-161729-batch",
+   "bundle_hashes": {
+    "scout": "b6218b58a07f33516c0a55fc676ab01e78dd18ffcea56f817a80064af3d7b8af",
+    "verifier-a": "4c5795de2377eeed9fbabc36307d0326f0e86cea9d29f1b39351c1136e79031f",
+    "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
+    "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
+   }
+  },
+  {
+   "at": "2027-01-01T16:24:16.657693+00:00",
+   "bank_id": "bapuji-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched bcb.bank.in/about-bank: 'Initially, the bank started as a Credit Co-operative Society in the year 1970 and later converted as a Co-operative Bank on 02-09-1986.' Homepage adds 'established in the year 1970 in Davangere' and 'since 1970'. Year-only precision fits date_year; the 1970-03-03 GLEIF date was properly left as an unfetched lead, not a value. Both verifiers confirmed.",
+   "value": "1970",
+   "requested_value": "1970",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b87da53f",
+    "verifier_a": "verifiera-58bbccca",
+    "verifier_b": "verifierb-23d89dc0",
+    "reviewer": "review-c0eb27da"
+   },
+   "bundle": "2027-01-01-161729-batch",
+   "bundle_hashes": {
+    "scout": "b6218b58a07f33516c0a55fc676ab01e78dd18ffcea56f817a80064af3d7b8af",
+    "verifier-a": "4c5795de2377eeed9fbabc36307d0326f0e86cea9d29f1b39351c1136e79031f",
+    "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
+    "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
+   }
+  },
+  {
+   "at": "2027-01-01T16:24:16.657693+00:00",
+   "bank_id": "bapuji-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched bcb.bank.in/privacy-policy: '\"Bapuji Co-operative Bank, Davangere\" is a Primary (Urban) Co-operative Bank in the state of Karnataka with its Head Office situated at #120 \"Hardekar Manjappa Road, Davangere- 577001, Karnataka.\"'; site footer uses 'Davanagere - 577001' and the DICGC entry reads 'Davanagere,Karnataka'. Spelling varies Davangere/Davanagere on the bank's pages but city and state are consistent; both verifiers confirmed.",
+   "value": "Davanagere, Karnataka",
+   "requested_value": "Davanagere, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b87da53f",
+    "verifier_a": "verifiera-58bbccca",
+    "verifier_b": "verifierb-23d89dc0",
+    "reviewer": "review-c0eb27da"
+   },
+   "bundle": "2027-01-01-161729-batch",
+   "bundle_hashes": {
+    "scout": "b6218b58a07f33516c0a55fc676ab01e78dd18ffcea56f817a80064af3d7b8af",
+    "verifier-a": "4c5795de2377eeed9fbabc36307d0326f0e86cea9d29f1b39351c1136e79031f",
+    "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
+    "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
+   }
+  },
+  {
+   "at": "2027-01-01T16:24:16.657693+00:00",
+   "bank_id": "bapuji-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched bcb.bank.in/about-bank: 'Bapuji Co-operative Bank Ltd., a leading Co-operative Bank in Karnataka was founded by Late Maganur Basappa & other co-operators'; DICGC list entry 'Bapuji Co-Operative Bank Ltd,Davanagere,Karnataka' and site chrome 'Bapuji Co-Operative Bank Ltd.' differ only in hyphenation/case, matching the packet alias 'BAPUJI COOPERATIVE BANK LTD' and apex bcb.bank.in with IFSC IBKL0364BCB. Both verifiers confirmed.",
+   "value": "Bapuji Co-operative Bank Ltd.",
+   "requested_value": "Bapuji Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b87da53f",
+    "verifier_a": "verifiera-58bbccca",
+    "verifier_b": "verifierb-23d89dc0",
+    "reviewer": "review-c0eb27da"
+   },
+   "bundle": "2027-01-01-161729-batch",
+   "bundle_hashes": {
+    "scout": "b6218b58a07f33516c0a55fc676ab01e78dd18ffcea56f817a80064af3d7b8af",
+    "verifier-a": "4c5795de2377eeed9fbabc36307d0326f0e86cea9d29f1b39351c1136e79031f",
+    "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
+    "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
+   }
+  },
+  {
+   "at": "2027-01-01T16:24:16.657693+00:00",
+   "bank_id": "bapuji-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched bcb.bank.in/board-of-directors: the page lists the executive office as 'Chief Executive Officer / General Manager' held by 'Sri M. Basavaraj'; the elected President is a separate non-executive office and correctly excluded. Both verifiers confirmed with the same value.",
+   "value": "M. Basavaraj",
+   "requested_value": "M. Basavaraj",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b87da53f",
+    "verifier_a": "verifiera-58bbccca",
+    "verifier_b": "verifierb-23d89dc0",
+    "reviewer": "review-c0eb27da"
+   },
+   "bundle": "2027-01-01-161729-batch",
+   "bundle_hashes": {
+    "scout": "b6218b58a07f33516c0a55fc676ab01e78dd18ffcea56f817a80064af3d7b8af",
+    "verifier-a": "4c5795de2377eeed9fbabc36307d0326f0e86cea9d29f1b39351c1136e79031f",
+    "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
+    "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
+   }
+  },
+  {
+   "at": "2027-01-01T16:24:16.657693+00:00",
+   "bank_id": "bapuji-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched bcb.bank.in/about-bank: 'A member-owned urban co-operative bank built on thrift, trust, and local service' and the privacy policy calls it a Primary (Urban) Co-operative Bank registered in Karnataka; enum value 'cooperative' fits the schema. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b87da53f",
+    "verifier_a": "verifiera-58bbccca",
+    "verifier_b": "verifierb-23d89dc0",
+    "reviewer": "review-c0eb27da"
+   },
+   "bundle": "2027-01-01-161729-batch",
+   "bundle_hashes": {
+    "scout": "b6218b58a07f33516c0a55fc676ab01e78dd18ffcea56f817a80064af3d7b8af",
+    "verifier-a": "4c5795de2377eeed9fbabc36307d0326f0e86cea9d29f1b39351c1136e79031f",
+    "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
+    "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
+   }
   }
  ]
 }
