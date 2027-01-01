@@ -69123,6 +69123,126 @@
     "verifier-b": "b4aac2e07fd431d6738d372abb4785d0c3feb26a1009fcab5ce70b7467a990f4",
     "review": "39aaa33b7fd5dafe93b57893ae7c0e7806a5ef4c1bc414952fe439a74d067c99"
    }
+  },
+  {
+   "at": "2027-01-01T20:15:07.969158+00:00",
+   "bank_id": "boral-union-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks myself and the entry 'Boral Union Co-Operative Bank Ltd.,,Parganas, West Bengal' is present alphabetically between Bombay Mercantile Co-Operative Bank Ltd. and Brahmadeodada Mane Saha. Bank Ltd.; the bank's own site states 'THE BORAL UNION CO OPERATIVE BANK LTD. is registered with DICGC'. Both verifiers confirm with identity_ok true. Scout's list date (2026-12-04) differs from the current page header (updated 21 December 2026) but the entry is on the current list, so the value stands.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-353e0adb",
+    "verifier_a": "verifiera-18aac9ca",
+    "verifier_b": "verifierb-46c358de",
+    "reviewer": "review-0f514784"
+   },
+   "bundle": "2027-01-01-200531-batch",
+   "bundle_hashes": {
+    "scout": "bae08595b5f1d0c6f65a9f32cccd25aa353557752b5595cda302f2cab2f70a6d",
+    "verifier-a": "3e0802f7594cf625a86c4f40c2510167982961043d22aa444198ea90fb7686ca",
+    "verifier-b": "b074cc10b00d8d1af9e0cb3b3b5b44933a7dfd8e43408b9b254aadb82db0e6e3",
+    "review": "6b121d092ba319454c5603c9bd26a568970e301b4ed2aa2a20ca6d87513297f5"
+   }
+  },
+  {
+   "at": "2027-01-01T20:15:07.969158+00:00",
+   "bank_id": "boral-union-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched boral.bank.in/ and /about-us/ myself; both carry 'Year of Establishment : 1930 As a Co-operative Credit Societies & thereafter converted into an Urban Co-op Bank in the year 1976.' Year-only shape matches the date_year field and no exact date is published. Both verifiers confirm with identity_ok true.",
+   "value": "1930",
+   "requested_value": "1930",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-353e0adb",
+    "verifier_a": "verifiera-18aac9ca",
+    "verifier_b": "verifierb-46c358de",
+    "reviewer": "review-0f514784"
+   },
+   "bundle": "2027-01-01-200531-batch",
+   "bundle_hashes": {
+    "scout": "bae08595b5f1d0c6f65a9f32cccd25aa353557752b5595cda302f2cab2f70a6d",
+    "verifier-a": "3e0802f7594cf625a86c4f40c2510167982961043d22aa444198ea90fb7686ca",
+    "verifier-b": "b074cc10b00d8d1af9e0cb3b3b5b44933a7dfd8e43408b9b254aadb82db0e6e3",
+    "review": "6b121d092ba319454c5603c9bd26a568970e301b4ed2aa2a20ca6d87513297f5"
+   }
+  },
+  {
+   "at": "2027-01-01T20:15:07.969158+00:00",
+   "bank_id": "boral-union-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched boral.bank.in/ myself: 'Head Office : Boral Samabay Sarani Po: Boral Kolkata- 700 154', with the About page placing it as the largest Urban Co-operative Bank in South 24 Parganas district, West Bengal; DICGC lists the same bank under Parganas, West Bengal. City+state form is supported by the fetched text. Both verifiers confirm with identity_ok true.",
+   "value": "Kolkata, West Bengal",
+   "requested_value": "Kolkata, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-353e0adb",
+    "verifier_a": "verifiera-18aac9ca",
+    "verifier_b": "verifierb-46c358de",
+    "reviewer": "review-0f514784"
+   },
+   "bundle": "2027-01-01-200531-batch",
+   "bundle_hashes": {
+    "scout": "bae08595b5f1d0c6f65a9f32cccd25aa353557752b5595cda302f2cab2f70a6d",
+    "verifier-a": "3e0802f7594cf625a86c4f40c2510167982961043d22aa444198ea90fb7686ca",
+    "verifier-b": "b074cc10b00d8d1af9e0cb3b3b5b44933a7dfd8e43408b9b254aadb82db0e6e3",
+    "review": "6b121d092ba319454c5603c9bd26a568970e301b4ed2aa2a20ca6d87513297f5"
+   }
+  },
+  {
+   "at": "2027-01-01T20:15:07.969158+00:00",
+   "bank_id": "boral-union-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched boral.bank.in/ myself; the site header/body carries 'THE BORAL UNION CO OPERATIVE BANK LTD', matching the packet alias, and DICGC lists the same entity as 'Boral Union Co-Operative Bank Ltd.' (hyphen and no leading 'The') at the same Boral/Kolkata address. Both verifiers confirm with identity_ok true.",
+   "value": "THE BORAL UNION CO OPERATIVE BANK LTD",
+   "requested_value": "THE BORAL UNION CO OPERATIVE BANK LTD",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-353e0adb",
+    "verifier_a": "verifiera-18aac9ca",
+    "verifier_b": "verifierb-46c358de",
+    "reviewer": "review-0f514784"
+   },
+   "bundle": "2027-01-01-200531-batch",
+   "bundle_hashes": {
+    "scout": "bae08595b5f1d0c6f65a9f32cccd25aa353557752b5595cda302f2cab2f70a6d",
+    "verifier-a": "3e0802f7594cf625a86c4f40c2510167982961043d22aa444198ea90fb7686ca",
+    "verifier-b": "b074cc10b00d8d1af9e0cb3b3b5b44933a7dfd8e43408b9b254aadb82db0e6e3",
+    "review": "6b121d092ba319454c5603c9bd26a568970e301b4ed2aa2a20ca6d87513297f5"
+   }
+  },
+  {
+   "at": "2027-01-01T20:15:07.969158+00:00",
+   "bank_id": "boral-union-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched boral.bank.in/about-us/ myself, which describes conversion 'into an Urban Co-op Bank in the year 1976' and permanent RBI licence since 1988; packet category is ucb-o and DICGC lists it among co-operative banks. Enum value 'cooperative' fits. Both verifiers confirm with identity_ok true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-353e0adb",
+    "verifier_a": "verifiera-18aac9ca",
+    "verifier_b": "verifierb-46c358de",
+    "reviewer": "review-0f514784"
+   },
+   "bundle": "2027-01-01-200531-batch",
+   "bundle_hashes": {
+    "scout": "bae08595b5f1d0c6f65a9f32cccd25aa353557752b5595cda302f2cab2f70a6d",
+    "verifier-a": "3e0802f7594cf625a86c4f40c2510167982961043d22aa444198ea90fb7686ca",
+    "verifier-b": "b074cc10b00d8d1af9e0cb3b3b5b44933a7dfd8e43408b9b254aadb82db0e6e3",
+    "review": "6b121d092ba319454c5603c9bd26a568970e301b4ed2aa2a20ca6d87513297f5"
+   }
   }
  ]
 }
