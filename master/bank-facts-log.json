@@ -69243,6 +69243,102 @@
     "verifier-b": "b074cc10b00d8d1af9e0cb3b3b5b44933a7dfd8e43408b9b254aadb82db0e6e3",
     "review": "6b121d092ba319454c5603c9bd26a568970e301b4ed2aa2a20ca6d87513297f5"
    }
+  },
+  {
+   "at": "2027-01-01T20:16:44.072145+00:00",
+   "bank_id": "botad-peoples-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet IFSC prefix TBPX (Botad, Gujarat) and the 2023-12-29 RBI licence cancellation; I read the RBI press release PDF (Press Release 2023-2024/1578) myself: it names 'The Botad Peoples Co-operative Bank Ltd., Botad' and states the licence dated February 17, 1998 was cancelled with effect from the close of business on December 29, 2023. Both verifiers confirm the same spelling; the DICGC de-registered list uses the apostrophe variant ('The Botad People'S Co-Operative Bank Ltd.') and GLEIF the normalised 'THE BOTAD PEOPLES CO OP BANK LIMITED' for the same Botad, Gujarat entity (LEI 3358003J9KWA3M54JM05, status RETIRED).",
+   "value": "The Botad Peoples Co-operative Bank Ltd.",
+   "requested_value": "The Botad Peoples Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44adfa6b",
+    "verifier_a": "verifiera-962feb82",
+    "verifier_b": "verifierb-fa356b27",
+    "reviewer": "review-a34a3f0c"
+   },
+   "bundle": "2027-01-01-200625-batch",
+   "bundle_hashes": {
+    "scout": "fab38dd12c081572a253b554d54614c42cb7120f797154d9899367575c265441",
+    "verifier-a": "617b2cb6246dea4944c83c3587c87bd446acaf4b3b1c7d8b78a8d410640058e3",
+    "verifier-b": "80ee61ac56d6f7b694763b338b26b45c965f863554bf3de2230f12c321c34164",
+    "review": "b9e2dae0ecb2760d079882eb40e8f9ab4f185f7cd7274aa3a76a5a2fe9bcc844"
+   }
+  },
+  {
+   "at": "2027-01-01T20:16:44.072145+00:00",
+   "bank_id": "botad-peoples-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the GLEIF LEI record myself: headquartersAddress city BOTAD, region IN-GJ, country IN, PIN 364710 (its 'BHAVNAGAR' line sits in the street/area field, i.e. the district). DICGC's de-registered list row places the bank in Gujarat; the RBI non-scheduled co-operative banks list cited by Scout and both verifiers gives the registered office at Botad-364710, Gujarat. City and state are Botad, Gujarat; both verifiers confirm.",
+   "value": "Botad, Gujarat",
+   "requested_value": "Botad, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44adfa6b",
+    "verifier_a": "verifiera-962feb82",
+    "verifier_b": "verifierb-fa356b27",
+    "reviewer": "review-a34a3f0c"
+   },
+   "bundle": "2027-01-01-200625-batch",
+   "bundle_hashes": {
+    "scout": "fab38dd12c081572a253b554d54614c42cb7120f797154d9899367575c265441",
+    "verifier-a": "617b2cb6246dea4944c83c3587c87bd446acaf4b3b1c7d8b78a8d410640058e3",
+    "verifier-b": "80ee61ac56d6f7b694763b338b26b45c965f863554bf3de2230f12c321c34164",
+    "review": "b9e2dae0ecb2760d079882eb40e8f9ab4f185f7cd7274aa3a76a5a2fe9bcc844"
+   }
+  },
+  {
+   "at": "2027-01-01T20:16:44.072145+00:00",
+   "bank_id": "botad-peoples-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC classifies the entity as a co-operative bank in Gujarat (row 103, 2023-24) and the RBI order proceeds under Section 22 read with Section 56 of the Banking Regulation Act, 1949 (co-operative societies) and notifies it as a non-banking institution under Section 36A(2) read with Section 56. No government, foreign, joint or corporate parent appears in any inspected source. Both verifiers confirm 'cooperative' with identity_ok true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44adfa6b",
+    "verifier_a": "verifiera-962feb82",
+    "verifier_b": "verifierb-fa356b27",
+    "reviewer": "review-a34a3f0c"
+   },
+   "bundle": "2027-01-01-200625-batch",
+   "bundle_hashes": {
+    "scout": "fab38dd12c081572a253b554d54614c42cb7120f797154d9899367575c265441",
+    "verifier-a": "617b2cb6246dea4944c83c3587c87bd446acaf4b3b1c7d8b78a8d410640058e3",
+    "verifier-b": "80ee61ac56d6f7b694763b338b26b45c965f863554bf3de2230f12c321c34164",
+    "review": "b9e2dae0ecb2760d079882eb40e8f9ab4f185f7cd7274aa3a76a5a2fe9bcc844"
+   }
+  },
+  {
+   "at": "2027-01-01T20:16:44.072145+00:00",
+   "bank_id": "botad-peoples-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's de-registered banks page myself and it lists 'The Botad People'S Co-Operative Bank Ltd.' among banks de-registered since 2012; the consolidated de-registered list gives the deregistration year as 2023-24. The RBI press release I read verbatim cancels the banking licence effective 2023-12-29 and requires the bank to stop accepting deposits from non-members. The bank is therefore no longer covered by DICGC deposit insurance; both verifiers confirm false.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44adfa6b",
+    "verifier_a": "verifiera-962feb82",
+    "verifier_b": "verifierb-fa356b27",
+    "reviewer": "review-a34a3f0c"
+   },
+   "bundle": "2027-01-01-200625-batch",
+   "bundle_hashes": {
+    "scout": "fab38dd12c081572a253b554d54614c42cb7120f797154d9899367575c265441",
+    "verifier-a": "617b2cb6246dea4944c83c3587c87bd446acaf4b3b1c7d8b78a8d410640058e3",
+    "verifier-b": "80ee61ac56d6f7b694763b338b26b45c965f863554bf3de2230f12c321c34164",
+    "review": "b9e2dae0ecb2760d079882eb40e8f9ab4f185f7cd7274aa3a76a5a2fe9bcc844"
+   }
   }
  ]
 }
