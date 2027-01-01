@@ -60083,6 +60083,198 @@
     "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
     "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
    }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity anchored to packet apex adarsh.bank.in and IFSC prefix ACUX: the live site chrome reads 'THE ADARSH CO-OPERATIVE URBAN BANK LTD', the FY 2025-26 annual report title page reads 'The Adarsh Co-operative Urban Bank Ltd.' and the AGM notice letterhead reads 'THE ADARSH CO-OPERATIVE URBAN BANK LTD., (TBC NO. 638)'; head office IDA Jeedimetla, Hyderabad 500055, Telangana. Not the Gujarat/UP namesakes. Both verifiers confirmed.",
+   "value": "The Adarsh Co-operative Urban Bank Ltd.",
+   "requested_value": "The Adarsh Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://adarsh.bank.in/our-profile directly: 'Adarsh Bank was established in the year 1998 with its Head Office located in Jeedimetla, Hyderabad, Telangana.' Annual report 'Know Your Bank' gives the registered office as 1-251/1, MPR Complex, Shapur Nagar, Phase-I, IDA, Jeedimetla, Hyderabad - 500 055. Both verifiers confirmed.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verified verbatim on the fetched /our-profile page ('established in the year 1998') and on the annual report cover ('Estd. 1998'). Note for the record, not a contradiction: the same report's 'Know Your Bank' table gives RCS registration dated 15 July 1997, RBI licence UBD.AP.1470P dated 23 September 1997 and Date of Commencement of Business 06 February 1998 — the bank itself brands establishment as 1998, so the year-only value stands. Both verifiers confirmed.",
+   "value": "1998",
+   "requested_value": "1998",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual report shows a member-owned urban co-operative registered under the Telangana Cooperative Societies Act 1964 ('A' Class members 12,923 as on 31 March 2026) with an elected Board of Directors/Board of Management and bye-laws approved by the Registrar; enum value 'cooperative' fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual report records the Registrar of Co-operative Societies approving authorised-capital increase and bye-law amendments under the Telangana Cooperative Societies Act/Rules 1964, thanks the Special Commissioner for Cooperation and Registrar of Co-operatives, and its 'Know Your Bank' table labels the society number 'RCS Registration Number'. State authority is Telangana. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verified in the fetched PDFs: AGM notice letterhead 'THE ADARSH CO-OPERATIVE URBAN BANK LTD., (TBC NO. 638)'; annual report title page '(T.B.C. No. 638)' and 'Regd. No. TBC 638'. The report's 'Know Your Bank' table explicitly labels it 'RCS Registration Number : TBC 638 - dated 15th July 1997', which resolves Verifier B's caveat that no source labelled it as the society registration number. Both verifiers confirmed.",
+   "value": "T.B.C. No. 638",
+   "requested_value": "T.B.C. No. 638",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "FY 2025-26 annual report lists 'Sri Venkata Ramana M — Chief Executive Officer' and is signed 'Sd/M Venkata Ramana, Chief Executive Officer'; the live fetched /our-profile page lists 'Sri. M V Ramana CEO' under the Board of Directors. Same office-holder, initials rendered in the South Indian order. No separate Managing Director is shown. Both verifiers confirmed.",
+   "value": "M. Venkata Ramana",
+   "requested_value": "M. Venkata Ramana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
+  },
+  {
+   "at": "2027-01-01T09:07:03.617385+00:00",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual report Directors' Report: 'The Bank has insured the Deposits of the customers of the Bank with Deposit Insurance & Credit Guarantee Corporation Limited (DICGC Ltd) and the premium was being paid regularly', repeated in the compliance section (DICGC premium paid within timelines) and the 'Know Your Bank' table gives DICGC Code AP11787707; the fetched homepage marquee reads 'Our Bank is registered with DICGC'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ceaa5b01",
+    "verifier_a": "verifiera-c35c03fb",
+    "verifier_b": "verifierb-24c41944",
+    "reviewer": "review-07ba53ca"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "419730f1ba80106655158f505513ff0c4ec415ca6419551232ee70f2866b529a",
+    "verifier-a": "0b28cef53fc3525c218e2b54630c2f9f02019a243f966d68e66ae81300fcea02",
+    "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
+    "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
+   }
   }
  ]
 }
