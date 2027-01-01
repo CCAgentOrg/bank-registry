@@ -71235,6 +71235,198 @@
     "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
     "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
    }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched darussalam.bank.in/about-us and /contact-us (2027-01-01): page title/footer read 'Darussalam Co-operative Urban Bank Ltd.' and the body reads 'Darussalam Co-Operative Urban Bank Ltd., Hyderabad'; the FY 2025-26 39th annual report hosted on the bank's own domain prints 'THE DARUSSALAM CO-OPERATIVE URBAN BANK LTD., HYDERABAD.' Only capitalisation/spacing varies across the bank's own documents; identity tied to apex darussalam.bank.in, IFSC prefix DCUB and head office Aghapura, Hyderabad.",
+   "value": "Darussalam Co-operative Urban Bank Ltd.",
+   "requested_value": "Darussalam Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. about-us states verbatim: 'Darussalam Co-Operative Urban Bank Ltd. Established in 1987 licensed by RBI No.UBD. AP.829 p and is registers under the Co Operative Societies Reg. No TA 1288'. The only contrary lead is an unverified National Cooperative Database registration date of 11/04/1986; cooperatives.gov.in timed out again on my fetch attempt, so it is not evidence, and a 1986 statutory registration with 1987 establishment/commencement is not a contradiction. The annual report does not state either year. Year precision matches the bank's own published text.",
+   "value": "1987",
+   "requested_value": "1987",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. /contact-us states verbatim: 'Head Office Darussalam Co-operative Urban Bank Ltd. # 5-6-955, Darussalam Road, Aghapura Hyderabad, Telangana 500001, India Inside the premises of Deccan Engineering College'. City and state are explicit; street-number variant 5-6-995 in the RBI IFSC list does not affect city/state.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. about-us states the bank is registered under the Co-operative Societies Act, Reg. No. TA 1288 and describes itself as a Co-Operative bank; the annual report references the 'Telangana Co-op. Societies Act & Rules' and the Telangana State Co-operative Urban Banks Federation. Member-owned state co-operative society; no government, foreign or joint control evidence. Enum value 'cooperative' is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched tescubfed.com/list-of-chairman-and-ceos: row 9 'Darussalam Co-op. Urban Bank Ltd | Hyderabad | Syed Akbar Nizamuddin Hussaini | Md Khaja Ikramuddin | dcub1000@darussalambank.com | www.darussalambank.com' (CEO column, median Ba'lak; page is labelled DIRECTORY 2025). To settle currency I downloaded and text-extracted the bank's 39th Annual Report FY 2025-26 from darussalam.bank.in: it is signed 'MD KHAJA IKRAMUDDIN, CHIEF EXECUTIVE OFFICER' with report/AGM dates 17-06-2026 and 01-07-2026 and the year ended 31 March 2026, so the office-holder is current as of mid-2026. Public office-holder only; no personal contact details recorded.",
+   "value": "Md Khaja Ikramuddin",
+   "requested_value": "Md Khaja Ikramuddin",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched pages give 'Reg. No. TA 1288' in the about-us body and 'Registered under the Co-operative Societies Act, Reg. No. TA 1288' in the site-wide footer; the FY 2025-26 annual report prints '(Regd. No. TA 1288)'. Consistent across all three.",
+   "value": "TA 1288",
+   "requested_value": "TA 1288",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "official-source",
+   "reason": "Verifier A confirmed, Verifier B abstained (not a reject) because no fetched page prints the office name. I inspected the bank's own FY 2025-26 annual report directly: it records the bank working under the 'Telangana Co-op. Societies Act & Rules' and thanks 'the officials of Reserve Bank of India, Registrar of Cooperative Societies and Divisional Co-operative Officer, Golconda Division', with the registered office in Aghapura, Hyderabad, Telangana 500001 on /contact-us. That ties the statutory registrar to Telangana, so the value is published, but I use the weaker official-source label because the registrar's name plus state is not printed as one string in any source, the RBI licence prefix (UBD AP 829 P / 879 P) predates the 2014 bifurcation so the original registering office was the unified Andhra Pradesh registrar, and Verifier B could not confirm it.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
+  },
+  {
+   "at": "2027-01-01T23:22:02.084616+00:00",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched dicgc.org.in/insured-banks myself: the page states the list was 'updated as on December 21, 2026' and contains the entry 'Darus - Salam Cooperative Urban Bank Ltd,Hyderabad,Telangana' (spacing variant only, city/state match). Also stated on the bank's own site footer: 'Deposits with Darussalam Co-operative Urban Bank are insured by the Deposit Insurance and Credit Guarantee Corporation (DICGC), up to the limit set by DICGC' and 'Deposits are insured by DICGC up to Rs 5 lakh per depositor'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8b4d480e",
+    "verifier_a": "verifiera-b7497045",
+    "verifier_b": "verifierb-3543f5aa",
+    "reviewer": "review-1bf7f6a1"
+   },
+   "bundle": "2027-01-01-231346-batch",
+   "bundle_hashes": {
+    "scout": "95b6b6e42f6bab4aa46833fc29b430293ee7ea8a9140962002d88c50d2cb9141",
+    "verifier-a": "ee2e3159f3a41e721036cdd7e75834093f5ed0dc78cdfe16b3d9c8b739e16938",
+    "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
+    "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
+   }
   }
  ]
 }
