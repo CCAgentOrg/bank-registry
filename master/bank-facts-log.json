@@ -58395,6 +58395,174 @@
     "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
     "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
    }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched hcb.bank.in/brief-history/ which states 'Hindu Co-operative Bank Ltd. Pathankot is registered with DICGC'; identity tied to packet apex hcb.bank.in and the Pathankot address.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched hcb.bank.in/brief-history/ states 'the bank was registered on 30.09.1926', supporting YYYY-MM-DD form for the registration/establishment date.",
+   "value": "1926-09-30",
+   "requested_value": "1926-09-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched site footer/head-office listing gives 'Hindu Co-operative Bank Ltd. Pathankot Dalhouise Road Pathankot 145001 (Punjab)' and Head Office in Pathankot.",
+   "value": "Pathankot, Punjab",
+   "requested_value": "Pathankot, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched hcb.bank.in/brief-history/ uses 'The Hindu Co-operative Bank Ltd. Pathankot' (comma difference only) and matches packet name and apex hcb.bank.in.",
+   "value": "The Hindu Co-operative Bank Ltd., Pathankot",
+   "requested_value": "The Hindu Co-operative Bank Ltd., Pathankot",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers reject. Fetched official site itself conflicts: hcb.bank.in/about-us/ lists 'Sh. Rajiv Singh (Chief Executive Officer)' while hcb.bank.in/branches/ lists 'Sh. Vineet Mahajan (Chief Executive Officer)', with verifiers reporting the branches page as newer. A verifier reject is a hard block and the office-holder is contested; hold for a fresh bundle.",
+   "value": null,
+   "requested_value": "Rajiv Singh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched hcb.bank.in/brief-history/ describes registration as a society under the Punjab Co-operative Societies Act, 1961 and operation as a licensed urban co-operative bank.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
+  },
+  {
+   "at": "2027-01-01T07:22:25.991165+00:00",
+   "bank_id": "the-hindu-co-operative-bank-ltd-pathankot",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched hcb.bank.in/brief-history/ states the bank was registered as a society and is governed by the Punjab Co-operative Societies Act, 1961, whose registering authority is the Registrar of Co-operative Societies, Punjab.",
+   "value": "Registrar of Co-operative Societies, Punjab",
+   "requested_value": "Registrar of Co-operative Societies, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-24f090d8",
+    "verifier_a": "verifiera-b45e04d7",
+    "verifier_b": "verifierb-fccff9aa",
+    "reviewer": "review-ec5a0b8d"
+   },
+   "bundle": "2027-01-01-071457-batch",
+   "bundle_hashes": {
+    "scout": "f3a7c085d4ace471345f1d2771c471929bee26142ce4297283a8bd3c7ddfa481",
+    "verifier-a": "f69b10dca4644550043862e7b50d742f2fc51c1a9b75949932c4d4641f41e381",
+    "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
+    "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
+   }
   }
  ]
 }
