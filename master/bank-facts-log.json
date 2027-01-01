@@ -61595,6 +61595,150 @@
     "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
     "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
    }
+  },
+  {
+   "at": "2027-01-01T10:21:36.479118+00:00",
+   "bank_id": "akhand-anand-co-op-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched https://akhandanand.bank.in/ and saw 'Akhand Anand Co Operative Bank Limited' in the site header and GSTIN 24AABAA0969J1ZU, tying the packet apex akhandanand.bank.in to this bank; DICGC list entry 'Akhand Anand Co Op Bank Ltd,Surat,Gujarat' matches.",
+   "value": "Akhand Anand Co Operative Bank Limited",
+   "requested_value": "Akhand Anand Co Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2489105a",
+    "verifier_a": "verifiera-6d34ed52",
+    "verifier_b": "verifierb-d2bbb265",
+    "reviewer": "review-19cb786b"
+   },
+   "bundle": "2027-01-01-101142-batch",
+   "bundle_hashes": {
+    "scout": "93d9b9f37f3456f5c66caddfeb04a08d0ea31a66aa13e23275cbd6404fc229d8",
+    "verifier-a": "9462af3de3861e6e65af27c29635a94ed088fda1c383c178ed4f2d5694719873",
+    "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
+    "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
+   }
+  },
+  {
+   "at": "2027-01-01T10:21:36.479118+00:00",
+   "bank_id": "akhand-anand-co-op-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched the bank's own pages: bank-history states 'In 6 th June 1999 ... was registered' and our-founder states 'Bank was started functioning from 6 th June,1999'; home page repeats '6th June, 1999'.",
+   "value": "1999-06-06",
+   "requested_value": "1999-06-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2489105a",
+    "verifier_a": "verifiera-6d34ed52",
+    "verifier_b": "verifierb-d2bbb265",
+    "reviewer": "review-19cb786b"
+   },
+   "bundle": "2027-01-01-101142-batch",
+   "bundle_hashes": {
+    "scout": "93d9b9f37f3456f5c66caddfeb04a08d0ea31a66aa13e23275cbd6404fc229d8",
+    "verifier-a": "9462af3de3861e6e65af27c29635a94ed088fda1c383c178ed4f2d5694719873",
+    "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
+    "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
+   }
+  },
+  {
+   "at": "2027-01-01T10:21:36.479118+00:00",
+   "bank_id": "akhand-anand-co-op-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched contact-us ('Registered Office Anath Balashram, Katargam Road, Katargam, Surat-395004, Gujarat, India.') and the site footer on multiple pages ('Near Anath Balashram, Katargam Main Road, Surat-395004, Gujarat, India.').",
+   "value": "Surat, Gujarat",
+   "requested_value": "Surat, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2489105a",
+    "verifier_a": "verifiera-6d34ed52",
+    "verifier_b": "verifierb-d2bbb265",
+    "reviewer": "review-19cb786b"
+   },
+   "bundle": "2027-01-01-101142-batch",
+   "bundle_hashes": {
+    "scout": "93d9b9f37f3456f5c66caddfeb04a08d0ea31a66aa13e23275cbd6404fc229d8",
+    "verifier-a": "9462af3de3861e6e65af27c29635a94ed088fda1c383c178ed4f2d5694719873",
+    "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
+    "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
+   }
+  },
+  {
+   "at": "2027-01-01T10:21:36.479118+00:00",
+   "bank_id": "akhand-anand-co-op-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched the bank-history page ('Co-Op. Bank Ltd.') and the DICGC insured-banks list, both consistent with a member-owned urban co-operative bank (packet category ucb-o).",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2489105a",
+    "verifier_a": "verifiera-6d34ed52",
+    "verifier_b": "verifierb-d2bbb265",
+    "reviewer": "review-19cb786b"
+   },
+   "bundle": "2027-01-01-101142-batch",
+   "bundle_hashes": {
+    "scout": "93d9b9f37f3456f5c66caddfeb04a08d0ea31a66aa13e23275cbd6404fc229d8",
+    "verifier-a": "9462af3de3861e6e65af27c29635a94ed088fda1c383c178ed4f2d5694719873",
+    "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
+    "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
+   }
+  },
+  {
+   "at": "2027-01-01T10:21:36.479118+00:00",
+   "bank_id": "akhand-anand-co-op-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched https://www.dicgc.org.in/insured-banks, which states 'This List has been updated as on December 21, 2026' and lists 'Akhand Anand Co Op Bank Ltd,Surat,Gujarat' among insured banks; the bank's home page footer states 'registered With DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2489105a",
+    "verifier_a": "verifiera-6d34ed52",
+    "verifier_b": "verifierb-d2bbb265",
+    "reviewer": "review-19cb786b"
+   },
+   "bundle": "2027-01-01-101142-batch",
+   "bundle_hashes": {
+    "scout": "93d9b9f37f3456f5c66caddfeb04a08d0ea31a66aa13e23275cbd6404fc229d8",
+    "verifier-a": "9462af3de3861e6e65af27c29635a94ed088fda1c383c178ed4f2d5694719873",
+    "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
+    "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
+   }
+  },
+  {
+   "at": "2027-01-01T10:21:36.479118+00:00",
+   "bank_id": "akhand-anand-co-op-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched https://akhandanand.bank.in/pages/list-of-directors/ which publishes 'M.D. / C.E.O. Shri Dipakbhai A. Soni' on the bank's own site. Name normalisation is faithful; page is undated but is the current office-holder listing.",
+   "value": "Dipak A. Soni",
+   "requested_value": "Dipak A. Soni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2489105a",
+    "verifier_a": "verifiera-6d34ed52",
+    "verifier_b": "verifierb-d2bbb265",
+    "reviewer": "review-19cb786b"
+   },
+   "bundle": "2027-01-01-101142-batch",
+   "bundle_hashes": {
+    "scout": "93d9b9f37f3456f5c66caddfeb04a08d0ea31a66aa13e23275cbd6404fc229d8",
+    "verifier-a": "9462af3de3861e6e65af27c29635a94ed088fda1c383c178ed4f2d5694719873",
+    "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
+    "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
+   }
   }
  ]
 }
