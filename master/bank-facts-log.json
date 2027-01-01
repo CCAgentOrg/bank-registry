@@ -68403,6 +68403,102 @@
     "verifier-b": "7fc7c0ebf69b73f906ac06d8f3aad9e5e291e5dd4d5c65d15baf43ad580dcea5",
     "review": "eca3fedde203a3e4d6aa4af5e6244ae50f6ff76bc5aaad58403a7ae0f5f51cf9"
    }
+  },
+  {
+   "at": "2027-01-01T19:20:05.843210+00:00",
+   "bank_id": "bhingar-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok=true and no reject. I fetched DICGC's List of Insured Banks directly (HTTP 200, header 'This List has been updated as on December 21, 2026'); the entry 'Bhingar Urban Co-Operative Bank Ltd.,,Ahmednagar,Maharashtra' sits in the Insured Banks tab between 'Bhind Nagrik Sahakari Bank Mydt.' and 'Bhiwani Central Co-Op. Bank Ltd.', tying the name to Ahmednagar, Maharashtra. The unabbreviated 'Limited' form comes from the bank's own About page, quoted identically by Scout, Verifier A and Verifier B (bhingar.bank.in timed out from my sandbox, as it did for both verifiers).",
+   "value": "Bhingar Urban Co-operative Bank Limited",
+   "requested_value": "Bhingar Urban Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dd145353",
+    "verifier_a": "verifiera-3dfd812a",
+    "verifier_b": "verifierb-fa5e28d2",
+    "reviewer": "review-b8879678"
+   },
+   "bundle": "2027-01-01-190833-batch",
+   "bundle_hashes": {
+    "scout": "3bed4e8908d2dca84480bede9508d5fc613421e90d61e97556034c04a9e9b81f",
+    "verifier-a": "5146897ba5b4c4ad23c4bf6100403aa47f35dd98b85c01e1bcda9fb29fdecce7",
+    "verifier-b": "4a85f90f0c0851634566dbba9aae08d022fbcdab7d71a5a4f2e5251bb7f12c2b",
+    "review": "35d37237cfbd0364f5ae850281fed4f58886b1f111bb885ade1b5c87c1f0729b"
+   }
+  },
+  {
+   "at": "2027-01-01T19:20:05.843210+00:00",
+   "bank_id": "bhingar-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok=true, no rejects. My direct fetch of DICGC's List of Insured Banks (updated 2026-12-21) shows 'Bhingar Urban Co-Operative Bank Ltd.,,Ahmednagar,Maharashtra', which is city + state and matches the packet apex bhingar.bank.in and IFSC prefix BBLX. The bank's own contact address (Bhingar, Ahmednagar, Pin 414002) is consistent.",
+   "value": "Ahmednagar, Maharashtra",
+   "requested_value": "Ahmednagar, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dd145353",
+    "verifier_a": "verifiera-3dfd812a",
+    "verifier_b": "verifierb-fa5e28d2",
+    "reviewer": "review-b8879678"
+   },
+   "bundle": "2027-01-01-190833-batch",
+   "bundle_hashes": {
+    "scout": "3bed4e8908d2dca84480bede9508d5fc613421e90d61e97556034c04a9e9b81f",
+    "verifier-a": "5146897ba5b4c4ad23c4bf6100403aa47f35dd98b85c01e1bcda9fb29fdecce7",
+    "verifier-b": "4a85f90f0c0851634566dbba9aae08d022fbcdab7d71a5a4f2e5251bb7f12c2b",
+    "review": "35d37237cfbd0364f5ae850281fed4f58886b1f111bb885ade1b5c87c1f0729b"
+   }
+  },
+  {
+   "at": "2027-01-01T19:20:05.843210+00:00",
+   "bank_id": "bhingar-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok=true, no rejects. DICGC's directly fetched insured-banks list carries the entity as 'Bhingar Urban Co-Operative Bank Ltd.' and the packet category is ucb-o (urban co-operative bank); Verifier A additionally cites the Ministry of Cooperation National Cooperative Database UCB listing for the same Ahmednagar (Ahilyanagar) entity. Enum value 'cooperative' is the only one supported; no government/private/foreign/joint evidence exists.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dd145353",
+    "verifier_a": "verifiera-3dfd812a",
+    "verifier_b": "verifierb-fa5e28d2",
+    "reviewer": "review-b8879678"
+   },
+   "bundle": "2027-01-01-190833-batch",
+   "bundle_hashes": {
+    "scout": "3bed4e8908d2dca84480bede9508d5fc613421e90d61e97556034c04a9e9b81f",
+    "verifier-a": "5146897ba5b4c4ad23c4bf6100403aa47f35dd98b85c01e1bcda9fb29fdecce7",
+    "verifier-b": "4a85f90f0c0851634566dbba9aae08d022fbcdab7d71a5a4f2e5251bb7f12c2b",
+    "review": "35d37237cfbd0364f5ae850281fed4f58886b1f111bb885ade1b5c87c1f0729b"
+   }
+  },
+  {
+   "at": "2027-01-01T19:20:05.843210+00:00",
+   "bank_id": "bhingar-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok=true, no rejects. I fetched https://www.dicgc.org.in/insured-banks directly (HTTP 200); the page states 'This List has been updated as on December 21, 2026' and the entry 'Bhingar Urban Co-Operative Bank Ltd.,,Ahmednagar,Maharashtra' appears in the 'List of Insured Banks' section, not the De-Registered or Banks Under AID tab.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dd145353",
+    "verifier_a": "verifiera-3dfd812a",
+    "verifier_b": "verifierb-fa5e28d2",
+    "reviewer": "review-b8879678"
+   },
+   "bundle": "2027-01-01-190833-batch",
+   "bundle_hashes": {
+    "scout": "3bed4e8908d2dca84480bede9508d5fc613421e90d61e97556034c04a9e9b81f",
+    "verifier-a": "5146897ba5b4c4ad23c4bf6100403aa47f35dd98b85c01e1bcda9fb29fdecce7",
+    "verifier-b": "4a85f90f0c0851634566dbba9aae08d022fbcdab7d71a5a4f2e5251bb7f12c2b",
+    "review": "35d37237cfbd0364f5ae850281fed4f58886b1f111bb885ade1b5c87c1f0729b"
+   }
   }
  ]
 }
