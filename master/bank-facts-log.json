@@ -57067,6 +57067,198 @@
     "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
     "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
    }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks list fetched in this run contains 'Rajkot Nagrik Sahakari Bank Ltd,Rajkot,Gujarat', matching the packet's name variant, city/state and IFSC RNSB; both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official About page (rnsb.bank.in/about-bank.php) fetched directly states the Bank was established on 5th October 1953; page title identifies RAJKOT NAGARIK SAHAKARI BANK LTD; both verifiers confirmed.",
+   "value": "1953-10-05",
+   "requested_value": "1953-10-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official About page says headquarters at Rajkot city of Gujarat State; GST AAR GUJ/GAAR/R/35/2021 also places the Head Office at Rajkot; both verifiers confirmed.",
+   "value": "Rajkot, Gujarat",
+   "requested_value": "Rajkot, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GST advance ruling names 'M/s. Rajkot Nagarik Sahakari Bank Ltd.' and CRCS register row reads 'The Rajkot Nagarik Sahakari Bank ltd.'; archived official page title matches; both verifiers confirmed.",
+   "value": "Rajkot Nagarik Sahakari Bank Ltd.",
+   "requested_value": "Rajkot Nagarik Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official escalation matrix lists 'CEO Mr. Vinod Sharma'; Indian Cooperative (2026-01-28) corroborates 'General Manager & CEO Vinod Sharma'; both verifiers confirmed.",
+   "value": "Vinod Sharma",
+   "requested_value": "Vinod Sharma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GST advance ruling describes the applicant as a multi-state scheduled co-operative bank; CRCS register lists it as a multi-state co-operative society; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "CRCS register 'List of Cooperative Societies / Banks registered under MSCS Act w.e.f. 1986 onwards' fetched directly carries the bank's entry, establishing the Central Registrar as registering authority; both verifiers confirmed.",
+   "value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "requested_value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:05.173830+00:00",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "CRCS register PDF fetched directly shows row 117: 'The Rajkot Nagarik Sahakari Bank ltd., Nagarik Bhavan, No.1, Debarbhai Road, Rajkot, 380009 Gujarat ... Rajkot 17.1.2001 MSCS/CR/117/2001 Conversion'; both verifiers confirmed.",
+   "value": "MSCS/CR/117/2001",
+   "requested_value": "MSCS/CR/117/2001",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6d941101",
+    "verifier_a": "verifiera-6704a46d",
+    "verifier_b": "verifierb-6601cf76",
+    "reviewer": "review-035b0226"
+   },
+   "bundle": "2027-01-01-061746-batch",
+   "bundle_hashes": {
+    "scout": "7e33d9672355168ca56d334f17a5f34648fad1d7c3c3462e88cc60c2e183380f",
+    "verifier-a": "9087bfb089c051650971ce313a67cbb220617b094870e6976454e42357829d42",
+    "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
+    "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
+   }
   }
  ]
 }
