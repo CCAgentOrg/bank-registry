@@ -68139,6 +68139,150 @@
     "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
     "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
    }
+  },
+  {
+   "at": "2027-01-01T19:10:07.026436+00:00",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://bnsbm.bank.in/contactus.php myself (200 OK): the heading reads 'Bhilai Nagrik Sahakari Bank Maryadit' and the site header carries 'भिलाई नागरिक सहकारी बैंक मर्यादित Bhilai Nagrik Sahakari Bank Maryadit', with footer 'Content Owned by BNS Bank, Bhilai' and email mail@bnsbank.in, tying the apex bnsbm.bank.in to the packet bank. DICGC's insured-bank list renders the same entity as 'The Bhilai Nagrik Sahakari Bank Ltd,Bhilai,Chhattisgarh' (Maryadit = Ltd) and the only other Bhilai entry is the distinct Pragati Mahila Nagarik Sahakari Bk Ltd. Both verifiers confirmed with identity_ok=true and neither relied on the unreachable RBI PDFs.",
+   "value": "Bhilai Nagrik Sahakari Bank Maryadit",
+   "requested_value": "Bhilai Nagrik Sahakari Bank Maryadit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03448280",
+    "verifier_a": "verifiera-c78978d4",
+    "verifier_b": "verifierb-1d39cdbc",
+    "reviewer": "review-4a58d57c"
+   },
+   "bundle": "2027-01-01-190434-batch",
+   "bundle_hashes": {
+    "scout": "653053e3c1fbd5ae186696c4ec9d56c022b90314946c90973d14f9c55e3227fb",
+    "verifier-a": "7765b3039489f2c041b146be1c2592bca8a3f2a995cc7cc96fdbf2ca0ba9adf3",
+    "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
+    "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
+   }
+  },
+  {
+   "at": "2027-01-01T19:10:07.026436+00:00",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://bnsbm.bank.in/contactus.php shows 'Reg. No. - Bhopal/Mukhyalaya/140 Head Office Akansha Bhawan, Street 29, Sector 6, Bhilai nagar, Bhilai'; the state is supplied by the DICGC insured-bank entry 'The Bhilai Nagrik Sahakari Bank Ltd,Bhilai,Chhattisgarh', which I also fetched (200 OK). Both verifiers confirmed with identity_ok=true.",
+   "value": "Bhilai, Chhattisgarh",
+   "requested_value": "Bhilai, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03448280",
+    "verifier_a": "verifiera-c78978d4",
+    "verifier_b": "verifierb-1d39cdbc",
+    "reviewer": "review-4a58d57c"
+   },
+   "bundle": "2027-01-01-190434-batch",
+   "bundle_hashes": {
+    "scout": "653053e3c1fbd5ae186696c4ec9d56c022b90314946c90973d14f9c55e3227fb",
+    "verifier-a": "7765b3039489f2c041b146be1c2592bca8a3f2a995cc7cc96fdbf2ca0ba9adf3",
+    "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
+    "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
+   }
+  },
+  {
+   "at": "2027-01-01T19:10:07.026436+00:00",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://bnsbm.bank.in/ myself: the ABOUT BANK block states 'Bhilai nagrik sahakari bank was established in 1975' (one carousel slide has the typo 'Bhiali'; the correct spelling repeats). Only the year is published, so YYYY precision matches the date_year schema. Both verifiers confirmed from the same page.",
+   "value": "1975",
+   "requested_value": "1975",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03448280",
+    "verifier_a": "verifiera-c78978d4",
+    "verifier_b": "verifierb-1d39cdbc",
+    "reviewer": "review-4a58d57c"
+   },
+   "bundle": "2027-01-01-190434-batch",
+   "bundle_hashes": {
+    "scout": "653053e3c1fbd5ae186696c4ec9d56c022b90314946c90973d14f9c55e3227fb",
+    "verifier-a": "7765b3039489f2c041b146be1c2592bca8a3f2a995cc7cc96fdbf2ca0ba9adf3",
+    "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
+    "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
+   }
+  },
+  {
+   "at": "2027-01-01T19:10:07.026436+00:00",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own pages I fetched identify it as 'Sahakari Bank Maryadit' (a co-operative society bank) with society registration number Bhopal/Mukhyalaya/140, and the DICGC insured-banks page I fetched lists it among co-operative banks. Packet category is ucb-o. Both verifiers confirmed; neither relied on the Scout's unreachable rbidocs PDFs, and I did not rely on them either.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03448280",
+    "verifier_a": "verifiera-c78978d4",
+    "verifier_b": "verifierb-1d39cdbc",
+    "reviewer": "review-4a58d57c"
+   },
+   "bundle": "2027-01-01-190434-batch",
+   "bundle_hashes": {
+    "scout": "653053e3c1fbd5ae186696c4ec9d56c022b90314946c90973d14f9c55e3227fb",
+    "verifier-a": "7765b3039489f2c041b146be1c2592bca8a3f2a995cc7cc96fdbf2ca0ba9adf3",
+    "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
+    "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
+   }
+  },
+  {
+   "at": "2027-01-01T19:10:07.026436+00:00",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://bnsbm.bank.in/contactus.php myself: the page reads verbatim 'Bhilai Nagrik Sahakari Bank Maryadit Reg. No. - Bhopal/Mukhyalaya/140'. Both verifiers confirmed the same value, identity_ok=true.",
+   "value": "Bhopal/Mukhyalaya/140",
+   "requested_value": "Bhopal/Mukhyalaya/140",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03448280",
+    "verifier_a": "verifiera-c78978d4",
+    "verifier_b": "verifierb-1d39cdbc",
+    "reviewer": "review-4a58d57c"
+   },
+   "bundle": "2027-01-01-190434-batch",
+   "bundle_hashes": {
+    "scout": "653053e3c1fbd5ae186696c4ec9d56c022b90314946c90973d14f9c55e3227fb",
+    "verifier-a": "7765b3039489f2c041b146be1c2592bca8a3f2a995cc7cc96fdbf2ca0ba9adf3",
+    "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
+    "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
+   }
+  },
+  {
+   "at": "2027-01-01T19:10:07.026436+00:00",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself (200 OK): the entry 'The Bhilai Nagrik Sahakari Bank Ltd,Bhilai,Chhattisgarh' appears in the alphabetical 'The ...' stretch; the only other Bhilai entry is the distinct 'Pragati Mahila Nagarik Sahakari Bk Ltd,Bhilai,Chhattisgarh', so no namesake confusion. Both verifiers confirmed the same true on the same page.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-03448280",
+    "verifier_a": "verifiera-c78978d4",
+    "verifier_b": "verifierb-1d39cdbc",
+    "reviewer": "review-4a58d57c"
+   },
+   "bundle": "2027-01-01-190434-batch",
+   "bundle_hashes": {
+    "scout": "653053e3c1fbd5ae186696c4ec9d56c022b90314946c90973d14f9c55e3227fb",
+    "verifier-a": "7765b3039489f2c041b146be1c2592bca8a3f2a995cc7cc96fdbf2ca0ba9adf3",
+    "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
+    "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
+   }
   }
  ]
 }
