@@ -57259,6 +57259,226 @@
     "verifier-b": "37c732857119cd7499823e2401272919b0f7ebcde7b8f27b1010fefaba0fd4a0",
     "review": "f3c266b0b9e719dfcf8d6621dfc4a6ec5267e93d352537de275be5077a5819c2"
    }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://rajarambapu.bank.in/dicgc/ directly: 'Rajarambapu Bank is a member of Deposit Insurance & Credit Guarantee Corporation' and 'Each depositor in the bank is insured up to a maximum of Rs.5,00,000/-'. Both verifiers confirmed; identity tied by apex rajarambapu.bank.in and name Rajarambapu Sahakari Bank Ltd., Peth.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Shivaji University M.Phil. dissertation chapter on this bank (ir.unishivaji.ac.in bitstream .../1452/7/07_Chapter%201.pdf, text extracted in this run): 'The Bank was established in the year 1981 with its registered No.SAN/BANK 158 dated 29-6-1981.', and 'period ... from 29-6-1981 to 30-6-1989'; bank's own About page confirms 'founded ... in June 1981'. Both verifiers confirmed.",
+   "value": "1981-06-29",
+   "requested_value": "1981-06-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Dissertation chapter states 'The original name of the bank was \"Walwa Sahakari Bank Limited Peth\"' and that in 1985-86 on by-law amendment 'WALWA SAHAKARI BANK LIMITED PETH' was called 'RAJARAMBAPU SAHAKARI BANK LIMITED PETH'; the bank's About page says it 'was founded as Walwa Sahakari Bank Ltd. in June 1981'. Both verifiers confirmed.",
+   "value": [
+    "Walwa Sahakari Bank Limited Peth"
+   ],
+   "requested_value": [
+    "Walwa Sahakari Bank Limited Peth"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI 'List of Scheduled Urban Co-operative Banks (as on September 30, 2026)' entry 36: 'Rajarambapu Sahakari Bank Ltd. MUMBAI At & Post Peth, Tal. Walwa, Dist. Sangli, Maharashtra. 415407' (PDF https://rbidocs.rbi.org.in/rdocs/Content/pdfs/schedulecoop.pdf, retrieved and read this run); bank's own office address on rajarambapu.bank.in matches. Both verifiers confirmed.",
+   "value": "Peth, Tal. Walwa, District Sangli, Maharashtra",
+   "requested_value": "Peth, Tal. Walwa, District Sangli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI notification RBI/2015-16/426 (PDF fetched this run) names 'Rajarambapu Sahakari Bank Ltd., Peth, Sangli' in the Second Schedule; RBI's 30 Sep 2026 scheduled UCB list entry 36 gives 'Rajarambapu Sahakari Bank Ltd.' Both verifiers confirmed; Peth/Sangli is the locality suffix.",
+   "value": "Rajarambapu Sahakari Bank Ltd.",
+   "requested_value": "Rajarambapu Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://rajarambapu.bank.in/board-of-directors this run: 'CA. Pradip Nivruti Babar Designation : Managing Director Qualifications : B.Com., FCA Occupation : Service'. Office-holder only; no other directors recorded. Both verifiers confirmed.",
+   "value": "Pradip Nivruti Babar",
+   "requested_value": "Pradip Nivruti Babar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is entry 36 in RBI's List of Scheduled Urban Co-operative Banks (30 Sep 2026), read directly this run; packet category ucb-s. Enum value cooperative. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No source names the registrar verbatim for this bank; the value follows from the schema definition and the supported facts that the bank is a Maharashtra state urban co-operative society registered under a Maharashtra society number (SAN/BANK 158, registered office Peth, Tal. Walwa, Dist. Sangli — dissertation chapter this run) and that the Government of Maharashtra Department of Co-operation page (mahasahakar.maharashtra.gov.in/en/about-department/introduction, fetched this run) identifies the 'Commissioner for Cooperation and Registrar of Cooperative Societies (CC & RCS), Maharashtra State' as the registering/regulating authority. Matches the registry's existing convention for Maharashtra UCBs. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:10.121313+00:00",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verbatim from the Shivaji University dissertation chapter on this bank, text read this run: 'The Bank was established in the year 1981 with its registered No.SAN/BANK 158 dated 29-6-1981.' Both verifiers confirmed; punctuation variant SAN/BNK/158 in scanned annual reports is the same registration.",
+   "value": "SAN/BANK 158",
+   "requested_value": "SAN/BANK 158",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-41927712",
+    "verifier_a": "verifiera-1d352661",
+    "verifier_b": "verifierb-d00a69e4",
+    "reviewer": "review-af4ba22c"
+   },
+   "bundle": "2027-01-01-061704-batch",
+   "bundle_hashes": {
+    "scout": "554cd18cbece548a031ddd33c45ae30d950a49799af8256fd244e5a482048e77",
+    "verifier-a": "f00ba76a9fe6830b221c89bb37a5fd92114e297373c9417522a1d66dad7bf3ca",
+    "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
+    "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
+   }
   }
  ]
 }
