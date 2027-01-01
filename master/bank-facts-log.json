@@ -61403,6 +61403,198 @@
     "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
     "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
    }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I inspected the FY2025-26 (66th) annual report PDF at the packet apex aucb.bank.in, whose masthead reads 'THE AJARA URBAN CO-OPERATIVE BANK LTD; AJARA (MULTI-STATE) Annual Report 66th', and the homepage, which trades as 'The Ajara Urban Co-Op. Bank Ltd. Ajara' at 393 B Main Road, Ajara, Dist. Kolhapur 416505. Identity tied to the packet by apex aucb.bank.in, name and alias.",
+   "value": "The Ajara Urban Co-operative Bank Ltd., Ajara (Multi-State)",
+   "requested_value": "The Ajara Urban Co-operative Bank Ltd., Ajara (Multi-State)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejected the year-only value '1960' on value shape, not identity: the same annual report page the Scout cites publishes the exact society registration date 19/10/1960 under the Maharashtra MCS Act (Regd. No. 24099), distinct from the 'Bank Opening Date' of 26/1/1961, and the date_year schema says to use YYYY-MM-DD when the exact date is published; Verifier B proposed '1960-10-19' in new_claims. Verifier A confirmed '1960' (noting the same exact date). I verified in the PDF that both dates 19/10/1960 and 26/1/1961 are printed. A verifier reject is a hard block and I may not substitute a new value, so the precision question (registration date vs year-only vs opening date) goes to a fresh bundle.",
+   "value": null,
+   "requested_value": "1960",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; annual report prints 'Head Office(Ajara)' and 'Registration Office: 393 B, Main Road Ajara, Tal. Ajara, Dist: Kolhapur-416 505' and the fetched homepage gives '393, B, Main Road Ajara, Tal-Ajara, Dist -Kolhapur, Pin - 416 505'. Ajara is in Kolhapur district, Maharashtra (the DICGC list spells the town 'Ajra', same town and same Kolhapur/Maharashtra row).",
+   "value": "Ajara, Maharashtra",
+   "requested_value": "Ajara, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the annual report registers the bank as a co-operative society under the Maharashtra MCS Act (No. 24099, 19/10/1960) and re-registered under the Multi-State Co-operative Societies Act 2002 (MSCS/CR/1270/2017, 17/02/2017), and the DICGC insured-banks list carries 'Ajra Urban Co-Operative Bank Ltd.,,Ajra,Maharashtra'. Enum 'cooperative' applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm from the FY2025-26 (66th) annual report and the AGM notice dated 21/08/2026; I fetched the same PDF and its particulars block lists 'Chief Executive Officer' with the name corresponding to Shri Prashant Yashwant Gambhir (legacy Marathi font encoding in the PDF text layer, matching the verifiers' extracted quote). Office-holder designation is CEO; no personal details beyond the office-holder.",
+   "value": "Prashant Yashwant Gambhir",
+   "requested_value": "Prashant Yashwant Gambhir",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the annual report particulars page I fetched prints the multi-state registration 'MSCS/GR/1270/2017 dated 17/02/2017' alongside the earlier Maharashtra MCS Act Regd. No. 24099 dated 19/10/1960, and page 6 has a 'Multi State Reg. No. & Date' field. The MSCS number is the operative current registration.",
+   "value": "MSCS/CR/1270/2017",
+   "requested_value": "MSCS/CR/1270/2017",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the annual report shows the bank is registered under the Multi-State Co-operative Societies Act 2002, and I fetched the crcs.gov.in archived page, which states the Central Registrar of Cooperative Societies is appointed under article 243ZH(f) and section 4(1) of the MSCS Act 2002 and is the statutory body responsible for registration of multi-state co-operative societies. The registering authority therefore follows from the inspected source.",
+   "value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "requested_value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
+  },
+  {
+   "at": "2027-01-01T10:15:59.634389+00:00",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched dicgc.org.in/insured-banks (page states 'updated as on December 21, 2026'), which lists 'Ajra Urban Co-Operative Bank Ltd.,,Ajra,Maharashtra', the homepage statement 'The Ajara Urban Co-Op. Bank Ltd. Ajara is registered with DICGC', and the annual report paragraph stating the bank is a member of the Deposit Insurance and Credit Guarantee Corporation and has paid the premium. Town spelling Ajra/Ajara is the same Kolhapur, Maharashtra bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b200821",
+    "verifier_a": "verifiera-cc7a6bdd",
+    "verifier_b": "verifierb-b0a46b07",
+    "reviewer": "review-9f0e4091"
+   },
+   "bundle": "2027-01-01-100713-batch",
+   "bundle_hashes": {
+    "scout": "2eb9c301281da33296e32d5528d23b0efd4dd0a5c3063777bbd3ac7a1ae5f907",
+    "verifier-a": "96569dd65bb2311c1fabae8b987a9201793cbe261d16868cf43019c143d4da4e",
+    "verifier-b": "bc795aac09a68708342d116daddea3105d1bfaa0ee6c11e398f5caef5f22eee5",
+    "review": "c957f812a32704e5a28cb2cd9dd9f18b157cad7a979ec15468419f8f2f7d8f96"
+   }
   }
  ]
 }
