@@ -69531,6 +69531,174 @@
     "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
     "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
    }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my own fetch of chanasmaccb.bank.in (packet apex) shows the footer notice 'The Chanasma Commercial Co-Operative Bank Ltd. is registered with DICGC', alongside Bank Info IFSC GSCB0UCCCBL (packet prefix CCMX), MICR 384821501, RBI Licence GJ769, Registration No G.P.S12236. DICGC's live List of Insured Banks carries 'Chanasma Commercial Co-Op. Bank Ltd,Chanasma,Gujarat', distinct from the namesake Chanasma Nagarik Sahakari Bank Ltd. Identity tied to packet anchors.",
+   "value": "The Chanasma Commercial Co-Operative Bank Ltd.",
+   "requested_value": "The Chanasma Commercial Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the live AJAX endpoint that bank-history.php renders (fetch/fetch_bank_history.php) and it serves 'The Bank had a very humble, but very inspiring beginning on 1974.'; the visible Bank Info footer block on bank-history.php shows 'Registration No : G.P.S12236' with 'Date : 23/07/1974'. Year precision matches the schema guidance since the exact published date is the society registration date.",
+   "value": "1974",
+   "requested_value": "1974",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched bank-history.php shows the Contact Us footer 'Laxmi Bhuvan,Chanasma-384220,Gujarat (India)', and DICGC's live List of Insured Banks entry places the bank at 'Chanasma,Gujarat'. Consistent and tied to the same registered bank.",
+   "value": "Chanasma, Gujarat",
+   "requested_value": "Chanasma, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched source shows a registered co-operative society (Registration No G.P.S12236, RBI co-operative licence GJ769) trading as 'The Chanasma Commercial Co-Operative Bank Ltd.', listed by DICGC among co-operative banks; no shareholder, sponsor or government parent appears on any fetched page.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched dicgc.org.in/insured-banks myself and the live list contains 'Chanasma Commercial Co-Op. Bank Ltd,Chanasma,Gujarat' (adjacent to, and separate from, the namesake Chanasma Nagarik Sahakari Bank Ltd). The bank's own footer also states it is registered with DICGC.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of bank-history.php shows the visible footer Bank Info block: 'Registration No : G.P.S12236', 'Date : 23/07/1974', 'RBI Licence No : GJ769', 'IFSC Code : GSCB0UCCCBL', 'MICR Code : 384821501' — the registration number is published by the bank itself and matches the packet's IFSC/apex anchors.",
+   "value": "G.P.S12236",
+   "requested_value": "G.P.S12236",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
+  },
+  {
+   "at": "2027-01-01T21:09:26.624260+00:00",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "reject",
+   "basis": "",
+   "reason": "Contradicted by the live source. Verifier A rejected (identity_ok true, not a namesake issue) and Verifier B confirmed only because it read the same text the Scout did. I fetched board-of-directors.php myself: the Scout's quoted block ('Nileshbhai K. Patel' CEO, 'Jagdishbhai R. Patel' Vice Chairman, 'Pankajbhai B. Patel' Managing Director) exists only inside an HTML comment (`<!-- ... -->`) that the page never renders; the page populates its board list by AJAX from fetch/fetch_board_of_directors.php, which I fetched and which lists PINKABEN ALKESHBHAI PATEL as CHAIRMAN, SMIT PANKAJKUMAR PATEL as VICE CHAIRMAN and JAYDIP YOGENDRABHAI PATEL as MANAGING DIRECTOR, followed by directors. The management staff endpoint (fetch/fetch_management.php) lists ANILKUMAR B PATEL as MANAGER and no CEO or Managing Director. No published page of this bank shows a CEO titled Nileshbhai K. Patel, so the claimed value rests on superseded commented-out markup and the live source contradicts it; the corrected office-holder (Jaydip Yogendrabhai Patel, Managing Director) must come from a fresh Scout/verifier bundle, not from this review.",
+   "value": null,
+   "requested_value": "Nileshbhai K. Patel",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-f42d1fb5",
+    "verifier_a": "verifiera-94942f06",
+    "verifier_b": "verifierb-f1d6fab8",
+    "reviewer": "review-416f734c"
+   },
+   "bundle": "2027-01-01-210102-batch",
+   "bundle_hashes": {
+    "scout": "8430a72b9168f2ddfd0219f20a40f8496c2a07d5f99313ae89bd8680a2678f1d",
+    "verifier-a": "0cb5a2189c172200c2a393621b1cdf0d073e33cea0753877eb25613e8cabf7a1",
+    "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
+    "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
+   }
   }
  ]
 }
