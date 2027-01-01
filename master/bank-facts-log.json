@@ -70923,6 +70923,174 @@
     "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
     "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
    }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://cuttackccb.bank.in/about myself (the packet apex cuttackccb.bank.in): 'The Cuttack Central Co-operative Bank Ltd., Cuttack was carved out of merger of four rest-while nucleus Banks ... and incorporated under Orissa Cooperative Societies Act on 22nd. Sept, 1956.' The Contact page repeats 'Cuttack Central Co-Operative Bank Ltd Head Office, Nimchouri, Cuttack- 753002'. DICGC renders the same entity as 'Cuttack Central Co-Op. Bank Ltd.' (abbreviation only, no conflict). Both verifiers confirm with identity_ok true; no reject. Identity tied to the packet apex and name.",
+   "value": "Cuttack Central Co-operative Bank Ltd.",
+   "requested_value": "Cuttack Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of /about gives 'incorporated under Orissa Cooperative Societies Act on 22nd. Sept, 1956', and /history gives 'Cuttack Central Co-operative Bank Ltd. came into existence on 22nd Sept. 1956 with merger of [four] Cooperative Banks ... Commenced formal Banking from 5th Oct. 1956'. Two official pages of this bank agree on the incorporation date; 5 Oct 1956 is only the commencement of banking business and does not conflict. Both verifiers confirm.",
+   "value": "1956-09-22",
+   "requested_value": "1956-09-22",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /contact: 'Cuttack Central Co-Operative Bank Ltd Head Office, Nimchouri, Cuttack- 753002'; state Odisha follows from /about ('incorporated under Orissa Cooperative Societies Act', area of operation Cuttack, Kendrapara, Jagatsinghpur and Jajpur districts) and the footer contact block 'Nimchouri, Cuttack - 753 002'. City+state shape matches the schema help. Both verifiers confirm.",
+   "value": "Cuttack, Odisha",
+   "requested_value": "Cuttack, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about and /history: the bank was constituted as a society 'incorporated under Orissa Cooperative Societies Act on 22nd. Sept, 1956', with 468 affiliated PACS and nominal/co-operative shareholding; no government-majority, private or foreign control indicated. Enum value 'cooperative' is directly supported. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about: 'incorporated under Orissa Cooperative Societies Act on 22nd. Sept, 1956', and the same fetched pages carry a footer/Important Links entry 'RCS, ODISHA' (the state Registrar of Co-operative Societies, Odisha, which administers that Act). The authority name is a derivation from the statute named by the bank, not a verbatim sentence, but it is unambiguous and both verifiers independently confirm the same string with identity_ok true; no reject. Accepted at the weaker evidentiary footing this derivation implies.",
+   "value": "Registrar of Co-operative Societies, Odisha",
+   "requested_value": "Registrar of Co-operative Societies, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks myself: the page states 'updated as on December 21, 2026' (linked workbook 21.12.2026-updated-list-of-active-insured-banks.xlsx) and lists 'Cuttack Central Co-Op. Bank Ltd.' in the insured-banks list. The bank's own /history page adds 'All deposits are covered under DICGC of India upto Rs.5.00 Lakhs.' Both verifiers confirm. Note the list also contains a different Cuttack namesake ('Urban Co-Operative Bank Ltd., Cuttack,,Cuttack,Odisha'); the entry relied on is the Cuttack Central Co-Op. Bank Ltd. row, which matches this bank's name and districts.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
+  },
+  {
+   "at": "2027-01-01T23:12:01.000197+00:00",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://odishascb.bank.in/chief_executive_officers.php myself: row 9 reads 'Sri Ananta Kumar Samal General Manager Cuttack CCB ceo@cuttackccb.co.in' — the CEO mail ID on the bank's own domain ties the roster row to this bank, and the page carries 'copyright 2026'. I also checked the bank's own https://cuttackccb.bank.in/ceo: it is a historical incumbency chart (site copyright 2021) that ends at entry 48 'SRI ASHOK KUMAR DASH, DGM, OSCB 13.08.2020'; it predates the current roster and is stale rather than a live contrary statement, so it does not overturn the current OSCB list. Both verifiers confirm (each flagged the same staleness caveat), neither rejects. Office-holder name only, no other personal detail. Currency should be re-checked at the 365-day TTL.",
+   "value": "Ananta Kumar Samal",
+   "requested_value": "Ananta Kumar Samal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-477ec70a",
+    "verifier_a": "verifiera-0c209835",
+    "verifier_b": "verifierb-be538457",
+    "reviewer": "review-4bfc80a6"
+   },
+   "bundle": "2027-01-01-230102-batch",
+   "bundle_hashes": {
+    "scout": "02cd47720937f91c886e23ddacda33deb7e0f1ca1ef07cbc4a272b3e47897264",
+    "verifier-a": "dd6940c52eaa19c35e84b165405e53903d6efdfbc7f7cad901715410b787856f",
+    "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
+    "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
+   }
   }
  ]
 }
