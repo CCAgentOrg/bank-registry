@@ -57651,6 +57651,174 @@
     "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
     "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
    }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the packet apex shikshak.bank.in and registrant alias 'SHIKSHAK SAHAKARI BANK LTD'. I fetched https://shikshak.bank.in/ myself; the site title and body carry 'Shikshak Sahakari Bank Ltd.' verbatim ('Shikshak Sahakari Bank Ltd. was established in the year 1979...'), and the DICGC active-insured-banks list (21.12.2026, UCBs sheet) carries the same name. Namesake Prathamik/Prathmik Shikshak banks (Kolhapur, Satara) and Amravati Zilla Parishad Shikshak Sahakari Bank are separate entries and were excluded. Both verifiers confirmed; no rejects.",
+   "value": "Shikshak Sahakari Bank Ltd.",
+   "requested_value": "Shikshak Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://shikshak.bank.in/contact/ myself: 'Head Office Address: Gandhisagar Lake, Mahal Nagpur – 440 018', matching the footer address on the site and the packet apex. State Maharashtra is supported by the site's reference to the Maharashtra Co-operative Societies Act 1960 and its Vidarbha area of operation (Nagpur, Chandrapur, Wardha, Yavatmal, Bhandara, Gadchiroli). Both verifiers confirmed; no rejects.",
+   "value": "Nagpur, Maharashtra",
+   "requested_value": "Nagpur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://shikshak.bank.in/history myself: 'Shikshak Sahakari Bank Ltd. was established in the year 1979 ... However, it saw its realisation in January 1979.' No exact day is published, so the YYYY date_year shape is correct. Both verifiers confirmed; no rejects.",
+   "value": "1979",
+   "requested_value": "1979",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://shikshak.bank.in/about/ myself; it states the bank operates under the Maharashtra Co-operative Societies Act, 1960 (नफा रकमेच्या वाटपाचे प्रमाण महाराष्ट्र सहकारी संस्था अधिनियम १९६० मधील तरतुदीनुसार...) and refers to सभासद (members), and the bank appears in the UCBs sheet of the DICGC active-insured-banks list (21.12.2026), which I opened directly. Matches packet category ucb-s. Both verifiers confirmed; no rejects.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://shikshak.bank.in/services/ myself: 'Shri Alpeshkumar D. Joshi Chief Executive officer' in the management listing, and https://shikshak.bank.in/contact/ lists 'Mr. Alpeshkumar D Joshi, Position: Chief Executive Officer' as grievance officer. Site is current (2026 notices, Annual Report 2026). Office-holder only, within scope. Both verifiers confirmed; no rejects.",
+   "value": "Alpeshkumar D. Joshi",
+   "requested_value": "Alpeshkumar D. Joshi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I downloaded the DICGC 'List of Active Insured Banks' (updated 21.12.2026) from dicgc.org.in and confirmed the entry 'SHIKSHAK SAHAKARI BANK LTD.,' in the UCBs sheet alongside Maharashtra co-operative banks; the site's History page also states scheduled status was conferred 22 May 1999. Both verifiers confirmed; no rejects.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
+  },
+  {
+   "at": "2027-01-01T06:41:14.783164+00:00",
+   "bank_id": "shikshak-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://shikshak.bank.in/about/ (governed by the Maharashtra Co-operative Societies Act, 1960) and /history ('Govt. of Maharashtra's Dept. of Cooperation') myself; under that Act the registering authority for a Maharashtra co-operative society is the Registrar of Co-operative Societies, Maharashtra State, and the bank is placed in the Maharashtra section of the DICGC list. Both verifiers confirmed the same value and explicitly noted the office name is derived from the statute rather than printed verbatim; no rejects, and the bundle is consistent with existing Maharashtra bank-facts records using this same convention.",
+   "value": "Registrar of Co-operative Societies, Maharashtra State",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-273286fb",
+    "verifier_a": "verifiera-709bc46f",
+    "verifier_b": "verifierb-271c0337",
+    "reviewer": "review-f346d821"
+   },
+   "bundle": "2027-01-01-063411-batch",
+   "bundle_hashes": {
+    "scout": "ea7abfca84fa2c7c63440b76b80edd7c9cdbc6addcbe8e02239a370abdd08143",
+    "verifier-a": "d2b3e9dc7d1c353d951be4fda57afc4d17d2de094ce7ee4e703e613c8278ddbc",
+    "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
+    "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
+   }
   }
  ]
 }
