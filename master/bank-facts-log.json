@@ -56899,6 +56899,174 @@
     "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
     "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
    }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks (200 OK, page text: 'updated as on December 21, 2026') and the row 'Sangli Urban Co-Operative Bank Ltd.,,Sangli,Maharashtra' is present, distinct from namesakes 'Sangli Sahakari Bank Ltd.,Mumbai' and 'Sangli District Central Co-Op Bank Ltd.' that sit next to it. Identity tied by name, Sangli/Maharashtra location, apex sangliurban.bank.in and IFSC prefix SUCX. Both verifiers confirm; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.sangliurban.bank.in/about-bank directly: 'Sangli Urban Co-op. Bank Ltd. was originally registered under the sangli State Co-operative Societies Act in 1935.' No day/month is published on the bank's own page, so the YYYY form required by the schema is correct; secondary leads quoted different dates (1935-11-03 vs 04-11-1935), which confirms year-only precision. Both verifiers confirm the same value.",
+   "value": "1935",
+   "requested_value": "1935",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.sangliurban.bank.in/about-bank: contact block reads '404, Khanbhag, Sangli - 416416 Maharashtra, India'; DICGC insured-banks list (fetched) gives 'Sangli,Maharashtra'. Both verifiers confirm; same head-office address is the site-wide footer of the pages I inspected.",
+   "value": "Sangli, Maharashtra",
+   "requested_value": "Sangli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-bank page: title and footer render 'Sangli Urban Co-operative Bank Ltd.'; DICGC list (fetched) gives 'Sangli Urban Co-Operative Bank Ltd.' (casing only difference). Header shorthand 'Sangli Urban Co-op Bank LTD.' is trading text, not the legal form. Both verifiers confirm.",
+   "value": "Sangli Urban Co-operative Bank Ltd.",
+   "requested_value": "Sangli Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.sangliurban.bank.in/board-of-directors directly: the board listing ends with 'SHRI ULHAS V. NAYAK Chief Executive Officer' and no Managing Director is listed (chairman is CA Shri Shripad D. Khire). A CEO is an in-scope office-holder under the field definition. Both verifiers confirm the identical name.",
+   "value": "Ulhas V. Nayak",
+   "requested_value": "Ulhas V. Nayak",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-bank page: bank registered under the Sangli State Co-operative Societies Act and 'promoted ... to start a co-operative banking institution'; page reports shareholder membership (66,619 shareholders in 2025). A registered co-operative bank owned by its members; enum value 'cooperative'. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:53.030222+00:00",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifier-a and verifier-b abstained, and my own fetch of https://www.sangliurban.bank.in/about-bank names only the historical registering law ('registered under the sangli State Co-operative Societies Act in 1935' — a princely-state registrar), not the 'Registrar of Co-operative Societies, Maharashtra'. DICGC gives only the state location. The claimed current registrar is an inference no inspected source states, so the exact value is unsupported; hold for a fresh bundle that fetches a registrar/primary register source.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-81502864",
+    "verifier_a": "verifiera-0a86e54b",
+    "verifier_b": "verifierb-46ab7ed7",
+    "reviewer": "review-96dd0f5e"
+   },
+   "bundle": "2027-01-01-062116-batch",
+   "bundle_hashes": {
+    "scout": "d4d2b1637b13182ffb73affb4edc4760e915b439aec1ce869c41b692a3c0f506",
+    "verifier-a": "f7f81be32c2a3dae847689ab3d64cac077207eff5d9f7cc7b0292305308f0725",
+    "verifier-b": "737b63b36a540e8ef179ce8cde99c2b5be041cd03a78052d12bbf1100faa2894",
+    "review": "cf6e3e8d5dad6f26cea81aff1be530b103b4513dae1cc4a82b95e0b6db02cc81"
+   }
   }
  ]
 }
