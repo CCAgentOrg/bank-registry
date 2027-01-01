@@ -51223,6 +51223,174 @@
     "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
     "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
    }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: page carries 'This List has been updated as on December 21, 2026' and lists 'Jhansi District Co-Operative Bank Ltd.,' in the J block; the only other Jhansi entry is the separate Rani Laxmibai Urban Co-Operative Bk. [Jhansi]. 'Jhansi District Co-Operative Bank' is the English rendering of the bank's Hindi name (झाँसी जिला सहकारी बैंक लिमिटेड) tied to the same district. Both verifiers confirm. Minor note: Verifier B's second quote ('निक्षेप बीमा...') was not present on about.html when I fetched it; the primary DICGC register alone carries the claim. No reject; identity tied by apex zsbjhansi.bank.in, IFSC prefix ZSJX and Civil Lines, Jhansi address.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "On https://www.zsbjhansi.bank.in/about.html I read verbatim: 'झाँसी जिला सहकारी बैंक लिमिटेड, झाँसी को वर्ष 1970 में स्थापित किया गया था।' — year only, no exact date published, matching the Scout value. Both verifiers confirm the same page. The 28 Jun 1985 date in NCDC/National Cooperative Database records is a registration date, not an establishment year, and the LEI 1932 GST-derived date is not used; recorded as a caveat in notes rather than a contradiction of the bank's own statement.",
+   "value": "1970",
+   "requested_value": "1970",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.zsbjhansi.bank.in/about.html: 'यह बैंक झाँसी, उत्तर प्रदेश (भारत) में स्थित हेड ऑफिस के माध्यम से सेवा में है' and footer address 'झाँसी जिला सहकारी बैंक लिमिटेड, 156/1, सिविल लाइन, झाँसी, उत्तर प्रदेश-284001 भारत'. Both verifiers confirm; same address underlies the packet IFSC/apex anchors. No reject or abstain.",
+   "value": "Jhansi, Uttar Pradesh",
+   "requested_value": "Jhansi, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.zsbjhansi.bank.in/m-passbook-privacy-policy.html: 'Bank refers to ZILA SAHKARI BANK LTD.JHANSI.' and about.html Hindi name 'झाँसी जिला सहकारी बैंक लिमिटेड, झाँसी'; the packet alias 'ZILA SAHKARI BANK LIMITED JHANSI' matches. Value is the Scout's normalised spacing/punctuation of the bank's own English rendering; both verifiers confirm the same value. The privacy page's citation of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 is boilerplate inapplicable to a co-operative and is not relied on.",
+   "value": "Zila Sahakari Bank Ltd., Jhansi",
+   "requested_value": "Zila Sahakari Bank Ltd., Jhansi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts on the current incumbent. NAFSCOB Directory 2025-2026 (Apr 2026) lists 'SHRI SUMANVEER SINGH CHIEF EXECUTIVE OFFICER' (both verifiers saw the same entry), but Verifier B abstained on currency grounds: the same NAFSCOB entry for Jhansi DCCB appears unchanged since 2018, and the National Cooperative Database UP DCCB row lists KULDEEP SINGH as contact person. I fetched https://www.patrika.com/etawah-news/district-cooperative-bank-102-crore-scam-etawah-and-jhansi-ceo-suspended-19099864 (2024-10-26) myself: it names Kuldeep Singh as Jhansi DCCB's Secretary/CEO (suspended; former role) under the Commissioner & Registrar, Cooperatives letter, which is direct contrary evidence to the directory's currency. Scout itself flagged 'current incumbent should be confirmed before acceptance'. Only one verifier confirms and there is a credible conflicting source, so this needs a fresh bundle/human check; value not published.",
+   "value": null,
+   "requested_value": "Sumanveer Singh",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb; the bank's own pages name it 'झाँसी जिला सहकारी बैंक लिमिटेड' (co-operative bank) and the privacy policy refers to 'Co-Operative Bank' accounts, and NAFSCOB lists it under 'DISTRICT CENTRAL COOPERATIVE BANKS — UTTAR PRADESH' entry 48. Both verifiers confirm; identity tied by apex/IFSC/address. No reject or abstain.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
+  },
+  {
+   "at": "2027-01-01T01:09:53.857763+00:00",
+   "bank_id": "zila-sahakari-bank-jhansi",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Patrika report (2024-10-26): 'आयुक्त एवं निबंधक सहकारिता बी एन सिंह ने अपने पत्र में बताया है ... उत्तर प्रदेश सहकारी समिति अधिनियम 1965 की सुसंगत धाराओं में कार्रवाई करने को कहा गया' — the Commissioner & Registrar, Co-operative Societies (UP) is the statutory authority acting on this bank, and NCDC/National Cooperative Database record the bank's registration in Uttar Pradesh, district Jhansi (date 28 Jun 1985, address 156/1 Civil Line Jhansi). Both verifiers confirm the same value. Caveat: no registration certificate was fetched and Scout cited a non-official staging NCDC mirror (ncdc-stqc.php-staging.com), which Verifier B also declined to use; the authority itself is independently corroborated by the Patrika report and the state registration record.",
+   "value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f52764ad",
+    "verifier_a": "verifiera-d263c8e8",
+    "verifier_b": "verifierb-a009ed43",
+    "reviewer": "review-190064df"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4b34ddebea7e492fa87ab3f251391efd3ba22f896569acca72e5012d9d713642",
+    "verifier-a": "4eaf538db350e25ba784061d391fe4287d68d2f43e77ab66209927bb7289b1fd",
+    "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
+    "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
+   }
   }
  ]
 }
