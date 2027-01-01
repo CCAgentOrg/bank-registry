@@ -54627,6 +54627,198 @@
     "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
     "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
    }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of DICGC List of Insured Banks contains the exact entry 'Dombivli Nagari Sahakari Bank Ltd.,,Mumbai,Maharashtra' in the active insured-banks listing (DICGC gives city as Mumbai; the bank's registered office is Dombivli, Thane). Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched dns.bank.in/about-us (packet apex, matches IFSC prefix DNSB) states the bank came into existence 'on 6th September, 1970'. Both verifiers confirmed the same date, Verifier B also on /about-us/our-history.",
+   "value": "1970-09-06",
+   "requested_value": "1970-09-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "dns.bank.in/contact-us gives Registered Office at Sonarpada, Dombivli (East) - 421204, Dist: Thane | State: Maharashtra; bye-law 2 of the fetched bye-laws PDF places the registered office in Thane District, Dombivli (East), Maharashtra. Both verifiers confirmed.",
+   "value": "Dombivli, Thane, Maharashtra",
+   "requested_value": "Dombivli, Thane, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bye-law No. 1 on the fetched dns.bank.in bye-laws PDF (W.E.F. 02 July 2026) states 'The Bank shall be called Dombivli Nagari Sahakari Bank Ltd. (Multi State Scheduled Co operative Bank), registered under MSCS Act 2002'. Both verifiers confirmed.",
+   "value": "Dombivli Nagari Sahakari Bank Ltd.",
+   "requested_value": "Dombivli Nagari Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched dns.bank.in/about-us/board-of-directors lists 'MD & CEO Mr. Vishram Dixit (B.Com., CAIIB, MBA and IICA (ID))'. Both verifiers confirmed.",
+   "value": "Vishram Dixit",
+   "requested_value": "Vishram Dixit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bye-laws PDF (fetched) registers the bank as a multi-state scheduled co-operative bank under the MSCS Act 2002; packet category ucb-s. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bye-laws PDF defines ''Central Registrar' means the Central Registrar of Co-operative Societies appointed under the provisions of the Multi State Co-operative Societies Act, 2002' and bye-law 1 registers the bank under MSCS Act 2002. Both verifiers confirmed.",
+   "value": "Central Registrar of Co-operative Societies (Multi-State Co-operative Societies Act, 2002)",
+   "requested_value": "Central Registrar of Co-operative Societies (Multi-State Co-operative Societies Act, 2002)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:32:46.003064+00:00",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bye-law No. 1 of the fetched bye-laws PDF states 'Registration No. of Bank is MSCS/CR/1275/2017'. Both verifiers confirmed the identical number.",
+   "value": "MSCS/CR/1275/2017",
+   "requested_value": "MSCS/CR/1275/2017",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d1ecef4d",
+    "verifier_a": "verifiera-87c5f57d",
+    "verifier_b": "verifierb-6b9a0379",
+    "reviewer": "review-433b1f50"
+   },
+   "bundle": "2027-01-01-032347-batch",
+   "bundle_hashes": {
+    "scout": "e434d17b154a9cd537ff0e0f2f7d3dc93cf62fc384bd69c488234a311d9f635b",
+    "verifier-a": "980552c9b67b34833b6b6f43267a6a67b40a6444450145bd89cc0df7c36afc7a",
+    "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
+    "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
+   }
   }
  ]
 }
