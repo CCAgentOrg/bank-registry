@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "runs": [
   {
    "run_at": "2026-12-30T05:45:09+00:00",
@@ -332,6 +332,59 @@
     }
    ],
    "notes": "Intraday outage watch 1631 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2026-12-31 1631: verified DCB Bank's 31 Dec exchange filing (new bank-confirmed cyber security incident) and the ICICI Bank official statement denying a cyber breach (update to existing entry). BoI, BoM and Jio Payments Bank leads were repeat coverage of entries already current through 31 Dec."
+  },
+  {
+   "run_at": "2027-01-01T01:33:21+00:00",
+   "as_of": "2027-01-01",
+   "batch_sha256": "d19faa8a0d7fa5458925502150ec4e005b20bc7fa15c6e530317f083341f6e82",
+   "added": [],
+   "updated": [
+    {
+     "id": "icici-imobile-outage-2026-12-31",
+     "fields": [
+      "claim",
+      "verdict"
+     ],
+     "status_before": "under-verification",
+     "status_after": "under-verification",
+     "sources_added": [
+      "https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html",
+      "https://www.goodreturns.in/news/icici-bank-outage-due-to-cyber-attack-unable-to-access-imobile-app-net-banking-icici-latest-update-1557455.html"
+     ],
+     "reason": "New development: Business Standard (direct fetch, headline 'ICICI Bank restores digital banking services after technical disruption') reports retail and corporate net banking restored and adds the salary-payout impact on 31 Dec; Goodreturns reports the bank's ~22:49 IST X update that Corporate and Retail Net Banking platforms were fully functional. Claim and verdict updated to record restoration; status/level unchanged (root cause and the DDoS error screen remain unexplained)."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "Bank of India Rs 5.22 crore (headlined \"Rs 522 crore\"/\"Rs 5.22 crore\") cyber fraud — Howl.Link, Thekanal",
+     "reason": "Already in the ledger as boi-universal-app-2026-12-24 (bank-confirmed, updated 31 Dec 2026, with the MFA-bypass and 67-account/Rs 5.22 crore police complaint); these are repeats with no new development."
+    },
+    {
+     "title": "Possible international links emerge in Rs 92.54-crore Bank of Maharashtra cyber fraud — Deccan Herald, Rediff, PTI",
+     "reason": "Same 31 Dec Pune Police briefing (10 arrests, 19 accounts routing ~Rs 55 crore, suspect IPs traced via international companies, Rs 23 crore frozen) already recorded in bom-disclosure-2026-12-19 (updated 31 Dec 2026); no new development."
+    },
+    {
+     "title": "DCB Bank detects cyber security incident, no impact on customer accounts — Economic Times, bfsi.economictimes, Sahyadri Startups",
+     "reason": "Repeat coverage of the 31 Dec SEBI LODR filing already filed as dcb-cyber-security-incident-2026-12-31 (bank-confirmed, L4); no new evidence or development."
+    },
+    {
+     "title": "अब आईसीआईसीआई बैंक पर साइबर हमला! — Naya India; ICICI बैंक iMobile ठप, साइबर अटैक की खबरों को नकारा — divyakirti.com",
+     "reason": "Speculative coverage built on the customer-visible 'DDOS Attack Detected' error screen from the 31 Dec ICICI outage; the bank denies a cyber breach and both pieces report nothing beyond what is already recorded in icici-imobile-outage-2026-12-31."
+    },
+    {
+     "title": "मेबैंक ने साइबर हमले से प्रभावित ग्राहकों का धन लौटाया — IDNFinancials",
+     "reason": "Indonesian outlet reporting a refund after a cyber attack at 'Mebank'; no Indian entity, customers or regulator action — fails the India-nexus rule."
+    },
+    {
+     "title": "New RBI rules from Jan 1: Cyber fraud compensation up to Rs 25,000 — Moneycontrol; New Rules: 1 January 2027 — bhaskarhindi.com",
+     "reason": "Policy/consumer explainers on new RBI rules taking effect 1 Jan 2027, not a bank incident or outage."
+    },
+    {
+     "title": "बैंकिंग सिस्टम पर बढ़ते साइबर हमले — Business Remedies",
+     "reason": "General commentary on rising cyber attacks on banking systems; names no bank and reports no specific verified incident."
+    }
+   ],
+   "notes": "Intraday outage watch 0132 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-01 01:32Z (18 items, 14 bank-matched, 4 banks): all matched items were repeat coverage of 31 Dec entries already in the ledger (ICICI outage, DCB filing, BoI Rs 5.22 cr MFA-bypass, BoM Rs 92.54 cr). One genuine new development found: ICICI Bank restored retail and corporate net banking late on 31 Dec (Business Standard headline + Goodreturns citing the bank's ~22:49 IST X update), so icici-imobile-outage-2026-12-31 gets an update with new sources; status unchanged (under-verification, L4) since root cause and the customer-visible DDoS error screen remain unexplained. No new cyber-linked outage or incident cleared the bar."
   }
  ]
 }
