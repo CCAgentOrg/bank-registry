@@ -65299,6 +65299,202 @@
     "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
     "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
    }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dicgc.org.in/insured-banks directly; page states 'This List has been updated as on December 21, 2026' and lists exactly one Bally entry: 'Bally Co-Operative Bank Ltd.,Howrah,West Bengal', matching packet name, IFSC prefix BALB and West Bengal location. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-bank register (fetched) gives 'Bally Co-Operative Bank Ltd.,Howrah,West Bengal'; bank site ballycbl.com (fetched) self-identifies as Bally Co-operative/Cooperative Bank Ltd.; difference is only capitalisation of 'Co-Operative'. Both verifiers confirmed.",
+   "value": "Bally Co-operative Bank Ltd.",
+   "requested_value": "Bally Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage shows 'Regn. No. 8 Dt. 03.10.1925' and the founding meeting on Sunday the 2nd August 1925; year-only value is correctly justified since two 1925 dates are published. Both verifiers confirmed.",
+   "value": "1925",
+   "requested_value": "1925",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage history states the society was registered as 'Bally Co-operative Credit Society Ltd.' before becoming Bally Co-operative Bank Ltd. on the RBI licence in 2002. Both verifiers confirmed.",
+   "value": [
+    "Bally Co-operative Credit Society Ltd"
+   ],
+   "requested_value": [
+    "Bally Co-operative Credit Society Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC register entry places the head office at Howrah, West Bengal; fetched ballycbl.com contact page gives '396 G.T.Road, Bally, Howrah-711201, W.B'. Both verifiers confirmed.",
+   "value": "Howrah, West Bengal",
+   "requested_value": "Howrah, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage describes a society registered under the Co-operative Societies Act 11 of 1925 with member shareholders and elected Board; DICGC lists it among insured co-operative banks. Packet category is ucb-o. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage states 'Regn. No. 8 Dt. 03.10.1925' and 'registered under the Co-operative society Act 11 of 1925, having registration no.8'. Both verifiers confirmed.",
+   "value": "8",
+   "requested_value": "8",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
+  },
+  {
+   "at": "2027-01-01T15:33:33.065395+00:00",
+   "bank_id": "bally-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Exact value 'Registrar of Co-operative Societies, West Bengal' is an inference from the bank's West Bengal location and the generic statute reference; no fetched source names the registering authority. Verifier B abstained, Verifier A confirmed only by the same jurisdictional derivation, and the West Bengal registrar pages were unreachable in both runs. Hold for a fresh bundle with a direct registrar listing.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-fad4986e",
+    "verifier_a": "verifiera-5aca56e4",
+    "verifier_b": "verifierb-4fb4f657",
+    "reviewer": "review-1b2067d1"
+   },
+   "bundle": "2027-01-01-152529-batch",
+   "bundle_hashes": {
+    "scout": "aa55767d3b34b9323d5b28397ff678206b5effa8521568744cda7f0490908311",
+    "verifier-a": "9fa27c7b316420970e7c42e2fbdb42598c44e721979d4016a373a976a0b6ed8f",
+    "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
+    "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
+   }
   }
  ]
 }
