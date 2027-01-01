@@ -65495,6 +65495,150 @@
     "verifier-b": "ec0319860282aec577e21bfe1b420c8de6e1b7816a849347d88dd4c8dce206cc",
     "review": "a12200eddbae2e36823e1e98be3b916f2bf32db0db8a682e53ee7ab702225b58"
    }
+  },
+  {
+   "at": "2027-01-01T15:36:03.664989+00:00",
+   "bank_id": "balasinor-nagarik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.dicgc.org.in/insured-banks directly: page states list 'updated as on December 21, 2026' and contains the entry 'Balasinor Nagarik Sahakari Bank Ltd,Balasinor,Gujarat'. Identity tied by name and Gujarat/Balasinor locality.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18090ef7",
+    "verifier_a": "verifiera-3f9aa25d",
+    "verifier_b": "verifierb-0b7fb3ce",
+    "reviewer": "review-337f82b3"
+   },
+   "bundle": "2027-01-01-151635-batch",
+   "bundle_hashes": {
+    "scout": "e7f792fcbbee12a83b525eddb276df23bdb34636fcf1900ac697b212df88de5a",
+    "verifier-a": "fd20d0be20945c934143f74095ee31f3e0b6a128faaf5f89af207f901a91e2e1",
+    "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
+    "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:03.664989+00:00",
+   "bank_id": "balasinor-nagarik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched GLEIF LEI 3358007OKRR5QI3IQG02 directly: legal name BALASINOR NAGARIK SAHAKARI BANK LTD, creationDate 1968-07-14T18:30:00Z (1968-07-15 IST), Sahkar Bhavan, Balasinor, Mahisagar IN-GJ 388255. Scout conservatively claims only the year, which the record supports.",
+   "value": "1968",
+   "requested_value": "1968",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18090ef7",
+    "verifier_a": "verifiera-3f9aa25d",
+    "verifier_b": "verifierb-0b7fb3ce",
+    "reviewer": "review-337f82b3"
+   },
+   "bundle": "2027-01-01-151635-batch",
+   "bundle_hashes": {
+    "scout": "e7f792fcbbee12a83b525eddb276df23bdb34636fcf1900ac697b212df88de5a",
+    "verifier-a": "fd20d0be20945c934143f74095ee31f3e0b6a128faaf5f89af207f901a91e2e1",
+    "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
+    "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:03.664989+00:00",
+   "bank_id": "balasinor-nagarik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched DICGC list ('Balasinor Nagarik Sahakari Bank Ltd,Balasinor,Gujarat') and GLEIF LEI record (address BALASINOR, city MAHISAGAR, region IN-GJ, PIN 388255) directly; both support Balasinor, Gujarat.",
+   "value": "Balasinor, Gujarat",
+   "requested_value": "Balasinor, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18090ef7",
+    "verifier_a": "verifiera-3f9aa25d",
+    "verifier_b": "verifierb-0b7fb3ce",
+    "reviewer": "review-337f82b3"
+   },
+   "bundle": "2027-01-01-151635-batch",
+   "bundle_hashes": {
+    "scout": "e7f792fcbbee12a83b525eddb276df23bdb34636fcf1900ac697b212df88de5a",
+    "verifier-a": "fd20d0be20945c934143f74095ee31f3e0b6a128faaf5f89af207f901a91e2e1",
+    "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
+    "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:03.664989+00:00",
+   "bank_id": "balasinor-nagarik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched DICGC list containing 'Balasinor Nagarik Sahakari Bank Ltd' and GLEIF LEI legalName 'BALASINOR NAGARIK SAHAKARI BANK LTD'; title-case form is a normalisation of the same name. RBI list spelling 'Balsinor' is a variant for the same entity (same address/PIN).",
+   "value": "Balasinor Nagarik Sahakari Bank Ltd",
+   "requested_value": "Balasinor Nagarik Sahakari Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18090ef7",
+    "verifier_a": "verifiera-3f9aa25d",
+    "verifier_b": "verifierb-0b7fb3ce",
+    "reviewer": "review-337f82b3"
+   },
+   "bundle": "2027-01-01-151635-batch",
+   "bundle_hashes": {
+    "scout": "e7f792fcbbee12a83b525eddb276df23bdb34636fcf1900ac697b212df88de5a",
+    "verifier-a": "fd20d0be20945c934143f74095ee31f3e0b6a128faaf5f89af207f901a91e2e1",
+    "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
+    "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:03.664989+00:00",
+   "bank_id": "balasinor-nagarik-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://panchmahalsamachar.com/balasinor-nagarik-sahakari-benk/ directly (datePublished 2026-06-09): report of the bank's 58th AGM at Sahakar Bhavan, Balasinor states 'મેનેજિંગ ડિરેક્ટર તરીકે કાન્તીભાઇ પી. પટેલની સર્વાનુમતે વરણી' (Kantibhai P. Patel unanimously chosen Managing Director). Identity tied by bank name and Balasinor venue; within 365-day TTL; no later change found. Bank's own site is geo-blocked (Sucuri GEO02).",
+   "value": "Kantibhai P. Patel",
+   "requested_value": "Kantibhai P. Patel",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18090ef7",
+    "verifier_a": "verifiera-3f9aa25d",
+    "verifier_b": "verifierb-0b7fb3ce",
+    "reviewer": "review-337f82b3"
+   },
+   "bundle": "2027-01-01-151635-batch",
+   "bundle_hashes": {
+    "scout": "e7f792fcbbee12a83b525eddb276df23bdb34636fcf1900ac697b212df88de5a",
+    "verifier-a": "fd20d0be20945c934143f74095ee31f3e0b6a128faaf5f89af207f901a91e2e1",
+    "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
+    "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
+   }
+  },
+  {
+   "at": "2027-01-01T15:36:03.664989+00:00",
+   "bank_id": "balasinor-nagarik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm via RBI List of Non-Scheduled Urban Co-operative Banks (as on 30 Sep 2026, Sr. 6, RO AHMEDABAD). My own DICGC fetch shows the bank listed among co-operative banks alongside Balageria Central Co-Operative Bank and Balasore Co-Operative Urban Bank; GLEIF record shows no parent entity. Cooperative ownership supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-18090ef7",
+    "verifier_a": "verifiera-3f9aa25d",
+    "verifier_b": "verifierb-0b7fb3ce",
+    "reviewer": "review-337f82b3"
+   },
+   "bundle": "2027-01-01-151635-batch",
+   "bundle_hashes": {
+    "scout": "e7f792fcbbee12a83b525eddb276df23bdb34636fcf1900ac697b212df88de5a",
+    "verifier-a": "fd20d0be20945c934143f74095ee31f3e0b6a128faaf5f89af207f901a91e2e1",
+    "verifier-b": "dd9db1871fbd8b5ee1f2783f4396046da9d8cb675d634df2436acaacf4b2d390",
+    "review": "e6945aab9c408a50637837cc619e76f94c2f1e266bdb3a0910b64ffe404d1b38"
+   }
   }
  ]
 }
