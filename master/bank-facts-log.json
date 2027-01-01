@@ -57819,6 +57819,150 @@
     "verifier-b": "fa5485c07d2c7e7dfaa66318c4d7b7e843684a9e4b2a427f88608f2e0d04bd60",
     "review": "387933f8fbec4883f3d1713f3c41f2e9b117932862d8a29789357776e4a79500"
    }
+  },
+  {
+   "at": "2027-01-01T07:05:41.373941+00:00",
+   "bank_id": "surat-people-s-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I inspected the source directly: DICGC's live List of Insured Banks page (links the 21.12.2026 updated list of active insured banks) carries the entry 'Surat People S Co-Operative Bank Ltd,Navapura,Gujarat', separated from the three other Surat-named UCBs (Surat District, Surat Mercantile, Surat National) on the same list; the bank's own /pages/dicgc/ page states deposits 'are insured up to Rs. 5,00,000 (5 lakh) under the Deposit Insurance and Credit Guarantee Corporation (DICGC)'. Identity tied via apex spcbl.bank.in, IFSC prefix SPCB and the Surat address.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f735cbf",
+    "verifier_a": "verifiera-d4ae0d0c",
+    "verifier_b": "verifierb-4c6ad078",
+    "reviewer": "review-8d2bb30f"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "747dff764e667b68fa30bbb63fe4e95874f9c7b70d27f0ca508816a531f2cf86",
+    "verifier-a": "8fb4863ce43b88a008ac3d6f240e54f73d91e2e4e9a150bef5d191d0cb5dc3bf",
+    "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
+    "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
+   }
+  },
+  {
+   "at": "2027-01-01T07:05:41.373941+00:00",
+   "bank_id": "surat-people-s-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched https://spcbl.bank.in/pages/bank-history/ and the homepage myself and read the verbatim history text: the bank 'was established in 1922 at Surat. Bank was registered on 10th March 1922 and started functioning from 21st April 1922'. Exact registration date 10 March 1922 is published, justifying the YYYY-MM-DD form; no conflicting date found.",
+   "value": "1922-03-10",
+   "requested_value": "1922-03-10",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f735cbf",
+    "verifier_a": "verifiera-d4ae0d0c",
+    "verifier_b": "verifierb-4c6ad078",
+    "reviewer": "review-8d2bb30f"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "747dff764e667b68fa30bbb63fe4e95874f9c7b70d27f0ca508816a531f2cf86",
+    "verifier-a": "8fb4863ce43b88a008ac3d6f240e54f73d91e2e4e9a150bef5d191d0cb5dc3bf",
+    "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
+    "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
+   }
+  },
+  {
+   "at": "2027-01-01T07:05:41.373941+00:00",
+   "bank_id": "surat-people-s-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetch of spcbl.bank.in shows the footer block 'Registered & Central Office, Vasudhara Bhavan, Timaliawad, Nanpura, Surat-395001, Gujarat, India' with GST 24AAAAT2885P2ZW, consistent with the packet's SPCB IFSC prefix and apex.",
+   "value": "Surat, Gujarat",
+   "requested_value": "Surat, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f735cbf",
+    "verifier_a": "verifiera-d4ae0d0c",
+    "verifier_b": "verifierb-4c6ad078",
+    "reviewer": "review-8d2bb30f"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "747dff764e667b68fa30bbb63fe4e95874f9c7b70d27f0ca508816a531f2cf86",
+    "verifier-a": "8fb4863ce43b88a008ac3d6f240e54f73d91e2e4e9a150bef5d191d0cb5dc3bf",
+    "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
+    "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
+   }
+  },
+  {
+   "at": "2027-01-01T07:05:41.373941+00:00",
+   "bank_id": "surat-people-s-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the bank's site and saw the title 'Welcome to The Surat People's Co-operative Bank Ltd.' and the page title 'Bank History- The Surat People's Co-operative Bank Ltd.' on the packet apex spcbl.bank.in. DICGC renders the same entity as 'Surat People S Co-Operative Bank Ltd' (punctuation dropped), which is the same bank.",
+   "value": "The Surat People's Co-operative Bank Ltd.",
+   "requested_value": "The Surat People's Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f735cbf",
+    "verifier_a": "verifiera-d4ae0d0c",
+    "verifier_b": "verifierb-4c6ad078",
+    "reviewer": "review-8d2bb30f"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "747dff764e667b68fa30bbb63fe4e95874f9c7b70d27f0ca508816a531f2cf86",
+    "verifier-a": "8fb4863ce43b88a008ac3d6f240e54f73d91e2e4e9a150bef5d191d0cb5dc3bf",
+    "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
+    "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
+   }
+  },
+  {
+   "at": "2027-01-01T07:05:41.373941+00:00",
+   "bank_id": "surat-people-s-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetch of https://spcbl.bank.in/management/ lists 'Mr. Kalpesh Shah — Managing Director' first among the management team, with the other listed office-holders being Deputy/Assistant General Managers (no competing MD). Office-holder only; personal contact details on that page deliberately not recorded.",
+   "value": "Kalpesh Shah",
+   "requested_value": "Kalpesh Shah",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f735cbf",
+    "verifier_a": "verifiera-d4ae0d0c",
+    "verifier_b": "verifierb-4c6ad078",
+    "reviewer": "review-8d2bb30f"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "747dff764e667b68fa30bbb63fe4e95874f9c7b70d27f0ca508816a531f2cf86",
+    "verifier-a": "8fb4863ce43b88a008ac3d6f240e54f73d91e2e4e9a150bef5d191d0cb5dc3bf",
+    "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
+    "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
+   }
+  },
+  {
+   "at": "2027-01-01T07:05:41.373941+00:00",
+   "bank_id": "surat-people-s-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the bank's own history page (fetched by me) describes it as 'first registered Urban Co-Operative Bank in India' and scheduled on 1st September 1988, and its share-holders page frames membership under bye-law No. 8A — a member-owned co-operative society matching the enum value 'cooperative'; no government, foreign or corporate controlling parent is documented.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f735cbf",
+    "verifier_a": "verifiera-d4ae0d0c",
+    "verifier_b": "verifierb-4c6ad078",
+    "reviewer": "review-8d2bb30f"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "747dff764e667b68fa30bbb63fe4e95874f9c7b70d27f0ca508816a531f2cf86",
+    "verifier-a": "8fb4863ce43b88a008ac3d6f240e54f73d91e2e4e9a150bef5d191d0cb5dc3bf",
+    "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
+    "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
+   }
   }
  ]
 }
