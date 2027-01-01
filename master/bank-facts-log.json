@@ -53271,6 +53271,226 @@
     "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
     "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
    }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly: the page carries the line 'This List has been updated as on December 21, 2026' and includes the row 'Abhyudaya Co-Operative Bank Ltd.,,Mumbai,Maharashtra', separate from 'Abhyudaya Mahila Urban Coop Bank,Channapattana,Karnataka' (a namesake). Both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's own profile page (https://www.abhyudaya.bank.in/english/profile.aspx): 'Finally in June 1965, Abhyudaya Co-op. Bank Ltd. was established with the motto of \"Prosperity through Co-operation\"'. Month is published, no day, so year-only YYYY is the correct date_year form; the 1964 date refers to the predecessor credit society. Both verifiers confirmed.",
+   "value": "1965",
+   "requested_value": "1965",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched official profile page states the founders 'started Abhyudaya Co-op. Credit Society Ltd. in 1964' and that the society 'got converted into an Urban Co-op. Bank' -- the same institution's prior name. Both verifiers confirmed.",
+   "value": [
+    "Abhyudaya Co-op. Credit Society Ltd."
+   ],
+   "requested_value": [
+    "Abhyudaya Co-op. Credit Society Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site footer (fetched profile.aspx and Administration.aspx) gives the head office at K.K. Tower, Parel Village, Mumbai-400 012; the DICGC insured-banks row I fetched reads 'Abhyudaya Co-Operative Bank Ltd.,,Mumbai,Maharashtra'. City and state agree; both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity anchors I checked myself: DICGC row 'Abhyudaya Co-Operative Bank Ltd.,,Mumbai,Maharashtra' and the packet alias 'ABHYUDAYA CO OP BANK LIMITED', which expanded give exactly this registered name; the official site uses the abbreviated 'Abhyudaya Co-op. Bank Ltd.'. Both verifiers read the caption of the IBBI-hosted NCLT Mumbai order as 'Abhyudaya Co-operative Bank Limited' (the PDF text stream is compressed so I confirmed the variant via DICGC instead). Both verifiers confirmed.",
+   "value": "Abhyudaya Co-operative Bank Limited",
+   "requested_value": "Abhyudaya Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.abhyudaya.bank.in/English/Administration.aspx and inspected the raw HTML: the only active table row is '<b>Shri. Ramesh Singh</b></td><td>Chief Executive Officer'; the rows for 'Shri. Barun Raj Gyaneshwar Upadhyay / Chief Executive Officer' and 'Shri. Ramesh Singh / Chief General Manager' sit inside HTML comments, so they are not current page content. The office-holder is the CEO even though the bank is under an RBI-appointed Administrator. Both verifiers confirmed.",
+   "value": "Ramesh Singh",
+   "requested_value": "Ramesh Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched profile page states the institution is a co-operative bank converted from a co-operative credit society and was 'registered as a Multi-State Co-op. Bank by the Central Registrar, New Delhi' with a member base; matches enum 'cooperative'. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched profile page verbatim: 'On 11th January, 2007 the Bank was registered as a Multi-State Co-op. Bank by the Central Registrar, New Delhi.' As a multi-state co-operative bank the registering authority is the Central Registrar, not a state Registrar. Both verifiers confirmed.",
+   "value": "Central Registrar of Co-operative Societies (CRCS), New Delhi",
+   "requested_value": "Central Registrar of Co-operative Societies (CRCS), New Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
+  },
+  {
+   "at": "2027-01-01T02:23:50.405592+00:00",
+   "bank_id": "abhyudaya-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I independently fetched the ITAT Mumbai order as published at https://bharattax.net/case/16956, which records 'registration no. MSCS/CR/249/2007 dated 11.01.2007' for the same bank (and the earlier state registration BON/RSR/186 dated 16.01.1964), matching the bank's own 11 January 2007 multi-state registration date on profile.aspx and the NCLT party block cited by both verifiers. Both verifiers confirmed.",
+   "value": "MSCS/CR/249/2007",
+   "requested_value": "MSCS/CR/249/2007",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eae7d174",
+    "verifier_a": "verifiera-585f2596",
+    "verifier_b": "verifierb-376b6739",
+    "reviewer": "review-eb8e5544"
+   },
+   "bundle": "2027-01-01-021924-batch",
+   "bundle_hashes": {
+    "scout": "675f2bc1afb7a7be6ff31d4584ec6c4a5bb495fa2b084cd0cd95d092f342e5a1",
+    "verifier-a": "768170cdf96812f439c5daef7a79059230fbac0e74aa0e69d60aadaf5eed5b7f",
+    "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
+    "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
+   }
   }
  ]
 }
