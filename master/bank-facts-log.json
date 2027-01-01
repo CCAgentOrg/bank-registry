@@ -69339,6 +69339,198 @@
     "verifier-b": "80ee61ac56d6f7b694763b338b26b45c965f863554bf3de2230f12c321c34164",
     "review": "b9e2dae0ecb2760d079882eb40e8f9ab4f185f7cd7274aa3a76a5a2fe9bcc844"
    }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of https://www.dicgc.org.in/insured-banks (page states 'updated as on December 21, 2026'; links file 21.12.2026-updated-list-of-active-insured-banks.xlsx) shows the row 'The Business Co-Op. Bank Mydt.,,Nashik,Maharashtra' in the active insured-banks list. Both verifiers confirmed; identity tied by legal name, Nashik/Maharashtra and the packet apex.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own homepage fetched this run states 'The Bank was established on 20th February 1997 at \"Rajan Complex Arcade”, Datta Mandir Circle, Nashik Road, Nashik' and carries a counter block '1997 / 20th Feb / Year of Establishment'. The privacy policy's 8/4/1996 is the society registration date (a separate event, recorded under registration_number), as both verifiers also noted. Both verifiers confirmed the exact value; source supports it.",
+   "value": "1997-02-20",
+   "requested_value": "1997-02-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched contact-us page gives 'Rajan Complex Arcade, Datta Mandir Circle, Nashik Road, Nashik-422101' with the same address labelled Head Office in the branch locator; the privacy policy gives 'registered office at Administrative Office, Rajan Complex Arcade, Datta Mandir Circle, Nashik Road - 422101'. DICGC listing also places the bank at Nashik, Maharashtra. Both verifiers confirmed.",
+   "value": "Nashik, Maharashtra",
+   "requested_value": "Nashik, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site title of the fetched homepage is 'The Business Co-Op. Bank Ltd.' and the privacy-policy preamble reads 'Business Bank, or Bank means The Business Co Op Bank Ltd having registered under the State Co-operative Societies Act, 1960'; same entity as packet alias 'THE BUSINESS CO OPERATIVE BANK LTD'. Both verifiers confirmed the exact value.",
+   "value": "The Business Co-Op. Bank Ltd.",
+   "requested_value": "The Business Co-Op. Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched branch-locator page lists under Head Office 'Branch Info Mr. Ashok Bhabad CEO'. Office-holder only; no other personal details carried. Both verifiers confirmed the exact value.",
+   "value": "Ashok Bhabad",
+   "requested_value": "Ashok Bhabad",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Privacy policy states registration under the State Co-operative Societies Act, 1960 and the homepage describes the bank as 'the first UCB in Nashik' to offer mobile banking; packet category is ucb-o. No evidence of government, foreign or joint ownership. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched privacy policy states the bank is 'registered under the State Co-operative Societies Act, 1960, under registration No. NSK/NSK/BNK/O/1647/96 of 8/4/1996' with a Nashik (NSK) registered office in Maharashtra, and DICGC lists it at Nashik, Maharashtra; the registering authority is the Maharashtra State Registrar of Co-operative Societies. The authority's full title is not spelled verbatim on the page (normalised label) but is determined by the cited statute and state; both verifiers confirmed the value and identity.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
+  },
+  {
+   "at": "2027-01-01T20:18:15.934008+00:00",
+   "bank_id": "business-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched homepage header renders 'Registration Number N.S.K / B.N.K.O / 1647 / 96' verbatim; the privacy policy gives the compact form 'NSK/NSK/BNK/O/1647/96' of 8/4/1996, the same registration. Both verifiers confirmed the exact Scout value and noted the second rendering.",
+   "value": "N.S.K / B.N.K.O / 1647 / 96",
+   "requested_value": "N.S.K / B.N.K.O / 1647 / 96",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-eb2da30e",
+    "verifier_a": "verifiera-7293efa2",
+    "verifier_b": "verifierb-c85ca71f",
+    "reviewer": "review-c03b4fd5"
+   },
+   "bundle": "2027-01-01-201513-batch",
+   "bundle_hashes": {
+    "scout": "c32e6f070b22937e39b294dddb4c42bfe20c422f58ecdaf3a1a99fe21c46bb85",
+    "verifier-a": "96d8d6313753e845e04d2ac0dce89eca8c6ff068b5a2b7a3447ab4dafb91e3e0",
+    "verifier-b": "2ca846b9bd265465c029f05d10c5820c145ccf1c3c703a0c55ddc28ac1054e3f",
+    "review": "220a8470fff9e4c69b2993bba4a0fd969078408d846a6768fb6f622e5ef7d568"
+   }
   }
  ]
 }
