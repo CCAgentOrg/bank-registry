@@ -65107,6 +65107,198 @@
     "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
     "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
    }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC 'List of Insured Banks' myself: it contains 'Baltikuri Co-Op. Bank Ltd., (Howrah),,Howrah,West Bengal' as the only Howrah/West Bengal entry with that spelling (Bally Co-Operative Bank is a separate bank; no other Balitikuri entry). The bank's own site at the packet apex btc.bank.in states 'Your Account (Deposit) is secured under DICGC'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://btc.bank.in/About%20Bank.html (packet apex btc.bank.in, licence UBD.WB 920 P, IFSC HDFC0CBCBMN): 'The Bank started its journey on the 26th day of April in 1974 as a co-operative society and subsequently, it received the RBI License as a Bank in the year 1987.' Exact date is published so YYYY-MM-DD is correct; the 1987 RBI licence is a separate event. Both verifiers confirmed.",
+   "value": "1974-04-26",
+   "requested_value": "1974-04-26",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states 'The registered office and Head Office of the Bank is – 92, Howrah-Amta Road, Balitikuri, Howrah'; footer gives RBI licence UBD. WB 920 P and GSTIN 19AABCB9579R1ZK; DICGC list entry also reads Howrah, West Bengal. City Howrah, state West Bengal. Both verifiers confirmed.",
+   "value": "Howrah, West Bengal",
+   "requested_value": "Howrah, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page (btc.bank.in, the packet apex) uses 'Balitikuri Co-operative Bank Ltd.' in the history text and footer; email domain bcbl.co.in and IFSC HDFC0CBCBMN tie it to the packet bank. DICGC renders it 'Baltikuri Co-Op. Bank Ltd.' (spelling variant of the same Howrah bank). Both verifiers confirmed the exact value.",
+   "value": "Balitikuri Co-operative Bank Ltd.",
+   "requested_value": "Balitikuri Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page: 'the evolution of a Co-operative from a primary society to the urban co-operative Bank' and history 'debuted as a co-operative society on the 26th day of April in 1974'; registered under society number 28/74 and operating as a UCB matching packet category ucb-o. Enum value 'cooperative' matches the schema. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "parent_or_sponsor",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A rejects while Verifier B confirms; a verifier reject is a hard block, so the claim is held. The quote itself is real (fetched About page: 'The bank is a sub-member of the payment & settlement system of RBI. The Sponsor Bank is HDFC Bank Ltd. IFSC Code is HDFC0CBCBMN'), and Verifier A's identity_ok is true, so this is not a wrong-bank mix-up: the dispute is scope. The schema limits parent_or_sponsor for a non-RRB, non-foreign bank to 'a controlling parent if one exists', and a UCB's RBI payment-and-settlement / IFSC sponsor is not a controlling parent. Needs a human ruling on whether the payment-system sponsor bank belongs in this field for UCBs before publishing.",
+   "value": null,
+   "requested_value": "HDFC Bank Ltd.",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Derived but solidly tied: fetched footer on Home.html gives 'RBI License No: UBD. WB 920 P (Dt. 23/11/1987) Registration. No: 28/74' (West Bengal series/state), registered office in Howrah, West Bengal, and the bank's own Home page states 'Urban co-operative banks are regulated and supervised by State Registrars of Co-operative Societies (RCS) in the case of single-state co-operative banks'; its area of operation is the entire district of Howrah (single-state). No separate registrar listing was fetched (cooperation.wb.gov.in unavailable in both verifier runs), so this rests on the state-level derivation; both verifiers confirmed the identical value.",
+   "value": "Registrar of Co-operative Societies, West Bengal",
+   "requested_value": "Registrar of Co-operative Societies, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
+  },
+  {
+   "at": "2027-01-01T15:25:25.038524+00:00",
+   "bank_id": "balitikuri-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched site footer (same on Home.html and About Bank): 'RBI License No: UBD. WB 920 P (Dt. 23/11/1987) Registration. No: 28/74 GSTIN: 19AABCB9579R1ZK MICR Code: 700028252 IFSC Code: HDFC0CBCBMN'. Both verifiers confirmed.",
+   "value": "28/74",
+   "requested_value": "28/74",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f69cc3c",
+    "verifier_a": "verifiera-b9fd0d7d",
+    "verifier_b": "verifierb-d5025dfb",
+    "reviewer": "review-3f2fb9cd"
+   },
+   "bundle": "2027-01-01-151946-batch",
+   "bundle_hashes": {
+    "scout": "30c4bfc2e65d4d986894e529d9ce3370f6ecdf9d8654667745e45005bbed6a12",
+    "verifier-a": "800ac61430bd25a83a662b38261dd16c82bf9631a543b6078fe2b1dfbb373e6b",
+    "verifier-b": "98e1aadbf59ff452430e710e76dda2bef9cc8da0989576226c0384a4b9dcebe8",
+    "review": "a47a3796c26ae140f2563632d7154df036bf1ebf067e14f8e28613683bd38cbd"
+   }
   }
  ]
 }
