@@ -59215,6 +59215,102 @@
     "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
     "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
    }
+  },
+  {
+   "at": "2027-01-01T08:19:15.481576+00:00",
+   "bank_id": "the-udupi-co-operative-town-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks directly and it carries the entry 'The Udupi Co-Operative Town Bank Ltd., Udupi,Udupi,Karnataka'; the bank's own archived About page footer reads 'THE UDUPI CO OPERATIVE TOWN BANK LTD is registered with DICGC'. Both verifiers confirmed the same value. Identity is tied by the packet apex udupitown.bank.in, which the legacy domain udupicooptownbank.com names as its migration target. Spelling variation in the RBI non-scheduled UCB list (no leading 'The') is a register convention, not a contradiction.",
+   "value": "The Udupi Co-Operative Town Bank Ltd.",
+   "requested_value": "The Udupi Co-Operative Town Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b03644c",
+    "verifier_a": "verifiera-f7c5fe22",
+    "verifier_b": "verifierb-deda03a1",
+    "reviewer": "review-885ff1aa"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45c806296338a43ff67e51df26c73384f9b3e168742d6dd99bc1b6fae9e41d73",
+    "verifier-a": "453bd8ef7bf51047e50af52935b777793449309722af1f601c7657665eec388d",
+    "verifier-b": "5ea869de2ed755372f11060d64d96f8bb3e5ed5f1f6dd4308e0c53bc2aa10021",
+    "review": "d11fea94e95b4beed1d2feae56b1b29b36a299877ae71a3eb5b3f4cd82f2de6f"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:15.481576+00:00",
+   "bank_id": "the-udupi-co-operative-town-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks entry fetched in this review gives place fields 'Udupi,Udupi,Karnataka'; the bank's own archived About Us page gives head office 'Baliga Arcade vidyasamudra marg Udupi Taluk-576101'. Both verifiers independently confirmed. Raw fetch of the RBI PDF returned no extractable text, but two other inspected sources settle the city and state.",
+   "value": "Udupi, Karnataka",
+   "requested_value": "Udupi, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b03644c",
+    "verifier_a": "verifiera-f7c5fe22",
+    "verifier_b": "verifierb-deda03a1",
+    "reviewer": "review-885ff1aa"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45c806296338a43ff67e51df26c73384f9b3e168742d6dd99bc1b6fae9e41d73",
+    "verifier-a": "453bd8ef7bf51047e50af52935b777793449309722af1f601c7657665eec388d",
+    "verifier-b": "5ea869de2ed755372f11060d64d96f8bb3e5ed5f1f6dd4308e0c53bc2aa10021",
+    "review": "d11fea94e95b4beed1d2feae56b1b29b36a299877ae71a3eb5b3f4cd82f2de6f"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:15.481576+00:00",
+   "bank_id": "the-udupi-co-operative-town-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank appears in DICGC's insured list within the urban co-operative bank run and the bank's own archived About page states it was 'Established as Udupi Co-operative Society in the year 1912' and later named 'The Udupi Co-operative Town Bank'; both verifiers confirmed the enum value. No government, private, foreign or joint control is indicated by any inspected source.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b03644c",
+    "verifier_a": "verifiera-f7c5fe22",
+    "verifier_b": "verifierb-deda03a1",
+    "reviewer": "review-885ff1aa"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45c806296338a43ff67e51df26c73384f9b3e168742d6dd99bc1b6fae9e41d73",
+    "verifier-a": "453bd8ef7bf51047e50af52935b777793449309722af1f601c7657665eec388d",
+    "verifier-b": "5ea869de2ed755372f11060d64d96f8bb3e5ed5f1f6dd4308e0c53bc2aa10021",
+    "review": "d11fea94e95b4beed1d2feae56b1b29b36a299877ae71a3eb5b3f4cd82f2de6f"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:15.481576+00:00",
+   "bank_id": "the-udupi-co-operative-town-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks (HTTP 200) and found the entry 'The Udupi Co-Operative Town Bank Ltd., Udupi,Udupi,Karnataka'; the bank's own archived page footer also states it 'is registered with DICGC'. Both verifiers confirmed against the same fetched list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b03644c",
+    "verifier_a": "verifiera-f7c5fe22",
+    "verifier_b": "verifierb-deda03a1",
+    "reviewer": "review-885ff1aa"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45c806296338a43ff67e51df26c73384f9b3e168742d6dd99bc1b6fae9e41d73",
+    "verifier-a": "453bd8ef7bf51047e50af52935b777793449309722af1f601c7657665eec388d",
+    "verifier-b": "5ea869de2ed755372f11060d64d96f8bb3e5ed5f1f6dd4308e0c53bc2aa10021",
+    "review": "d11fea94e95b4beed1d2feae56b1b29b36a299877ae71a3eb5b3f4cd82f2de6f"
+   }
   }
  ]
 }
