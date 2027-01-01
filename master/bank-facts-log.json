@@ -63179,6 +63179,226 @@
     "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
     "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
    }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the DICGC insured-banks list directly and it carries 'Alwaye Urban Co-Operative Bank Ltd,Aluvaernakulam,Kerala' between Alwar Central Co-Operative Bank and Amalner Co-Operative Urban Bank. Identity anchored by apex auc.bank.in and Aluva, Ernakulam.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I re-fetched auc.bank.in/about.php (browser render, anti-bot stub on plain HTTP) and read 'We have started our bank as \"Aluva Muslim Parasparasakhaya Sankham-1623\" on 1927 August 27.' Exact date given, so YYYY-MM-DD is right.",
+   "value": "1927-08-27",
+   "requested_value": "1927-08-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; same About-page sentence I fetched names the original 1927 society, carrying the same society number 1623 as the present legal name, which ties it to this bank.",
+   "value": [
+    "Aluva Muslim Parasparasakhaya Sankham-1623"
+   ],
+   "requested_value": [
+    "Aluva Muslim Parasparasakhaya Sankham-1623"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of auc.bank.in/contacts.php shows under 'Head Office': 'The Alwaye Urban Co-operative Bank Ltd. No 1623 / Market Road,Aluva -683101', GST 32 (Kerala); DICGC lists it as Aluva, Ernakulam, Kerala.",
+   "value": "Aluva, Kerala",
+   "requested_value": "Aluva, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; contacts page in my own fetch gives the name with 'Ltd.' on the head-office and branch blocks and the DICGC entry matches ('Alwaye Urban Co-Operative Bank Ltd'); 'No 1623' is the society number, not part of the name.",
+   "value": "The Alwaye Urban Co-operative Bank Ltd.",
+   "requested_value": "The Alwaye Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my browser-rendered fetch of auc.bank.in/about.php shows the management block 'Mr. Shelly Joseph / Managing Director'. Office-holder only, within scope; no other directors recorded.",
+   "value": "Shelly Joseph",
+   "requested_value": "Shelly Joseph",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank is a Kerala registered co-operative society (No 1623) operating as an urban co-operative bank, matching packet category ucb-o and the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of the contacts page shows 'The Alwaye Urban Co-operative Bank Ltd. No 1623' at head office and branches, and the About page's 1927 founding society name carries the same number.",
+   "value": "1623",
+   "requested_value": "1623",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
+  },
+  {
+   "at": "2027-01-01T11:23:33.831293+00:00",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B abstained (not a rejection, but no fetched source links this bank to the Kerala Registrar of Co-operative Societies) and Verifier A's confirm rests on the same non-linking material. I independently checked cooperation.kerala.gov.in: the homepage names the Office of the Registrar of Co-operative Societies, Thiruvananthapuram, but neither the 'List of Cooperative Societies' nor 'Apex Banks/Societies' pages mention Alwaye/Aluva. In addition, the Scout's third excerpt for this field ('The Bank's amazing growth in to what it is today is indeed a feat of pride for the Kerala co-operative sector') does not appear in the About page I rendered, so that source record is a misquote. Value is plausible for a Kerala society (No 1623) but unsupported by an exact source; held for a fresh bundle with a Kerala RCS register page naming the society.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-162d6f9b",
+    "verifier_a": "verifiera-be483362",
+    "verifier_b": "verifierb-c231473b",
+    "reviewer": "review-b853c329"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "6349e585fdb492c12afe082909a1616d967543341f17593c493edeb7ad339714",
+    "verifier-a": "85adf1e074264ee8b0991344b8f8432def2a4ebd5bd8144a2214022e1ed25ff0",
+    "verifier-b": "58eb2b05e691020fa41bf63704c90d0cd1fa4a6f386af0c964a06902f38228b6",
+    "review": "c5a5f17bfc959aa2562bc68927c3dc3f21077dca8d771f7b213894eac43bef59"
+   }
   }
  ]
 }
