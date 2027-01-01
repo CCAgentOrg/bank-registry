@@ -56731,6 +56731,174 @@
     "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
     "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
    }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the official site (smbt.bank.in) whose homepage states 'SahakarMaharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd., Ghulewadi is registered with DICGC', and the DICGC insured-banks page lists 'Shri Bhausaheb Thorat Amrutvahini,Ahmednagar,Maharashtra' matching the bank's Ahmednagar/Ghulewadi head office.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the fetched About page (smbt.bank.in/about~bank) states 'The bank was established on 28 July 1983'. The conflicting 07/06/1983 date was only an unfetched National Cooperative Database search snippet (likely a registration date, not the establishment date) and no fetched source contradicts the official page.",
+   "value": "1983-07-28",
+   "requested_value": "1983-07-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the fetched Contact page (smbt.bank.in/contact) lists 'Head Office / Main Branch Post Sangamner S.K., Ghulewadi, Amrutnagar - 422608. taluka :Sangamner Dist : Ahmednagar Maharashtra 422608', supporting the city+state rendering.",
+   "value": "Ghulewadi, Maharashtra",
+   "requested_value": "Ghulewadi, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the fetched official homepage header/footer reads 'SAHAKARMAHARSHI BHAUSAHEB THORAT AMRUTVAHINI SAHAKARI BANK LTD', matching the packet name. The About page's 'Amritvahini ... Limited' is a transliteration variant of the same bank at Ghulewadi.",
+   "value": "Sahakarmaharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd.",
+   "requested_value": "Sahakarmaharshi Bhausaheb Thorat Amrutvahini Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the same public office-holder; the fetched Board of Director page lists 'Shri. Gujarathi Sushil Rajanikant Chief Executive Officer' (2022-2027 board). The claimed value is the same name rendered given-name-first.",
+   "value": "Sushil Rajanikant Gujarathi",
+   "requested_value": "Sushil Rajanikant Gujarathi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank is named 'Sahakari Bank Ltd.' and the fetched About page financial table reports 'Number of Members' and 'Recoverable share capital', evidencing member co-operative ownership consistent with category ucb-s.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
+  },
+  {
+   "at": "2027-01-01T06:25:47.651648+00:00",
+   "bank_id": "sahakarmaharshi-bhausaheb-thorat-amrutvahini-sahakari-bank-ltd",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A abstained and Verifier B confirmed, but no fetched bank-specific source states this bank's registration authority: I checked the bank Contact page (address in Maharashtra only) and the Maharashtra Registrar homepage (sahakarayukta.maharashtra.gov.in), which is a generic office page that does not name this bank or a registration record. The value is a statutory inference, not documented evidence; hold for a fresh bundle or a co-operative registration record (which would also settle registration_number).",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-74d6ac43",
+    "verifier_a": "verifiera-35deb36b",
+    "verifier_b": "verifierb-1c80b6fa",
+    "reviewer": "review-0d43d90b"
+   },
+   "bundle": "2027-01-01-062038-batch",
+   "bundle_hashes": {
+    "scout": "230c98b7114939293bffc9314f0e1550ccc63a84484e2bed7f05ccb03f85dda8",
+    "verifier-a": "ec96304bdc9d8b1b8a6e84d173ce9114d31478f2b1773c99ac7499c87c86f45c",
+    "verifier-b": "7e8d246e9d610ec4780475affe7514b16bdec7f04965ea810298ebea88fe2c58",
+    "review": "a891f9c5d823fd786087b66d2e551c43601ccf5a311b58995dfd768cbe48fc9a"
+   }
   }
  ]
 }
