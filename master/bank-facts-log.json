@@ -58563,6 +58563,198 @@
     "verifier-b": "128b5d7628f47ad329216ae8c875a7503d0614a9389587f31dec3ffb89b86b41",
     "review": "9c232b4419e38adf563cc6f3a35aa20abd8fd771bd38de07d5bff510ce8eb7ac"
    }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks and found the K-block entry 'Kakinada Co-Operative Town Bank Ltd,Kadinada,Andhra Pradesh' (DICGC's 'Kadinada' spelling; adjacent namesake entries Sree Co Op Urban Bank Kakinada and District Co-Operative Central Bank Kakinada are distinct and excluded). Identity tied by packet apex kakinadatown.bank.in and legal name; the bank's own site footer also states it is registered with DICGC. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched kakinadatown.bank.in/about: 'The Kakinada Cooperative Town Bank Ltd No C-750 established in the year 1980 ... started commencement of business from 22.08.1980'. Year-only value matches the date_year shape; no exact establishment date is published (22.08.1980 is commencement of business). Both verifiers confirmed.",
+   "value": "1980",
+   "requested_value": "1980",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page gives the head office at Veterinary Hospital Street, Ramaraopeta, Kakinada, East Godavari District, AP; contact page gives '11-3-6, Veterinary Hospital St, Ramarao Peta, Kakinada-533004'; DICGC list places the bank in Andhra Pradesh. Both verifiers confirmed.",
+   "value": "Kakinada, Andhra Pradesh",
+   "requested_value": "Kakinada, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site uses 'The Kakinada Co-operative Town Bank Ltd' in its vision text and page titles, and 'The Kakinada Cooperative Town Bank Ltd' unhyphenated in body text and the contact footer; page title casing 'Co-operative town bank ltd.' is the same entity, orthographic variation only. Value matches the packet name. Both verifiers confirmed.",
+   "value": "The Kakinada Co-operative Town Bank Ltd.",
+   "requested_value": "The Kakinada Co-operative Town Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact page fetched this run: 'CEO / NAME – C. Suguna Rao' (also Principal Officer for FIU-IND); About page Board of Directors table lists 'Sri. C Suguna Rao | C.E.O.'; home page gives Chelluboyina Suguna Rao, Chief Executive Officer. Currency caveat noted in the bundle: Scout and Verifier A mention a careers-page CEO recruitment notice with last date 30.12.2026 (Verifier B's fetch of the careers page showed no notifications). This affects future currency only; every official page fetched on 2027-01-01 still names C. Suguna Rao. Both verifiers confirmed and neither objected.",
+   "value": "C. Suguna Rao",
+   "requested_value": "C. Suguna Rao",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank describes itself as an urban co-operative bank ('a prominent place among the Urban Co-operative Banks') registered as society No C-750 and appears on the DICGC urban co-operative banks insured list; packet category ucb-s. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Composite but inspected: the bank's About page gives society number C-750 and RBI licence ACD/AP-205P (an Andhra Pradesh co-operative society); kakinada.ap.gov.in district cooperation page states societies in the district are registered under the Andhra Pradesh Coop. Societies Act, 1964 ('Registration of Coop. Societies – U/s 6 & 8 of APCS Act, 1964') under 'the Commissioner for Cooperation and Registrar of Coop. Societies'. No fetched source contradicts this. Both verifiers confirmed (both flagged that no page names the registrar for this bank explicitly). Accepted on that composite official-state-page support, not on majority.",
+   "value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
+  },
+  {
+   "at": "2027-01-01T07:40:14.183294+00:00",
+   "bank_id": "the-kakinada-co-operative-town-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page fetched this run: 'The Kakinada Cooperative Town Bank Ltd No C-750 established in the year 1980'. Both verifiers confirmed the same value.",
+   "value": "C-750",
+   "requested_value": "C-750",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fd25e8d6",
+    "verifier_a": "verifiera-3b26d94a",
+    "verifier_b": "verifierb-fc96b496",
+    "reviewer": "review-084cdfe2"
+   },
+   "bundle": "2027-01-01-071931-batch",
+   "bundle_hashes": {
+    "scout": "5179c77a0e89f2c471b7b73dcc554d82062dbd7b60d64a91261214e97257d753",
+    "verifier-a": "734c82032c7e9d02d0f733ddb057f92a4b4964dd5fd504e10e4949b717b3da24",
+    "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
+    "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
+   }
   }
  ]
 }
