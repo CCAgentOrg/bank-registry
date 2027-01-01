@@ -59311,6 +59311,202 @@
     "verifier-b": "5ea869de2ed755372f11060d64d96f8bb3e5ed5f1f6dd4308e0c53bc2aa10021",
     "review": "d11fea94e95b4beed1d2feae56b1b29b36a299877ae71a3eb5b3f4cd82f2de6f"
    }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex vico.bank.in, name and city Mangalore, Karnataka. Reviewer fetched the DICGC insured-banks list directly (HTTP 200) and found the entry 'Vishwakarma Sahakaria Bank Limited,Mangalore,Karnataka' (spelling variant of Sahakara); the bank's archived official About page independently states 'The deposits made in the Bank are having insurance cover of Deposit Insurance and Credit Guarantee Corporation of India.' Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the archived official About page (Wayback capture 2026-04-18) and read the verbatim line: 'The Mangalore Goldsmiths' Cooperative Society Ltd' commenced business on 11.05.1976. Reviewer fetched the GLEIF LEI record 335800HU3UR1WOJPKB86 directly; creationDate is 1976-05-10T18:30:00Z, the UTC instant of 1976-05-11 IST. Both verifiers confirmed. Noted that 1976-05-11 is the commencement of the predecessor co-operative society and that the bank took its present name and RBI licence on 12.10.2000; the value is supported as the institution's establishment date.",
+   "value": "1976-05-11",
+   "requested_value": "1976-05-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official About page fetched by the Reviewer states 'The origins of Vishwakarma Sahakara Bank can be traced with the erstwhile 'The Mangalore Goldsmiths' Cooperative Society Ltd'' and that this society 'secured Banking License from the Reserve Bank of India ... on 12.10.2000 and came to be registered as Vishwakarma Sahakara Bank Ltd.' Both verifiers confirmed. Apostrophe is typographic in the page; the Scout's straight-apostrophe form is the same name.",
+   "value": [
+    "The Mangalore Goldsmiths' Cooperative Society Ltd"
+   ],
+   "requested_value": [
+    "The Mangalore Goldsmiths' Cooperative Society Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the DICGC insured-banks list ('Vishwakarma Sahakaria Bank Limited,Mangalore,Karnataka') and the GLEIF LEI record (headquartersAddress city MANGALORE, region IN-KA, country IN, addressLines '... CARSTREET, MANGALURU, DAKSHINA KANNADA', postalCode 575001). The archived official page carries 'Head Office / Carstreet / Mangaluru - 575 001'. Both verifiers confirmed.",
+   "value": "Mangalore, Karnataka",
+   "requested_value": "Mangalore, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI 335800HU3UR1WOJPKB86, fetched by the Reviewer, gives entity.legalName 'VISHWAKARMA SAHAKARA BANK LIMITED' (registeredAs 29AAAAV9633M1ZR, jurisdiction IN). The archived official About page styles it 'Vishwakarma Sahakara Bank Ltd.'; DICGC uses the variant 'Sahakaria'. Both verifiers confirmed the same value; no reject.",
+   "value": "Vishwakarma Sahakara Bank Limited",
+   "requested_value": "Vishwakarma Sahakara Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the archived official Executives page (Wayback 20260418135200) and read the page body: 'Executives ... VASANTHA ADYANTHAYA Managing Director'. Both verifiers confirmed. Currency noted: the capture is 2026-04-18 (~258 days old) and is within the 365-day TTL; the live site is behind a WAF challenge, and neither verifier found a newer fetched source. The President named elsewhere on the site is a separate office, not the MD/CEO.",
+   "value": "Vasantha Adyanthaya",
+   "requested_value": "Vasantha Adyanthaya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official About page fetched by the Reviewer describes the bank as 'a leading Tier-2 Urban Cooperative Bank'; packet category is ucb-s; GLEIF legalForm FPZK and jurisdiction IN. Both verifiers confirmed 'cooperative'. No reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
+  },
+  {
+   "at": "2027-01-01T08:19:34.837568+00:00",
+   "bank_id": "vishwakarma-sahakara-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official About page fetched by the Reviewer states 'The banking operations of the bank is supervised and regulated by the Reserve Bank of India and the administrative aspects are regulated by the State Government through the Registrar of Cooperative Societies,' and that the permitted area of operation is Dakshina Kannada and Udupi districts within Karnataka. GLEIF jurisdiction IN / region IN-KA corroborates the state. Both verifiers confirmed. No primary RCS register entry was fetched by any role, so the state prefix 'Karnataka' rests on the bank's own statement plus its Karnataka jurisdiction; accepted on that basis.",
+   "value": "Registrar of Cooperative Societies, Karnataka",
+   "requested_value": "Registrar of Cooperative Societies, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-328a7bf8",
+    "verifier_a": "verifiera-d8cfe2ff",
+    "verifier_b": "verifierb-65923f64",
+    "reviewer": "review-66259290"
+   },
+   "bundle": "2027-01-01-081527-batch",
+   "bundle_hashes": {
+    "scout": "e09739b96442a4d8906934a35613dfe3d7a4982a8f152b56e64c4471f5aa05e5",
+    "verifier-a": "1d15b2b7451c16b0f590f466907a6f3da041770228c985365c85fb1a945c909b",
+    "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
+    "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
+   }
   }
  ]
 }
