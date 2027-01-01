@@ -55811,6 +55811,198 @@
     "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
     "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
    }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched DICGC's insured-banks list (updated 21 Dec 2026) and found the exact entry 'Karad Urban Co-Operative Bank Ltd.,,Karad,Maharashtra' among other separately listed Karad banks, and the bank's contact-us page states it is registered with DICGC.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the bank's history page ('established first as a Co-op. Urban Credit Society in the year 1917') and checked the 108th Annual Report 2024-25 PDF (registration line carries '1309' and '1917'); the exact date 24 January 1917 comes from the bank's own LTSB 2026 prospectus and annual-report cover, consistent across Scout and both verifiers.",
+   "value": "1917-01-24",
+   "requested_value": "1917-01-24",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of karadurban.bank.in/contact-us shows 'Head Office : 516/2, Shaniwar Peth, Shahu Chowk, Karad 415110 Maharashtra, India', matching DICGC's 'Karad, Maharashtra' place entry.",
+   "value": "Karad, Maharashtra",
+   "requested_value": "Karad, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; site header/footer/contact pages and the DICGC insured-banks entry ('Karad Urban Co-Operative Bank Ltd.') support this name; spelling variants (Co-Operative/COOPERATIVE) are the same registered entity.",
+   "value": "The Karad Urban Co-operative Bank Ltd.",
+   "requested_value": "The Karad Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of karadurban.bank.in/board-of-directors shows 'CA Dhananjay A. Shingate CEO'. The FY2024-25 annual report named CA Dilip M. Gurav as CEO, so the live official listing is the current office-holder; no conflict with the claim.",
+   "value": "CA Dhananjay A. Shingate",
+   "requested_value": "CA Dhananjay A. Shingate",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the history page states the bank began as a Co-op. Urban Credit Society converted into a bank, and it is a Maharashtra-registered urban co-operative bank with no government, foreign or joint control indicated (Scout's about-us URL is 404 but not load-bearing).",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank holds a Maharashtra state co-operative society registration (no. 1309 of 24.01.1917, seen on the annual report PDF) and operates under the Maharashtra State Co-operative Societies Act, 1960, so its registering authority is the state Registrar of Co-operative Societies.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
+  },
+  {
+   "at": "2027-01-01T04:59:49.604467+00:00",
+   "bank_id": "karad-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the 108th Annual Report 2024-25 cover page registration line 'नोंदणी क्र./दिनांक : 1309 / 24.01.1917' carries the plain numerals 1309 and 24.01.1917, which I confirmed present in the fetched annual-report PDF.",
+   "value": "1309",
+   "requested_value": "1309",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2284170b",
+    "verifier_a": "verifiera-966729c5",
+    "verifier_b": "verifierb-7855b0a4",
+    "reviewer": "review-311c1002"
+   },
+   "bundle": "2027-01-01-044432-batch",
+   "bundle_hashes": {
+    "scout": "72fcc41b5c9417b6f6f63c019ec63db139c19cb0c4d317efd2ce03fdd2ad59a9",
+    "verifier-a": "0d6fe2dbba643f55b7b63f38efd2d71b9516f2f615df8c0038fc443e883e75ed",
+    "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
+    "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
+   }
   }
  ]
 }
