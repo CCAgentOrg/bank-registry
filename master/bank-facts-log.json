@@ -64747,6 +64747,174 @@
     "verifier-b": "5229266b383cf56efc46198f847915798ba1201056f7c9eeb4fceee9fde0702e",
     "review": "b8ce9b08a13b84468360c8849717480b93cd1292a37bf64cf6e09a9b20e3a8ad"
    }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed (identity_ok true) and I inspected the bank's official DICGC page myself: baghat.bank.in/dicgc.html states 'The Baghat Urban Co-operative Bank Ltd. is registered with DICGC.' Scout's legacy-domain source (baghatbank.com/dicgc.htm) says the same, and the current apex site's notice records migration from baghatbank.com to baghat.bank.in. Entity is the packet bank (apex baghat.bank.in, name/alias, Solan HP, IFSC BCUX).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I read the About page on the bank's official site: 'The Baghat Urban Co-operative Bank Ltd. was registered on 7 September 1970 by Sh. Pitamber Singh (IAS), then Registrar of Cooperative Societies, Shimla.' The same page notes it is the co-operative society registration date (BR Act letter 27 March 1972, RBI licence UBD HP 1410 P 9 May 1997), which is what the established field asks for; exact date published, so YYYY-MM-DD is correct.",
+   "value": "1970-09-07",
+   "requested_value": "1970-09-07",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and the official Contact page gives the head office as 'The Baghat Urban Co-operative Bank Ltd., Address Baghat Bank Parisar, Rajgarh Road, Distt. Solan, H.P. — 173 212'; the site footer repeats the same Solan address. Solan, Himachal Pradesh is the correct city/state rendering.",
+   "value": "Solan, Himachal Pradesh",
+   "requested_value": "Solan, Himachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official Contact page head-office block uses 'The Baghat Urban Co-operative Bank Ltd.' and the About page opens 'The Baghat Urban Co-operative Bank Ltd. was registered on 7 September 1970'; this matches the packet alias 'THE BAGHAT URBAN COOPERATIVE BANK LIMITED' (spelling variant only). Available sources give no longer registered-form variant, so the Scout's official rendering is accepted.",
+   "value": "The Baghat Urban Co-operative Bank Ltd.",
+   "requested_value": "The Baghat Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A rejected the Scout value 'Raj Kumar'; Verifier B abstained. A verifier reject is a hard gate block, so this cannot be accepted. The reject was NOT about the wrong bank - both verifiers set identity_ok true and both cite the same office-holder on the bank's Board of Administrators page. It is a naming-rendering conflict: the legacy official page baghatbank.com/bod.htm reads 'Sh. Raj Kumar CEO/MD' (the Scout's source), while the current official apex site baghat.bank.in/bod.html reads 'Sh. Raj Kumar Kashyap CEO / MD'. My own check of the apex Board of Directors page (archive snapshot 2026-09-04) confirms 'Sh. Raj Kumar Kashyap CEO / MD' among the RCS-appointed administrators, and both verifiers independently proposed 'Raj Kumar Kashyap' as a new claim. Hold for a fresh bundle to settle the exact rendered name; the reviewer may not substitute a different value.",
+   "value": null,
+   "requested_value": "Raj Kumar",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official About page and site masthead ('The Baghat Urban Co-op. Bank Ltd. Estd. 1970') describe a bank registered as an urban co-operative society under the state Registrar of Co-operative Societies, and the site describes it as run for its depositors/shareholders. Both verifiers note the reported Rs 20 crore capital infusion by the Government of Himachal Pradesh is an equity participation, not a change of ownership class; the enum stays 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
+  },
+  {
+   "at": "2027-01-01T15:12:53.833104+00:00",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and the official About page reads 'registered on 7 September 1970 by Sh. Pitamber Singh (IAS), then Registrar of Cooperative Societies, Shimla'; Shimla is the Himachal Pradesh RCS headquarters, and the Board of Administrators page names officials of the O/o RCS Shimla (Addl. RCS - Monitoring), Distt. Audit Officer O/o RCS HP Shimla and ARCS Solan as the bank's administrators, confirming the HP RCS as registrar.",
+   "value": "Registrar of Co-operative Societies, Himachal Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Himachal Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a43e2c90",
+    "verifier_a": "verifiera-63424608",
+    "verifier_b": "verifierb-17bf7847",
+    "reviewer": "review-ec237eed"
+   },
+   "bundle": "2027-01-01-150523-batch",
+   "bundle_hashes": {
+    "scout": "4918a16c9976edbbe90d25d7b241ea9c296cfd3d04fc586007e3214bbf7a4875",
+    "verifier-a": "63cde40c0e541af21f823e355064029d2496bcb67adeafe5d23dfae9e55d8066",
+    "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
+    "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
+   }
   }
  ]
 }
