@@ -51679,6 +51679,202 @@
     "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
     "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
    }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://www.dicgc.org.in/insured-banks myself (page states 'This List has been updated as on December 21, 2026') and the Z listing carries 'Zila Sahakari Bank Ltd., Haridwar.' as a distinct entry alongside 'Zila Sahakari Bank Ltd., (Garhwal)', tying it to this Haridwar DCCB.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched both pages: homepage 'Zila Sahkari Bank Ltd., Haridwar is Stabilise in 19th Feb 1920' and about.php?id=29 'In year 1920 month of Feb 19 the \"Roorkee Co-Operative Bank\" was founded in Rookee, District Haridwar'. The '09 Feb 1920' day variant cited by one verifier comes from a third-party directory (lead, not evidence); the bank's own published date is 19 Feb 1920.",
+   "value": "1920-02-19",
+   "requested_value": "1920-02-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my own fetch of the bank's homepage ('register as Roorkee Co-operative Bank as co-operative society act 1912') and about.php?id=29 ('the \"Roorkee Co-Operative Bank\" was founded') documents the founding name. 'District Co-operative Bank Ltd. Haridwar' is a current trading style, not a former name.",
+   "value": [
+    "Roorkee Co-operative Bank"
+   ],
+   "requested_value": [
+    "Roorkee Co-operative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched dcbharidwar.bank.in myself: homepage 'The Bank Head Office is located in B.T.Ganj, Roorkee District Haridwar.' and the site footer on every page 'Head Office: B.T. Ganj, Roorkee, Haridwar(Uttarakhand) PIN - 247667'. Identity anchored by apex dcbharidwar.bank.in and IFSC ICIC00ZSBHA.",
+   "value": "Roorkee, Haridwar, Uttarakhand",
+   "requested_value": "Roorkee, Haridwar, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the DICGC insured-banks list which prints 'Zila Sahakari Bank Ltd., Haridwar.' verbatim, and the bank's own site title/footer reads 'Zila Sahakari Bank Ltd. Haridwar'. Punctuation differs only by the DICGC comma; same entity.",
+   "value": "Zila Sahakari Bank Ltd., Haridwar",
+   "requested_value": "Zila Sahakari Bank Ltd., Haridwar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejects the Scout value 'SAU Singh' (a reject is a hard block) and Verifier A abstains on currency. My own fetches reproduce the conflict: about.php?id=31 says 'Mr. SAU Singh Cheif Executive Officer' but its prose is visibly stale ('Last decade was full of financial turbulence'), while about.php?id=34 (Bank HO Staff) lists 'Mr. Vishwavijay Singh GM/CEO' with the CEO mailbox ceoharidwar@dcbharidwar.in. No dated source settles which office-holder is current; a fresh bundle should resolve the incumbent. Alternative values are not decided here.",
+   "value": null,
+   "requested_value": "SAU Singh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of the homepage shows 'register as Roorkee Co-operative Bank as co-operative society act 1912' and the DICGC listing under the same legal name; the bank is a district central co-operative bank (category dccb), so 'cooperative' is the schema-correct value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
+  },
+  {
+   "at": "2027-01-01T01:18:14.551003+00:00",
+   "bank_id": "zila-sahakari-bank-haridwar",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirms, Verifier B abstains (not disagreement). I fetched the bank's homepage ('register as Roorkee Co-operative Bank as co-operative society act 1912 of Registration no:- 19 ...'), establishing registration as a co-operative society, and fetched the Indian Cooperative report (2019-07-23) which names the authority for this bank: 'Uttarakhand Registrar of Cooperative Societies Bal Mayank Mishra (IAS) inspected the records of Haridwar District Cooperative Bank'. Together these support the schema's state-registrar designation for a bank whose head office and registration sit in Haridwar, Uttarakhand (note the 1920 registration pre-dates Uttarakhand's formation; the current registrar is the state authority named in press).",
+   "value": "Registrar of Co-operative Societies, Uttarakhand",
+   "requested_value": "Registrar of Co-operative Societies, Uttarakhand",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-65bd6bff",
+    "verifier_a": "verifiera-82dc4dea",
+    "verifier_b": "verifierb-c016fe49",
+    "reviewer": "review-c763e0cd"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "90f60064d8628598bfe7c06ab7fc79bdb5516cc73de05aface52001e4019e3f3",
+    "verifier-a": "a30fb56a826154fd161918d0acee4366ff116c49a805970cca516c0fdcc3ee07",
+    "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
+    "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
+   }
   }
  ]
 }
