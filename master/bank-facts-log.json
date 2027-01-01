@@ -65831,6 +65831,174 @@
     "verifier-b": "3d071edd026bbe2ba328e384b6a5b074cb41d93a33eff6b42325ef4852aed5b0",
     "review": "51073350859b6967f71936d7cf2e5c1b23f25c4515595c27deb488f800596b73"
    }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dicgc.org.in/insured-banks myself; the insured-banks list contains the entry 'Balussery Co-Operative Urban Bank Ltd,Kozhikode,Kerala' between Baltikuri Co-Op. Bank and Banaskantha entries, and the same page's quote is reproduced verbatim by both verifiers, each of whom reports the list header 'updated as on December 21, 2026'. Identity is tied by name, Kozhikode/Kerala and the packet's apex/IFSC anchors; no namesake in the list. Both verifiers confirm with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://balusseryurban.bank.in/ and read the verbatim text 'Established on 24 January 1952, Balusseri Co-operative Urban Bank began with a simple purpose...'. Because the apex site self-declares 'Sample website content · details and images to be updated', I also fetched the GLEIF LEI record https://api.gleif.org/api/v1/lei-records/335800E1IWSXDGQT4E54, which gives entity creationDate 1952-01-23T18:30:00Z — i.e. 24 January 1952 00:00 IST — for BALUSSERY CO-OPERATIVE URBAN BANK LIMITED at Kozhikode, IN-KL 673612, status ACTIVE. Exact date is published so YYYY-MM-DD is the schema-correct form. Both verifiers confirm with identity_ok=true.",
+   "value": "1952-01-24",
+   "requested_value": "1952-01-24",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the apex site and read the hero strip 'BALUSSERI · KOZHIKODE · KERALA', and fetched the DICGC list entry 'Balussery Co-Operative Urban Bank Ltd,Kozhikode,Kerala'; the GLEIF LEI record cited by Verifier A places the legal and headquarters address at 'URBAN BANK BUILDING, OPP BUS STAND, BALUSSERY', city KOZHIKODE, region IN-KL, 673612. City plus state satisfies the schema; Kozhikode is the district. Both verifiers confirm with identity_ok=true.",
+   "value": "Balussery, Kerala",
+   "requested_value": "Balussery, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://balusseryurban.bank.in/ (title, footer and branding all read 'Balusseri Co-operative Urban Bank Ltd.') and https://keralacseb.kerala.gov.in/?p=6959 (title/body 'BALUSSERI CO-OPERATIVE URBBAN BANK LTD NO. LL.27 KOZHIKODE', the 'URBBAN' typo being the Kerala board's). DICGC and the GLEIF LEI register render the name 'Balussery ... LIMITED'; that is a transliteration variant (Balusseri/Balussery) of the same society LL.27 at Kozhikode, not a different bank or a conflicting fact, and both verifiers confirmed the Scout's exact value while flagging the variant. Both verifier verdicts confirm with identity_ok=true.",
+   "value": "Balusseri Co-operative Urban Bank Ltd.",
+   "requested_value": "Balusseri Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the KSCEB page naming the bank as a Kerala co-operative institution with society number LL.27, the DICGC list classifying it as a Co-Operative Urban Bank, and the apex site text 'the bank brings its cooperative values together with modern banking services'. The packet category is ucb-o (urban co-operative bank), so the enum value 'cooperative' is directly supported; no government, private, foreign or joint control appears in any fetched source. Both verifiers confirm with identity_ok=true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://cooperation.kerala.gov.in/ and saw the Department of Co-operation / 'Shri. Anu S Nair IAS, Registrar of Co-operative Societies'; the bank holds a Kerala state co-operative society registration number (LL.27, confirmed on the KSCEB page) and is a Kerala urban co-operative bank, so the registering authority is the state Registrar of Co-operative Societies by statute. Both verifiers confirmed the same value with identity_ok=true; both transparently noted the final step is the statutory mapping rather than a bank-specific registrar record (CAMIS society detail pages are JS-driven and not fetchable). No verifier rejected and no source conflicts.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
+  },
+  {
+   "at": "2027-01-01T15:42:01.970019+00:00",
+   "bank_id": "balusseri-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://keralacseb.kerala.gov.in/?p=6959 myself; the page title reads '13/2023 BALUSSERI CO-OPERATIVE URBBAN BANK LTD NO. LL.27 KOZHIKODE RANK LIST(Exam:19/05/2024)', tying the society number to the bank name, Kozhikode district and the packet anchors. Both verifiers fetched and confirmed the same page; the RBI non-scheduled UCB PDF noted by the Scout could not be fetched (RBI refuses the request, as both verifiers also report) and is not relied on. Both verdicts confirm with identity_ok=true.",
+   "value": "LL.27",
+   "requested_value": "LL.27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9317bfe8",
+    "verifier_a": "verifiera-034bc857",
+    "verifier_b": "verifierb-0a7377f2",
+    "reviewer": "review-b411f5ad"
+   },
+   "bundle": "2027-01-01-153357-batch",
+   "bundle_hashes": {
+    "scout": "f277ffe0d2c0555bdf09ea5255674598d753b8e331caeba9cd5f307b5274be87",
+    "verifier-a": "cd310526996d8e58c471ce61eb22d320fc882c3bb734e00501d11103e65a1450",
+    "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
+    "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
+   }
   }
  ]
 }
