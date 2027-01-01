@@ -58879,6 +58879,198 @@
     "verifier-b": "ecef76892374e71548b8645e0ad08e47ffe352e15ae1bd6a05a652220e528da5",
     "review": "ae15c3b3a0da5a9e0438272492a08bb3ac7057f5d6ce74f8f88ee10edf13a495"
    }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by apex vvsb.bank.in, page title 'Vasai Vikas Sahakari Bank Ltd' and head-office IFSC VVSB0000001 matching packet prefix VVSB. Both verifiers confirmed; reviewer re-fetched footer and privacy-policy, which state 'Vasai Vikas Sahakari Bank Limited' and 'Vasai Vikas Sahakari Bank Ltd.'.",
+   "value": "Vasai Vikas Sahakari Bank Limited",
+   "requested_value": "Vasai Vikas Sahakari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer fetched /chairman and /about: 'Our bank is established on 4th October 1984' and 'commenced its business operations in October 1984'. Exact date supported; stale '39 years' wording does not affect the founding date.",
+   "value": "1984-10-04",
+   "requested_value": "1984-10-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer fetched /branch and /about: head office listed as 'Vasai, Dist. Palghar, Maharashtra Pin. 401201' with IFSC VVSB0000001; privacy-policy gives registered office at Vasai, Dist. Palghar. DICGC's older 'Thane' label is the pre-2014 district and not a conflict.",
+   "value": "Vasai, Maharashtra",
+   "requested_value": "Vasai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer fetched /privacy-policy: 'registered under Maharashtra Co-op Societies Act, 1960, under registration No.TNA/BNK/522/1656'; the bank is a co-operative society bank (Sahakari) on DICGC's insured list per Verifier A.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer fetched /bod: 'Dilip Thakur CHIEF EXECUTIVE OFFICER'. The Chairman is a separate office and no Managing Director is listed.",
+   "value": "Dilip Thakur",
+   "requested_value": "Dilip Thakur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer fetched /privacy-policy, which records registration under the Maharashtra Co-operative Societies Act, 1960 with a Maharashtra registrar-formatted number TNA/BNK/522/1656; the authority is derived from that Act, not printed verbatim, which is consistent with the schema help.",
+   "value": "Registrar of Co-operative Societies, Maharashtra State",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer fetched /privacy-policy: 'registered under Maharashtra Co-op Societies Act, 1960, under registration No.TNA/BNK/522/1656' — verbatim.",
+   "value": "TNA/BNK/522/1656",
+   "requested_value": "TNA/BNK/522/1656",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
+  },
+  {
+   "at": "2027-01-01T08:15:20.962931+00:00",
+   "bank_id": "vasai-vikas-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Reviewer re-fetched the bank's pages, which carry the footer 'DICGC Assurance Vasai Vikas Sahakari Bank Limited is Registered with DICGC'; Verifier A additionally checked DICGC's insured-bank list (updated 2026-12-21), where 'Vasai Vikas Sahakari Bank Ltd.,,Thane,Maharashtra' is listed, distinct from namesake Vasai Janata Sahakari Bank Ltd.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d7ca7edb",
+    "verifier_a": "verifiera-0ac14a79",
+    "verifier_b": "verifierb-a4a89718",
+    "reviewer": "review-46c6b318"
+   },
+   "bundle": "2027-01-01-081230-batch",
+   "bundle_hashes": {
+    "scout": "371460a75378b645e27cc8d44b627ae08b592c8413f48b68f0dd1f74ebaaca2d",
+    "verifier-a": "e93260c718469d3611896f08f016358a71e04b4bf8b38ec52f499e8a21fc7316",
+    "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
+    "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
+   }
   }
  ]
 }
