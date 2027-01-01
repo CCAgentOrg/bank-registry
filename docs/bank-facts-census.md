@@ -1,6 +1,6 @@
 # Bank profile facts — census
 
-Generated from the local registry on **2026-12-31** by `python3 scripts/fact_ops.py census`. Do not hand-edit.
+Generated from the local registry on **2027-01-01** by `python3 scripts/fact_ops.py census`. Do not hand-edit.
 
 The profile-facts store supplements the existing contact and legal stores; it does not duplicate them.
 
@@ -14,27 +14,27 @@ The profile-facts store supplements the existing contact and legal stores; it do
 
 ## Reviewed profile facts
 
-- Canonical facts accepted: **2005** across **282** banks.
+- Canonical facts accepted: **2014** across **283** banks.
 - Facts past their review date (stale): **0**.
 
 | Field | Required banks | Accepted | Stale | Missing required | Coverage |
 |---|---:|---:|---:|---:|---:|
-| Legal name (`legal_name`) | 1607 | 282 | 0 | 1325 | 17.5% |
-| Established (`established`) | 1607 | 263 | 0 | 1344 | 16.4% |
-| Headquarters (`headquarters`) | 1607 | 281 | 0 | 1326 | 17.5% |
-| Ownership (`ownership`) | 1607 | 281 | 0 | 1326 | 17.5% |
+| Legal name (`legal_name`) | 1607 | 283 | 0 | 1324 | 17.6% |
+| Established (`established`) | 1607 | 264 | 0 | 1343 | 16.4% |
+| Headquarters (`headquarters`) | 1607 | 282 | 0 | 1325 | 17.5% |
+| Ownership (`ownership`) | 1607 | 282 | 0 | 1325 | 17.5% |
 | Parent / sponsor (`parent_or_sponsor`) | 72 | 85 | 0 | 9 | 5.3% |
-| MD / CEO (`md_ceo`) | 1607 | 231 | 0 | 1376 | 14.4% |
-| Registration number (`registration_number`) | 1483 | 70 | 0 | 1413 | 4.7% |
-| Registration authority (`registration_authority`) | 1483 | 127 | 0 | 1356 | 8.6% |
-| DICGC insured (`dicgc_insured`) | 1607 | 280 | 0 | 1327 | 17.4% |
-| Former names (`former_names`) | 0 | 105 | 0 | 0 | 6.5% |
+| MD / CEO (`md_ceo`) | 1607 | 232 | 0 | 1375 | 14.4% |
+| Registration number (`registration_number`) | 1483 | 71 | 0 | 1412 | 4.8% |
+| Registration authority (`registration_authority`) | 1483 | 128 | 0 | 1355 | 8.6% |
+| DICGC insured (`dicgc_insured`) | 1607 | 281 | 0 | 1326 | 17.5% |
+| Former names (`former_names`) | 0 | 106 | 0 | 0 | 6.6% |
 
 ## By category
 
 | Category | Banks | Missing required field-instances | Accepted | Stale |
 |---|---:|---:|---:|---:|
-| dccb | 332 | 1576 | 1111 | 0 |
+| dccb | 332 | 1568 | 1120 | 0 |
 | foreign | 44 | 40 | 297 | 0 |
 | lab | 2 | 0 | 12 | 0 |
 | pb | 5 | 6 | 30 | 0 |

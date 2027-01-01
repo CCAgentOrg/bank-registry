@@ -49741,6 +49741,226 @@
     "verifier-b": "1ff81c91ef0f0f10aeb3a179ef5687a7a8328c5d7b393e1d2a9d340b1f7484bc",
     "review": "90c64b7b46273ca6835c36032bd08f32ca39f1c0701a8c8a7b3fc38e6d942a09"
    }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex vrdccb.bank.in; the bank's own Contact Us page (fetched 2027-01-01) states 'The Virudhunagar District Central Cooperative Bank Ltd. (R.K. 10) 104/1, Madurai Road, Virudhunagar - 626 001, Tamil Nadu, India', matching the TNAU DCCB directory entry at the same address; both verifiers independently confirmed the same form. Site also varies to the 'Co-operative' spelling, which is noted but does not change the claimed value.",
+   "value": "The Virudhunagar District Central Cooperative Bank Ltd.",
+   "requested_value": "The Virudhunagar District Central Cooperative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us milestone page (fetched 2027-01-01) states 'On September 2, 1993, Virudhunagar District Central Cooperative Bank Ltd. was formally established with its Head Office in Virudhunagar'; homepage adds 'Trusted Since 1993'. Both verifiers confirmed. Homepage template counters ('108+ YEARS OF SERVICE', '35th Annual Operating Year Completed') are generic boilerplate and not specific establishment statements; the dated milestone governs.",
+   "value": "1993-09-02",
+   "requested_value": "1993-09-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About Us timeline (fetched 2027-01-01) states '1946 A New Identity Renamed as Ramanathapuram District Central Cooperative Bank, operating independently' within the bank's journey; both verifiers confirmed the value from the same page. Caveat recorded: the same page dates Virudhunagar DCCB's formal establishment to 1993 and a separate Ramanathapuram DCCB still exists in Tamil Nadu, so this is the bank's own historical/predecessor name rather than a documented legal rename of the current society; Srivilliputhur Cooperative Banking Union (1920) is described only as a foundation and is rightly excluded.",
+   "value": [
+    "Ramanathapuram District Central Cooperative Bank"
+   ],
+   "requested_value": [
+    "Ramanathapuram District Central Cooperative Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Contact Us page (fetched 2027-01-01) gives the head office at 104/1, Madurai Road, Virudhunagar - 626 001, Tamil Nadu; TNAU DCCB directory entry 23 gives the identical address. Both verifiers confirmed.",
+   "value": "Virudhunagar, Tamil Nadu",
+   "requested_value": "Virudhunagar, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "A district central co-operative bank; About Us page (fetched 2027-01-01) lists '498 Member Societies Affiliated cooperative societies across Virudhunagar District' and homepage describes 'TRUSTED COOPERATIVE BANKING'. Both verifiers confirmed; category dccb and independent evidence agree.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' page (updated 2026-12-21, fetched 2027-01-01) carries the entry 'Virudhunagar District Central Co-Opbk Lt' in the V section, distinct from the separate namesake 'Virudhunagar Co-Op Urban Bank Ltd.,,Virudhunagar,Tamil Nadu'. Both verifiers confirmed the same entry.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Executive Leadership & Governance page (fetched 2027-01-01) states 'JOINT REGISTRAR / CEO Dr. A. Jeeva B.V.Sc. & AH, HDCM In-charge since May 12, 2025'; contact page lists a 'Joint Registrar / CEO Office'. No separate MD is listed; both verifiers confirmed the same office-holder.",
+   "value": "Dr. A. Jeeva",
+   "requested_value": "Dr. A. Jeeva",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both the bank's Contact Us address block (fetched 2027-01-01) and the TNAU DCCB directory entry 23 print 'R.K. 10' / 'r.k. 10' as the society designation in parentheses immediately after the bank's name at the same head-office address. Both verifiers confirmed. Note: neither source spells out 'Registration No.', but the token is verbatim from two independent sources in the standard Tamil Nadu co-operative society designation position.",
+   "value": "R.K. 10",
+   "requested_value": "R.K. 10",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
+  },
+  {
+   "at": "2027-01-01T00:05:29.719000+00:00",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RCS Tamil Nadu administration page (fetched 2027-01-01) confirms the Registrar of Cooperative Societies heads the cooperative department under the Tamil Nadu Cooperative Societies Act, 1983 with powers delegated to Joint/Deputy Registrars and 38 regional offices; the bank's own site presents its executive head as 'Joint Registrar / CEO'. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-879cd473",
+    "verifier_a": "verifiera-e62cd6b7",
+    "verifier_b": "verifierb-2f09f9bb",
+    "reviewer": "review-53eb7ab3"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "17a92a747962e369bd5a9423b05a221fd8651908775a1fb3a4eb2f21bf287d8b",
+    "verifier-a": "a155f6c683a4496b8041441eb559f91132bfe0d3402a657c8edb32aeb4ee3059",
+    "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
+    "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
+   }
   }
  ]
 }
