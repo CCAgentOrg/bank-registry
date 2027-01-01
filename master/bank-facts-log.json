@@ -61739,6 +61739,174 @@
     "verifier-b": "b2706145dd551d15bd606d18e79afd7b9c028bb50a7516ffb39243739a1de898",
     "review": "180eb952f02485c8bc26b308d62a0a9aee065c16b8db7ff30a04ed42374b45de"
    }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched alavi.bank.in/bank-profile and /bank-history, which state 'Alavi Co-operative Bank Limited is registered with DICGC' and 'Insured By DICGC Upto Rs 5 Lakhs.' Identity tied by apex alavi.bank.in and legal name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched bank-profile and bank-history, both stating 'established on 1st October 1958'. Exact day published, so YYYY-MM-DD precision is supported.",
+   "value": "1958-10-01",
+   "requested_value": "1958-10-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched branch-network ('Head Office Address ... Wadi, Vadodara, Gujarat 390017') and bank-profile ('Registration Office Wadi Chokhandi, Dist : Vadodara-390017'). The stray 'Apex Trust Bank, Ahmedabad' block on branch-network is unrelated template residue, not the bank's head office.",
+   "value": "Vadodara, Gujarat",
+   "requested_value": "Vadodara, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched bank-profile, which uses 'Alavi Co-operative Bank Limited' in body and copyright, matching the packet alias ALAVI CO-OPERATIVE BANK LIMITED and the apex alavi.bank.in.",
+   "value": "Alavi Co-operative Bank Limited",
+   "requested_value": "Alavi Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched board-members, which lists 'Shabbirhusain M. MotarWala Managing Direсtor'. Public office-holder; spelling retained as published.",
+   "value": "Shabbirhusain M. MotarWala",
+   "requested_value": "Shabbirhusain M. MotarWala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched bank-history ('Alavi Co-Operative Bank Limited Holds a good Position in Co-operative sector', 100 members) and bank-profile (society registration number). Enum 'cooperative' supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
+  },
+  {
+   "at": "2027-01-01T10:22:49.268122+00:00",
+   "bank_id": "alavi-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; reviewer fetched bank-profile, which states 'Registration Number 15659' alongside RBI License UBD/GJ/773/P, consistent with a Gujarat UCB.",
+   "value": "15659",
+   "requested_value": "15659",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3ebabbb2",
+    "verifier_a": "verifiera-ba85ad8a",
+    "verifier_b": "verifierb-829cf5b9",
+    "reviewer": "review-25b7c117"
+   },
+   "bundle": "2027-01-01-101605-batch",
+   "bundle_hashes": {
+    "scout": "35f8cb7bd72327d7820f7173e4b131ba69ee51e0b20e121aef4d2d36a9a4c914",
+    "verifier-a": "2c89e201843e3d6d3d96e8c37fc4aeede5a18b7ba10f6c7ee63e6e29bfb51456",
+    "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
+    "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
+   }
   }
  ]
 }
