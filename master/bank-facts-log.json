@@ -66479,6 +66479,150 @@
     "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
     "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
    }
+  },
+  {
+   "at": "2027-01-01T16:17:24.413317+00:00",
+   "bank_id": "banki-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex bankiccb.bank.in (fetched: every page title reads 'The Banki Central Cooperative Bank Ltd', head office Banki, Cuttack) and to packet alias 'BANKI CENTRAL COOPERATIVE BANK LTD BANKI'. Both verifiers confirmed the same value, and my own fetch of the DICGC insured-banks list shows 'Banki Central Co-Operative Bank Ltd.,' (spelling variant of the same entity).",
+   "value": "The Banki Central Cooperative Bank Ltd",
+   "requested_value": "The Banki Central Cooperative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2923a58f",
+    "verifier_a": "verifiera-4d940f4b",
+    "verifier_b": "verifierb-e078aceb",
+    "reviewer": "review-572e1c2c"
+   },
+   "bundle": "2027-01-01-160717-batch",
+   "bundle_hashes": {
+    "scout": "6d5177169605ee58d9f760a5345c9fdf32b8ce4bc56b0e14ae21852f429012e4",
+    "verifier-a": "66e6ac9233a523a21dfe665c5c9890e320620f6fcd63e63e9c04f90057fcd8c3",
+    "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
+    "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:17:24.413317+00:00",
+   "bank_id": "banki-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched about.php ('Having its genesis in 1910, the Banki Central Cooperative Bank is popular as the oldest cooperative bank in Odisha') and the homepage ('Later 98 different societies joined hands to form Banki Central Cooperative Bank in 1910'); year-only matches the date_year schema and no exact day is published.",
+   "value": "1910",
+   "requested_value": "1910",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2923a58f",
+    "verifier_a": "verifiera-4d940f4b",
+    "verifier_b": "verifierb-e078aceb",
+    "reviewer": "review-572e1c2c"
+   },
+   "bundle": "2027-01-01-160717-batch",
+   "bundle_hashes": {
+    "scout": "6d5177169605ee58d9f760a5345c9fdf32b8ce4bc56b0e14ae21852f429012e4",
+    "verifier-a": "66e6ac9233a523a21dfe665c5c9890e320620f6fcd63e63e9c04f90057fcd8c3",
+    "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
+    "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:17:24.413317+00:00",
+   "bank_id": "banki-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched branches.php: row 1 is 'HEAD OFFICE | AT/PO- BANKI , DIST- CUTTACK PIN-754008'; Cuttack district is in Odisha and the about page places the bank in Odisha.",
+   "value": "Banki, Odisha",
+   "requested_value": "Banki, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2923a58f",
+    "verifier_a": "verifiera-4d940f4b",
+    "verifier_b": "verifierb-e078aceb",
+    "reviewer": "review-572e1c2c"
+   },
+   "bundle": "2027-01-01-160717-batch",
+   "bundle_hashes": {
+    "scout": "6d5177169605ee58d9f760a5345c9fdf32b8ce4bc56b0e14ae21852f429012e4",
+    "verifier-a": "66e6ac9233a523a21dfe665c5c9890e320620f6fcd63e63e9c04f90057fcd8c3",
+    "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
+    "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:17:24.413317+00:00",
+   "bank_id": "banki-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the about page ('BCCB covers more than 1,05,238 families under PACS and has 1,19,604 as its members under different societies') and the DICGC list entry rendering it 'Co-Operative Bank Ltd.'; a central co-operative bank owned by member societies, so enum value cooperative is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2923a58f",
+    "verifier_a": "verifiera-4d940f4b",
+    "verifier_b": "verifierb-e078aceb",
+    "reviewer": "review-572e1c2c"
+   },
+   "bundle": "2027-01-01-160717-batch",
+   "bundle_hashes": {
+    "scout": "6d5177169605ee58d9f760a5345c9fdf32b8ce4bc56b0e14ae21852f429012e4",
+    "verifier-a": "66e6ac9233a523a21dfe665c5c9890e320620f6fcd63e63e9c04f90057fcd8c3",
+    "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
+    "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:17:24.413317+00:00",
+   "bank_id": "banki-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Internal conflict on the bank's own site confirmed by my own fetch: the homepage caption names 'Dr.Bharat Chandra Sahoo, CEO, The Banki Central Cooperative Bank Ltd', but ceo.php ('CHIEF EXCUTIVE OFFICER SUCCESSION LIST OF SECRETARIES') ends at entry 40 'AKSHAYA KUMAR SAMAL, I/c 31.05.2023' with no end date, and officers_staff.php lists 'AKSHAYA KUMAR SAMAL AGM/CEO' while the homepage grievance notice names 'Akshaya kumar samal, AGM'. Verifier A abstained for this exact conflict; Verifier B confirmed only on the homepage caption while flagging the discrepancy. Evidence conflicts on who currently holds the office, so hold for a fresh bundle/human rather than publishing either name.",
+   "value": null,
+   "requested_value": "Dr. Bharat Chandra Sahoo",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-2923a58f",
+    "verifier_a": "verifiera-4d940f4b",
+    "verifier_b": "verifierb-e078aceb",
+    "reviewer": "review-572e1c2c"
+   },
+   "bundle": "2027-01-01-160717-batch",
+   "bundle_hashes": {
+    "scout": "6d5177169605ee58d9f760a5345c9fdf32b8ce4bc56b0e14ae21852f429012e4",
+    "verifier-a": "66e6ac9233a523a21dfe665c5c9890e320620f6fcd63e63e9c04f90057fcd8c3",
+    "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
+    "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:17:24.413317+00:00",
+   "bank_id": "banki-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks and found 'Banki Central Co-Operative Bank Ltd.,' in the Bank-* block between Bank of Maharashtra and Bankura District Central Co-Op. Bank; the bank's about page also states 'all the deposits of the customers are insured by DICGC' and the homepage says 'The Banki Central Cooperative Bank Ltd is registered with DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2923a58f",
+    "verifier_a": "verifiera-4d940f4b",
+    "verifier_b": "verifierb-e078aceb",
+    "reviewer": "review-572e1c2c"
+   },
+   "bundle": "2027-01-01-160717-batch",
+   "bundle_hashes": {
+    "scout": "6d5177169605ee58d9f760a5345c9fdf32b8ce4bc56b0e14ae21852f429012e4",
+    "verifier-a": "66e6ac9233a523a21dfe665c5c9890e320620f6fcd63e63e9c04f90057fcd8c3",
+    "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
+    "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
+   }
   }
  ]
 }
