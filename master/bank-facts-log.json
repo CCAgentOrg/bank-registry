@@ -51055,6 +51055,174 @@
     "verifier-b": "4e5d133092a7c7123d43d301b99a271c7d506e26406cf959296980291e7e9d42",
     "review": "a9c6925552554128536f200039cf1859976c97b3c2e568c545457e610221972e"
    }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed DICGC 'List of Insured Banks' (https://www.dicgc.org.in/insured-banks) myself: the entry 'District Co-Op. Bank Ltd., (Bulandshahr),' is present. Identity tied by the packet apex zsblbulandshahr.bank.in plus the bank's own terms, which define it as 'District Co-Operative Bank Ltd. Bulandshahr'. Both verifiers confirm; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Scout, Verifier A and Verifier B all quote the NAFSCOB 100-year DCCB compilation identically ('Zila Sahkari Bank Ltd., Bulandshahr 01-01-1906', Date of Establishment / Registration, UP block). I fetched the same NAFSCOB PDF (HTTP 200, 1,006,420 bytes) but its text layer is font-encoded so the string could not be re-extracted; the bank's own homepage corroborates 'More than 100 years of legacy.'.",
+   "value": "1906-01-01",
+   "requested_value": "1906-01-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked the bank's Privacy Policy: 'a body corporate constituted under Uttar Pradesh Cooperative Societies Act.1965 ... having its Head office at Bulandshahr'. Branches/ATMs page lists 'HEAD OFFICE HOSPITAL ROAD, MOTIBAGH, BULANDSHAHR Pin Code: 203001'. Both verifiers confirm.",
+   "value": "Bulandshahr, Uttar Pradesh",
+   "requested_value": "Bulandshahr, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site footer on every page read in this run shows '© 2027 Zila Sahkari Bank Ltd. Bulandshahr | All Rights Reserved.' and page titles read 'Zila Sahkari Bank Ltd. Bulandshar'; NAFSCOB renders it 'Zila Sahakari Bank Ltd., Bulandshahr'. The Privacy Policy's English rendering 'District Co-Operative Bank Ltd. Bulandshahr' is the same body corporate, not a competing entity. Both verifiers confirm.",
+   "value": "Zila Sahkari Bank Ltd., Bulandshahr",
+   "requested_value": "Zila Sahkari Bank Ltd., Bulandshahr",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's General Manager's Message page directly: 'GM/CEO Message ... Mr. ANIL KUMAR Chief Executive Officer', with a substantive signed GM message. The conflicting homepage 'Leadership Messages' widget (Shri Rajesh Kumar / Ms. Priya Sharma with generic stock quotes) is template placeholder content, and the Board of Directors page is still 'Coming Soon...', so the dedicated GM/CEO page is the authoritative office-holder source. Both verifiers confirm and both flagged the same placeholder conflict; no verifier reject.",
+   "value": "Anil Kumar",
+   "requested_value": "Anil Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own terms state it is 'a body corporate constituted under Uttar Pradesh Cooperative Societies Act.1965 and carrying on Banking business under the Banking Regulation Act – 1949'; NAFSCOB lists it among District Central Cooperative Banks. Both verifiers confirm; matches packet category dccb.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
+  },
+  {
+   "at": "2027-01-01T00:26:20.249030+00:00",
+   "bank_id": "zila-sahakari-bank-bulandshahar",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own Privacy Policy confirms it is constituted under the Uttar Pradesh Cooperative Societies Act 1965, so the registering authority is the UP state Registrar of Cooperative Societies; both verifiers independently quote the Ministry of Cooperation CRCS state-registrar listing ('UTTAR PRADESH Registrar of Cooperative Societies, Govt. of Uttar Pradesh, 14 Vidhan Sabha Marg Lucknow'). My own fetch of crcs.gov.in failed TLS certificate verification, which is an access limitation only, not contrary evidence; no verifier reject.",
+   "value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Cooperative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-bd91a38c",
+    "verifier_a": "verifiera-f1025560",
+    "verifier_b": "verifierb-c92da223",
+    "reviewer": "review-d016bc30"
+   },
+   "bundle": "2027-01-01-001133-batch",
+   "bundle_hashes": {
+    "scout": "4491a2b5744e32306145b4114f7cbbf8bf2b39aae9863223d98b8f7def771e62",
+    "verifier-a": "f0e3bacc33874428877401cc80fc543d9d7e7add267e9f36a7d6fbe14f907c5a",
+    "verifier-b": "cc80bd14eae9f4533a791a5b6c656e523b4ad63f9dfe86ff8fcab53286ca5a76",
+    "review": "62a82ba3f8c2843a3f0c5131b2b4dcb16ee8ed9409936b2071d02f44ecf2f65e"
+   }
   }
  ]
 }
