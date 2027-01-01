@@ -54019,6 +54019,202 @@
     "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
     "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
    }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself; the active list ('This List has been updated as on December 21, 2026') contains the entry 'Bharat Co-Operative Bank (Mumbai)Ltd.,,Mumbain,Maharashtra'. The namesake 'Bharat Co-Operative Bank Ltd. (Bangalore),Bengaluru,Karnataka' on the same list was correctly excluded; identity ties to the packet via the '(Mumbai)' name, apex bharatbank.bank.in and IFSC BCBM. Both verifiers confirmed with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.bharatbank.bank.in/about.html (the packet apex bharatbank.bank.in) and read the verbatim line 'Thus on 21st August 1978 the BHARAT CO-OPERATIVE BANK LTD took birth.' Exact day is published, so YYYY-MM-DD precision is justified. Both verifiers confirmed the same value.",
+   "value": "1978-08-21",
+   "requested_value": "1978-08-21",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The same About page I fetched records the founding name 'BHARAT CO-OPERATIVE BANK LTD', while the live homepage <title> ('Bharat Co-operative Bank (Mumbai) Ltd.'), site footer and DICGC insured-banks list all carry the '(Mumbai)' suffix, so the earlier name is documented and relevant for record-matching. No explicit renaming/amendment notice was located, but both verifiers confirmed the documented founding name with identity_ok=true.",
+   "value": [
+    "Bharat Co-operative Bank Ltd"
+   ],
+   "requested_value": [
+    "Bharat Co-operative Bank Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.bharatbank.bank.in/branchlocator.html: 'REGISTERED OFFICE & SERVICE BRANCH: Mohan Terrace, 64/72, Mody Street, Fort, Mumbai 400001' and 'CENTRAL OFFICE: MARUTAGIRI ... Goregaon(East), Mumbai 400063'; the DICGC list entry I fetched independently gives 'Mumbai,Maharashtra'. Both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the bank homepage and saw '<title>Bharat Co-operative Bank (Mumbai) Ltd.</title>'; the site footer.html carries '© 2024 Bharat Co-operative Bank (Mumbai) Ltd', and the DICGC insured-banks list I fetched shows 'Bharat Co-Operative Bank (Mumbai)Ltd.' Packet alias 'BHARAT COOPERATIVE BANK MUMBAI LIMITED' matches. Both verifiers confirmed with identity_ok=true.",
+   "value": "Bharat Co-operative Bank (Mumbai) Ltd.",
+   "requested_value": "Bharat Co-operative Bank (Mumbai) Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.bharatbank.bank.in/board_of_directors.html and read 'Vidyanand S. Karkera' designated 'Managing Director & Chief Executive Officer' (image alt 'Vidyanand S Karkera'). Only the office-holder is recorded. The page is undated, so currency rests on it being the live official page on the access date; no contradictory office-holder found. Both verifiers confirmed.",
+   "value": "Vidyanand S. Karkera",
+   "requested_value": "Vidyanand S. Karkera",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched by me describes a 'Co-operative Multi Scheduled Bank', the About page records the co-operative founding in 1978 and the 1997 conferment of MULTI-STATE CO-OPERATIVE BANK status; member-owned co-operative society, so the schema enum 'cooperative' applies rather than government/private/foreign/joint. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
+  },
+  {
+   "at": "2027-01-01T03:19:31.752553+00:00",
+   "bank_id": "bharat-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.bharatbank.bank.in/about.html ('1997 saw the RBI & the Central Registrar conferring the status of a MULTI-STATE CO-OPERATIVE BANK') and https://www.bharatbank.bank.in/about_bank_index.html ('Our Bank was conferred with Multi State Status by the Central Registrar in September 1997'); the site's downloads page references the MSCS Act 2002. The Central Registrar is the present registration authority for this multi-state co-operative bank; the parenthetical is descriptive of the governing Act, not a verbatim page phrase, and the bank was originally floated in 1978 in Maharashtra. Both verifiers confirmed with identity_ok=true.",
+   "value": "Central Registrar of Co-operative Societies (Multi-State Co-operative Societies Act)",
+   "requested_value": "Central Registrar of Co-operative Societies (Multi-State Co-operative Societies Act)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-23bc36fe",
+    "verifier_a": "verifiera-c0e7a3d4",
+    "verifier_b": "verifierb-1bcb997d",
+    "reviewer": "review-230a84a2"
+   },
+   "bundle": "2027-01-01-031459-batch",
+   "bundle_hashes": {
+    "scout": "8ba5de1ec505531bba8ea08630c930d2610e31f2ca236434481e79579ce41446",
+    "verifier-a": "c6131a8ece55d73bacbebdce09b5cf5dc6167d31e3bb19f816d73e385696cbf2",
+    "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
+    "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
+   }
   }
  ]
 }
