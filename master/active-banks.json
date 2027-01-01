@@ -58,7 +58,7 @@
 "https://www.icici.bank.in/",
 "icici.bank.in"
 ],
-"hosts": 1088,
+"hosts": 1090,
 "hosts_alive": 490,
 "first_seen": "2025-07-17",
 "status": "active",
@@ -118,7 +118,7 @@
 "axis.bank.in"
 ],
 "hosts": 701,
-"hosts_alive": 521,
+"hosts_alive": 523,
 "first_seen": "2025-07-03",
 "status": "active",
 "rbi_name": "Axis Bank Limited"
@@ -178,8 +178,8 @@
 "https://www.indusind.bank.in/",
 "indusind.bank.in"
 ],
-"hosts": 560,
-"hosts_alive": 194,
+"hosts": 562,
+"hosts_alive": 195,
 "first_seen": "2025-07-21",
 "status": "active",
 "rbi_name": "IndusInd Bank Limited"
@@ -242,7 +242,7 @@
 "https://www.federal.bank.in/",
 "federal.bank.in"
 ],
-"hosts": 390,
+"hosts": 391,
 "hosts_alive": 174,
 "first_seen": "2025-07-04",
 "status": "active",
@@ -301,8 +301,8 @@
 "https://centralbank.bank.in/",
 "centralbank.bank.in"
 ],
-"hosts": 351,
-"hosts_alive": 145,
+"hosts": 355,
+"hosts_alive": 140,
 "first_seen": "2025-08-08",
 "status": "active",
 "rbi_name": "Central Bank of India"
@@ -388,7 +388,7 @@
 "au.bank.in"
 ],
 "hosts": 304,
-"hosts_alive": 206,
+"hosts_alive": 209,
 "first_seen": "2025-07-09",
 "status": "active",
 "rbi_name": "Au Small Finance Bank Limited"
@@ -540,7 +540,7 @@
 "https://cityunionbank.bank.in/",
 "cityunionbank.bank.in"
 ],
-"hosts": 212,
+"hosts": 216,
 "hosts_alive": 95,
 "first_seen": "2025-07-30",
 "status": "active",
@@ -570,7 +570,7 @@
 "equitas.bank.in"
 ],
 "hosts": 208,
-"hosts_alive": 91,
+"hosts_alive": 90,
 "first_seen": "2025-09-08",
 "status": "active",
 "rbi_name": "Equitas Small Finance Bank Limited"
@@ -600,7 +600,7 @@
 "https://www.southindianbank.bank.in/",
 "southindianbank.bank.in"
 ],
-"hosts": 195,
+"hosts": 196,
 "hosts_alive": 98,
 "first_seen": "2025-07-29",
 "status": "active",
@@ -657,7 +657,7 @@
 "https://www.canarabank.bank.in/",
 "canarabank.bank.in"
 ],
-"hosts": 178,
+"hosts": 180,
 "hosts_alive": 109,
 "first_seen": "2025-07-24",
 "status": "active",
@@ -750,7 +750,7 @@
 "https://www.karnatakabank.bank.in/",
 "karnatakabank.bank.in"
 ],
-"hosts": 130,
+"hosts": 132,
 "hosts_alive": 58,
 "first_seen": "2025-09-16",
 "status": "active",
@@ -1341,7 +1341,7 @@
 "sbm.bank.in"
 ],
 "hosts": 52,
-"hosts_alive": 29,
+"hosts_alive": 31,
 "first_seen": "2025-09-04",
 "status": "active",
 "rbi_name": "SBM Bank (India) Limited (Subsidiary of SBM Group)*"
@@ -1456,7 +1456,7 @@
 "uco.bank.in"
 ],
 "hosts": 49,
-"hosts_alive": 47,
+"hosts_alive": 45,
 "first_seen": "2025-08-29",
 "status": "active",
 "rbi_name": "UCO Bank"
@@ -2035,7 +2035,7 @@
 "esaf.bank.in"
 ],
 "hosts": 24,
-"hosts_alive": 18,
+"hosts_alive": 17,
 "first_seen": "2025-07-21",
 "status": "active",
 "rbi_name": "ESAF Small Finance Bank Limited"
@@ -2133,7 +2133,7 @@
 ],
 "websites": [],
 "hosts": 22,
-"hosts_alive": 11,
+"hosts_alive": 10,
 "first_seen": "2025-09-02",
 "status": "active",
 "rbi_name": "Coastal Local Area Bank Ltd"
@@ -2251,7 +2251,7 @@
 "ippbonline.bank.in"
 ],
 "hosts": 21,
-"hosts_alive": 7,
+"hosts_alive": 3,
 "first_seen": "2025-09-02",
 "status": "active",
 "rbi_name": "India Post Payments Bank Limited"
@@ -3702,7 +3702,7 @@
 "shivalik.bank.in"
 ],
 "hosts": 13,
-"hosts_alive": 7,
+"hosts_alive": 6,
 "first_seen": "2025-10-17",
 "status": "active",
 "rbi_name": "Shivalik Small Finance Bank Limited"
@@ -6079,6 +6079,32 @@
 "status": "active"
 },
 {
+"id": "model-co-operative-bank",
+"name": "Model Co-operative Bank",
+"aliases": [
+"MODEL CO OP BANK LTD",
+"THE MODEL COOPERATIVE URBAN BANK LIMITED"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"MDBK",
+"MDEX"
+],
+"ifsc_branches": 27,
+"ifsc_states": {},
+"apexes": [
+"modelbank.bank.in",
+"modelbankhyd.bank.in"
+],
+"websites": [],
+"hosts": 8,
+"hosts_alive": 6,
+"first_seen": "2025-07-31",
+"status": "active"
+},
+{
 "id": "nawanagar-co-operative-bank",
 "name": "Nawanagar Co-operative Bank",
 "aliases": [
@@ -6942,32 +6968,6 @@
 "hosts": 7,
 "hosts_alive": 7,
 "first_seen": "2026-02-12",
-"status": "active"
-},
-{
-"id": "model-co-operative-bank",
-"name": "Model Co-operative Bank",
-"aliases": [
-"MODEL CO OP BANK LTD",
-"THE MODEL COOPERATIVE URBAN BANK LIMITED"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"MDBK",
-"MDEX"
-],
-"ifsc_branches": 27,
-"ifsc_states": {},
-"apexes": [
-"modelbank.bank.in",
-"modelbankhyd.bank.in"
-],
-"websites": [],
-"hosts": 7,
-"hosts_alive": 5,
-"first_seen": "2025-07-31",
 "status": "active"
 },
 {
@@ -11504,7 +11504,7 @@
 ],
 "websites": [],
 "hosts": 4,
-"hosts_alive": 3,
+"hosts_alive": 0,
 "first_seen": "2025-10-31",
 "status": "active"
 },
@@ -12441,7 +12441,7 @@
 ],
 "websites": [],
 "hosts": 4,
-"hosts_alive": 2,
+"hosts_alive": 3,
 "first_seen": "2025-10-31",
 "status": "active"
 },
@@ -15851,6 +15851,29 @@
 "status": "active"
 },
 {
+"id": "faridkot-central-co-operative-bank",
+"name": "Faridkot Central Co-operative Bank",
+"aliases": [
+"THE FARIDKOT CENTRAL COOPERATIBANK LTD"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"FCCX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"faridkotccb.bank.in"
+],
+"websites": [],
+"hosts": 3,
+"hosts_alive": 3,
+"first_seen": "2026-06-10",
+"status": "active"
+},
+{
 "id": "fazilka-central-co-operative-bank",
 "name": "Fazilka Central Co-operative. Bank",
 "aliases": [
@@ -17064,7 +17087,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 0,
+"hosts_alive": 2,
 "first_seen": "2025-10-31",
 "status": "active"
 },
@@ -18189,7 +18212,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 2,
+"hosts_alive": 0,
 "first_seen": "2025-11-26",
 "status": "active"
 },
@@ -19346,7 +19369,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 3,
+"hosts_alive": 2,
 "first_seen": "2026-06-02",
 "status": "active"
 },
@@ -22662,29 +22685,6 @@
 "status": "active"
 },
 {
-"id": "faridkot-central-co-operative-bank",
-"name": "Faridkot Central Co-operative Bank",
-"aliases": [
-"THE FARIDKOT CENTRAL COOPERATIBANK LTD"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"FCCX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"faridkotccb.bank.in"
-],
-"websites": [],
-"hosts": 2,
-"hosts_alive": 2,
-"first_seen": "2026-06-10",
-"status": "active"
-},
-{
 "id": "fatehgrah-sahib-central-co-operative-bank",
 "name": "Fatehgrah Sahib Central Co-operative Bank",
 "aliases": [
@@ -23406,7 +23406,7 @@
 ],
 "websites": [],
 "hosts": 2,
-"hosts_alive": 2,
+"hosts_alive": 0,
 "first_seen": "2025-10-31",
 "status": "active"
 },

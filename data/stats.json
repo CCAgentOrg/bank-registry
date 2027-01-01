@@ -1,25 +1,25 @@
 {
- "snapshot": "2026-12-31",
+ "snapshot": "2027-01-01",
  "sources": [
   "bank-in-domains master probe ledger (CCAgentOrg/bank-in-domains)",
   "captn3m0/bank.in hostnames.txt + hostnames-live.txt + domains.csv"
  ],
  "totals": {
   "banks": 1647,
-  "banks_registered": 1611,
+  "banks_registered": 1614,
   "banks_delegated": 1608,
   "banks_signed": 269,
   "banks_with_hosts": 1638,
-  "hosts": 18595,
-  "alive": 10673,
-  "dead": 198,
-  "silent": 7724,
-  "https": 3605,
-  "our_dns": 4647,
-  "up_live": 10490,
-  "ours_dns_not_up": 381,
-  "up_live_not_ours": 6224,
-  "titles": 1988
+  "hosts": 18615,
+  "alive": 10663,
+  "dead": 200,
+  "silent": 7752,
+  "https": 3607,
+  "our_dns": 4652,
+  "up_live": 10480,
+  "ours_dns_not_up": 383,
+  "up_live_not_ours": 6211,
+  "titles": 1990
  },
  "births_by_month": [
   {
@@ -92,11 +92,11 @@
   },
   {
    "m": "2026-11",
-   "n": 22
+   "n": 23
   },
   {
    "m": "2026-12",
-   "n": 15
+   "n": 17
   }
  ],
  "discoveries_by_month": [
@@ -127,16 +127,20 @@
   {
    "m": "2026-12",
    "n": 682
+  },
+  {
+   "m": "2027-01",
+   "n": 21
   }
  ],
  "top_prefixes": [
   [
    "www",
-   4928
+   4936
   ],
   [
    "mail",
-   738
+   739
   ],
   [
    "webmail",
@@ -312,7 +316,7 @@
  "status_codes": [
   [
    "200",
-   2338
+   2341
   ],
   [
    "403",
@@ -320,7 +324,7 @@
   ],
   [
    "404",
-   328
+   329
   ],
   [
    "503",
@@ -362,12 +366,12 @@
    "c": "2025-06-25"
   },
   "newest": {
-   "d": "kamalambika.bank.in",
-   "c": "2026-12-24"
+   "d": "lkcub.bank.in",
+   "c": "2026-12-30"
   },
   "biggest_estate": {
    "d": "icici.bank.in",
-   "n": 1077
+   "n": 1079
   },
   "longest_hostname": {
    "d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in",
@@ -375,7 +379,7 @@
   },
   "median_hosts_per_bank": 3.0,
   "single_host_banks": 245,
-  "silent_banks": 89,
+  "silent_banks": 93,
   "silent_banks_top": [
    {
     "d": "tamilnadugrama.bank.in",
@@ -394,6 +398,10 @@
     "n": 8
    },
    {
+    "d": "bccbbhopal.bank.in",
+    "n": 4
+   },
+   {
     "d": "jucobl.bank.in",
     "n": 4
    },
@@ -403,6 +411,10 @@
    },
    {
     "d": "bengalurudcc.bank.in",
+    "n": 3
+   },
+   {
+    "d": "ccbpali.bank.in",
     "n": 3
    },
    {
@@ -416,14 +428,6 @@
    {
     "d": "shgbuat.bank.in",
     "n": 3
-   },
-   {
-    "d": "snsbl.bank.in",
-    "n": 3
-   },
-   {
-    "d": "abhivriddhi.bank.in",
-    "n": 2
    }
   ],
   "ghost_apexes": [
@@ -442,11 +446,8 @@
    "comko.bank.in",
    "internal.bank.in",
    "janaseva.bank.in",
-   "lkcub.bank.in",
    "ml2.bank.in",
    "payout.bank.in",
-   "slcbpune.bank.in",
-   "srcb.bank.in",
    "u003epayout.bank.in",
    "www.bank.in"
   ],
@@ -478,7 +479,7 @@
    "kucblho.bank.in"
   ],
   "in_zone_ns": 1608,
-  "known_created": 1609,
+  "known_created": 1612,
   "known_created_missing": 2
  }
 }
