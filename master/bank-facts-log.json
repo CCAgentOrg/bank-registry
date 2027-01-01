@@ -60419,6 +60419,150 @@
     "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
     "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
    }
+  },
+  {
+   "at": "2027-01-01T09:22:18.516433+00:00",
+   "bank_id": "agrasen-nagari-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched DICGC 'List of Insured Banks' (states 'updated as on December 21, 2026'), which carries the entry 'Agrasen Nagari Sahakari Bank Ltd,,Akola,Maharashtra' in the co-operative banks section. Namesakes in the same list ('Agrasen Co-Op. Bank Ltd.,,Aurangabad,Maharashtra' and 'Agrasen Co-Operative U Bank Ltd,Hyderabad,Telangana') are distinct by city/name form, so identity ties to the packet's Akola ucb-o bank. Both verifiers independently confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44345e96",
+    "verifier_a": "verifiera-a02819ae",
+    "verifier_b": "verifierb-3dea20c6",
+    "reviewer": "review-e049cf26"
+   },
+   "bundle": "2027-01-01-091618-batch",
+   "bundle_hashes": {
+    "scout": "0ce70ff807e85790155c42ae445937d6f298357e043342f6d627d8fc4cdb8949",
+    "verifier-a": "619ab67ca1a886e2bf48629eca65b6b3e6e138975c2a52a0f3199be2c54aca59",
+    "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
+    "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:18.516433+00:00",
+   "bank_id": "agrasen-nagari-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.agrasenbank.co.in/about.php myself; the page header reads 'THE AGRASEN NAGARI SAHAKARI BANK LTD.AKOLA' and the Journey text says verbatim 'The Agrasen Nagari Sahakari Bank Ltd., Akola was established on 25th September 1997.' Exact date published, so YYYY-MM-DD is appropriate. Both verifiers confirm.",
+   "value": "1997-09-25",
+   "requested_value": "1997-09-25",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44345e96",
+    "verifier_a": "verifiera-a02819ae",
+    "verifier_b": "verifierb-3dea20c6",
+    "reviewer": "review-e049cf26"
+   },
+   "bundle": "2027-01-01-091618-batch",
+   "bundle_hashes": {
+    "scout": "0ce70ff807e85790155c42ae445937d6f298357e043342f6d627d8fc4cdb8949",
+    "verifier-a": "619ab67ca1a886e2bf48629eca65b6b3e6e138975c2a52a0f3199be2c54aca59",
+    "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
+    "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:18.516433+00:00",
+   "bank_id": "agrasen-nagari-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.agrasenbank.co.in/contact.php myself: 'Head Office Behind Birad Complex Gandhi Chowk, Akola, Maharashtra 444001' under the bank's own header. DICGC listing also places it in Akola, Maharashtra. Both verifiers confirm.",
+   "value": "Akola, Maharashtra",
+   "requested_value": "Akola, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44345e96",
+    "verifier_a": "verifiera-a02819ae",
+    "verifier_b": "verifierb-3dea20c6",
+    "reviewer": "review-e049cf26"
+   },
+   "bundle": "2027-01-01-091618-batch",
+   "bundle_hashes": {
+    "scout": "0ce70ff807e85790155c42ae445937d6f298357e043342f6d627d8fc4cdb8949",
+    "verifier-a": "619ab67ca1a886e2bf48629eca65b6b3e6e138975c2a52a0f3199be2c54aca59",
+    "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
+    "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:18.516433+00:00",
+   "bank_id": "agrasen-nagari-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Own site renders the name as 'The Agrasen Nagari Sahakari Bank Ltd., Akola' (header: 'THE AGRASEN NAGARI SAHAKARI BANK LTD.AKOLA'); DICGC lists 'Agrasen Nagari Sahakari Bank Ltd'. Akola is the locality suffix, so the Scout value is the registered name core and is supported by both primary sources I inspected. Both verifiers confirm.",
+   "value": "The Agrasen Nagari Sahakari Bank Ltd.",
+   "requested_value": "The Agrasen Nagari Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44345e96",
+    "verifier_a": "verifiera-a02819ae",
+    "verifier_b": "verifierb-3dea20c6",
+    "reviewer": "review-e049cf26"
+   },
+   "bundle": "2027-01-01-091618-batch",
+   "bundle_hashes": {
+    "scout": "0ce70ff807e85790155c42ae445937d6f298357e043342f6d627d8fc4cdb8949",
+    "verifier-a": "619ab67ca1a886e2bf48629eca65b6b3e6e138975c2a52a0f3199be2c54aca59",
+    "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
+    "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:18.516433+00:00",
+   "bank_id": "agrasen-nagari-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's About page states it was 'Founded by visionaries who believed in the power of cooperative banking', it is styled 'Nagari Sahakari Bank' (urban co-operative bank), and it appears in the co-operative banks section of the DICGC list I fetched. Enum value 'cooperative' follows directly. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44345e96",
+    "verifier_a": "verifiera-a02819ae",
+    "verifier_b": "verifierb-3dea20c6",
+    "reviewer": "review-e049cf26"
+   },
+   "bundle": "2027-01-01-091618-batch",
+   "bundle_hashes": {
+    "scout": "0ce70ff807e85790155c42ae445937d6f298357e043342f6d627d8fc4cdb8949",
+    "verifier-a": "619ab67ca1a886e2bf48629eca65b6b3e6e138975c2a52a0f3199be2c54aca59",
+    "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
+    "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:18.516433+00:00",
+   "bank_id": "agrasen-nagari-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity as a Maharashtra urban co-operative bank headquartered in Akola is supported by the bank's own site and the DICGC list I fetched; the state department page (mahasahakar.maharashtra.gov.in) confirms the 'Commissioner for Cooperation and Registrar of Cooperative Societies' as the Maharashtra authority and that it runs an 'Urban Banks' desk. The cited page does not name this specific bank, so the support is jurisdictional (Maharashtra co-operative registrar) rather than a bank-specific registration record; both verifiers confirm on that basis and neither rejects.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-44345e96",
+    "verifier_a": "verifiera-a02819ae",
+    "verifier_b": "verifierb-3dea20c6",
+    "reviewer": "review-e049cf26"
+   },
+   "bundle": "2027-01-01-091618-batch",
+   "bundle_hashes": {
+    "scout": "0ce70ff807e85790155c42ae445937d6f298357e043342f6d627d8fc4cdb8949",
+    "verifier-a": "619ab67ca1a886e2bf48629eca65b6b3e6e138975c2a52a0f3199be2c54aca59",
+    "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
+    "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
+   }
   }
  ]
 }
