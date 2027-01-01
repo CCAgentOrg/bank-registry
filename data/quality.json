@@ -181,19 +181,19 @@
     "name": "exposed.json",
     "probe": "exposed",
     "unit": "alive hosts",
-    "measured": 6720,
+    "measured": 6721,
     "denominator": 10673,
     "coverage_pct": 63.0,
-    "generated_at": "2027-01-01T10:08:06Z",
+    "generated_at": "2027-01-01T10:32:53Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
-     "hosts_probed": 6786,
-     "hosts_with_response": 6786,
-     "hits_total": 4328,
+     "hosts_probed": 6787,
+     "hosts_with_response": 6787,
+     "hits_total": 4329,
      "marker_hits_total": 84,
      "marker_path_types": 9,
      "probed_path_types": 9
@@ -362,12 +362,12 @@
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 0,
+     "cursor": 1600,
      "cycle": 18,
      "hosts_total": 10673,
      "kind": "exposed",
-     "last_run_at": "2027-01-01T10:08:06+00:00",
-     "slices": 128,
+     "last_run_at": "2027-01-01T10:32:53+00:00",
+     "slices": 129,
      "vantage": "local"
     },
     "web": {
@@ -381,7 +381,7 @@
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-01T10:16:10+00:00"
+   "updated_at": "2027-01-01T10:32:53+00:00"
   },
   "by_category": {
    "probes": {
@@ -2009,7 +2009,7 @@
    "to": "2027-01-01"
   },
   "counts": {
-   "incidents": 243,
+   "incidents": 244,
    "banks": 130,
    "apexes": 145
   },
@@ -2048,7 +2048,7 @@
     "status": "under-verification",
     "label": "Under verification",
     "class": "warn",
-    "count": 6
+    "count": 7
    },
    {
     "status": "claim-unverified",
@@ -2059,10 +2059,10 @@
   ],
   "by_level": {
    "L1": 46,
-   "L4": 197
+   "L4": 198
   },
   "verified": 130,
-  "unverified": 113,
+  "unverified": 114,
   "watch": {
    "count": 9,
    "with_bank": 6,
