@@ -54215,6 +54215,226 @@
     "verifier-b": "047ddabbbe4734eec401e51a0a8f67c2d7a97d197343a14b50177c91201732ea",
     "review": "942bb6643fdb3a613a05933de3018a2c8575f527397965d4fb371db39207b586"
    }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched the DICGC insured-banks page: it states 'This List has been updated as on December 21, 2026' and lists 'Citizen Credit Co-Operative Bank Ltd. Mumbai,Mumbai,Maharashtra' among active insured banks, distinct from namesakes (Citizen Co-Op Bank Ltd., Noida; Citizen Co-Op. Bank Ltd., Vasco Da Gama; Citizen Urban Coop. Bank Ltd.; Citizens Co-Operative Bank Ltd. Jammu/Rajkot). Identity tied by apex citizencredit.bank.in and IFSC CCBL; both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://citizencredit.bank.in/milestones directly: 'Converted into a Bank by the Registrar of Co-operative Societies vide Order No. BOM/URB/BOMBAY CATHOLIC R-WARD OF 84 dated October 20, 1984 to carry on the business of banking.' About-us adds 'We opened our doors in 1984.' Both verifiers confirmed; the 1920 society registration and 1989 RBI licence are earlier/later events, not the bank's establishment.",
+   "value": "1984-10-20",
+   "requested_value": "1984-10-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About-us page states verbatim 'Formerly known as The Bombay Catholic Urban Co-op Credit Society, the bank was established through the cumulative efforts of a group of young minds'. Milestones spells the predecessor 'The Bombay Catholic Urban Co-operative Society' — a spelling variant of the same body. Both verifiers confirmed with identity_ok.",
+   "value": [
+    "The Bombay Catholic Urban Co-op Credit Society"
+   ],
+   "requested_value": [
+    "The Bombay Catholic Urban Co-op Credit Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About-us footer gives the registered office 'Citizencredit Co-operative Bank Ltd. CITIZENCREDIT CENTRE CTS No:236, Marve Road, Orlem, Malad (W), Mumbai 400064', and the DICGC list independently places the bank in 'Mumbai,Mumbai,Maharashtra'. Both verifiers confirmed with identity_ok.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own pages (about-us, milestones, site footer) consistently use 'Citizencredit Co-operative Bank Ltd.'; milestones also records 'RBI issued CITIZENCREDIT Co-operative Bank Ltd. a full-fledged banking licence on December 27, 1989 (Lic No. MH1016p).' DICGC renders it 'Citizen Credit Co-Operative Bank Ltd.' as a spelling variant only. Both verifiers confirmed with identity_ok.",
+   "value": "Citizencredit Co-operative Bank Ltd.",
+   "requested_value": "Citizencredit Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://citizencredit.bank.in/board-of-directors: page presents 'Mr. Christopher Mendoza managing director & CEO' with a current profile (35 years of banking experience, joined the team in July 2017). Both verifiers confirmed with identity_ok; office-holder only, no personal details recorded.",
+   "value": "Christopher Mendoza",
+   "requested_value": "Christopher Mendoza",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Milestones confirms 'The Bank was registered under the Multi-State Co-operative Societies Act, by the Central Registrar ... dated January 20,1998' and 'Attained Multi-State Co-operative Bank status in January 1998'; member-owned co-operative structure supports the cooperative enum. Both verifiers confirmed with identity_ok.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Milestones states verbatim 'The Bank was registered under the Multi-State Co-operative Societies Act, by the Central Registrar vide Regn.No.MSCS/CR/75/98 dated January 20,1998.' The 1984 bank conversion order was by the (Maharashtra) Registrar of Co-operative Societies; the operative current registration is with the Central Registrar as claimed. Both verifiers confirmed with identity_ok.",
+   "value": "Central Registrar of Co-operative Societies (Multi-State Co-operative Societies Act)",
+   "requested_value": "Central Registrar of Co-operative Societies (Multi-State Co-operative Societies Act)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
+  },
+  {
+   "at": "2027-01-01T03:21:44.852138+00:00",
+   "bank_id": "citizen-credit-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Milestones states 'by the Central Registrar vide Regn.No.MSCS/CR/75/98 dated January 20,1998' — exact match to the Scout value. RBI licence MH1016p is a separate licence identifier, not the society registration number. Both verifiers confirmed with identity_ok.",
+   "value": "MSCS/CR/75/98",
+   "requested_value": "MSCS/CR/75/98",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-661fdcd5",
+    "verifier_a": "verifiera-a79522d2",
+    "verifier_b": "verifierb-8002afca",
+    "reviewer": "review-8d9138ec"
+   },
+   "bundle": "2027-01-01-031937-batch",
+   "bundle_hashes": {
+    "scout": "1687c304cceb66b9b1b0d6bcf30f45efeab88e313043c0c43b88ee7fe3d9da84",
+    "verifier-a": "b57c91be3aa4587d330310fa8d6e3598677dad96c454ef152e460fbf937856c3",
+    "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
+    "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
+   }
   }
  ]
 }
