@@ -50717,6 +50717,176 @@
     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
    }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the packet apex https://yavatmaldcc.bank.in/index.html and it displays 'The Yavatmal District Central Co-Operative Bank Ltd' at head office Yavatmal, Maharashtra - 445001; identity tied by packet apex yavatmaldcc.bank.in; namesake Yavatmal Urban Co-Operative Bank (YAVX) is a distinct entity.",
+   "value": "The Yavatmal District Central Co-operative Bank Ltd.",
+   "requested_value": "The Yavatmal District Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched official site https://yavatmaldcc.bank.in/index.html shows 'Head Office: Near City Police Station, Yavatmal, Maharashtra - 445001'; consistent with NAFSCOB directory entry cited by verifiers.",
+   "value": "Yavatmal, Maharashtra",
+   "requested_value": "Yavatmal, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The packet category is dccb and the bank's own official site names it 'The Yavatmal District Central Co-Operative Bank Ltd', a member-owned district central co-operative bank (listed in NAFSCOB Maharashtra DCCB directory entry 31); not government or private.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026') and the Y section lists 'Yeotmal District Central Co-Op Bank Ltd.' alongside the separate 'Yavatmal Urban Co-Operative Bank Ltd.'; 'Yeotmal' is the older spelling of Yavatmal district and corresponds to this district's DCCB, so the bank is in the active insured-banks list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://mscba.info/en/member-banks/Y?change_language=en which states for 'Yavatmal District Central Cooperative Bank LTD. Yavatmal' that '26 जानेवारी 1962 मध्ये बँकेची स्थापना झाली' (established 26 January 1962). Year 1962 is consistent across the sources cited; exact date conflicts in other sources, so YYYY is the correct precision.",
+   "value": "1962",
+   "requested_value": "1962",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Contested office-holder: the bank's own officers page https://yavatmaldcc.bank.in/adhikari.html names 'श्री. प्रवीण आर. दुधे' (Praveen R. Dudhe) as 'सरव्यवस्थापक तथा प्र. मुख्य कार्यकारी अधिकारी' (GM & acting CEO) but is undated and shows a 2020 board-list date, while the NAFSCOB 2025-2026 directory lists 'SHRI ARVIND D. DESHAPANDE, CHIEF EXECUTIVE OFFICER' with Dudhe as Gen. Manager. Both verifiers abstained. Current incumbent cannot be resolved from fetched sources; held for fresh research or a human.",
+   "value": null,
+   "requested_value": "Arvind D. Deshpande",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
+  },
+  {
+   "at": "2027-01-01T00:19:32.272029+00:00",
+   "bank_id": "yavatmal-district-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "hold",
+   "basis": "",
+   "reason": "'Yeotmal District Central Co-Op Bank Ltd.' is the name DICGC currently lists in its active insured-banks register (updated 21 December 2026), not a documented former legal name; no fetched source documents a legal renaming from Yeotmal to Yavatmal, the Scout itself calls it a spelling variant, the LEI previous-name lead was not fetched, and verifier B abstained on the ground that a former name is not established (verifier A confirmed). Whether this qualifies as a former legal/trading name is unresolved; held for human or fresh research.",
+   "value": null,
+   "requested_value": [
+    "Yeotmal District Central Co-Op Bank Ltd."
+   ],
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-d022dc6a",
+    "verifier_a": "verifiera-39ab99ca",
+    "verifier_b": "verifierb-e3d19ed4",
+    "reviewer": "review-da82f618"
+   },
+   "bundle": "2027-01-01-000735-batch",
+   "bundle_hashes": {
+    "scout": "c2e29c36583a86ba2b4d8d1b3a7d06ec726b09696c5da2934e6ee872ffc939ee",
+    "verifier-a": "b295b562f00b81678e022f8ac089d0f837996b342b4579b3e2eb2539fe6ab1ab",
+    "verifier-b": "b788253a8a5a5e3b985b9be24b8aacfdabec7ac5e349189be06e419a961a46c8",
+    "review": "67befd4f4ce9d252929aa88a0c389bfe8cb986fa92a973241593ebb6cfd82a11"
+   }
   }
  ]
 }
