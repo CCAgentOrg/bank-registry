@@ -64147,6 +64147,198 @@
     "verifier-b": "ddbe61b74ec2844ff56e84d142ad2b3ab17c6e5e70f1470f3fe4c9080a3ea157",
     "review": "6ad00668acf86a07c9f858e8dad2cd2033cbe155286e3b0c48ee63aeb0255d87"
    }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.dicgc.org.in/insured-banks myself and found the entry 'Aska Co-Operative Central Bank Ltd.' in the insured-banks list, and the bank's own page at the packet apex askaccb.bank.in states 'Aska Co-operative Central Bank Ltd is registered with DICGC'. Identity tied to packet apex and registered society no 2569.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Directly fetched askaccb.bank.in homepage: 'The Aska Co-operative Central Bank Ltd., Aska a society registered under no 2569 dated 19.12.1918 in the District of Ganjam.' 19.12.1918 as YYYY-MM-DD is 1918-12-19.",
+   "value": "1918-12-19",
+   "requested_value": "1918-12-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched homepage contact block: 'Contact Info Aska, Ganjam, Odisha, 761110'; fetched aboutus.html: 'its registered office at Aska, post: Aska ,District: Ganjam' under the Orissa Co-operative Societies Act.",
+   "value": "Aska, Ganjam, Odisha",
+   "requested_value": "Aska, Ganjam, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched site title and body on askaccb.bank.in read 'The Aska Co-operative Central Bank Ltd.' and the registered-society sentence uses the same name at the packet apex; consistent with the packet alias 'THE ASKA CO OPERATIVE CENTRAL BANK LIMITED' and the DICGC list entry.",
+   "value": "The Aska Co-operative Central Bank Ltd.",
+   "requested_value": "The Aska Co-operative Central Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched askaccb.bank.in homepage office-holder panel: 'Sri Mangulu Dhar Sahu. PRESIDENT Miss Banalata Dhal Chief Executive Officer'. Public office-holder only; identity tied to the packet apex site.",
+   "value": "Banalata Dhal",
+   "requested_value": "Banalata Dhal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched aboutus.html: 'The aska Co-operative Central Bank Ltd., Aska is registered under the Orissa co-operative societies Act 1962 [Orissa 2 of 1963]'; no government, foreign or joint ownership indicated on the site.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched homepage: 'a society registered under no 2569 dated 19.12.1918 in the District of Ganjam'.",
+   "value": "2569",
+   "requested_value": "2569",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
+  },
+  {
+   "at": "2027-01-01T14:19:28.512811+00:00",
+   "bank_id": "aska-co-operative-central-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched aboutus.html names 'the Registerar of Co-operative Societies' as the sanctioning/registering authority for a society registered under the Orissa (Odisha) Co-operative Societies Act 1962, the page refers to 'the registering authority', and the site links 'RCS, ODISHA' under Important Links. The value is the Odisha state registrar designation, supported by the fetched text rather than a verbatim string.",
+   "value": "Registrar of Co-operative Societies, Odisha",
+   "requested_value": "Registrar of Co-operative Societies, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-02e7118f",
+    "verifier_a": "verifiera-570c50d4",
+    "verifier_b": "verifierb-b810a34d",
+    "reviewer": "review-9def4a27"
+   },
+   "bundle": "2027-01-01-141714-batch",
+   "bundle_hashes": {
+    "scout": "3c40bb1e2370fa62a4e410288a97a45e048ff3286c9032dcb73a3a02bba60bdf",
+    "verifier-a": "fb96d675c6741ac53153850fa1ce855cb98c277dae2af58de283021972931532",
+    "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
+    "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
+   }
   }
  ]
 }
