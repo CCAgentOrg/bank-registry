@@ -51391,6 +51391,126 @@
     "verifier-b": "761bc6ab953376d5689c217616ae9c2a618997511096cbfb64ae5e866ed9d81b",
     "review": "86808292952f00690cabf36132582fa6e402c8f19b501bf789fca06080f36e97"
    }
+  },
+  {
+   "at": "2027-01-01T01:12:31.777858+00:00",
+   "bank_id": "zila-sahakari-bank-gorakhpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks (200) and read the current 'List of Insured Banks' (page states 'This List has been updated as on December 21, 2026'), which carries 'Zila Sahakari Bank Ltd., (Gorakhpur),' between the Ghazipur and Juanpur entries; that entry ties to the packet alias, apex dcbgkp.bank.in and IFSC ZSBG. Both verifiers confirm, no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79a94cfe",
+    "verifier_a": "verifiera-0f504ac0",
+    "verifier_b": "verifierb-38bdbf9a",
+    "reviewer": "review-96109e56"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4a671528c565fed6438f6a5f4438b3920e6fb72daeab556dedb1f656fd681614",
+    "verifier-a": "e2900b1a01d0ac77156a7c8e9bb5b5181087bd1577e5468cc33e1215181d4c44",
+    "verifier-b": "98275ab85091840a7600eae1345fd8cebc119955bb4b3f3259d198ba502f4f9f",
+    "review": "311a3b2ce7f1a7350efc127f6e116a7a3a82574d003522fc912b1e546123ed04"
+   }
+  },
+  {
+   "at": "2027-01-01T01:12:31.777858+00:00",
+   "bank_id": "zila-sahakari-bank-gorakhpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched dcbgkp.bank.in (packet apex, 200, title 'District Co-Opreative Bank Ltd. Gorakhpur'); site-wide footer reads 'District Co-Operative Bank Ltd. Gorakhpur, Add:- Collage Road Gorakhpur-273001', i.e. Gorakhpur city, Uttar Pradesh. DICGC insured-banks listing also places the bank at Gorakhpur. The homepage's '19 Branches in Two District Farrukhabad and Kannauj / Head Office Fatehgarh' text is copy-paste from another bank and was disregarded; header, footer and DICGC agree. Both verifiers confirm.",
+   "value": "Gorakhpur, Uttar Pradesh",
+   "requested_value": "Gorakhpur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79a94cfe",
+    "verifier_a": "verifiera-0f504ac0",
+    "verifier_b": "verifierb-38bdbf9a",
+    "reviewer": "review-96109e56"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4a671528c565fed6438f6a5f4438b3920e6fb72daeab556dedb1f656fd681614",
+    "verifier-a": "e2900b1a01d0ac77156a7c8e9bb5b5181087bd1577e5468cc33e1215181d4c44",
+    "verifier-b": "98275ab85091840a7600eae1345fd8cebc119955bb4b3f3259d198ba502f4f9f",
+    "review": "311a3b2ce7f1a7350efc127f6e116a7a3a82574d003522fc912b1e546123ed04"
+   }
+  },
+  {
+   "at": "2027-01-01T01:12:31.777858+00:00",
+   "bank_id": "zila-sahakari-bank-gorakhpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Allahabad High Court record (Prabhakar Dwivedi v. State of U.P.), which states 'the District Co-operative Bank Limited, Gorakhpur is a Central Society within the meaning of U.P. Cooperative Societies Act, 1965', and dcbgkp.bank.in, which states 'District Co-Opreative Bank Ltd. Gorakhpur is registered under U.P.Co-Op. Societies Act 1965' (site title/footer 'District Co-Operative Bank Ltd. Gorakhpur'). DICGC's 'Zila Sahakari Bank Ltd., (Gorakhpur)' is the transliteration of the same bank, tied by apex/IFSC. Both verifiers confirm.",
+   "value": "District Co-operative Bank Ltd., Gorakhpur",
+   "requested_value": "District Co-operative Bank Ltd., Gorakhpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79a94cfe",
+    "verifier_a": "verifiera-0f504ac0",
+    "verifier_b": "verifierb-38bdbf9a",
+    "reviewer": "review-96109e56"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4a671528c565fed6438f6a5f4438b3920e6fb72daeab556dedb1f656fd681614",
+    "verifier-a": "e2900b1a01d0ac77156a7c8e9bb5b5181087bd1577e5468cc33e1215181d4c44",
+    "verifier-b": "98275ab85091840a7600eae1345fd8cebc119955bb4b3f3259d198ba502f4f9f",
+    "review": "311a3b2ce7f1a7350efc127f6e116a7a3a82574d003522fc912b1e546123ed04"
+   }
+  },
+  {
+   "at": "2027-01-01T01:12:31.777858+00:00",
+   "bank_id": "zila-sahakari-bank-gorakhpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the High Court record recording the bank as a 'Central Society within the meaning of U.P. Cooperative Societies Act, 1965', and DICGC's insured-banks list carrying it as an insured co-operative bank; packet category is dccb. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79a94cfe",
+    "verifier_a": "verifiera-0f504ac0",
+    "verifier_b": "verifierb-38bdbf9a",
+    "reviewer": "review-96109e56"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4a671528c565fed6438f6a5f4438b3920e6fb72daeab556dedb1f656fd681614",
+    "verifier-a": "e2900b1a01d0ac77156a7c8e9bb5b5181087bd1577e5468cc33e1215181d4c44",
+    "verifier-b": "98275ab85091840a7600eae1345fd8cebc119955bb4b3f3259d198ba502f4f9f",
+    "review": "311a3b2ce7f1a7350efc127f6e116a7a3a82574d003522fc912b1e546123ed04"
+   }
+  },
+  {
+   "at": "2027-01-01T01:12:31.777858+00:00",
+   "bank_id": "zila-sahakari-bank-gorakhpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched sources establish registration under the U.P. Cooperative Societies Act, 1965: the bank's own site says 'registered under U.P.Co-Op. Societies Act 1965' and the High Court record shows the Joint Registrar, Cooperative Societies exercising powers over the bank under the 1965 Act and 1968 Rules. The registering authority under that Act is the Registrar of Co-operative Societies, Uttar Pradesh, which is also the value carried for every other Uttar Pradesh DCCB in master/bank-facts. Both verifiers confirm and note the literal title is not quoted in the source; the derived value is the statutory one.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79a94cfe",
+    "verifier_a": "verifiera-0f504ac0",
+    "verifier_b": "verifierb-38bdbf9a",
+    "reviewer": "review-96109e56"
+   },
+   "bundle": "2027-01-01-010102-batch",
+   "bundle_hashes": {
+    "scout": "4a671528c565fed6438f6a5f4438b3920e6fb72daeab556dedb1f656fd681614",
+    "verifier-a": "e2900b1a01d0ac77156a7c8e9bb5b5181087bd1577e5468cc33e1215181d4c44",
+    "verifier-b": "98275ab85091840a7600eae1345fd8cebc119955bb4b3f3259d198ba502f4f9f",
+    "review": "311a3b2ce7f1a7350efc127f6e116a7a3a82574d003522fc912b1e546123ed04"
+   }
   }
  ]
 }
