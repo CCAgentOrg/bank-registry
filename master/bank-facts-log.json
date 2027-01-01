@@ -66887,6 +66887,198 @@
     "verifier-b": "06eef837358358082c926f076c88527aa3552ef7bf8d11f7b6c5c24ca70abe95",
     "review": "7044522e81e418e65b8a832505043173a27b7e6bb0e62037c17e65f4e08c832c"
    }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched bnsb.bank.in myself: the English footer reads '[ Baran Nagrik Sahakari Bank Ltd is registered with DICGC]' and the Hindi pages print 'बारां नागरिक सहकारी बैंक लिमिटेड'. I also fetched DICGC's List of Insured Banks, where the entry reads 'Baran Nagrik Sahakari Bank Ltd.,,Barann,Rajasthan'. Both verifiers independently confirm the same value. Identity tied by apex bnsb.bank.in, packet alias BARAN NAGRIK SAHKARI BANK LIMITED and Baran (Rajasthan).",
+   "value": "Baran Nagrik Sahakari Bank Ltd.",
+   "requested_value": "Baran Nagrik Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "bnsb.bank.in/bank-history (fetched by me) states registration under the Rajasthan State Cooperative Societies Act 1953 on 'दिनांक 17 फरवरी 1959' with number 1395 आर; the home page adds that regular banking began April 1959 and cites '67 वर्षों' of service, consistent with a 1959 start. Both verifiers independently confirm the same date. Exact day is published, so YYYY-MM-DD is appropriate.",
+   "value": "1959-02-17",
+   "requested_value": "1959-02-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "bnsb.bank.in/contactus (fetched by me) gives 'Head Office Near Bus Stand, Baran - 325205' with the telephone/email of the head office; the state is Rajasthan, confirmed by registration under the Rajasthan State Cooperative Societies Act 1953 and by DICGC's List of Insured Banks entry 'Baran Nagrik Sahakari Bank Ltd.,,Barann,Rajasthan' (checked by me, distinct from the separate 'Baran District Central Co-Operative Bank Ltd.' entry). Both verifiers confirm.",
+   "value": "Baran, Rajasthan",
+   "requested_value": "Baran, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank-history page (fetched by me) describes a bank registered under the Rajasthan State Cooperative Societies Act 1953 with a 'निर्वाचित संचालक मंडल' (elected board) and describes itself as 'सहकारी बैंक'; packet category is ucb-o (urban co-operative bank). Both verifiers additionally cite the Chairman's Message stating no equity, loan or guarantee was taken from central/state government or any institution, ruling out a government or private controller. Both confirm the same enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "bnsb.bank.in/bank-history and the home page (fetched by me) both state registration under the Rajasthan State Cooperative Societies Act 1953, which is administered by the Rajasthan Registrar of Co-operative Societies; the field asks for that registering authority, so the derived string is the correct designation for the statute cited on the bank's own site. Both verifiers independently confirm the same value (verifier B notes it is derived from the Act reference rather than printed verbatim, which I accept as the correct reading of the schema field).",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both bnsb.bank.in/bank-history and the home page About block (fetched by me) print 'जिसकी पंजीकरण संख्या 1395 आर है' — registration number 1395, Devanagari 'आर' = 'R'. Both verifiers independently confirm the same rendering.",
+   "value": "1395 R",
+   "requested_value": "1395 R",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself and found the entry '<li>Baran Nagrik Sahakari Bank Ltd.,,Barann,Rajasthan</li>' on the List of Insured Banks (the site keeps a separate List of De-Registered Banks, so this is the active insured list). The bank's own footer (also fetched) states 'Baran Nagrik Sahakari Bank Ltd is registered with DICGC'. Both verifiers confirm true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
+  },
+  {
+   "at": "2027-01-01T16:29:31.452323+00:00",
+   "bank_id": "baran-nagrik-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Conflicting evidence on the bank's own live site, so this office-holder is held for a human/fresh bundle rather than published. bnsb.bank.in/directors and /bank-staff (fetched by me) list 'श्री कमलेश माहेश्वरी महाप्रबन्धक' (General Manager), which is the Scout value; but the same site's home-page news item on the FY 2025-26 review (dateline 'बारां 01 अप्रेल', i.e. 01 April 2026) reports 'बैंक महाप्रबन्धक अनिल कुमार यादव उपस्थित रहे' as GM at an event attended by the same board (chairman Hargovind Jain) that appears on /directors, so both spellings are contemporaneous rather than one clearly older. The footer today gives Anil Kumar Yadav's designation only as 'Officer' (Principal Nodal Officer) and /bank-staff lists him as Tel Factory Area branch manager, while the site also advertises a 'Recruitment for CEO on Contract Basis' tender (the linked PDF currently 404s), indicating the chief-executive post is in transition. Both verifiers confirmed the value but each explicitly flagged this discrepancy and the verifier noted holding was advisable. No verifier rejected, so this is a hold for conflict resolution, not a reject.",
+   "value": null,
+   "requested_value": "Kamlesh Maheshwari",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-37155cf0",
+    "verifier_a": "verifiera-cf75d16a",
+    "verifier_b": "verifierb-d1a140d2",
+    "reviewer": "review-b87b39ab"
+   },
+   "bundle": "2027-01-01-162421-batch",
+   "bundle_hashes": {
+    "scout": "d0762c021f44ef55b0a6abad9543c9bf1d57b625cb9fb257e00d11a1aad45113",
+    "verifier-a": "4a8b47341f0a40af2b974be78b195f395cc109aa2999114bd54bfa6e990f838f",
+    "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
+    "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
+   }
   }
  ]
 }
