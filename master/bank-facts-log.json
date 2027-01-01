@@ -60779,6 +60779,150 @@
     "verifier-b": "62a811d50f12dae531d1c7001592d07762527f7d319ae736a8f4ca13e7047011",
     "review": "367e157d5233950e6ea0ef0678c405ba96977af22a40422bc7783870083a32b5"
    }
+  },
+  {
+   "at": "2027-01-01T09:38:12.232871+00:00",
+   "bank_id": "agroha-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I read the bank's own /audit-report/ capture (Zo reader: direct fetch of agrohabank.com timed out for me too): 'We have audited the attached Balance Sheet of AGROHA CO-OPERATIVE URBAN BANK LIMITED, D.no.21-1-974, 2nd Floor, Opp High Court, Ghansi Bazar, Rikabgunj, Hyderabad as at 31st March, 2025'; /about-us/ uses the same full 'Limited' form. Identity tied to the packet bank by address and name (category ucb-o, Telangana).",
+   "value": "Agroha Co-operative Urban Bank Limited",
+   "requested_value": "Agroha Co-operative Urban Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7487d7d0",
+    "verifier_a": "verifiera-8da7e26e",
+    "verifier_b": "verifierb-5ddf1246",
+    "reviewer": "review-0fa78195"
+   },
+   "bundle": "2027-01-01-092224-batch",
+   "bundle_hashes": {
+    "scout": "ff6640574ab1f26f604c0f2058eb25a97d1b2ec3206eb9bfe9a64053c9c6348b",
+    "verifier-a": "a8e78711d59a46a16cc2efcf59aedc36c61764ab96845defc9b8056ecc1482ec",
+    "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
+    "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
+   }
+  },
+  {
+   "at": "2027-01-01T09:38:12.232871+00:00",
+   "bank_id": "agroha-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "/contact-us/ and /audit-report/ both inspected: 'Agroha Co-Op Urban Bank Ltd. D. No. 21-1-974, 2nd Foor, Opp. to High Court, Ghansi Bazar, Hyderabad-02 Telangana'. Both verifiers confirmed; Verifier B's noted RBI-list street difference (21-1-663, Rikabgunj) is street-level only, city and state agree.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7487d7d0",
+    "verifier_a": "verifiera-8da7e26e",
+    "verifier_b": "verifierb-5ddf1246",
+    "reviewer": "review-0fa78195"
+   },
+   "bundle": "2027-01-01-092224-batch",
+   "bundle_hashes": {
+    "scout": "ff6640574ab1f26f604c0f2058eb25a97d1b2ec3206eb9bfe9a64053c9c6348b",
+    "verifier-a": "a8e78711d59a46a16cc2efcf59aedc36c61764ab96845defc9b8056ecc1482ec",
+    "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
+    "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
+   }
+  },
+  {
+   "at": "2027-01-01T09:38:12.232871+00:00",
+   "bank_id": "agroha-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "/about-us/ inspected: 'The Agroha Co-operative Urban Bank Limited is Hyderabad's premier Urban Co-operative Banking Institution... co-operative principles'; /directors-reports/ references the Telangana State Co-operative Societies Act, 1964 and members' share capital. Both verifiers confirmed; consistent with packet category ucb-o.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7487d7d0",
+    "verifier_a": "verifiera-8da7e26e",
+    "verifier_b": "verifierb-5ddf1246",
+    "reviewer": "review-0fa78195"
+   },
+   "bundle": "2027-01-01-092224-batch",
+   "bundle_hashes": {
+    "scout": "ff6640574ab1f26f604c0f2058eb25a97d1b2ec3206eb9bfe9a64053c9c6348b",
+    "verifier-a": "a8e78711d59a46a16cc2efcf59aedc36c61764ab96845defc9b8056ecc1482ec",
+    "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
+    "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
+   }
+  },
+  {
+   "at": "2027-01-01T09:38:12.232871+00:00",
+   "bank_id": "agroha-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC /insured-banks page directly (page states 'updated as on December 21, 2026'): entry 'Agroha Co Op Urban Bank Ltd.,Hyderabad,Telangana' appears once, in the active alphabetical insured-bank list. Bank's FY 2024-25 directors' report (inspected capture) adds 'The deposits have been insured and DICGC premium fee is paid up-to-date.' Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7487d7d0",
+    "verifier_a": "verifiera-8da7e26e",
+    "verifier_b": "verifierb-5ddf1246",
+    "reviewer": "review-0fa78195"
+   },
+   "bundle": "2027-01-01-092224-batch",
+   "bundle_hashes": {
+    "scout": "ff6640574ab1f26f604c0f2058eb25a97d1b2ec3206eb9bfe9a64053c9c6348b",
+    "verifier-a": "a8e78711d59a46a16cc2efcf59aedc36c61764ab96845defc9b8056ecc1482ec",
+    "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
+    "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
+   }
+  },
+  {
+   "at": "2027-01-01T09:38:12.232871+00:00",
+   "bank_id": "agroha-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Office-holder currency is unresolved, so this needs a human/refresh. I inspected /audit-report/: 'Sd/- Nandkishor Baheti(Chief Executive Officer), Date: 12.05.2025' — the only official attestation, 19 months old at 2027-01-01 and outside md_ceo's 365-day TTL. Verifier A confirmed the same value with this caveat; Verifier B abstained over the same gap and noted directory leads (Tracxn: Lakshmana Rao Dumpa; NAFCUB member contact D. Lakshmana Rao) pointing to a possible change. No verifier rejected, but accepting a 2025-05-12 CEO now would stamp review_after 2028-01-01 on a stale value; hold until a newer official source names the current CEO.",
+   "value": null,
+   "requested_value": "Nandkishor Baheti",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-7487d7d0",
+    "verifier_a": "verifiera-8da7e26e",
+    "verifier_b": "verifierb-5ddf1246",
+    "reviewer": "review-0fa78195"
+   },
+   "bundle": "2027-01-01-092224-batch",
+   "bundle_hashes": {
+    "scout": "ff6640574ab1f26f604c0f2058eb25a97d1b2ec3206eb9bfe9a64053c9c6348b",
+    "verifier-a": "a8e78711d59a46a16cc2efcf59aedc36c61764ab96845defc9b8056ecc1482ec",
+    "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
+    "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
+   }
+  },
+  {
+   "at": "2027-01-01T09:38:12.232871+00:00",
+   "bank_id": "agroha-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the bank's FY 2024-25 directors' report (inspected capture) states 'The expenses are in conformity with Sec. 45(2) and Sec.116(c) of the Telangana State Co-operative Societies Act, 1964' and acknowledges the 'Department of Co-operation Government of Telangana State'. The value is the standard rendering of that state registration authority (no direct registrar record was fetchable by either verifier or the Scout); jurisdiction is firmly supported.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7487d7d0",
+    "verifier_a": "verifiera-8da7e26e",
+    "verifier_b": "verifierb-5ddf1246",
+    "reviewer": "review-0fa78195"
+   },
+   "bundle": "2027-01-01-092224-batch",
+   "bundle_hashes": {
+    "scout": "ff6640574ab1f26f604c0f2058eb25a97d1b2ec3206eb9bfe9a64053c9c6348b",
+    "verifier-a": "a8e78711d59a46a16cc2efcf59aedc36c61764ab96845defc9b8056ecc1482ec",
+    "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
+    "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
+   }
   }
  ]
 }
