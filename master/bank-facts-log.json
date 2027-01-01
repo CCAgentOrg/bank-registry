@@ -66623,6 +66623,126 @@
     "verifier-b": "0523882b6e97fe98ce12d65823192446cbae4fccd6eef1199a599777d6043c61",
     "review": "6dd7d672c1f6c0bca20de5f583ee14fc0a769731f010645192e97db885ff1ac7"
    }
+  },
+  {
+   "at": "2027-01-01T16:23:11.035006+00:00",
+   "bank_id": "bantra-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dicgc.org.in/insured-banks (updated as on December 21, 2026): the active insured-banks list under B contains 'Bantra Co-Operative Bank Ltd.,,Howrahn,West Bengal'. Both verifiers confirmed the same value from the same roll; identity tied by name, Howrah/West Bengal locality and GLEIF LEI 3358001YPSDUSHWR8545 for THE BANTRA CO-OPERATIVE BANK LIMITED at 10 Narasingha Dutta Road, Howrah 711101.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-75be2fe5",
+    "verifier_a": "verifiera-cb53bdf6",
+    "verifier_b": "verifierb-5fe6d288",
+    "reviewer": "review-b842383c"
+   },
+   "bundle": "2027-01-01-161638-batch",
+   "bundle_hashes": {
+    "scout": "d277d0f85cab377f9fa6428478d2e8f2f7f463c005eb49e5c71c4fed79d2f3cb",
+    "verifier-a": "981d9f00327e9914725238f2a752a1f4c0b8d141342c78894f0de3ca1b73576d",
+    "verifier-b": "6e3c10c287b4cb450252bd69e068749d164297e4f226191f7605f367220c41db",
+    "review": "d9db93d9d946e5f5a60133f152dad3874fe94371a7c587b037940a33d4dcb4d6"
+   }
+  },
+  {
+   "at": "2027-01-01T16:23:11.035006+00:00",
+   "bank_id": "bantra-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Dainik Statesman centenary report (2026-11-18): 'দি ব্যাঁটরা কো-অপারেটিভ ব্যাঙ্ক লিমিটেড। ১৯২৭ সালে প্রতিষ্ঠিত এই সমবায় ব্যাঙ্কের শতবর্ষ উপলক্ষে...' and '১৯২৭ সালে ... ব্যাঁটরা কো-অপারেটিভ সোসাইটির আত্মপ্রকাশ ঘটে'; GLEIF LEI record gives creationDate 1927-03-29T18:30:00Z. Both verifiers confirmed 1927; year precision matches the published evidence.",
+   "value": "1927",
+   "requested_value": "1927",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-75be2fe5",
+    "verifier_a": "verifiera-cb53bdf6",
+    "verifier_b": "verifierb-5fe6d288",
+    "reviewer": "review-b842383c"
+   },
+   "bundle": "2027-01-01-161638-batch",
+   "bundle_hashes": {
+    "scout": "d277d0f85cab377f9fa6428478d2e8f2f7f463c005eb49e5c71c4fed79d2f3cb",
+    "verifier-a": "981d9f00327e9914725238f2a752a1f4c0b8d141342c78894f0de3ca1b73576d",
+    "verifier-b": "6e3c10c287b4cb450252bd69e068749d164297e4f226191f7605f367220c41db",
+    "review": "d9db93d9d946e5f5a60133f152dad3874fe94371a7c587b037940a33d4dcb4d6"
+   }
+  },
+  {
+   "at": "2027-01-01T16:23:11.035006+00:00",
+   "bank_id": "bantra-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC list places the bank at 'Howrah[n], West Bengal'; fetched Dainik Statesman report gives 'হাওড়ার ১০, নরসিংহ দত্ত রোড, কদমতলায়'; GLEIF legal and headquarters address is 10, NARASINGHA DUTTA ROAD, KADAMTOLA, HOWRAH, IN-WB 711101. Both verifiers confirmed.",
+   "value": "Howrah, West Bengal",
+   "requested_value": "Howrah, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-75be2fe5",
+    "verifier_a": "verifiera-cb53bdf6",
+    "verifier_b": "verifierb-5fe6d288",
+    "reviewer": "review-b842383c"
+   },
+   "bundle": "2027-01-01-161638-batch",
+   "bundle_hashes": {
+    "scout": "d277d0f85cab377f9fa6428478d2e8f2f7f463c005eb49e5c71c4fed79d2f3cb",
+    "verifier-a": "981d9f00327e9914725238f2a752a1f4c0b8d141342c78894f0de3ca1b73576d",
+    "verifier-b": "6e3c10c287b4cb450252bd69e068749d164297e4f226191f7605f367220c41db",
+    "review": "d9db93d9d946e5f5a60133f152dad3874fe94371a7c587b037940a33d4dcb4d6"
+   }
+  },
+  {
+   "at": "2027-01-01T16:23:11.035006+00:00",
+   "bank_id": "bantra-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF golden-copy LEI record (FULLY_CORROBORATED, ISSUED) legalName 'THE BANTRA CO-OPERATIVE BANK LIMITED' at the same Howrah address; fetched Dainik Statesman headline 'শতবর্ষে পদার্পণ করল দি ব্যাঁটরা কো-অপারেটিভ ব্যাঙ্ক লিমিটেড' (The Bantra Co-operative Bank Limited); DICGC short form 'Bantra Co-Operative Bank Ltd.'. Both verifiers confirmed the same value; capitalisation difference is not substantive.",
+   "value": "The Bantra Co-operative Bank Limited",
+   "requested_value": "The Bantra Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-75be2fe5",
+    "verifier_a": "verifiera-cb53bdf6",
+    "verifier_b": "verifierb-5fe6d288",
+    "reviewer": "review-b842383c"
+   },
+   "bundle": "2027-01-01-161638-batch",
+   "bundle_hashes": {
+    "scout": "d277d0f85cab377f9fa6428478d2e8f2f7f463c005eb49e5c71c4fed79d2f3cb",
+    "verifier-a": "981d9f00327e9914725238f2a752a1f4c0b8d141342c78894f0de3ca1b73576d",
+    "verifier-b": "6e3c10c287b4cb450252bd69e068749d164297e4f226191f7605f367220c41db",
+    "review": "d9db93d9d946e5f5a60133f152dad3874fe94371a7c587b037940a33d4dcb4d6"
+   }
+  },
+  {
+   "at": "2027-01-01T16:23:11.035006+00:00",
+   "bank_id": "bantra-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered legal name identifies a co-operative bank; fetched Dainik Statesman report calls it a 'সমবায় ব্যাঙ্ক' addressing customers and members ('গ্রাহক ও সদস্যদের'), and describes its conversion from a co-operative society to a bank in 1986. Packet category ucb-o; both verifiers confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-75be2fe5",
+    "verifier_a": "verifiera-cb53bdf6",
+    "verifier_b": "verifierb-5fe6d288",
+    "reviewer": "review-b842383c"
+   },
+   "bundle": "2027-01-01-161638-batch",
+   "bundle_hashes": {
+    "scout": "d277d0f85cab377f9fa6428478d2e8f2f7f463c005eb49e5c71c4fed79d2f3cb",
+    "verifier-a": "981d9f00327e9914725238f2a752a1f4c0b8d141342c78894f0de3ca1b73576d",
+    "verifier-b": "6e3c10c287b4cb450252bd69e068749d164297e4f226191f7605f367220c41db",
+    "review": "d9db93d9d946e5f5a60133f152dad3874fe94371a7c587b037940a33d4dcb4d6"
+   }
   }
  ]
 }
