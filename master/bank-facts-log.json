@@ -62003,6 +62003,174 @@
     "verifier-b": "1e2a28c2a3adcbf47a5f69015ff9059ad39cde8c1d9f75108dc0503a4d048488",
     "review": "3bf9384cfd1c054b097ad7fa11a4d80fb71b9230e2a4441f6747f988964ace46"
    }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently checked the RBI press release PDF (2023-08-25) and the DICGC de-registered banks page: both name 'Akola Merchant Co-operative Bank Ltd.' consistently; identity is tied to the packet anchors (Maharashtra urban co-op bank, IFSC AKMX, distinct from Akola Urban Co-op Bank and Akola Janata Commercial Co-op Bank). Both verifiers confirm.",
+   "value": "Akola Merchant Co-operative Bank Ltd.",
+   "requested_value": "Akola Merchant Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI amalgamation press release locates the bank at Akola, Maharashtra, and the Maharashtra State Co-operative Bank voters list (constituency 50(D)) gives the registered address at Nisrag Plaza, Damle Chowk, Akola, Dist. Akola, PIN 444001. Both verifiers confirm; I verified the voters-list row directly.",
+   "value": "Akola, Maharashtra",
+   "requested_value": "Akola, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The MSC Bank voters-list row for 'AKOLA MERCHANT CO-OP. BANK LTD. AKOLA' shows registration number/date 'AKL/AKL/BNK/0/107 dt. 9/6/1988'; the list uses DD/MM/YYYY (sibling rows 'Akl/103 dt. 19/04/1963'), so the co-operative society registration (incorporation) date is 1988-06-09. Verified in the fetched PDF text; both verifiers confirm.",
+   "value": "1988-06-09",
+   "requested_value": "1988-06-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Exact string appears in the 'REGISTRATION NUMBER / DATE' column of the bank's row in the MSC Bank voters list PDF, fetched and inspected directly. Both verifiers confirm; the 0/O glyph ambiguity was noted by Verifier A but the extracted document text reads '0'.",
+   "value": "AKL/AKL/BNK/0/107",
+   "requested_value": "AKL/AKL/BNK/0/107",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's Maharashtra society registration identifier (AKL/AKL/BNK/... format, District Akola) in the MSC Bank urban co-op voters list ties it to Maharashtra's Registrar of Co-operative Societies; the Maharashtra government cooperation department page confirms the state CC & RCS is the registering authority under the MCS Act 1960. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Registered primary urban co-operative bank listed under urban co-op banks constituency in the MSC Bank voters list and named 'Co-Operative Bank Ltd.' on the DICGC de-registered list; 'cooperative' is the schema enum value. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:33.979753+00:00",
+   "bank_id": "akola-merchant-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC de-registered banks page (updated as on August 12, 2026): 'Akola Merchant Co-Operative Bank Ltd. [Amalgamated With The Jalgaon People’S Co-Operative Bank Ltd, Maharashtra]'. The RBI press release (2023-08-25) confirms the amalgamation into The Jalgaon Peoples Co-operative Bank Ltd. effective 2023-08-28, so this bank is no longer separately insured. Both verifiers confirm, including absence from the insured-banks list.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-339d0406",
+    "verifier_a": "verifiera-81285633",
+    "verifier_b": "verifierb-fa7b06a5",
+    "reviewer": "review-892e0665"
+   },
+   "bundle": "2027-01-01-101259-batch",
+   "bundle_hashes": {
+    "scout": "b47d7330d33084d5efe52fc83ea38a196ec2635f832671573fa86458d3d7a6f5",
+    "verifier-a": "9fc75ce53869251ed24f57355e13c62599c112f0aa89345c58519fba39cde5bb",
+    "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
+    "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
+   }
   }
  ]
 }
