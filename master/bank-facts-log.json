@@ -54435,6 +54435,198 @@
     "verifier-b": "1020d6f46cd3cb5bfffb17ce1222e4d4923e382ef456e4e837b9f3d234a38492",
     "review": "131c5218a3ff6342aa6310a7368d502d0f25968aede066f4088b53ee440eee9d"
    }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched www.cosmos.bank.in/about-us and read the verbatim footer statement '(Cosmos Co-operative Bank Ltd., is registered with DICGC)' with the dicgc.org.in link.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I extracted the 120th Annual Report 2025-26 PDF text: 'Reg. No.20, dated 18th January 1906' and 'Cosmos Co-operative Bank Ltd. (\"the Bank\") was established on 18th January, 1906'.",
+   "value": "1906-01-18",
+   "requested_value": "1906-01-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; Annual Report lists 'Registered Office: Cosmos Bhavan, Plot No. 6, S. No. 132/B, ICS Colony, Ganeshkhind, Pune 411 007' and the official site footer shows the Pune Ganeshkhind Road address.",
+   "value": "Pune, Maharashtra",
+   "requested_value": "Pune, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; Annual Report cover states 'Name of the Bank: Cosmos Co-operative Bank Ltd. (Multistate Scheduled Bank)' and the official site uses the same name.",
+   "value": "Cosmos Co-operative Bank Ltd.",
+   "requested_value": "Cosmos Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; about-us page names 'Mrs. Apekshita Thipsay Managing Director' and the Annual Report 2025-26 Management Team page lists her as Managing Director (AGM notice dated 05 June 2026 signed by her).",
+   "value": "Apekshita Thipsay",
+   "requested_value": "Apekshita Thipsay",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank is a multi-state scheduled co-operative bank registered under the Co-operative Credit Societies Act 1904 and later the Multistate Co-operative Societies Act, 1984.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; Annual Report references 'Subject to approval from Reserve Bank of India and Central Registrar of Co-operative Societies, New Delhi' and the registration number carries the MSCS/CR (Central Registrar) prefix.",
+   "value": "Central Registrar of Co-operative Societies, New Delhi",
+   "requested_value": "Central Registrar of Co-operative Societies, New Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
+  },
+  {
+   "at": "2027-01-01T03:31:38.338998+00:00",
+   "bank_id": "cosmos-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; Annual Report text reads 'Under Multistate Co-op Soc. Act, 1984, MSCS/CR/72/97 dated 28th November 1997', alongside historical 'Reg. No.20, dated 18th January 1906'.",
+   "value": "MSCS/CR/72/97",
+   "requested_value": "MSCS/CR/72/97",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be09c7ea",
+    "verifier_a": "verifiera-d0c4a7c9",
+    "verifier_b": "verifierb-2a7a60c5",
+    "reviewer": "review-71dc7b78"
+   },
+   "bundle": "2027-01-01-032150-batch",
+   "bundle_hashes": {
+    "scout": "244d77007e223ccefb8a310adc33683c434cba86f318f5ec85f72310edff1674",
+    "verifier-a": "9b3215fed394228b9805396de09774c86452279ba1e4c47d191b562ad76a524f",
+    "verifier-b": "7c0558340f8d807abe396060a4a7b4f388dcaa6d0d25eae13363cac8c1230736",
+    "review": "6befa127b9c56d15602a400433069f2369769237d73fb9daf2403fe39bbe3024"
+   }
   }
  ]
 }
