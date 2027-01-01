@@ -62507,6 +62507,174 @@
     "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
     "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
    }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently fetched DICGC 'List of Insured Banks' (updated 21 Dec 2026) contains 'Alleppey Urban Co-Operative Bank Ltd,Alapuzha,Kerala' in the insured section, and the bank's own homepage at apex alpyurban.bank.in (IFS Code IBKL0305AUC) advertises 'Deposits under DICGC'. Both verifiers confirm; identity tied by apex, IFSC and name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage text states the bank was 'registered as a Karshaka Thozhilali Society in the year 1959 and started its operations on 02-05-1959'; only the registration year is published, so YYYY precision is correct. Both verifiers confirm the same value.",
+   "value": "1959",
+   "requested_value": "1959",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage footer gives registered office at 'Pitchu Iyer Junction,Cullen Road, Alappuzha'; DICGC lists the bank under 'Alapuzha,Kerala'. Identity tied by apex/IFSC and name; both verifiers confirm.",
+   "value": "Alappuzha, Kerala",
+   "requested_value": "Alappuzha, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC lists 'Alleppey Urban Co-Operative Bank Ltd' and the bank site header carries 'THE ALLEPPEY URBAN CO-OPERATIVE BANK LTD NO A-67'; spelling variants only, same entity. Both verifiers confirm.",
+   "value": "Alleppey Urban Co-Operative Bank Ltd",
+   "requested_value": "Alleppey Urban Co-Operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage states the bank was registered as a Karshaka Thozhilali Society in 1959 and converted to an Urban Co-op Bank in 1971; it appears in DICGC's co-operative insured-bank list. Both verifiers confirm the 'cooperative' enum.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage header reads 'THE ALLEPPEY URBAN CO-OPERATIVE BANK LTD NO A-67' and footer reads 'The Alleppey Urban Co-Operatve Bank Ltd No A 67'. Both verifiers confirm the same value from the bank's own site.",
+   "value": "A-67",
+   "requested_value": "A-67",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
+  },
+  {
+   "at": "2027-01-01T10:26:20.671675+00:00",
+   "bank_id": "alleppey-urban-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is a Kerala-registered co-operative society (society no A-67, Alappuzha, registered 1959 as a Karshaka Thozhilali Society), and the fetched Kerala Department of Co-operation site (cooperation.kerala.gov.in) carries the Registrar Office / Registrar of Co-operative Societies as the state co-operative authority. Both verifiers confirm the same value; note the support is inference from state registration plus the registrar's office, not a fetched registration certificate.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-53569478",
+    "verifier_a": "verifiera-ef03c46e",
+    "verifier_b": "verifierb-4a38c949",
+    "reviewer": "review-b3e95a9c"
+   },
+   "bundle": "2027-01-01-102255-batch",
+   "bundle_hashes": {
+    "scout": "3adcf06514096eefad580e1950007186580d3a9d39d6f4477a9bd730439f40a4",
+    "verifier-a": "46ee42a073083281b19a879631a7ab331fcfcdaa1ee3d4c4353a4a4eeb7d381d",
+    "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
+    "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
+   }
   }
  ]
 }
