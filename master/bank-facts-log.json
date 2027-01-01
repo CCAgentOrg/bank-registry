@@ -59651,6 +59651,174 @@
     "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
     "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
    }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks (page states 'List has been updated as on December 21, 2026') and found the entry 'Abhinav Sahakari Bank Ltd.,,Dombivali,Maharashtra'; identity tied by the packet apex abhinav.bank.in and the bank's Dombivali, Maharashtra head office. The same J&K.. note: a namesake 'Abhinav Sahakari Bank, Rahuri' is a separate de-registered entity and was not used. Bank's own About page footer also states the bank 'is registered with DICGC'. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://abhinav.bank.in/about-us/ which states 'The Abhinav Sahakari Bank Limited is established in 1976 at Dombivli East' and 'Bank started it's business on 20th September, 1976'. Registration/establishment date is not separately published, so the year-level value 1976 is the schema-correct shape under date_year. Both verifiers confirm.",
+   "value": "1976",
+   "requested_value": "1976",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://abhinav.bank.in/about-us/ showing 'Head Office Address P-48, M.I.D.C. Residential Zone ... Dombivali ( East ) 421 203' and the DICGC insured-banks register listing 'Abhinav Sahakari Bank Ltd.,,Dombivali,Maharashtra'. Dombivli/Dombivali is the same city (Thane district, Maharashtra). Both verifiers confirm.",
+   "value": "Dombivli, Maharashtra",
+   "requested_value": "Dombivli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://abhinav.bank.in/about-us/ where the body text reads 'The Abhinav Sahakari Bank Limited is established in 1976', while the site header/footer and DICGC register use the short form 'The Abhinav Sahakari Bank Ltd.'. Identity tied by the packet apex abhinav.bank.in. Both verifiers confirm.",
+   "value": "The Abhinav Sahakari Bank Limited",
+   "requested_value": "The Abhinav Sahakari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://abhinav.bank.in/about-us/management_teams/ which lists under Executive Officers 'Mr. Suresh Shinde Chief Executive Officer', and independently extracted the text of the 51st Annual Report 2025-26 PDF, which names 'Mr. Suresh Shinde holding the position of CEO of the Bank' and is signed 'Mr. S. M. Shinde, Chief Executive Officer'. Public office-holder only. Both verifiers confirm.",
+   "value": "Suresh Shinde",
+   "requested_value": "Suresh Shinde",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://abhinav.bank.in/about-us/ ('34,000+ Members', '17 branches', shareholder dividend under audit class A) and extracted text from the 51st Annual Report 2025-26 PDF which states 'The Bank is a co-operative society under the Maharashtra State Co-operative Societies Act, 1960'. Packet category is ucb-o. No controlling parent found. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:36:12.823075+00:00",
+   "bank_id": "abhinav-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer extracted the text of the 51st Annual Report 2025-26 PDF (https://abhinav.bank.in/storage/2026/08/51-Annual-Report-2025-26_compressed.pdf): the auditor's opinion cites the 'Maharashtra State Co-operative Societies Act 1960 (Amended in 2014)' together with 'the guideline issued by Reserve Bank of India and the Registrar of Co-operative Societies', and the report elsewhere refers to 'the Registrar of Societies'. The state qualifier follows from the Maharashtra statutory regime and the bank's Maharashtra registered office. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-efb11dc6",
+    "verifier_a": "verifiera-1c5449dd",
+    "verifier_b": "verifierb-a03e3583",
+    "reviewer": "review-2daea672"
+   },
+   "bundle": "2027-01-01-082922-batch",
+   "bundle_hashes": {
+    "scout": "29917c50342a31acf729ce50780bb39ec659951a6549c58d17233b4b4696cc64",
+    "verifier-a": "d34f50309bbfaadf4e9c720662f79036de3b753441717adf311a7b9f61afb59e",
+    "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
+    "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
+   }
   }
  ]
 }
