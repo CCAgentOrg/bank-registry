@@ -68283,6 +68283,126 @@
     "verifier-b": "c0996fbcd6cbf4da7f0dec62e75e65320c783ab2ca4204d4c16177052f55427f",
     "review": "f280cd998c99c745195c5908ac3601c85c6d3cba4256d2ecf3cc4dd40ba6b30d"
    }
+  },
+  {
+   "at": "2027-01-01T19:12:16.727532+00:00",
+   "bank_id": "bhilwara-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my own fetch of https://bucbbhilwara.bank.in/ shows title 'Home - BHILWARA URBAN CO-OPERATIVE BANK LTD.' and footer '© Copyrights Bhilwara Urban Co-operative Bank Ltd.'. Identity tied to the packet apex (bucbbhilwara.bank.in) and the sample IFSC HDFC0CBHLUB displayed in the site header, plus DICGC's insured-banks list entry 'Bhilwara Urban Co-Op. Bank Ltd.,Bhilwara,Rajasthan' (distinct from the Bhilwara DCCB namesake).",
+   "value": "BHILWARA URBAN CO-OPERATIVE BANK LTD.",
+   "requested_value": "BHILWARA URBAN CO-OPERATIVE BANK LTD.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f68a92e1",
+    "verifier_a": "verifiera-e566717c",
+    "verifier_b": "verifierb-d8f616aa",
+    "reviewer": "review-12099bb8"
+   },
+   "bundle": "2027-01-01-190721-batch",
+   "bundle_hashes": {
+    "scout": "cbba72147c4d3fe0891db8f7dc08c70eea56fdd1c076865f93f11ec4f2622e47",
+    "verifier-a": "6896ecd602805d595c481e48d8e6083f5d5d240417252f5b3cfa22e502d3dc49",
+    "verifier-b": "7fc7c0ebf69b73f906ac06d8f3aad9e5e291e5dd4d5c65d15baf43ad580dcea5",
+    "review": "eca3fedde203a3e4d6aa4af5e6244ae50f6ff76bc5aaad58403a7ae0f5f51cf9"
+   }
+  },
+  {
+   "at": "2027-01-01T19:12:16.727532+00:00",
+   "bank_id": "bhilwara-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched /bank-history/ and / directly and both state 'BHILWARA URBAN COOPERATIVE BANL LTD BHILWARA IS ESTABLISHED IN 1987.', and the homepage adds 'IT IS ONE OF THE OLDEST URBAN BANKS OF RAJASTHAN'. Year-only matches the schema (YYYY when no exact date is published); no contradicting year found.",
+   "value": "1987",
+   "requested_value": "1987",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f68a92e1",
+    "verifier_a": "verifiera-e566717c",
+    "verifier_b": "verifierb-d8f616aa",
+    "reviewer": "review-12099bb8"
+   },
+   "bundle": "2027-01-01-190721-batch",
+   "bundle_hashes": {
+    "scout": "cbba72147c4d3fe0891db8f7dc08c70eea56fdd1c076865f93f11ec4f2622e47",
+    "verifier-a": "6896ecd602805d595c481e48d8e6083f5d5d240417252f5b3cfa22e502d3dc49",
+    "verifier-b": "7fc7c0ebf69b73f906ac06d8f3aad9e5e291e5dd4d5c65d15baf43ad580dcea5",
+    "review": "eca3fedde203a3e4d6aa4af5e6244ae50f6ff76bc5aaad58403a7ae0f5f51cf9"
+   }
+  },
+  {
+   "at": "2027-01-01T19:12:16.727532+00:00",
+   "bank_id": "bhilwara-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of /contact/ shows 'Contact Information Urban Bhavan Nagori Garden, Bhilwara - 311001' and the site-wide footer labels the same address 'Head Office'; the history page places the bank among the oldest urban banks 'OF RAJASTHAN', and DICGC's list gives city/state 'Bhilwara,Rajasthan'.",
+   "value": "Bhilwara, Rajasthan",
+   "requested_value": "Bhilwara, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f68a92e1",
+    "verifier_a": "verifiera-e566717c",
+    "verifier_b": "verifierb-d8f616aa",
+    "reviewer": "review-12099bb8"
+   },
+   "bundle": "2027-01-01-190721-batch",
+   "bundle_hashes": {
+    "scout": "cbba72147c4d3fe0891db8f7dc08c70eea56fdd1c076865f93f11ec4f2622e47",
+    "verifier-a": "6896ecd602805d595c481e48d8e6083f5d5d240417252f5b3cfa22e502d3dc49",
+    "verifier-b": "7fc7c0ebf69b73f906ac06d8f3aad9e5e291e5dd4d5c65d15baf43ad580dcea5",
+    "review": "eca3fedde203a3e4d6aa4af5e6244ae50f6ff76bc5aaad58403a7ae0f5f51cf9"
+   }
+  },
+  {
+   "at": "2027-01-01T19:12:16.727532+00:00",
+   "bank_id": "bhilwara-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; fetched /bank-history/ text 'The bank has its special image in cooperative sector with its integirity,adherence to the prudent banking practice and technology' and the registered name 'BHILWARA URBAN CO-OPERATIVE BANK LTD.' with packet category ucb-o support the enum value cooperative; no controlling non-cooperative parent appears on the site.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f68a92e1",
+    "verifier_a": "verifiera-e566717c",
+    "verifier_b": "verifierb-d8f616aa",
+    "reviewer": "review-12099bb8"
+   },
+   "bundle": "2027-01-01-190721-batch",
+   "bundle_hashes": {
+    "scout": "cbba72147c4d3fe0891db8f7dc08c70eea56fdd1c076865f93f11ec4f2622e47",
+    "verifier-a": "6896ecd602805d595c481e48d8e6083f5d5d240417252f5b3cfa22e502d3dc49",
+    "verifier-b": "7fc7c0ebf69b73f906ac06d8f3aad9e5e291e5dd4d5c65d15baf43ad580dcea5",
+    "review": "eca3fedde203a3e4d6aa4af5e6244ae50f6ff76bc5aaad58403a7ae0f5f51cf9"
+   }
+  },
+  {
+   "at": "2027-01-01T19:12:16.727532+00:00",
+   "bank_id": "bhilwara-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I independently fetched the DICGC List of Insured Banks (https://www.dicgc.org.in/insured-banks) and found 'Bhilwara Urban Co-Op. Bank Ltd.,Bhilwara,Rajasthan' (separate from the namesake Central Co-Op. Bank Ltd., (Bhilwara) DCCB entry), and the bank's own footer on /, /bank-history/ and /contact/ states 'Bhilwara Urban Cooperative Bank Ltd is registered with DICGC'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f68a92e1",
+    "verifier_a": "verifiera-e566717c",
+    "verifier_b": "verifierb-d8f616aa",
+    "reviewer": "review-12099bb8"
+   },
+   "bundle": "2027-01-01-190721-batch",
+   "bundle_hashes": {
+    "scout": "cbba72147c4d3fe0891db8f7dc08c70eea56fdd1c076865f93f11ec4f2622e47",
+    "verifier-a": "6896ecd602805d595c481e48d8e6083f5d5d240417252f5b3cfa22e502d3dc49",
+    "verifier-b": "7fc7c0ebf69b73f906ac06d8f3aad9e5e291e5dd4d5c65d15baf43ad580dcea5",
+    "review": "eca3fedde203a3e4d6aa4af5e6244ae50f6ff76bc5aaad58403a7ae0f5f51cf9"
+   }
   }
  ]
 }
