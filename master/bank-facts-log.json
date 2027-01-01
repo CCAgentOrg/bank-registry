@@ -70035,6 +70035,198 @@
     "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
     "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
    }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I inspected ccbrajkot.bank.in/about directly: the site-wide Banking Details block states 'DICGC Assurance Citizens Co-op bank Ltd. Rajkot is registered with DICGC.' Verifier A also matched the Rajkot row 'Citizens Co-Operative Bank Ltd (Rajkot),Rajkot,Gujarat' on the DICGC insured-banks list, separating it from the Jammu namesake.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The official About page I fetched publishes the exact date: 'our Founder Shree Ashwinbhai N Mehta, who founded the Bank on 19th April, 1975.' Both verifiers confirmed it. The '1976' references (AR 2025-26 cover '1976 - 2026', 'Founder Managing Director 1976 - 2016', 'humble beginnings in 1976') are jubilee/commencement-year styling and less specific than the explicit founding-date sentence; the 52nd AGM in 2026 is consistent with 1975. The value repeated is the date the bank itself publishes, and the schema asks for the exact date when published.",
+   "value": "1975-04-19",
+   "requested_value": "1975-04-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verified in the Annual Report 2025-26 I extracted ('Head Office : Jawahar Road, Near Mahatma Gandhi Vidhyalaya, Rajkot-360 001') and the About page address 'Near Mahatma Gandhi Vidyalay, Jawahar Road, Rajkot-360001'; Gujarat is supported by the RBI licence 'ACD.GJ 76 P' and the Gujarat Registrar reference in the Board's report. Both verifiers confirmed.",
+   "value": "Rajkot, Gujarat",
+   "requested_value": "Rajkot, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The auditor's report in the Annual Report 2025-26 I fetched reads 'We have audited the accompanying financial statements of The Citizens Co-operative Bank Limited as on the date 31 March 2026'; both verifiers independently quoted the same audited name and the 'To, The Members Citizens Co-operative Bank Limited, RAJKOT' addressee. Trading style on the cover/site is 'Citizens Co-op bank Ltd. Rajkot', same entity.",
+   "value": "The Citizens Co-operative Bank Limited",
+   "requested_value": "The Citizens Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual Report 2025-26 (text I extracted) panel reads 'Managing Director & CEO SHRI HARITBHAI A MEHTA', and the AGM notice dated 04/06/2026 is signed 'Harit A. Mehta Managing Director & CEO'. Both verifiers confirmed from the same official filing; office-holder only, dated within the 365-day TTL.",
+   "value": "Harit A. Mehta",
+   "requested_value": "Harit A. Mehta",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page and Annual Report establish a co-operative bank ('achieved the status of a Multi-State Co-operative Bank', 'registered under Multi-State Co-op. Societies Act 2002'), with no controlling parent or shareholder; enum 'cooperative' fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own published registration number 'MSCS/CR/1263/2016' I saw on ccbrajkot.bank.in/about is in the Multi-State Co-operative Societies / Central Registrar series, the Annual Report I extracted cites the MSCS Act 2002 and thanks 'the Office of the Central Registrar of Co-operative Societies - New Delhi' among its authorities, and both verifiers confirmed. The registration number carries the Central Registrar (CR) identifier, so the authority and number are mutually consistent; lower-certainty inference flagged by Verifier B concerns the absence of a verbatim 'registered with the Central Registrar' sentence, not a competing authority.",
+   "value": "Central Registrar of Co-operative Societies, New Delhi",
+   "requested_value": "Central Registrar of Co-operative Societies, New Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
+  },
+  {
+   "at": "2027-01-01T22:06:39.472994+00:00",
+   "bank_id": "citizens-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched ccbrajkot.bank.in/about and read the Banking Details block verbatim: 'Registration No. MSCS/CR/1263/2016 RBI License No. ACD.GJ 76 P'. Both verifiers confirmed the same number; no conflicting registration number appears in the bundle.",
+   "value": "MSCS/CR/1263/2016",
+   "requested_value": "MSCS/CR/1263/2016",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-dc82b542",
+    "verifier_a": "verifiera-c83f84d2",
+    "verifier_b": "verifierb-117a12a6",
+    "reviewer": "review-0b7081ca"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "a6c62602f8bc7c1bf9bf8eadf4377ca9d2b865b1e5c5c6588b8406571e5881b0",
+    "verifier-a": "96390dddd700d04dbd3ff13b2d404d87d8c6de492f9923ddf8da0773f20d1853",
+    "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
+    "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
+   }
   }
  ]
 }
