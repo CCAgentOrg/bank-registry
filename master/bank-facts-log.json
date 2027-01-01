@@ -52455,6 +52455,174 @@
     "verifier-b": "475f7080affa6652e820240190867035fa1386d29cbffba562bb0aae222792fc",
     "review": "98936b26a204009efcddd048699a3ec82cb04953491057a091a921e878e1e244"
    }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched the DICGC List of Insured Banks (updated as on December 21, 2026) and found 'Zila Sahakari Bank Ltd., (Lucknow),' in the cooperative-bank section next to Kanpur and Moradabad; both verifiers independently confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC entry 'Zila Sahakari Bank Ltd., (Lucknow),' and GLEIF LEI 3358008NKVZ22L6ZPU25 legalName 'ZILA SAHKARI BANK LIMITED, LUCKNOW' (Jagdish Building, Lucknow 226001) match, and the bank's own domain titles itself 'Zila Sahkari Bank Ltd. Lucknow'; spelling variants consistent. Both verifiers confirmed.",
+   "value": "Zila Sahakari Bank Ltd., Lucknow",
+   "requested_value": "Zila Sahakari Bank Ltd., Lucknow",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank homepage states head office in District Hazaratganj, Lucknow; GLEIF legal/headquarters address is Jagdish Building, Lucknow, IN-UP; both verifiers confirmed with matching NCD DCCB row.",
+   "value": "Lucknow, Uttar Pradesh",
+   "requested_value": "Lucknow, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank homepage: 'The Bank commenced its Banking Business in the year 1906'; GLEIF creationDate 1906-03-09T18:30:00Z (10 Mar 1906 IST). Year-precision is appropriate given source date variation; both verifiers confirmed.",
+   "value": "1906",
+   "requested_value": "1906",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank homepage confirms registration under U.P. Co-op. Societies Act 1965 with RBI AACS licence; DICGC lists it among cooperative banks; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank GM/CEO page (about.php?id=31) names 'Mr. Avesh Pratap Maurya' as Chief Executive Officer; both verifiers confirmed with Lucknow press (2025-07 and later). Clone-prone HO Staff template page naming another CEO is on a shared Country Softech template (same text appears on another UP DCCB site), so not treated as contradictory evidence.",
+   "value": "Avesh Pratap Maurya",
+   "requested_value": "Avesh Pratap Maurya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
+  },
+  {
+   "at": "2027-01-01T02:07:51.552015+00:00",
+   "bank_id": "zila-sahakari-bank-lucknow",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank homepage states registration under the U.P. Co-operative Societies Act 1965, under which the registering authority is the Registrar of Co-operative Societies, Uttar Pradesh; both verifiers confirmed and noted the office name is statute-derived because registrar portals were unreachable.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b80fbc0a",
+    "verifier_a": "verifiera-ff78ca64",
+    "verifier_b": "verifierb-f722993b",
+    "reviewer": "review-f5528dbb"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "76904348c2a273ce3df85ea143021989ce39afe07b1c937cf5b01a82e68e1f48",
+    "verifier-a": "fbeaa33e75ec9be5d182dcf53fe579a469f28502fffd368d282048f4d6645a08",
+    "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
+    "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
+   }
   }
  ]
 }
