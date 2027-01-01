@@ -62675,6 +62675,174 @@
     "verifier-b": "21c5b4004a9f93551b70fe333a79e398b31b4c3cd59b25c352aabf843af9157a",
     "review": "fc4c955e8d9e1fe62e035ac77d71d711cbc813b54bf42c666dd0dc62fc236784"
    }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://amansbl.bank.in/ (title and site header/footer read 'Aman Sahakari Bank Ltd.', site-wide Banking Details block prints the KPR/HLE/BNK registration number and RBI licence UBD MAH 1089P) and DICGC's insured-banks list (updated 21 Dec 2026), which spells the same Ichalkaranji, Maharashtra bank 'Aman Sahakari Bank Limited', matching the packet alias. Both verifiers confirmed; identity tied by packet apex amansbl.bank.in and DICGC entry. The packet IFSC token AMAX appears nowhere (site prints ICIC00AMSBL), but name, alias, apex and DICGC entry are sufficient anchors.",
+   "value": "Aman Sahakari Bank Ltd.",
+   "requested_value": "Aman Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetch of the homepage Banking Details block shows 'Registration No. - KPR/HLE/BNK (O) 101/94-95 Dt. 22-6-94'; the 94-95 serial is consistent with FY 1994-95. Both verifiers independently confirmed the same date. The site's history section is an unfilled placeholder, so the society registration date is the best official date evidence; recorded as the establishment date per schema (YYYY-MM-DD supported by the printed 'Dt. 22-6-94').",
+   "value": "1994-06-22",
+   "requested_value": "1994-06-22",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /contact ('Location: 16/1536,Dargawale Complex ,Kolhapur Road, Ichalkaranji-416115'), the homepage footer with the same address, and DICGC's list which places 'Aman Sahakari Bank Limited Ichalkaranji,Ichalkaranji,Maharashtra'. State Maharashtra is corroborated by the MAH RBI licence code and the DICGC state column. Both verifiers confirmed the same value.",
+   "value": "Ichalkaranji, Maharashtra",
+   "requested_value": "Ichalkaranji, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /about, which carries the vision line 'To be a model co-operative banking institution.', plus the site-wide co-operative society registration number and RBI urban co-operative bank licence UBD MAH 1089P; packet category is ucb-o. Both verifiers confirmed; enum value 'cooperative' is directly supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026') and found 'Aman Sahakari Bank Limited Ichalkaranji,Ichalkaranji,Maharashtra' under the A entries; the bank's homepage also prints '[ Aman Sahakari Bank Ltd. is Registered with DICGC ]' linking dicgc.org.in. Primary-register confirmation by the Reviewer plus both verifier confirms.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetch of the homepage Banking Details block reads verbatim 'Registration No. - KPR/HLE/BNK (O) 101/94-95 Dt. 22-6-94', repeated in the footer of /about and /contact. Both verifiers confirmed the identical string.",
+   "value": "KPR/HLE/BNK (O) 101/94-95",
+   "requested_value": "KPR/HLE/BNK (O) 101/94-95",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
+  },
+  {
+   "at": "2027-01-01T11:04:37.437845+00:00",
+   "bank_id": "aman-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The registrar's office name is not printed on any fetched page: the value follows from the Maharashtra co-operative society registration number KPR/HLE/BNK (O) 101/94-95 (Kolhapur-district prefix, 1994-95 series), the Maharashtra RBI licence UBD MAH 1089P and the DICGC state entry Maharashtra, all re-checked by the Reviewer, combined with the schema definition ('The state Registrar of Co-operative Societies or equivalent authority'). Both verifiers confirmed the same value while flagging the inference; it matches the registry convention for Maharashtra co-operative banks (e.g. mumbai-district-central-co-operative-bank, kolhapur-district-central-co-operative-bank). Accepted as an inference from inspected primary evidence, not a verbatim quote.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ee9d0367",
+    "verifier_a": "verifiera-58e1e5ca",
+    "verifier_b": "verifierb-1bad3f3b",
+    "reviewer": "review-a39c0cc0"
+   },
+   "bundle": "2027-01-01-110102-batch",
+   "bundle_hashes": {
+    "scout": "35e1dca77c393575895299f24a2bb58632fa0e6e8a88414eb36e5b45eabcc7ef",
+    "verifier-a": "856d9f0468efa60b74e7d0b48cc904eba829e8c421daf1615dd39e8de5c56900",
+    "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
+    "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
+   }
   }
  ]
 }
