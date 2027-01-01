@@ -53491,6 +53491,198 @@
     "verifier-b": "e29ae067f0310252fef3fa31a90111924946936d0fd9c0168ec588eb4672d73f",
     "review": "61e5c6c194eb52928410ced9d3f7c3d735bdfbbcf657aeb421a56b2ed7beb537"
    }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://www.dicgc.org.in/insured-banks: the list headed 'updated as on December 21, 2026' carries the entry 'Andhra Pradesh Mahesh Co-Op. Urban Bank,Hyderabad,Telangana', matching bank name and packet apex apmahesh.bank.in / IFSC APMC. Both verifiers confirmed the same DICGC entry; no conflict.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://apmahesh.bank.in/aboutus.aspx: 'registered as a Primary Co-operative Society on 30th June, 1977. The Bank has commenced its operations on 9th August, 1978.' Registration/incorporation date is the establishment date per schema; the 'ESTD. 1978' branding reflects commencement of operations. Both verifiers confirmed the same value.",
+   "value": "1977-06-30",
+   "requested_value": "1977-06-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://apmahesh.bank.in/contactus.aspx: 'Head Office: 8-2-680/1&2, Road No.12, Banjara Hills, Hyderabad - 500034, Telangana, India'; the same head office address appears in the site footer of aboutus.aspx and on members-corner.aspx. Both verifiers confirmed. Scout's note that an older CRCS listing shows a Sherza Estate address does not contradict the bank's current registered/head office.",
+   "value": "Hyderabad, Telangana",
+   "requested_value": "Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://apmahesh.bank.in/aboutus.aspx: 'Andhra Pradesh Mahesh Co-operative Urban Bank Ltd. (popularly known as Mahesh Bank ) was registered as a Primary Co-operative Society...'. Matches packet alias 'ANDHRA PRADESH MAHESH CO OPERATIVE URBAN BANK LTD' and the 2025 Election Notice PDF on the bank's own domain. Both verifiers confirmed.",
+   "value": "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd.",
+   "requested_value": "Andhra Pradesh Mahesh Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://apmahesh.bank.in/aboutus.aspx: 'Sri V Arvind has taken charge of the Bank as Managing Director & Chief Executive Officer on 1 st Feb 2024'; the site's Senior Management block also lists 'V Arvind Managing Director & CEO' and https://apmahesh.bank.in/awards.aspx (18.9.2025) names 'Sri V. Arvind, Managing Director & CEO'. Verifier B's note that the sentence was absent from its fetched aboutus.aspx appears to be a rendering difference on that page (the block is also an image); the value is independently supported by awards.aspx and by the aboutus text I fetched. Both verifiers confirmed. Note: the elected Board lists Virendra Kumar Khandelwal as a 'Managing Director' director and Sri Ram Narayana Boga as the Telangana High Court-appointed officer for day-to-day administration; the MD & CEO office is V. Arvind.",
+   "value": "V. Arvind",
+   "requested_value": "V. Arvind",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://apmahesh.bank.in/aboutus.aspx: 'Andhra Pradesh Mahesh Co-operative Urban Bank Limited is India's premier Urban Co-operative Banking Institution', and the page states it is a Multi-State Scheduled Co-operative Bank. Enum value 'cooperative' is the correct classification. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://apmahesh.bank.in/aboutus.aspx: 'registered as a Multi-State Co-operative Bank under the Multi-State Co-operative Societies Act, 1984 with effect from 30.05.2001' and repeated references to the Central Registrar; https://apmahesh.bank.in/members-corner.aspx: arbitration 'under Section 84 of the Multi State Co-operative Societies Act, 2002 ... appointed by the Central Registrar of Co-operative Societies, New Delhi'. The MSCS/CR registration prefix confirms the Central Registrar. Both verifiers confirmed.",
+   "value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "requested_value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
+  },
+  {
+   "at": "2027-01-01T02:28:46.383090+00:00",
+   "bank_id": "a-p-mahesh-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Source URL re-fetched and live: https://apmahesh.bank.in/pdf/Election_NOTICE%20-%20final%20proof.pdf (HTTP 200, PDF created 2025-11-15 on the bank's own domain). Scout, Verifier A and Verifier B each independently fetched it and quoted the identical head 'ANDHRA PRADESH MAHESH CO-OPERATIVE URBAN BANK LTD., HYDERABAD REGD. NO. : MSCS/CR/128/2001'. My runtime could not decode the PDF text stream, so I relied on the identical three-way extract plus the directly read aboutus.aspx statement that the Multi-State registration took effect 30.05.2001, consistent with the '/2001' in the number. No conflict in the bundle.",
+   "value": "MSCS/CR/128/2001",
+   "requested_value": "MSCS/CR/128/2001",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-01d0f545",
+    "verifier_a": "verifiera-cd986c72",
+    "verifier_b": "verifierb-236ffd97",
+    "reviewer": "review-03bd38c5"
+   },
+   "bundle": "2027-01-01-021834-batch",
+   "bundle_hashes": {
+    "scout": "4dc42b47897f565cd74eaeda1380dc4c6576f49ee578626799a7bb80a8802540",
+    "verifier-a": "388f63fb803510d2dba17d5de60a9619ada09f14f8432f6c64d9ca5bbac8c111",
+    "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
+    "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
+   }
   }
  ]
 }
