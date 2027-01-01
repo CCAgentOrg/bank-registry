@@ -50381,6 +50381,150 @@
     "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
     "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
    }
+  },
+  {
+   "at": "2027-01-01T00:11:27.613330+00:00",
+   "bank_id": "zila-sahakari-bank-bijnor",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched dicgc.org.in/insured-banks myself (HTTP 200, page links the 21.12.2026 active-insured-banks list) and it carries the entry 'Bijnor District Co-Operative Bank Ltd.,'. The DICGC row has no city/state field, but it is the only district co-operative bank for Bijnor; the separate 'The Bijnor Urban Co-Op. Bank Ltd.,Bijnor,Uttar Pradesh' is an urban namesake excluded by category. Identity tied by packet category dccb, alias 'ZILA SAHKARI BANK LTD BIJNOR' and apex dcbbijnor.bank.in, whose header links dicgc.org.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb98e6a2",
+    "verifier_a": "verifiera-486a03b8",
+    "verifier_b": "verifierb-c24581bf",
+    "reviewer": "review-a4827b2a"
+   },
+   "bundle": "2027-01-01-000814-batch",
+   "bundle_hashes": {
+    "scout": "d7ddcab8928403d24bc0f5e2a761be6361a2041e7ce115a6070abc7f37fd1249",
+    "verifier-a": "af004f5e2748ac3da68f45c9c7e7416d3eb6a472df45da972babfa5044fdffa6",
+    "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
+    "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
+   }
+  },
+  {
+   "at": "2027-01-01T00:11:27.613330+00:00",
+   "bank_id": "zila-sahakari-bank-bijnor",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched dcbbijnor.bank.in/about.php?id=29 (History) and index.php: 'dating back to 30 October 1914, when the bank was established', with the timeline block 'ESTABLISHED 1914 / 30 October 1914'; the homepage repeats 'dating back to 30 October 1914'. Full YYYY-MM-DD precision is published by the bank itself.",
+   "value": "1914-10-30",
+   "requested_value": "1914-10-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb98e6a2",
+    "verifier_a": "verifiera-486a03b8",
+    "verifier_b": "verifierb-c24581bf",
+    "reviewer": "review-a4827b2a"
+   },
+   "bundle": "2027-01-01-000814-batch",
+   "bundle_hashes": {
+    "scout": "d7ddcab8928403d24bc0f5e2a761be6361a2041e7ce115a6070abc7f37fd1249",
+    "verifier-a": "af004f5e2748ac3da68f45c9c7e7416d3eb6a472df45da972babfa5044fdffa6",
+    "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
+    "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
+   }
+  },
+  {
+   "at": "2027-01-01T00:11:27.613330+00:00",
+   "bank_id": "zila-sahakari-bank-bijnor",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of index.php gives 'Head Office located at Civil Lines, Bijnor – 246701, Uttar Pradesh' and about.php?id=29 gives 'Head Office Location: Civil Lines, Bijnor – 246701, Uttar Pradesh'; city and state match the claimed value.",
+   "value": "Bijnor, Uttar Pradesh",
+   "requested_value": "Bijnor, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb98e6a2",
+    "verifier_a": "verifiera-486a03b8",
+    "verifier_b": "verifierb-c24581bf",
+    "reviewer": "review-a4827b2a"
+   },
+   "bundle": "2027-01-01-000814-batch",
+   "bundle_hashes": {
+    "scout": "d7ddcab8928403d24bc0f5e2a761be6361a2041e7ce115a6070abc7f37fd1249",
+    "verifier-a": "af004f5e2748ac3da68f45c9c7e7416d3eb6a472df45da972babfa5044fdffa6",
+    "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
+    "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
+   }
+  },
+  {
+   "at": "2027-01-01T00:11:27.613330+00:00",
+   "bank_id": "zila-sahakari-bank-bijnor",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Body text on index.php and about.php?id=29 reads 'Zila Sahkari Bank Ltd. Bijnor', and the GM/CEO page renders 'जिला सहकारी बैंक लिमिटेड, बिजनौर' (= Zila Sahakari Bank Ltd., Bijnor), matching the packet alias 'ZILA SAHKARI BANK LTD BIJNOR'. Page titles/footer use the variant transliteration 'Sehkari' and DICGC angles it as 'Bijnor District Co-Operative Bank Ltd.' — transliteration variants of the same entity, not a conflicting name.",
+   "value": "Zila Sahkari Bank Ltd. Bijnor",
+   "requested_value": "Zila Sahkari Bank Ltd. Bijnor",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb98e6a2",
+    "verifier_a": "verifiera-486a03b8",
+    "verifier_b": "verifierb-c24581bf",
+    "reviewer": "review-a4827b2a"
+   },
+   "bundle": "2027-01-01-000814-batch",
+   "bundle_hashes": {
+    "scout": "d7ddcab8928403d24bc0f5e2a761be6361a2041e7ce115a6070abc7f37fd1249",
+    "verifier-a": "af004f5e2748ac3da68f45c9c7e7416d3eb6a472df45da972babfa5044fdffa6",
+    "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
+    "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
+   }
+  },
+  {
+   "at": "2027-01-01T00:11:27.613330+00:00",
+   "bank_id": "zila-sahakari-bank-bijnor",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched dcbbijnor.bank.in/about.php?id=31, the live page titled 'GM/CEO Message', which reads 'GM/CEO Message Mr. Avanendra Tomar' above the Hindi message. Caveat noted, not a conflict: the page is undated, so currency is inferred from it being the live current-menu page on a site carrying 2025-26 notices; the Board page's 'Mr. Abhinav Tomar' is listed as a Director (different given name and a different role, out of scope for this field).",
+   "value": "Avanendra Tomar",
+   "requested_value": "Avanendra Tomar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb98e6a2",
+    "verifier_a": "verifiera-486a03b8",
+    "verifier_b": "verifierb-c24581bf",
+    "reviewer": "review-a4827b2a"
+   },
+   "bundle": "2027-01-01-000814-batch",
+   "bundle_hashes": {
+    "scout": "d7ddcab8928403d24bc0f5e2a761be6361a2041e7ce115a6070abc7f37fd1249",
+    "verifier-a": "af004f5e2748ac3da68f45c9c7e7416d3eb6a472df45da972babfa5044fdffa6",
+    "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
+    "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
+   }
+  },
+  {
+   "at": "2027-01-01T00:11:27.613330+00:00",
+   "bank_id": "zila-sahakari-bank-bijnor",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of index.php shows 'a proud legacy of cooperative banking' and about.php?id=32 shows 'Based on Co-operative principles and values to be the role model of co-operative banks'; packet category is dccb (district central co-operative bank). Enum value 'cooperative' fits.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb98e6a2",
+    "verifier_a": "verifiera-486a03b8",
+    "verifier_b": "verifierb-c24581bf",
+    "reviewer": "review-a4827b2a"
+   },
+   "bundle": "2027-01-01-000814-batch",
+   "bundle_hashes": {
+    "scout": "d7ddcab8928403d24bc0f5e2a761be6361a2041e7ce115a6070abc7f37fd1249",
+    "verifier-a": "af004f5e2748ac3da68f45c9c7e7416d3eb6a472df45da972babfa5044fdffa6",
+    "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
+    "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
+   }
   }
  ]
 }
