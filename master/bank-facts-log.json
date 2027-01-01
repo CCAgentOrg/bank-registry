@@ -49961,6 +49961,226 @@
     "verifier-b": "8014ef4cffc7b53e07be0c46ffe44b9e14224bf708748e47571633e2a7c149f4",
     "review": "171b87d0c4f2cba5b94c7b9b87b03e4fc9b6f21dee75d55d9754f16089fd6ace"
    }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently checked the DICGC insured-banks list (updated 2026-12-21), which carries the Uttarakhand state co-operative bank under its pre-rename form 'Uttaranchal Rajya Sahakari Bank Ltd.' (distinct from the separate Rishikesh urban bank entry), and the bank's own MD page stating deposits are covered by deposit insurance. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site page /the-bank/ fetched this run states the bank 'came into existence on 27 Feb. 2004'; identity tied by apex domain ukscb.bank.in, name, Haldwani head office and SCB category. Both verifiers confirm.",
+   "value": "2004-02-27",
+   "requested_value": "2004-02-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC insured-banks list shows the Uttarakhand state co-operative bank recorded under the legacy name 'Uttaranchal Rajya Sahakari Bank Ltd.' with no separate current-name entry for the apex bank. Both verifiers confirm.",
+   "value": [
+    "Uttaranchal Rajya Sahakari Bank Ltd."
+   ],
+   "requested_value": [
+    "Uttaranchal Rajya Sahakari Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's /contact-us/ and /the-bank/ pages fetched this run give Head Office Administrative Bhawan, Nainital Road, Haldwani, Uttarakhand-263139; RBI state co-operative banks list agrees. Both verifiers confirm.",
+   "value": "Haldwani, Uttarakhand",
+   "requested_value": "Haldwani, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's /contact-us/ and /the-bank/ pages name it 'The Uttarakhand State Co-operative Bank Ltd.' (registered under Co-operative Societies Act II of 1965), matching the RBI listing. Both verifiers confirm.",
+   "value": "The Uttarakhand State Co-operative Bank Ltd.",
+   "requested_value": "The Uttarakhand State Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's /the-managing-director/ page fetched this run names Mr. Pradeep Mehrotra as Managing Director, and the terms table lists him incumbent from 01-03-2025 to present. Both verifiers confirm.",
+   "value": "Pradeep Mehrotra",
+   "requested_value": "Pradeep Mehrotra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site states the bank was registered under the Co-operative Societies Act as the apex bank for Uttarakhand societies; packet category is scb. Both verifiers confirm 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's site states registration under the state Co-operative Societies Act, and the Cooperative Department, Government of Uttarakhand homepage fetched this run carries the RCS portal for society registration. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Uttarakhand",
+   "requested_value": "Registrar of Co-operative Societies, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:29.606836+00:00",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's /the-bank/ page fetched this run states verbatim 'Its registration no. is U-01/2003-04.' Both verifiers confirm.",
+   "value": "U-01/2003-04",
+   "requested_value": "U-01/2003-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0e298b58",
+    "verifier_a": "verifiera-7f2ca712",
+    "verifier_b": "verifierb-d247c366",
+    "reviewer": "review-05eb2b53"
+   },
+   "bundle": "2027-01-01-000102-batch",
+   "bundle_hashes": {
+    "scout": "b6fda9a4ee8ba8d82ff25895739b22b169975bf12dddfc34c3dc6a04213f202d",
+    "verifier-a": "70ede877bc3b1d12effaa72decc3486b4f5926760f2af0175bc383ae78a30fb0",
+    "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
+    "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
+   }
   }
  ]
 }
