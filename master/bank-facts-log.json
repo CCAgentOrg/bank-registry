@@ -68499,6 +68499,150 @@
     "verifier-b": "4a85f90f0c0851634566dbba9aae08d022fbcdab7d71a5a4f2e5251bb7f12c2b",
     "review": "35d37237cfbd0364f5ae850281fed4f58886b1f111bb885ade1b5c87c1f0729b"
    }
+  },
+  {
+   "at": "2027-01-01T20:06:19.562464+00:00",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the packet apex https://bilagiurban.bank.in/AboutUs/About myself: the site header (Kannada and English) reads 'Bilagi Pattan Sahakari Bank Niyamit, Bilagi' and the footer '© 2026 Bilagi Pattan Sahakari Bank Niyamit, Bilagi'. DICGC's insured-bank list (updated 21 Dec 2026) carries 'Bilagi Pattan Sahakari Bank Niyamit,Bilagi,Karnataka'. Note the official spelling is 'Pattan' (packet name/alias uses 'Pattana'); the claimed value matches the primary sources. Identity tied to the packet apex, name and DICGC listing.",
+   "value": "Bilagi Pattan Sahakari Bank Niyamit",
+   "requested_value": "Bilagi Pattan Sahakari Bank Niyamit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05244005",
+    "verifier_a": "verifiera-efb87c2d",
+    "verifier_b": "verifierb-722093c6",
+    "reviewer": "review-bc1b8e08"
+   },
+   "bundle": "2027-01-01-200102-batch",
+   "bundle_hashes": {
+    "scout": "7945280cd37de116a30c7d35d7e98a65f210d49a02d27a3cbd06ae7b444a8669",
+    "verifier-a": "92786a707b29e7bf123df20cc7e6aef229471511f9ba63a68c1039b055bb16df",
+    "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
+    "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
+   }
+  },
+  {
+   "at": "2027-01-01T20:06:19.562464+00:00",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the About page and it states verbatim 'The Bank was established on 11/07/1997 with 11 laks 6 hundred rupees share capital'. The published string is 11/07/1997; read in the Indian DD/MM/YYYY convention used by this Karnataka publisher (and consistent with the site's 'Established in 1997' / '25+ Years' framing and the President's Message 'founded in 1997' cited by Verifier B), that is 11 July 1997. No conflicting date found on any fetched source. Convention dependency noted for the audit log; the accepted value is the Scout's exact value.",
+   "value": "1997-07-11",
+   "requested_value": "1997-07-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05244005",
+    "verifier_a": "verifiera-efb87c2d",
+    "verifier_b": "verifierb-722093c6",
+    "reviewer": "review-bc1b8e08"
+   },
+   "bundle": "2027-01-01-200102-batch",
+   "bundle_hashes": {
+    "scout": "7945280cd37de116a30c7d35d7e98a65f210d49a02d27a3cbd06ae7b444a8669",
+    "verifier-a": "92786a707b29e7bf123df20cc7e6aef229471511f9ba63a68c1039b055bb16df",
+    "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
+    "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
+   }
+  },
+  {
+   "at": "2027-01-01T20:06:19.562464+00:00",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the Contact page: 'Head Office Bilagi Pattan Sahakari Bank Niyamit Near Bus Stand, Bilagi - 587116' with site footer 'Head Office, Near Bus Stand, Bilagi-587116, Bagalkot, Karnataka'. DICGC lists the bank as 'Bilagi Pattan Sahakari Bank Niyamit,Bilagi,Karnataka'. City + state value per the schema help is directly supported.",
+   "value": "Bilagi, Karnataka",
+   "requested_value": "Bilagi, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05244005",
+    "verifier_a": "verifiera-efb87c2d",
+    "verifier_b": "verifierb-722093c6",
+    "reviewer": "review-bc1b8e08"
+   },
+   "bundle": "2027-01-01-200102-batch",
+   "bundle_hashes": {
+    "scout": "7945280cd37de116a30c7d35d7e98a65f210d49a02d27a3cbd06ae7b444a8669",
+    "verifier-a": "92786a707b29e7bf123df20cc7e6aef229471511f9ba63a68c1039b055bb16df",
+    "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
+    "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
+   }
+  },
+  {
+   "at": "2027-01-01T20:06:19.562464+00:00",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the About page: 'Principles of Co-Operative', 'To become the most trusted cooperative bank through innovation, financial inclusion and exceptional service', 'maintaining cooperative values'. The registered name ends 'Sahakari Bank Niyamit' (co-operative society), the DICGC listing places it in the co-operative insured-bank list, and the packet category is ucb-o. No government, foreign or joint control indicated.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05244005",
+    "verifier_a": "verifiera-efb87c2d",
+    "verifier_b": "verifierb-722093c6",
+    "reviewer": "review-bc1b8e08"
+   },
+   "bundle": "2027-01-01-200102-batch",
+   "bundle_hashes": {
+    "scout": "7945280cd37de116a30c7d35d7e98a65f210d49a02d27a3cbd06ae7b444a8669",
+    "verifier-a": "92786a707b29e7bf123df20cc7e6aef229471511f9ba63a68c1039b055bb16df",
+    "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
+    "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
+   }
+  },
+  {
+   "at": "2027-01-01T20:06:19.562464+00:00",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://bilagiurban.bank.in/AboutUs/BOM: it lists 'Shri S. A. NEERALAGI Chairman', four members, and 'Shri G. S. BANAHATTI General Manager', with the Board of Management described as responsible for day-to-day operations and regulatory compliance. The published title is General Manager, not MD/CEO (the elected heads, President Shri S. R. Patil and the Board of Management Chairman, are not executives); the General Manager is the bank's executive/chief officer. Both verifiers used the same reasoning.",
+   "value": "G. S. Banahatti",
+   "requested_value": "G. S. Banahatti",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05244005",
+    "verifier_a": "verifiera-efb87c2d",
+    "verifier_b": "verifierb-722093c6",
+    "reviewer": "review-bc1b8e08"
+   },
+   "bundle": "2027-01-01-200102-batch",
+   "bundle_hashes": {
+    "scout": "7945280cd37de116a30c7d35d7e98a65f210d49a02d27a3cbd06ae7b444a8669",
+    "verifier-a": "92786a707b29e7bf123df20cc7e6aef229471511f9ba63a68c1039b055bb16df",
+    "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
+    "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
+   }
+  },
+  {
+   "at": "2027-01-01T20:06:19.562464+00:00",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://www.dicgc.org.in/insured-banks myself: the page states 'This List has been updated as on December 21, 2026' and the 'List of Insured Banks' contains 'Bilagi Pattan Sahakari Bank Niyamit,Bilagi,Karnataka' (between Bijnor District Co-Operative Bank Ltd. and Bilaspur Nagrik Sahakari Bank Ltd). Active DICGC-insured bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-05244005",
+    "verifier_a": "verifiera-efb87c2d",
+    "verifier_b": "verifierb-722093c6",
+    "reviewer": "review-bc1b8e08"
+   },
+   "bundle": "2027-01-01-200102-batch",
+   "bundle_hashes": {
+    "scout": "7945280cd37de116a30c7d35d7e98a65f210d49a02d27a3cbd06ae7b444a8669",
+    "verifier-a": "92786a707b29e7bf123df20cc7e6aef229471511f9ba63a68c1039b055bb16df",
+    "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
+    "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
+   }
   }
  ]
 }
