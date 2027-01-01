@@ -59819,6 +59819,126 @@
     "verifier-b": "4f216a1f41d175e150de4a10466d75c0695a56fa58c3bfc188260a3dc46de7c3",
     "review": "072acd925a2936c74260ae90ec1b9c0c16446b0b209b6d20529987a639fb42f4"
    }
+  },
+  {
+   "at": "2027-01-01T08:50:35.584136+00:00",
+   "bank_id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by name, location and packet apex abhivriddhi.bank.in. Reviewer fetched https://www.dicgc.org.in/insured-banks directly (200 OK) and found the list item 'Abhivriddhi Mahila Sah. Bank Niyamita,Gulbarga,Karnataka' between 'Abhinav Sahakari Bank Ltd.,,Dombivali,Maharashtra' and 'Abhyudaya Co-Operative Bank Ltd.,,Mumbai,Maharashtra', on a page stating 'This List has been updated as on December 21, 2026'. Both Verifier A and Verifier B independently confirm the same value from the same primary list; no rejections or conflicts.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9db7572",
+    "verifier_a": "verifiera-9eceb3d3",
+    "verifier_b": "verifierb-5fb2ba14",
+    "reviewer": "review-8b8d8cd8"
+   },
+   "bundle": "2027-01-01-083618-batch",
+   "bundle_hashes": {
+    "scout": "99cbccc179cb0ccafd4ee1c1d48a3b614bb9729448466f0200e33fdfd1bb494e",
+    "verifier-a": "baed28b15c3ccc2d344b9cf5b0a1338eb1d8c04d0684f77a8f0608cdec34f78a",
+    "verifier-b": "3846d0e350453fa7e759b79462fc3d7447f3540efcfa02012b9d79bacae3df94",
+    "review": "583be116db5e19d6f5aea235dc70a0f426269e854f77547bcb600ed3264469b4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:50:35.584136+00:00",
+   "bank_id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched and text-extracted the RBI PDF https://rbidocs.rbi.org.in/rdocs/Content/pdfs/NONschedulecoop.pdf ('List of Non-Scheduled Urban Co-operative Banks (as on September 30, 2026)'), which shows at Sr. No. 240: 'Abhivriddhi Mahila Sahakara Bank Niyamita, Gulbarga | BENGALURU | 1st Floor,Janatha Bazar Complex,Super Market,Gulbarga, Karnataka | 585101'; the ', Gulbarga' is the head-office location, not part of the name. The DICGC entry prints the abbreviated 'Abhivriddhi Mahila Sah. Bank Niyamita,Gulbarga,Karnataka'. Both verifiers independently confirm the identical value; no rejections.",
+   "value": "Abhivriddhi Mahila Sahakara Bank Niyamita",
+   "requested_value": "Abhivriddhi Mahila Sahakara Bank Niyamita",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9db7572",
+    "verifier_a": "verifiera-9eceb3d3",
+    "verifier_b": "verifierb-5fb2ba14",
+    "reviewer": "review-8b8d8cd8"
+   },
+   "bundle": "2027-01-01-083618-batch",
+   "bundle_hashes": {
+    "scout": "99cbccc179cb0ccafd4ee1c1d48a3b614bb9729448466f0200e33fdfd1bb494e",
+    "verifier-a": "baed28b15c3ccc2d344b9cf5b0a1338eb1d8c04d0684f77a8f0608cdec34f78a",
+    "verifier-b": "3846d0e350453fa7e759b79462fc3d7447f3540efcfa02012b9d79bacae3df94",
+    "review": "583be116db5e19d6f5aea235dc70a0f426269e854f77547bcb600ed3264469b4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:50:35.584136+00:00",
+   "bank_id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer inspected both cited primary sources: the RBI non-scheduled UCB list row 240 gives head office '1st Floor,Janatha Bazar Complex,Super Market,Gulbarga, Karnataka 585101' (RO BENGALURU), and the DICGC insured-banks list prints 'Abhivriddhi Mahila Sah. Bank Niyamita,Gulbarga,Karnataka'. City and state match the exact Scout value; both verifiers independently confirm; no rejections.",
+   "value": "Gulbarga, Karnataka",
+   "requested_value": "Gulbarga, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9db7572",
+    "verifier_a": "verifiera-9eceb3d3",
+    "verifier_b": "verifierb-5fb2ba14",
+    "reviewer": "review-8b8d8cd8"
+   },
+   "bundle": "2027-01-01-083618-batch",
+   "bundle_hashes": {
+    "scout": "99cbccc179cb0ccafd4ee1c1d48a3b614bb9729448466f0200e33fdfd1bb494e",
+    "verifier-a": "baed28b15c3ccc2d344b9cf5b0a1338eb1d8c04d0684f77a8f0608cdec34f78a",
+    "verifier-b": "3846d0e350453fa7e759b79462fc3d7447f3540efcfa02012b9d79bacae3df94",
+    "review": "583be116db5e19d6f5aea235dc70a0f426269e854f77547bcb600ed3264469b4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:50:35.584136+00:00",
+   "bank_id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is on RBI's 'List of Non-Scheduled Urban Co-operative Banks' (as on September 30, 2026, Sr. 240) inspected by the reviewer, and its registered name ends 'Sahakara Bank Niyamita', a registered co-operative society. The schema enum value 'cooperative' follows directly from the primary register; both verifiers independently confirm the same value; no rejections.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f9db7572",
+    "verifier_a": "verifiera-9eceb3d3",
+    "verifier_b": "verifierb-5fb2ba14",
+    "reviewer": "review-8b8d8cd8"
+   },
+   "bundle": "2027-01-01-083618-batch",
+   "bundle_hashes": {
+    "scout": "99cbccc179cb0ccafd4ee1c1d48a3b614bb9729448466f0200e33fdfd1bb494e",
+    "verifier-a": "baed28b15c3ccc2d344b9cf5b0a1338eb1d8c04d0684f77a8f0608cdec34f78a",
+    "verifier-b": "3846d0e350453fa7e759b79462fc3d7447f3540efcfa02012b9d79bacae3df94",
+    "review": "583be116db5e19d6f5aea235dc70a0f426269e854f77547bcb600ed3264469b4"
+   }
+  },
+  {
+   "at": "2027-01-01T08:50:35.584136+00:00",
+   "bank_id": "abhivriddhi-mahila-sahakar-bank-n-gulbarga",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No inspected source states the registering authority for this bank. The RBI PDF row gives only the RBI regional office (BENGALURU) and head-office address, which is not the registrar; the Kodagu district page the Scout cited is a generic Karnataka Co-operation Department description that neither names the bank nor shows a registration record. Verifier A abstained for exactly this reason, and Verifier B's confirm explicitly rests on inference ('a Karnataka-registered urban co-operative bank ... at authority level') not on a source naming the authority. 'Registrar of Co-operative Societies, Karnataka' is a plausible inference from the bank's state and structure but no fetched record supports the exact value, so it is held for a fresh bundle with a registrar/co-operation-department record rather than published. Verifier A's abstain is not a reject.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Karnataka",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-f9db7572",
+    "verifier_a": "verifiera-9eceb3d3",
+    "verifier_b": "verifierb-5fb2ba14",
+    "reviewer": "review-8b8d8cd8"
+   },
+   "bundle": "2027-01-01-083618-batch",
+   "bundle_hashes": {
+    "scout": "99cbccc179cb0ccafd4ee1c1d48a3b614bb9729448466f0200e33fdfd1bb494e",
+    "verifier-a": "baed28b15c3ccc2d344b9cf5b0a1338eb1d8c04d0684f77a8f0608cdec34f78a",
+    "verifier-b": "3846d0e350453fa7e759b79462fc3d7447f3540efcfa02012b9d79bacae3df94",
+    "review": "583be116db5e19d6f5aea235dc70a0f426269e854f77547bcb600ed3264469b4"
+   }
   }
  ]
 }
