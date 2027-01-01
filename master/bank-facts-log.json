@@ -52743,6 +52743,174 @@
     "verifier-b": "9a0c4ae9ccaa19b098c3812680e66e30159316afa13a5b1aebeb264d82ddbf93",
     "review": "e98b723b0217be9975dfe8960866fcc9c7f9aeb5d3e8a7a45838c8dbdd2ee5ad"
    }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by packet apex zsblmeerut.bank.in (live, self-identifies as Zila Sahkari Bank Ltd., Meerut). I fetched dicgc.org.in/insured-banks and dicgc.org.in/FAQs myself: the co-operative-bank list carries 'Meerut District Co-Operative Bank Ltd.,' in the M section (the English rendering of the Meerut DCCB; the Z-section UP DCCBs listed are other districts — Azamgarh, Ballia, Bareilly, Garhwal, Ghazipur, Gorakhpur, Kanpur, Lucknow, Moradabad, Pratapgarh, Unnao, Basti, Mirzapur, Sitapur, Siddharth Nagar, Rae Bareli, Mau, Allahabad — with no separate Meerut Zila Sahakari entry, and the only other Meerut entry is Army Base Workshop Cr. Co-Op Prmy. Bank). The DICGC FAQ states 'At present all co-operative banks are covered by the DICGC.' Both verifiers confirmed with identity_ok. The list page links the 21.12.2026 updated active insured banks file.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched zsblmeerut.bank.in myself; the homepage carries verbatim: 'Zila Sahkari Bank Ltd., Meerut sapling was planted on 18/09/1919 ... has completed 100 years of its establishment on the date 18/09/2019.' The about page says 'the Bank was founded in 1919', consistent. GLEIF creationDate 1919-09-17T18:30:00Z is 1919-09-18 IST, so it agrees rather than conflicts. Both verifiers confirmed.",
+   "value": "1919-09-18",
+   "requested_value": "1919-09-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched zsblmeerut.bank.in/branches%26atms.html myself: 'Bank is operating with 1 Head Office, 53 Branches (in 2 Districts, 20 Blocks, 7 Tehsils) ... METROPOLITAN Head Office District : Meerut Branch Code : 0001 ... Address : Western Kutchery Road, Meerut'. Homepage/about state it is 'a leading bank in Uttar Pradesh'. GLEIF legal/headquarters address is WK ROAD, MEERUT, region IN-UP, 250001. Both verifiers confirmed.",
+   "value": "Meerut, Uttar Pradesh",
+   "requested_value": "Meerut, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched zsblmeerut.bank.in myself: site title and masthead read 'Zila Sahkari Bank Ltd., Meerut' (the packet's own apex domain is zsblmeerut.bank.in, IFSC prefix ZSMX). GLEIF LEI 335800OWFSV267334N86 registers the same entity at WK ROAD, MEERUT 250001 as 'ZILA SAHKARI BANK LIMITED'. The DICGC rendering 'Meerut District Co-Operative Bank Ltd.' and Hindi press 'जिला सहकारी बैंक लि0 मेरठ' are alternate renderings, not a different entity. Both verifiers confirmed.",
+   "value": "Zila Sahkari Bank Ltd., Meerut",
+   "requested_value": "Zila Sahkari Bank Ltd., Meerut",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched zsblmeerut.bank.in/board.html myself: under 'BANK OFFICIALS' the page lists 'Mr. Vinay Singh GM, CEO' (followed by three Deputy General Managers); no other GM/CEO is listed. Public office-holder only. Both verifiers confirmed with identity_ok. Caveat recorded: the board panel on the page is labelled for the 2023-24 board and the site chrome is otherwise current (B-Pacs Membership Campaign 2025-26), and the page's phone numbers are placeholder values, so the listing is undated — but it is the bank's own live official page and no contrary evidence exists.",
+   "value": "Vinay Singh",
+   "requested_value": "Vinay Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb; I fetched the DICGC insured-banks list and saw the Meerut DCCB entry inside the co-operative bank section; the bank's own live site brands itself 'Zila Sahkari Bank' (sahkari = co-operative) and shows a 'PACS Dev. Cell' and B-Pacs membership campaigns, consistent with co-operative ownership rather than government or private. Both verifiers confirmed. Enum value is exact.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
+  },
+  {
+   "at": "2027-01-01T02:14:33.969452+00:00",
+   "bank_id": "zila-sahakari-bank-meerut",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both cited sources myself. zsblmeerut.bank.in/board.html lists under 'DEPARTMENTAL OFFICERS' 'Mr. Sanjeev Kumar Rai Add. Commisioner & Add. Registrar', 'Mr. Deepak Kumar Ass. Commissioner & Ass. Registrar, Meerut District' and 'Ms. Indu Singh Ass. Commissioner & Ass. Registrar, Baghpat District' — the Uttar Pradesh Commissioner & Registrar, Co-operative cadre embedded as the bank's departmental officers. newsok24.com (24 May 2025) reports the review meeting at 'जिला सहकारी बैंक लि0 मेरठ' chaired by 'आयुक्त एवं निबंधक सहकारिता उ0प्र0 लखनऊ' (Commissioner & Registrar, Co-operative, Uttar Pradesh). Both verifiers confirmed. Basis noted as Registrar oversight under the U.P. Co-operative Societies Act; no registration certificate was fetched (see notes).",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a424c69",
+    "verifier_a": "verifiera-f6d651bf",
+    "verifier_b": "verifierb-e3161362",
+    "reviewer": "review-a7db485b"
+   },
+   "bundle": "2027-01-01-020758-batch",
+   "bundle_hashes": {
+    "scout": "7ac16f4594327147fa672b306f79c98a8a00b8119814bc7f9cd9d382ef40ac0b",
+    "verifier-a": "567d0b09a95ece68907d2dfe3041d2df89557239e0b1e1b193e0c02bdc446e39",
+    "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
+    "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
+   }
   }
  ]
 }
