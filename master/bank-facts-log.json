@@ -58227,6 +58227,174 @@
     "verifier-b": "502b293e356280ed5e904a871f06442250d418b6945e914c940283c2d1845e56",
     "review": "a5f67f7982580374ebb476a32266d2de716cdd27af9b514293cc202217536df2"
    }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed identity_ok; I fetched https://www.hindusthan.bank.in/about-us and https://www.hindusthan.bank.in/contact-us, which use 'The Hindusthan Co-op. Bank Ltd.' / 'The Hindusthan Co-op Bank Limited' and 'The Hindusthan Co-operative Bank' for the entity at apex hindusthan.bank.in, the same bank as the packet name; no namesake conflict.",
+   "value": "The Hindusthan Co-operative Bank Ltd.",
+   "requested_value": "The Hindusthan Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://www.hindusthan.bank.in/about-us/our-history states: 'On 25th March 1970, The Hindusthan Co-op. Bank Ltd., Mumbai officially came into existence.' The site footer on contact-us gives 'Registration No. & Date: B.O.M./B.N.K./33, 25th March 1970'. Exact date supported; both verifiers confirmed.",
+   "value": "1970-03-25",
+   "requested_value": "1970-03-25",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://www.hindusthan.bank.in/support shows 'Head Office Address Horizon Tower, Behind Marathi Vidnyan Parishad, Opp. ATI, Chunabhatti, Mumbai - 400 022'; my fetch of the DICGC insured-banks list (updated 21 Dec 2026) lists 'Hindustan Co-Operative Bank Ltd.,,Mumbai,Maharashtra'. Both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetched contact-us page states 'The Hindusthan Co-Op. Bank Ltd. is a member-owned cooperative bank serving Mumbai's communities...'; our-history describes a Co-operative Credit Society converted into a Co-operative Bank. Enum value matches the schema; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.hindusthan.bank.in/about-us/board-of-management this run: row 6 reads 'Sunil Sadashiv Patwardhan Chief Executive Officer'. Chairman is listed separately (Prakash Mukund Narvekar), so the CEO is the executive head. Public office-holder only; both verifiers confirmed.",
+   "value": "Sunil Sadashiv Patwardhan",
+   "requested_value": "Sunil Sadashiv Patwardhan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://www.hindusthan.bank.in/contact-us (and the site footer on about-us/board pages) prints 'Registration No. & Date: B.O.M./B.N.K./33, 25th March 1970'. Verbatim match; both verifiers confirmed.",
+   "value": "B.O.M./B.N.K./33",
+   "requested_value": "B.O.M./B.N.K./33",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
+  },
+  {
+   "at": "2027-01-01T07:21:53.501324+00:00",
+   "bank_id": "the-hindusthan-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: header says 'updated as on December 21, 2026' and the single matching entry is 'Hindustan Co-Operative Bank Ltd.,,Mumbai,Maharashtra' (DICGC spelling omits the second 'h'), matching this Mumbai co-operative bank at apex hindusthan.bank.in; adjacent namesakes (Hindu Co-Opt Bank Ltd, Pathankot; Hindustan Shipyard Staff Co-Op. Bank Ltd, Vishakhapatnam) excluded. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a2448554",
+    "verifier_a": "verifiera-6c2c26b7",
+    "verifier_b": "verifierb-9a6094ee",
+    "reviewer": "review-eea96ffd"
+   },
+   "bundle": "2027-01-01-071753-batch",
+   "bundle_hashes": {
+    "scout": "c97d03412a49467748ada124695d66c840396afdcdfec9038629f6b9f289081b",
+    "verifier-a": "ab785d9e4f516e750c709323a5019a90059c1b5d7ea25eec18a660661a0bb9b1",
+    "verifier-b": "c796512526e45d4a0889b9dafa968ea3ac6c897a15023fbabb16fce384e60dde",
+    "review": "53b7d9092208c156a40c48d8bb5c7cb2cae8bcdd3a28b37697384211d95662d7"
+   }
   }
  ]
 }

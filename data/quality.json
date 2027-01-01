@@ -184,7 +184,7 @@
     "measured": 6719,
     "denominator": 10673,
     "coverage_pct": 63.0,
-    "generated_at": "2027-01-01T06:58:02Z",
+    "generated_at": "2027-01-01T07:20:06Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -193,7 +193,7 @@
     "metrics": {
      "hosts_probed": 6785,
      "hosts_with_response": 6785,
-     "hits_total": 4321,
+     "hits_total": 4324,
      "marker_hits_total": 82,
      "marker_path_types": 9,
      "probed_path_types": 9
@@ -362,12 +362,12 @@
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 9600,
-     "cycle": 16,
+     "cursor": 0,
+     "cycle": 17,
      "hosts_total": 10673,
      "kind": "exposed",
-     "last_run_at": "2027-01-01T06:58:02+00:00",
-     "slices": 120,
+     "last_run_at": "2027-01-01T07:20:06+00:00",
+     "slices": 121,
      "vantage": "local"
     },
     "web": {
@@ -381,7 +381,7 @@
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-01T07:05:03+00:00"
+   "updated_at": "2027-01-01T07:20:06+00:00"
   },
   "by_category": {
    "probes": {
@@ -1621,10 +1621,10 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 330,
+   "with_reviewed_facts": 331,
    "full_fact_profile": 161,
    "full_core_profile": 101,
-   "missing_required_fact_instances": 10479,
+   "missing_required_fact_instances": 10472,
    "cin_found": 43,
    "gstin_found": 784,
    "listed_nse_bse": 41
@@ -1776,10 +1776,10 @@
     "with_apex": 60,
     "website_on_record": 59,
     "contact_complete": 47,
-    "with_reviewed_facts": 26,
+    "with_reviewed_facts": 27,
     "full_fact_profile": 13,
     "full_core_profile": 10,
-    "missing_required_fact_instances": 318,
+    "missing_required_fact_instances": 311,
     "cin_found": 0,
     "gstin_found": 35,
     "listed_nse_bse": 0
@@ -1790,7 +1790,7 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 330,
+   "with_reviewed_facts": 331,
    "full_fact_profile": 161,
    "full_core_profile": 101
   }
@@ -1798,13 +1798,13 @@
  "facts": {
   "as_of": "2027-01-01",
   "banks_in_scope": 1607,
-  "banks_with_facts": 330,
-  "facts_accepted": 2342,
+  "banks_with_facts": 331,
+  "facts_accepted": 2349,
   "holds": 58,
   "rejects": 0,
-  "audit_events": 2400,
+  "audit_events": 2407,
   "log_by_decision": {
-   "accept": 2342,
+   "accept": 2349,
    "hold": 58
   },
   "stale": 0,
@@ -1814,9 +1814,9 @@
     "label": "Legal name",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 329,
+    "accepted": 330,
     "stale": 0,
-    "missing_required": 1278,
+    "missing_required": 1277,
     "coverage_pct": 20.5
    },
    {
@@ -1824,9 +1824,9 @@
     "label": "Established",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 305,
+    "accepted": 306,
     "stale": 0,
-    "missing_required": 1302,
+    "missing_required": 1301,
     "coverage_pct": 19.0
    },
    {
@@ -1834,9 +1834,9 @@
     "label": "Headquarters",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 329,
+    "accepted": 330,
     "stale": 0,
-    "missing_required": 1278,
+    "missing_required": 1277,
     "coverage_pct": 20.5
    },
    {
@@ -1844,9 +1844,9 @@
     "label": "Ownership",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 329,
+    "accepted": 330,
     "stale": 0,
-    "missing_required": 1278,
+    "missing_required": 1277,
     "coverage_pct": 20.5
    },
    {
@@ -1864,20 +1864,20 @@
     "label": "MD / CEO",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 269,
+    "accepted": 270,
     "stale": 0,
-    "missing_required": 1338,
-    "coverage_pct": 16.7
+    "missing_required": 1337,
+    "coverage_pct": 16.8
    },
    {
     "field": "registration_number",
     "label": "Registration number",
     "applicable": 1483,
     "required": 1483,
-    "accepted": 89,
+    "accepted": 90,
     "stale": 0,
-    "missing_required": 1394,
-    "coverage_pct": 6.0
+    "missing_required": 1393,
+    "coverage_pct": 6.1
    },
    {
     "field": "registration_authority",
@@ -1894,10 +1894,10 @@
     "label": "DICGC insured",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 328,
+    "accepted": 329,
     "stale": 0,
-    "missing_required": 1279,
-    "coverage_pct": 20.4
+    "missing_required": 1278,
+    "coverage_pct": 20.5
    },
    {
     "field": "former_names",
@@ -1984,8 +1984,8 @@
    {
     "category": "ucb-s",
     "banks": 63,
-    "missing_required": 318,
-    "accepted": 195,
+    "missing_required": 311,
+    "accepted": 202,
     "stale": 0
    }
   ],
