@@ -69003,6 +69003,126 @@
     "verifier-b": "c6e2f3e50944b7ab160db1984e40f6a5046544f63e779d9fa27c044d54d55554",
     "review": "9c39d6568fca9110b53f1b207ca38591eb9d20e1fe8fe184a5ceffc31eb79c71"
    }
+  },
+  {
+   "at": "2027-01-01T20:14:56.132181+00:00",
+   "bank_id": "bilaspur-nagrik-sahakari-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex bnsblbsp.bank.in: the site I fetched myself serves a header/footer '© Copyright 2027 | बिलासपुर नागरिक सहकारी बैंक लिमिटेड | Bilaspur Nagarik Sahakari Bank Limited' with IFSC UTIB0SBNS01 and phone 077522 36403, and the Chhattisgarh UCB list entry 'Bilaspur Nagirik Cooperative Bank Ltd., Bilaspur' plus the DICGC entry 'Bilaspur Nagrik Sahakari Bank Ltd,Bilaspur,Chhattisgarh' refer to the same Bilaspur city bank (the 'Nagrik'/'Nagarik'/'Nagirik' differences are transliteration variants, not a different entity or a former name). Both verifiers confirmed the same value with identity_ok=true; my own fetch of the bank homepage and of the DICGC list (updated December 21, 2026) confirms the supporting text.",
+   "value": "Bilaspur Nagarik Sahakari Bank Limited",
+   "requested_value": "Bilaspur Nagarik Sahakari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4a5489ac",
+    "verifier_a": "verifiera-6eaaf93f",
+    "verifier_b": "verifierb-1be50a69",
+    "reviewer": "review-13ec88ba"
+   },
+   "bundle": "2027-01-01-200436-batch",
+   "bundle_hashes": {
+    "scout": "4bd5ea3a0836f5b8a28bca33330b4d729830b100cbf8cd65317ae6eb649a7b45",
+    "verifier-a": "864b43a7b104331ba0bfd04b1ea1fce581849e21e14b819000533f84dca43fd6",
+    "verifier-b": "b4aac2e07fd431d6738d372abb4785d0c3feb26a1009fcab5ce70b7467a990f4",
+    "review": "39aaa33b7fd5dafe93b57893ae7c0e7806a5ef4c1bc414952fe439a74d067c99"
+   }
+  },
+  {
+   "at": "2027-01-01T20:14:56.132181+00:00",
+   "bank_id": "bilaspur-nagrik-sahakari-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of https://bnsblbsp.bank.in/ shows the contact block 'आकर मिलें बृहस्पति बाजार के पास, जेल रोड, बिलासपुर (छ.ग.)', matching the DICGC insured-banks list entry 'Bilaspur Nagrik Sahakari Bank Ltd,Bilaspur,Chhattisgarh' (list updated 21 December 2026), which I also fetched directly, and the Chhattisgarh Department of Cooperation Urban Cooperative Banks list entry 'Bilaspur Nagirik Cooperative Bank Ltd., Bilaspur'. Both verifiers confirmed the same value with identity_ok=true.",
+   "value": "Bilaspur, Chhattisgarh",
+   "requested_value": "Bilaspur, Chhattisgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4a5489ac",
+    "verifier_a": "verifiera-6eaaf93f",
+    "verifier_b": "verifierb-1be50a69",
+    "reviewer": "review-13ec88ba"
+   },
+   "bundle": "2027-01-01-200436-batch",
+   "bundle_hashes": {
+    "scout": "4bd5ea3a0836f5b8a28bca33330b4d729830b100cbf8cd65317ae6eb649a7b45",
+    "verifier-a": "864b43a7b104331ba0bfd04b1ea1fce581849e21e14b819000533f84dca43fd6",
+    "verifier-b": "b4aac2e07fd431d6738d372abb4785d0c3feb26a1009fcab5ce70b7467a990f4",
+    "review": "39aaa33b7fd5dafe93b57893ae7c0e7806a5ef4c1bc414952fe439a74d067c99"
+   }
+  },
+  {
+   "at": "2027-01-01T20:14:56.132181+00:00",
+   "bank_id": "bilaspur-nagrik-sahakari-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own English name 'Nagarik Sahakari Bank Limited' and its status as a registered urban co-operative bank are supported by the fetched DICGC insured-banks entry 'Bilaspur Nagrik Sahakari Bank Ltd,Bilaspur,Chhattisgarh' and by the Chhattisgarh Department of Cooperation's Urban Cooperative Banks list, which I read directly and which carries the Bilaspur entry alongside other 'Nagirik' UCBs. No government, private or foreign controlling shareholder was found; both verifiers confirmed the enum value with identity_ok=true. Verifier A flagged the state list's spelling variant; it is the same Bilaspur bank, and the enum does not depend on it.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4a5489ac",
+    "verifier_a": "verifiera-6eaaf93f",
+    "verifier_b": "verifierb-1be50a69",
+    "reviewer": "review-13ec88ba"
+   },
+   "bundle": "2027-01-01-200436-batch",
+   "bundle_hashes": {
+    "scout": "4bd5ea3a0836f5b8a28bca33330b4d729830b100cbf8cd65317ae6eb649a7b45",
+    "verifier-a": "864b43a7b104331ba0bfd04b1ea1fce581849e21e14b819000533f84dca43fd6",
+    "verifier-b": "b4aac2e07fd431d6738d372abb4785d0c3feb26a1009fcab5ce70b7467a990f4",
+    "review": "39aaa33b7fd5dafe93b57893ae7c0e7806a5ef4c1bc414952fe439a74d067c99"
+   }
+  },
+  {
+   "at": "2027-01-01T20:14:56.132181+00:00",
+   "bank_id": "bilaspur-nagrik-sahakari-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly and the page text contains 'Bilaspur Nagrik Sahakari Bank Ltd,Bilaspur,Chhattisgarh' under the active insured banks list, with the page stating 'This List has been updated as on December 21, 2026'. The bank's own https://bnsblbsp.bank.in/services page, fetched in this run, carries the DICGC Insurance statement ('बैंक द्वारा समस्त अमानतदारो के जमाराशि का बीमा रु. पांच लाख तक ... डिपाजिट इन्श्योरेंस एवं क्रेडिट गारंटी कार्पोरेशन निगम, मुंबई द्वारा कराया गया है जिसके प्रीमियम का भुगतान अग्रिम किश्त 30.09.2026 तक अदा कर दिया है'). Both verifiers confirmed true with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4a5489ac",
+    "verifier_a": "verifiera-6eaaf93f",
+    "verifier_b": "verifierb-1be50a69",
+    "reviewer": "review-13ec88ba"
+   },
+   "bundle": "2027-01-01-200436-batch",
+   "bundle_hashes": {
+    "scout": "4bd5ea3a0836f5b8a28bca33330b4d729830b100cbf8cd65317ae6eb649a7b45",
+    "verifier-a": "864b43a7b104331ba0bfd04b1ea1fce581849e21e14b819000533f84dca43fd6",
+    "verifier-b": "b4aac2e07fd431d6738d372abb4785d0c3feb26a1009fcab5ce70b7467a990f4",
+    "review": "39aaa33b7fd5dafe93b57893ae7c0e7806a5ef4c1bc414952fe439a74d067c99"
+   }
+  },
+  {
+   "at": "2027-01-01T20:14:56.132181+00:00",
+   "bank_id": "bilaspur-nagrik-sahakari-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://coop.cg.gov.in/en/introduction directly: 'Under the Chhattisgarh Cooperative Societies Act, 1960, the Cooperation Department, as the regulatory authority, is responsible for the registration of cooperative societies...', and the site footer names 'सहकारी समितियां पंजीयक, छत्तीसगढ़ शासन' (Registrar of Cooperative Societies, Government of Chhattisgarh). The same department's apex-societies page lists the Bilaspur urban cooperative bank, and DICGC places the bank in Chhattisgarh. Both verifiers confirmed the same value with identity_ok=true.",
+   "value": "Registrar of Cooperative Societies, Chhattisgarh (Department of Cooperation, Government of Chhattisgarh)",
+   "requested_value": "Registrar of Cooperative Societies, Chhattisgarh (Department of Cooperation, Government of Chhattisgarh)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4a5489ac",
+    "verifier_a": "verifiera-6eaaf93f",
+    "verifier_b": "verifierb-1be50a69",
+    "reviewer": "review-13ec88ba"
+   },
+   "bundle": "2027-01-01-200436-batch",
+   "bundle_hashes": {
+    "scout": "4bd5ea3a0836f5b8a28bca33330b4d729830b100cbf8cd65317ae6eb649a7b45",
+    "verifier-a": "864b43a7b104331ba0bfd04b1ea1fce581849e21e14b819000533f84dca43fd6",
+    "verifier-b": "b4aac2e07fd431d6738d372abb4785d0c3feb26a1009fcab5ce70b7467a990f4",
+    "review": "39aaa33b7fd5dafe93b57893ae7c0e7806a5ef4c1bc414952fe439a74d067c99"
+   }
   }
  ]
 }
