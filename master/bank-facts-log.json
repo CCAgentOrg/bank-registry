@@ -69699,6 +69699,150 @@
     "verifier-b": "a980e9dd7d9b56358488e2e2f718d32934b8b049987daa5b4f74c3530ca8a6ee",
     "review": "3cd004ff7945550583e0bb3104337b26dd5a34d1b9741e823426e965f377b15a"
    }
+  },
+  {
+   "at": "2027-01-01T21:13:22.460801+00:00",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex ccub.bank.in, which serves the official site of this bank (head office Kavuvattom, Cherpulassery PO, Palakkad, Kerala 679503; alias matches). Re-fetched https://ccub.bank.in/about/ directly: 'The Cherpalcheri Co-operative Urban Bank Ltd. was registered on 17th December 1915 and began operations on 20th February 1916 as a co-operative society.' Both verifiers confirmed the same value with identity_ok=true.",
+   "value": "The Cherpalcheri Co-operative Urban Bank Ltd.",
+   "requested_value": "The Cherpalcheri Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2dd709ad",
+    "verifier_a": "verifiera-d6db68cc",
+    "verifier_b": "verifierb-76f07296",
+    "reviewer": "review-b5932985"
+   },
+   "bundle": "2027-01-01-210536-batch",
+   "bundle_hashes": {
+    "scout": "f073d02586a62c62c83cfaee6640a425f9ab32878ac528b6dfec528a2676c004",
+    "verifier-a": "e2cfde5322b1d6fa484a43bbafa54d0fa23a65f9534861e7d781c3fc4b8dc1f4",
+    "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
+    "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
+   }
+  },
+  {
+   "at": "2027-01-01T21:13:22.460801+00:00",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page re-fetched in this run states the bank was registered on 17th December 1915 (operations from 20 February 1916, upgraded to Urban Co-operative Bank 1 July 1937); homepage repeats the same dates. Exact date is published, so YYYY-MM-DD is correct. Both verifiers confirmed the identical value with identity_ok=true.",
+   "value": "1915-12-17",
+   "requested_value": "1915-12-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2dd709ad",
+    "verifier_a": "verifiera-d6db68cc",
+    "verifier_b": "verifierb-76f07296",
+    "reviewer": "review-b5932985"
+   },
+   "bundle": "2027-01-01-210536-batch",
+   "bundle_hashes": {
+    "scout": "f073d02586a62c62c83cfaee6640a425f9ab32878ac528b6dfec528a2676c004",
+    "verifier-a": "e2cfde5322b1d6fa484a43bbafa54d0fa23a65f9534861e7d781c3fc4b8dc1f4",
+    "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
+    "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
+   }
+  },
+  {
+   "at": "2027-01-01T21:13:22.460801+00:00",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://ccub.bank.in/contact: 'Head Office Address : The Cherpalcheri Co Operative Urban Bank Ltd, Kavuvattom, Cherpulassery PO, Palakkad- 679503'; the same address is repeated under Main Branch. Value is that head-office address restated as locality/district/state. Both verifiers confirmed the same value with identity_ok=true.",
+   "value": "Kavuvattom, Cherpulassery, Palakkad district, Kerala",
+   "requested_value": "Kavuvattom, Cherpulassery, Palakkad district, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2dd709ad",
+    "verifier_a": "verifiera-d6db68cc",
+    "verifier_b": "verifierb-76f07296",
+    "reviewer": "review-b5932985"
+   },
+   "bundle": "2027-01-01-210536-batch",
+   "bundle_hashes": {
+    "scout": "f073d02586a62c62c83cfaee6640a425f9ab32878ac528b6dfec528a2676c004",
+    "verifier-a": "e2cfde5322b1d6fa484a43bbafa54d0fa23a65f9534861e7d781c3fc4b8dc1f4",
+    "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
+    "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
+   }
+  },
+  {
+   "at": "2027-01-01T21:13:22.460801+00:00",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own About page (re-fetched) states it was registered as a co-operative society and upgraded to an Urban Co-operative Bank under the Co-operative Department and RBI statutory supervision; packet category ucb-o. Valid enum value; both verifiers confirmed with identity_ok=true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2dd709ad",
+    "verifier_a": "verifiera-d6db68cc",
+    "verifier_b": "verifierb-76f07296",
+    "reviewer": "review-b5932985"
+   },
+   "bundle": "2027-01-01-210536-batch",
+   "bundle_hashes": {
+    "scout": "f073d02586a62c62c83cfaee6640a425f9ab32878ac528b6dfec528a2676c004",
+    "verifier-a": "e2cfde5322b1d6fa484a43bbafa54d0fa23a65f9534861e7d781c3fc4b8dc1f4",
+    "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
+    "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
+   }
+  },
+  {
+   "at": "2027-01-01T21:13:22.460801+00:00",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched contact page carries 'Cherpalcheri Co-Op Urban Bank Ltd. No. 1696 Cherpalcheri, Palakkad' in the bank's styled name, the conventional Kerala co-operative society number placement. Both verifiers confirmed the same value with identity_ok=true. Caveat noted: the state Registrar's register itself was not fetched in this bundle; the number rests on the bank's own published naming.",
+   "value": "1696",
+   "requested_value": "1696",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2dd709ad",
+    "verifier_a": "verifiera-d6db68cc",
+    "verifier_b": "verifierb-76f07296",
+    "reviewer": "review-b5932985"
+   },
+   "bundle": "2027-01-01-210536-batch",
+   "bundle_hashes": {
+    "scout": "f073d02586a62c62c83cfaee6640a425f9ab32878ac528b6dfec528a2676c004",
+    "verifier-a": "e2cfde5322b1d6fa484a43bbafa54d0fa23a65f9534861e7d781c3fc4b8dc1f4",
+    "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
+    "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
+   }
+  },
+  {
+   "at": "2027-01-01T21:13:22.460801+00:00",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page re-fetched this run contains 'Securing Your Savings: Cherpalcheri Co-operative Urban Bank Ltd. Registered with DICGC for Depositor Protection', and the contact page footer carries 'Registered with DICGC'. Both verifiers confirmed the same boolean with identity_ok=true. Caveat noted: support is the bank's own official site, not a fetched DICGC register entry.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2dd709ad",
+    "verifier_a": "verifiera-d6db68cc",
+    "verifier_b": "verifierb-76f07296",
+    "reviewer": "review-b5932985"
+   },
+   "bundle": "2027-01-01-210536-batch",
+   "bundle_hashes": {
+    "scout": "f073d02586a62c62c83cfaee6640a425f9ab32878ac528b6dfec528a2676c004",
+    "verifier-a": "e2cfde5322b1d6fa484a43bbafa54d0fa23a65f9534861e7d781c3fc4b8dc1f4",
+    "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
+    "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
+   }
   }
  ]
 }
