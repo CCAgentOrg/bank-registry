@@ -60683,6 +60683,102 @@
     "verifier-b": "957ca3d5e199d95f53f8c123988aab15c808a3e199f58f4acf670d63fbe75bbd",
     "review": "eceba987df90147b07933e5abb5a81da382e2d14f2cd21b7ed6fdf64bc1cbecf"
    }
+  },
+  {
+   "at": "2027-01-01T09:32:21.703605+00:00",
+   "bank_id": "ahilyadevi-urban-co-operative-bank-solapur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks directly (HTTP 200) and found the single entry 'Ahilyadevi Urban Co-Op. Bk. Ltd.,Solapur,Maharashtra' in the A list; both verifiers independently confirmed the same entry and identity (Solapur, Maharashtra; namesake Ahilyadevi Mahila excluded).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6508fd4b",
+    "verifier_a": "verifiera-0c7ebd72",
+    "verifier_b": "verifierb-73237cbf",
+    "reviewer": "review-ebbbc3c3"
+   },
+   "bundle": "2027-01-01-092300-batch",
+   "bundle_hashes": {
+    "scout": "b203ef760708d119b43114b940a9c364757db0d4392d174113fd3c57b175a7a1",
+    "verifier-a": "41c45256741a4af73c638c606213c09e4fbe5c13a6f7bb32fed9106f148b3d6f",
+    "verifier-b": "62a811d50f12dae531d1c7001592d07762527f7d319ae736a8f4ca13e7047011",
+    "review": "367e157d5233950e6ea0ef0678c405ba96977af22a40422bc7783870083a32b5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:32:21.703605+00:00",
+   "bank_id": "ahilyadevi-urban-co-operative-bank-solapur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer retrieved the RBI non-scheduled UCB list text and confirmed entry 1071 'Ahilyadevi Urban Co-Operative Bank Ltd., Solapur NAGPUR 72/1Railway lines,Deshakwadi,Solapur, Block,Solapur,Maharashtra 413001'; DICGC entry also carries Solapur,Maharashtra. Both verifiers confirmed the same value.",
+   "value": "Solapur, Maharashtra",
+   "requested_value": "Solapur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6508fd4b",
+    "verifier_a": "verifiera-0c7ebd72",
+    "verifier_b": "verifierb-73237cbf",
+    "reviewer": "review-ebbbc3c3"
+   },
+   "bundle": "2027-01-01-092300-batch",
+   "bundle_hashes": {
+    "scout": "b203ef760708d119b43114b940a9c364757db0d4392d174113fd3c57b175a7a1",
+    "verifier-a": "41c45256741a4af73c638c606213c09e4fbe5c13a6f7bb32fed9106f148b3d6f",
+    "verifier-b": "62a811d50f12dae531d1c7001592d07762527f7d319ae736a8f4ca13e7047011",
+    "review": "367e157d5233950e6ea0ef0678c405ba96977af22a40422bc7783870083a32b5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:32:21.703605+00:00",
+   "bank_id": "ahilyadevi-urban-co-operative-bank-solapur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's fetched RBI PDF text shows the exact name 'Ahilyadevi Urban Co-Operative Bank Ltd., Solapur' (locality appended); DICGC's abbreviated 'Ahilyadevi Urban Co-Op. Bk. Ltd.' refers to the same bank. Both verifiers confirmed.",
+   "value": "Ahilyadevi Urban Co-Operative Bank Ltd.",
+   "requested_value": "Ahilyadevi Urban Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6508fd4b",
+    "verifier_a": "verifiera-0c7ebd72",
+    "verifier_b": "verifierb-73237cbf",
+    "reviewer": "review-ebbbc3c3"
+   },
+   "bundle": "2027-01-01-092300-batch",
+   "bundle_hashes": {
+    "scout": "b203ef760708d119b43114b940a9c364757db0d4392d174113fd3c57b175a7a1",
+    "verifier-a": "41c45256741a4af73c638c606213c09e4fbe5c13a6f7bb32fed9106f148b3d6f",
+    "verifier-b": "62a811d50f12dae531d1c7001592d07762527f7d319ae736a8f4ca13e7047011",
+    "review": "367e157d5233950e6ea0ef0678c405ba96977af22a40422bc7783870083a32b5"
+   }
+  },
+  {
+   "at": "2027-01-01T09:32:21.703605+00:00",
+   "bank_id": "ahilyadevi-urban-co-operative-bank-solapur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank appears in RBI's 'List of Non-Scheduled Urban Co-operative Banks' and DICGC's insured co-operative bank list with the legal form 'Co-Operative Bank Ltd.'; no controlling parent is indicated. Both verifiers confirmed the same enum value, which is valid per schema.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-6508fd4b",
+    "verifier_a": "verifiera-0c7ebd72",
+    "verifier_b": "verifierb-73237cbf",
+    "reviewer": "review-ebbbc3c3"
+   },
+   "bundle": "2027-01-01-092300-batch",
+   "bundle_hashes": {
+    "scout": "b203ef760708d119b43114b940a9c364757db0d4392d174113fd3c57b175a7a1",
+    "verifier-a": "41c45256741a4af73c638c606213c09e4fbe5c13a6f7bb32fed9106f148b3d6f",
+    "verifier-b": "62a811d50f12dae531d1c7001592d07762527f7d319ae736a8f4ca13e7047011",
+    "review": "367e157d5233950e6ea0ef0678c405ba96977af22a40422bc7783870083a32b5"
+   }
   }
  ]
 }
