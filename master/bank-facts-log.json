@@ -64627,6 +64627,126 @@
     "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
     "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
    }
+  },
+  {
+   "at": "2027-01-01T15:05:17.722827+00:00",
+   "bank_id": "azad-urban-co-operative-bank-hubli",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched GLEIF API record 3358008TBF4KFRIUFG04: legalName 'THE AZAD URBAN CO OP BANK LIMITED', otherNames empty, registeredAs/validatedAs 29AABAT6375K1ZV, legal address Sardar Mehaboobalikhan Road, Hubballi 580020 matching the packet's AZUX address. Scout value is a title-case rendering of the same registered name (DICGC renders it 'Azad Urban Co-Operative Bank Ltd.,Dharwad,Karnataka', so hyphenation varies across sources); both verifiers confirmed with identity_ok true.",
+   "value": "The Azad Urban Co-Op Bank Limited",
+   "requested_value": "The Azad Urban Co-Op Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aeecb155",
+    "verifier_a": "verifiera-cebb0c80",
+    "verifier_b": "verifierb-31dd597b",
+    "reviewer": "review-32b5fd11"
+   },
+   "bundle": "2027-01-01-150102-batch",
+   "bundle_hashes": {
+    "scout": "7d71c45b58df6567af4db71e2f5feccbcd280bf915ca0e8b064569708ba94720",
+    "verifier-a": "a73b014bc2de444e4f490e4a7650b860a5dbc910c693932638b4000f9694141f",
+    "verifier-b": "5229266b383cf56efc46198f847915798ba1201056f7c9eeb4fceee9fde0702e",
+    "review": "b8ce9b08a13b84468360c8849717480b93cd1292a37bf64cf6e09a9b20e3a8ad"
+   }
+  },
+  {
+   "at": "2027-01-01T15:05:17.722827+00:00",
+   "bank_id": "azad-urban-co-operative-bank-hubli",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The only source is the LEI record, and the exact day is ambiguous: creationDate '1963-11-11T18:30:00Z' is 12 November 1963 IST if GLEIF stores date-only values as midnight IST (confirmed in the same record, where nextRenewalDate 2027-04-06T18:30:00Z against initialRegistrationDate 2020-04-07 means the 7 April anniversary), so the Scout value may be one day early. GLEIF field-modifications show EntityCreationDate was only inserted on 2022-04-05, not carried from a registrar filing. Verifier A abstained on this exact point; Verifier B confirmed the displayed date but fetched no registrar corroboration. No State Registrar of Co-operative Societies or bank-website source is in the bundle. Only the year 1963 is consistent under both readings; re-scout with a registrar/primary source, or with the field recorded at YYYY granularity, before publishing an exact date.",
+   "value": null,
+   "requested_value": "1963-11-11",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-aeecb155",
+    "verifier_a": "verifiera-cebb0c80",
+    "verifier_b": "verifierb-31dd597b",
+    "reviewer": "review-32b5fd11"
+   },
+   "bundle": "2027-01-01-150102-batch",
+   "bundle_hashes": {
+    "scout": "7d71c45b58df6567af4db71e2f5feccbcd280bf915ca0e8b064569708ba94720",
+    "verifier-a": "a73b014bc2de444e4f490e4a7650b860a5dbc910c693932638b4000f9694141f",
+    "verifier-b": "5229266b383cf56efc46198f847915798ba1201056f7c9eeb4fceee9fde0702e",
+    "review": "b8ce9b08a13b84468360c8849717480b93cd1292a37bf64cf6e09a9b20e3a8ad"
+   }
+  },
+  {
+   "at": "2027-01-01T15:05:17.722827+00:00",
+   "bank_id": "azad-urban-co-operative-bank-hubli",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the GLEIF API record: headquarters and legal address 'NO 1 ... SARDAR MEHABOOBALIKHAN ROAD, HUBBALLI, DHARWAD', city HUBLI, region IN-KA, country IN, postalCode 580020; DICGC lists the bank under Dharwad, Karnataka. Both verifiers confirmed with identity_ok true.",
+   "value": "Hubli, Karnataka",
+   "requested_value": "Hubli, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aeecb155",
+    "verifier_a": "verifiera-cebb0c80",
+    "verifier_b": "verifierb-31dd597b",
+    "reviewer": "review-32b5fd11"
+   },
+   "bundle": "2027-01-01-150102-batch",
+   "bundle_hashes": {
+    "scout": "7d71c45b58df6567af4db71e2f5feccbcd280bf915ca0e8b064569708ba94720",
+    "verifier-a": "a73b014bc2de444e4f490e4a7650b860a5dbc910c693932638b4000f9694141f",
+    "verifier-b": "5229266b383cf56efc46198f847915798ba1201056f7c9eeb4fceee9fde0702e",
+    "review": "b8ce9b08a13b84468360c8849717480b93cd1292a37bf64cf6e09a9b20e3a8ad"
+   }
+  },
+  {
+   "at": "2027-01-01T15:05:17.722827+00:00",
+   "bank_id": "azad-urban-co-operative-bank-hubli",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the GLEIF API record: legalForm FPZK (GLEIF label 'Banking Company - Scheduled Urban Cooperative Bank'), associatedEntity null, status ACTIVE; packet category ucb-o. Both verifiers confirmed with identity_ok true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aeecb155",
+    "verifier_a": "verifiera-cebb0c80",
+    "verifier_b": "verifierb-31dd597b",
+    "reviewer": "review-32b5fd11"
+   },
+   "bundle": "2027-01-01-150102-batch",
+   "bundle_hashes": {
+    "scout": "7d71c45b58df6567af4db71e2f5feccbcd280bf915ca0e8b064569708ba94720",
+    "verifier-a": "a73b014bc2de444e4f490e4a7650b860a5dbc910c693932638b4000f9694141f",
+    "verifier-b": "5229266b383cf56efc46198f847915798ba1201056f7c9eeb4fceee9fde0702e",
+    "review": "b8ce9b08a13b84468360c8849717480b93cd1292a37bf64cf6e09a9b20e3a8ad"
+   }
+  },
+  {
+   "at": "2027-01-01T15:05:17.722827+00:00",
+   "bank_id": "azad-urban-co-operative-bank-hubli",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks in this run: page states 'updated as on December 21, 2026' and the list contains the entry 'Azad Urban Co-Operative Bank Ltd.,Dharwad,Karnataka' between 'Axis Bank Ltd' and '510, Army Base Workshop Cr. Co-Op Prmy. Bank Ltd.,Meerut,Uttar Pradesh'; the namesake Gadag bank is a separate entry. Both verifiers confirmed with identity_ok true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aeecb155",
+    "verifier_a": "verifiera-cebb0c80",
+    "verifier_b": "verifierb-31dd597b",
+    "reviewer": "review-32b5fd11"
+   },
+   "bundle": "2027-01-01-150102-batch",
+   "bundle_hashes": {
+    "scout": "7d71c45b58df6567af4db71e2f5feccbcd280bf915ca0e8b064569708ba94720",
+    "verifier-a": "a73b014bc2de444e4f490e4a7650b860a5dbc910c693932638b4000f9694141f",
+    "verifier-b": "5229266b383cf56efc46198f847915798ba1201056f7c9eeb4fceee9fde0702e",
+    "review": "b8ce9b08a13b84468360c8849717480b93cd1292a37bf64cf6e09a9b20e3a8ad"
+   }
   }
  ]
 }
