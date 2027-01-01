@@ -56511,6 +56511,226 @@
     "verifier-b": "2384451516396a38d46dbca5dd9b25f8a913ac73ebef9e3b5a483fbce0590ace",
     "review": "7610d585268232a580b897ec88e654e1f8fb237627785e015da168e5fea11d2d"
    }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched https://www.dicgc.org.in/insured-banks directly, page headed 'updated as on December 21, 2026' (HTML text: 'updated as on December 21, 2026'), and it lists 'Kottarakara Co-Operative Urban Bank Ltd.,Kottarakaran,Kerala' under the Kerala co-operative banks. Identity tied to packet apex ktrcub.bank.in and to the RBI licence letter's registered name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "One verifier rejects while the other confirms: Verifier A rejects '1971' on schema precision grounds (help text: YYYY-MM-DD when the exact date is published) and offers a new_claim 1971-09-10, while Verifier B confirms '1971'. A verifier reject is a hard block, so this cannot be accepted here and I must not substitute the verifier's alternative value. For a fresh bundle: the PDFs are NOT image-only — both carry an OCR text layer; pdftotext on https://ktrcub.bank.in/wp-content/uploads/2022/10/Licence-rbi-1.pdf reads 'as appearing in the certificate of registration dated September 10, 1971, certified by the Deputy Registrar of Co-operative Societies, Quilon' and BYELAW.pdf reads '(Established in 1971)'. The bank's About page ('95 years'/'91 years' of tradition, RBI licence since 1997) is loose marketing text and does not contradict 1971. A fresh Scout/Verifier pass should settle 1971-09-10 against 1971.",
+   "value": null,
+   "requested_value": "1971",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirmed, Verifier B abstained (abstain is not disagreement). I read the RBI letter myself: pdftotext of https://ktrcub.bank.in/wp-content/uploads/2022/10/Licence-rbi-1.pdf (Reserve Bank of India, Department of Supervision, letter dated December 10, 2019, 'Revised License - Change of Bank Name') shows a readable OCR text layer stating the name 'has been amended from \\'The Co-operative Urban Bank Ltd. No. 1909, Kottarakara\\' to \\'Kottarakara Co-operative Urban Bank Ltd No.1909\\'', and the letter is addressed to 'The Co-operative Urban Bank Ltd.No.1909, Kottarakara'. Exact Scout value repeated.",
+   "value": [
+    "The Co-operative Urban Bank Ltd. No. 1909, Kottarakara"
+   ],
+   "requested_value": [
+    "The Co-operative Urban Bank Ltd. No. 1909, Kottarakara"
+   ],
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://ktrcub.bank.in/contact/ myself: 'Head Office: Kottarakara Co-operative Urban Bank Ltd No.1909 Kottarakkara Oyur-Kottarakara Road, Kottarakkara, Kerala 691506, India' (town spelled both Kottarakara and Kottarakkara on the same site); bye-laws clause 2 state 'The registered office of the bank shall be situated at Kottarakara'. Kottarakara is in Kollam district, Kerala.",
+   "value": "Kottarakara, Kerala",
+   "requested_value": "Kottarakara, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://ktrcub.bank.in/ directly: site title is 'Kottarakara Co-operative Urban Bank Ltd No.1909'; the RBI letter of 2019-12-10 (read via pdftotext of the bank's PDF) records the amended name as 'Kottarakara Co-operative Urban Bank Ltd No.1909'; bye-laws clause 1 gives 'The Kottarakara Co-operative Urban Bank Limited No.1909, Kottarakara'. Exact Scout value repeated.",
+   "value": "Kottarakara Co-operative Urban Bank Ltd No.1909",
+   "requested_value": "Kottarakara Co-operative Urban Bank Ltd No.1909",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://ktrcub.bank.in/administration-2/ myself: the page lists 'Chairman Shri K R Chandramohan Vice-chairman P.K. Balachandran General Manager/CEO Sabu Chacko', and the Malayalam staff list gives 'ശ്രീ .സാബു ചാക്കോ 9495703856(ജനറൽ മാനേജർ) gENERAL MANAGER'. Bye-laws clause 4(viii) define the Chief Executive Officer as the MD, or the General Manager where no MD is appointed. Office-holder only, no personal contact details used. Note the role entry is undated (board took office 08/11/2023 per the page), so this should be re-checked at the 365-day TTL.",
+   "value": "Sabu Chacko",
+   "requested_value": "Sabu Chacko",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I read https://ktrcub.bank.in/wp-content/uploads/2022/10/BYELAW.pdf directly: bye-laws clause 4 states the Act and Rules 'mean The Kerala Co-operative Societies Act XXI of 1969', with member share capital (About page: 36,194 members and Rs 6.73 crore share capital as on 31-03-2024). Enum value 'cooperative' fits.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Bye-laws (read by me via pdftotext) clause 4(iii) define 'Registrar' as 'the Registrar of Co-operative Societies , Kerala', and clause 2 requires address changes to be notified to 'the Registrar of the Co-operative Societies'; the RBI letter states the name on the certificate of registration dated September 10, 1971 was 'certified by the Deputy Registrar of Co-operative Societies, Quilon' (Kollam) under the same Registrar.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
+  },
+  {
+   "at": "2027-01-01T06:17:39.943612+00:00",
+   "bank_id": "kottarakkara-co-operative-urban-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirmed and Verifier B abstained (not disagreement). Verified directly on read pages: bye-laws clause 1 name 'The Kottarakara Co-operative Urban Bank Limited No.1909, Kottarakara' and clause 4(vi) name the bank with 'No:1909'; the RBI letter (read via pdftotext) addresses 'The Co-operative Urban Bank Ltd.No.1909, Kottarakara' and cites that name as 'appearing in the certificate of registration dated September 10, 1971', tying the 1909 number to the registration certificate under Kerala's practice of suffixing the society registration number to the bank name. No page states the label 'registration number' verbatim, but the sources do support the value 1909 as the society number.",
+   "value": "1909",
+   "requested_value": "1909",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-342b00da",
+    "verifier_a": "verifiera-a24dc8a6",
+    "verifier_b": "verifierb-1e330560",
+    "reviewer": "review-1331fcbe"
+   },
+   "bundle": "2027-01-01-060926-batch",
+   "bundle_hashes": {
+    "scout": "a487713cfe7228c499b88870f09fb2718ae04ad9ebe98a8fe2d00e7117e6cbed",
+    "verifier-a": "03c81a4c2a74fbe045e680f8e5411fcf88be5224e511ff269dc5841f50299346",
+    "verifier-b": "ef5e1cc8df4644d545ca8b72a8acb07df0007f300330a05ba6c953ec9c7e7bc8",
+    "review": "ca154d21135a6d4c6722b9e13bf05a0e0ac520f6c405b6fd567b99a259421faf"
+   }
   }
  ]
 }
