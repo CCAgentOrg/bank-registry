@@ -69843,6 +69843,198 @@
     "verifier-b": "610c6bf0cdac74aac506145cbb8f10a22e727f1be48c20d2f145d96d349db0a3",
     "review": "5a43b5eee3839562eb83836204431d8f75912632875dad119f1a5dc60c834ec7"
    }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks (200) myself: the page states 'This List has been updated as on December 21, 2026' and the List of Insured Banks contains the row 'Chittorgarh Urban Co-Op. Bank Ltd.,,Chittorgarh,Rajasthan', distinct from the separate 'Chittorgarh Kendriya Sahakari Bank Ltd.' listing. Identity tied by the packet apex cucbl.bank.in and the matching DICGC row.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of cucbl.bank.in/about-us/ (200) reads verbatim 'Chittorgarh Urban Co-op. Bank Ltd. is established on 14th MAY 2001.' and the homepage says 'established in the year 2001', so the exact date is published by the bank on the packet apex. The same page also cites an RBI banking licence dated 11 Nov 1999; that is an internal inconsistency on the licensing date, not a competing establishment date, and no source states a different founding date (same handling as the Prakasam/Tripura precedents in the audit log); recorded here for the record.",
+   "value": "2001-05-14",
+   "requested_value": "2001-05-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched cucbl.bank.in/ and /about-us/: the site footer gives 'Head Office Keshav Madhav Sabhagar Parisar, 3rd Floor,NCM City, Dist. :- Chittorgarh-Rajasthan', and the DICGC List of Insured Banks row I fetched reads 'Chittorgarh Urban Co-Op. Bank Ltd.,,Chittorgarh,Rajasthan'. City and state agree across the bank's own site and the primary register.",
+   "value": "Chittorgarh, Rajasthan",
+   "requested_value": "Chittorgarh, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC List of Insured Banks (row 'Chittorgarh Urban Co-Op. Bank Ltd.,,Chittorgarh,Rajasthan') and the bank's grievance-redressal page, which carries the block 'CHITTORGARH URBAN CO-OPERATIVE BANK LTD CHITTORGARH'. The 'Co-Op.' abbreviation on the register/site title and the expanded 'Co-operative' in body text are the same entity and consistent with the packet alias.",
+   "value": "Chittorgarh Urban Co-Op. Bank Ltd.",
+   "requested_value": "Chittorgarh Urban Co-Op. Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of cucbl.bank.in/about-us/ shows 'Managing Director is Shrimati Vandana Vazirani', and the grievance-redressal page I fetched lists 'Third Level Contact Details: Mrs. Vandana Vazirani (Managing Director)' with the md@cucbl.com contact. Office-holder only, named on two live pages of the packet apex on 2027-01-01.",
+   "value": "Vandana Vazirani",
+   "requested_value": "Vandana Vazirani",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The About Us and Home pages I fetched state 'The Board of Directors are elected by shareholders of the Bank' and 'registered under the Rajasthan State Co-operative Act with registration no. 1280'. The bank is a member-owned urban co-operative (category ucb-o), so the enum value 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and flagged that the page names the Act rather than the registrar office. My fetch of cucbl.bank.in/about-us/ and / reads 'registered under the Rajasthan State Co-operative Act with registration no. 1280' (registration number 1280 is a Rajasthan society registration). The registering authority under a state co-operative societies Act is by definition the state Registrar of Co-operative Societies, which is the schema's stated meaning for this field; the same derivation from a Rajasthan Act statement was accepted for Balotra Urban Co-op, Baran Nagrik, Bundi Central, Jhalawar Kendriya and Kota Central banks. No contrary source found.",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
+  },
+  {
+   "at": "2027-01-01T21:17:41.985027+00:00",
+   "bank_id": "chittorgarh-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched both cucbl.bank.in/ (200) and cucbl.bank.in/about-us/ (200); each states verbatim 'The bank was registered under the Rajasthan State Co-operative Act with registration no. 1280.' No other registration number appears anywhere in the bundle.",
+   "value": "1280",
+   "requested_value": "1280",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f0e4898c",
+    "verifier_a": "verifiera-9a8ff20d",
+    "verifier_b": "verifierb-862ac963",
+    "reviewer": "review-df792f96"
+   },
+   "bundle": "2027-01-01-211327-batch",
+   "bundle_hashes": {
+    "scout": "cdbe3ca129f02757c7c3e3a59b1e42c608a21879fad986e82f1f75750609a5be",
+    "verifier-a": "5b6105df0bdeb55cfba33fe18ba511f56e63c1b706e78b0b68a3f570ed6b743c",
+    "verifier-b": "8c6e60c378843ce5f18068be40339cf34bbab3214ac3ddf478fc66e777969c17",
+    "review": "838ca598126b3aa8f9c779ffad4db2aa6b6d85a8a9b9e5502f8aa550c6fd1767"
+   }
   }
  ]
 }
