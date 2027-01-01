@@ -64915,6 +64915,198 @@
     "verifier-b": "c2e52b337065b8e213e31b4e0eb242295189df28a4d2c388f027f3dadec8facb",
     "review": "b9f950e7ba2a99beaa2f3732e6b349889570e01e486b83990e0ee4a405f3dbb9"
    }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly: DICGC's official 'List of Insured Banks' page (fetched 2027-01-01, marked 'updated as on December 21, 2026') carries the entry 'Balangir Dist. Central Co-Op. Bank Ltd.,' in the B section, and the bank's own about.php footer on the packet apex states 'THE BALANGIR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. is registered with DICGC'. Both verifiers confirmed and neither rejected. Note: the Scout's DICGC quote merged adjacent list items (and gave as_of 2026-12-04); the exact entry text is 'Balangir Dist. Central Co-Op. Bank Ltd.,' as recorded by verifier-b, but the value is supported.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly on https://balangirdccb.bank.in/about.php: the Institutional Particulars table gives 'Year of Establishment 1956' and the narrative states 'The Balangir district Central Coop. Bank Ltd., Balangir came in to existence in the year 1956'. The separate 'Registration Date 04.07.1956' is published as the co-operative registration date, not as the establishment date, so the year shape '1956' is what the source supports. Both verifiers confirmed; no reject.",
+   "value": "1956",
+   "requested_value": "1956",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly on https://balangirdccb.bank.in/contact.php: 'Head Office Address At/Po: Bhagrathi Chowck Rugudipada District: Balangir, Odisha', with the same site footer address on about.php and ceo.php. City (Balangir) and state (Odisha) are explicit. Both verifiers confirmed; no reject.",
+   "value": "Balangir, Odisha",
+   "requested_value": "Balangir, Odisha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly: the masthead of about.php, contact.php and ceo.php renders 'THE BALANGIR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. Regd. No. I/B dtd. 04.07.1956 Common IFSC: ORCB0BLR001', and the about.php footer repeats the same registered form. Hyphenation-only difference from the packet alias 'THE BALANGIR DISTRICT CENTRAL COOPERATIVE BANK LTD', on the packet apex balangirdccb.bank.in. Both verifiers confirmed; no reject.",
+   "value": "THE BALANGIR DISTRICT CENTRAL CO-OPERATIVE BANK LTD.",
+   "requested_value": "THE BALANGIR DISTRICT CENTRAL CO-OPERATIVE BANK LTD.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly on https://balangirdccb.bank.in/ceo.php: the incumbency chart ends '53 Ms. Banalata Dhal 20.06.2026 30.09.2026 54 Sri. Kailash Chandra Shabar 01.10.2026 continue..' — an open-ended final entry, i.e. the current Chief Executive Officer as of the 2027-01-01 fetch, within the 365-day TTL. Office-holder only. Both verifiers confirmed; no reject.",
+   "value": "Kailash Chandra Shabar",
+   "requested_value": "Kailash Chandra Shabar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly on about.php: the bank is described as 'came in to existence in the year 1956, being registered by the Registrar of Co-operative Societies, Odisha, Bhubaneswar after amalgamation of Balangir Central Co-operative Bank Ltd., and Sonepur Central Coop. Union, Sonepur' and titles itself a co-operative bank; a district central co-operative bank registered as a co-operative society. Schema enum 'cooperative' is the applicable value. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly on about.php: the Institutional Particulars table lists 'Registrar Registrar of Co-operative Societies, Odisha, Bhubaneswar' and the narrative repeats 'being registered by the Registrar of Co-operative Societies, Odisha, Bhubaneswar'. Both verifiers confirmed from the same bank-published page; no reject. Caveat noted for the record: all three passes rest on this single bank-published profile table (described on the page as reproduced from an audited workbook), not on a separately fetched Registrar record.",
+   "value": "Registrar of Co-operative Societies, Odisha, Bhubaneswar",
+   "requested_value": "Registrar of Co-operative Societies, Odisha, Bhubaneswar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
+  },
+  {
+   "at": "2027-01-01T15:16:30.276723+00:00",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed directly on about.php: the profile table gives 'Registration Number Regd. No. 1/B Registration Date 04.07.1956' and the narrative states 'The registration No. assigned to the Bank is Regd.No.1/B dtd.04.07.1956'; the masthead shows the same number in Roman form 'Regd. No. I/B'. The Arabic-numeral '1/B' is the form used in the profile table and narrative. Both verifiers confirmed; no reject. Same single-source caveat as registration_authority.",
+   "value": "1/B",
+   "requested_value": "1/B",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49c76127",
+    "verifier_a": "verifiera-78fa9e8c",
+    "verifier_b": "verifierb-07a32b0c",
+    "reviewer": "review-a7dc5d34"
+   },
+   "bundle": "2027-01-01-151259-batch",
+   "bundle_hashes": {
+    "scout": "5641a11c7cfdea2f3928bb01d8fba9faf116a3287a3085d33e811515b85d44cf",
+    "verifier-a": "eb0489787809339ebd484e7bcd247d7ad6203c739f3b8ce223b261ddc60c15aa",
+    "verifier-b": "a7e99117d7f556ba3af348a6374235364fcdbc1f338f4f06a0ca01e54a4ae68f",
+    "review": "81b1012bd67251d777ea6f6f33e16e2493b0a6662db4c4012646bbf3d8a63f0e"
+   }
   }
  ]
 }
