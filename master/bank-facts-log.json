@@ -52911,6 +52911,198 @@
     "verifier-b": "e7698e9f333d6e5188ad3772b506c27913a9403cf05d6a034dc4000dea1eff54",
     "review": "7d0112bd3207f13dfc3c601b5cf0a32c2130608eb7ebd06b9557a8117ff04d21"
    }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched the DICGC 'List of Insured Banks' page myself: header reads 'This List has been updated as on December 21, 2026' and the insured list carries 'Zila Sahakari Bank Ltd., (Moradabad),' among the Uttar Pradesh Zila Sahakari Bank entries, matching packet alias MORADABAD ZILA SAHKARI BANK LTD (DCCB, Moradabad, UP).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of moradabaddcb.org header shows 'स्थापित : 23-02-1906' and the About page shows 'निबंधन संख्या 01 दिनांक 23 फ़रवरी 1906 को बैंक का पंजीकरण हुआ'; the current apex site history.php also gives '23 फरवरी 1906'. Exact date is published by the bank itself, identity tied via apex/email domain/phone.",
+   "value": "1906-02-23",
+   "requested_value": "1906-02-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the packet apex page moradabaddcb.bank.in/contact_us.php, which prints 'Head Office Moradabad Zila Sahkari Bank Ltd. Moradabad Court Road, Moradabad, UP' with landline 0591-2415373 matching the .org site's contact details; registered office is Court Road, Moradabad, Uttar Pradesh.",
+   "value": "Moradabad, Uttar Pradesh",
+   "requested_value": "Moradabad, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Apex Contact Us page prints 'Moradabad Zila Sahkari Bank Ltd. Moradabad' and moradabaddcb.org uses the Hindi form 'मुरादाबाद जिला सहकारी बैंक लि.'; page titles on the apex site use the English translation 'Moradabad District Co-operative Bank', but no separate registered name change is evidenced.",
+   "value": "Moradabad Zila Sahkari Bank Ltd.",
+   "requested_value": "Moradabad Zila Sahkari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched moradabaddcb.org/ceo_messgae.aspx.html ('श्री प्रेम सिंह सचिव/ मुख्य कार्यपालक अधिकारी मुरादाबाद जिला सहकारी बैंक लि० मुरादाबाद') and 403k/received-status pages aside, the current apex site ceo.php also prints 'श्री प्रेम सिंह सचिव / मुख्य कार्यपालक अधिकारी' — two live official pages agree. Pages carry no publication date, so this remains a current-site office-holder reading (365-day TTL).",
+   "value": "Prem Singh",
+   "requested_value": "Prem Singh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; duplicate of the AGENTS.md-grounded field check retained: bank's About page states registration as a co-operative society under the Co-operative Societies Act 1904, packet category is DCCB, and DICGC lists it as a Zila Sahakari Bank. No government or private controlling shareholding found.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the About page ('कोऑपरेटिव सोसाइटी एक्ट 1904 के अन्तर्गत निबंधन ... को बैंक का पंजीकरण हुआ' — registered as a co-operative society) and the UP registrar page ispsociety.uphq.in/Chart/ReceivedStatus, whose title is 'कार्यालय आयुक्त एवं निबंधक सहकारिता, उत्तर प्रदेश'. Registration in Uttar Pradesh (registered office Moradabad, UP; UP RBI licence) makes the state Commissioner/Registrar of Co-operatives the registering authority.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
+  },
+  {
+   "at": "2027-01-01T02:17:23.367094+00:00",
+   "bank_id": "zila-sahakari-bank-moradabad",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched moradabaddcb.org, whose header prints 'निबंधन संख्या - 1 / दिनांक - 23-02-1906', and the About page prints 'निबंधन संख्या 01 दिनांक 23 फ़रवरी 1906'; '1' is the co-operative society registration number printed by the bank, not a GSTIN/PAN.",
+   "value": "1",
+   "requested_value": "1",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d50b468c",
+    "verifier_a": "verifiera-974b78f2",
+    "verifier_b": "verifierb-66b6e394",
+    "reviewer": "review-f289c2c1"
+   },
+   "bundle": "2027-01-01-021439-batch",
+   "bundle_hashes": {
+    "scout": "fa1779fc43addb9a78248dfbf2fb9328a60c0620b280104be50bb3a241f86ff7",
+    "verifier-a": "7b95f78bb8e2624d0d15283422deeacf5c877bf09ac18919f172f0323a3d7221",
+    "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
+    "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
+   }
   }
  ]
 }
