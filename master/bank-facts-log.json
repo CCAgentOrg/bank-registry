@@ -61259,6 +61259,150 @@
     "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
     "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
    }
+  },
+  {
+   "at": "2027-01-01T10:12:52.885391+00:00",
+   "bank_id": "ajantha-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched DICGC 'List of De Registered Banks' (updated August 12, 2026) and found 'Ajantha Urban Co-operative Bank Maryadit,Aurangabad' listed; fetched DICGC cancellation press release states registration with DICGC stands cancelled with effect from April 22, 2025 following RBI licence cancellation. Deposits are therefore not currently insured (Section 16 payout liability for deposits as on 2025-04-22 remains). Both verifiers confirm on the same primary sources.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c0b1c60",
+    "verifier_a": "verifiera-fc78c95b",
+    "verifier_b": "verifierb-29642521",
+    "reviewer": "review-a8d75933"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "82c4dc3b510f1cfc32355095739a58c67b7b1dd88abf9cb353d5887c8a915899",
+    "verifier-a": "05aaf4df374a4a5e9351ef3720b78f24c1ddff662ab95b9f7d6b69ce5baeffbd",
+    "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
+    "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
+   }
+  },
+  {
+   "at": "2027-01-01T10:12:52.885391+00:00",
+   "bank_id": "ajantha-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Wayback snapshot of the bank's own About Us page (ajanthabank.com/about-us/, 2024-12-26) which states 'The Ajantha Urban Co-Op Bank Ltd, Aurangabad .Came into Banking Business on 28/04/1999'. Both verifiers confirm the same source and value; the unfetched National Cooperative Database lead of a 22/12/1997 registration date is not relied on. Value records the banking-commencement date as published by the bank.",
+   "value": "1999-04-28",
+   "requested_value": "1999-04-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c0b1c60",
+    "verifier_a": "verifiera-fc78c95b",
+    "verifier_b": "verifierb-29642521",
+    "reviewer": "review-a8d75933"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "82c4dc3b510f1cfc32355095739a58c67b7b1dd88abf9cb353d5887c8a915899",
+    "verifier-a": "05aaf4df374a4a5e9351ef3720b78f24c1ddff662ab95b9f7d6b69ce5baeffbd",
+    "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
+    "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
+   }
+  },
+  {
+   "at": "2027-01-01T10:12:52.885391+00:00",
+   "bank_id": "ajantha-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the RBI cancellation press release (2025-04-22) naming 'Ajantha Urban Co-operative Bank Maryadit, Aurangabad' and requesting the Registrar of Cooperative Societies, Maharashtra to wind up the bank, and the DICGC de-registered list entry ending ',Aurangabad'; city and state are corroborated by DICGC cancellation release and both verifiers.",
+   "value": "Aurangabad, Maharashtra",
+   "requested_value": "Aurangabad, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c0b1c60",
+    "verifier_a": "verifiera-fc78c95b",
+    "verifier_b": "verifierb-29642521",
+    "reviewer": "review-a8d75933"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "82c4dc3b510f1cfc32355095739a58c67b7b1dd88abf9cb353d5887c8a915899",
+    "verifier-a": "05aaf4df374a4a5e9351ef3720b78f24c1ddff662ab95b9f7d6b69ce5baeffbd",
+    "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
+    "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
+   }
+  },
+  {
+   "at": "2027-01-01T10:12:52.885391+00:00",
+   "bank_id": "ajantha-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the RBI cancellation press release ('the licence of \"Ajantha Urban Co-operative Bank Maryadit, Aurangabad\"') and the DICGC de-registered list ('Ajantha Urban Co-operative Bank Maryadit,Aurangabad'), both using the Maryadit legal-name form without the city suffix. Both verifiers confirm; 'Ajantha Urban Co-Op Bank Ltd' is a trading-style variant, not the registered name.",
+   "value": "Ajantha Urban Co-operative Bank Maryadit",
+   "requested_value": "Ajantha Urban Co-operative Bank Maryadit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c0b1c60",
+    "verifier_a": "verifiera-fc78c95b",
+    "verifier_b": "verifierb-29642521",
+    "reviewer": "review-a8d75933"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "82c4dc3b510f1cfc32355095739a58c67b7b1dd88abf9cb353d5887c8a915899",
+    "verifier-a": "05aaf4df374a4a5e9351ef3720b78f24c1ddff662ab95b9f7d6b69ce5baeffbd",
+    "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
+    "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
+   }
+  },
+  {
+   "at": "2027-01-01T10:12:52.885391+00:00",
+   "bank_id": "ajantha-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched RBI cancellation press release applies the Banking Regulation Act, 1949 as applicable to Co-operative Societies (Section 56) and addresses the Registrar of Cooperative Societies, Maharashtra for winding up, establishing a registered co-operative bank with no controlling corporate parent. Both verifiers confirm on the same sources.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c0b1c60",
+    "verifier_a": "verifiera-fc78c95b",
+    "verifier_b": "verifierb-29642521",
+    "reviewer": "review-a8d75933"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "82c4dc3b510f1cfc32355095739a58c67b7b1dd88abf9cb353d5887c8a915899",
+    "verifier-a": "05aaf4df374a4a5e9351ef3720b78f24c1ddff662ab95b9f7d6b69ce5baeffbd",
+    "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
+    "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
+   }
+  },
+  {
+   "at": "2027-01-01T10:12:52.885391+00:00",
+   "bank_id": "ajantha-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the RBI cancellation press release (2025-04-22), which states 'The Registrar of Cooperative Societies, Maharashtra has also been requested to issue an order for winding up the bank and appoint a liquidator for the bank' — the state co-operative registrar for this Maharashtra UCB. Both verifiers confirm; the quoted wording has no hyphen, which is a style variant only.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5c0b1c60",
+    "verifier_a": "verifiera-fc78c95b",
+    "verifier_b": "verifierb-29642521",
+    "reviewer": "review-a8d75933"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "82c4dc3b510f1cfc32355095739a58c67b7b1dd88abf9cb353d5887c8a915899",
+    "verifier-a": "05aaf4df374a4a5e9351ef3720b78f24c1ddff662ab95b9f7d6b69ce5baeffbd",
+    "verifier-b": "9c4e30418af1dfd6f46f6f08577f0859bb0f22e65b1bb13a2c3ecf49313bdc44",
+    "review": "c494f3928ac3315d6e934d1e319708afcfd1d43143978cfc0e4c6c20a3a46a10"
+   }
   }
  ]
 }
