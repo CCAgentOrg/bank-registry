@@ -64483,6 +64483,150 @@
     "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
     "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
    }
+  },
+  {
+   "at": "2027-01-01T14:26:35.577761+00:00",
+   "bank_id": "ashoknagar-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks on 2027-01-01 and found the single entry 'Ashokanagar Co-Operative Bank Ltd,Bengaluru,Karnataka' sitting between 'Ashok Sahakari Bank Ltd,,Ahmednagar,Maharashtra' and 'Ashta People S Co-Operative Bank Ltd.,,Walva,Maharashtra', exactly as the Scout and both verifiers quoted. Identity is tied to the Bengaluru bank by the same head-office address (1380/B, 6th Cross, Ashok Nagar, Banashankari 1st Stage) shown on its own site; the Pune (Ashok Nagari Sahakari) and Ahmednagar (Ashok Sahakari) namesakes are separate list entries. DICGC is a primary register. Both verifiers confirmed with identity_ok true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b28157a",
+    "verifier_a": "verifiera-59889c4c",
+    "verifier_b": "verifierb-adbede9c",
+    "reviewer": "review-641a59c1"
+   },
+   "bundle": "2027-01-01-141448-batch",
+   "bundle_hashes": {
+    "scout": "973b594cbec8df4eb045aaadeed4e78a017997deac2654a740bbe0210de091dd",
+    "verifier-a": "f3e8f2ab55a6d4caa02b38c7d2f08d96ec12ade63b78465cde883d9241523f7c",
+    "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
+    "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:26:35.577761+00:00",
+   "bank_id": "ashoknagar-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the bank's homepage (ashoknagarbank.com) and verified the cited Kannada history sentence verbatim: '1973 ರಲ್ಲಿ ಬಡಾವಣೆಯ ಜನರಿಂದ ಷೇರು ಮೊತ್ತವನ್ನು ಸಂಗ್ರಹಿಸಿದರು, ಸಂಗ್ರಹವಾದ ರೂ.ಎರಡು ಲಕ್ಷ ಷೇರು ಬಂಡವಾಳದಿಂದ ಅಶೋಕನಗರ ಸಹಕಾರ ಬ್ಯಾಂಕನ್ನು ಪ್ರಾರಂಭಿಸಿದರು' (shares collected in 1973, bank started with about Rs 2 lakh capital). Corroborated by the fetched AGM notice PDF letterhead 'ಸ್ಥಾಪನೆ: 1973' (legacy-encoded text layer) which convenes the 53rd AGM for FY 2025-26 (and refers to the 52nd for 2024-25), and by presidents.php where the first president's term starts 13-05-1973. Only the year is published; the claim value is the year only. Both verifiers confirmed with identity_ok true.",
+   "value": "1973",
+   "requested_value": "1973",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b28157a",
+    "verifier_a": "verifiera-59889c4c",
+    "verifier_b": "verifierb-adbede9c",
+    "reviewer": "review-641a59c1"
+   },
+   "bundle": "2027-01-01-141448-batch",
+   "bundle_hashes": {
+    "scout": "973b594cbec8df4eb045aaadeed4e78a017997deac2654a740bbe0210de091dd",
+    "verifier-a": "f3e8f2ab55a6d4caa02b38c7d2f08d96ec12ade63b78465cde883d9241523f7c",
+    "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
+    "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:26:35.577761+00:00",
+   "bank_id": "ashoknagar-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the bank's own pages: the statutory audit policy PDF reads 'Ashokanagar Co-operative Bank Ltd., No. 1380 B, 6th Cross, Ashok Nagar, Banashankari Ist Stage, Bengaluru – 560 050', the AGM notice letterhead gives the same 1380/B address ending 'ಬೆಂಗಳೂರು-560050', and the branch page lists 'Head Office ... No 1380/B, 6th Cross, Ashoknagar, Banashankari 1st stage 2nd Block Bangalore - 560050'. DICGC lists the bank as 'Bengaluru,Karnataka'. 'Bangalore' and 'Bengaluru' are the same city; value is the city and state as required. Both verifiers confirmed with identity_ok true.",
+   "value": "Bengaluru, Karnataka",
+   "requested_value": "Bengaluru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b28157a",
+    "verifier_a": "verifiera-59889c4c",
+    "verifier_b": "verifierb-adbede9c",
+    "reviewer": "review-641a59c1"
+   },
+   "bundle": "2027-01-01-141448-batch",
+   "bundle_hashes": {
+    "scout": "973b594cbec8df4eb045aaadeed4e78a017997deac2654a740bbe0210de091dd",
+    "verifier-a": "f3e8f2ab55a6d4caa02b38c7d2f08d96ec12ade63b78465cde883d9241523f7c",
+    "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
+    "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:26:35.577761+00:00",
+   "bank_id": "ashoknagar-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer inspected the same sources and they support the exact form: the statutory audit policy defines the bank as 'The AshokanagarCo-operative Bank Ltd., Bengaluru' (typo spacing in the original) and the section heading uses 'Ashokanagar Co-operative Bank Ltd.,'; the AGM notice letterhead carries the Kannada name 'ಅಶೋಕನಗರ ಸಹಕಾರ ಬ್ಯಾಂಕ್ ನಿಯಮಿತ'; DICGC prints 'Ashokanagar Co-Operative Bank Ltd,Bengaluru,Karnataka'. Capitalisation differs only on the hyphenated 'co-Operative' between site and DICGC; the Scout value follows the bank's own documents. The 'Ashoknagar' spelling appears in addresses and notices but refers to the same entity at the same address. Both verifiers confirmed with identity_ok true.",
+   "value": "Ashokanagar Co-operative Bank Ltd.",
+   "requested_value": "Ashokanagar Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b28157a",
+    "verifier_a": "verifiera-59889c4c",
+    "verifier_b": "verifierb-adbede9c",
+    "reviewer": "review-641a59c1"
+   },
+   "bundle": "2027-01-01-141448-batch",
+   "bundle_hashes": {
+    "scout": "973b594cbec8df4eb045aaadeed4e78a017997deac2654a740bbe0210de091dd",
+    "verifier-a": "f3e8f2ab55a6d4caa02b38c7d2f08d96ec12ade63b78465cde883d9241523f7c",
+    "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
+    "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:26:35.577761+00:00",
+   "bank_id": "ashoknagar-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Primary register and the bank's own documents agree: DICGC lists it as a Co-Operative Bank, the audit policy states its Board is 'constituted as per the Byelaws of the Bank' and its applicability section covers 'Urban Co-operative Banks' under the RBI SA appointment circular, and the bank's own history page describes member share capital and a sahakar (co-operative) bank. No government, foreign or joint ownership is indicated anywhere in the inspected sources. Both verifiers confirmed with identity_ok true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b28157a",
+    "verifier_a": "verifiera-59889c4c",
+    "verifier_b": "verifierb-adbede9c",
+    "reviewer": "review-641a59c1"
+   },
+   "bundle": "2027-01-01-141448-batch",
+   "bundle_hashes": {
+    "scout": "973b594cbec8df4eb045aaadeed4e78a017997deac2654a740bbe0210de091dd",
+    "verifier-a": "f3e8f2ab55a6d4caa02b38c7d2f08d96ec12ade63b78465cde883d9241523f7c",
+    "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
+    "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:26:35.577761+00:00",
+   "bank_id": "ashoknagar-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers abstained, and the Scout itself states the value is derived, not printed verbatim. Reviewer checked the cited evidence: the AGM notice PDF annexure (fetched) reproduces byelaw amendments under the Karnataka Co-operative Societies (Amendment) Act 2025 ('PÀ£ÁðlPÀ ¸ÀºÀPÁgÀ C¢ü¤AiÀÄªÀÄ 2025' in legacy encoding) and the bank's registered office is in Bengaluru 560050, which makes the Karnataka Registrar of Co-operative Societies the only plausible authority, but no fetched source ever names the registering authority, a registration certificate, or a Registrar of Co-operative Societies record for this bank. Under the charter no source supports the exact value, and the scheme's source order puts state co-operative registrars first; a fresh bundle with a direct Karnataka RCS record (or a human decision accepting the inference) is needed. Not rejected: no source contradicts it.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Karnataka",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-5b28157a",
+    "verifier_a": "verifiera-59889c4c",
+    "verifier_b": "verifierb-adbede9c",
+    "reviewer": "review-641a59c1"
+   },
+   "bundle": "2027-01-01-141448-batch",
+   "bundle_hashes": {
+    "scout": "973b594cbec8df4eb045aaadeed4e78a017997deac2654a740bbe0210de091dd",
+    "verifier-a": "f3e8f2ab55a6d4caa02b38c7d2f08d96ec12ade63b78465cde883d9241523f7c",
+    "verifier-b": "630e2805de0bdbcf3b07fdfc16b79fe870150a330481cced4c7e62bceecc7740",
+    "review": "77fdb799a98f9827087d882d5ef4c827df5154fdf393a28f229c94a96a7ac58c"
+   }
   }
  ]
 }
