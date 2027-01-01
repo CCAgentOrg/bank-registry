@@ -67247,6 +67247,126 @@
     "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
     "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
    }
+  },
+  {
+   "at": "2027-01-01T17:08:20.441986+00:00",
+   "bank_id": "babara-nagarik-sahakari-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks directly: page title 'List of Insured Banks', header states the list was 'updated as on December 21, 2026', and the row 'Nagrik Sahakari Bank Ltd Babra.,Babra,Gujarat' sits in the active insured list (the de-registered list is a separate /de-registered-banks page). Both verifiers confirmed with identity_ok=true; the Babra/Gujarat town-state ties the row to packet apex babranagrik.bank.in and category ucb-o.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-445ba435",
+    "verifier_a": "verifiera-9815bd6f",
+    "verifier_b": "verifierb-c2f12fed",
+    "reviewer": "review-2b0d8868"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "5b70f816ebfc8269c8d22b95c9b8de504e977323ab04a873a6795672497b3b1f",
+    "verifier-a": "372908474e79ecc71085c7404c4cecf8041ebf674ae7d3c3e751afc6c26fc80f",
+    "verifier-b": "9287211e581dc234bf64ad7c70019e909d8696b49133acf767f83bdcb66457ea",
+    "review": "b3db7643f9c2fb35e0fa7f97f131dcb490920e3b6f8c8889af478b8afe1aabb2"
+   }
+  },
+  {
+   "at": "2027-01-01T17:08:20.441986+00:00",
+   "bank_id": "babara-nagarik-sahakari-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Abtak Media article (published 2023-06-06) directly and the 1979 line is present verbatim ('બાબરા ખાતે 1979 મા સ્થપાયેલી પ્રથમ આર્થિક માતૃ સંસ્થા ... નાગરિક સહકારી બેંક'), naming the Nagarik Sahakari Bank at Babra as established in 1979. Both verifiers confirmed from the same source with identity_ok=true. Caveat recorded: this is a single regional Gujarati press source (permitted for founding history not documented officially); the 2024 DivyaBhaskar '~40 years ago' phrasing is rounded and not an explicit competing year, and the LEI 'Created 2017-07-01' is a registry creation date, not the founding date. No verifier rejected the claim.",
+   "value": "1979",
+   "requested_value": "1979",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-445ba435",
+    "verifier_a": "verifiera-9815bd6f",
+    "verifier_b": "verifierb-c2f12fed",
+    "reviewer": "review-2b0d8868"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "5b70f816ebfc8269c8d22b95c9b8de504e977323ab04a873a6795672497b3b1f",
+    "verifier-a": "372908474e79ecc71085c7404c4cecf8041ebf674ae7d3c3e751afc6c26fc80f",
+    "verifier-b": "9287211e581dc234bf64ad7c70019e909d8696b49133acf767f83bdcb66457ea",
+    "review": "b3db7643f9c2fb35e0fa7f97f131dcb490920e3b6f8c8889af478b8afe1aabb2"
+   }
+  },
+  {
+   "at": "2027-01-01T17:08:20.441986+00:00",
+   "bank_id": "babara-nagarik-sahakari-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's direct fetches support it: the DICGC insured-banks row gives 'Babra,Gujarat' as town and state, and the GLEIF/LEI record 984500B63BBE1FAD9617 gives headquarters/legal address 'Triveni, Near gayatri temple, Amreli, IN-GJ, 365421' — pincode 365421 is Babra town, Amreli district. Both verifiers confirmed with identity_ok=true.",
+   "value": "Babra, Gujarat",
+   "requested_value": "Babra, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-445ba435",
+    "verifier_a": "verifiera-9815bd6f",
+    "verifier_b": "verifierb-c2f12fed",
+    "reviewer": "review-2b0d8868"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "5b70f816ebfc8269c8d22b95c9b8de504e977323ab04a873a6795672497b3b1f",
+    "verifier-a": "372908474e79ecc71085c7404c4cecf8041ebf674ae7d3c3e751afc6c26fc80f",
+    "verifier-b": "9287211e581dc234bf64ad7c70019e909d8696b49133acf767f83bdcb66457ea",
+    "review": "b3db7643f9c2fb35e0fa7f97f131dcb490920e3b6f8c8889af478b8afe1aabb2"
+   }
+  },
+  {
+   "at": "2027-01-01T17:08:20.441986+00:00",
+   "bank_id": "babara-nagarik-sahakari-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The claimed string appears verbatim on the DICGC List of Insured Banks page the Reviewer fetched ('Nagrik Sahakari Bank Ltd Babra.,Babra,Gujarat'). The GLEIF/LEI record (LEI 984500B63BBE1FAD9617, Triveni, Amreli GJ 365421) spells the same single UCB at Babra as 'BABARA NAGARIK SAHAKARI BANK LTD', the transliteration variant already disclosed by the Scout; no namesake exists at Babra. Both verifiers confirmed with identity_ok=true.",
+   "value": "Nagrik Sahakari Bank Ltd Babra",
+   "requested_value": "Nagrik Sahakari Bank Ltd Babra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-445ba435",
+    "verifier_a": "verifiera-9815bd6f",
+    "verifier_b": "verifierb-c2f12fed",
+    "reviewer": "review-2b0d8868"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "5b70f816ebfc8269c8d22b95c9b8de504e977323ab04a873a6795672497b3b1f",
+    "verifier-a": "372908474e79ecc71085c7404c4cecf8041ebf674ae7d3c3e751afc6c26fc80f",
+    "verifier-b": "9287211e581dc234bf64ad7c70019e909d8696b49133acf767f83bdcb66457ea",
+    "review": "b3db7643f9c2fb35e0fa7f97f131dcb490920e3b6f8c8889af478b8afe1aabb2"
+   }
+  },
+  {
+   "at": "2027-01-01T17:08:20.441986+00:00",
+   "bank_id": "babara-nagarik-sahakari-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer's direct fetch of the LEI record shows legal form 'Society/Club/Trust/AOP (8888)' and legal jurisdiction India; the DICGC row 'Nagrik Sahakari Bank Ltd Babra' sits inside the co-operative-bank segment of the insured-banks list, and the packet category is ucb-o (urban co-operative). Both verifiers confirmed with identity_ok=true. No controlling parent is indicated (LEI record: no active parent or child relationship).",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-445ba435",
+    "verifier_a": "verifiera-9815bd6f",
+    "verifier_b": "verifierb-c2f12fed",
+    "reviewer": "review-2b0d8868"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "5b70f816ebfc8269c8d22b95c9b8de504e977323ab04a873a6795672497b3b1f",
+    "verifier-a": "372908474e79ecc71085c7404c4cecf8041ebf674ae7d3c3e751afc6c26fc80f",
+    "verifier-b": "9287211e581dc234bf64ad7c70019e909d8696b49133acf767f83bdcb66457ea",
+    "review": "b3db7643f9c2fb35e0fa7f97f131dcb490920e3b6f8c8889af478b8afe1aabb2"
+   }
   }
  ]
 }
