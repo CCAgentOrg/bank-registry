@@ -70779,6 +70779,150 @@
     "verifier-b": "99dce8bb47e46ade6d49c2b0ce83b3af941a74069f6b0db3d0cfa7005a366547",
     "review": "6a2149d19973e8cd915dd154ffba7234bfd43b419f789ba1b6028a9d6de27190"
    }
+  },
+  {
+   "at": "2027-01-01T23:08:32.715983+00:00",
+   "bank_id": "d-y-patil-sahakari-bank-kolhapur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly: the current list (banner 'updated as on December 21, 2026') contains '<li>D.Y.Patil Sahakari Bank Ltd.,Kolhapur,Maharashtra</li>' in section D. Both verifiers independently confirmed the same value. The single Kolhapur, Maharashtra entry matches the packet bank, not the Navi Mumbai namesake.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79251a0e",
+    "verifier_a": "verifiera-659a3bf6",
+    "verifier_b": "verifierb-c18fbd4a",
+    "reviewer": "review-e80b645e"
+   },
+   "bundle": "2027-01-01-230101-batch",
+   "bundle_hashes": {
+    "scout": "b869e90c3de4413658f6342c5314bbbd9d57c733ffe9b0d54649a217d39e85c1",
+    "verifier-a": "f08cb1a6b1a973ec20ec7f8cc14fbbcda54e36bfbe75bbbcbbb9827b5e5295bc",
+    "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
+    "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
+   }
+  },
+  {
+   "at": "2027-01-01T23:08:32.715983+00:00",
+   "bank_id": "d-y-patil-sahakari-bank-kolhapur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the GLEIF API record 33580082MP77DX6PVU84: entity.legalName.name = 'D Y PATIL SAHAKARI BANK LIMITED', legal address Kasaba Bawada, Kolhapur 416006, status ACTIVE. DICGC renders the same name as 'D.Y.Patil Sahakari Bank Ltd.,Kolhapur,Maharashtra'. The Scout's rendering is a punctuation/capitalisation normalisation of two agreeing registers; both verifiers confirmed the identical value.",
+   "value": "D Y Patil Sahakari Bank Ltd.",
+   "requested_value": "D Y Patil Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79251a0e",
+    "verifier_a": "verifiera-659a3bf6",
+    "verifier_b": "verifierb-c18fbd4a",
+    "reviewer": "review-e80b645e"
+   },
+   "bundle": "2027-01-01-230101-batch",
+   "bundle_hashes": {
+    "scout": "b869e90c3de4413658f6342c5314bbbd9d57c733ffe9b0d54649a217d39e85c1",
+    "verifier-a": "f08cb1a6b1a973ec20ec7f8cc14fbbcda54e36bfbe75bbbcbbb9827b5e5295bc",
+    "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
+    "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
+   }
+  },
+  {
+   "at": "2027-01-01T23:08:32.715983+00:00",
+   "bank_id": "d-y-patil-sahakari-bank-kolhapur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record headquartersAddress (and legalAddress) is '2454/2457 E WARD PATIL PLAZA, MAIN ROAD KASABA BAWADA', city KOLHAPUR, region IN-MH, country IN, postal 416006; DICGC lists the bank as Kolhapur, Maharashtra; the Kolhapur District Urban Banks Co-operative Association A-class list carries 'D Y Patil Sahakari Bank Ltd 2457, E ward...'. Both verifiers confirmed the same value.",
+   "value": "Kolhapur, Maharashtra",
+   "requested_value": "Kolhapur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79251a0e",
+    "verifier_a": "verifiera-659a3bf6",
+    "verifier_b": "verifierb-c18fbd4a",
+    "reviewer": "review-e80b645e"
+   },
+   "bundle": "2027-01-01-230101-batch",
+   "bundle_hashes": {
+    "scout": "b869e90c3de4413658f6342c5314bbbd9d57c733ffe9b0d54649a217d39e85c1",
+    "verifier-a": "f08cb1a6b1a973ec20ec7f8cc14fbbcda54e36bfbe75bbbcbbb9827b5e5295bc",
+    "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
+    "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
+   }
+  },
+  {
+   "at": "2027-01-01T23:08:32.715983+00:00",
+   "bank_id": "d-y-patil-sahakari-bank-kolhapur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record entity.creationDate is '1995-06-02T18:30:00Z' (= 1995-06-03 IST), supporting the year-only value 1995. Both verifiers independently confirmed 1995. No source fetched supports an exact date unambiguously, so the year-only shape is correct; the National Cooperative Database date was unreachable and remains a lead only.",
+   "value": "1995",
+   "requested_value": "1995",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79251a0e",
+    "verifier_a": "verifiera-659a3bf6",
+    "verifier_b": "verifierb-c18fbd4a",
+    "reviewer": "review-e80b645e"
+   },
+   "bundle": "2027-01-01-230101-batch",
+   "bundle_hashes": {
+    "scout": "b869e90c3de4413658f6342c5314bbbd9d57c733ffe9b0d54649a217d39e85c1",
+    "verifier-a": "f08cb1a6b1a973ec20ec7f8cc14fbbcda54e36bfbe75bbbcbbb9827b5e5295bc",
+    "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
+    "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
+   }
+  },
+  {
+   "at": "2027-01-01T23:08:32.715983+00:00",
+   "bank_id": "d-y-patil-sahakari-bank-kolhapur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record legalForm id FPZK (Scheduled Urban Cooperative Bank) plus the Kolhapur District Urban Banks Co-operative Association A-class membership of the same bank at the same address establish member-owned co-operative ownership; GLEIF shows a direct/ultimate-parent reporting exception, i.e. no controlling parent. Both verifiers confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79251a0e",
+    "verifier_a": "verifiera-659a3bf6",
+    "verifier_b": "verifierb-c18fbd4a",
+    "reviewer": "review-e80b645e"
+   },
+   "bundle": "2027-01-01-230101-batch",
+   "bundle_hashes": {
+    "scout": "b869e90c3de4413658f6342c5314bbbd9d57c733ffe9b0d54649a217d39e85c1",
+    "verifier-a": "f08cb1a6b1a973ec20ec7f8cc14fbbcda54e36bfbe75bbbcbbb9827b5e5295bc",
+    "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
+    "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
+   }
+  },
+  {
+   "at": "2027-01-01T23:08:32.715983+00:00",
+   "bank_id": "d-y-patil-sahakari-bank-kolhapur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://sahakarayukta.maharashtra.gov.in/1121/Urban-Co-Operative-Banks: its title identifies the Office of the Commissioner and Registrar of Co-operative Societies, Maharashtra State, Pune, as the urban co-operative bank authority, and the bank is established by DICGC and the Kolhapur district co-op association list as a Kolhapur, Maharashtra urban co-operative bank. Both verifiers confirmed the same value. Caveat recorded by both verifiers and by me: the registrar site carries no per-bank registration record, so this rests on the state authority's jurisdiction, not a per-bank listing (and no registration number is claimed).",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-79251a0e",
+    "verifier_a": "verifiera-659a3bf6",
+    "verifier_b": "verifierb-c18fbd4a",
+    "reviewer": "review-e80b645e"
+   },
+   "bundle": "2027-01-01-230101-batch",
+   "bundle_hashes": {
+    "scout": "b869e90c3de4413658f6342c5314bbbd9d57c733ffe9b0d54649a217d39e85c1",
+    "verifier-a": "f08cb1a6b1a973ec20ec7f8cc14fbbcda54e36bfbe75bbbcbbb9827b5e5295bc",
+    "verifier-b": "7c18e4856adb0ea4dc265823a207ed702b9bc86bd66b965b770fa21d8d9bd2bf",
+    "review": "26fd1d312d7e92c6c3e5901493ad2ca0be450be4894581597e98fe91d44103e9"
+   }
   }
  ]
 }
