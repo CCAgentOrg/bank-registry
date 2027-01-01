@@ -70419,6 +70419,174 @@
     "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
     "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
    }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched ccbljammu.bank.in homepage title/body ('The Citizens' Co-operative Bank Ltd. Jammu.' and RBI licence 'in favour of The Citizens' Cooperative Bank Ltd., Jammu') and contact page ('THE CITIZENS' CO-OPERATIVE BANK LTD.'). Both verifiers confirm with identity_ok true; identity tied by apex ccbljammu.bank.in, name and 68-B/D Gandhi Nagar, Jammu office. Punctuation variants only.",
+   "value": "The Citizens' Co-operative Bank Ltd., Jammu",
+   "requested_value": "The Citizens' Co-operative Bank Ltd., Jammu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage states verbatim 'The Bank was registered as Cooperative Societies under J&K Cooperative Societies Act 1960 on 4th of March 1978.' Same page separates RBI licence (14-08-1978) and commencement of business (3.10.1978), so 1978-03-04 is the incorporation date. Both verifiers confirm.",
+   "value": "1978-03-04",
+   "requested_value": "1978-03-04",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage footer 'H.O: 68-B/D Gandhi Nagar, Jammu' and contact page 'Administrative Office: 68 B/D Gandhi Nagar Jammu'; bank is in Jammu & Kashmir. Both verifiers confirm; GLEIF address corroborates city Jammu, IN-JK.",
+   "value": "Jammu, Jammu and Kashmir",
+   "requested_value": "Jammu, Jammu and Kashmir",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage describes itself as 'the first and foremost Urban Cooperative Bank of J&K State' registered with the Registrar Cooperative Societies J&K Jammu; packet category ucb-o. Historical government share capital noted but no government control. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched setup.aspx lists 'Ravi Kant ... Managing Director' under Administrative Staff; directly fetched Daily Excelsior article (2026-09-04) quotes 'the Managing Director, Ravi Kant'. Both verifiers confirm; Chairman (Parveen Kumar Sharma) is a distinct office. Within 365-day TTL and bank under RBI Section 35A/56 directions; recheck at refresh.",
+   "value": "Ravi Kant",
+   "requested_value": "Ravi Kant",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage ticker states 'The Citizens' Cooperative Bank Ltd., Jammu is registered with DICGC'; fetched Daily Excelsior article confirms deposits insured up to Rs 5,00,000 by DICGC. Both verifiers confirm (DICGC register itself not fetched).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
+  },
+  {
+   "at": "2027-01-01T22:11:04.519371+00:00",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage states registration 'with the Registrar Cooperative Societies J&K Jammu on 4th of March 1978' under the J&K Cooperative Societies Act 1960. Both verifiers confirm; registrar-hosted corroboration (rcsjk.nic.in) was unreachable in all runs.",
+   "value": "Registrar Cooperative Societies, Jammu and Kashmir",
+   "requested_value": "Registrar Cooperative Societies, Jammu and Kashmir",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-40f9f062",
+    "verifier_a": "verifiera-7c56c81f",
+    "verifier_b": "verifierb-6f287e83",
+    "reviewer": "review-7e173413"
+   },
+   "bundle": "2027-01-01-220437-batch",
+   "bundle_hashes": {
+    "scout": "b66559fa388b18d71bedb3a4851534af0d01bc361c5f716258fc8d7a24c4732d",
+    "verifier-a": "e48c23e76fd4caf3b6ab1e0de25a2098ea0717a53522737788581a4bffff3a1d",
+    "verifier-b": "25e581b09ec96aaa610cd07453e02a535ab7284c2445bd33057a83b05a81ed50",
+    "review": "74588af6ac00ea5663752afa498262d66a3bfe9a8893db73e40ff80ce4581e6b"
+   }
   }
  ]
 }
