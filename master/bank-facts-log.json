@@ -57963,6 +57963,150 @@
     "verifier-b": "7de7842d9194715db206d1594ce3342ddf144fac9043f91d2a4652063e25b250",
     "review": "cf14339fa6b097ce3827e6f3916e340b41445f9939484a09a7c6df322923559b"
    }
+  },
+  {
+   "at": "2027-01-01T07:06:35.335053+00:00",
+   "bank_id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed against the DICGC insured-banks list; I fetched the bank's site at the packet apex srilakshmimahila.bank.in, which states 'Sri Lakshmi Mahila Sahakara Bank Niyamitha is registered with DICGC'. Identity tied by apex, exact name and Bengaluru address.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e280d491",
+    "verifier_a": "verifiera-43fa2ced",
+    "verifier_b": "verifierb-5883c28f",
+    "reviewer": "review-2b90e5b9"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "a3d2befd4a72bfebe998c24ee4c7864437110dcedd6ee0f509fe230eb80e88b1",
+    "verifier-a": "7c4875d89a1c924047ee7e1b23dddba92e429a67a03f8843707ed65cb89a390a",
+    "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
+    "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
+   }
+  },
+  {
+   "at": "2027-01-01T07:06:35.335053+00:00",
+   "bank_id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I directly fetched srilakshmimahila.bank.in/history.html ('In 1994, the bank was started...') and the homepage ('...serving the financial needs of the public, since 1994'). Only the year is published, so YYYY precision is appropriate.",
+   "value": "1994",
+   "requested_value": "1994",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e280d491",
+    "verifier_a": "verifiera-43fa2ced",
+    "verifier_b": "verifierb-5883c28f",
+    "reviewer": "review-2b90e5b9"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "a3d2befd4a72bfebe998c24ee4c7864437110dcedd6ee0f509fe230eb80e88b1",
+    "verifier-a": "7c4875d89a1c924047ee7e1b23dddba92e429a67a03f8843707ed65cb89a390a",
+    "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
+    "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
+   }
+  },
+  {
+   "at": "2027-01-01T07:06:35.335053+00:00",
+   "bank_id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched contact.html, which gives 'Our Bank Address: \"Lakshmi Sadana\" #3, 4, East Anjaneya Temple Street, Basavanagudi, Bangalore - 560004', and the DICGC/manifest name line places the bank in Bengaluru, Karnataka. Both sources agree on city and state; the RBI non-scheduled list's J.P. Nagar head-office detail could not be re-fetched (bot challenge) but is not needed for the city/state value.",
+   "value": "Bengaluru, Karnataka",
+   "requested_value": "Bengaluru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e280d491",
+    "verifier_a": "verifiera-43fa2ced",
+    "verifier_b": "verifierb-5883c28f",
+    "reviewer": "review-2b90e5b9"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "a3d2befd4a72bfebe998c24ee4c7864437110dcedd6ee0f509fe230eb80e88b1",
+    "verifier-a": "7c4875d89a1c924047ee7e1b23dddba92e429a67a03f8843707ed65cb89a390a",
+    "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
+    "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
+   }
+  },
+  {
+   "at": "2027-01-01T07:06:35.335053+00:00",
+   "bank_id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched the site pages: title 'Home | Sri Lakshmi Mahila Sahakara Bank Niyamitha', body 'Welcome To Sri Lakshmi Mahila Sahakara Bank Niyamitha', and grievance.html carries 'SRI LAKSHMI MAHILA SAHAKARA BANK NIYAMITHA'; matches the DICGC list entry in both verifier records.",
+   "value": "Sri Lakshmi Mahila Sahakara Bank Niyamitha",
+   "requested_value": "Sri Lakshmi Mahila Sahakara Bank Niyamitha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e280d491",
+    "verifier_a": "verifiera-43fa2ced",
+    "verifier_b": "verifierb-5883c28f",
+    "reviewer": "review-2b90e5b9"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "a3d2befd4a72bfebe998c24ee4c7864437110dcedd6ee0f509fe230eb80e88b1",
+    "verifier-a": "7c4875d89a1c924047ee7e1b23dddba92e429a67a03f8843707ed65cb89a390a",
+    "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
+    "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
+   }
+  },
+  {
+   "at": "2027-01-01T07:06:35.335053+00:00",
+   "bank_id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed from grievance.html ('SRI. GOVINDAIAH T CEO In Charge (Nodal Officer)') and directors.html. I directly fetched grievance.html and confirmed the same wording; the bank publishes no separate MD, and the CEO In Charge is the designated office-holder.",
+   "value": "Govindaiah T",
+   "requested_value": "Govindaiah T",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e280d491",
+    "verifier_a": "verifiera-43fa2ced",
+    "verifier_b": "verifierb-5883c28f",
+    "reviewer": "review-2b90e5b9"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "a3d2befd4a72bfebe998c24ee4c7864437110dcedd6ee0f509fe230eb80e88b1",
+    "verifier-a": "7c4875d89a1c924047ee7e1b23dddba92e429a67a03f8843707ed65cb89a390a",
+    "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
+    "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
+   }
+  },
+  {
+   "at": "2027-01-01T07:06:35.335053+00:00",
+   "bank_id": "sri-lakshmi-mahila-sahakara-bank-niyamitha",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I directly fetched the homepage ('Sri Lakshmi Mahila Co-operative Bank...') and grievance.html ('Sahakara Bank Niyamitha'); the bank is an urban co-operative society registered in Karnataka, with no government, private-company or foreign indicators.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e280d491",
+    "verifier_a": "verifiera-43fa2ced",
+    "verifier_b": "verifierb-5883c28f",
+    "reviewer": "review-2b90e5b9"
+   },
+   "bundle": "2027-01-01-070102-batch",
+   "bundle_hashes": {
+    "scout": "a3d2befd4a72bfebe998c24ee4c7864437110dcedd6ee0f509fe230eb80e88b1",
+    "verifier-a": "7c4875d89a1c924047ee7e1b23dddba92e429a67a03f8843707ed65cb89a390a",
+    "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
+    "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
+   }
   }
  ]
 }
