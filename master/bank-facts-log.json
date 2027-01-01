@@ -62363,6 +62363,150 @@
     "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
     "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
    }
+  },
+  {
+   "at": "2027-01-01T10:25:36.219344+00:00",
+   "bank_id": "almora-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the site's About Us page (\"Welcome to Almora Urban Co-Operative Bank LTD.\", footer \"Almora Urban Co-operative Bank Ltd. is registered with DICGC\") and the DICGC insured-banks list (updated 21 December 2026), which carries \"Almora Urban Co-Operative Bank Ltd.,,Almora,Uttarakhand\" — a separate entry from the namesake \"Almora District Co-Operative Bank Ltd.\". Identity tied to the packet apex almoraurban.bank.in.",
+   "value": "Almora Urban Co-operative Bank Ltd.",
+   "requested_value": "Almora Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f2391baf",
+    "verifier_a": "verifiera-7a60bdb5",
+    "verifier_b": "verifierb-f731427b",
+    "reviewer": "review-f0ed71af"
+   },
+   "bundle": "2027-01-01-102327-batch",
+   "bundle_hashes": {
+    "scout": "e77814b5f631f5c9604554941d400b421b4ba57df388a5ef700d1a5d88ddc852",
+    "verifier-a": "e800778a460b964241e53a9e0200c4937c85b4295a1cb6914e3cab07e0cebba1",
+    "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
+    "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
+   }
+  },
+  {
+   "at": "2027-01-01T10:25:36.219344+00:00",
+   "bank_id": "almora-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I read the sentence verbatim on the About Us page and again on the homepage: \"Almora Urban Co-operative Bank Ltd. was established on 14th August, 1991 at Almora, the cultural city of Uttarakhand.\" Exact date is published, so YYYY-MM-DD is warranted.",
+   "value": "1991-08-14",
+   "requested_value": "1991-08-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f2391baf",
+    "verifier_a": "verifiera-7a60bdb5",
+    "verifier_b": "verifierb-f731427b",
+    "reviewer": "review-f0ed71af"
+   },
+   "bundle": "2027-01-01-102327-batch",
+   "bundle_hashes": {
+    "scout": "e77814b5f631f5c9604554941d400b421b4ba57df388a5ef700d1a5d88ddc852",
+    "verifier-a": "e800778a460b964241e53a9e0200c4937c85b4295a1cb6914e3cab07e0cebba1",
+    "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
+    "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
+   }
+  },
+  {
+   "at": "2027-01-01T10:25:36.219344+00:00",
+   "bank_id": "almora-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; About Us states \"Head Office of the bank is located at Lala Bazar, Almora, Uttarakhand\" and Contact Us gives \"Gururani Complex, Lala bazar, Almora, Uttarakhand - 263601\", both fetched directly in this run. DICGC entry also places the bank at Almora, Uttarakhand.",
+   "value": "Almora, Uttarakhand",
+   "requested_value": "Almora, Uttarakhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f2391baf",
+    "verifier_a": "verifiera-7a60bdb5",
+    "verifier_b": "verifierb-f731427b",
+    "reviewer": "review-f0ed71af"
+   },
+   "bundle": "2027-01-01-102327-batch",
+   "bundle_hashes": {
+    "scout": "e77814b5f631f5c9604554941d400b421b4ba57df388a5ef700d1a5d88ddc852",
+    "verifier-a": "e800778a460b964241e53a9e0200c4937c85b4295a1cb6914e3cab07e0cebba1",
+    "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
+    "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
+   }
+  },
+  {
+   "at": "2027-01-01T10:25:36.219344+00:00",
+   "bank_id": "almora-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the live homepage and CEOMessage.aspx, each showing \"Mr. P.C. Tewari (MD/CEO)\". Office-holder only, within the schema's scope; the Chairperson is a different office and was not substituted.",
+   "value": "P.C. Tewari",
+   "requested_value": "P.C. Tewari",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f2391baf",
+    "verifier_a": "verifiera-7a60bdb5",
+    "verifier_b": "verifierb-f731427b",
+    "reviewer": "review-f0ed71af"
+   },
+   "bundle": "2027-01-01-102327-batch",
+   "bundle_hashes": {
+    "scout": "e77814b5f631f5c9604554941d400b421b4ba57df388a5ef700d1a5d88ddc852",
+    "verifier-a": "e800778a460b964241e53a9e0200c4937c85b4295a1cb6914e3cab07e0cebba1",
+    "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
+    "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
+   }
+  },
+  {
+   "at": "2027-01-01T10:25:36.219344+00:00",
+   "bank_id": "almora-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; DICGC's insured-banks list places the entity among co-operative banks (\"Almora Urban Co-Operative Bank Ltd.,,Almora,Uttarakhand\") and the bank's About Us describes itself as \"The Largest Urban Co-operative bank in Northern India\". Packet category ucb-o matches; no government or private controlling shareholder is documented.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f2391baf",
+    "verifier_a": "verifiera-7a60bdb5",
+    "verifier_b": "verifierb-f731427b",
+    "reviewer": "review-f0ed71af"
+   },
+   "bundle": "2027-01-01-102327-batch",
+   "bundle_hashes": {
+    "scout": "e77814b5f631f5c9604554941d400b421b4ba57df388a5ef700d1a5d88ddc852",
+    "verifier-a": "e800778a460b964241e53a9e0200c4937c85b4295a1cb6914e3cab07e0cebba1",
+    "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
+    "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
+   }
+  },
+  {
+   "at": "2027-01-01T10:25:36.219344+00:00",
+   "bank_id": "almora-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched the DICGC insured-banks page directly: it states the list is \"updated as on December 21, 2026\" and includes the entry \"Almora Urban Co-Operative Bank Ltd.,,Almora,Uttarakhand\"; the bank's own site footer states it \"is registered with DICGC\".",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f2391baf",
+    "verifier_a": "verifiera-7a60bdb5",
+    "verifier_b": "verifierb-f731427b",
+    "reviewer": "review-f0ed71af"
+   },
+   "bundle": "2027-01-01-102327-batch",
+   "bundle_hashes": {
+    "scout": "e77814b5f631f5c9604554941d400b421b4ba57df388a5ef700d1a5d88ddc852",
+    "verifier-a": "e800778a460b964241e53a9e0200c4937c85b4295a1cb6914e3cab07e0cebba1",
+    "verifier-b": "a976298a1b2bbed231142a23e86b22833ec328437847850e66433cd8461632c5",
+    "review": "5925fbe7b1248a413f2f63581faf0343ce522668f0271ad2c2028ebe62075604"
+   }
   }
  ]
 }
