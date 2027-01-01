@@ -60275,6 +60275,150 @@
     "verifier-b": "4350a9312960218eb4964a93a121eeffb1fdb146e89b36a524ac3e021aa1e441",
     "review": "9036f5120ce5184dc318ec97eab52f60ef3ced1251ade80382c666cc53c9b881"
    }
+  },
+  {
+   "at": "2027-01-01T09:09:47.093143+00:00",
+   "bank_id": "adhyapaka-urban-co-operative-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.dicgc.org.in/insured-banks myself: the page states it was updated as on December 21, 2026 and lists 'Adhyapaka Co-Operative Bank Ltd.,Kottayam,Kerala' under the active insured banks; unique Adhyapaka entry in Kottayam, tying it to the packet apex adhyapakaurban.bank.in (head office Puthuppally, Kottayam).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed12ef06",
+    "verifier_a": "verifiera-da10ab8f",
+    "verifier_b": "verifierb-e6cd35c9",
+    "reviewer": "review-251c0eba"
+   },
+   "bundle": "2027-01-01-090709-batch",
+   "bundle_hashes": {
+    "scout": "175814193eaf274ecd8241cff43959e85eab8d33caab8ababcd54da7dd55c277",
+    "verifier-a": "0699062d83b69dcf5fb16ee793cc74e493a8d3a1f1bc20cc59608d263f5f95cd",
+    "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
+    "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
+   }
+  },
+  {
+   "at": "2027-01-01T09:09:47.093143+00:00",
+   "bank_id": "adhyapaka-urban-co-operative-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://adhyapakaurban.bank.in/ and it reads '...financial services to a growing number of people in Kottayam Since 1924' and 'We thank you for being part of our journey since 1924!'. No exact date is published, so year-only matches the date_year shape.",
+   "value": "1924",
+   "requested_value": "1924",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed12ef06",
+    "verifier_a": "verifiera-da10ab8f",
+    "verifier_b": "verifierb-e6cd35c9",
+    "reviewer": "review-251c0eba"
+   },
+   "bundle": "2027-01-01-090709-batch",
+   "bundle_hashes": {
+    "scout": "175814193eaf274ecd8241cff43959e85eab8d33caab8ababcd54da7dd55c277",
+    "verifier-a": "0699062d83b69dcf5fb16ee793cc74e493a8d3a1f1bc20cc59608d263f5f95cd",
+    "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
+    "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
+   }
+  },
+  {
+   "at": "2027-01-01T09:09:47.093143+00:00",
+   "bank_id": "adhyapaka-urban-co-operative-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My own fetches of https://adhyapakaurban.bank.in/contact.html ('Head Office, Puthuppally, Kottayam, Kerala, India - 686 011') and https://adhyapakaurban.bank.in/branches.html ('Head Office Puthuppally, Kottayam, Kerala, India - 686011', all branches in Kottayam district) support the value, spelled 'Puthuppally' on the official site.",
+   "value": "Puthuppally, Kottayam, Kerala",
+   "requested_value": "Puthuppally, Kottayam, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed12ef06",
+    "verifier_a": "verifiera-da10ab8f",
+    "verifier_b": "verifierb-e6cd35c9",
+    "reviewer": "review-251c0eba"
+   },
+   "bundle": "2027-01-01-090709-batch",
+   "bundle_hashes": {
+    "scout": "175814193eaf274ecd8241cff43959e85eab8d33caab8ababcd54da7dd55c277",
+    "verifier-a": "0699062d83b69dcf5fb16ee793cc74e493a8d3a1f1bc20cc59608d263f5f95cd",
+    "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
+    "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
+   }
+  },
+  {
+   "at": "2027-01-01T09:09:47.093143+00:00",
+   "bank_id": "adhyapaka-urban-co-operative-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetches of the site header and complaint.html/contact.html render the name as 'Adhyapaka Urban Co-operative Bank Ltd. 794', so the claimed name without the appended society-number suffix is supported verbatim; DICGC's shorter listing 'Adhyapaka Co-Operative Bank Ltd.' is a variant, not a different legal name.",
+   "value": "Adhyapaka Urban Co-operative Bank Ltd.",
+   "requested_value": "Adhyapaka Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed12ef06",
+    "verifier_a": "verifiera-da10ab8f",
+    "verifier_b": "verifierb-e6cd35c9",
+    "reviewer": "review-251c0eba"
+   },
+   "bundle": "2027-01-01-090709-batch",
+   "bundle_hashes": {
+    "scout": "175814193eaf274ecd8241cff43959e85eab8d33caab8ababcd54da7dd55c277",
+    "verifier-a": "0699062d83b69dcf5fb16ee793cc74e493a8d3a1f1bc20cc59608d263f5f95cd",
+    "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
+    "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
+   }
+  },
+  {
+   "at": "2027-01-01T09:09:47.093143+00:00",
+   "bank_id": "adhyapaka-urban-co-operative-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://adhyapakaurban.bank.in/management.html ('RACHEL ABRAHAM (CEO)') and https://adhyapakaurban.bank.in/complaint.html ('Ms. Rachel Abraham, Principal Nodal Officer (CEO)'; 'Name: Rachel Abraham CEO - Principal Nodal Officer'). Office is styled CEO; chairman Abraham K A is a separate office, no conflicting holder.",
+   "value": "Rachel Abraham",
+   "requested_value": "Rachel Abraham",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed12ef06",
+    "verifier_a": "verifiera-da10ab8f",
+    "verifier_b": "verifierb-e6cd35c9",
+    "reviewer": "review-251c0eba"
+   },
+   "bundle": "2027-01-01-090709-batch",
+   "bundle_hashes": {
+    "scout": "175814193eaf274ecd8241cff43959e85eab8d33caab8ababcd54da7dd55c277",
+    "verifier-a": "0699062d83b69dcf5fb16ee793cc74e493a8d3a1f1bc20cc59608d263f5f95cd",
+    "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
+    "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
+   }
+  },
+  {
+   "at": "2027-01-01T09:09:47.093143+00:00",
+   "bank_id": "adhyapaka-urban-co-operative-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. My fetch of https://adhyapakaurban.bank.in/ states the bank is 'a solid presence in the cooperative credit structure' with shareholder dividends, and DICGC's insured list places it among co-operative banks; registered as an urban co-operative bank with no government, private or foreign controlling owner evidenced.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ed12ef06",
+    "verifier_a": "verifiera-da10ab8f",
+    "verifier_b": "verifierb-e6cd35c9",
+    "reviewer": "review-251c0eba"
+   },
+   "bundle": "2027-01-01-090709-batch",
+   "bundle_hashes": {
+    "scout": "175814193eaf274ecd8241cff43959e85eab8d33caab8ababcd54da7dd55c277",
+    "verifier-a": "0699062d83b69dcf5fb16ee793cc74e493a8d3a1f1bc20cc59608d263f5f95cd",
+    "verifier-b": "1067276e83dc0b027b9c2118e7e05ecffaa4527ccf398edf3089198b430c16da",
+    "review": "014ddc7bf85f8f268d79a20f17ac94780522749e8a822ef27da00d7b4d293bf9"
+   }
   }
  ]
 }
