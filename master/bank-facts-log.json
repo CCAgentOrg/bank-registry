@@ -67367,6 +67367,102 @@
     "verifier-b": "9287211e581dc234bf64ad7c70019e909d8696b49133acf767f83bdcb66457ea",
     "review": "b3db7643f9c2fb35e0fa7f97f131dcb490920e3b6f8c8889af478b8afe1aabb2"
    }
+  },
+  {
+   "at": "2027-01-01T17:11:44.145907+00:00",
+   "bank_id": "baroda-traders-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet anchors (name, IFSC TBTX, ucb-o). I fetched the GLEIF LEI record 335800ZUX146VC4OHG18 myself: legalName 'THE BARODA TRADERS CO-OPERATIVE BANK LTD', Vadodara/IN-GJ. DICGC's List of De-Registered Banks (updated 2026-08-12) lists 'Baroda Traders Co-Operative Bank Ltd. [Merged With Prime Co-Operative Bank Ltd.]' as the sole entry of that name. Both verifiers independently confirmed the same value.",
+   "value": "The Baroda Traders Co-operative Bank Ltd.",
+   "requested_value": "The Baroda Traders Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49bc3fec",
+    "verifier_a": "verifiera-783b372a",
+    "verifier_b": "verifierb-ed3056f5",
+    "reviewer": "review-b217bc64"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "d40cdf26062100cf86a093ff439bf6ee91354a98a511ecf3ada80eb625ad4cfa",
+    "verifier-a": "c8a7bc462a8a8235b9967e4854840917a6c9f964cd6c3e457856d5400a0dac0e",
+    "verifier-b": "0952bad6952987a3f74161de957ea86f158ecb45eaeea07573880c962c95f83b",
+    "review": "59cc566f7e02bcd3c38ec2e419d7f7269fc5ef3cf4e221bcf724d5f0520182bd"
+   }
+  },
+  {
+   "at": "2027-01-01T17:11:44.145907+00:00",
+   "bank_id": "baroda-traders-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of the GLEIF record shows legalAddress and headquartersAddress city VADODARA, region IN-GJ, postalCode 390001; DICGC lists the bank under Gujarat. RBI amalgamation annex spells it 'Vadodra' (transliteration variant), not a conflict. Both verifiers independently confirmed the same value.",
+   "value": "Vadodara, Gujarat",
+   "requested_value": "Vadodara, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49bc3fec",
+    "verifier_a": "verifiera-783b372a",
+    "verifier_b": "verifierb-ed3056f5",
+    "reviewer": "review-b217bc64"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "d40cdf26062100cf86a093ff439bf6ee91354a98a511ecf3ada80eb625ad4cfa",
+    "verifier-a": "c8a7bc462a8a8235b9967e4854840917a6c9f964cd6c3e457856d5400a0dac0e",
+    "verifier-b": "0952bad6952987a3f74161de957ea86f158ecb45eaeea07573880c962c95f83b",
+    "review": "59cc566f7e02bcd3c38ec2e419d7f7269fc5ef3cf4e221bcf724d5f0520182bd"
+   }
+  },
+  {
+   "at": "2027-01-01T17:11:44.145907+00:00",
+   "bank_id": "baroda-traders-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF legal name carries 'CO-OPERATIVE BANK LTD' and DICGC classifies the entity as a co-operative bank in Gujarat; no government, private or foreign controlling parent appears. Both verifiers independently confirmed the same enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49bc3fec",
+    "verifier_a": "verifiera-783b372a",
+    "verifier_b": "verifierb-ed3056f5",
+    "reviewer": "review-b217bc64"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "d40cdf26062100cf86a093ff439bf6ee91354a98a511ecf3ada80eb625ad4cfa",
+    "verifier-a": "c8a7bc462a8a8235b9967e4854840917a6c9f964cd6c3e457856d5400a0dac0e",
+    "verifier-b": "0952bad6952987a3f74161de957ea86f158ecb45eaeea07573880c962c95f83b",
+    "review": "59cc566f7e02bcd3c38ec2e419d7f7269fc5ef3cf4e221bcf724d5f0520182bd"
+   }
+  },
+  {
+   "at": "2027-01-01T17:11:44.145907+00:00",
+   "bank_id": "baroda-traders-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both DICGC pages myself: the bank appears on the List of De-Registered Banks (updated 2026-08-12) as merged with Prime Co-Operative Bank Ltd., and is absent from the current List of Insured Banks (updated 2026-12-21, searched in page text). No longer separately insured. Both verifiers independently confirmed the same value.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49bc3fec",
+    "verifier_a": "verifiera-783b372a",
+    "verifier_b": "verifierb-ed3056f5",
+    "reviewer": "review-b217bc64"
+   },
+   "bundle": "2027-01-01-170102-batch",
+   "bundle_hashes": {
+    "scout": "d40cdf26062100cf86a093ff439bf6ee91354a98a511ecf3ada80eb625ad4cfa",
+    "verifier-a": "c8a7bc462a8a8235b9967e4854840917a6c9f964cd6c3e457856d5400a0dac0e",
+    "verifier-b": "0952bad6952987a3f74161de957ea86f158ecb45eaeea07573880c962c95f83b",
+    "review": "59cc566f7e02bcd3c38ec2e419d7f7269fc5ef3cf4e221bcf724d5f0520182bd"
+   }
   }
  ]
 }
