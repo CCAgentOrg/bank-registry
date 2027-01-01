@@ -51875,6 +51875,174 @@
     "verifier-b": "f42fcb22ef0b9cc091f4d836c918f93e77778dbaf4eab136b9d6475dc566b994",
     "review": "21e681db6ae5b26fc0d334aafcac335a4d1cd1eeb5028be6f2456e1af8aa383b"
    }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly: the UP 'District Co-Op. Bank Ltd.' run lists '(Lakhimpur)', and the same page separately lists 'Lakhimpur Urban Cooperative Bank Ltd,Kheri,Uttar Pradesh' (the different UCB in the packet aliases), so the DCCB entry is this bank. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own History page (https://dcblakhimpur.bank.in/about.php?id=19) states 'On 22/12/1923 ... to set up the bank', with Silver Jubilee 1949 and Diamond Jubilee 1998 consistent with 1923; GLEIF LEI 335800RKB8781K7CLI36 creationDate 1923-12-21T18:30:00Z equals 22 Dec 1923 IST. Both verifiers confirmed. The Scout's second citation on ncdc-stqc.php-staging.com is a non-official staging mirror and was not relied on.",
+   "value": "1923-12-22",
+   "requested_value": "1923-12-22",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site (about.php?id=28 page chrome and index.php footer/contact block) reads 'District Co-operative Bank Ltd. Lakhimpur Kheri, Head Office: Civil Line, Lakhimpur Khiri(UP) 262701' with copyright 'District Co-Operative Bank Ltd., Lakhimpur Kheri'; GLEIF legal name 'DISTRICT CO-OPERATIVE BANK LTD, LAKHIMPUR - KHERI'. Site header 'Zila Sahkari Bank Ltd. Lakhimpur' is a parallel rendering, not a different name. Both verifiers confirmed.",
+   "value": "District Co-operative Bank Ltd., Lakhimpur Kheri",
+   "requested_value": "District Co-operative Bank Ltd., Lakhimpur Kheri",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site head office 'Civil Line, Lakhimpur Khiri(UP) 262701' (header IFSC ICIC00KHIRI matching packet bank code ZSLX); GLEIF legal/HQ address CIVIL LINES, LAKHIMPUR KHERI, region IN-UP, 262701. Both verifiers confirmed.",
+   "value": "Lakhimpur Kheri, Uttar Pradesh",
+   "requested_value": "Lakhimpur Kheri, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official 'Bank Team' page (https://dcblakhimpur.bank.in/about.php?id=28) row 1 reads 'Mr.Praveen Kumar CEO' (bank e-mail ceolakhimpur@dcblakhimpur.com). Both verifiers confirmed. Currency caveat noted: site footer is 'Copyright @ 2023' and the page is undated, so this is the current published office-holder as of access; TTL 365 days applies.",
+   "value": "Praveen Kumar",
+   "requested_value": "Praveen Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site establishes the entity as 'District Co-operative Bank' with a co-operative membership history ('bonded the progressive farmers ... by sense of Cooperativeness', about.php?id=19), and GLEIF legal form/legal name corroborate a co-operative entity; packet category is dccb. Enum 'cooperative' applies. Both verifiers confirmed; the Scout's NCD staging-mirror citation is not official and was not relied on.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:27.569528+00:00",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No source names the registering authority for this bank. The Scout's two quotes are a generic NCD site footer ('Contents are published by the respective states/UTs RCS offices...') served from the non-official staging domain ncdc-stqc.php-staging.com, and a History line about the 1965 Co-Operative Act naming no authority. Verifier B abstained on exactly this ground; verifier A's confirm is inference only. I could not reach any primary register: ncd.gov.in ENOTFOUND, ncdc.gov.in and cooperativeup.gov.in timed out, and no page on dcblakhimpur.bank.in cites a registrar or society registration number. The value is plausible for a UP DCCB but unsupported; hold for a bundle that fetches an official UP RCS/NCD record.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-e3a89f5e",
+    "verifier_a": "verifiera-3dc6028c",
+    "verifier_b": "verifierb-c4c294f4",
+    "reviewer": "review-d5e1c820"
+   },
+   "bundle": "2027-01-01-011237-batch",
+   "bundle_hashes": {
+    "scout": "891d736c8a11c8022511e4104c649955b17c5de074ea99ffd433622113b0348f",
+    "verifier-a": "f08654fd0b5ccf00d6563380909a5f07a4ea2f6924c40b0533bb3d1d61db3803",
+    "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
+    "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
+   }
   }
  ]
 }
