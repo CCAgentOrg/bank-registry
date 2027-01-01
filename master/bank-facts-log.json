@@ -50181,6 +50181,206 @@
     "verifier-b": "3f18c3e90e54b52ea2185e45884d6ba8be4b6bbe43082ba070e30d4a2d5a2d44",
     "review": "71dc87d66f69ed5dac7a5f17a1ba214b5d9910a263155eba11fc7dfb74278d15"
    }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched wbgb.bank.in/About-Us.aspx myself: the reproduced Gazette amalgamation notification names the transferee as 'West Bengal Gramin Bank' (sub-section (1) of section 23A, RRB Act 1976) and the packet apex wbgb.bank.in plus IFSC prefixes BGVX/PASX/UKGX match the three transferor RRBs named on the same page. Both verifiers independently confirm the same value with identity_ok.",
+   "value": "West Bengal Gramin Bank",
+   "requested_value": "West Bengal Gramin Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched wbgb.bank.in/History.aspx ('established on 1 May 2025') and About-Us.aspx ('shall come into effect on and from the 1st day of May, 2025'; Gazette dated 07-04-2025). Both verifiers confirm. The stale legacy paragraph on History/About-Us describing a 21 February 2007 five-RRB amalgamation with a Berhampore head office is identifiable as mislabelled BGVB-era text (the PNB-sponsored five RRBs named there are BGVB's constituents) and is contradicted by the Gazette text on the same About-Us page, so it does not create a genuine conflict.",
+   "value": "2025-05-01",
+   "requested_value": "2025-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About-Us.aspx names these three verbatim as the transferor Regional Rural Banks amalgamated into WBGB w.e.f. 01-05-2025; History.aspx gives the same three (spelling the third 'Uttar Banga Kshetriya Gramin Bank'). Note for the record: they are predecessor RRBs amalgamated into this transferee rather than former names of the same legal entity, but they are the names under which this bank's legacy records exist and the packet IFSC prefixes BGVX/PASX/UKGX come from them, matching the schema's 'previous names still relevant to finding records'. Both verifiers confirm with this caveat.",
+   "value": [
+    "Bangiya Gramin Vikash Bank",
+    "Paschim Banga Gramin Bank",
+    "Uttarbanga Kshetriya Gramin Bank"
+   ],
+   "requested_value": [
+    "Bangiya Gramin Vikash Bank",
+    "Paschim Banga Gramin Bank",
+    "Uttarbanga Kshetriya Gramin Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About-Us.aspx ('with its head office at Kolkata under the sponsorship of Punjab National Bank') and Contact-Us.aspx ('Ojas Bhawan/RITES Building, 6th Floor, Plot No DJ-20, Action Area 1D, Street No 326, Rajarhat New Town, West Bengal, Kolkata-700160'). Stale Berhampore references on History.aspx are BGVB-era legacy text. Both verifiers confirm.",
+   "value": "Kolkata, West Bengal",
+   "requested_value": "Kolkata, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Board-of-Directors.aspx: nominee directors for Department of Financial Services (Ministry of Finance, Govt. of India), Secretary Finance and Special Secretary Institutional Finance (Govt. of West Bengal), NABARD, and Sponsor Bank (PNB), plus RBI nominees under Sec 9(1) of the RRB Act 1976; About-Us.aspx describes the capital of the transferee RRB with GoI, state government and sponsor bank participation. Schema explicitly classes jointly owned RRBs as 'joint'. Both verifiers confirm.",
+   "value": "joint",
+   "requested_value": "joint",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "parent_or_sponsor",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About-Us.aspx ('sponsorship of Punjab National Bank'; 'Punjab National Bank being the sponsor Bank of the transferee RRB') and History.aspx ('namely West Bengal Gramin Bank (sponsored by PNB)'). Both verifiers confirm the same value.",
+   "value": "Punjab National Bank",
+   "requested_value": "Punjab National Bank",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Board-of-Directors.aspx ('Shri Alok K Goel Chairman West Bengal Gramin Bank', listed first above the nominee directors) and Chairman.aspx ('Shri Alok K Goel, took over the charge as Chairman of West Bengal Gramin Bank (WBGB) on 27th March 2024'; profile names Shri Alok Kumar Goel). The RRB's chief executive office is titled Chairman; no separate MD/CEO post is published. The 27-03-2024 charge date predates the amalgamation (carried over from BGVB) but currency rests on these live WBGB pages. Both verifiers confirm.",
+   "value": "Alok K Goel",
+   "requested_value": "Alok K Goel",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
+  },
+  {
+   "at": "2027-01-01T00:07:39.675304+00:00",
+   "bank_id": "west-bengal-gramin-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched wbgb.bank.in/DICGC.aspx ('West Bengal Gramin Bank is registered with DICGC') and https://www.dicgc.org.in/insured-banks (HTTP 200, page contains 'West Bengal Gramin Bank'). Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-49d30811",
+    "verifier_a": "verifiera-db9cec01",
+    "verifier_b": "verifierb-0a4100a9",
+    "reviewer": "review-16a2dd49"
+   },
+   "bundle": "2027-01-01-000535-batch",
+   "bundle_hashes": {
+    "scout": "96bce1e6fcb5420b13f58a5d86d4a703c4c037c6f0328fbd87d0bfc15eb78a7e",
+    "verifier-a": "3c5328042505b0024829a2b58b94e440fdee7c268c49af962874894ed02e7394",
+    "verifier-b": "a7410da9250e5ac0f1f03575e9f25fd7b9a6b24ff994a2bef97378e5f30eab61",
+    "review": "ce6b81c3634a30de42146fa0ec9e95d5d306db652a738d36486438a4322391c9"
+   }
   }
  ]
 }
