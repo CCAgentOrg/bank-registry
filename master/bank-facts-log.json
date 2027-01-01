@@ -65999,6 +65999,174 @@
     "verifier-b": "201790293594947a1afbfd6d432341585792916fbb8ede67e40ae3712319ab26",
     "review": "825962930cfe1aca25ceaba0853b932506636997fea3e5c07c9a6ff5932f75bf"
    }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks directly: page states the list is 'updated as on December 21, 2026' and carries the entry 'Banaskantha Mercantile Co-Op. Bank Ltd,Palanpur,Gujarat' (distinct from the adjacent 'Banaskantha District Central Co-Op. Bank'). Both verifiers confirmed the same value with identity_ok=true; Scout identity anchors (apex bmcb.bank.in, name, ucb-o) hold.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://bmcb.bank.in/page/aboutbank and read verbatim: 'The Banaskantha Mercantile Co-Operative Bank Ltd. was established on 11th May 1973, registered under Co-Operative Society Act 1961 Registration No. SE/10906/1973 and RBI License No. ACD/GJ 267 P.' Same domain as the packet apex; ucb-o category consistent. Both verifiers confirmed.",
+   "value": "1973-05-11",
+   "requested_value": "1973-05-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://bmcb.bank.in/page/aboutbank and https://bmcb.bank.in/page/contactus: both give 'Corporate Office Sardargunj Branch Gathaman Darvaja, Juna Gunj Road Palanpur-385001' and the About page places branches in Banaskantha, Vav-Tharad and Ahmedabad, Gujarat. Both verifiers confirmed with identity_ok=true.",
+   "value": "Palanpur, Gujarat",
+   "requested_value": "Palanpur, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://bmcb.bank.in/page/aboutbank: the page title and the bank's own registration sentence use exactly 'The Banaskantha Mercantile Co-Operative Bank Ltd.'; the footer form 'Co. Operative' is only a styling variant. Both verifiers confirmed on the same source.",
+   "value": "The Banaskantha Mercantile Co-Operative Bank Ltd.",
+   "requested_value": "The Banaskantha Mercantile Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer verified the bank's own statement of registration under the Co-Operative Society Act 1961 with share capital (bmcb.bank.in/page/aboutbank) and the DICGC insured-bank list entry at Palanpur, Gujarat; packet category is ucb-o and no government or private controlling stake appears on any fetched page. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The only fetched source (https://bmcb.bank.in/page/aboutbank) states registration 'under Co-Operative Society Act 1961 Registration No. SE/10906/1973' but does not name any registering office; 'Registrar of Co-operative Societies, Gujarat' is an inference from the statute rather than a sourced statement. Verifier B abstained on exactly this ground (no verbatim naming), and the Gujarat registrar sites timed out during verification, so the exact value is unsupported by a fetched primary register. Hold for a fresh bundle with the Gujarat Registrar of Co-operative Societies register (rcs.gujarat.gov.in / dcs-dof.gujarat.gov.in) or an official order naming the registering authority; the scouted value is plausible and needs a primary source, not a vote count.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
+  },
+  {
+   "at": "2027-01-01T16:06:12.715210+00:00",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://bmcb.bank.in/page/aboutbank and read the registration clause verbatim: 'Registration No. SE/10906/1973' alongside RBI License No. ACD/GJ 267 P. on the packet apex domain. Both verifiers confirmed.",
+   "value": "SE/10906/1973",
+   "requested_value": "SE/10906/1973",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46fb2d6a",
+    "verifier_a": "verifiera-3a96381a",
+    "verifier_b": "verifierb-7eb39253",
+    "reviewer": "review-78bcd0ff"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "5f1a56254551f8691a914c08ad6f60f815d25bd622249ad80f3efdf6eb79d7be",
+    "verifier-a": "072b040ddcbbdea2a80cad6a8da0a4577f69638b5f199e49f5494f8494753e83",
+    "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
+    "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
+   }
   }
  ]
 }
