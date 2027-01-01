@@ -56195,6 +56195,150 @@
     "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
     "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
    }
+  },
+  {
+   "at": "2027-01-01T05:28:29.925693+00:00",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Direct fetch of DICGC 'List of Insured Banks' (updated as on December 21, 2026) shows the row 'Nashik Merchants Co-Operative Bank Ltd.,,Nashik,Maharashtra'; spelling variant Nasik/Nashik tied to the packet alias and namcobank.bank.in. Both verifiers independently confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de565576",
+    "verifier_a": "verifiera-2bec152a",
+    "verifier_b": "verifierb-52ae89a2",
+    "reviewer": "review-205bdaab"
+   },
+   "bundle": "2027-01-01-051949-batch",
+   "bundle_hashes": {
+    "scout": "813a14ac79dde6d017b21dc74d2151cee273fe562e96720c2a03159722628af4",
+    "verifier-a": "788f308b638f171aaeb00e590622d25c0abffd19ca6c210537fcb71493a014f2",
+    "verifier-b": "1f7b0a3ed41909550210e74028c1c8ea21a8845dd5c7896e6013d41ab1fc0cc9",
+    "review": "6d36798d3e52edcaea8db79bc52aac78e81e3a96ae74d3c3714ce32e5e4df37c"
+   }
+  },
+  {
+   "at": "2027-01-01T05:28:29.925693+00:00",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official Namco Bank History page fetched: \"'NAMCO', as it is popularly called, took birth on 11 June 1959 on a auspicious day of Nagpanchami\". Exact date shape satisfied; both verifiers confirm.",
+   "value": "1959-06-11",
+   "requested_value": "1959-06-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de565576",
+    "verifier_a": "verifiera-2bec152a",
+    "verifier_b": "verifierb-52ae89a2",
+    "reviewer": "review-205bdaab"
+   },
+   "bundle": "2027-01-01-051949-batch",
+   "bundle_hashes": {
+    "scout": "813a14ac79dde6d017b21dc74d2151cee273fe562e96720c2a03159722628af4",
+    "verifier-a": "788f308b638f171aaeb00e590622d25c0abffd19ca6c210537fcb71493a014f2",
+    "verifier-b": "1f7b0a3ed41909550210e74028c1c8ea21a8845dd5c7896e6013d41ab1fc0cc9",
+    "review": "6d36798d3e52edcaea8db79bc52aac78e81e3a96ae74d3c3714ce32e5e4df37c"
+   }
+  },
+  {
+   "at": "2027-01-01T05:28:29.925693+00:00",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site root fetched shows 'Administrative Office ... M.I.D.C., Satpur, Nashik - 422007 Maharashtra, India', consistent with DICGC listing Nashik, Maharashtra. Both verifiers confirm.",
+   "value": "Nashik, Maharashtra",
+   "requested_value": "Nashik, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de565576",
+    "verifier_a": "verifiera-2bec152a",
+    "verifier_b": "verifierb-52ae89a2",
+    "reviewer": "review-205bdaab"
+   },
+   "bundle": "2027-01-01-051949-batch",
+   "bundle_hashes": {
+    "scout": "813a14ac79dde6d017b21dc74d2151cee273fe562e96720c2a03159722628af4",
+    "verifier-a": "788f308b638f171aaeb00e590622d25c0abffd19ca6c210537fcb71493a014f2",
+    "verifier-b": "1f7b0a3ed41909550210e74028c1c8ea21a8845dd5c7896e6013d41ab1fc0cc9",
+    "review": "6d36798d3e52edcaea8db79bc52aac78e81e3a96ae74d3c3714ce32e5e4df37c"
+   }
+  },
+  {
+   "at": "2027-01-01T05:28:29.925693+00:00",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page fetched prints 'The Nasik Merchants C0-Op bank Ltd.' (typographical zero in Co-Op); DICGC renders 'Nashik Merchants Co-Operative Bank Ltd.' The accepted value is the conventional normalization of the official rendering, matching the packet alias. Both verifiers confirm.",
+   "value": "The Nasik Merchants Co-Operative Bank Ltd.",
+   "requested_value": "The Nasik Merchants Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de565576",
+    "verifier_a": "verifiera-2bec152a",
+    "verifier_b": "verifierb-52ae89a2",
+    "reviewer": "review-205bdaab"
+   },
+   "bundle": "2027-01-01-051949-batch",
+   "bundle_hashes": {
+    "scout": "813a14ac79dde6d017b21dc74d2151cee273fe562e96720c2a03159722628af4",
+    "verifier-a": "788f308b638f171aaeb00e590622d25c0abffd19ca6c210537fcb71493a014f2",
+    "verifier-b": "1f7b0a3ed41909550210e74028c1c8ea21a8845dd5c7896e6013d41ab1fc0cc9",
+    "review": "6d36798d3e52edcaea8db79bc52aac78e81e3a96ae74d3c3714ce32e5e4df37c"
+   }
+  },
+  {
+   "at": "2027-01-01T05:28:29.925693+00:00",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official Board of Director page fetched lists 'Hon. Mr. Trigun Arvind Kulkarni' with designation 'Chief Executive Officer'. Office-holder only, within scope; both verifiers confirm.",
+   "value": "Trigun Arvind Kulkarni",
+   "requested_value": "Trigun Arvind Kulkarni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de565576",
+    "verifier_a": "verifiera-2bec152a",
+    "verifier_b": "verifierb-52ae89a2",
+    "reviewer": "review-205bdaab"
+   },
+   "bundle": "2027-01-01-051949-batch",
+   "bundle_hashes": {
+    "scout": "813a14ac79dde6d017b21dc74d2151cee273fe562e96720c2a03159722628af4",
+    "verifier-a": "788f308b638f171aaeb00e590622d25c0abffd19ca6c210537fcb71493a014f2",
+    "verifier-b": "1f7b0a3ed41909550210e74028c1c8ea21a8845dd5c7896e6013d41ab1fc0cc9",
+    "review": "6d36798d3e52edcaea8db79bc52aac78e81e3a96ae74d3c3714ce32e5e4df37c"
+   }
+  },
+  {
+   "at": "2027-01-01T05:28:29.925693+00:00",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About Us and History pages fetched describe a co-operative bank certified as a Multistate Scheduled Bank by RBI on 25 Oct 2000; DICGC lists it as a co-operative bank. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-de565576",
+    "verifier_a": "verifiera-2bec152a",
+    "verifier_b": "verifierb-52ae89a2",
+    "reviewer": "review-205bdaab"
+   },
+   "bundle": "2027-01-01-051949-batch",
+   "bundle_hashes": {
+    "scout": "813a14ac79dde6d017b21dc74d2151cee273fe562e96720c2a03159722628af4",
+    "verifier-a": "788f308b638f171aaeb00e590622d25c0abffd19ca6c210537fcb71493a014f2",
+    "verifier-b": "1f7b0a3ed41909550210e74028c1c8ea21a8845dd5c7896e6013d41ab1fc0cc9",
+    "review": "6d36798d3e52edcaea8db79bc52aac78e81e3a96ae74d3c3714ce32e5e4df37c"
+   }
   }
  ]
 }
