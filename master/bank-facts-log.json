@@ -53103,6 +53103,174 @@
     "verifier-b": "49bf10b14eefa91a4e78979c5309c96dad32e14bce9cbdc51d17b4abc3f7b5c9",
     "review": "834f979e88f401b102fd062848a90092ac473a13ca32a7359c16584a3bc8bc10"
    }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched dcbmirzapur.com/about.php?id=29 (site header 'ZILA SAHKARI BANK LTD. MIRZAPUR', footer '© 2025 Zila Sahkari Bank Ltd. Mirzapur') and the DICGC insured-banks list (updated 21 Dec 2026), which prints 'Zila Sahakari Bank Ltd., Mirzapur,'. Both verifiers confirm the same value; spelling variants (Sahkari/Sahakari) and the English rendering 'District Co-Operative Bank Ltd. Mirzapur' do not change the registered name. Identity tied via packet apex dcbmirzapur.bank.in and this bank's own site; not the Mirzapur urban co-op bank.",
+   "value": "Zila Sahkari Bank Ltd. Mirzapur",
+   "requested_value": "Zila Sahkari Bank Ltd. Mirzapur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched history page states 'On 05 / 09 /1916 ... to set up the bank'; Indian DD/MM order gives 5 September 1916, consistent with the page's Silver Jubilee 1941, Golden Jubilee 1976 and Diamond Jubilee 2001 entries. Both verifiers confirm 1916-09-05; the 2012 date is only the RBI banking licence.",
+   "value": "1916-09-05",
+   "requested_value": "1916-09-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched index.php ('Get In Touch — Mirzapur, Uttar Pradesh, India'; bank covers Mirzapur and Sonebhadra districts) and about.php?id=34 ('Head Ofiice collectrate Compound Mirzapur 231001'). Both verifiers confirm; city and state supported.",
+   "value": "Mirzapur, Uttar Pradesh",
+   "requested_value": "Mirzapur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Allahabad High Court judgment (CourtKutchehry) describing 'District Co-operative Bank Ltd. Mirzapur ... a Central Co-operative Society, under the provisions of the U.P. Cooperative Societies Act, 1965', plus the bank's own history page on Central Co-Operative Banks. Category dccb; cooperative enum applies. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched both press sources directly: voiceofshaurya.com/archives/60216 (datePublished 2026-12-15, 'बैंक के सचिव व मुख्य कार्यपालक अधिकारी राजकुमार यादव') and mirzapurnews.com review-meeting report ('बैंक के सचिव एवं सीईओ राजकुमार यादव'), both about the Mirzapur district co-operative bank (meeting with the Assistant Commissioner/Sub-Registrar, Cooperatives, Mirzapur/Sonebhadra). The bank's own HO Staff page prints 'Sri A.P.Agrawal CEO' but its data tables end at 2015 and the GM/CEO message page is likewise dated c. 2015, so it does not contradict the Dec 2026 report. Both verifiers confirm the same value; office-holder only, no personal details.",
+   "value": "Rajkumar Yadav",
+   "requested_value": "Rajkumar Yadav",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks myself: page states 'updated as on December 21, 2026' and the Z entry reads 'Zila Sahakari Bank Ltd., Mirzapur,'. Both verifiers confirm true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
+  },
+  {
+   "at": "2027-01-01T02:18:29.045948+00:00",
+   "bank_id": "zila-sahakari-bank-mirzapur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is a central co-operative society under the U.P. Cooperative Societies Act, 1965 (Allahabad High Court judgment fetched: 'The Registrar of the Co-operative Society is under mandate of law to keep vigil over the affairs of the Co-operative Societies'), and the state registering authority is the Office of the Commissioner and Registrar, Cooperative Societies, Uttar Pradesh (asset.uphq.in page fetched: 'सहकारिता, उत्तर प्रदेश — उत्तर प्रदेश सरकार'). Both verifiers confirm the same value.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-98a2b5af",
+    "verifier_a": "verifiera-59acfc9d",
+    "verifier_b": "verifierb-959a9fcc",
+    "reviewer": "review-27d48d4c"
+   },
+   "bundle": "2027-01-01-020838-batch",
+   "bundle_hashes": {
+    "scout": "b9de371404f6e5d8004aa1eb6ff06fa5cbf1d669eb7c2e1400c2d57776b4ee42",
+    "verifier-a": "49ea57fd337a99af6183842551a6489dda76b79e2784aa4ecb4a76d477113294",
+    "verifier-b": "df25ba56908ccc7b3f9e7d38459aa2a4bc940ad831019e0227d2623d17e2c92c",
+    "review": "097134390d8fccfbd4b6f9c9272bf82c1db79dac9b23eec0eb9dd2e56c80768a"
+   }
   }
  ]
 }
