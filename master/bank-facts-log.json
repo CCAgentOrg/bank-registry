@@ -68643,6 +68643,174 @@
     "verifier-b": "5a0d0e35feedb9e919db3d6ef01da4f1230694afdace0bd518bb38f5f92f9d33",
     "review": "051d665ffcd9d270d415e7f385d74c12f01cb74687a3cbcf81ff49845f8295fd"
    }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks (updated 21 Dec 2026) and confirmed the entry 'The Bihar Awami Co-Op. Bank Ltd,Patna,Bihar', and fetched the Wayback capture (2025-07-11) of biharawamibank.com/about.php which heads the page 'The Bihar Awami Cooperative Bank Ltd.' with the Patna-800004 address. Entity matches packet anchors (BACX, ucb-o, Patna/Bihar). Hyphenated 'Co-operative' is an orthographic variant of the same name used on the DICGC list and the bank's own site; both Verifier A and Verifier B confirmed the value.",
+   "value": "The Bihar Awami Co-operative Bank Ltd.",
+   "requested_value": "The Bihar Awami Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the archived About page (Wayback 2025-07-11) and read verbatim: 'The Bihar Awami Cooperative Bank Ltd. Was established in June 1987 by a group of persons committed to social cause'. Month and year only, so YYYY shape is correct for date_year. Both verifiers independently confirmed.",
+   "value": "1987",
+   "requested_value": "1987",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks list (fetched, updated 21 Dec 2026) places the bank at 'Patna,Bihar' and the bank's archived About page gives 'Waqf Market, Muradpur, Ashok Raj Path, Patna-800004, Bihar, India'. Both verifiers confirmed.",
+   "value": "Patna, Bihar",
+   "requested_value": "Patna, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is listed by DICGC among co-operative banks and its own archived About page describes the 'Urban Co-operative Banking Scheme' and member pooling ('distribution of resources so pooled amongst fellow members'); packet category is ucb-o. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dicgc.org.in/insured-banks directly: page states 'This List has been updated as on December 21, 2026' and contains 'The Bihar Awami Co-Op. Bank Ltd,Patna,Bihar' in its active List of Banks. Both verifiers confirmed from the same fetched list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The archived Our Team page (Wayback 2025-07-10 of biharawamibank.com/team.php, which I fetched) does name 'Dr. Syed Nasir Abbas (Chief Executive Officer)', so the value is accurately reported for that snapshot, but the evidence is ~18 months old and exceeds the 365-day TTL for md_ceo. The live site 301s to the unresolvable host biharawami.bank.in, and no newer capture exists; both Verifier A and Verifier B abstained solely on currency grounds. Current office-holder is unverifiable, so hold for a fresh bundle rather than publish a stale office-holder.",
+   "value": null,
+   "requested_value": "Dr. Syed Nasir Abbas",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
+  },
+  {
+   "at": "2027-01-01T20:09:08.102588+00:00",
+   "bank_id": "bihar-awami-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the Central Registrar of Cooperative Societies state-registrar list (crcs.gov.in/state_registrar, direct TLS failed so read via r.jina.ai rendering) and it reads 'BIHAR Registrar, Cooperative Societies Govt. of Bihar, 2nd Floor, Vikas Bhawan, New Secretariat, Patna - 800 015'. The bank is a Bihar urban co-operative bank (DICGC entry Patna,Bihar; archived Patna-800004 address; packet category ucb-o), so the Bihar state Registrar of Cooperative Societies is its registering authority. Both verifiers confirmed with identity_ok.",
+   "value": "Registrar, Cooperative Societies, Bihar",
+   "requested_value": "Registrar, Cooperative Societies, Bihar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be2aedaa",
+    "verifier_a": "verifiera-a1bda8b2",
+    "verifier_b": "verifierb-41900c05",
+    "reviewer": "review-427a5050"
+   },
+   "bundle": "2027-01-01-200103-batch",
+   "bundle_hashes": {
+    "scout": "1507b7df1a69bad55b4022e37f73c1f27c7efcd1951b4ef34dbd3286d45e80b6",
+    "verifier-a": "27c23370d5927fb15beab0e67bb1995e38e15ff2c4f9ec9eede1d7f22df16b49",
+    "verifier-b": "3bef4a57ef6842e6f0da33f74917b022b5c28cbe8632d02b03151589295f26a4",
+    "review": "46d3498f874b6916d6ea9490da43bfde15694c286e37248be2297871f9429548"
+   }
   }
  ]
 }
