@@ -53683,6 +53683,150 @@
     "verifier-b": "d348f12fb1dbc3da77ea7df5a92317a81f8ac4250851606be7e84b7a767aebdd",
     "review": "bafe3b621dd889bf921fa88a131e00740bff996c72d36c062699827350a9b484"
    }
+  },
+  {
+   "at": "2027-01-01T03:16:10.046709+00:00",
+   "bank_id": "zila-sahakari-bank-mathura",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by apex dcbmathura.bank.in and name. Both verifiers confirmed against DICGC list; I fetched https://www.dicgc.org.in/insured-banks directly (updated as on December 21, 2026) and found '<li>Mathura Zila Sahakari Bank Ltd.,</li>' among the active insured banks.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d158814b",
+    "verifier_a": "verifiera-71212d03",
+    "verifier_b": "verifierb-89a3a3b2",
+    "reviewer": "review-a6deb077"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "77447eb65368b43b517231996cf16a73dec73ec881788bcd2c6d3e5d798f7173",
+    "verifier-a": "97a2ee3910999a56014e437446a5ce0bd1e975edf417d474476e5762059ea096",
+    "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
+    "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
+   }
+  },
+  {
+   "at": "2027-01-01T03:16:10.046709+00:00",
+   "bank_id": "zila-sahakari-bank-mathura",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers independently extracted the NAFSCOB 100-year DCCB list; I fetched the PDF and extracted its text, finding under Uttar Pradesh DCCBs: '14 Zila Sahkari Bank Ltd., Mathura 19-08-1914'. Matches the only Mathura DCCB at the bank's apex district.",
+   "value": "1914-08-19",
+   "requested_value": "1914-08-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d158814b",
+    "verifier_a": "verifiera-71212d03",
+    "verifier_b": "verifierb-89a3a3b2",
+    "reviewer": "review-a6deb077"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "77447eb65368b43b517231996cf16a73dec73ec881788bcd2c6d3e5d798f7173",
+    "verifier-a": "97a2ee3910999a56014e437446a5ce0bd1e975edf417d474476e5762059ea096",
+    "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
+    "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
+   }
+  },
+  {
+   "at": "2027-01-01T03:16:10.046709+00:00",
+   "bank_id": "zila-sahakari-bank-mathura",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched http://dcbmathura.bank.in/branches.php showing 'Zila Sahkari Bank Ltd. Mathura / Head Office / Dampier Nagar, Near Bhagat Singh Park, Mathura 281001' and the GLEIF LEI record 335800LCLIG76P666618 giving headquartersAddress DAMPIER NAGAR, MATHURA, IN-UP, 281001.",
+   "value": "Mathura, Uttar Pradesh",
+   "requested_value": "Mathura, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d158814b",
+    "verifier_a": "verifiera-71212d03",
+    "verifier_b": "verifierb-89a3a3b2",
+    "reviewer": "review-a6deb077"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "77447eb65368b43b517231996cf16a73dec73ec881788bcd2c6d3e5d798f7173",
+    "verifier-a": "97a2ee3910999a56014e437446a5ce0bd1e975edf417d474476e5762059ea096",
+    "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
+    "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
+   }
+  },
+  {
+   "at": "2027-01-01T03:16:10.046709+00:00",
+   "bank_id": "zila-sahakari-bank-mathura",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched GLEIF LEI 335800LCLIG76P666618 showing legalName 'ZILA SAHKARI BANK LTD MATHURA' (matching packet alias) and the bank's own branch list using 'Zila Sahkari Bank Ltd. Mathura'; DICGC variant 'Mathura Zila Sahakari Bank Ltd.' is the same entity.",
+   "value": "Zila Sahkari Bank Ltd Mathura",
+   "requested_value": "Zila Sahkari Bank Ltd Mathura",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d158814b",
+    "verifier_a": "verifiera-71212d03",
+    "verifier_b": "verifierb-89a3a3b2",
+    "reviewer": "review-a6deb077"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "77447eb65368b43b517231996cf16a73dec73ec881788bcd2c6d3e5d798f7173",
+    "verifier-a": "97a2ee3910999a56014e437446a5ce0bd1e975edf417d474476e5762059ea096",
+    "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
+    "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
+   }
+  },
+  {
+   "at": "2027-01-01T03:16:10.046709+00:00",
+   "bank_id": "zila-sahakari-bank-mathura",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched http://dcbmathura.bank.in/ directly and the C.E.O. message block is signed 'Dr. Shailendra Kumar / C.E.O. / District Co-operative Bank Mathura'. Corroborated by December 2026 press naming him secretary and chief executive officer for the same Mathura district cooperative bank.",
+   "value": "Dr. Shailendra Kumar",
+   "requested_value": "Dr. Shailendra Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d158814b",
+    "verifier_a": "verifiera-71212d03",
+    "verifier_b": "verifierb-89a3a3b2",
+    "reviewer": "review-a6deb077"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "77447eb65368b43b517231996cf16a73dec73ec881788bcd2c6d3e5d798f7173",
+    "verifier-a": "97a2ee3910999a56014e437446a5ce0bd1e975edf417d474476e5762059ea096",
+    "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
+    "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
+   }
+  },
+  {
+   "at": "2027-01-01T03:16:10.046709+00:00",
+   "bank_id": "zila-sahakari-bank-mathura",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I inspected the bank's own site ('Official Website of District Co-operative Bank Mathura', RBI DCCB licence RPCD.CK-15(DCCB)/2012) and the NAFSCOB list where the bank sits under District Central Cooperative Banks, Uttar Pradesh; packet category is dccb.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d158814b",
+    "verifier_a": "verifiera-71212d03",
+    "verifier_b": "verifierb-89a3a3b2",
+    "reviewer": "review-a6deb077"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "77447eb65368b43b517231996cf16a73dec73ec881788bcd2c6d3e5d798f7173",
+    "verifier-a": "97a2ee3910999a56014e437446a5ce0bd1e975edf417d474476e5762059ea096",
+    "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
+    "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
+   }
   }
  ]
 }
