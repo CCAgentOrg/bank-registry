@@ -70227,6 +70227,198 @@
     "verifier-b": "3d1857fc8d17e9d1f5beb0f9653b1ae55376580792cc88ec0e1ebbe227ddc35e",
     "review": "56e822cafbff566deb48053492e30a12ddd03c3e9e841dbfd09c058ed5667fa4"
    }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I inspected both sources directly: the FY-2024-25 annual report states 'The deposits in the bank are covered by Deposit insurance of DICGC (Deposit Insurance & Credit Guarantee Corporation).' and the live official site bundle (assets/index-DIhJ5CP_.js, still the bundle referenced by the current homepage) states 'Citizens' Urban Co-operative Bank Ltd. is registered with DICGC'. Identity tied to the packet apex citizenbanksikkim.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I extracted the annual report PDF text myself: 'The CITIZENS' URBAN COOPERATIVE BANK LTD. was registered at Gangtok on the 2nd day of February, 2001 vide Registration No. 138/Coop of 2001 ... brought under the purview of the Banking Regulations Act 1949 with effect from 23rd March 2002', and the live site states registration 'on 2nd day of February, 2001'. First branch opened 21 March 2003, so the registration date is the correct establishment date.",
+   "value": "2001-02-02",
+   "requested_value": "2001-02-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own check of the annual report shows 'Head Office: Chet Building, K. R. P Marg, Namnang, Gangtok – 737101 (Sikkim).' with a separate Registered Office at 6th Mile (Tadong), Gangtok 737102 (Sikkim), and the live site shows 'Citizens' Bank Head Office Namnang Road, Gangtok, Sikkim 737101'. Both addresses are in Gangtok, Sikkim.",
+   "value": "Gangtok, Sikkim",
+   "requested_value": "Gangtok, Sikkim",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the annual report cover page I extracted prints 'Citizens’ Urban Co-operative Bank Limited' (and 'CITIZENS’ URBAN CO-OPERATIVE BANK LIMITED' in the running header), and the live official site states 'Citizens’ Urban Co-operative Bank Limited is the first and the only urban co-operative Bank in the north-eastern state of Sikkim.' Only the typographic apostrophe differs from the Scout value.",
+   "value": "Citizens' Urban Co-operative Bank Limited",
+   "requested_value": "Citizens' Urban Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I checked the live site bundle myself: the Board of Directors block (marked 'w.e.f 5th August') pairs 'Mr. MITUL BASUMATARY' with 'Managing Director', alongside Chairman Mr. Purna Kumar Pradhan. The FY-2024-25 annual report signature block names the earlier MD (Partha Pratim Sen), so the discrepancy is a time-ordering, not a conflict: the same site bundle carries a 24th AGM notice (Sept 2026), a 05-09-2026 notice and a KYC notice dated 30-12-2026, so the board listing is the current published one; no later official source contradicts it.",
+   "value": "Mitul Basumatary",
+   "requested_value": "Mitul Basumatary",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the annual report describes the bank as registered at Gangtok under the Cooperation Department of the Government of Sikkim and brought under the Banking Regulation Act 1949, and the live site states it 'was registered on 2nd day of February, 2001 as an Urban Co-operative Bank' and 'had been opened directly with license from Reserve Bank of India and not upgraded from co-operative society'. An urban co-operative bank, category ucb-o.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the live official site states the bank 'was registered ... as an Urban Co-operative Bank with Registrar of Co-operative Societies, Government of Sikkim vide Certificate of registration number 138/Coop/of 2001 granted by the Cooperation Department of the Government of Sikkim' (verified verbatim in the fetched bundle), which matches the Scout value; the annual report names the same body as the Cooperation Department of the Government of Sikkim.",
+   "value": "Registrar of Co-operative Societies, Government of Sikkim",
+   "requested_value": "Registrar of Co-operative Societies, Government of Sikkim",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
+  },
+  {
+   "at": "2027-01-01T22:10:41.597747+00:00",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own extraction of the annual report gives 'vid[e] Registration No. 138/Coop of 2001 granted by the Cooperation Department of the Government of Sikkim', and the live site renders the same certificate number as '138/Coop/of 2001'. Same number, slash variant only.",
+   "value": "138/Coop of 2001",
+   "requested_value": "138/Coop of 2001",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-09e62907",
+    "verifier_a": "verifiera-04be75d9",
+    "verifier_b": "verifierb-9e8b1213",
+    "reviewer": "review-1f64e21f"
+   },
+   "bundle": "2027-01-01-220101-batch",
+   "bundle_hashes": {
+    "scout": "9e288d6de8e99dce3257bc51be716f1a743076defbd2a0664adad096df1730c0",
+    "verifier-a": "9b1ff89d21822c37106fe1b23d18530fc0f784b5c135adefa2fd0a26771b7e0e",
+    "verifier-b": "37fe8fc26bf1d9264a9e4676a78b31b6f09eab098aae4b7b081b96e658a481f6",
+    "review": "6e354429cac5d303ad8dfa1f523a015cc53e3f5104e0e73c0aea3a51061d00be"
+   }
   }
  ]
 }
