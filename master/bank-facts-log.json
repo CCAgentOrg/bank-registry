@@ -57479,6 +57479,178 @@
     "verifier-b": "53dada14e62c3e89cdf4e1f7eb92adb9ef6d44f6d924fef28b1aeb83f2dc2d17",
     "review": "1f250c5a0952359b1203508d9e180d49d5df8ac8fa8d7f24e60867056c4f2456"
    }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched https://www.dicgc.org.in/insured-banks directly; the list entry 'Saraswat Co-Operative Bank Ltd.,,Mumbai,Maharashtra' appears verbatim. Both verifiers confirmed with identity_ok and the entity ties to the packet anchors (IFSC prefix SRCB, apex saraswat.bank.in).",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched the archived official Key Milestones page (Wayback 2026-02-10 of saraswat.bank.in) and read 'On 14th September 1918, \"The Saraswat Co-operative Bank Ltd. Banking Society\" was founded'; the exact date matches the Scout value. Both verifiers confirmed.",
+   "value": "1918-09-14",
+   "requested_value": "1918-09-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same archived official Key Milestones page names the founding society 'The Saraswat Co-operative Bank Ltd. Banking Society' before conversion to a full-fledged Urban Co-operative Bank in 1933; both verifiers confirmed the identical list value.",
+   "value": [
+    "The Saraswat Co-operative Bank Ltd. Banking Society"
+   ],
+   "requested_value": [
+    "The Saraswat Co-operative Bank Ltd. Banking Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Two primary sources I fetched agree: the DICGC insured-banks entry gives Mumbai, Maharashtra, and the archived official homepage gives 'Corporate Office ... Prabhadevi, Mumbai- 400 025'. Both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The archived official homepage corporate-office line reads 'Saraswat Co-operative Bank Limited', matching the exact Scout value; DICGC lists the abbreviated 'Saraswat Co-Operative Bank Ltd.'. Both verifiers confirmed. Scout flagged a possible leading article 'The' in the bank's terms documents, but that document could not be extracted by any pass and no fetched source contradicts the accepted form.",
+   "value": "Saraswat Co-operative Bank Limited",
+   "requested_value": "Saraswat Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I re-fetched the archived Board of Directors page (Wayback 2026-08-17 of saraswat.bank.in) and read 'Mrs. Arti Patil MANAGING DIRECTOR & CEO'; the snapshot is within the field's 365-day TTL. Both verifiers confirmed the same office-holder.",
+   "value": "Arti Patil",
+   "requested_value": "Arti Patil",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
+  },
+  {
+   "at": "2027-01-01T06:34:52.294420+00:00",
+   "bank_id": "saraswat-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The archived official Key Milestones page states 'The Society was converted into a full-fledged Urban Co-operative Bank in the year 1933', and the bundle category (ucb-s) plus the DICGC 'Co-Operative Bank' listing agree; the enum value cooperative is correct. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4b09e761",
+    "verifier_a": "verifiera-5c796335",
+    "verifier_b": "verifierb-d0a8b573",
+    "reviewer": "review-98d6a6b7"
+   },
+   "bundle": "2027-01-01-062553-batch",
+   "bundle_hashes": {
+    "scout": "fcf3b59c6981c42e4cc4ab6fff356714812ce99d8c4ce5927f880bcb60a15e6e",
+    "verifier-a": "b757da95bb1637e0ab2d42dfb146e0fa997595ce1d6bf57356b58ce808b44d59",
+    "verifier-b": "c9ebac560e2b7f900f0ba65346cd44c5435f2046d8f21f80ebb01f7ce518ef71",
+    "review": "d4ce4cde4b019fc0b9fef7652d8600cdf7c99083b1b2c5046c79841e03b2ee47"
+   }
   }
  ]
 }
