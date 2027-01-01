@@ -58107,6 +58107,126 @@
     "verifier-b": "bc86c672910f0aec2ddfd64e327b55c016332b3e2c94445655a86c3dbb1c6a19",
     "review": "9ad4bcf9b552bd971170352817b49664834532b603587e7e06b9cc7fee2f7e82"
    }
+  },
+  {
+   "at": "2027-01-01T07:14:51.876929+00:00",
+   "bank_id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity anchored on packet name, apex dhusbn.bank.in and legacy dhusbn.in, both showing RBI licence UBD. KA 864 P and GST 29AAKAT5686L1ZG. I re-fetched dicgc.org.in/insured-banks: the page states 'This List has been updated as on December 21, 2026' and lists 'The Davangere Harihar Urban Sah. Bank Niyamitha,Davanagere,Karnataka' (distinct from other Davanagere/Harihar banks on the same list). I also fetched the bank's about-us page: 'DICGC Insured — Deposits are insured up to ₹5 Lakhs under the Deposit Insurance and Credit Guarantee Corporation', and legacy dhusbn.in carries '[The Davangere Harihar Urban Sahakara Bank Niyamitha is Registered with DICGC]'. Both verifiers confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54fdfa90",
+    "verifier_a": "verifiera-225e1f86",
+    "verifier_b": "verifierb-b54070e7",
+    "reviewer": "review-cfded691"
+   },
+   "bundle": "2027-01-01-070953-batch",
+   "bundle_hashes": {
+    "scout": "b488711d4b87fb1106335da0b51c077054b369629bc9a7a4e913103b196c470b",
+    "verifier-a": "042f8b5e30b4ee062a422be224473540417b119620f412b197d5b2332c7cf957",
+    "verifier-b": "502b293e356280ed5e904a871f06442250d418b6945e914c940283c2d1845e56",
+    "review": "a5f67f7982580374ebb476a32266d2de716cdd27af9b514293cc202217536df2"
+   }
+  },
+  {
+   "at": "2027-01-01T07:14:51.876929+00:00",
+   "bank_id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched legacy official site dhusbn.in: banner/action box 'Since 02-02-1973' and block 'Being incorporated in the year 1973, the bank has since then been one of the most dependable co-operative bak in and around Davangere'; current site dhusbn.bank.in JSON-LD gives foundingDate '1973'. Both verifiers confirmed 1973-02-02 and both flagged the same marketing slider line 'WE ARE BANKING SINCE 1972 WITH 10 BRANCHES' as a non-dated slogan rather than an incorporation statement. Noted for a human: the 1972 slogan sits uneasily beside the explicit dated incorporation statement, but the only dated and explicitly worded statement is 02-02-1973.",
+   "value": "1973-02-02",
+   "requested_value": "1973-02-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54fdfa90",
+    "verifier_a": "verifiera-225e1f86",
+    "verifier_b": "verifierb-b54070e7",
+    "reviewer": "review-cfded691"
+   },
+   "bundle": "2027-01-01-070953-batch",
+   "bundle_hashes": {
+    "scout": "b488711d4b87fb1106335da0b51c077054b369629bc9a7a4e913103b196c470b",
+    "verifier-a": "042f8b5e30b4ee062a422be224473540417b119620f412b197d5b2332c7cf957",
+    "verifier-b": "502b293e356280ed5e904a871f06442250d418b6945e914c940283c2d1845e56",
+    "review": "a5f67f7982580374ebb476a32266d2de716cdd27af9b514293cc202217536df2"
+   }
+  },
+  {
+   "at": "2027-01-01T07:14:51.876929+00:00",
+   "bank_id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched dhusbn.bank.in root: 'Head Office: THE DAVANGERE HARIHARA URBAN SAHAKARA BANK NIYAMITHA #79/2, Silver Jubilee Building, P.B. Road, Near Onion Market, Davangere, Karnataka - 577002'; contact-us page repeats the same address block; DICGC list entry places the bank at Davanagere, Karnataka. Both verifiers confirmed the same value.",
+   "value": "Davangere, Karnataka",
+   "requested_value": "Davangere, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54fdfa90",
+    "verifier_a": "verifiera-225e1f86",
+    "verifier_b": "verifierb-b54070e7",
+    "reviewer": "review-cfded691"
+   },
+   "bundle": "2027-01-01-070953-batch",
+   "bundle_hashes": {
+    "scout": "b488711d4b87fb1106335da0b51c077054b369629bc9a7a4e913103b196c470b",
+    "verifier-a": "042f8b5e30b4ee062a422be224473540417b119620f412b197d5b2332c7cf957",
+    "verifier-b": "502b293e356280ed5e904a871f06442250d418b6945e914c940283c2d1845e56",
+    "review": "a5f67f7982580374ebb476a32266d2de716cdd27af9b514293cc202217536df2"
+   }
+  },
+  {
+   "at": "2027-01-01T07:14:51.876929+00:00",
+   "bank_id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched dhusbn.in (footer 'The Davangere Harihar Urban Sahakara Bank Niyamitha #72/A, Near Onin Market, P.B. Road, Davangere'), dhusbn.bank.in page titles ('The Davangere Harihar Urban Sahakar Bank Niyamith (DHUSBN)') and the DICGC insured-banks entry ('The Davangere Harihar Urban Sah. Bank Niyamitha'). The header rendering 'Harihara' is a concurrent spelling variant at the same address/licence/GST, not a different entity; claimed value matches the packet name and DICGC listing. Both verifiers confirmed.",
+   "value": "The Davangere Harihar Urban Sahakara Bank Niyamitha",
+   "requested_value": "The Davangere Harihar Urban Sahakara Bank Niyamitha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54fdfa90",
+    "verifier_a": "verifiera-225e1f86",
+    "verifier_b": "verifierb-b54070e7",
+    "reviewer": "review-cfded691"
+   },
+   "bundle": "2027-01-01-070953-batch",
+   "bundle_hashes": {
+    "scout": "b488711d4b87fb1106335da0b51c077054b369629bc9a7a4e913103b196c470b",
+    "verifier-a": "042f8b5e30b4ee062a422be224473540417b119620f412b197d5b2332c7cf957",
+    "verifier-b": "502b293e356280ed5e904a871f06442250d418b6945e914c940283c2d1845e56",
+    "review": "a5f67f7982580374ebb476a32266d2de716cdd27af9b514293cc202217536df2"
+   }
+  },
+  {
+   "at": "2027-01-01T07:14:51.876929+00:00",
+   "bank_id": "the-davangere-harihar-urban-sahakara-bank-niyamitha",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched dhusbn.bank.in/about-us: 'Unlike commercial banks, DHUSBN is owned and operated by its members. ... Our profits are reinvested into the bank to benefit our members and the local community.' Consistent with packet category ucb-s, the 'Sahakara Bank Niyamitha' name, and DICGC insured co-operative bank listing. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-54fdfa90",
+    "verifier_a": "verifiera-225e1f86",
+    "verifier_b": "verifierb-b54070e7",
+    "reviewer": "review-cfded691"
+   },
+   "bundle": "2027-01-01-070953-batch",
+   "bundle_hashes": {
+    "scout": "b488711d4b87fb1106335da0b51c077054b369629bc9a7a4e913103b196c470b",
+    "verifier-a": "042f8b5e30b4ee062a422be224473540417b119620f412b197d5b2332c7cf957",
+    "verifier-b": "502b293e356280ed5e904a871f06442250d418b6945e914c940283c2d1845e56",
+    "review": "a5f67f7982580374ebb476a32266d2de716cdd27af9b514293cc202217536df2"
+   }
   }
  ]
 }
