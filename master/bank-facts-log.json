@@ -62843,6 +62843,198 @@
     "verifier-b": "11c3572a6bfd7aa927a825945536ac4bab56bdca151df41b7401dbd794ce2873",
     "review": "e95022625c5226364b11a7eab47778f705ba1f60f4e089877691e5077b912c31"
    }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I re-fetched the bank's own pages on the packet apex ambajogaipeoples.bank.in (title and footer 'Ambajogai Peoples Co Op Bank Ltd.', footer Registration No. BHR/BNK/O/107/95-96/95, RBI License UBD.MAH 1225P, IFSC HDFC0CAPCBL, GSTIN 27AAAAA2883L2ZJ), tying the abbreviated site name to the packet entity; Verifier B re-read the RBI non-scheduled UCB list wording that gives the 'Co-operative' form used here.",
+   "value": "Ambajogai Peoples Co-operative Bank Ltd.",
+   "requested_value": "Ambajogai Peoples Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of the bank's Contact page gives 'Sahkar Bhavan, Savarkar Chouk, Prashant Nagar, Ambajogai. Dist - Beed (431517)' and the same address in the About/footer, and the site-wide licence 'UBD.MAH 1225P' places it in Maharashtra. The alternative head-office address (Raj Complex, Savarkar Chowk) is also in Ambajogai, so city/district/state are unaffected.",
+   "value": "Ambajogai, Dist. Beed, Maharashtra",
+   "requested_value": "Ambajogai, Dist. Beed, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I re-read the About page text 'Ambajogai Peoples co-op bank established in 1996 with authorised capital of Rs.5 Lacs. We started first branch at Ambajogai on May 1996.' Site publishes year and month only, so year precision is correct for date_year.",
+   "value": "1996",
+   "requested_value": "1996",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank's own site identifies it as a co-operative bank (name and 'Co-op Bank' text) under an RBI urban co-operative banking licence (UBD.MAH 1225P), matching packet category ucb-o; no corporate or government controlling shareholder appears in any fetched source.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetch of /bod returns '... Sandesh Prabhakar Borade Technical Director Sanatkumar Vitthalrao Banvaskar Chief Executive Officer Ganesh Sudhakarao Ashtputre General Manager', i.e. the current office-holder as Chief Executive Officer with no separate MD title published.",
+   "value": "Sanatkumar Vitthalrao Banvaskar",
+   "requested_value": "Sanatkumar Vitthalrao Banvaskar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm from the bank's own site footer ('DICGC Assurance Ambajogai Peoples Co Op Bank Ltd. is Registered with DICGC'). I additionally read DICGC's own List of Insured Banks page (https://www.dicgc.org.in/insured-banks), which lists 'Ambajogai People S Co-Op Bank Ltd.,Beed,Maharashtra', tying the same Beed, Maharashtra entity to the regulator's insured register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the exact string 'BHR/BNK/O/107/95-96/95' appears verbatim in the site-wide 'Banking Details' block on the About, Contact and /bod pages I fetched.",
+   "value": "BHR/BNK/O/107/95-96/95",
+   "requested_value": "BHR/BNK/O/107/95-96/95",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
+  },
+  {
+   "at": "2027-01-01T11:10:55.301533+00:00",
+   "bank_id": "ambajogai-peoples-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Neither verifier confirmed (both abstained) and no fetched source names the registering authority for this bank: the site publishes only the registration number, and the sahakarayukta.maharashtra.gov.in portal is generic and does not reference this bank. The Scout itself flagged the value as an inference from the 'BHR' (Beed) prefix, and it is unresolved whether the registering authority is the State Registrar/Commissioner for Cooperation, Maharashtra or the District Deputy Registrar, Co-operative Societies, Beed. Needs a registrar record or a fresh bundle before publication.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-7849b8a1",
+    "verifier_a": "verifiera-778d7b16",
+    "verifier_b": "verifierb-448e64ee",
+    "reviewer": "review-d4db6979"
+   },
+   "bundle": "2027-01-01-110443-batch",
+   "bundle_hashes": {
+    "scout": "160a31d0eba52c897d87d092627f87defc62baffbcbe6a061fee0ff0c48df99d",
+    "verifier-a": "f13b3d1d9e557fb06eef137ddc61fc6afaa75c7599e8df36db6403bb99a40ae7",
+    "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
+    "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
+   }
   }
  ]
 }
