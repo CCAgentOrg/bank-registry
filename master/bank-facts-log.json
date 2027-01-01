@@ -71427,6 +71427,174 @@
     "verifier-b": "33013a5d3deff29d42a0269033b1e42ec0920ebab0276e71de4744859a4d2633",
     "review": "a60ce0380ac0ac262fa9a8be6c904b5c8a08ad948b1c20a031da5f151c2fe078"
    }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewed ducbl.bank.in/bank-history/ directly: it opens 'Dausa Urban Cooperative Bank Ltd. is a State Co-operative Bank registered under Rajasthan Cooperative Societies Act, 1965'; homepage footer reads 'Copyright (c) 2026.Dausa Urban Cooperative Bank Ltd.' Host ducbl.bank.in is the packet apex and both verifiers tie it via IFSC UTIB0SDUCB3, so identity is the urban co-operative bank and not the namesake Dausa District Central Co-Operative Bank. Both verifiers confirmed the identical value.",
+   "value": "Dausa Urban Cooperative Bank Ltd.",
+   "requested_value": "Dausa Urban Cooperative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-history page states 'registration No. 142/LD dated 13th Feb. 1996 by Registrar, Co-operative Societies, Dausa' and the site footer on the same page repeats 'Bank Registration No : 142/LD dated 13-02-1996'; narrative adds 'The bank was founded in the year 1996'. For a co-operative society the registration date is the incorporation date, so the exact published date is supported. Both verifiers confirmed the same value.",
+   "value": "1996-02-13",
+   "requested_value": "1996-02-13",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-history page reads 'Its registered Head Office is at New Mandi Road, Dausa (Rajasthan) and area of operation extends to the District Dausa (Rajasthan)', with the footer giving 'New Mandi Road, Dausa 303303, Rajasthan'. Verifier sources add the same address on /contact-us/. Both verifiers confirmed the identical value.",
+   "value": "Dausa, Rajasthan",
+   "requested_value": "Dausa, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-history page: registered under the Rajasthan Cooperative Societies Act, 1965 with share-holding members ('uninterrupted dividend to its share holders since inception'). Independently I fetched dicgc.org.in/insured-banks and the entry 'Dausa Urban Co-Op Bank Ltd.,Dausa,Rajasthan' sits in the co-operative bank section, distinct from 'Dausa District Central Co-Operative Bank Ltd.'. No government, foreign or joint ownership indicated. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-history page names the registering authority verbatim: 'dated 13th Feb. 1996 by Registrar, Co-operative Societies, Dausa' under the Rajasthan Cooperative Societies Act, 1965; '(Rajasthan)' is the state named in the same passage. Both verifiers confirmed the same value.",
+   "value": "Registrar, Co-operative Societies, Dausa (Rajasthan)",
+   "requested_value": "Registrar, Co-operative Societies, Dausa (Rajasthan)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-history page carries 'registration No. 142/LD dated 13th Feb. 1996' in the narrative and 'Bank Registration No : 142/LD dated 13-02-1996' in its footer Bank Detail block (the same block also shows RBI Licence No 1305P dated 26-10-1996, not claimed). Both verifiers confirmed the identical value.",
+   "value": "142/LD",
+   "requested_value": "142/LD",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
+  },
+  {
+   "at": "2027-01-01T23:28:42.504743+00:00",
+   "bank_id": "dausa-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks directly: the list (page states 'updated as on December 21, 2026') contains the exact entry 'Dausa Urban Co-Op Bank Ltd.,Dausa,Rajasthan', adjacent to but distinct from 'Dausa District Central Co-Operative Bank Ltd.', matching Dausa, Rajasthan and the packet apex/name anchors. Both verifiers confirmed true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3165e60b",
+    "verifier_a": "verifiera-bd308484",
+    "verifier_b": "verifierb-13b57e60",
+    "reviewer": "review-9c3a2ca3"
+   },
+   "bundle": "2027-01-01-232536-batch",
+   "bundle_hashes": {
+    "scout": "0e6752a952751f03b76e708a945fae28ddcc6911ba3e7a43361ba160805976e1",
+    "verifier-a": "4034ee58f2133859169de9199073fc58b823071621ec12458430f209e871a161",
+    "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
+    "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
+   }
   }
  ]
 }
