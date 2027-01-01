@@ -67803,6 +67803,174 @@
     "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
     "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
    }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://www.dicgc.org.in/insured-banks (HTTP 200); page states 'updated as on December 21, 2026' and the active insured-banks alphabet-B list contains the row 'Betul Nagrik Sahakari Bank Maryadit.,,Betul,Madhya Pradesh' (beside Bellary/Bhabhar entries, inside the active list, not the De-Registered tab; the page links 21.12.2026-updated-list-of-active-insured-banks.xlsx). Only other Betul entry is 'Jilla Sah. Kendriya Bank Maryadit., Betul' (different DCCB). Both verifiers confirmed; identity anchored by apex betulnsb.bank.in and IFSC BNBX.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the bank's own About page (betulnsb.bank.in) and read the site banner 'स्थापना ढिनांक 25-02-1976 पंजीयन क्र. बी.पी.एल./148' — 25-02-1976 = 1976-02-25 ('ढिनांक' is a typo for दिनांक). Bank-own official site, identity tied by legal-name footer and DICGC row; both verifiers independently fetched the same banner and confirmed.",
+   "value": "1976-02-25",
+   "requested_value": "1976-02-25",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the Contact page: 'Address कॉलेज रोड, सिविल लाईन, बैतूल ( म.प्र. )' — College Road, Civil Lines, Betul (M.P.). DICGC's insured-banks row independently gives 'Betul, Madhya Pradesh'. City and state supported by two sources; both verifiers confirmed.",
+   "value": "Betul, Madhya Pradesh",
+   "requested_value": "Betul, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the bank's About/Contact pages, footer reads '© Copyrights Betul Nagrik Sahakari Bank Maryadit Betul', and DICGC's list carries the identical Latin form 'Betul Nagrik Sahakari Bank Maryadit'. 'Betul Sahakari Bank' is only the site title/trading name; the packet alias ending 'Ltd' is not the form on any fetched source. Both verifiers confirmed the exact string.",
+   "value": "Betul Nagrik Sahakari Bank Maryadit",
+   "requested_value": "Betul Nagrik Sahakari Bank Maryadit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the bank's management page; meta/body text reads 'संचालक मंडल/प्रशासक श्री बासुदेव सिंह भदौरिया प्रशासक वर्तमान में कार्यरत अधिकारी/कर्मचारी जी. आर. कोसे मुख्य कार्यकारी अधिकारी'. 'जी. आर. कोसे' (मुख्य कार्यकारी अधिकारी = Chief Executive Officer) is the office-holder; the प्रशासक (Administrator) is a separate office and is not claimed. Both verifiers confirmed the same transliteration of the Devanagari-only name; page is undated but the site carries the 50th annual report for 2025-2026, so currency at the 2027-01-01 access date is plausible. Caveat for the record: the Latin spelling is a transliteration.",
+   "value": "G. R. Kose",
+   "requested_value": "G. R. Kose",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer confirmed the legal name carries the co-operative suffix ('नागरिक सहकारी बैंक मर्यादित' / 'Sahakari Bank Maryadit'), the About page's annual report reports 'सदस्यता एवं अंशपूंजी' with 10,418 members as on 31 March 2025, packet category is ucb-o and DICGC lists it among insured co-operative banks. Cooperative ownership supported; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
+  },
+  {
+   "at": "2027-01-01T17:29:01.597095+00:00",
+   "bank_id": "betul-nagrik-sahakari-bank-mydt",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched the About page and read the banner 'पंजीयन क्र. बी.पी.एल./148' (registration no. B.P.L./148, Devanagari transliterated as the Scout did). Same banner appears on the management page per both verifiers. No contradicting value on any source inspected.",
+   "value": "B.P.L./148",
+   "requested_value": "B.P.L./148",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f825bd7d",
+    "verifier_a": "verifiera-1db6209c",
+    "verifier_b": "verifierb-2fce71b1",
+    "reviewer": "review-a4148576"
+   },
+   "bundle": "2027-01-01-171852-batch",
+   "bundle_hashes": {
+    "scout": "64ef8bf2c6bb8d964be85fca2d95be5201617bb3ed47aab9ad4a94a2d6812a47",
+    "verifier-a": "671cd3c61d2c7f013316109d66466478dcac40159a4d9a738f8d9a4690120a43",
+    "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
+    "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
+   }
   }
  ]
 }
