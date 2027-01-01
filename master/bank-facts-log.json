@@ -55399,6 +55399,198 @@
     "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
     "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
    }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live fetch of https://kalyanjanata.bank.in/ (and /About-Us, /Board-Directors footers) shows 'THE KALYAN JANATA SAHAKARI BANK LTD is registered with DICGC (https://www.dicgc.org.in/)'. Site title and registered office tie identity to packet apex kalyanjanata.bank.in and IFSC prefix KJSB. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About-Us page fetched this run states 'Bank was founded on 23 rd December 1973 within 180 sq. feet office area with three employees' and 'culminated in a modest beginning on 23rd December, 1973'; 'founded in year 1973'. Exact date supports YYYY-MM-DD. Both verifiers confirmed.",
+   "value": "1973-12-23",
+   "requested_value": "1973-12-23",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site footer on fetched pages: 'HEAD OFFICE : Address Kalyanam_astu Om Vijaykrishna Apartments, Adharwadi, Kalyan (W) 421301'; Privacy-Policy gives the same registered office; About-Us says branches 'spread over Maharashtra'. Kalyan (W) 421301 is in Thane district, Maharashtra; city and state are directly supported. Both verifiers confirmed.",
+   "value": "Kalyan (West), Thane district, Maharashtra",
+   "requested_value": "Kalyan (West), Thane district, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Privacy-Policy page fetched this run reads '\"The Kalyan Janata Sahakari Bank Ltd.,\" having its Registered under the Multi State Co-operative Societies Act, 2002, under registration No. MSCS/CR/1272/2017'; matches packet alias and site title. Both verifiers confirmed.",
+   "value": "The Kalyan Janata Sahakari Bank Ltd.",
+   "requested_value": "The Kalyan Janata Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Board-Directors page lists 'Mr. Anant Kulkarni Managing Director & Chief Executive Officer', distinct from the Chairperson Adv. Sampada Kulkarni. Office-holder only, within scope. Both verifiers confirmed.",
+   "value": "Anant Kulkarni",
+   "requested_value": "Anant Kulkarni",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About-Us page fetched this run: 'is a Multi-state Co- operative Bank having network of 39 branches spread over Maharashtra'; Privacy-Policy cites registration under the Multi State Co-operative Societies Act, 2002. Enum value 'cooperative' fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Privacy-Policy page fetched this run states registration 'under the Multi State Co-operative Societies Act, 2002, under registration No. MSCS/CR/1272/2017'; the Central Registrar is the statutory registering authority under that Act and the MSCS/CR prefix matches a Central Registrar registration. Both verifiers confirmed; the site banner disclaimer that multi-state societies are not under the Central Registrar's administrative control does not alter the registering authority.",
+   "value": "Central Registrar of Cooperative Societies (Multi-State Co-operative Societies Act, 2002)",
+   "requested_value": "Central Registrar of Cooperative Societies (Multi-State Co-operative Societies Act, 2002)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
+  },
+  {
+   "at": "2027-01-01T04:44:26.316068+00:00",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Privacy-Policy page fetched this run: 'under registration No. MSCS/CR/1272/2017 dated 24/03/2017' — exact match. Earlier Maharashtra-era number (TNA/BNK/173 of 1973) appears only as an unverified lead in a bye-laws PDF and does not contradict the current MSCS registration. Both verifiers confirmed.",
+   "value": "MSCS/CR/1272/2017",
+   "requested_value": "MSCS/CR/1272/2017",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac051493",
+    "verifier_a": "verifiera-03e45687",
+    "verifier_b": "verifierb-4e2c2dbb",
+    "reviewer": "review-6888e388"
+   },
+   "bundle": "2027-01-01-043752-batch",
+   "bundle_hashes": {
+    "scout": "361ed5777d53e3e728a13a767f3fd5e479fa9185ce205a8141c871e4e38a39cf",
+    "verifier-a": "18b2306b5aad7d4492ff3e64dc7edd9dcdfddd969d64a9a731c027a61f356088",
+    "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
+    "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
+   }
   }
  ]
 }
