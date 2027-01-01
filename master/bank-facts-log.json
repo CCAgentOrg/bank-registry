@@ -58755,6 +58755,130 @@
     "verifier-b": "baedf53b5316c59e49f28a05bc67bb673e102d9cd79ff62672c81da844823633",
     "review": "b7b14f3ac5b4283abc96c60c2ae225fcbcb56970c9a93461735ecd420ef1dacf"
    }
+  },
+  {
+   "at": "2027-01-01T08:06:02.021627+00:00",
+   "bank_id": "the-mysore-merchants-co-operative-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex tmmcbl.bank.in. I fetched https://www.tmmcbl.bank.in/ directly: the page's <h1> reads 'The Mysore Merchants Co-operative Bank Ltd.' with 'Jagan Mohan Palace Road, Subbarayanakere, Chamrajpura, Mysuru, Karnataka 570004' and '© 2026 The Mysore Merchants Co-operative Bank Ltd.'. I also fetched GLEIF LEI 33580029MHXZNGSOFD19 (entity ACTIVE, registration ISSUED), which gives the unabbreviated legal name 'THE MYSORE MERCHANTS CO OPERATIVE BANK LIMITED' at 1 Jagan Mohana Palace Road, Mysore/Mysuru, IN-KA. Both verifiers confirm the same 'Ltd.' form the bank itself publishes; no verifier reject.",
+   "value": "The Mysore Merchants Co-operative Bank Ltd.",
+   "requested_value": "The Mysore Merchants Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-33a17921",
+    "verifier_a": "verifiera-d9b72884",
+    "verifier_b": "verifierb-b573355e",
+    "reviewer": "review-6883272b"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45cbb2bb1ad4b9db68932fe564f04ee24ff21f4fa7376b1276814a1b087a6997",
+    "verifier-a": "da2f3a26bed5c63d74bfc5dcd5438202661fa5527b7711f1cf90db2b6a79aaf2",
+    "verifier-b": "ecef76892374e71548b8645e0ad08e47ffe352e15ae1bd6a05a652220e528da5",
+    "review": "ae15c3b3a0da5a9e0438272492a08bb3ac7057f5d6ce74f8f88ee10edf13a495"
+   }
+  },
+  {
+   "at": "2027-01-01T08:06:02.021627+00:00",
+   "bank_id": "the-mysore-merchants-co-operative-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site fetched this run gives the head-office address in Mysuru, Karnataka 570004; GLEIF LEI record fetched this run gives city MYSORE, region IN-KA, country IN at 1 Jagan Mohana Palace Road; Star of Mysore (2019-06-05) places the Head Office on Jaganmohan Palace Road, Mysuru. City and state agreed across sources; both verifiers confirm, none rejects.",
+   "value": "Mysuru, Karnataka",
+   "requested_value": "Mysuru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-33a17921",
+    "verifier_a": "verifiera-d9b72884",
+    "verifier_b": "verifierb-b573355e",
+    "reviewer": "review-6883272b"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45cbb2bb1ad4b9db68932fe564f04ee24ff21f4fa7376b1276814a1b087a6997",
+    "verifier-a": "da2f3a26bed5c63d74bfc5dcd5438202661fa5527b7711f1cf90db2b6a79aaf2",
+    "verifier-b": "ecef76892374e71548b8645e0ad08e47ffe352e15ae1bd6a05a652220e528da5",
+    "review": "ae15c3b3a0da5a9e0438272492a08bb3ac7057f5d6ce74f8f88ee10edf13a495"
+   }
+  },
+  {
+   "at": "2027-01-01T08:06:02.021627+00:00",
+   "bank_id": "the-mysore-merchants-co-operative-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://starofmysore.com/diamond-jubilee-of-the-mysore-merchants-co-operative-bank/ : 'The Mysore Merchants Co-operative Bank Ltd., Jaganmohan Palace Road, Mysuru, is celebrating its Diamond Jubilee (1959-2019) this year' and 'in the year 1959 \"The Mysore Merchants Co-operative Society\" was formed', later 'the Society was converted into \"The Mysore Merchants Co-operative Bank\"' and 'stepped into 60 years of glorious banking'. The bank's own jubilee count fixes 1959 as its founding year; no day/month is published, so year precision is correct. Single reputable press source for history, confirmed identically by both verifiers; no reject.",
+   "value": "1959",
+   "requested_value": "1959",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-33a17921",
+    "verifier_a": "verifiera-d9b72884",
+    "verifier_b": "verifierb-b573355e",
+    "reviewer": "review-6883272b"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45cbb2bb1ad4b9db68932fe564f04ee24ff21f4fa7376b1276814a1b087a6997",
+    "verifier-a": "da2f3a26bed5c63d74bfc5dcd5438202661fa5527b7711f1cf90db2b6a79aaf2",
+    "verifier-b": "ecef76892374e71548b8645e0ad08e47ffe352e15ae1bd6a05a652220e528da5",
+    "review": "ae15c3b3a0da5a9e0438272492a08bb3ac7057f5d6ce74f8f88ee10edf13a495"
+   }
+  },
+  {
+   "at": "2027-01-01T08:06:02.021627+00:00",
+   "bank_id": "the-mysore-merchants-co-operative-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same Star of Mysore article fetched this run states the 1959 'The Mysore Merchants Co-operative Society' was formed at Mysuru by the same founders and 'the Society was converted into \"The Mysore Merchants Co-operative Bank\"', with P. Gopala Krishna Shetty as first President — a direct predecessor name of the same continuing entity. Both verifiers confirm the identical list; no reject. Noted that this rests on a single press source with no registrar record, hence the value is kept only as a recorded former name for records search, not as a legal-status claim.",
+   "value": [
+    "The Mysore Merchants Co-operative Society"
+   ],
+   "requested_value": [
+    "The Mysore Merchants Co-operative Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-33a17921",
+    "verifier_a": "verifiera-d9b72884",
+    "verifier_b": "verifierb-b573355e",
+    "reviewer": "review-6883272b"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45cbb2bb1ad4b9db68932fe564f04ee24ff21f4fa7376b1276814a1b087a6997",
+    "verifier-a": "da2f3a26bed5c63d74bfc5dcd5438202661fa5527b7711f1cf90db2b6a79aaf2",
+    "verifier-b": "ecef76892374e71548b8645e0ad08e47ffe352e15ae1bd6a05a652220e528da5",
+    "review": "ae15c3b3a0da5a9e0438272492a08bb3ac7057f5d6ce74f8f88ee10edf13a495"
+   }
+  },
+  {
+   "at": "2027-01-01T08:06:02.021627+00:00",
+   "bank_id": "the-mysore-merchants-co-operative-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own fetched site names it 'The Mysore Merchants Co-operative Bank Ltd.'; the GLEIF LEI record fetched this run carries the co-operative legal form (FPZK) and the name 'THE MYSORE MERCHANTS CO OPERATIVE BANK LIMITED', matching packet category ucb-s; no commercial, government or foreign controlling shareholder was found in any fetched source. Both verifiers confirm 'cooperative' as an urban co-operative bank, none rejects.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-33a17921",
+    "verifier_a": "verifiera-d9b72884",
+    "verifier_b": "verifierb-b573355e",
+    "reviewer": "review-6883272b"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "45cbb2bb1ad4b9db68932fe564f04ee24ff21f4fa7376b1276814a1b087a6997",
+    "verifier-a": "da2f3a26bed5c63d74bfc5dcd5438202661fa5527b7711f1cf90db2b6a79aaf2",
+    "verifier-b": "ecef76892374e71548b8645e0ad08e47ffe352e15ae1bd6a05a652220e528da5",
+    "review": "ae15c3b3a0da5a9e0438272492a08bb3ac7057f5d6ce74f8f88ee10edf13a495"
+   }
   }
  ]
 }
