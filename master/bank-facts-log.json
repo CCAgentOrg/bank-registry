@@ -66167,6 +66167,126 @@
     "verifier-b": "709feb27f93b211b1e595aae76f4295b01701583a3d3dcafb9e64ef6828b06d5",
     "review": "5396fed9580d6f7ca15331138c4d14f77fd0130c85a0a083adea00a2c2c812e7"
    }
+  },
+  {
+   "at": "2027-01-01T16:07:12.198141+00:00",
+   "bank_id": "banda-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and no reject. I fetched https://www.dicgc.org.in/insured-banks myself: the header reads 'updated as on December 21, 2026' and the B-section list contains '<li>Banda Urban Co-Op Bank Ltd.,Banda,Uttar Pradesh</li>', distinct from the neighbouring '<li>Banda District Co-Operative Bank Ltd.,</li>' (a different district central co-op). Name and place tie the entry to the packet entity whose apex bandaurban.bank.in serves Banda Urban Co-operative Bank Ltd., Banda (U.P.). The bank's own FAQ page repeats the DICGC cover statement, but the confirmation rests on the DICGC insured-banks entry.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-014a58c9",
+    "verifier_a": "verifiera-1c550507",
+    "verifier_b": "verifierb-f1a634e9",
+    "reviewer": "review-3070520a"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "efdc931665b20bc2b9dd535e722cd1b461bac981d91f31cc05e4e2becdfc0ca5",
+    "verifier-a": "76bc9072aba46ae155cd9680d26078c091797d28cfc6b700a95b0e8f8e2f9962",
+    "verifier-b": "55f5d633a201da3b2af8f7e8eeafb976fc6d7f40d675201f95c9f694dd1c06b3",
+    "review": "50e4575a53710cf69af6139dc4553b3afbe4d8c5f5c05279053bacdc68e4beb3"
+   }
+  },
+  {
+   "at": "2027-01-01T16:07:12.198141+00:00",
+   "bank_id": "banda-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the official site myself. Page title and structured data give 'Banda Urban Co-operative Bank Ltd.', the footer reads 'Copyright @2022 BANDA URBAN CO-OPERATIVE BANK LTD. All Rights Reserved', and the head-office line uses 'Banda Urban Co-operative Bank Ltd., Goolar Naka, Mayur Talkies Road, Banda (U.P.) Pin-210001' on the packet apex bandaurban.bank.in. DICGC abbreviates the same entity as 'Banda Urban Co-Op Bank Ltd.'; hyphenation only, same name.",
+   "value": "Banda Urban Co-operative Bank Ltd.",
+   "requested_value": "Banda Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-014a58c9",
+    "verifier_a": "verifiera-1c550507",
+    "verifier_b": "verifierb-f1a634e9",
+    "reviewer": "review-3070520a"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "efdc931665b20bc2b9dd535e722cd1b461bac981d91f31cc05e4e2becdfc0ca5",
+    "verifier-a": "76bc9072aba46ae155cd9680d26078c091797d28cfc6b700a95b0e8f8e2f9962",
+    "verifier-b": "55f5d633a201da3b2af8f7e8eeafb976fc6d7f40d675201f95c9f694dd1c06b3",
+    "review": "50e4575a53710cf69af6139dc4553b3afbe4d8c5f5c05279053bacdc68e4beb3"
+   }
+  },
+  {
+   "at": "2027-01-01T16:07:12.198141+00:00",
+   "bank_id": "banda-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my own fetch of https://bandaurban.bank.in/about shows 'Head office Banda Urban Co-operative Bank Ltd., Goolar Naka, Mayur Talkies Road, Banda (U.P.) Pin-210001' and the site header 'HO Banda (U.P)', and the DICGC list places the bank at Banda, Uttar Pradesh. City and state supported by two sources I inspected.",
+   "value": "Banda, Uttar Pradesh",
+   "requested_value": "Banda, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-014a58c9",
+    "verifier_a": "verifiera-1c550507",
+    "verifier_b": "verifierb-f1a634e9",
+    "reviewer": "review-3070520a"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "efdc931665b20bc2b9dd535e722cd1b461bac981d91f31cc05e4e2becdfc0ca5",
+    "verifier-a": "76bc9072aba46ae155cd9680d26078c091797d28cfc6b700a95b0e8f8e2f9962",
+    "verifier-b": "55f5d633a201da3b2af8f7e8eeafb976fc6d7f40d675201f95c9f694dd1c06b3",
+    "review": "50e4575a53710cf69af6139dc4553b3afbe4d8c5f5c05279053bacdc68e4beb3"
+   }
+  },
+  {
+   "at": "2027-01-01T16:07:12.198141+00:00",
+   "bank_id": "banda-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my fetches show the entity is 'Banda Urban Co-operative Bank Ltd.' with the homepage line 'A bank owned by the people it serves', a Chairman plus CEO structure, and membership language ('No-frills account for members'). Packet category is ucb-o; DICGC lists it among co-operative banks. No government, foreign or corporate parent disclosed on the sources inspected, so the enum value 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-014a58c9",
+    "verifier_a": "verifiera-1c550507",
+    "verifier_b": "verifierb-f1a634e9",
+    "reviewer": "review-3070520a"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "efdc931665b20bc2b9dd535e722cd1b461bac981d91f31cc05e4e2becdfc0ca5",
+    "verifier-a": "76bc9072aba46ae155cd9680d26078c091797d28cfc6b700a95b0e8f8e2f9962",
+    "verifier-b": "55f5d633a201da3b2af8f7e8eeafb976fc6d7f40d675201f95c9f694dd1c06b3",
+    "review": "50e4575a53710cf69af6139dc4553b3afbe4d8c5f5c05279053bacdc68e4beb3"
+   }
+  },
+  {
+   "at": "2027-01-01T16:07:12.198141+00:00",
+   "bank_id": "banda-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok true; my own fetch of https://bandaurban.bank.in/gm-message shows the leadership block 'MR. DINESH KUMAR DIXIT CEO BANDA COOPERATIVE BANK' and the site navigation on every page links 'CEO Message From Mr. Dinesh Kumar Dixit'. The site is current (deposit rates notice 'effective from 10-05-2026'), acceptable for a 365-day field. Noted caveat, not a contradiction: the message body is written as General Manager, so the site uses CEO/GM interchangeably for this office-holder; the Chairman is separately Mr. Sujeet Kumar. Office-holder name only, no personal details.",
+   "value": "Dinesh Kumar Dixit",
+   "requested_value": "Dinesh Kumar Dixit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-014a58c9",
+    "verifier_a": "verifiera-1c550507",
+    "verifier_b": "verifierb-f1a634e9",
+    "reviewer": "review-3070520a"
+   },
+   "bundle": "2027-01-01-160102-batch",
+   "bundle_hashes": {
+    "scout": "efdc931665b20bc2b9dd535e722cd1b461bac981d91f31cc05e4e2becdfc0ca5",
+    "verifier-a": "76bc9072aba46ae155cd9680d26078c091797d28cfc6b700a95b0e8f8e2f9962",
+    "verifier-b": "55f5d633a201da3b2af8f7e8eeafb976fc6d7f40d675201f95c9f694dd1c06b3",
+    "review": "50e4575a53710cf69af6139dc4553b3afbe4d8c5f5c05279053bacdc68e4beb3"
+   }
   }
  ]
 }
