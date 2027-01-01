@@ -71091,6 +71091,150 @@
     "verifier-b": "9e566757c3bc5e3797f580d50b55b3adc118728f6632ef3ce44b8380e6cd5454",
     "review": "869583ef56af5327f081af9f46aeb5aea5bbf500622fa1ed50af5ed697d5b35b"
    }
+  },
+  {
+   "at": "2027-01-01T23:18:05.574806+00:00",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and I fetched https://www.dicgc.org.in/insured-banks myself: the entry 'Dapoli Urban Co-Operative Bank Ltd.,,Ratnagiri,Maharashtra' appears in the List of Insured Banks, matching the packet name and district/state anchors.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4d939a01",
+    "verifier_a": "verifiera-c80ee884",
+    "verifier_b": "verifierb-19f49636",
+    "reviewer": "review-ae9a8481"
+   },
+   "bundle": "2027-01-01-231206-batch",
+   "bundle_hashes": {
+    "scout": "09e900c27bb9acc2d9ed5f454785a0ca45371cd3751c86c7ca0fe2c718192944",
+    "verifier-a": "f35ead4884a6433a5f7516b2c45250d2ba43b8fd42b1c9cdd4ecd106c26d8c1a",
+    "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
+    "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
+   }
+  },
+  {
+   "at": "2027-01-01T23:18:05.574806+00:00",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetch of https://dapoliurban.bank.in/Founders states 'Founded on 29 February 1960' and 'contributed to the establishment of the bank on 29 February 1960', with the site footer/About agreeing on 'since 1960'. 1960 was a leap year so the date is valid; exact-date precision is permitted by the schema.",
+   "value": "1960-02-29",
+   "requested_value": "1960-02-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4d939a01",
+    "verifier_a": "verifiera-c80ee884",
+    "verifier_b": "verifierb-19f49636",
+    "reviewer": "review-ae9a8481"
+   },
+   "bundle": "2027-01-01-231206-batch",
+   "bundle_hashes": {
+    "scout": "09e900c27bb9acc2d9ed5f454785a0ca45371cd3751c86c7ca0fe2c718192944",
+    "verifier-a": "f35ead4884a6433a5f7516b2c45250d2ba43b8fd42b1c9cdd4ecd106c26d8c1a",
+    "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
+    "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
+   }
+  },
+  {
+   "at": "2027-01-01T23:18:05.574806+00:00",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of https://dapoliurban.bank.in/Contact shows 'Head Office Dapoli Urban Co-Op. Bank Ltd., Dapoli Veer Sawarkar Marg, Post Lane, Dapoli, Dist. Ratnagiri, Maharashtra PIN - 415712', and the DICGC listing records Ratnagiri, Maharashtra.",
+   "value": "Dapoli, Maharashtra",
+   "requested_value": "Dapoli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4d939a01",
+    "verifier_a": "verifiera-c80ee884",
+    "verifier_b": "verifierb-19f49636",
+    "reviewer": "review-ae9a8481"
+   },
+   "bundle": "2027-01-01-231206-batch",
+   "bundle_hashes": {
+    "scout": "09e900c27bb9acc2d9ed5f454785a0ca45371cd3751c86c7ca0fe2c718192944",
+    "verifier-a": "f35ead4884a6433a5f7516b2c45250d2ba43b8fd42b1c9cdd4ecd106c26d8c1a",
+    "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
+    "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
+   }
+  },
+  {
+   "at": "2027-01-01T23:18:05.574806+00:00",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetches of the bank's pages (title/header/footer on /Contact, /About, /Board-of-directors) and the DICGC entry 'Dapoli Urban Co-Operative Bank Ltd.,,Ratnagiri,Maharashtra' give this exact spelling; the 'Co-Op.' form appears only in the postal address line.",
+   "value": "Dapoli Urban Co-Operative Bank Ltd.",
+   "requested_value": "Dapoli Urban Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4d939a01",
+    "verifier_a": "verifiera-c80ee884",
+    "verifier_b": "verifierb-19f49636",
+    "reviewer": "review-ae9a8481"
+   },
+   "bundle": "2027-01-01-231206-batch",
+   "bundle_hashes": {
+    "scout": "09e900c27bb9acc2d9ed5f454785a0ca45371cd3751c86c7ca0fe2c718192944",
+    "verifier-a": "f35ead4884a6433a5f7516b2c45250d2ba43b8fd42b1c9cdd4ecd106c26d8c1a",
+    "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
+    "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
+   }
+  },
+  {
+   "at": "2027-01-01T23:18:05.574806+00:00",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my own fetches show 'CEO Shri. Sambhajirao M. Thorat' on https://dapoliurban.bank.in/Board-of-directors and 'Mr. Sambhajirao M. Thorat CEO' on https://dapoliurban.bank.in/Key-Personnel, both live pages dated 2027. Office-holder only; other directors ignored.",
+   "value": "Sambhajirao M. Thorat",
+   "requested_value": "Sambhajirao M. Thorat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4d939a01",
+    "verifier_a": "verifiera-c80ee884",
+    "verifier_b": "verifierb-19f49636",
+    "reviewer": "review-ae9a8481"
+   },
+   "bundle": "2027-01-01-231206-batch",
+   "bundle_hashes": {
+    "scout": "09e900c27bb9acc2d9ed5f454785a0ca45371cd3751c86c7ca0fe2c718192944",
+    "verifier-a": "f35ead4884a6433a5f7516b2c45250d2ba43b8fd42b1c9cdd4ecd106c26d8c1a",
+    "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
+    "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
+   }
+  },
+  {
+   "at": "2027-01-01T23:18:05.574806+00:00",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the bank's own pages and the DICGC listing show the legal form 'Co-Operative Bank Ltd.' and the packet category is a co-operative bank (ucb-o). No government, foreign or joint ownership indicator exists; the enum value 'cooperative' is the correct classification.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-4d939a01",
+    "verifier_a": "verifiera-c80ee884",
+    "verifier_b": "verifierb-19f49636",
+    "reviewer": "review-ae9a8481"
+   },
+   "bundle": "2027-01-01-231206-batch",
+   "bundle_hashes": {
+    "scout": "09e900c27bb9acc2d9ed5f454785a0ca45371cd3751c86c7ca0fe2c718192944",
+    "verifier-a": "f35ead4884a6433a5f7516b2c45250d2ba43b8fd42b1c9cdd4ecd106c26d8c1a",
+    "verifier-b": "6f5f405abf69431a992ad91395b3321be80e4ee8ae18c001ea9302d7d96be30d",
+    "review": "b2a927f4fa4464bb83e33fbd47ad82073940278f17b23ce2d4aa894a5d055092"
+   }
   }
  ]
 }
