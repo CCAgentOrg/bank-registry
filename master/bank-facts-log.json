@@ -67655,6 +67655,154 @@
     "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
     "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
    }
+  },
+  {
+   "at": "2027-01-01T17:21:34.909053+00:00",
+   "bank_id": "becharaji-nagarik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the GLEIF LEI record myself (HTTP 200, golden copy publishDate 2027-01-01): entity.legalName.name = 'THE BECHARAJI NAGARIK SAHAKARI BANK LTD' — identical to the Scout value bar case/article styling. Identity tied: same record's PREVIOUS_LEGAL_NAME is the packet alias 'THE BECHARADI NAGARIK SAH KARI BANK LTD', registeredAs 24AABFT9753E2Z3, office at Market Yard Road, Becharaji, Dist Mehsana 384210. Both verifiers confirmed; no reject.",
+   "value": "The Becharaji Nagarik Sahakari Bank Ltd",
+   "requested_value": "The Becharaji Nagarik Sahakari Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9c5d7bef",
+    "verifier_a": "verifiera-182f9858",
+    "verifier_b": "verifierb-d1544946",
+    "reviewer": "review-a7e21e95"
+   },
+   "bundle": "2027-01-01-171331-batch",
+   "bundle_hashes": {
+    "scout": "43995d9e36d6f489a1f11fe6fbc1968d16f6ec864803a4482de24ac0d75ebb65",
+    "verifier-a": "351f3930ecfba4b42f9cd477f925bfdb5b1a160553c7c64508d7b8cf2f903ca3",
+    "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
+    "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
+   }
+  },
+  {
+   "at": "2027-01-01T17:21:34.909053+00:00",
+   "bank_id": "becharaji-nagarik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of LEI 335800HLU9QOZRAFBV94 shows creationDate '1968-09-23T18:30:00Z', i.e. 24 Sep 1968 IST; the year 1968 is directly supported and year-only is the correct shape given the UTC/IST date boundary. Both verifiers confirmed the same year; no reject.",
+   "value": "1968",
+   "requested_value": "1968",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9c5d7bef",
+    "verifier_a": "verifiera-182f9858",
+    "verifier_b": "verifierb-d1544946",
+    "reviewer": "review-a7e21e95"
+   },
+   "bundle": "2027-01-01-171331-batch",
+   "bundle_hashes": {
+    "scout": "43995d9e36d6f489a1f11fe6fbc1968d16f6ec864803a4482de24ac0d75ebb65",
+    "verifier-a": "351f3930ecfba4b42f9cd477f925bfdb5b1a160553c7c64508d7b8cf2f903ca3",
+    "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
+    "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
+   }
+  },
+  {
+   "at": "2027-01-01T17:21:34.909053+00:00",
+   "bank_id": "becharaji-nagarik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF headquartersAddress fetched by me reads addressLines 'THE BECHARAJI NAGARIK SAHAKARI BANK LTD, MARKET YARD ROAD,' / 'AT - BECHARAJI, DIST - MEHSANA,' region IN-GJ, postalCode 384210; DICGC page fetched by me lists 'Bechraji Nagarik Sahakari Bank Ltd,Bechraji,Gujarat'. Both verifiers confirmed; no reject.",
+   "value": "Becharaji, Mehsana district, Gujarat",
+   "requested_value": "Becharaji, Mehsana district, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9c5d7bef",
+    "verifier_a": "verifiera-182f9858",
+    "verifier_b": "verifierb-d1544946",
+    "reviewer": "review-a7e21e95"
+   },
+   "bundle": "2027-01-01-171331-batch",
+   "bundle_hashes": {
+    "scout": "43995d9e36d6f489a1f11fe6fbc1968d16f6ec864803a4482de24ac0d75ebb65",
+    "verifier-a": "351f3930ecfba4b42f9cd477f925bfdb5b1a160553c7c64508d7b8cf2f903ca3",
+    "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
+    "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
+   }
+  },
+  {
+   "at": "2027-01-01T17:21:34.909053+00:00",
+   "bank_id": "becharaji-nagarik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity and character are settled by sources I inspected: the bank is 'Sahakari Bank Ltd' (co-operative) on DICGC's active insured-banks list and a primary (urban) co-operative per packet category ucb-o; the GLEIF record carries a co-operative legal-form code (FPZK) and no direct/ultimate parent. 'cooperative' is the only fitting enum value. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9c5d7bef",
+    "verifier_a": "verifiera-182f9858",
+    "verifier_b": "verifierb-d1544946",
+    "reviewer": "review-a7e21e95"
+   },
+   "bundle": "2027-01-01-171331-batch",
+   "bundle_hashes": {
+    "scout": "43995d9e36d6f489a1f11fe6fbc1968d16f6ec864803a4482de24ac0d75ebb65",
+    "verifier-a": "351f3930ecfba4b42f9cd477f925bfdb5b1a160553c7c64508d7b8cf2f903ca3",
+    "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
+    "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
+   }
+  },
+  {
+   "at": "2027-01-01T17:21:34.909053+00:00",
+   "bank_id": "becharaji-nagarik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself (HTTP 200): page is headed 'updated as on December 21, 2026', links workbook '21.12.2026-updated-list-of-active-insured-banks.xlsx', and contains the entry 'Bechraji Nagarik Sahakari Bank Ltd,Bechraji,Gujarat' in the active insured-banks list. Both verifiers confirmed; no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9c5d7bef",
+    "verifier_a": "verifiera-182f9858",
+    "verifier_b": "verifierb-d1544946",
+    "reviewer": "review-a7e21e95"
+   },
+   "bundle": "2027-01-01-171331-batch",
+   "bundle_hashes": {
+    "scout": "43995d9e36d6f489a1f11fe6fbc1968d16f6ec864803a4482de24ac0d75ebb65",
+    "verifier-a": "351f3930ecfba4b42f9cd477f925bfdb5b1a160553c7c64508d7b8cf2f903ca3",
+    "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
+    "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
+   }
+  },
+  {
+   "at": "2027-01-01T17:21:34.909053+00:00",
+   "bank_id": "becharaji-nagarik-sahakari-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record fetched by me contains otherNames [{name:'THE BECHARADI NAGARIK SAH KARI BANK LTD', language:'en', type:'PREVIOUS_LEGAL_NAME'}], verbatim, and it matches the packet alias exactly. Both verifiers confirmed; no reject.",
+   "value": [
+    "THE BECHARADI NAGARIK SAH KARI BANK LTD"
+   ],
+   "requested_value": [
+    "THE BECHARADI NAGARIK SAH KARI BANK LTD"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9c5d7bef",
+    "verifier_a": "verifiera-182f9858",
+    "verifier_b": "verifierb-d1544946",
+    "reviewer": "review-a7e21e95"
+   },
+   "bundle": "2027-01-01-171331-batch",
+   "bundle_hashes": {
+    "scout": "43995d9e36d6f489a1f11fe6fbc1968d16f6ec864803a4482de24ac0d75ebb65",
+    "verifier-a": "351f3930ecfba4b42f9cd477f925bfdb5b1a160553c7c64508d7b8cf2f903ca3",
+    "verifier-b": "6b33a61342e1fa598f02a920cd9757ef82f5c9333ec0eb9166ae98e92a63f9e0",
+    "review": "60c7f0124e25851f02f5229615196cd0728b114354338d3643d588545e4f6640"
+   }
   }
  ]
 }
