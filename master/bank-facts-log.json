@@ -59507,6 +59507,150 @@
     "verifier-b": "b8765205aac3536dd3197643c1bf28f562d073554ee7a385bdbe106fa57621a3",
     "review": "4203ad20455bde96a0370fb5a3cdb6da02f0d01f9c3363a64336958ae5ab14fe"
    }
+  },
+  {
+   "at": "2027-01-01T08:29:17.210774+00:00",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched https://bank510.bank.in/about (the packet's apex bank510.bank.in) on 2027-01-01: header/footer carry '510 Army Base Workshop Credit Co-Operative Primary Bank Ltd.' and the page states '510 Army Base Workshop Credit Co-Operative Primary Bank Ltd is registered with DICGC.' DICGC insured-banks page (fetched 2027-01-01) lists '510, Army Base Workshop Cr. Co-Op Prmy. Bank Ltd.,Meerut,Uttar Pradesh' — same Meerut entity. Identity tied by apex, alias and DICGC entry. Both verifiers confirmed.",
+   "value": "510 Army Base Workshop Credit Co-Operative Primary Bank Ltd.",
+   "requested_value": "510 Army Base Workshop Credit Co-Operative Primary Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-411c3dbf",
+    "verifier_a": "verifiera-bbdbaaae",
+    "verifier_b": "verifierb-6361b5e0",
+    "reviewer": "review-9e8f81b5"
+   },
+   "bundle": "2027-01-01-081920-batch",
+   "bundle_hashes": {
+    "scout": "1bfa3e3c4c6694963f2f8e2386f53712796946655f09742629fa39da5ad600df",
+    "verifier-a": "ded23c72a9d670cf5cb2b80ee78a1fee36e192fbd4b083dd1472b1ba74e95e9c",
+    "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
+    "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
+   }
+  },
+  {
+   "at": "2027-01-01T08:29:17.210774+00:00",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched /about shows '📍 Meerut, Uttar Pradesh' and the registered address '434/3 Om Nagar, Khirwa Road, Kanker Khera, Opposite Kendriya Vihar, Meerut Pin 250001', with footer 'Est. 1959 Meerut Cantt'. DICGC list gives the city/state as Meerut, Uttar Pradesh. Both verifiers confirmed.",
+   "value": "Meerut, Uttar Pradesh",
+   "requested_value": "Meerut, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-411c3dbf",
+    "verifier_a": "verifiera-bbdbaaae",
+    "verifier_b": "verifierb-6361b5e0",
+    "reviewer": "review-9e8f81b5"
+   },
+   "bundle": "2027-01-01-081920-batch",
+   "bundle_hashes": {
+    "scout": "1bfa3e3c4c6694963f2f8e2386f53712796946655f09742629fa39da5ad600df",
+    "verifier-a": "ded23c72a9d670cf5cb2b80ee78a1fee36e192fbd4b083dd1472b1ba74e95e9c",
+    "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
+    "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
+   }
+  },
+  {
+   "at": "2027-01-01T08:29:17.210774+00:00",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched /about states 'The union of workers of 510 Army Base Workshop Meerut Cantt established this bank in the form of a society under the UP Co-Operative Society Act and it was established in 1959', plus badges 'Est. 1959', '1959 Established', 'A Journey of 65+ Years'. Footnote: Scout and Verifier A each noted an unfetchable National Cooperative Database snippet suggesting a society registration date of 05 May 1969; cooperatives.gov.in timed out in all three runs, so that lead neither supports nor contradicts 1959 and is carried as a maintenance lead, not a conflict. Both verifiers confirmed 1959 from the bank's own site.",
+   "value": "1959",
+   "requested_value": "1959",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-411c3dbf",
+    "verifier_a": "verifiera-bbdbaaae",
+    "verifier_b": "verifierb-6361b5e0",
+    "reviewer": "review-9e8f81b5"
+   },
+   "bundle": "2027-01-01-081920-batch",
+   "bundle_hashes": {
+    "scout": "1bfa3e3c4c6694963f2f8e2386f53712796946655f09742629fa39da5ad600df",
+    "verifier-a": "ded23c72a9d670cf5cb2b80ee78a1fee36e192fbd4b083dd1472b1ba74e95e9c",
+    "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
+    "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
+   }
+  },
+  {
+   "at": "2027-01-01T08:29:17.210774+00:00",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched /about: 'made the bank started in the form of society under the UP Co-Operative Society Act', 'granted the license by the Reserve Bank of India in 2010'; DICGC lists it as 'Cr. Co-Op Prmy. Bank Ltd.' — a primary co-operative credit bank. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-411c3dbf",
+    "verifier_a": "verifiera-bbdbaaae",
+    "verifier_b": "verifierb-6361b5e0",
+    "reviewer": "review-9e8f81b5"
+   },
+   "bundle": "2027-01-01-081920-batch",
+   "bundle_hashes": {
+    "scout": "1bfa3e3c4c6694963f2f8e2386f53712796946655f09742629fa39da5ad600df",
+    "verifier-a": "ded23c72a9d670cf5cb2b80ee78a1fee36e192fbd4b083dd1472b1ba74e95e9c",
+    "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
+    "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
+   }
+  },
+  {
+   "at": "2027-01-01T08:29:17.210774+00:00",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched /about names the registering statute and state verbatim — 'society under the UP Co-Operative Society Act ... established in 1959' — and the schema asks for the state Registrar of Co-operative Societies or equivalent authority; under the UP Co-operative Societies Act that office is the Registrar of Co-operative Societies, Uttar Pradesh. The office title is statute-derived rather than quoted on the bank's site (both verifiers noted this explicitly). Both verifiers confirmed on the same basis and no source conflicts.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-411c3dbf",
+    "verifier_a": "verifiera-bbdbaaae",
+    "verifier_b": "verifierb-6361b5e0",
+    "reviewer": "review-9e8f81b5"
+   },
+   "bundle": "2027-01-01-081920-batch",
+   "bundle_hashes": {
+    "scout": "1bfa3e3c4c6694963f2f8e2386f53712796946655f09742629fa39da5ad600df",
+    "verifier-a": "ded23c72a9d670cf5cb2b80ee78a1fee36e192fbd4b083dd1472b1ba74e95e9c",
+    "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
+    "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
+   }
+  },
+  {
+   "at": "2027-01-01T08:29:17.210774+00:00",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer-fetched https://www.dicgc.org.in/insured-banks on 2027-01-01 contains the entry '510, Army Base Workshop Cr. Co-Op Prmy. Bank Ltd.,Meerut,Uttar Pradesh' in the insured-banks list (sole '510 Army' match on the page). Bank's own /about states '510 Army Base Workshop Credit Co-Operative Primary Bank Ltd is registered with DICGC', '100% DICGC Insured' and 'DICGC Insured Up to ₹5 Lakhs'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-411c3dbf",
+    "verifier_a": "verifiera-bbdbaaae",
+    "verifier_b": "verifierb-6361b5e0",
+    "reviewer": "review-9e8f81b5"
+   },
+   "bundle": "2027-01-01-081920-batch",
+   "bundle_hashes": {
+    "scout": "1bfa3e3c4c6694963f2f8e2386f53712796946655f09742629fa39da5ad600df",
+    "verifier-a": "ded23c72a9d670cf5cb2b80ee78a1fee36e192fbd4b083dd1472b1ba74e95e9c",
+    "verifier-b": "9bf987112680d791e6d134ab270674eb7857afc0d982ba00e5719eacaef89427",
+    "review": "2b71dc80f9d50ed330bc3ab0a8864f0f7ed9ee8da70d44c77dd36c6d1402a5d8"
+   }
   }
  ]
 }
