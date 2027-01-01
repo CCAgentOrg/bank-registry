@@ -61091,6 +61091,174 @@
     "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
     "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
    }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC insured-banks list myself and read the entry 'Ahmednagar Shahar Sahakari Bank Ltd.,,Ahmednagar,Maharashtra'; the bank's own homepage (Wayback snapshot of shaharbank.bank.in) states 'AHMEDNAGAR SHAHAR SAHAKARI BANK MARYADIT, AHMEDNAGAR is registered with DICGC ... DICGC insures deposit up to Rs. 5 lakh'. Both verifiers confirmed with the same sources; entity tied to the packet apex shaharbank.bank.in and name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I read the bank's History page (Wayback snapshot of shaharbank.bank.in/History.html): bye-laws registration completed 'by January 1971' and 'the opening of the bank could be made on 1st July 1971'. The current official site (new.shaharbank.com) also carries 'Cooperative Bank Since 1971'. Year precision is appropriate since the registration day is not published; both verifiers confirmed.",
+   "value": "1971",
+   "requested_value": "1971",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC listing (fetched directly) gives the bank's place as Ahmednagar, Maharashtra; the official About page at new.shaharbank.com carries 'Sarvaarth, Navipeth, Ahmednagar - 414 001, Maharashtra, India' (Ahilyanagar being the 2024 renamed form used on the Contact page). Both verifiers confirmed.",
+   "value": "Ahmednagar, Maharashtra",
+   "requested_value": "Ahmednagar, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The official homepage (Wayback snapshot of shaharbank.bank.in, which I fetched because the apex timed out/Cloudflare-blocked from this vantage) reads 'AHMEDNAGAR SHAHAR SAHAKARI BANK MARYADIT, AHMEDNAGAR is registered with DICGC', and the packet name matches. DICGC and the site header use the equivalent English short form 'Ahmednagar Shahar Sahakari Bank Ltd.' Both verifiers confirmed the exact string from the same official page.",
+   "value": "Ahmednagar Shahar Sahakari Bank Maryadit",
+   "requested_value": "Ahmednagar Shahar Sahakari Bank Maryadit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official homepage complaint-redressal block (fetched via Wayback snapshot) names 'Mr. Dinesh Kachru Lokhande Chief Executive Officer', and the current site's JS bundle at new.shaharbank.com (fetched directly) lists him as 'Chief Executive Officer' among the office-bearers. Both verifiers confirmed with the same source; office-holder only, no personal details beyond the public office.",
+   "value": "Dinesh Kachru Lokhande",
+   "requested_value": "Dinesh Kachru Lokhande",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "History page (fetched) describes a co-operative bank founded for the city's working and middle classes, and the About page bundle states 'Registered under Maharashtra Co-operative Societies Act, 1960'. The cooperative enum applies to a state-registered urban co-operative bank. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
+  },
+  {
+   "at": "2027-01-01T10:11:54.218397+00:00",
+   "bank_id": "ahmednagar-shahar-sahakari-bank-maryadit",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The official About page states the bank is 'Registered under Maharashtra Co-operative Societies Act, 1960'; the registering authority under that Act is the Maharashtra Commissioner and Registrar of Co-operative Societies. I fetched sahakaryukta.maharashtra.gov.in/1121/Urban-Co-Operative-Banks: it is the office of the Sahakarayukta (Commissioner and Registrar of Co-operative Societies, Maharashtra) urban co-operative banks desk, though it carries no bank-wise list. Both verifiers confirmed on the same basis.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-877dd56e",
+    "verifier_a": "verifiera-3f3b3065",
+    "verifier_b": "verifierb-3ed50b11",
+    "reviewer": "review-60c40fc5"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "fa4341cbcce707292c7d7e87a662ae2d2808cd06633ba521119c89c02096e634",
+    "verifier-a": "7cdde675c2caf76f06fb57cce1abe4d4054f5eea7bef2033ebbe2763e2226792",
+    "verifier-b": "af834bd8d650c5d33c203358c449ad2a0fb69e0c327b742f2dc884ef83417cf9",
+    "review": "1cf5e9f22d9642a7a769136bd623ccb96f482d1e3d0d99e3ff4115f719590610"
+   }
   }
  ]
 }
