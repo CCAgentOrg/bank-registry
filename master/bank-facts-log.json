@@ -54819,6 +54819,202 @@
     "verifier-b": "2a3e32ac7aa869594358f6e4712b8aa287621d125bf2853559de1ef126219050",
     "review": "17f6edb534e857806db9f544f557ae8a552765ec9a86b854382d6c2c8625553d"
    }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched DICGC's List of Insured Banks (updated 21 Dec 2026) and found the entry 'Goa Urban Co-Operative Bank Ltd.,,Panaji,Goa'. Entity matches packet apex goaurban.bank.in and Panaji, Goa.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched gucb.co.in/history.php which states the bank 'started functioning with effect from 9.8.1964 at Panaji' after conversion from Caixa de Prevedencia de Goa. Exact date published, matching YYYY-MM-DD format.",
+   "value": "1964-08-09",
+   "requested_value": "1964-08-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched goaurban.bank.in/history and gucb.co.in/history.php, which state the institution was converted from the earlier institution CAIXA DE PREVEDENCIA DE GOA.",
+   "value": [
+    "CAIXA DE PREVEDENCIA DE GOA"
+   ],
+   "requested_value": [
+    "CAIXA DE PREVEDENCIA DE GOA"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched goaurban.bank.in/ showing contact address 'Dr. Atmaram Borkar Road, Panaji, Goa' and the history page naming 'The Goa Urban Co-operative Bank Limited, Panaji - Goa'.",
+   "value": "Panaji, Goa",
+   "requested_value": "Panaji, Goa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched goaurban.bank.in/history and homepage, which use the registered name 'The Goa Urban Co-operative Bank Limited' (with capitalised variant also present).",
+   "value": "The Goa Urban Co-operative Bank Limited",
+   "requested_value": "The Goa Urban Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched goaurban.bank.in/managementTeam ('Mr. Gopalkrishna Y Nayak Managing Director') and boardOfDirecters ('Shri Gopalkrishna Y Nayak Managing Director'). Current official pages support the value.",
+   "value": "Gopalkrishna Y Nayak",
+   "requested_value": "Gopalkrishna Y Nayak",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched goaurban.bank.in/ and history page describing it as a co-operative bank and 'the oldest Cooperative Institution in India', consistent with packet category ucb-s.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
+  },
+  {
+   "at": "2027-01-01T03:43:54.823966+00:00",
+   "bank_id": "goa-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirmed and Verifier B abstained (not a rejection); I inspected the Wayback snapshot of the official coopgoa.gov.in Audit page (live site refused connection), which states 'All the Cooperative Banks and Societies in Goa are registered under the Goa Cooperative Societies Act 2001' and references the Registrar of Cooperative Societies. Bank identity is tied to Goa by its registered office, name and history.",
+   "value": "Registrar of Co-operative Societies, Goa",
+   "requested_value": "Registrar of Co-operative Societies, Goa",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-7395a9b2",
+    "verifier_a": "verifiera-77b9e31d",
+    "verifier_b": "verifierb-bdbe9d5e",
+    "reviewer": "review-4c2a73bd"
+   },
+   "bundle": "2027-01-01-033145-batch",
+   "bundle_hashes": {
+    "scout": "954dd5e1838121fb104f3e07574d604637e0cea90ca4c255de15e0b2d210e1bc",
+    "verifier-a": "6a226d6116fc2986039de20c00231ae2db3d283a6573f2b5c4389153c4f9ac9a",
+    "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
+    "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
+   }
   }
  ]
 }
