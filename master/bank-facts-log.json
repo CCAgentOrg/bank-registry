@@ -55015,6 +55015,198 @@
     "verifier-b": "c31ecfeff45474df28ac2c6348a9d09d1a67d81446b715cf5069e42abb5d7f4d",
     "review": "2d68ac92d81d574c79afb4fc28c57dceb3a298f889530a2d8c87b931a7f00347"
    }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the DICGC list (header 'updated as on December 21, 2026') and found the distinct row 'Jalgaon Janata Sahakari Bank Ltd.,,Jalgaon,Maharashtra' (separate from Jalgaon District Central Co-Op. Bank Ltd. and Jalgaon Peoples Co-Operative Bank Ltd.); the bank's own site footer carries 'JJSBL Scheduled Bank is registered with DICGC' and the 2025-26 annual report states deposits continue to be protected by DICGC. Identity tied via jjsbl.bank.in .bank.in apex, IFSC JJSB and the site header/phone. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts within the bank's own annual reports. The 2024-25 Directors' Report (legacy Marathi text) says the founder established the bank in 1979, which both verifiers confirmed. However, the bank's latest audited 2025-26 Annual Report (Notes forming part of P&L, OVERVIEW) states verbatim: 'Jalgaon Janata Sahakari Bank Ltd. was incorporated in 1977 and commenced the banking business in the year 1978', and Annexure A gives the society registration 'JGA/BNK/161 dated June 8 1977' (RBI licence ACD.MH-116-P dated November 3, 1978), with the 2025-26 report being the 48th AGM. The exact registration date 1977-06-08 is published, so the schema's YYYY-MM-DD convention may also apply. Scout's 1979 is not reliably supported against the incorporation statement; held for a human to decide between 1977-06-08, 1978 or the narrative 1979 founding year.",
+   "value": null,
+   "requested_value": "1979",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the bank's Customer Help page: 'Jalgaon Janata Sahakari Bank Ltd. Head Office 'Seva', 117/119, Navi Peth Jalgaon - 425001, Maharashtra', and the 2025-26 Annual Report Annexure A gives the registered office at 'Seva' 117/119 Navi Peth Jalgaon - 425001. Both verifiers confirmed.",
+   "value": "Jalgaon, Maharashtra",
+   "requested_value": "Jalgaon, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "2025-26 Annual Report Annexure A: 'Name of the Bank : Jalgaon Janata Sahakari Bank Ltd. Jalgaon (Scheduled Bank)'; fetched site pages carry header 'JALGAON JANATA SAHAKARI BANK LTD., JALGAON (Scheduled Bank)', matching the packet alias and apex registrant. Both verifiers confirmed.",
+   "value": "Jalgaon Janata Sahakari Bank Ltd.",
+   "requested_value": "Jalgaon Janata Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the board-of-directors page: 'Management Team Shri. S.J.Nagmoti M.Com., G.D.C.& A., C.A.I.I.B. Chief Executive Officer'; the 2025-26 Annual Report lists 'Shri. Sanjay Jagannath Nagmoti ... Chief Executive Officer' and signs as S.J. Nagmoti, CEO. Office-holder only. Both verifiers confirmed.",
+   "value": "S. J. Nagmoti",
+   "requested_value": "S. J. Nagmoti",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's 2025-26 Annual Report notes state the Bank is registered under the Maharashtra Co-operative Societies Act 1960 and accounts are prepared under the Maharashtra State Co-operative Societies Act 1960; it is a scheduled urban co-operative bank (packet ucb-s, DICGC list). No evidence of government, private-shareholding or foreign control. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The 2025-26 Annual Report states the Bank is registered under the Maharashtra Co-operative Societies Act 1960 and refers to 'The Registrar and Commissioner of Co-operative Societies Maharashtra State Pune'; Annexure A gives the JGA/BNK/161 registration. Both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
+  },
+  {
+   "at": "2027-01-01T04:15:22.310652+00:00",
+   "bank_id": "jalgaon-janata-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer extracted the 2025-26 Annual Report text directly (pdftotext) and confirmed Annexure A: '3. Registration & No. & Date: JGA/BNK/161 dated June 8 1977'. This is the society registration number; the separate RBI licence ACD.MH-116-P dated 03.11.1978 is correctly not used. Both verifiers confirmed.",
+   "value": "JGA/BNK/161",
+   "requested_value": "JGA/BNK/161",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-46484f8f",
+    "verifier_a": "verifiera-c40259db",
+    "verifier_b": "verifierb-1b85126c",
+    "reviewer": "review-9148089d"
+   },
+   "bundle": "2027-01-01-040102-batch",
+   "bundle_hashes": {
+    "scout": "e80cfc3c06e353243495853ccb4d53824e5eadf9d182f479b0a561bda3ba1ccc",
+    "verifier-a": "77fc0966999490bd763292c70db48e162bf869565e40841184117aef876fccd6",
+    "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
+    "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
+   }
   }
  ]
 }
