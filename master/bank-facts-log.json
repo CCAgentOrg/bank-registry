@@ -52623,6 +52623,126 @@
     "verifier-b": "8d2019a8a8bbc6347f3ff16c3ff19e4024ec1952708395f760925d7e24542f39",
     "review": "bd9e3e3d37b18de27b2ed91784b733291074d05db6898332c37e1aabe5b42ec3"
    }
+  },
+  {
+   "at": "2027-01-01T02:08:32.540708+00:00",
+   "bank_id": "zila-sahakari-bank-mau",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by apex dcbmau.bank.in and Mau, UP. Both verifiers confirmed and I fetched https://www.dicgc.org.in/insured-banks myself: header states the list was updated as on December 21, 2026 and the active list contains '<li>Zila Sahkari Bank Ltd., Mau</li>'. The urban co-op bank at Maunath Bhanjan in the same list is a different bank and was excluded.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-766f8fa4",
+    "verifier_a": "verifiera-acde9a36",
+    "verifier_b": "verifierb-7b154a72",
+    "reviewer": "review-102d8367"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "7c4fa9f3a7446d283ee23a275e987a3b1970d75e63d3dca74dea8122272ce779",
+    "verifier-a": "d27f604295d602e3680341b4f6ce2b576a81f8b3d22d675c47d6d170fedff6fb",
+    "verifier-b": "9a0c4ae9ccaa19b098c3812680e66e30159316afa13a5b1aebeb264d82ddbf93",
+    "review": "e98b723b0217be9975dfe8960866fcc9c7f9aeb5d3e8a7a45838c8dbdd2ee5ad"
+   }
+  },
+  {
+   "at": "2027-01-01T02:08:32.540708+00:00",
+   "bank_id": "zila-sahakari-bank-mau",
+   "field": "legal_name",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Spelling conflict and a hard verifier reject. Verifier A rejects the exact Scout value 'Zila Sahakari Bank Ltd., Mau' because the DICGC page prints 'Zila Sahkari Bank Ltd., Mau' and the bank's own site title is 'Zila Sahkari Bank Ltd. Mau' (Sahkari, not Sahakari); my own fetch of https://www.dicgc.org.in/insured-banks shows only the 'Sahkari' spelling. Verifier B confirmed the Scout value with a quote that does not appear on the pages. Fresh bundle needed to settle the registered-name spelling (RBI release uses 'Jila Sahakari Bank Limited, Mau, Uttar Pradesh').",
+   "value": null,
+   "requested_value": "Zila Sahakari Bank Ltd., Mau",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-766f8fa4",
+    "verifier_a": "verifiera-acde9a36",
+    "verifier_b": "verifierb-7b154a72",
+    "reviewer": "review-102d8367"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "7c4fa9f3a7446d283ee23a275e987a3b1970d75e63d3dca74dea8122272ce779",
+    "verifier-a": "d27f604295d602e3680341b4f6ce2b576a81f8b3d22d675c47d6d170fedff6fb",
+    "verifier-b": "9a0c4ae9ccaa19b098c3812680e66e30159316afa13a5b1aebeb264d82ddbf93",
+    "review": "e98b723b0217be9975dfe8960866fcc9c7f9aeb5d3e8a7a45838c8dbdd2ee5ad"
+   }
+  },
+  {
+   "at": "2027-01-01T02:08:32.540708+00:00",
+   "bank_id": "zila-sahakari-bank-mau",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://dcbmau.bank.in/: 'The Bank Head Office is located in District Mau.', 'District Co-Opreative Bank Ltd. Mau, is stabilise in Uttar Pradesh', and footer address '204 Dev Complex Bhiti Near Jeevan Ram Inter College District Co-Operative Bank Ltd. Mau' (IFSC UPCB00ZSMAU / ICIC00ZSMAU, RBI Licence RPCD 05/2012). 'Maunath Bhanjan' is not printed on the page but is the standard alternate name of Mau town/district; core city and state are directly supported.",
+   "value": "Mau (Maunath Bhanjan), Uttar Pradesh",
+   "requested_value": "Mau (Maunath Bhanjan), Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-766f8fa4",
+    "verifier_a": "verifiera-acde9a36",
+    "verifier_b": "verifierb-7b154a72",
+    "reviewer": "review-102d8367"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "7c4fa9f3a7446d283ee23a275e987a3b1970d75e63d3dca74dea8122272ce779",
+    "verifier-a": "d27f604295d602e3680341b4f6ce2b576a81f8b3d22d675c47d6d170fedff6fb",
+    "verifier-b": "9a0c4ae9ccaa19b098c3812680e66e30159316afa13a5b1aebeb264d82ddbf93",
+    "review": "e98b723b0217be9975dfe8960866fcc9c7f9aeb5d3e8a7a45838c8dbdd2ee5ad"
+   }
+  },
+  {
+   "at": "2027-01-01T02:08:32.540708+00:00",
+   "bank_id": "zila-sahakari-bank-mau",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my fetch of https://dcbmau.bank.in/ shows 'register as Zila Sahkari Bank Ltd. Mau as co-operative society act 1965'; packet category is dccb and DICGC lists it among co-operative banks. The template wording is shared with another site, but the co-operative character is corroborated by the name and DICGC listing.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-766f8fa4",
+    "verifier_a": "verifiera-acde9a36",
+    "verifier_b": "verifierb-7b154a72",
+    "reviewer": "review-102d8367"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "7c4fa9f3a7446d283ee23a275e987a3b1970d75e63d3dca74dea8122272ce779",
+    "verifier-a": "d27f604295d602e3680341b4f6ce2b576a81f8b3d22d675c47d6d170fedff6fb",
+    "verifier-b": "9a0c4ae9ccaa19b098c3812680e66e30159316afa13a5b1aebeb264d82ddbf93",
+    "review": "e98b723b0217be9975dfe8960866fcc9c7f9aeb5d3e8a7a45838c8dbdd2ee5ad"
+   }
+  },
+  {
+   "at": "2027-01-01T02:08:32.540708+00:00",
+   "bank_id": "zila-sahakari-bank-mau",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed, and the fetched homepage states registration as a co-operative society under the co-operative societies act 1965 in Uttar Pradesh; for a UP district central co-operative bank the statutory registering authority is the state Registrar of Co-operative Societies, Uttar Pradesh. Verifier A also cites the UP Commissioner & Registrar of Co-operative Societies asset report listing the Mau DCB society as active.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-766f8fa4",
+    "verifier_a": "verifiera-acde9a36",
+    "verifier_b": "verifierb-7b154a72",
+    "reviewer": "review-102d8367"
+   },
+   "bundle": "2027-01-01-020102-batch",
+   "bundle_hashes": {
+    "scout": "7c4fa9f3a7446d283ee23a275e987a3b1970d75e63d3dca74dea8122272ce779",
+    "verifier-a": "d27f604295d602e3680341b4f6ce2b576a81f8b3d22d675c47d6d170fedff6fb",
+    "verifier-b": "9a0c4ae9ccaa19b098c3812680e66e30159316afa13a5b1aebeb264d82ddbf93",
+    "review": "e98b723b0217be9975dfe8960866fcc9c7f9aeb5d3e8a7a45838c8dbdd2ee5ad"
+   }
   }
  ]
 }
