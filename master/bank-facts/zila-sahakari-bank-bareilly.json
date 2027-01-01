@@ -1,0 +1,306 @@
+{
+ "schema": 1,
+ "id": "zila-sahakari-bank-bareilly",
+ "updated_at": "2027-01-01T00:17:42.304340+00:00",
+ "facts": {
+  "dicgc_insured": {
+   "value": true,
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2028-01-01",
+   "sources": [
+    {
+     "url": "https://www.dicgc.org.in/insured-banks",
+     "publisher": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+     "title": "List of Insured Banks | DICGC",
+     "published_at": "2026-12-21",
+     "accessed_at": "2027-01-01",
+     "quote": "List has been updated as on December 21, 2026 ... Zila Sahakari Bank Ltd., (Bareilly),",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  },
+  "established": {
+   "value": "1966-01-13",
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2028-12-31",
+   "sources": [
+    {
+     "url": "https://zsbbly.bank.in/about.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Vision, Mission",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "The bank was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966, after which the Reserve Bank of India granted license number R to the bank.",
+     "snapshot": ""
+    },
+    {
+     "url": "https://zsbbly.bank.in/branches%26atms.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Branches & ATMs",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "Head Office Branch Code : 0001 Address : Opposite Madhuban Talkies, Shajahanpur Road, Bareilly 243005 ... Established / Open Date : January 13, 1966",
+     "snapshot": ""
+    },
+    {
+     "url": "https://api.gleif.org/api/v1/lei-records/335800SIF44G5AU2JP77",
+     "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+     "title": "LEI record 335800SIF44G5AU2JP77",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "\"legalName\":{\"name\":\"ZILA SAHKARI BANK LIMITED BAREILLY\" ... \"creationDate\":\"1966-01-13T00:00:00Z\"",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  },
+  "headquarters": {
+   "value": "Bareilly, Uttar Pradesh",
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2028-12-31",
+   "sources": [
+    {
+     "url": "https://zsbbly.bank.in/branches%26atms.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Branches & ATMs",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "Head Office Branch Code : 0001 Address : Opposite Madhuban Talkies, Shajahanpur Road, Bareilly 243005",
+     "snapshot": ""
+    },
+    {
+     "url": "https://api.gleif.org/api/v1/lei-records/335800SIF44G5AU2JP77",
+     "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+     "title": "LEI record 335800SIF44G5AU2JP77",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "\"legalAddress\":{...\"city\":\"BAREILLY\",\"region\":\"IN-UP\",\"country\":\"IN\",\"postalCode\":\"243005\"}",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  },
+  "legal_name": {
+   "value": "Zila Sahakari Bank Limited Bareilly",
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2028-12-31",
+   "sources": [
+    {
+     "url": "https://api.gleif.org/api/v1/lei-records/335800SIF44G5AU2JP77",
+     "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+     "title": "LEI record 335800SIF44G5AU2JP77",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "\"legalName\":{\"name\":\"ZILA SAHKARI BANK LIMITED BAREILLY\",\"language\":\"en\"}",
+     "snapshot": ""
+    },
+    {
+     "url": "https://zsbbly.bank.in/about.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Vision, Mission",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "Zila Sahkari Bank Ltd., Bareilly",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  },
+  "ownership": {
+   "value": "cooperative",
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2028-12-31",
+   "sources": [
+    {
+     "url": "https://zsbbly.bank.in/about.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Vision, Mission",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "The bank was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966, after which the Reserve Bank of India granted license number R to the bank.",
+     "snapshot": ""
+    },
+    {
+     "url": "https://zsbbly.bank.in/board.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - The Board",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "BOARD OF DIRECTORS ... Shri Brajesh Singh Parihar Assistant Commissioner and Assistant Registrar Cooperative - District Bareilly",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  },
+  "registration_authority": {
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2031-12-31",
+   "sources": [
+    {
+     "url": "https://zsbbly.bank.in/board.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - The Board",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "Shri Brajesh Singh Parihar Assistant Commissioner and Assistant Registrar Cooperative - District Bareilly",
+     "snapshot": ""
+    },
+    {
+     "url": "https://zsbbly.bank.in/about.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Vision, Mission",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "The bank was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  },
+  "registration_number": {
+   "value": "1954",
+   "basis": "independently-confirmed",
+   "as_of": "2027-01-01",
+   "reviewed_at": "2027-01-01",
+   "review_after": "2031-12-31",
+   "sources": [
+    {
+     "url": "https://zsbbly.bank.in/about.php",
+     "publisher": "Zila Sahkari Bank Ltd., Bareilly",
+     "title": "ZSBL Bareilly - Vision, Mission",
+     "published_at": "",
+     "accessed_at": "2027-01-01",
+     "quote": "The bank was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966",
+     "snapshot": ""
+    }
+   ],
+   "review": {
+    "bundle": "2027-01-01-000745-batch",
+    "runs": {
+     "scout": "scout-b14ed7fb",
+     "verifier_a": "verifiera-f75380b3",
+     "verifier_b": "verifierb-0254e132",
+     "reviewer": "review-35e9a644"
+    },
+    "confirmations": 3,
+    "bundle_hashes": {
+     "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+     "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+     "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+     "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+    }
+   },
+   "revision": 1
+  }
+ }
+}

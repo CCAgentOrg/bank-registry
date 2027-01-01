@@ -50525,6 +50525,198 @@
     "verifier-b": "a942a85ca428570f67bf1eb0a03aa5044b218d85b16ee4465d6c83451a1a48cd",
     "review": "0d5b23c1b9d8437481c37237bf4556a0b1ae8aa9211573a12d979f989ee2f6f4"
    }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself (page header 'This List has been updated as on December 21, 2026'): the active insured-banks A-Z list, section 'Z', contains 'Zila Sahakari Bank Ltd., (Bareilly),' while every 'De-Registered' occurrence on the page sits far earlier in the nav/section header, not in the entry. Both verifiers independently confirmed the same boolean. Identity tied via packet apex zsbbly.bank.in, IFSC ZIBX and alias 'ZILA SAHKARI BANK LIMITED BAREILLY'.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched all three cited sources: https://zsbbly.bank.in/about.php states 'The bank was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966'; https://zsbbly.bank.in/branches%26atms.php gives the Head Office (Branch Code 0001, Shajahanpur Road, Bareilly 243005) 'Established / Open Date : January 13, 1966'; and the GLEIF API record 335800SIF44G5AU2JP77 carries entity \"creationDate\":\"1966-01-13T00:00:00Z\" (golden copy published 2026-12-31). Both verifiers confirmed the same date independently.",
+   "value": "1966-01-13",
+   "requested_value": "1966-01-13",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://zsbbly.bank.in/branches%26atms.php: 'Bank is operating with 1 Head Office ... Head Office Branch Code : 0001 Address : Opposite Madhuban Talkies, Shajahanpur Road, Bareilly 243005'; the GLEIF record's legalAddress is city BAREILLY, region IN-UP, country IN, postalCode 243005. City + state shape supported directly. Both verifiers independently confirmed.",
+   "value": "Bareilly, Uttar Pradesh",
+   "requested_value": "Bareilly, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record fetched directly: entity legalName \"ZILA SAHKARI BANK LIMITED BAREILLY\", otherNames []. The bank's own site header renders it 'Zila Sahkari Bank Ltd., Bareilly' and DICGC lists 'Zila Sahakari Bank Ltd., (Bareilly),' — the same entity with Sahkari/Sahakari spelling variation; the value matches the packet alias. Both verifiers independently confirmed.",
+   "value": "Zila Sahakari Bank Limited Bareilly",
+   "requested_value": "Zila Sahakari Bank Limited Bareilly",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Currency conflict on a live office-holder field, flagged by both verifiers. The packet apex (current, migrated site) names Shrish Verma — https://zsbbly.bank.in/bo.php lists 'Shri Shrish Verma  CEO' and https://zsbbly.bank.in/pageceo.php signs 'Shrish Verma  Secretary/Chief Executive Officer'. But the bank's legacy domain zsblbareilly.com is still live and its subpages, fetched by me on 2027-01-01, name a different office-holder: https://zsblbareilly.com/bo.php 'Shri Bharat Bhushan Secretary, CEO' and https://zsblbareilly.com/pageceo.php 'Bharat Bhushan Secretary/Chief Executive Officer' (identical board/staff lists otherwise). Neither site publishes an update date; the legacy root only announces migration to zsbbly.bank.in. One bounded web check found no independent recent confirmation of either name. The supersession argument favours the .bank.in value but the conflict cannot be resolved from dated evidence, so it goes to a human.",
+   "value": null,
+   "requested_value": "Shrish Verma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://zsbbly.bank.in/about.php ('registered under the Cooperative Society Act 1904 with registration number 1954 ... the RBI granted a licence', 'jurisdiction is limited to Bareilly district', 142 PACS financed) and https://zsbbly.bank.in/board.php (elected Chairman/Vice-Chairman/Directors plus 'Shri Brajesh Singh Parihar  Assistant Commissioner and Assistant Registrar Cooperative - District Bareilly'). A district central co-operative bank is a co-operative society; enum value 'cooperative' is correct and matches packet category dccb. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "No fetched page names the authority verbatim, so I checked the supporting facts myself: https://zsbbly.bank.in/about.php states the bank 'was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966' and https://zsbbly.bank.in/board.php seats 'Shri Brajesh Singh Parihar  Assistant Commissioner and Assistant Registrar Cooperative - District Bareilly' on the board. Registration under the Co-operative Societies Act of 1904 in Bareilly district, with the UP Assistant Registrar Co-operative on the board, supports the state Registrar of Co-operative Societies, Uttar Pradesh as the registering authority as a normalisation of those on-page facts; no source contradicts it. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
+  },
+  {
+   "at": "2027-01-01T00:17:42.304340+00:00",
+   "bank_id": "zila-sahakari-bank-bareilly",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://zsbbly.bank.in/about.php verbatim: 'The bank was registered under the Cooperative Society Act 1904 with registration number 1954 dated 13 January 1966'. Both verifiers independently confirmed on the same page.",
+   "value": "1954",
+   "requested_value": "1954",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b14ed7fb",
+    "verifier_a": "verifiera-f75380b3",
+    "verifier_b": "verifierb-0254e132",
+    "reviewer": "review-35e9a644"
+   },
+   "bundle": "2027-01-01-000745-batch",
+   "bundle_hashes": {
+    "scout": "2d683c48c9804bf5d1b7f621bd336c4c12fe8925dec97be1c33e69877aa4704e",
+    "verifier-a": "8194d9fa2b235b7ab0bfaec0607aff233406bb3fdeb72bdcf0c9cf7ed505f0c9",
+    "verifier-b": "d92cf142b7a265f18594c955c890dd61496287d36b09956d87cfc8bb4421d1a6",
+    "review": "05ddf17d0cd64928ad7ebfc89161ea4b086bcf7336f4832a47557a7c795f81d8"
+   }
   }
  ]
 }
