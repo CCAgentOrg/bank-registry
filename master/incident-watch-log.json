@@ -483,6 +483,68 @@
     }
    ],
    "notes": "Intraday outage watch 1031 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-01 10:31Z: 13 bank-matched leads across DCB, ICICI, Bandhan plus one matcher-missed Hindi lead (Smriti Nagrik Sahakari Bank, Mandsaur). DCB/ICICI/Bandhan items restate already-filed ledger entries with no new cyber evidence; the Mandsaur server-hack lead is filed under-verification after two regional outlets' published items were located but the primary article text could not be fetched directly (Google News redirect blocked, web search degraded)."
+  },
+  {
+   "run_at": "2027-01-01T13:35:41+00:00",
+   "as_of": "2027-01-01",
+   "batch_sha256": "0f300bc9f24e83466b4f7529b1a32a2b6c1d95369f0bcc59c110b706c2f215cd",
+   "added": [],
+   "updated": [
+    {
+     "id": "bom-disclosure-2026-12-19",
+     "fields": [
+      "claim",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash/article71879852.ece"
+     ],
+     "reason": "New development on 1 Jan 2027: Pune cyber police told press that an arrested accused shared bank account details with Chinese nationals over Telegram for USDT cryptocurrency converted via hawala; direct fetch of The Hindu (PTI) article verified the figures and quotes. Same incident, no status change."
+    },
+    {
+     "id": "saraswat-cyber-outage-2026-12-27",
+     "fields": [
+      "claim",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.newsband.in/article_detail/suspected-ai-cyberattack-rs-6-lakh-stolen",
+      "https://www.hindustantimes.com/cities/mumbai-news/saraswat-bank-shuts-digital-channels-after-suspected-breach-101798398436943.html"
+     ],
+     "reason": "New published detail on 31 Dec 2026 / 1 Jan 2027: amount and mechanism of the theft from the bank's own General Ledger account, DAKSH/NCRP reporting dates and the registered Navi Mumbai cyber police case under the BNS and IT Act; both local and national press pages fetched directly. No status change."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "Bank of Maharashtra salary accounts show zero balance causing panic amid cyber fraud probe (India Today, The Week, Business Standard, Livemint, News9)",
+     "reason": "Bank publicly attributed the 1 Jan zero-balance display to an extended end-of-day process on 31 Dec and a balance-update lag, said its systems were secure and functioning normally and asked customers not to believe rumours; press clearly labelled bank officials' technical-glitch explanation and no cyber claim was made. Bank-declared technical/mechanical glitch with no cyber nexus (SBI 28-29 Dec precedent), so dropped rather than filed."
+    },
+    {
+     "title": "ICICI Bank restores iMobile, internet banking after outage / ICICI Bank goes offline for 20 hours (Tech Observer, Times of India, India Today, Rediff, Dainik Bhaskar)",
+     "reason": "Same 31 Dec 2026 outage already in the ledger as icici-imobile-outage-2026-12-31; restoration was already recorded from the bank's own X update and press. 1 Jan coverage adds no new published evidence and no status change is warranted."
+    },
+    {
+     "title": "DCB Bank flags cyber incident / shares fall nearly 2% (The Avenue Mail, varindia, Moneycontrol, TradingView)",
+     "reason": "Coverage of the same 31 Dec 2026 exchange-filed cyber security incident already in the ledger (dcb-cyber-security-incident-2026-12-31, bank-confirmed); only share-price reaction, no new development."
+    },
+    {
+     "title": "Bandhan Bank Rs 8.13 crore stolen in 24 transactions without OTP (Hans India, NDTV, Indiablooms)",
+     "reason": "Same event already recorded as bandhan-bank-unauthorised-transfers-2026-12-30 / bandhan-bank-cyber-incident-2026-12-28; 1 Jan items are repeat coverage with no new development."
+    },
+    {
+     "title": "Smriti Nagrik Sahakari Bank server hacked, about Rs 75 lakh across 36 accounts (Deshbandhu MP)",
+     "reason": "Already filed earlier today as smriti-nagrik-sahakari-server-hack-2027-01-01 (under-verification, L4); this is the same RSS lead with no new evidence or development."
+    },
+    {
+     "title": "RBI's new rules effective January 1: Banks to compensate small cyber fraud losses / UPI updates explainers (The Tribune, Business Standard, Times of India, Jagran Josh)",
+     "reason": "Policy explainers on RBI cyber-fraud compensation and UPI rules, not a bank outage or bank incident; the Bank of India match was a false positive on 'bank of india' in a UPI explainer."
+    }
+   ],
+   "notes": "Intraday outage watch 1332 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-01 13:32Z: 2 ledger updates (Bank of Maharashtra probe's Chinese/Telegram/USDT link; Saraswat Bank GL-account theft and FIR details) after direct-fetch verification; remaining packet items were duplicates of recent entries or non-cyber explainers."
   }
  ]
 }
