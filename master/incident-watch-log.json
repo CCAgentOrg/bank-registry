@@ -545,6 +545,60 @@
     }
    ],
    "notes": "Intraday outage watch 1332 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-01 13:32Z: 2 ledger updates (Bank of Maharashtra probe's Chinese/Telegram/USDT link; Saraswat Bank GL-account theft and FIR details) after direct-fetch verification; remaining packet items were duplicates of recent entries or non-cyber explainers."
+  },
+  {
+   "run_at": "2027-01-01T16:35:25+00:00",
+   "as_of": "2027-01-01",
+   "batch_sha256": "a2b49e5a47be84b23942fefce9c67e0e2aa7427cc7af0bfdb35d57d1c8c4fb3e",
+   "added": [],
+   "updated": [
+    {
+     "id": "sbi-darkweb-2026-10-16",
+     "fields": [
+      "claim",
+      "date_label",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.indiatoday.in/india/story/sbi-data-breach-maharashtra-cyber-arrests-second-suspect-anuj-dubey-3073370-2027-01-01",
+      "https://www.ndtvprofit.com/india/sbi-data-breach-maharashtra-cyber-police-arrests-20-year-old-student-telegram-link-under-probe-12538990"
+     ],
+     "reason": "Genuine new development on the existing SBI customer-data theft entry: on 1 Jan 2027 Maharashtra Cyber announced a second arrest (20-year-old polytechnic student detained at Gadarwara, Madhya Pradesh, alleged to have received and circulated the stolen SBI records, linked by press to a Telegram group 'Scam Privately', phone and SIM seized, case C.R. No. 98/2026 at the Nodal Cyber Police Station, Mumbai); India Today article verified by direct fetch, NDTV Profit carried the same police account same day. No status change."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "Bank of Maharashtra salary accounts show zero balance amid cyber fraud probe (India Today, New Indian Express, NDTV, Business Standard, FPJ, Deccan Chronicle, 1 Jan 2027)",
+     "reason": "Bank publicly attributed the displayed zero balances and delayed start of operations on 1 Jan 2027 to an extended end-of-day process on 31 Dec 2026, said its systems were secure and functioning normally with no security or integrity issue, and the Mantralaya branch manager described a server/technical glitch that was restored by afternoon; employees' speculation of a cyberattack is not a published claim and no security error screen or breach claim exists. Bank-declared technical glitch with no cyber nexus — dropped per the SBI 28-29 Dec precedent."
+    },
+    {
+     "title": "ICICI Bank restores iMobile, internet banking after outage / 'goes offline for 20 hours' (Tech Observer, TOI, India Today, Rediff, Dainik Bhaskar, KarloBag, 1 Jan 2027)",
+     "reason": "Restoration of services was already recorded in the ledger entry icici-imobile-outage-2026-12-31 (bank X update that retail and corporate net banking were fully functional, ~22:49 IST 31 Dec); no new published development or new evidence."
+    },
+    {
+     "title": "DCB Bank shares fall nearly 2% after cyber security incident; lender says customer accounts unaffected (Moneycontrol, TradingView, varindia, The Avenue Mail, 1 Jan 2027)",
+     "reason": "Repeat coverage of the 31 Dec 2026 exchange filing already filed as dcb-cyber-security-incident-2026-12-31; share-price reaction adds no new incident detail or new development."
+    },
+    {
+     "title": "Bandhan Bank cyber fraud: Rs 8.13 crore in 24 transfers without OTP (The Hans India, Indiablooms, 1 Jan 2027)",
+     "reason": "Repeat coverage of the 30 Dec 2026 police complaint already recorded in bandhan-bank-unauthorised-transfers-2026-12-30; no new published development."
+    },
+    {
+     "title": "Bank of Maharashtra Rs 92.54 crore cyber fraud: foreign/Chinese links, Telegram, crypto trail (OpIndia, WION, The Pioneer, India Today, The Week, 1 Jan 2027)",
+     "reason": "Case is already recorded and updated on 1 Jan 2027 in bom-disclosure-2026-10-19 entry (bom-disclosure-2026-12-19), which already carries the Chinese-national/Telegram and USDT-hawala detail from the same day's police briefing; this packet's items repeat it."
+    },
+    {
+     "title": "Saraswat Bank computer system hacked, Rs 6 lakh transferred from Vashi branch GL account (Navbharat Live, Free Press Journal, Times of India, naveshahar, 1 Jan 2027)",
+     "reason": "Repeat coverage of the 24 Dec 2026 breach already recorded in saraswat-cyber-outage-2026-12-27 (suspected ARTEX/agentic-AI tool, Rs 6,00,003 from the general ledger account, DAKSH/NCCRP reports, Navi Mumbai cyber police case); the only additions are recovery follow-ups on beneficiary banks that do not change the entry."
+    },
+    {
+     "title": "RBI/RBI-rule explainers and generic items (Jagran Josh 'RBI UPI Updates 2027' matched to Bank of India, Livemint, The Tribune, Business Standard refund guide, TOI finance changes, Gizmo Times phishing-tips, Facebook BBC Hindi video)",
+     "reason": "Generic advisory/explainer and consumer-tips pieces with no bank-specific outage or incident; the Bank of India match is a false positive."
+    }
+   ],
+   "notes": "Intraday outage watch 1634 UTC (jarvislabs/deepseek-v4.1-flash-1214). 1 Jan 2027 intraday sweep: 22 bank-matched items across 6 banks plus one missed Hindi co-op lead. Verified the BoM zero-balance episode (bank attributes it to an extended 31 Dec EOD process and a server glitch, systems secure, no cyber claim — dropped as a bank-declared technical glitch) and the second arrest in the SBI customer-data theft probe (1 Jan, Gadarwara MP; verified via direct fetch of India Today) — filed as an update to sbi-darkweb-2026-10-16. All ICICI, DCB, Bandhan, BoM-fraud-probe and Saraswat items were repeat coverage of entries already in the ledger."
   }
  ]
 }
