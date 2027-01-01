@@ -52043,6 +52043,178 @@
     "verifier-b": "c04101543a74cd74102b03c5f6afe0b2af95098438a2cce1b7ba6e37d72568f0",
     "review": "caca43dd657e26a7b6372e1631af51e34a461ef2a8eb20e65098f4587d18dc4e"
    }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex dccbazamgarh.bank.in (site shows IFSC UPCB00ZSBLA and RBI Licence DCBS.LK.50(DCCB)/2016). I fetched https://www.dicgc.org.in/insured-banks directly and found the entry 'Zila Sahakari Bank Ltd., (Azamgarh)' in the alphabetical Z list of insured banks. Both verifiers independently confirmed the same value; no rejects.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbazamgarh.bank.in/about.php?id=29 myself: 'On 19 February 1920, the District Co-operative Bank Ltd., Azamgarh was established in Azamgarh District', with the 1945 Silver Jubilee (25 years) consistent, and the RBI licence paragraph naming the same institution. Both verifiers confirmed; no rejects.",
+   "value": "1920-02-19",
+   "requested_value": "1920-02-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own history page (fetched by me) states the 1920 institution was the 'District Co-operative Bank Ltd., Azamgarh', while the site header/footer and GLEIF legal name read 'Zila Sahakari Bank ... Azamgarh'; the same page uses the variant 'Azamgarh District Co-operative Bank Ltd., Azamgarh'. Both verifiers confirmed the alias; no rejects.",
+   "value": [
+    "District Co-operative Bank Ltd., Azamgarh"
+   ],
+   "requested_value": [
+    "District Co-operative Bank Ltd., Azamgarh"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbazamgarh.bank.in/contact.php and the site-wide footer: 'Head Office: NAGAR PALIKA CAMPUS, CIVIL LINES, AZAMGARH PIN CODE 276001 UTTAR PRADESH'. GLEIF LEI 98450072C8768DECCD20 fetched directly gives headquartersAddress Civil Lines, Azamgarh, IN-UP, 276001. Both verifiers confirmed; no rejects.",
+   "value": "Azamgarh, Uttar Pradesh",
+   "requested_value": "Azamgarh, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record 98450072C8768DECCD20 fetched by me returns legalName 'ZILA SAHKARI BANK LIMITED AZAMGARH' (case-normalised in the Scout value); the bank's site footer reads 'ZILA SAHKARI BANK LTD. AZAMGARH' and the DICGC insured list reads 'Zila Sahakari Bank Ltd., (Azamgarh)'. Both verifiers confirmed; no rejects.",
+   "value": "Zila Sahakari Bank Limited Azamgarh",
+   "requested_value": "Zila Sahakari Bank Limited Azamgarh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbazamgarh.bank.in/about.php?id=31 myself: page headed 'GM/CEO Message' names 'Mr. Manoj Kumar Maurya' as 'Cheif Executive Officer' [sic]; the homepage CEO message teaser references FY 2026-27, supporting currency. Office-holder name only. Both verifiers confirmed; no rejects.",
+   "value": "Manoj Kumar Maurya",
+   "requested_value": "Manoj Kumar Maurya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
+  },
+  {
+   "at": "2027-01-01T01:28:52.234793+00:00",
+   "bank_id": "zila-sahakari-bank-limited-azamgarh",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is dccb; the bank's own history page (fetched by me) documents its 1920 establishment as a District Co-operative Bank under the co-operative movement and its continuing co-operative banking mandate, and its RBI licence is a DCCB licence (DCBS.LK.50(DCCB)/2016). Both verifiers confirmed the enum value; no rejects.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9df641c3",
+    "verifier_a": "verifiera-d261cb84",
+    "verifier_b": "verifierb-ae34d65a",
+    "reviewer": "review-1ce904f2"
+   },
+   "bundle": "2027-01-01-011820-batch",
+   "bundle_hashes": {
+    "scout": "a1195657f6f54b95a75d3e91e68db1dfe048b4e5cf40bf7f82e8ff67d95ba95d",
+    "verifier-a": "7b4febba3f8ce1db2c0240f905e7830513c22165f0183f30564264801f5aa8c8",
+    "verifier-b": "4f1ba3981325bcb02371f1ddb9cedcca0d87871a55eae26925887f0c4bdf54f2",
+    "review": "e9ed3b2fc01cd27b35be9af9d278589ff397045653d4bf90f854070923b6df4d"
+   }
   }
  ]
 }
