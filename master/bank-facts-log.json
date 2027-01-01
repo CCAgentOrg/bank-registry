@@ -59071,6 +59071,150 @@
     "verifier-b": "ef1886a987d47fc933eef8ed5c190df011820d795504da25afcc9464b9ca6c81",
     "review": "167e4fb91c4397e41c5ff8587e9905c872c2170787e077bae0917231a955988d"
    }
+  },
+  {
+   "at": "2027-01-01T08:18:37.847508+00:00",
+   "bank_id": "the-niphad-urban-co-operative-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched DICGC insured-banks list (updated 21 Dec 2026): entry 'Niphad Urban Co-Operative Bank Ltd.,,Niphad,Maharashtra' present verbatim. Both verifiers confirmed and identity ties to packet name/category.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2094bb8b",
+    "verifier_a": "verifiera-ae299dc3",
+    "verifier_b": "verifierb-54870a83",
+    "reviewer": "review-78144010"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "f7c0d7eb140da033b42ef2929ea8bac6361e9906924a10835ae69bbd2eb4603e",
+    "verifier-a": "9038427c1edd0f5a6b2a02fcdc7054a32da5b023fb4e2afc1b6588912962755f",
+    "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
+    "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
+   }
+  },
+  {
+   "at": "2027-01-01T08:18:37.847508+00:00",
+   "bank_id": "the-niphad-urban-co-operative-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched GLEIF LEI 335800TF46T3OU2ZCG53 for THE NIPHAD URBAN CO-OPERATIVE BANK LTD.: creationDate 1974-01-15T18:30:00Z (16 Jan 1974 IST), supporting the year-only value. Both verifiers confirmed.",
+   "value": "1974",
+   "requested_value": "1974",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2094bb8b",
+    "verifier_a": "verifiera-ae299dc3",
+    "verifier_b": "verifierb-54870a83",
+    "reviewer": "review-78144010"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "f7c0d7eb140da033b42ef2929ea8bac6361e9906924a10835ae69bbd2eb4603e",
+    "verifier-a": "9038427c1edd0f5a6b2a02fcdc7054a32da5b023fb4e2afc1b6588912962755f",
+    "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
+    "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
+   }
+  },
+  {
+   "at": "2027-01-01T08:18:37.847508+00:00",
+   "bank_id": "the-niphad-urban-co-operative-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched GLEIF record shows legal and headquarters address at D-Line, Shanti Nagar, Niphad, Nashik, Maharashtra 422303 (region IN-MH); DICGC list places it in Niphad, Maharashtra. Both verifiers confirmed.",
+   "value": "Niphad, Maharashtra",
+   "requested_value": "Niphad, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2094bb8b",
+    "verifier_a": "verifiera-ae299dc3",
+    "verifier_b": "verifierb-54870a83",
+    "reviewer": "review-78144010"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "f7c0d7eb140da033b42ef2929ea8bac6361e9906924a10835ae69bbd2eb4603e",
+    "verifier-a": "9038427c1edd0f5a6b2a02fcdc7054a32da5b023fb4e2afc1b6588912962755f",
+    "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
+    "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
+   }
+  },
+  {
+   "at": "2027-01-01T08:18:37.847508+00:00",
+   "bank_id": "the-niphad-urban-co-operative-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched GLEIF legalName 'THE NIPHAD URBAN CO-OPERATIVE BANK LTD.' and DICGC entry 'Niphad Urban Co-Operative Bank Ltd.'; differs only in case/article. Both verifiers confirmed.",
+   "value": "The Niphad Urban Co-Operative Bank Ltd.",
+   "requested_value": "The Niphad Urban Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2094bb8b",
+    "verifier_a": "verifiera-ae299dc3",
+    "verifier_b": "verifierb-54870a83",
+    "reviewer": "review-78144010"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "f7c0d7eb140da033b42ef2929ea8bac6361e9906924a10835ae69bbd2eb4603e",
+    "verifier-a": "9038427c1edd0f5a6b2a02fcdc7054a32da5b023fb4e2afc1b6588912962755f",
+    "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
+    "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
+   }
+  },
+  {
+   "at": "2027-01-01T08:18:37.847508+00:00",
+   "bank_id": "the-niphad-urban-co-operative-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched GLEIF record: legalName identifies a co-operative bank, legalForm FPZK, registered in India; DICGC lists it among insured co-operative banks. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2094bb8b",
+    "verifier_a": "verifiera-ae299dc3",
+    "verifier_b": "verifierb-54870a83",
+    "reviewer": "review-78144010"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "f7c0d7eb140da033b42ef2929ea8bac6361e9906924a10835ae69bbd2eb4603e",
+    "verifier-a": "9038427c1edd0f5a6b2a02fcdc7054a32da5b023fb4e2afc1b6588912962755f",
+    "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
+    "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
+   }
+  },
+  {
+   "at": "2027-01-01T08:18:37.847508+00:00",
+   "bank_id": "the-niphad-urban-co-operative-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched Maharashtra Department of Co-operation page confirming the Commissioner for Cooperation and Registrar of Cooperative Societies (CC & RCS) as the state registrar for co-operative societies; GLEIF region IN-MH and DICGC Maharashtra entry establish this is a Maharashtra co-operative society. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2094bb8b",
+    "verifier_a": "verifiera-ae299dc3",
+    "verifier_b": "verifierb-54870a83",
+    "reviewer": "review-78144010"
+   },
+   "bundle": "2027-01-01-080107-batch",
+   "bundle_hashes": {
+    "scout": "f7c0d7eb140da033b42ef2929ea8bac6361e9906924a10835ae69bbd2eb4603e",
+    "verifier-a": "9038427c1edd0f5a6b2a02fcdc7054a32da5b023fb4e2afc1b6588912962755f",
+    "verifier-b": "916ad14082893fea2c092e576e70ab8a9aa07618d53f012c4b5dada6ba5f425d",
+    "review": "7f2d5cd53efbe33fb4240bdbdaaf1be0559e073f8d1ea389a5fa9295c5287f24"
+   }
   }
  ]
 }
