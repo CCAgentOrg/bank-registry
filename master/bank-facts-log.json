@@ -61907,6 +61907,102 @@
     "verifier-b": "7d1e500b37b069a8cd0a9f3d223a7224df26f579932c0a7a8b48ab0325e25b92",
     "review": "c06829f64953e7a2aa22c5e316b5f9067a04c58ce0dc32a0c5140b96d43358f7"
    }
+  },
+  {
+   "at": "2027-01-01T10:23:19.675365+00:00",
+   "bank_id": "akkamahadevi-mahila-sahakari-bank-niyamit",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. Reviewer spot-check of https://www.dicgc.org.in/de-registered-banks (fetched 2027-01-01) shows 'Akkamahadevi Mahila Sahakari Bank Niyamitha [Merged With Dr. Appasaheb Urf Sare Patil Jaysingpur Udgaon Sahakari Bank Ltd.]'; DICGC's 'Niyamitha' is a transliteration variant, and the audited FY2023-24 report of the transferee bank quoted identically by both verifiers uses 'Akkamahadevi Mahila Sahakari Bank Niyamit'. Identity tied to packet by IFSC AKKB and Belgaum/Karnataka O-UCB.",
+   "value": "Akkamahadevi Mahila Sahakari Bank Niyamit",
+   "requested_value": "Akkamahadevi Mahila Sahakari Bank Niyamit",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2969a075",
+    "verifier_a": "verifiera-5083eb79",
+    "verifier_b": "verifierb-ee39344d",
+    "reviewer": "review-f59dcece"
+   },
+   "bundle": "2027-01-01-101201-batch",
+   "bundle_hashes": {
+    "scout": "a14c8b576a44fb360fb2661348ea1a8d934ee16eed670bf8f9ca5c383069324a",
+    "verifier-a": "79085b77635320adb0150a288d951892bda5c0fb556b0501d027a9c00c706e70",
+    "verifier-b": "1e2a28c2a3adcbf47a5f69015ff9059ad39cde8c1d9f75108dc0503a4d048488",
+    "review": "3bf9384cfd1c054b097ad7fa11a4d80fb71b9230e2a4441f6747f988964ace46"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:19.675365+00:00",
+   "bank_id": "akkamahadevi-mahila-sahakari-bank-niyamit",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm from the transferee bank's audited FY2023-24 annual report ('Belgavi branch (Earlier-Akkamahadevi Mahila Sahakari Bank)' and 'Akkamahadevi Mahila Sahakari Bank Niyamit Belgavi Karnataka'). Reviewer spot-check confirmed the DICGC de-registered listing for the same merged entity; Belgavi is the current official name of Belgaum, Karnataka.",
+   "value": "Belagavi (Belgaum), Karnataka",
+   "requested_value": "Belagavi (Belgaum), Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2969a075",
+    "verifier_a": "verifiera-5083eb79",
+    "verifier_b": "verifierb-ee39344d",
+    "reviewer": "review-f59dcece"
+   },
+   "bundle": "2027-01-01-101201-batch",
+   "bundle_hashes": {
+    "scout": "a14c8b576a44fb360fb2661348ea1a8d934ee16eed670bf8f9ca5c383069324a",
+    "verifier-a": "79085b77635320adb0150a288d951892bda5c0fb556b0501d027a9c00c706e70",
+    "verifier-b": "1e2a28c2a3adcbf47a5f69015ff9059ad39cde8c1d9f75108dc0503a4d048488",
+    "review": "3bf9384cfd1c054b097ad7fa11a4d80fb71b9230e2a4441f6747f988964ace46"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:19.675365+00:00",
+   "bank_id": "akkamahadevi-mahila-sahakari-bank-niyamit",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; DICGC's de-registered list I fetched carries the entity as a Mahila Sahakari Bank and the bundle's DICGC consolidated spreadsheet row classifies it as 'Co-operative Bank, Karnataka, 2022-23', and its acquirer is a Multi-State co-operative bank. 'cooperative' is the correct enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2969a075",
+    "verifier_a": "verifiera-5083eb79",
+    "verifier_b": "verifierb-ee39344d",
+    "reviewer": "review-f59dcece"
+   },
+   "bundle": "2027-01-01-101201-batch",
+   "bundle_hashes": {
+    "scout": "a14c8b576a44fb360fb2661348ea1a8d934ee16eed670bf8f9ca5c383069324a",
+    "verifier-a": "79085b77635320adb0150a288d951892bda5c0fb556b0501d027a9c00c706e70",
+    "verifier-b": "1e2a28c2a3adcbf47a5f69015ff9059ad39cde8c1d9f75108dc0503a4d048488",
+    "review": "3bf9384cfd1c054b097ad7fa11a4d80fb71b9230e2a4441f6747f988964ace46"
+   }
+  },
+  {
+   "at": "2027-01-01T10:23:19.675365+00:00",
+   "bank_id": "akkamahadevi-mahila-sahakari-bank-niyamit",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Reviewer spot-check of DICGC's List of De-Registered Banks (fetched 2027-01-01) directly lists 'Akkamahadevi Mahila Sahakari Bank Niyamitha [Merged With Dr. Appasaheb Urf Sare Patil Jaysingpur Udgaon Sahakari Bank Ltd.]', so the entity is no longer a separately insured bank in its own right after the 11.07.2022 merger; former deposits sit with the insured transferee bank.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2969a075",
+    "verifier_a": "verifiera-5083eb79",
+    "verifier_b": "verifierb-ee39344d",
+    "reviewer": "review-f59dcece"
+   },
+   "bundle": "2027-01-01-101201-batch",
+   "bundle_hashes": {
+    "scout": "a14c8b576a44fb360fb2661348ea1a8d934ee16eed670bf8f9ca5c383069324a",
+    "verifier-a": "79085b77635320adb0150a288d951892bda5c0fb556b0501d027a9c00c706e70",
+    "verifier-b": "1e2a28c2a3adcbf47a5f69015ff9059ad39cde8c1d9f75108dc0503a4d048488",
+    "review": "3bf9384cfd1c054b097ad7fa11a4d80fb71b9230e2a4441f6747f988964ace46"
+   }
   }
  ]
 }
