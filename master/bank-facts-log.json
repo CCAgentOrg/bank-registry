@@ -53827,6 +53827,198 @@
     "verifier-b": "cfbdadfd55b5df74826e5914fced390368d76ce9b7be4e490ba9777d70bb8e0d",
     "review": "7e1085cfd2588a6beb7de7a1b21d487812e02bef68a9a1214c820ccbf0a1befd"
    }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://www.dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026'); the entry 'Apna Sahakari Bank Ltd., (Bombay),Mumbai,Maharashtra' is present. The only similarly named entry nearby is 'Apani Sahakari Bank Ltd (Ahmedabad)', a different bank, so no namesake confusion. Both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://www.apna.bank.in/aboutus and confirmed verbatim: 'Apna Sahakari Bank Ltd. popularly known as \"Apna Bank\", has it's beginning on 29th March 1968, the auspicious day of \"Gudhi Padva\"'. Both verifiers confirmed the same value. Caveat recorded: the bank's 53rd AGM notice (which I text-extracted myself) also shows the earlier Bombay registration 'BOM/BNK - 107 Dated 18.01.1968'; that is a registration-record date, not a published establishment date, and 1968 is consistent. The exact date published by the bank is 29 March 1968.",
+   "value": "1968-03-29",
+   "requested_value": "1968-03-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the DICGC insured-banks list ('Apna Sahakari Bank Ltd., (Bombay),Mumbai,Maharashtra'), the bank's Executives page ('Corporate Office Apna Bank Bhavan Dr. S.S.Rao Road, Lalbaug, Parel, Mumbai 400012') and text-extracted the AGM notice PDF ('Registered Office : 106/A, Govindji Keni Road, Naigaon, Mumbai - 400 014.'). Both offices and the DICGC entry place the bank in Mumbai, Maharashtra. Both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the About page ('Apna Sahakari Bank Ltd. popularly known as \"Apna Bank\"'), the DICGC list ('Apna Sahakari Bank Ltd., (Bombay),Mumbai,Maharashtra') and the AGM notice PDF ('(Multi State Scheduled Bank) ... DMSCS/CR/816/2013'). The DICGC '(Bombay)' is a locality annotation, not part of the name; the trading name is 'Apna Bank'. Matches packet name and alias 'APNA SAHAKARI BANK LTD'. Both verifiers confirmed.",
+   "value": "Apna Sahakari Bank Ltd.",
+   "requested_value": "Apna Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://www.apna.bank.in/aboutus/executives.php (live 2027-01-01) and confirmed 'Chief Executive Officer Rohit P. Bhujbal'; re-fetched the Indian Cooperative report of 2026-10-14 confirming 'The Reserve Bank of India (RBI) has approved the appointment of veteran banker Rohit Bhujbal as the Chief Executive Officer (CEO) of Mumbai-based Apna Sahakari Bank.' The 2020 AGM notice named an earlier office-holder, so this is a change of CEO, not a contradiction. Both verifiers confirmed.",
+   "value": "Rohit P. Bhujbal",
+   "requested_value": "Rohit P. Bhujbal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the About page: 'The Bank became MULTI-STATE after operating branches at Mhapusa and Madgaon in Goa.' and 'The Reserve Bank has conferred SCHEDULED status on 23rd October 2015 to Apna Sahakari Bank Ltd.'; also 'one of the pioneer co-operative Bank'. AGM notice PDF states '(Multi State Scheduled Bank)' with multi-state co-operative registration. Note: the Scout's quoted snippet ('Apna Bank, a multi state co-operative bank provides high quality...') does not appear verbatim on the About page as I re-fetched it, but the enum value 'cooperative' is independently supported by the fetched official pages and DICGC listing. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer text-extracted the bank's official 53rd AGM notice PDF (fetched 2027-01-01): 'with the approval of Central Registrar, Co-operative Societies, New Delhi regarding guidelines on...' together with '(Multi State Scheduled Bank) Registration No. (Multi-State) : DMSCS/CR/816/2013 Dated 29.04.2013'. A multi-state co-operative bank is registered with the Central Registrar under the MSCS Act 2002, and the DMSCS/CR prefix corroborates it. Both verifiers could not fetch crcs.gov.in (TLS/fetch failure) and confirmed on the bank's notice; my own check rests on the same official document plus the CR prefix.",
+   "value": "Central Registrar of Co-operative Societies (CRCS), New Delhi",
+   "requested_value": "Central Registrar of Co-operative Societies (CRCS), New Delhi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
+  },
+  {
+   "at": "2027-01-01T03:17:51.931730+00:00",
+   "bank_id": "apna-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer downloaded and text-extracted https://www.apna.bank.in/Apna%20Bank%20Notice%20English%20Final.pdf (2027-01-01): 'Registration No. (Multi-State) : DMSCS/CR/816/2013 Dated 29.04.2013'. The same notice also records the earlier Bombay registration 'Registration No. : BOM/BNK - 107 Dated 18.01.1968'; the current multi-state registration number is the submitted value. Both verifiers confirmed from the same document.",
+   "value": "DMSCS/CR/816/2013",
+   "requested_value": "DMSCS/CR/816/2013",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8dd007e1",
+    "verifier_a": "verifiera-6c72315d",
+    "verifier_b": "verifierb-a3c58d25",
+    "reviewer": "review-6ddfe18c"
+   },
+   "bundle": "2027-01-01-030102-batch",
+   "bundle_hashes": {
+    "scout": "1f7527697eb276c75894cda8e9cdcfe81dcfecb528e3ffbca8339212b7f95a50",
+    "verifier-a": "259b28ea116161e572e330e702d1f537b19ad5a282741e0911a84aba92c2fcb1",
+    "verifier-b": "e826b7c4e1313d5dee8289ece4a54e577b7f8d618816d94d00ddb51246bdc0cd",
+    "review": "f6b6d40b06c68c06b3e168d6410df1748e85f2943cfc0465c6d661c436509845"
+   }
   }
  ]
 }
