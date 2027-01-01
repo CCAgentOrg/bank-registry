@@ -63807,6 +63807,226 @@
     "verifier-b": "2b27c321775623de0c5e9da5fed583988d1ba1866d0158dd6a9ee0d007a152d5",
     "review": "c935f2f7e1d44c6160fbcee6e66b1fdf832a8c5294b718c7005b382b4e48fc8f"
    }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched dicgc.org.in/insured-banks directly: page states 'This List has been updated as on December 21, 2026' and carries 'Appasaheb Birnale Sahakari Bank Ltd. Dudhgaon,Miraj,Maharashtra', matching the bank's name and Sangli-district locality. Identity tied to apex absbl.bank.in and registration SAN/MRJ/BANK/976/82.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of absbl.bank.in/about states 'Our amazing journey began in 18th May 1982 and bank has completed 40 years in 2021', and the site-wide registration number ends '/82'. Exact day is published, so YYYY-MM-DD is supported.",
+   "value": "1982-05-18",
+   "requested_value": "1982-05-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; absbl.bank.in/about contains verbatim 'required to perform Banking Business of former Dudheshwari Sahakari Bank'. Same page spells it 'Dudeshwari' elsewhere; Scout's value follows the 'former ...' form.",
+   "value": [
+    "Dudheshwari Sahakari Bank"
+   ],
+   "requested_value": [
+    "Dudheshwari Sahakari Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched /contact and site footer show 'Head office Vasant market yard , Sangli- 416416', /about states branches 'in Sangli district, state Maharashtra', and DICGC lists Dudhgaon/Miraj, also Sangli district.",
+   "value": "Sangli, Maharashtra",
+   "requested_value": "Sangli, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; /about text 'Appasaheb Birnale Sahakari Bank Ltd Sangli is working in Rural and Urban area' and DICGC entry 'Appasaheb Birnale Sahakari Bank Ltd. Dudhgaon,Miraj,Maharashtra' agree; matches packet bank name.",
+   "value": "Appasaheb Birnale Sahakari Bank Ltd",
+   "requested_value": "Appasaheb Birnale Sahakari Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of absbl.bank.in/bod shows 'Mr. Girish Shamarao Bhat Chief Executive Officer' in the current Board of Director & Team page. Public office-holder only.",
+   "value": "Girish Shamarao Bhat",
+   "requested_value": "Girish Shamarao Bhat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; /about describes 'a model co-operative banking institution', the name is 'Sahakari Bank', the footer publishes co-operative registration no. SAN/MRJ/BANK/976/82, and the bank appears on DICGC's insured co-operative list; packet category ucb-o.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the Maharashtra Department of Co-Operation page titled 'Commissioner for Cooperation and Registrar of Cooperative Societies, Office', and the bank's own footer publishes Maharashtra state co-operative registration SAN/MRJ/BANK/976/82 with head office in Sangli, Maharashtra.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
+  },
+  {
+   "at": "2027-01-01T14:04:46.620163+00:00",
+   "bank_id": "appasaheb-birnale-sahakari-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the number appears verbatim in the site-wide footer of /about, /contact and /bod ('Registration No. - SAN/MRJ/BANK/976/82').",
+   "value": "SAN/MRJ/BANK/976/82",
+   "requested_value": "SAN/MRJ/BANK/976/82",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ea4c7fb3",
+    "verifier_a": "verifiera-1cbdda75",
+    "verifier_b": "verifierb-0f89e650",
+    "reviewer": "review-73f665fc"
+   },
+   "bundle": "2027-01-01-140102-batch",
+   "bundle_hashes": {
+    "scout": "7bd83a985b104f03dfd7a58419dfe879877648a032301234339fc9db2068fa04",
+    "verifier-a": "df107685f5a0f23dd3718dea3d008f5cd9b4041b7ce486d8025a57f47641492f",
+    "verifier-b": "1f7ddcf121342c624c3c35bb83401afd757a02467db032f3411ac6499313449e",
+    "review": "3fdccaab4668d9cdb142873ecaf5d3fdd4dbdf70f39d063ca1494315051a633c"
+   }
   }
  ]
 }
