@@ -55591,6 +55591,226 @@
     "verifier-b": "70afabc7591579bfad2375ab3aa12fc9ab93139d244f80cfaf07d47f43afa916",
     "review": "8778863f3b785b9a8b9265e8f9a9a834d22ed0b4ca116ae134d12b215dc5418b"
    }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC List of Insured Banks directly (stamped 'updated as on December 21, 2026') and found the entry 'Kallappanna Awade Ichalkaranji Janata Sahakari Bank Ltd.,,Ichalkaranji,Maharashtra' among the active insured banks; identity tied to the packet by exact legal name, Ichalkaranji/Maharashtra and the bank's own site. Both verifiers independently confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own history page (read via text extraction; direct sandbox fetch of kaijs.bank.in was refused) prints 'Estd.7.2.1963 Regd. No.KPR/BNK/102/5.11.1962' and 'The Bank was registered on 5th November 1962 and began operations on 7th February 1963.' The founder page corroborates 'Chairman from 07.02.1963'. The Annual Report 2024-25 states only 'incorporated in the year 1963'. Scout used the bank's own Estd. date (the 1962 date is the society registration); both verifiers confirmed 1963-02-07.",
+   "value": "1963-02-07",
+   "requested_value": "1963-02-07",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "On the bank's own history page the earlier institution is named 'Ichalkaranji Janata Sahakari Bank Ltd.' ('Legacy of Ichalkaranji Janata Sahakari Bank Ltd.'; 'establishing the Ichalkaranji Janata Sahakari Bank Ltd.'), and the founder-chairman page states the bank today 'enjoys a Place of Pride as \"Kallappanna Awade Ichalkaranji Janata Bank\"'. No renaming date is published, which is acceptable for this list field; both verifiers confirmed.",
+   "value": [
+    "Ichalkaranji Janata Sahakari Bank Ltd."
+   ],
+   "requested_value": [
+    "Ichalkaranji Janata Sahakari Bank Ltd."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Annual Report 2024-25 (fetched and text-extracted directly) gives 'Head Office :Janata Bank Bhavan, P.B.No.64 Main Road, Ichalkaranji 416115 Dist.Kolhapur (Mh.)'; the bank's history page gives 'Janata Bank Bhavan, Main Road, Ichalkaranji 416 115. Tal. Hatkanagale, Dist. Kolhapur, Maharashtra' and the DICGC entry places the bank in Ichalkaranji, Maharashtra. Both verifiers confirmed.",
+   "value": "Ichalkaranji, Maharashtra",
+   "requested_value": "Ichalkaranji, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identical string in the Annual Report 2024-25 ('Name of Bank :Kallappanna Awade Ichalkaranji Janata Sahakari Bank Ltd., Ichalkaranji (Multi-State Scheduled Bank)') and in the DICGC insured-banks register, both inspected by me; matches the packet name/alias. Both verifiers confirmed.",
+   "value": "Kallappanna Awade Ichalkaranji Janata Sahakari Bank Ltd.",
+   "requested_value": "Kallappanna Awade Ichalkaranji Janata Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Current board page lists 'Shri. Sanjay Balaso Shirgave — Chief Executive Officer' (fetched in this run) and the Annual Report 2024-25 AGM notice dated 09 June 2025 is signed 'Mr. Sanjay B. Shirgave, Chief Executive Officer'. CEO page gives appointment 04 April 2022; no contradicting source. Both verifiers confirmed.",
+   "value": "Sanjay Balaso Shirgave",
+   "requested_value": "Sanjay Balaso Shirgave",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Annual Report 2024-25 states 'Bank has been registered as 'Multi State Co-operative Bank' from 15.09.2011 vide Registration No. MSCS/CR/437/2011' and that it is governed by the Multi State Co-operative Societies Act 2002; header calls it '(Multi-State Scheduled Bank)'. The 'cooperative' enum applies and both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The annual report registers the bank as a Multi-State Co-operative Bank under the Multi State Co-operative Societies Act 2002 with registration number prefixed MSCS/CR (CR = Central Registrar) and its acknowledgements thank 'Registrars of Cooperative Societies, Central Registrar and RCS, Maharashtra and Karnataka'. The 1962 KPR/BNK/102 registration was the earlier state society registration, superseded by the 2011 multi-state registration. Both verifiers confirmed.",
+   "value": "Central Registrar of Co-operative Societies",
+   "requested_value": "Central Registrar of Co-operative Societies",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
+  },
+  {
+   "at": "2027-01-01T04:54:04.933916+00:00",
+   "bank_id": "kallappanna-awade-ichalkaranji-janata-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Annual Report 2024-25 profile block, seen verbatim in my own extraction, reads 'Date of Registration :MSCS/CR/437/2011, Date-15.09.2011' and repeats 'registered as 'Multi State Co-operative Bank' from 15.09.2011 vide Registration No. MSCS/CR/437/2011'. The older KPR/BNK/102/5.11.1962 number on the history page is the pre-2011 state society registration, not a conflicting current number. Both verifiers confirmed.",
+   "value": "MSCS/CR/437/2011",
+   "requested_value": "MSCS/CR/437/2011",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5b6730ab",
+    "verifier_a": "verifiera-dec6b302",
+    "verifier_b": "verifierb-4dbd6a92",
+    "reviewer": "review-02624b2f"
+   },
+   "bundle": "2027-01-01-042646-batch",
+   "bundle_hashes": {
+    "scout": "e585907db2b2007fdec1c299fe5c87f04781bfe2cd8cc727684d45b2705a8096",
+    "verifier-a": "e953a9fa33b6f6042f29789662cada3bebbd912027cf2d2b4c83b033916864bb",
+    "verifier-b": "c7ea8cb3502547a3e8c1287f594c2739ae4b9522219df9d2c08dfed4d62f3837",
+    "review": "58268e7e113073e5996ca2f9831d0269c669bf2d9a7b68972e510a21c1b572b1"
+   }
   }
  ]
 }
