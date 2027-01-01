@@ -59939,6 +59939,150 @@
     "verifier-b": "3846d0e350453fa7e759b79462fc3d7447f3540efcfa02012b9d79bacae3df94",
     "review": "583be116db5e19d6f5aea235dc70a0f426269e854f77547bcb600ed3264469b4"
    }
+  },
+  {
+   "at": "2027-01-01T09:05:10.134007+00:00",
+   "bank_id": "ace-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched DICGC List of Insured Banks (updated as on 2026-12-21): 'Ace Co-Operative Bank Ltd.,Mumbai,Maharashtra'; bank's own site meta publisher 'ACE Co-Operative Bank Ltd' and footer 'Copyright - 2024 ACE Co-Operative Bank Ltd.'; GLEIF LEI 984500A84BG3ADBA1030 legalName 'ACE CO OPERATIVE BANK LIMITED' with trading name 'ACE CO-OPERATIVE BANK LTD.'. Variants differ only in case/hyphen/abbreviation; both verifiers confirmed the same value and identity is tied by IFSC prefix ACCX and the Santacruz East address.",
+   "value": "Ace Co-Operative Bank Ltd.",
+   "requested_value": "Ace Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aedb452d",
+    "verifier_a": "verifiera-e2044dec",
+    "verifier_b": "verifierb-5dc22258",
+    "reviewer": "review-c0942164"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "a9449ad3cf47c2bfffa32112bb45fc4ad9205304bb0e7e6320ecc2e7bc14610f",
+    "verifier-a": "96147963573b656373eed86e4a4fa48ef867b3e21ff00d87c6d36dc76f6de02d",
+    "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
+    "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
+   }
+  },
+  {
+   "at": "2027-01-01T09:05:10.134007+00:00",
+   "bank_id": "ace-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://acebank.in/about.php: 'ACE Bank was established on 16th August 1952 as a society and received banking rights from RBI on 04th January 1956'; independently corroborated by GLEIF creationDate '1952-08-16T00:00:00Z' on LEI 984500A84BG3ADBA1030. Both verifiers confirmed; date-year format matches schema.",
+   "value": "1952-08-16",
+   "requested_value": "1952-08-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aedb452d",
+    "verifier_a": "verifiera-e2044dec",
+    "verifier_b": "verifierb-5dc22258",
+    "reviewer": "review-c0942164"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "a9449ad3cf47c2bfffa32112bb45fc4ad9205304bb0e7e6320ecc2e7bc14610f",
+    "verifier-a": "96147963573b656373eed86e4a4fa48ef867b3e21ff00d87c6d36dc76f6de02d",
+    "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
+    "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
+   }
+  },
+  {
+   "at": "2027-01-01T09:05:10.134007+00:00",
+   "bank_id": "ace-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks entry gives 'Mumbai,Maharashtra'; GLEIF legalAddress/headquartersAddress 'Gate No. 1, Old Airport, Santacruz East', city Mumbai, region IN-MH, postalCode 400029. Both verifiers confirmed; identity anchored by the same address and IFSC prefix ACCX.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aedb452d",
+    "verifier_a": "verifiera-e2044dec",
+    "verifier_b": "verifierb-5dc22258",
+    "reviewer": "review-c0942164"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "a9449ad3cf47c2bfffa32112bb45fc4ad9205304bb0e7e6320ecc2e7bc14610f",
+    "verifier-a": "96147963573b656373eed86e4a4fa48ef867b3e21ff00d87c6d36dc76f6de02d",
+    "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
+    "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
+   }
+  },
+  {
+   "at": "2027-01-01T09:05:10.134007+00:00",
+   "bank_id": "ace-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About page states the bank 'was established on 16th August 1952 as a society'; it is listed among DICGC's insured co-operative banks; no government, foreign or joint control indicated in any inspected source. Both verifiers confirmed; 'cooperative' is a schema enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aedb452d",
+    "verifier_a": "verifiera-e2044dec",
+    "verifier_b": "verifierb-5dc22258",
+    "reviewer": "review-c0942164"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "a9449ad3cf47c2bfffa32112bb45fc4ad9205304bb0e7e6320ecc2e7bc14610f",
+    "verifier-a": "96147963573b656373eed86e4a4fa48ef867b3e21ff00d87c6d36dc76f6de02d",
+    "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
+    "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
+   }
+  },
+  {
+   "at": "2027-01-01T09:05:10.134007+00:00",
+   "bank_id": "ace-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected https://www.dicgc.org.in/insured-banks directly: page headed 'List of Insured Banks' with 'This List has been updated as on December 21, 2026' and the entry 'Ace Co-Operative Bank Ltd.,Mumbai,Maharashtra'. Entity matches bank id and Mumbai, Maharashtra identity. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aedb452d",
+    "verifier_a": "verifiera-e2044dec",
+    "verifier_b": "verifierb-5dc22258",
+    "reviewer": "review-c0942164"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "a9449ad3cf47c2bfffa32112bb45fc4ad9205304bb0e7e6320ecc2e7bc14610f",
+    "verifier-a": "96147963573b656373eed86e4a4fa48ef867b3e21ff00d87c6d36dc76f6de02d",
+    "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
+    "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
+   }
+  },
+  {
+   "at": "2027-01-01T09:05:10.134007+00:00",
+   "bank_id": "ace-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://acebank.in/bod.php: 'Board Of Directors 2022-2027 ... Mr. Bhagwan Patil CEO' (chairman listed separately as Mr. Rajesh Dashrath Bhagwat). Office-holder only, and the md_ceo field explicitly covers chief executive. Both verifiers confirmed. Currency caveat noted: the listing is labelled 2022-2027 and the apex acebank.bank.in was reported unreachable, so re-check at TTL expiry.",
+   "value": "Bhagwan Patil",
+   "requested_value": "Bhagwan Patil",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-aedb452d",
+    "verifier_a": "verifiera-e2044dec",
+    "verifier_b": "verifierb-5dc22258",
+    "reviewer": "review-c0942164"
+   },
+   "bundle": "2027-01-01-090102-batch",
+   "bundle_hashes": {
+    "scout": "a9449ad3cf47c2bfffa32112bb45fc4ad9205304bb0e7e6320ecc2e7bc14610f",
+    "verifier-a": "96147963573b656373eed86e4a4fa48ef867b3e21ff00d87c6d36dc76f6de02d",
+    "verifier-b": "bea4779eeb9512bca461a698e2a0ab32940a167ad437bdab894f17969c872213",
+    "review": "e28730d746eb682a293dd04f2c62d4483f635aa8ff02777126df4258f498c41d"
+   }
   }
  ]
 }
