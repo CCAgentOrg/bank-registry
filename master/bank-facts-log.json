@@ -62171,6 +62171,198 @@
     "verifier-b": "b595ec6d3191829bb9c731ddb9cc626b40282419969854df8c418db5c8a01118",
     "review": "9ba72a1062a2a363d26c03ced3bd305548ce5a7eefe65baafbdc58c6dac28540"
    }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC List of Insured Banks and found the exact entry 'Alibag Co-Operative Urban Bank Ltd.,,Alibaug,Maharashtra'; the bank's own footer on acubl.bank.in states 'DICGC Assurance Alibag Co-op. Urban Bank Ltd. is registered with DICGC.' Identity tied by apex acubl.bank.in, IFSC IBKL0299ACB, PAN AAAJA0261F and Alibag address.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched acubl.bank.in and /about: the 'Banking Details' block prints 'Registration No. KBA/BNK/105-14 June 1963' alongside 'RBI License No. UBD/M.H.515P. -26 August 1986', showing the dash is the number/date separator, so the co-operative registration (incorporation) date is 14 June 1963. The homepage 'Years Of Experience 25' counter is stale template text disregarded by both verifiers; not treated as a conflict.",
+   "value": "1963-06-14",
+   "requested_value": "1963-06-14",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched /contact: 'H.O. Address Maharshi Karve Rd, near Head Post Office, Limaye Wadi, Alibag, Maharashtra 402201'; DICGC list gives Alibaug, Maharashtra. Identity tied by site footer IFSC/PAN and email/phone on the same page.",
+   "value": "Alibag, Maharashtra",
+   "requested_value": "Alibag, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched /about: 'Alibag Co-operative Urban Bank Ltd . is a trusted financial institution...'; DICGC entry uses 'Alibag Co-Operative Urban Bank Ltd'. Footer copyright reads 'Alibag Co-op. Urban Bank Ltd.'; no 'The' prefix. Identity anchored by IFSC IBKL0299ACB and PAN AAAJA0261F on acubl.bank.in.",
+   "value": "Alibag Co-operative Urban Bank Ltd",
+   "requested_value": "Alibag Co-operative Urban Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched /bod: the Board of Directors listing ends with 'Mr. B.C. More CEO'; no separate Managing Director is named on the site. Office-holder only, as required.",
+   "value": "B.C. More",
+   "requested_value": "B.C. More",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched /about: 'Guided by strong cooperative principles...'; the bank holds a Maharashtra co-operative society registration (KBA/BNK/105) and is a packet category ucb-o urban co-operative bank. No government, foreign or joint ownership indicated.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched the Maharashtra Department of Cooperation introduction page: 'The Commissioner for Cooperation and Registrar of Cooperative Societies (CC & RCS), Maharashtra State...' and that CC & RCS administers the Maharashtra Cooperative Societies Act, 1960. The bank's KBA/BNK registration number on acubl.bank.in ties it to the Maharashtra registry (KBA = Alibag/Raigad office code).",
+   "value": "Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra",
+   "requested_value": "Commissioner for Cooperation and Registrar of Cooperative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
+  },
+  {
+   "at": "2027-01-01T10:24:23.341799+00:00",
+   "bank_id": "alibag-co-operative-urban-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched acubl.bank.in root and /about: the footer 'Banking Details' block prints 'Registration No. KBA/BNK/105-14 June 1963'; the '-14 June 1963' suffix is the registration date, matching the adjacent '-26 August 1986' date convention on the RBI licence line, so the number is KBA/BNK/105.",
+   "value": "KBA/BNK/105",
+   "requested_value": "KBA/BNK/105",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e87778e5",
+    "verifier_a": "verifiera-69f9b085",
+    "verifier_b": "verifierb-153773f7",
+    "reviewer": "review-55a6103e"
+   },
+   "bundle": "2027-01-01-102143-batch",
+   "bundle_hashes": {
+    "scout": "9dbc98ac1387421268a329b097e67198b2305feb7d1bfc0514f622d249f04370",
+    "verifier-a": "26eee930028a266286f0a61bd2ce9d40437a8e3757117ff93dddd95931b15337",
+    "verifier-b": "83c360192b70cb3e73dbdf9bd1be2d274989b8e7955ff9af70a93e71dd0f9baf",
+    "review": "a49d03f2d4edd12c666bf27fb518abc9fcfafa0c7f69ff2fc608e3c50122ee05"
+   }
   }
  ]
 }
