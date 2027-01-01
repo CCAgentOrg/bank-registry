@@ -60923,6 +60923,174 @@
     "verifier-b": "72de4c4b8938c6a390c7ecf8ba254f77f7af0676813b433de5b0477069d0c2d5",
     "review": "75c7078404495e77e5764efb1ad74d1cf6f37bdfc372e657ee0af2293d7f95e3"
    }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself (page updated 21.12.2026) and the entry 'Ahmednagar Merchants Co-Op. Bank Ltd.,,Ahmednagar,Maharashtra' is present, distinct from the neighbouring 'Ahmednagar Dist. Central Co-Op. Bank Ltd' and 'Ahmednagar Shahar Sahakari Bank Ltd.' entries; the bank's own site footer on the pages I fetched states 'Ahmednagar Merchant's Co-op Bank Ltd. Is registered with DICGC'. Identity tied by IFSC AMDN on amc.bank.in/contactus. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.amc.bank.in/history; text reads 'Ahmednagar Merchant's Co-op Bank Ltd. started off as a traditional banking institution on 30th October 1972.' Exact day is published, so YYYY-MM-DD is the right shape. Both verifiers confirmed with the same date.",
+   "value": "1972-10-30",
+   "requested_value": "1972-10-30",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.amc.bank.in/contactus: 'Head Office Plot no. 33, Market Yard, Station Road, Ahmednagar - 414001.'; the T&C clause I fetched gives registered office at Dalmandai, Ahmednagar 414001 and corporate office at Market Yard, Ahmednagar 414001. Same pages carry IFSC AMDN0000101-AMDN0000118, matching the packet IFSC prefix AMDN. Both verifiers confirmed.",
+   "value": "Ahmednagar, Maharashtra",
+   "requested_value": "Ahmednagar, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.amc.bank.in/terms_and_conditions; the definition clause reads '\"Ahmednagar Merchants Co-op Bank\" refers to The Ahmednagar Merchants Co-op Bank Limited, registered under the Bombay Co-operative Societies Act, 1925 ...'. DICGC ('Ahmednagar Merchants Co-Op. Bank Ltd.') and GLEIF ('AHMEDNAGAR MERCHANTS' CO-OPERATIVE BANK LTD') render the name in variant forms for the same entity, not a conflicting name. Both verifiers confirmed the Scout value.",
+   "value": "The Ahmednagar Merchants Co-op Bank Limited",
+   "requested_value": "The Ahmednagar Merchants Co-op Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched https://www.amc.bank.in/board_of_director; the page lists 'Nitin Bhandari Acting CEO' after the directors, and the Internet Banking Policy names 'Mr. Nitin Bhandari, Acting CEO'. Value is the office-holder's name only; the 'Acting' qualifier is transient and does not contradict the name. Both verifiers confirmed.",
+   "value": "Nitin Bhandari",
+   "requested_value": "Nitin Bhandari",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched T&C clause: 'registered under the Bombay Co-operative Societies Act, 1925 and deemed to be registered under the Maharashtra Co-operative Societies Act, 1960 and ... [licensed] as a bank under the Banking Regulation Act, 1949'. DICGC insured-bank listing and the packet category ucb-o agree; no government, private or foreign control appears in any fetched source. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
+  },
+  {
+   "at": "2027-01-01T10:07:04.966704+00:00",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The only cited source (amc.bank.in/terms_and_conditions) never names a registering authority; it recites in one clause 'registered under the Bombay Co-operative Societies Act, 1925 and deemed to be registered under the Maharashtra Co-operative Societies Act, 1960 and Multi State Co-operative Societies Act, 2002'. The Multi State Co-operative Societies Act, 2002 reference conflicts with the single-state Maharashtra reading and, if the bank is a multi-state society, the authority would be the Central Registrar, not the Maharashtra Registrar of Co-operative Societies. Verifier B itself flagged this as a derivation caveat ('no fetched page prints the Registrar verbatim'), and the Scout found no registration number or registrar record (cooperatives.gov.in unreachable). Value rests on inference over an internally conflicting Act recital, so it is held for human/fresh-bundle resolution rather than published.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f8d8795",
+    "verifier_a": "verifiera-663b664d",
+    "verifier_b": "verifierb-0c624e2a",
+    "reviewer": "review-388297b1"
+   },
+   "bundle": "2027-01-01-100102-batch",
+   "bundle_hashes": {
+    "scout": "b0ae1626a5a38c3d6c35212043ce7bc4c82474a7aaa2033315e04ab33e4b1301",
+    "verifier-a": "49fdc15b566dfac6c3b437e516198390310df557fb077b871517c74478442dc3",
+    "verifier-b": "01b073c4574ef1ccb27bc7cb6fbbed540a4b5a7ed4015ac7422d4c9beb6d0f3c",
+    "review": "4322cc48517de44644dbbb9cdbb7ceca32bb59951b569ef5eeb1cb8ce886e268"
+   }
   }
  ]
 }
