@@ -60563,6 +60563,126 @@
     "verifier-b": "2f35bb4ed09949fb9b69510ef6aab385274a8ff3a3867aa9241f3e01ced05160",
     "review": "c576fc6114c39a0520c8de7ba6a989f993f965eef29a0faef1df45fb66a774f5"
    }
+  },
+  {
+   "at": "2027-01-01T09:22:53.775140+00:00",
+   "bank_id": "agartala-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself and found the exact entry '<li>Agartala Co-Operative Urban Bank Ltd.,,Agartala,Tripura</li>' in the alphabetical co-operative-bank run (between Advocate Shamraoji Shinde Satyashodhak Sahakari and Agra District Co-Operative Bank Ltd.), and https://www.dicgc.org.in/FAQs which states 'At present all co-operative banks are covered by the DICGC.' Identity tied to the packet name/alias and Tripura location; both verifiers independently confirmed with no reject.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f0696bd",
+    "verifier_a": "verifiera-a98cc98b",
+    "verifier_b": "verifierb-110bbeb3",
+    "reviewer": "review-a3d1c29b"
+   },
+   "bundle": "2027-01-01-091407-batch",
+   "bundle_hashes": {
+    "scout": "5c630c36b0fd10ddf182b906375ff25748170c62447d01c7163e5b50b67282dc",
+    "verifier-a": "3d8ef0f4d5516980eb0a5ceba42e827e1f4bfac3761f65f6ddbe2f7d27ba57aa",
+    "verifier-b": "957ca3d5e199d95f53f8c123988aab15c808a3e199f58f4acf670d63fbe75bbd",
+    "review": "eceba987df90147b07933e5abb5a81da382e2d14f2cd21b7ed6fdf64bc1cbecf"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:53.775140+00:00",
+   "bank_id": "agartala-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://api.gleif.org/api/v1/lei-records/335800ZAZXDWP5HHWR20 directly: entity legalName 'AGARTALA CO-OPERATIVE URBAN BANK LTD.', jurisdiction IN, headquarters Agartala IN-TR 799001, status ACTIVE, registration ISSUED/FULLY_CORROBORATED validated at RA000754 (GST 16AAAAA3863E1Z4), and creationDate '1979-07-27T18:30:00Z' (1979-07-28 IST). The year 1979 holds in both UTC and IST, so the year-only value is supported. Both verifiers confirmed; no reject.",
+   "value": "1979",
+   "requested_value": "1979",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f0696bd",
+    "verifier_a": "verifiera-a98cc98b",
+    "verifier_b": "verifierb-110bbeb3",
+    "reviewer": "review-a3d1c29b"
+   },
+   "bundle": "2027-01-01-091407-batch",
+   "bundle_hashes": {
+    "scout": "5c630c36b0fd10ddf182b906375ff25748170c62447d01c7163e5b50b67282dc",
+    "verifier-a": "3d8ef0f4d5516980eb0a5ceba42e827e1f4bfac3761f65f6ddbe2f7d27ba57aa",
+    "verifier-b": "957ca3d5e199d95f53f8c123988aab15c808a3e199f58f4acf670d63fbe75bbd",
+    "review": "eceba987df90147b07933e5abb5a81da382e2d14f2cd21b7ed6fdf64bc1cbecf"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:53.775140+00:00",
+   "bank_id": "agartala-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of the DICGC insured-banks list places the bank's city/state as 'Agartala,Tripura', and the GLEIF LEI record I fetched gives headquartersAddress addressLines 'KAMAN CHOWMUHANI, CENTRAL ROAD, AGARTALA WEST', city AGARTALA, region IN-TR, country IN, postalCode 799001. Both verifiers confirmed the same value; no reject.",
+   "value": "Agartala, Tripura",
+   "requested_value": "Agartala, Tripura",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f0696bd",
+    "verifier_a": "verifiera-a98cc98b",
+    "verifier_b": "verifierb-110bbeb3",
+    "reviewer": "review-a3d1c29b"
+   },
+   "bundle": "2027-01-01-091407-batch",
+   "bundle_hashes": {
+    "scout": "5c630c36b0fd10ddf182b906375ff25748170c62447d01c7163e5b50b67282dc",
+    "verifier-a": "3d8ef0f4d5516980eb0a5ceba42e827e1f4bfac3761f65f6ddbe2f7d27ba57aa",
+    "verifier-b": "957ca3d5e199d95f53f8c123988aab15c808a3e199f58f4acf670d63fbe75bbd",
+    "review": "eceba987df90147b07933e5abb5a81da382e2d14f2cd21b7ed6fdf64bc1cbecf"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:53.775140+00:00",
+   "bank_id": "agartala-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spelling confirmed in my own fetch of the DICGC insured-banks list ('Agartala Co-Operative Urban Bank Ltd.'); GLEIF records the same name upper-cased ('AGARTALA CO-OPERATIVE URBAN BANK LTD.', language en), matching the packet alias 'AGARTALA CO OP URBAN BANK LTD'. Both verifiers confirmed; no reject.",
+   "value": "Agartala Co-Operative Urban Bank Ltd.",
+   "requested_value": "Agartala Co-Operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f0696bd",
+    "verifier_a": "verifiera-a98cc98b",
+    "verifier_b": "verifierb-110bbeb3",
+    "reviewer": "review-a3d1c29b"
+   },
+   "bundle": "2027-01-01-091407-batch",
+   "bundle_hashes": {
+    "scout": "5c630c36b0fd10ddf182b906375ff25748170c62447d01c7163e5b50b67282dc",
+    "verifier-a": "3d8ef0f4d5516980eb0a5ceba42e827e1f4bfac3761f65f6ddbe2f7d27ba57aa",
+    "verifier-b": "957ca3d5e199d95f53f8c123988aab15c808a3e199f58f4acf670d63fbe75bbd",
+    "review": "eceba987df90147b07933e5abb5a81da382e2d14f2cd21b7ed6fdf64bc1cbecf"
+   }
+  },
+  {
+   "at": "2027-01-01T09:22:53.775140+00:00",
+   "bank_id": "agartala-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank appears in DICGC's co-operative-bank section of the insured-banks list (fetched by me), its legal name is a Co-Operative Urban Bank, it is registered under the Tripura co-operative framework and packet category is ucb-o; DICGC FAQ text I fetched ('Cooperative Banks : All State, Central and Primary cooperative banks, also called urban cooperative banks') matches the enum value. No source inspected indicates private, government or foreign ownership. Both verifiers confirmed; no reject.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f0696bd",
+    "verifier_a": "verifiera-a98cc98b",
+    "verifier_b": "verifierb-110bbeb3",
+    "reviewer": "review-a3d1c29b"
+   },
+   "bundle": "2027-01-01-091407-batch",
+   "bundle_hashes": {
+    "scout": "5c630c36b0fd10ddf182b906375ff25748170c62447d01c7163e5b50b67282dc",
+    "verifier-a": "3d8ef0f4d5516980eb0a5ceba42e827e1f4bfac3761f65f6ddbe2f7d27ba57aa",
+    "verifier-b": "957ca3d5e199d95f53f8c123988aab15c808a3e199f58f4acf670d63fbe75bbd",
+    "review": "eceba987df90147b07933e5abb5a81da382e2d14f2cd21b7ed6fdf64bc1cbecf"
+   }
   }
  ]
 }
