@@ -55207,6 +55207,198 @@
     "verifier-b": "aed83605ddee77ed0ef4c1748cd6b24846b23ae2920713f788cad8d6201b5d35",
     "review": "dbcc5d3da93bc4392d6d835214646be86e58cd90130b90d64c83f51911f53748"
    }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to packet apex jsblpune.bank.in and IFSC prefix JSBP: the official site (About Us, Head Office pages) and the 77th Annual Report 2025-26 PDF (fetched by me, text extracted) both carry 'Janata Sahakari Bank Ltd., Pune'. Both verifiers confirm the same value; no reject.",
+   "value": "Janata Sahakari Bank Ltd., Pune",
+   "requested_value": "Janata Sahakari Bank Ltd., Pune",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jsblpune.bank.in/Encyc/2013/10/12/About-Us.html directly: 'Janata Sahakari Bank Ltd., Pune was established on 18th October 1949 by people committed to social cause in Pune city.' Both verifiers confirm; the 29 March 2012 multi-state registration is a later event, not establishment.",
+   "value": "1949-10-18",
+   "requested_value": "1949-10-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jsblpune.bank.in/Encyc/2014/3/15/Head-Office.html directly: 'Head office Address : 1444, Shukrawar Peth, Thorale Bajirao Road, Pune 411 002, Maharashtra, India.' Both verifiers confirm.",
+   "value": "Pune, Maharashtra",
+   "requested_value": "Pune, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About Us page states 'Now it is a Multi State Co-Op Bank Under Multi State Co-Op Societies Act 2002'; the 76th/77th Annual Report bye-laws confirm registration under the Multi-State Co-operative Societies Act, 2002. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks directly; the list contains the entry 'Janata Sahakari Bank Ltd., (Pune),Pune,Maharashtra' (distinct from 'Pune Sahakari Bank Ltd.,Pune,Maharashtra' and other namesake Janata Sahakari Banks). Both verifiers confirm the same true value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the 77th Annual Report 2025-26 PDF and extracted its text: AGM notice item 11 reads 'To take note of the reappointment of Mr. Jagdish Purushottam Kashyap as the Chief Executive Officer of the Bank for a further term of three years, effective from 1st June 2026, in accordance with the approval received from the Reserve Bank of India'; the same report lists him as CEO in the Board/executive staff tables and the notice dated 16 July 2026 is signed by him as Chief Executive Officer. Current for 2027-01-01; both verifiers confirm.",
+   "value": "Jagdish Purushottam Kashyap",
+   "requested_value": "Jagdish Purushottam Kashyap",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the 76th Annual Report 2024-25 PDF and extracted its text: bye-laws text refers to the Central Registrar and the Multi-State Co-operative Societies Act, 2002; the 77th Annual Report refers to 'approvals/modifications communicated by the Central Registrar, New Delhi' and to 'the Central Registrar of Cooperative Societies'. A multi-state co-operative society's registering authority is the Central Registrar; both verifiers confirm.",
+   "value": "Central Registrar of Cooperative Societies",
+   "requested_value": "Central Registrar of Cooperative Societies",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
+  },
+  {
+   "at": "2027-01-01T04:26:40.445027+00:00",
+   "bank_id": "janata-sahakari-bank-pune",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the 76th Annual Report 2024-25 PDF and extracted its text: the bye-laws definition reads 'Bank means Janata Sahakari Bank Ltd., Pune, which is registered on 29.03.2012 under Registration No. MSCS/CR/509/2012 under the Act...'. Registration date matches the About Us statement of Multi-State Scheduled Bank status on 29 March 2012. Both verifiers confirm.",
+   "value": "MSCS/CR/509/2012",
+   "requested_value": "MSCS/CR/509/2012",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-8f52dd20",
+    "verifier_a": "verifiera-95c7fb21",
+    "verifier_b": "verifierb-fea4d8a2",
+    "reviewer": "review-8ebe6bda"
+   },
+   "bundle": "2027-01-01-041531-batch",
+   "bundle_hashes": {
+    "scout": "09227e9a99206ccac6e2615f71095cf747f0542152eb58222dae867ed2a1d466",
+    "verifier-a": "710565c8e762729cdebe34b74e14b0684bdd439c23418a2dc7b6a41c3f8aa556",
+    "verifier-b": "cb533ddfb57c7b784b9bbf44c71976cb4a4a70f322d6a326f79a4f1c4b99c816",
+    "review": "ef600c9da754f5ced3e61913c605f527cdeaf9ecd700640b63a72fc32ffe5c08"
+   }
   }
  ]
 }
