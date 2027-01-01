@@ -64339,6 +64339,150 @@
     "verifier-b": "2a122acf0912416c0c2b318b4f5cfa8565c2ca06aef0b486cbef2ad824a09aed",
     "review": "2cdd3d128fda11c49c1af1f2aa698bd3dd04e501044e65adb7c74d3d2740e248"
    }
+  },
+  {
+   "at": "2027-01-01T14:23:56.275625+00:00",
+   "bank_id": "ashta-people-s-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself and found the row '<li>Ashta People S Co-Operative Bank Ltd.,,Walva,Maharashtra</li>' sitting between Ashokanagar Co-Operative Bank and Aska Co-Operative Central Bank; Walva = Walwa taluka, Sangli district, matching the packet apex ashtapeoples.bank.in and the addresses on the bank's site. The bank's own pages also carry 'The Ashta Peoples Co-Operative Bank Ltd. Ashta is Register with DICGC'. Both verifiers confirmed; identity valid.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5ec301b8",
+    "verifier_a": "verifiera-2968c603",
+    "verifier_b": "verifierb-f7db366e",
+    "reviewer": "review-85b1c8b7"
+   },
+   "bundle": "2027-01-01-141645-batch",
+   "bundle_hashes": {
+    "scout": "7d475dfd3f104eb61718a49255c98979c488d3c2f3c83e8baa1d22ccd7ba0bf3",
+    "verifier-a": "9cae97a81e021e799121a535b6ba25663e017b10a885367eac0db84a5edcb2a9",
+    "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
+    "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
+   }
+  },
+  {
+   "at": "2027-01-01T14:23:56.275625+00:00",
+   "bank_id": "ashta-people-s-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetch of the bank's /management/ page shows 'स्थापना २० - ०२ - १९६०' (= 20-02-1960) in the site header; the bank-history page separately dates commencement of business to 9 March 1960, so 1960-02-20 is the registration/establishment date. Both verifiers confirmed the same date on the same page. Identity tied by domain, IFSC IBKL0116APC and phone 02342-243278 shown in the header.",
+   "value": "1960-02-20",
+   "requested_value": "1960-02-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5ec301b8",
+    "verifier_a": "verifiera-2968c603",
+    "verifier_b": "verifierb-f7db366e",
+    "reviewer": "review-85b1c8b7"
+   },
+   "bundle": "2027-01-01-141645-batch",
+   "bundle_hashes": {
+    "scout": "7d475dfd3f104eb61718a49255c98979c488d3c2f3c83e8baa1d22ccd7ba0bf3",
+    "verifier-a": "9cae97a81e021e799121a535b6ba25663e017b10a885367eac0db84a5edcb2a9",
+    "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
+    "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
+   }
+  },
+  {
+   "at": "2027-01-01T14:23:56.275625+00:00",
+   "bank_id": "ashta-people-s-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://ashtapeoples.bank.in/get-in-touch/ shows 'मुख्य कार्यालय आष्टा कापडपेठ आष्टा, ता. वाळवा, जि. सांगली' (head office: Ashta, Tal. Walwa, Dist. Sangli), on the packet apex domain, with the same phone number in the header. Both verifiers confirmed.",
+   "value": "Ashta, Taluka Walwa, Sangli district, Maharashtra",
+   "requested_value": "Ashta, Taluka Walwa, Sangli district, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5ec301b8",
+    "verifier_a": "verifiera-2968c603",
+    "verifier_b": "verifierb-f7db366e",
+    "reviewer": "review-85b1c8b7"
+   },
+   "bundle": "2027-01-01-141645-batch",
+   "bundle_hashes": {
+    "scout": "7d475dfd3f104eb61718a49255c98979c488d3c2f3c83e8baa1d22ccd7ba0bf3",
+    "verifier-a": "9cae97a81e021e799121a535b6ba25663e017b10a885367eac0db84a5edcb2a9",
+    "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
+    "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
+   }
+  },
+  {
+   "at": "2027-01-01T14:23:56.275625+00:00",
+   "bank_id": "ashta-people-s-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. On my own fetch the bank's site titles itself 'The Ashta Peoples Co-Operative Bank Ltd. Ashta' and the DICGC row reads 'Ashta People S Co-Operative Bank Ltd.', i.e. the same name with the apostrophe dropped by the site/DICGC; the apostrophe statutory form is attested by the university thesis quote supplied by Scout and Verifier B (the thesis PDF is FlateDecode-compressed and was not text-extractable in my run, so I rely on the site + DICGC identity to tie the entity). Orthographic variant only, single Sangli-district bank, no namesake confusion (The Ashta Urban Co-operative Bank Ltd is a separate entity).",
+   "value": "The Ashta People's Co-operative Bank Ltd., Ashta",
+   "requested_value": "The Ashta People's Co-operative Bank Ltd., Ashta",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5ec301b8",
+    "verifier_a": "verifiera-2968c603",
+    "verifier_b": "verifierb-f7db366e",
+    "reviewer": "review-85b1c8b7"
+   },
+   "bundle": "2027-01-01-141645-batch",
+   "bundle_hashes": {
+    "scout": "7d475dfd3f104eb61718a49255c98979c488d3c2f3c83e8baa1d22ccd7ba0bf3",
+    "verifier-a": "9cae97a81e021e799121a535b6ba25663e017b10a885367eac0db84a5edcb2a9",
+    "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
+    "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
+   }
+  },
+  {
+   "at": "2027-01-01T14:23:56.275625+00:00",
+   "bank_id": "ashta-people-s-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Category ucb-o; the DICGC list entry ('Ashta People S Co-Operative Bank Ltd.,,Walva,Maharashtra') and the bank's own get-in-touch page ('दि आष्टा पीपल्स को ऑपरेटिव्ह बँक लि, आष्टा') both identify a registered co-operative society; no government, private-corporate or foreign control appears anywhere fetched. Both verifiers confirmed; enum value matches the schema.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5ec301b8",
+    "verifier_a": "verifiera-2968c603",
+    "verifier_b": "verifierb-f7db366e",
+    "reviewer": "review-85b1c8b7"
+   },
+   "bundle": "2027-01-01-141645-batch",
+   "bundle_hashes": {
+    "scout": "7d475dfd3f104eb61718a49255c98979c488d3c2f3c83e8baa1d22ccd7ba0bf3",
+    "verifier-a": "9cae97a81e021e799121a535b6ba25663e017b10a885367eac0db84a5edcb2a9",
+    "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
+    "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
+   }
+  },
+  {
+   "at": "2027-01-01T14:23:56.275625+00:00",
+   "bank_id": "ashta-people-s-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of https://ashtapeoples.bank.in/management/ shows 'श्री. मारुती भीमण्णा मासाळ मुख्य कार्यकारी अधिकारी' — the Chief Executive Officer listed on the live board page, with a separate Chairman and no MD. 'Maruti Bheemanna Masal' is the Latin transliteration of that printed Devanagari name (भीमण्णा may also be rendered Bhimanna/Masale). Both verifiers confirmed the same listing on the same page. TTL 365 days; Scout noted a 2024-25 annual report named a different CEO, so this should be re-checked at the next review.",
+   "value": "Maruti Bheemanna Masal",
+   "requested_value": "Maruti Bheemanna Masal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-5ec301b8",
+    "verifier_a": "verifiera-2968c603",
+    "verifier_b": "verifierb-f7db366e",
+    "reviewer": "review-85b1c8b7"
+   },
+   "bundle": "2027-01-01-141645-batch",
+   "bundle_hashes": {
+    "scout": "7d475dfd3f104eb61718a49255c98979c488d3c2f3c83e8baa1d22ccd7ba0bf3",
+    "verifier-a": "9cae97a81e021e799121a535b6ba25663e017b10a885367eac0db84a5edcb2a9",
+    "verifier-b": "08db07906d6447e4cc107fb7c7dd37598f33625050daa8707e34004b358a3769",
+    "review": "8102559934cfc6a99bb406b348fb6ed6d69392bd1165c8c22d6172185d548a50"
+   }
   }
  ]
 }
