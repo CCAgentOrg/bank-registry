@@ -385,6 +385,59 @@
     }
    ],
    "notes": "Intraday outage watch 0132 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-01 01:32Z (18 items, 14 bank-matched, 4 banks): all matched items were repeat coverage of 31 Dec entries already in the ledger (ICICI outage, DCB filing, BoI Rs 5.22 cr MFA-bypass, BoM Rs 92.54 cr). One genuine new development found: ICICI Bank restored retail and corporate net banking late on 31 Dec (Business Standard headline + Goodreturns citing the bank's ~22:49 IST X update), so icici-imobile-outage-2026-12-31 gets an update with new sources; status unchanged (under-verification, L4) since root cause and the customer-visible DDoS error screen remain unexplained. No new cyber-linked outage or incident cleared the bar."
+  },
+  {
+   "run_at": "2027-01-01T07:33:34+00:00",
+   "as_of": "2027-01-01",
+   "batch_sha256": "d842da7fbe3e9aac8a3030e8491b6dc9206b76d676c420ce7f568e5593e91c43",
+   "added": [
+    {
+     "id": "bandhan-bank-unauthorised-transfers-2026-12-30",
+     "date": "2026-12-30",
+     "status": "reported",
+     "level": "L4",
+     "banks": [
+      "bandhan-bank-limited"
+     ],
+     "apexes": [
+      "bandhan.bank.in"
+     ],
+     "title": "Rs 8.13 crore siphoned from customer accounts in 24 transfers without OTP; police probe underway",
+     "page": "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270"
+    }
+   ],
+   "updated": [],
+   "dropped": [
+    {
+     "title": "DCB Bank shares fall nearly 2% after cyber security incident, lender says customer accounts unaffected",
+     "reason": "Already covered by dcb-cyber-security-incident-2026-12-31; share-price reaction only, no new development."
+    },
+    {
+     "title": "ICICI बैंक की डिजिटल सर्विस डाउन, साइबर अटैक का शक",
+     "reason": "Already covered by icici-imobile-outage-2026-12-31; Hindi coverage repeats the same outage and bank denial, no new published evidence."
+    },
+    {
+     "title": "ICICI faces digital banking outage, customers report app and internet banking failures - Telegraph India",
+     "reason": "Same 31 Dec ICICI outage already filed; article adds no new development or source for an update."
+    },
+    {
+     "title": "Reserve Bank of India UPI Updates 2027: 7 Major Changes and Future Updates Every User Must Know",
+     "reason": "Generic UPI rules explainer; no bank outage or cyber incident."
+    },
+    {
+     "title": "Changes in UPI transaction alerts, online fraud compensation and more: 7 important financial changes",
+     "reason": "Generic regulatory roundup; no specific incident."
+    },
+    {
+     "title": "सेफ्टी टिप्स: अब केवल पासवर्ड से नहीं बनेगी बात, 2027 में अपने बैंक-सोशल मीडिया अकाउंट को ऐसे रखें सुरक्षित",
+     "reason": "Security-tips feature, not an incident report."
+    },
+    {
+     "title": "बैंकिंग सिस्टम पर बढ़ते साइबर हमले / बैंकों के लिए नई चुनौतियां",
+     "reason": "Opinion/analysis pieces on banking cyber threats; no specific new bank incident."
+    }
+   ],
+   "notes": "Intraday outage watch 0732 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-01 0732Z: verified Bandhan Bank Rs 8.13 crore unauthorised-transfer fraud via NDTV/BusinessToday; corrected apex to bandhan.bank.in. ICICI and DCB leads duplicate existing 31 Dec entries with no new development; remaining items are generic explainers/opinion."
   }
  ]
 }

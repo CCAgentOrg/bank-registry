@@ -329,7 +329,7 @@
     "measured": 10673,
     "denominator": 10673,
     "coverage_pct": 100.0,
-    "generated_at": "2027-01-01T07:05:03Z",
+    "generated_at": "2027-01-01T07:28:09Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -337,24 +337,24 @@
     "vantage": "local",
     "metrics": {
      "hosts": 10808,
-     "responded": 6875,
+     "responded": 6874,
      "grades": {
       "A": 1687,
-      "B": 523,
+      "B": 521,
       "C": 695,
       "D": 1141,
-      "F": 2829
+      "F": 2830
      },
-     "cert_expired": 170,
-     "cert_none": 3629,
-     "cert_within_30d": 658,
+     "cert_expired": 169,
+     "cert_none": 3634,
+     "cert_within_30d": 659,
      "cert_within_14d": 242,
-     "chain_invalid": 603,
+     "chain_invalid": 606,
      "hsts": 3285,
      "hsts_preload": 1437,
      "weak_tls": 272,
-     "cookies": 4489,
-     "cookies_unflagged": 2313,
+     "cookies": 4484,
+     "cookies_unflagged": 2309,
      "san_mismatch": 355
     }
    }
@@ -371,17 +371,17 @@
      "vantage": "local"
     },
     "web": {
-     "cursor": 0,
+     "cursor": 1600,
      "cycle": 17,
      "hosts_total": 10673,
      "kind": "web",
-     "last_run_at": "2027-01-01T07:05:03+00:00",
-     "slices": 121,
+     "last_run_at": "2027-01-01T07:28:09+00:00",
+     "slices": 122,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-01T07:20:06+00:00"
+   "updated_at": "2027-01-01T07:28:09+00:00"
   },
   "by_category": {
    "probes": {
@@ -2009,7 +2009,7 @@
    "to": "2027-01-01"
   },
   "counts": {
-   "incidents": 242,
+   "incidents": 243,
    "banks": 130,
    "apexes": 145
   },
@@ -2042,7 +2042,7 @@
     "status": "reported",
     "label": "Reported (media / filings)",
     "class": "warn",
-    "count": 65
+    "count": 66
    },
    {
     "status": "under-verification",
@@ -2059,10 +2059,10 @@
   ],
   "by_level": {
    "L1": 46,
-   "L4": 196
+   "L4": 197
   },
   "verified": 130,
-  "unverified": 112,
+  "unverified": 113,
   "watch": {
    "count": 9,
    "with_bank": 6,

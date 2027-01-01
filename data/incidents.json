@@ -7,7 +7,7 @@
  },
  "snapshot": "2026-12-31",
  "counts": {
-  "incidents": 242,
+  "incidents": 243,
   "banks": 130,
   "apexes": 145
  },
@@ -89,6 +89,31 @@
     "https://www.cnbctv18.com/business/companies/dcb-bank-detects-cyber-security-incident-says-customer-accounts-unaffected-20063717.htm"
    ],
    "updated": "2026-12-31"
+  },
+  "bandhan-bank-unauthorised-transfers-2026-12-30": {
+   "id": "bandhan-bank-unauthorised-transfers-2026-12-30",
+   "banks": [
+    "bandhan-bank-limited"
+   ],
+   "apexes": [
+    "bandhan.bank.in"
+   ],
+   "date": "2026-12-30",
+   "date_label": "30 Dec 2026",
+   "actor": "Not attributed",
+   "type": "unauthorised e-transactions (cyber fraud)",
+   "title": "Rs 8.13 crore siphoned from customer accounts in 24 transfers without OTP; police probe underway",
+   "claim": "According to media reports citing a police complaint, cybercriminals allegedly transferred Rs 8.13 crore out of accounts held at Bandhan Bank's Rajpur Road branch (Dehradun) in 24 transactions between 29 and 30 December 2026, using RTGS, IMPS, NEFT and internal transfers to accounts at 10 banks. The complainant stated that no OTP was generated and no authorisation was sought. Reports say about Rs 7.13 crore has been returned or recovered, with the remainder under investigation. Police are probing whether a system breach, technical vulnerability or procedural lapse was involved; no link to Bandhan Bank's separately disclosed 28 December 2026 cyber-security incident has been confirmed. Amounts are aggregate figures; no customer names are published here.",
+   "status": "reported",
+   "status_label": "Reported (media / filings)",
+   "level": "L4",
+   "verdict": "Credible press reports of a police complaint alleging unauthorised transfers without OTP; cause and any link to the bank's 28 Dec cyber incident remain under investigation.",
+   "page": "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270",
+   "sources": [
+    "https://www.ndtv.com/india-news/no-otp-24-transactions-rs-8-13-crore-stolen-from-bandhan-bank-account-in-cyberfraud-12536270",
+    "https://www.businesstoday.in/industry/banks/story/bt-explainer-no-otp-no-authorisation-rs8-13-crore-gone-what-does-the-bandhan-bank-cyber-fraud-mean-for-your-money-576733-2027-01-01"
+   ],
+   "updated": "2027-01-01"
   },
   "bandhan-bank-cyber-incident-2026-12-28": {
    "id": "bandhan-bank-cyber-incident-2026-12-28",
@@ -6099,6 +6124,7 @@
    "dcb-rbi-swift-penalty-2019-03-08"
   ],
   "bandhan.bank.in": [
+   "bandhan-bank-unauthorised-transfers-2026-12-30",
    "bandhan-bank-cyber-incident-2026-12-28",
    "upguard-nach-leak-2025-08-26",
    "bandhan-rbi-penalty-audit-trails-2025-08-26",
@@ -6686,6 +6712,7 @@
    "dcb-rbi-swift-penalty-2019-03-08"
   ],
   "bandhan-bank-limited": [
+   "bandhan-bank-unauthorised-transfers-2026-12-30",
    "bandhan-bank-cyber-incident-2026-12-28",
    "upguard-nach-leak-2025-08-26",
    "bandhan-rbi-penalty-audit-trails-2025-08-26",
