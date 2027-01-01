@@ -67079,6 +67079,174 @@
     "verifier-b": "c155e24d5a5e72f1090b3d4019f46593d02f1c01cdf4e178001651d52b40f241",
     "review": "b630c4b1b08941b72e748bfff4e93527168a95892e7a5f0247065ea3b8897f68"
    }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own Bank Profile (fetched this run) prints 'Bank Name The Baroda City Co-Operative Bank Ltd.' with RBI Licence No. DBOD.UBD.GJ321P and GST 24AAAAT1465D1ZW, matching the packet apex barodacity.bank.in; DICGC insured-banks list and RBI non-scheduled UCB list carry the same name. Both verifiers confirmed.",
+   "value": "The Baroda City Co-Operative Bank Ltd.",
+   "requested_value": "The Baroda City Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank Profile and Bank History pages both state 'Established in the year 1927, in Vadodara Gujarat State, India'; no exact date is published in a fetched primary source, so the YYYY shape is right. Both verifiers confirmed.",
+   "value": "1927",
+   "requested_value": "1927",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank Profile/footer give 'Head Office Sanstha - Vasahat, Raopura, Vadodara - 390001'; DICGC list places it at Baroda, Gujarat (Baroda = Vadodara). Both verifiers confirmed.",
+   "value": "Vadodara, Gujarat",
+   "requested_value": "Vadodara, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Urban co-operative bank on RBI's non-scheduled UCB list, licensed DBOD.UBD.GJ321P, registered under a state co-operative societies regime; no controlling corporate parent documented. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks list (updated 21 Dec 2026) carries 'Baroda City Co-Operative Bank Ltd,Baroda,Gujarat' (distinct from the separate Baroda Central Co-operative bank entry) and the bank's own site footer states it is 'Registered With DICGC'. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's Board of Director page lists 'Shri Kiritkumar R. Amin (CA) M.D (Professional Director)' and the Board of Management page gives the fuller name 'CA Shri Kiritkumar Rasiklal Amin'; office-holder only, no other personal details. Both verifiers confirmed.",
+   "value": "Kiritkumar R. Amin",
+   "requested_value": "Kiritkumar R. Amin",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
+  },
+  {
+   "at": "2027-01-01T16:34:30.844064+00:00",
+   "bank_id": "baroda-city-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank-hosted statutory-auditor board document (bccbnk.pdf) page 1 reads 'REGISTRATION NO. 17321' beside RBI licence DBOD.UBD.GJ321P and the identical Raopura address; I fetched the PDF and extracted page-1 text myself (pdftotext and tesseract OCR agree). Verifier A confirmed; Verifier B abstained because its own PDF extraction yielded no text, which is not a rejection.",
+   "value": "17321",
+   "requested_value": "17321",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-9ceff807",
+    "verifier_a": "verifiera-2b311f07",
+    "verifier_b": "verifierb-4dc864c7",
+    "reviewer": "review-3d817623"
+   },
+   "bundle": "2027-01-01-162442-batch",
+   "bundle_hashes": {
+    "scout": "ae0a4b8121ac18951b59fc8788341c56107ee04dba726f688a3317a7914d80a7",
+    "verifier-a": "13c42622ead617291b5fbe2da83e6729e057dcf3b648a1f60b9b3b5158593249",
+    "verifier-b": "6e11fa1b99cd755c29c043c5a8cf91a991d8783a149618b8447b2053b519652a",
+    "review": "6b3749340d4a786d55d41562ad4cfeab9dcefcc73e9be184f8db1975874d1135"
+   }
   }
  ]
 }
