@@ -52335,6 +52335,126 @@
     "verifier-b": "f659e60fbacca006934135cee611db637edf3c7fd630372cdc31a0a2fb932537",
     "review": "eb6486d630de854a12f1461b731fa9aa7eb9060ed3d102ac1f9c68475c18a318"
    }
+  },
+  {
+   "at": "2027-01-01T01:44:15.492141+00:00",
+   "bank_id": "zila-sahakari-bank-limited-varanasi",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the packet apex dcbvaranasi.bank.in (registrant 'ZILA SAHAKARI BANK LIMITED VARANASI', category dccb). I fetched two registers directly in this run: DICGC's List of Insured Banks (updated 21 Dec 2026) carries 'District Co-Op. Bank Ltd., (Varanasi)' and GLEIF LEI 335800L7I5JD816RTJ62 (status ISSUED, lastUpdate 2026-02-17, validated against GST portal RA000754) gives legalName 'DISTRICT CO-OPERATIVE BANK LTD. VARANASI'. Both verifiers confirmed the same value. Note the site's transliterated form 'Zila Sahakari Bank Ltd. Varanasi' (packet name) is the same entity; the District Co-operative Bank form is the register form.",
+   "value": "District Co-operative Bank Ltd., Varanasi",
+   "requested_value": "District Co-operative Bank Ltd., Varanasi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-441b1b01",
+    "verifier_a": "verifiera-949b787e",
+    "verifier_b": "verifierb-544df699",
+    "reviewer": "review-2b209760"
+   },
+   "bundle": "2027-01-01-012833-batch",
+   "bundle_hashes": {
+    "scout": "2d7c5be69d4c2743c6460135f3546663690c05f7e18dec0ccfcb6b822a52158d",
+    "verifier-a": "443717e658689522beda359f55dd6e2553b589eefc8400fee8f1c6aa7ae8ca05",
+    "verifier-b": "475f7080affa6652e820240190867035fa1386d29cbffba562bb0aae222792fc",
+    "review": "98936b26a204009efcddd048699a3ec82cb04953491057a091a921e878e1e244"
+   }
+  },
+  {
+   "at": "2027-01-01T01:44:15.492141+00:00",
+   "bank_id": "zila-sahakari-bank-limited-varanasi",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The GLEIF record I fetched gives legal and headquarters address 'TELIYABAGH', city VARANASI, region IN-UP, country IN, postal 221001; DICGC lists the bank as '(Varanasi)'. Both verifiers confirmed the same value, each citing the bank's mPassbook terms ('Head office at Teliyabagh Varanasi Uttar Pradesh 221002'). Caveat recorded: the mPassbook boilerplate misdescribes the bank as constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970; only the address statement is relied on.",
+   "value": "Varanasi, Uttar Pradesh",
+   "requested_value": "Varanasi, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-441b1b01",
+    "verifier_a": "verifiera-949b787e",
+    "verifier_b": "verifierb-544df699",
+    "reviewer": "review-2b209760"
+   },
+   "bundle": "2027-01-01-012833-batch",
+   "bundle_hashes": {
+    "scout": "2d7c5be69d4c2743c6460135f3546663690c05f7e18dec0ccfcb6b822a52158d",
+    "verifier-a": "443717e658689522beda359f55dd6e2553b589eefc8400fee8f1c6aa7ae8ca05",
+    "verifier-b": "475f7080affa6652e820240190867035fa1386d29cbffba562bb0aae222792fc",
+    "review": "98936b26a204009efcddd048699a3ec82cb04953491057a091a921e878e1e244"
+   }
+  },
+  {
+   "at": "2027-01-01T01:44:15.492141+00:00",
+   "bank_id": "zila-sahakari-bank-limited-varanasi",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Unresolved conflict that the Reviewer cannot settle with a fetch in this run. The bank's own History page (cited by Scout and both verifiers, reached only through a text proxy) says 'On 19th February 1920 ... established' with a 1945 first Silver Jubilee. Against that, the Ministry of Cooperation DCCB listing for Uttar Pradesh (cooperatives.gov.in, .../dccb-list-reports/state/9) is indexed as showing 'Date of registration 08/02/1907' for DISTRICT CO-OPERATIVE BANK LTD., VARANASI, and Scout and Verifier B also recorded NAFSCOB and 2021 Dainik Jagran leads giving 1907. A state registrar/ministry register outranks the bank's own website under the source-order rule. I attempted the register myself: cooperatives.gov.in timed out; dcbvaranasi.bank.in fails direct HTTPS with ERR_TLS_CERT_ALTNAME_INVALID and http:// returns 404 with a JS shell, and the r.jina.ai reader was Cloudflare-blocked, so I could inspect neither side. Hold for a human or fresh bundle that opens the UP Registrar/cooperatives.gov.in record; do not publish 1920-02-19 on the bank's own page alone. (The GLEIF creationDate 1969-02-07 is a GST entity-record date, not a founding date.)",
+   "value": null,
+   "requested_value": "1920-02-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-441b1b01",
+    "verifier_a": "verifiera-949b787e",
+    "verifier_b": "verifierb-544df699",
+    "reviewer": "review-2b209760"
+   },
+   "bundle": "2027-01-01-012833-batch",
+   "bundle_hashes": {
+    "scout": "2d7c5be69d4c2743c6460135f3546663690c05f7e18dec0ccfcb6b822a52158d",
+    "verifier-a": "443717e658689522beda359f55dd6e2553b589eefc8400fee8f1c6aa7ae8ca05",
+    "verifier-b": "475f7080affa6652e820240190867035fa1386d29cbffba562bb0aae222792fc",
+    "review": "98936b26a204009efcddd048699a3ec82cb04953491057a091a921e878e1e244"
+   }
+  },
+  {
+   "at": "2027-01-01T01:44:15.492141+00:00",
+   "bank_id": "zila-sahakari-bank-limited-varanasi",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category dccb; DICGC's insured co-operative banks list (fetched directly this run) carries 'District Co-Op. Bank Ltd., (Varanasi)' and the GLEIF/GST record names the entity 'DISTRICT CO-OPERATIVE BANK LTD. VARANASI'. Both verifiers confirmed, both citing the bank's own pages describing it as a District Co-operative Bank licensed under Section 22(1) read with Section 56(o), Banking Regulation Act 1949 (AACS), Licence No. DCBS.LK.38 (DCCB)/2016.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-441b1b01",
+    "verifier_a": "verifiera-949b787e",
+    "verifier_b": "verifierb-544df699",
+    "reviewer": "review-2b209760"
+   },
+   "bundle": "2027-01-01-012833-batch",
+   "bundle_hashes": {
+    "scout": "2d7c5be69d4c2743c6460135f3546663690c05f7e18dec0ccfcb6b822a52158d",
+    "verifier-a": "443717e658689522beda359f55dd6e2553b589eefc8400fee8f1c6aa7ae8ca05",
+    "verifier-b": "475f7080affa6652e820240190867035fa1386d29cbffba562bb0aae222792fc",
+    "review": "98936b26a204009efcddd048699a3ec82cb04953491057a091a921e878e1e244"
+   }
+  },
+  {
+   "at": "2027-01-01T01:44:15.492141+00:00",
+   "bank_id": "zila-sahakari-bank-limited-varanasi",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks directly: the page states 'This List has been updated as on December 21, 2026', links 21.12.2026-updated-list-of-active-insured-banks.xlsx, and the list contains 'District Co-Op. Bank Ltd., (Varanasi),'. Both verifiers independently confirmed the same value from the same official list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-441b1b01",
+    "verifier_a": "verifiera-949b787e",
+    "verifier_b": "verifierb-544df699",
+    "reviewer": "review-2b209760"
+   },
+   "bundle": "2027-01-01-012833-batch",
+   "bundle_hashes": {
+    "scout": "2d7c5be69d4c2743c6460135f3546663690c05f7e18dec0ccfcb6b822a52158d",
+    "verifier-a": "443717e658689522beda359f55dd6e2553b589eefc8400fee8f1c6aa7ae8ca05",
+    "verifier-b": "475f7080affa6652e820240190867035fa1386d29cbffba562bb0aae222792fc",
+    "review": "98936b26a204009efcddd048699a3ec82cb04953491057a091a921e878e1e244"
+   }
   }
  ]
 }
