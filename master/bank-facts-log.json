@@ -66287,6 +66287,198 @@
     "verifier-b": "55f5d633a201da3b2af8f7e8eeafb976fc6d7f40d675201f95c9f694dd1c06b3",
     "review": "50e4575a53710cf69af6139dc4553b3afbe4d8c5f5c05279053bacdc68e4beb3"
    }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched tbccbl.bank.in/aboutus.php directly (apex matches packet anchor tbccbl.bank.in, IFSC prefix BCCB); the page header reads 'The Bangalore City Co-Operative Bank Limited EST:1907' and the body names the same legal entity. DICGC's insured-banks list independently places 'Bangalore City Co-Operative Bank Ltd,Bengaluru,Karnataka' in the same state.",
+   "value": "The Bangalore City Co-Operative Bank Limited",
+   "requested_value": "The Bangalore City Co-Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My own fetch of the official history page reads 'Initially the bank started as a Credit co-operative Society in the year 1905 and later converted as Urban Co-operative Bank on 06-04-1907', and the site header states EST:1907; I also decompressed the bank's AGM book PDF and saw the registration row '314/cs.Encl 4, dated 6/8.04.1907'. The 1905 phase was a predecessor credit society; 1907-04-06 is the bank's UCB registration/conversion date, consistent with EST:1907.",
+   "value": "1907-04-06",
+   "requested_value": "1907-04-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of tbccbl.bank.in/contact-us.php gives the ADMINISTRATIVE OFFICE at Pampamahakavi Road, Chamarajapet, Bangalore-18, and the AGM book PDF carries the same registered address (Bengaluru-560018); DICGC's list (updated as on December 21, 2026) states 'Bangalore City Co-Operative Bank Ltd,Bengaluru,Karnataka', which I verified on the live page.",
+   "value": "Bengaluru, Karnataka",
+   "requested_value": "Bengaluru, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The official history page I fetched describes the bank as an Urban Co-operative Bank converted on 06-04-1907, registered under the Karnataka co-operative framework; the packet category is ucb-o. 'cooperative' is the correct schema enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I decompressed the bank's own AGM book PDF (FY 2025-26, office-bearers as on 31.03.2026): page 13 lists under Chief Executive Officers that 'P. Manjunatha is serving in the position of Chief Executive Officer', and the signatory table lists 'P Manjunatha, Chief General Manager, Chief Executive Officer and staff'. Press of 2026-04-07 calls him general manager; the elected President is a separate office. No contradiction, office-holder name only. I could not fetch the New Indian Express article from this runtime (403), but the official document suffices.",
+   "value": "P Manjunatha",
+   "requested_value": "P Manjunatha",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of tbccbl.bank.in/branches.php states the bank extended its area of operation to the whole of Karnataka 'with the permission of Reserve Bank of India and Registrar of co-op Societies of Karnataka'; the AGM book PDF notes bye-laws approved by the Co-operative Societies Registrar. A Karnataka-registered urban co-operative bank's registering authority is the state Registrar of Co-operative Societies.",
+   "value": "Registrar of Co-operative Societies, Karnataka",
+   "requested_value": "Registrar of Co-operative Societies, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirmed; Verifier B abstained (PDF not decodable in its runtime) — an abstain is not disagreement. I independently decompressed the bank's AGM book PDF and read the registration row directly: '314/cs.Encl 4, dated 6/8.04.1907' (registration no. 314/cs.Encl 4), matching the Scout value and quote exactly.",
+   "value": "314/cs.Encl 4",
+   "requested_value": "314/cs.Encl 4",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
+  },
+  {
+   "at": "2027-01-01T16:16:32.201139+00:00",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks directly; the page states 'This List has been updated as on December 21, 2026' and contains 'Bangalore City Co-Operative Bank Ltd,Bengaluru,Karnataka' under the B section, so deposits are DICGC-insured.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-365d04e1",
+    "verifier_a": "verifiera-ad01d50e",
+    "verifier_b": "verifierb-0c42cdde",
+    "reviewer": "review-b26ae048"
+   },
+   "bundle": "2027-01-01-160618-batch",
+   "bundle_hashes": {
+    "scout": "324a76186322006c579411c2d851dc3d0bfbe4f7f4575937b1bdb9915e6f8d93",
+    "verifier-a": "0eaa434aa4cc59e9ce1e783628b79427737984765e2fdf06818c8394e5425805",
+    "verifier-b": "26343bb27de94912b05929d45805c3b1ceca77f79833a52478c46ea6bc3cec86",
+    "review": "fa8c7c9942cc7edb0136ad96c75b2049d9b3b972bbede3291776fb46e85858ad"
+   }
   }
  ]
 }
