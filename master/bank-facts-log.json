@@ -67971,6 +67971,174 @@
     "verifier-b": "0790cb8c78b9e209f6cfe7cfdb94fb71a6a608f9f3845b24ed87025c6903184d",
     "review": "e271ac0d7f636e20940b0e101c411c966730267cbc5258fdcfc46e1972471c38"
    }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked DICGC 'List of Insured Banks' directly: page self-dates 'updated as on December 21, 2026' and contains exactly one Bhagyodaya entry, 'Bhagyodaya Co-Op. Bank Ltd Ahmedabad,Ahmedabad,Gujarat', matching the packet bank (Ahmedabad, Gujarat UCB). Presence on the roster supports insured=true; both verifiers confirmed with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked the archived official Bhagyodaya history page: verbatim 'The Bhagyodaya Co-Operative Bank Ltd. was established in 1972 ... The bank was registered on 29-5-1972 having Reg. No. SE 11789', and the site header shows 'Reg. No: SE 11789, Date: 29/05/1972, RBI Licence No: UBD/GJ/1060/P (16/12/1993)'. The schema allows YYYY-MM-DD when the exact date is published; the society registration date is the bank's inception date. Both verifiers confirmed; identity tied to the packet apex via the live bhagyodayabank.com migration notice.",
+   "value": "1972-05-29",
+   "requested_value": "1972-05-29",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC roster entry gives 'Ahmedabad,Ahmedabad,Gujarat' for the bank (inspected directly, dated 2026-12-21); the archived official site's footer gives 'Regd. & Admin Office, Nava Madhavpura Nr. Delhi Darwaja, Ahmedabad - 380 004 Gujarat, India'. City and state agree across primary regulator record and the bank's own page; both verifiers confirmed (verifiers noted the Scout's RBI PDF could not be text-extracted, so DICGC carries it).",
+   "value": "Ahmedabad, Gujarat",
+   "requested_value": "Ahmedabad, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Name as printed on the bank's own site: live bhagyodayabank.com and the archived history page title both read 'The Bhagyodaya Co-Operative Bank Ltd'. DICGC renders it 'Bhagyodaya Co-Op. Bank Ltd' and the packet alias is 'THE BHAGYODAYA CO OPERATIVE BANK LIMITED' - abbreviation/casing only, no contradiction. Both verifiers confirmed with identity_ok=true.",
+   "value": "The Bhagyodaya Co-Operative Bank Ltd.",
+   "requested_value": "The Bhagyodaya Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Regulator roster (DICGC 'Bhagyodaya Co-Op. Bank Ltd') and the bank's own registration record ('registered on 29-5-1972 having Reg. No. SE 11789' under the state Co-op. Society registrar) establish a state-registered co-operative bank; packet category ucb-o and no government, foreign or joint indicator. Both verifiers confirmed independently.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's own history page places it under the state 'registrar of the Co-op. Society' with a Gujarat society registration number (SE 11789) and head office in Ahmedabad, Gujarat; the archived Gujarat RCS page confirms that office as the state registering authority. The state linkage is what supports the value, not the RCS page alone. Both verifiers confirmed; neither dissented.",
+   "value": "Registrar of Co-operative Societies, Gujarat",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
+  },
+  {
+   "at": "2027-01-01T18:24:32.782576+00:00",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verified verbatim on the archived official bank site in two independent places: body text 'having Reg. No. SE 11789' and the header banner 'Reg. No: SE 11789, Date: 29/05/1972'. Identity chain checked: live bhagyodayabank.com states migration of the official website to the packet apex bhagyodaya.bank.in. Verifier B's note that a branch page on the archived site shows a mismatched IFSC (HDFC0CTBCBL) appears to be a site template artefact and does not touch the registration number printed in the bank's own banner; both verifiers confirmed.",
+   "value": "SE 11789",
+   "requested_value": "SE 11789",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1d968a27",
+    "verifier_a": "verifiera-6b6900dc",
+    "verifier_b": "verifierb-3abf2b75",
+    "reviewer": "review-2dcf7f97"
+   },
+   "bundle": "2027-01-01-180943-batch",
+   "bundle_hashes": {
+    "scout": "19cca320983c2217691b60ea1c6a5274d6584c1800083d6dbab5d580bfc6d4c1",
+    "verifier-a": "a3dadca068ea2f3fdc1c77938ec8227931145988ba73dc53a7c291fc1dd67066",
+    "verifier-b": "668476677f1b649eb161f200e694070defde32cf7eda2f94e01d92b9b496e7fb",
+    "review": "746e379b9dabb132f09267ab60b75f18622e799078f269bce2092ff4ad4ee4ff"
+   }
   }
  ]
 }
