@@ -51511,6 +51511,174 @@
     "verifier-b": "98275ab85091840a7600eae1345fd8cebc119955bb4b3f3259d198ba502f4f9f",
     "review": "311a3b2ce7f1a7350efc127f6e116a7a3a82574d003522fc912b1e546123ed04"
    }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-checked DICGC insured-banks list (fetched 2027-01-01): header reads 'This List has been updated as on December 21, 2026' and the Z section contains 'Zila Sahakari Bank Ltd., (Kanpur),' distinct from namesake Zila Sahakari banks in other districts. Matches packet name and both verifiers confirmed with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the archived official site (Wayback 2024-12-04 snapshot of dcbkanpur.com): 'The Bank commenced its Banking Business in the year 1964'. Year-only value matches date_year schema; both verifiers confirmed. Live domains were unreachable, so the archived official snapshot is the applicable source.",
+   "value": "1964",
+   "requested_value": "1964",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official contact page snapshot: 'Head Office: 30-D , ‘O’-Block, Kidvai Nagar Kanpur (UP) 242001', corroborated by the Dec 2024 AGM press report ('बैंक मुख्यालय 30 डी० ओ० ब्लॉक आलू मण्डी किदवई नगर, कानपुर'). Both verifiers confirmed.",
+   "value": "Kanpur, Uttar Pradesh",
+   "requested_value": "Kanpur, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched UP Commissioner & Registrar of Cooperative Societies record (SocietyId=10279): type DCB, name 'District Cooperative Bank limited Kanpur', division KANPUR; matches packet alias. Fetched INA News AGM report using 'जिला सहकारी बैंक लि०, कानपुर'. Both verifiers confirmed; trading name 'Zila Sahkari Bank Ltd. Kanpur' is the site/DICGC spelling.",
+   "value": "District Cooperative Bank Limited, Kanpur",
+   "requested_value": "District Cooperative Bank Limited, Kanpur",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched both 2026 press reports: Janmat News (2026-08-25) 'बैंक के सचिव व मुख्य कार्यपालक अधिकारी नरेंद्र सिंह वर्मा' and Dainik Bhaskar (Sep 2026, Chaubepur Kanpur Nagar) 'मुख्य कार्यकारी अधिकारी नरेंद्र वर्मा'. Identity tied via chairman S.D. Singh Parihar ('एसडी परिहार' / 'एसडी सिंह परिहार'), matching the 2024 AGM report's 'शिवदयाल सिंह परिहार'. Earlier office-holders (Sunil Kumar Verma on the unmaintained archived site; 'नरेन्द्र कुमार' at the Dec 2024 AGM) predate the within-TTL 2026 reports. Both verifiers confirmed.",
+   "value": "Narendra Singh Verma",
+   "requested_value": "Narendra Singh Verma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site: 'registered under U.P.Co-Op. Societies Act 1965 and is Licensed by Reserve Bank of India Under B.R.Act 1949 (AACS)'; UP Registrar record type DCB; DICGC list entry. Enum 'cooperative' is correct; both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
+  },
+  {
+   "at": "2027-01-01T01:17:48.694100+00:00",
+   "bank_id": "zila-sahakari-bank-kanpur",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched asset.uphq.in SocietyId=10279 page headed 'कार्यालय आयुक्त एवं निबंधक सहकारिता, उत्तर प्रदेश' holding the DCB Kanpur society record; official site confirms registration under the U.P. Co-operative Societies Act 1965. Both verifiers confirmed.",
+   "value": "Commissioner and Registrar, Cooperative Societies, Uttar Pradesh",
+   "requested_value": "Commissioner and Registrar, Cooperative Societies, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-fb9d4f56",
+    "verifier_a": "verifiera-4eb9b204",
+    "verifier_b": "verifierb-697d9580",
+    "reviewer": "review-87eaecb8"
+   },
+   "bundle": "2027-01-01-010959-batch",
+   "bundle_hashes": {
+    "scout": "a6218464163b389651cef6b8d49f12190b83128480477970967e671e98a9a1d8",
+    "verifier-a": "826c4a4d2fdeb7e923b932845d304d9bbd0dfc06410f030516e77b06cf564058",
+    "verifier-b": "8488bf96df513c0f3836086968235ea569e0b0dc560a2fefbcf7439807b6c4dc",
+    "review": "7c99a384fdc39a11bca78a86ac4c6f4cfef0b0dbfe49e97253deea8700246b7e"
+   }
   }
  ]
 }
