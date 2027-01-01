@@ -63035,6 +63035,150 @@
     "verifier-b": "f498cd037f88092a197e82147e95f357e95b5b7b8ede37c71edf832bc5b89c6d",
     "review": "38d0c5d7434fb92b0961bfb209461ccd023eee45500dd11b8ccbc5c4f4844b0e"
    }
+  },
+  {
+   "at": "2027-01-01T11:20:17.596089+00:00",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: page carries 'updated as on December 21, 2026' and the distinct entry 'Amreli Nagarik Sahakari Bank Ltd,,Gujarat'; the namesake 'Amreli Jilla Madhyastha Sah. Bank Ltd' is listed separately, so the entry is unambiguous. Bank site also states 'Amreli Nagarik Sahakari Bank Limited is registered with DICGC'. Both verifiers confirm with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1718fcd",
+    "verifier_a": "verifiera-0eb444a8",
+    "verifier_b": "verifierb-7e6fbb95",
+    "reviewer": "review-cca20d86"
+   },
+   "bundle": "2027-01-01-111436-batch",
+   "bundle_hashes": {
+    "scout": "bf0e531030e30610c50eb99425a220d60820c0f9c42fe454647f870b676c21f9",
+    "verifier-a": "2be00a608810919157f013ef4aeee04a2c364b2485769f033030c4a214eecebd",
+    "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
+    "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
+   }
+  },
+  {
+   "at": "2027-01-01T11:20:17.596089+00:00",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched http://www.ansb.bank.in/bank-history.php (packet apex host) verbatim: 'Amreli Nagarik Sahakari Bank Limited was established in Amreli on 11th June, 1964'. The RBI licence date (11th February, 1998) is a later event and not the establishment date. Both verifiers confirm the exact day.",
+   "value": "1964-06-11",
+   "requested_value": "1964-06-11",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1718fcd",
+    "verifier_a": "verifiera-0eb444a8",
+    "verifier_b": "verifierb-7e6fbb95",
+    "reviewer": "review-cca20d86"
+   },
+   "bundle": "2027-01-01-111436-batch",
+   "bundle_hashes": {
+    "scout": "bf0e531030e30610c50eb99425a220d60820c0f9c42fe454647f870b676c21f9",
+    "verifier-a": "2be00a608810919157f013ef4aeee04a2c364b2485769f033030c4a214eecebd",
+    "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
+    "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
+   }
+  },
+  {
+   "at": "2027-01-01T11:20:17.596089+00:00",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Same fetched bank-history and annual-reports pages use 'Amreli Nagarik Sahakari Bank Limited' (page title and footer copyright). Identity anchored to packet apex ansb.bank.in, Amreli-365601 Gujarat address, GST 24AAATA3191J1ZW and IFSC IBKL0697ANS (prefix ANBX); both verifiers confirm identity_ok.",
+   "value": "Amreli Nagarik Sahakari Bank Limited",
+   "requested_value": "Amreli Nagarik Sahakari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1718fcd",
+    "verifier_a": "verifiera-0eb444a8",
+    "verifier_b": "verifierb-7e6fbb95",
+    "reviewer": "review-cca20d86"
+   },
+   "bundle": "2027-01-01-111436-batch",
+   "bundle_hashes": {
+    "scout": "bf0e531030e30610c50eb99425a220d60820c0f9c42fe454647f870b676c21f9",
+    "verifier-a": "2be00a608810919157f013ef4aeee04a2c364b2485769f033030c4a214eecebd",
+    "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
+    "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
+   }
+  },
+  {
+   "at": "2027-01-01T11:20:17.596089+00:00",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched http://www.ansb.bank.in/annual-reports.php: 'Head Office, Nagarik Bhavan,Keriya Road,Amreli-365601,Gujarat, India.' City and state are directly supported; both verifiers confirm the same value.",
+   "value": "Amreli, Gujarat",
+   "requested_value": "Amreli, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1718fcd",
+    "verifier_a": "verifiera-0eb444a8",
+    "verifier_b": "verifierb-7e6fbb95",
+    "reviewer": "review-cca20d86"
+   },
+   "bundle": "2027-01-01-111436-batch",
+   "bundle_hashes": {
+    "scout": "bf0e531030e30610c50eb99425a220d60820c0f9c42fe454647f870b676c21f9",
+    "verifier-a": "2be00a608810919157f013ef4aeee04a2c364b2485769f033030c4a214eecebd",
+    "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
+    "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
+   }
+  },
+  {
+   "at": "2027-01-01T11:20:17.596089+00:00",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched pages show a registered co-operative society bank: 'Registration No : SE 8905' under 'Bank Detail' and an RBI Urban Banks Department licence 'UBD/GUJ/1546P', plus the fetched history-page statement that the Chairman, Vice Chairman, Managing Director and all Board of Directors serve honorarily. DICGC lists it among co-operative banks. Both verifiers confirm; the Scout's quoted sentence is weak alone but the value is independently grounded.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1718fcd",
+    "verifier_a": "verifiera-0eb444a8",
+    "verifier_b": "verifierb-7e6fbb95",
+    "reviewer": "review-cca20d86"
+   },
+   "bundle": "2027-01-01-111436-batch",
+   "bundle_hashes": {
+    "scout": "bf0e531030e30610c50eb99425a220d60820c0f9c42fe454647f870b676c21f9",
+    "verifier-a": "2be00a608810919157f013ef4aeee04a2c364b2485769f033030c4a214eecebd",
+    "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
+    "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
+   }
+  },
+  {
+   "at": "2027-01-01T11:20:17.596089+00:00",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched http://www.ansb.bank.in/annual-reports.php footer verbatim: 'Bank Detail Registration No : SE 8905', in the same block as 'RBI Licence No : UBD/GUJ/1546P'. Value kept exactly as published. Both verifiers confirm.",
+   "value": "SE 8905",
+   "requested_value": "SE 8905",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f1718fcd",
+    "verifier_a": "verifiera-0eb444a8",
+    "verifier_b": "verifierb-7e6fbb95",
+    "reviewer": "review-cca20d86"
+   },
+   "bundle": "2027-01-01-111436-batch",
+   "bundle_hashes": {
+    "scout": "bf0e531030e30610c50eb99425a220d60820c0f9c42fe454647f870b676c21f9",
+    "verifier-a": "2be00a608810919157f013ef4aeee04a2c364b2485769f033030c4a214eecebd",
+    "verifier-b": "8d392d6d4b6755edc8118bcd365f52073f57ce160afb22ac721facef38d60534",
+    "review": "72c23facb29254919c83c19c60b537360a987e9c4766ebec69efdfc418078bcd"
+   }
   }
  ]
 }
