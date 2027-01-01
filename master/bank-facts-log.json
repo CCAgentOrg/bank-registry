@@ -67463,6 +67463,198 @@
     "verifier-b": "0952bad6952987a3f74161de957ea86f158ecb45eaeea07573880c962c95f83b",
     "review": "59cc566f7e02bcd3c38ec2e419d7f7269fc5ef3cf4e221bcf724d5f0520182bd"
    }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://bavla.bank.in/bank-profile/ at the packet apex; it carries the line 'DICGC Assurance [The Bavla Nagrik Sahakari Bank Ltd. is registered with DICGC]'. I also fetched the DICGC 'List of Insured Banks' (dicgc.org.in/insured-banks, page states updated as on December 21, 2026) and it lists 'Bavla Nagrik Sahakari Bank Ltd,Ahmedabad,Gujarat' under B. Both verifiers confirmed the same value; identity tied by apex domain and legal name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Bank Profile table row reads 'Registration No. SE-15373, Dt. 28-03-1980' (DD-MM-YYYY, so 1980-03-28) and the Bank History page says the bank is 'established in 1980'. Both verifiers confirmed the exact date; the exact date is published by the bank itself.",
+   "value": "1980-03-28",
+   "requested_value": "1980-03-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Bank Profile page reads 'Head Office: Address : Main Bazar, Bavla-382220 Dist-Ahmedabad' and 'Registration Office Main Bazar, Bavla. 382220. Dist. Ahmedabad. Gujarat'; DICGC's insured-bank entry 'Bavla Nagrik Sahakari Bank Ltd,Ahmedabad,Gujarat' agrees. City and state are supported; both verifiers confirmed.",
+   "value": "Bavla, Gujarat",
+   "requested_value": "Bavla, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched pages show the site title 'The Bavla Nagarik Sahakari Bank Ltd. - Bavla' and footer 'Copyright 2027 (c) The Bavla Nagarik Sahakari Bank Ltd.'. The transliteration 'Nagrik' also appears on the site and in the DICGC list, which is consistent with the packet alias 'THE BAVLA NAGRIK SAHAKARI BANK LTD' rather than a different entity. Both verifiers confirmed.",
+   "value": "The Bavla Nagarik Sahakari Bank Ltd.",
+   "requested_value": "The Bavla Nagarik Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://bavla.bank.in/board-of-directors/ on 2027-01-01; the board listing reads 'HIRENKUMAR J. PATEL MANAGING DIRECTOR' alongside the Chairman and directors, and the page footer is dated 2027. Office-holder only, in scope. Both verifiers confirmed.",
+   "value": "Hirenkumar J. Patel",
+   "requested_value": "Hirenkumar J. Patel",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Bank History page describes 'The Bavla Nagarik Sahakari Bank Ltd ... co-operative bank in Bavla, established in 1980', and the Bank Profile lists a state co-operative society registration number 'SE-15373' and an RBI licence 'ACD GJ-214O'. Matches packet category ucb-o. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No fetched source names the registering authority. I re-fetched the Bank Profile page and it contains no occurrence of 'Registrar', 'Co-operative Societies', 'Commissioner' or similar wording: it shows only 'Registration Office Main Bazar, Bavla. 382220. Dist. Ahmedabad. Gujarat' and 'Registration No. SE-15373, Dt. 28-03-1980'. Verifier A confirmed but itself noted the exact authority phrase is not printed on the page; Verifier B abstained on the same ground, and the Gujarat co-operation / cooperatives.gov.in portals the Scout tried timed out. 'Registrar of Co-operative Societies, Gujarat' is an inference from a Gujarat state society registration, not a sourced value - held for a fresh bundle with a primary Gujarat RCS or Ministry of Cooperation record.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
+  },
+  {
+   "at": "2027-01-01T17:18:47.455063+00:00",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Bank Profile table row on the official site at the packet apex reads 'Registration No. SE-15373, Dt. 28-03-1980'. Both verifiers confirmed the same value.",
+   "value": "SE-15373",
+   "requested_value": "SE-15373",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-984f1ce0",
+    "verifier_a": "verifiera-5eed97c0",
+    "verifier_b": "verifierb-9ed1bb34",
+    "reviewer": "review-957f4459"
+   },
+   "bundle": "2027-01-01-170927-batch",
+   "bundle_hashes": {
+    "scout": "b54ebf43170270ccda08e77b67f605c42e606b09431a8862df6580b39cb53893",
+    "verifier-a": "2c7fd6b4df62a3dcc7e60f72af8b07bd19787f1767eebc4cedcb85083002a648",
+    "verifier-b": "7784a3f05a3fae3899fc2e3c5150873e59cf630316880fd05a67a3e72d8e8b38",
+    "review": "cf8f5b880a4a608c04daad7e29cdda2bdc303b5ad024dc644c2a4eda55c8455e"
+   }
   }
  ]
 }
