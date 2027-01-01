@@ -56003,6 +56003,198 @@
     "verifier-b": "9ff9ee047f3f417563ddc1b1ffdbafa75479d8e1fd76b68596a89a745a7e0b22",
     "review": "cb6a0f4bf20d1a6547b70356bb0021a941679da655c1f4f0969fccd261456d13"
    }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched akolaurban.bank.in/about-bank (canonical apex): 'Year of Establishment | 19th April 1963' and narrative 'serving ... since 19th April 1963'. Both verifiers independently confirm; identity tied by title 'The Akola Urban Co-Operative Bank Ltd., Akola' and registered office in Akola.",
+   "value": "1963-04-19",
+   "requested_value": "1963-04-19",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-bank page gives registered office 'Jankalyan, 58-59, Toshniwal Layout, ... Murtizapur Road, Akola - 444001'; MSCS registry entry (PDF read in this run, serial 109) gives 'Akola 444001 (M.S.)' with area Maharashtra & Madhya Pradesh. Both verifiers confirm.",
+   "value": "Akola, Maharashtra",
+   "requested_value": "Akola, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-bank page states 'The Akola Urban Co-operative Bank Ltd., Akola (THE AKOLA URBAN CO-OPERATIVE BANK LTD., AKOLA) is a Multi-State Scheduled Co-operative Bank'; matches packet alias. MSCS registry lists the same entity at the same registered office (namesake Akola Janata Commercial Cooperative Bank Ltd. is entry 83, distinct). Both verifiers confirm.",
+   "value": "The Akola Urban Co-operative Bank Ltd., Akola",
+   "requested_value": "The Akola Urban Co-operative Bank Ltd., Akola",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched akolaurban.bank.in/bord-of-directors shows card 'Chief Executive Officer' with 'Shri. Rajan Madhukar Sontakke' and portrait file 'Sontakke Rajan Madhukar.jpg'. Both verifiers independently confirm from the bank's live board page (Verifier B also the contact page).",
+   "value": "Rajan Madhukar Sontakke",
+   "requested_value": "Rajan Madhukar Sontakke",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-bank page describes the bank as a 'Multi-State Scheduled Co-operative Bank'; MSCS registry entry 109 confirms registration under the Multi-State Co-operative Societies Act. Both verifiers confirm; enum 'cooperative' applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about-bank footer states 'Deposits are insured up to ₹5,00,000 per depositor by DICGC (Subsidiary of RBI)'; independently fetched dicgc.org.in/insured-banks lists 'Akola Urban Co-Operative Bank Ltd.,,Akola,Maharashtra'. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "PDF text extracted in this run from the CRCS MSCS registry list: entry '109 The Akola Urban Cooperative Bank Ltd., “Jankalyan”, 58-59, Toshniwal Layout, Near Milk Scheme, Murtizapur Road, Akola 444001 (M.S.) ... Akola 31.8.2000 MSCS/CR/109/2000 Amend on 10-12-2015'. Both verifiers confirm the same entry.",
+   "value": "MSCS/CR/109/2000",
+   "requested_value": "MSCS/CR/109/2000",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
+  },
+  {
+   "at": "2027-01-01T05:11:20.261789+00:00",
+   "bank_id": "akola-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The fetched MSCS registry PDF is the CRCS list 'registered under MSCS Act w.e.f. 1986 onwards' and carries this bank at serial 109 with a MSCS/CR number; the archived crcs.gov.in snapshot identifies the Central Registrar as the statutory registration body for MSCS. Both verifiers confirm; crcs.gov.in direct fetch TLS failure was handled via archive as noted by both.",
+   "value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "requested_value": "Central Registrar of Cooperative Societies (CRCS), Ministry of Cooperation, Government of India",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-be8af02e",
+    "verifier_a": "verifiera-fb79ad26",
+    "verifier_b": "verifierb-a1ed7ff0",
+    "reviewer": "review-5aa81cdf"
+   },
+   "bundle": "2027-01-01-050102-batch",
+   "bundle_hashes": {
+    "scout": "5871003bb67810e41694519b28a210a15869c8368083d5ebf9848063c79faae9",
+    "verifier-a": "b7725372a7ba8f20ec1495f22b3d63e5a40f82f02dddbe701f10b871a4a3cf0c",
+    "verifier-b": "e98146652314a5ca7a295df964ee9799fdca8f39de83d7b6c4dbc2d1068ba69c",
+    "review": "b8e2910177ed8d625e371bb1652677bffe853caa28f00b88caf0a15286f5bac7"
+   }
   }
  ]
 }
