@@ -74775,6 +74775,126 @@
     "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
     "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
    }
+  },
+  {
+   "at": "2027-01-02T05:16:09.182054+00:00",
+   "bank_id": "hadagali-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Re-fetched https://www.dicgc.org.in/insured-banks (HTTP 200): the active 'List of Insured Banks', page states 'updated as on December 21, 2026' and links 21.12.2026-updated-list-of-active-insured-banks.xlsx, contains the row 'Hadagali Urban Coop Bank Ltd,Hadagali,Karnataka' in the H section (between Guwahati Co-Operative Urban Bank Ltd and Halol Mercantile Co-Operative Bank Ltd). Only one Hadagali bank appears; identity tied to the packet bank via the GLEIF record validated as the registry's GSTIN 29AAAAH5336D1ZW. Both verifiers confirmed with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2da706a5",
+    "verifier_a": "verifiera-77445326",
+    "verifier_b": "verifierb-36d5e1ad",
+    "reviewer": "review-73008551"
+   },
+   "bundle": "2027-01-02-050450-batch",
+   "bundle_hashes": {
+    "scout": "f95c90bec44f6fdd444a31cdde3c755f4e15eb27d50e9ebcdddc52cdab633f0b",
+    "verifier-a": "b35705bd61b4cfc7d3e598fc3b9f3c34c5137b2abb5da4bdc5182b9784db678f",
+    "verifier-b": "ebc6dfae1a328e6da913e33f8318e85fabbff8ed2f69f03fd9355d5be74ef453",
+    "review": "8d7dd9efa91fa5fc55fd82cbd57555261995e12c6192411618c19a45b2090444"
+   }
+  },
+  {
+   "at": "2027-01-02T05:16:09.182054+00:00",
+   "bank_id": "hadagali-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched GLEIF LEI record 335800HIATARFMK7IF79 (golden copy 2027-01-02): entity.legalName.name is exactly 'HADAGALI URBAN CO OPERATIVE BANK LIMITED', status ACTIVE, legalForm FPZK, otherNames empty, validatedAs GSTIN 29AAAAH5336D1ZW matching the registry GSTIN for this bank, address Hoovina Hadagalli 583219 Karnataka. Equals the packet alias. DICGC prints the shortened 'Hadagali Urban Coop Bank Ltd'. Both verifiers confirmed with identity_ok=true.",
+   "value": "HADAGALI URBAN CO OPERATIVE BANK LIMITED",
+   "requested_value": "HADAGALI URBAN CO OPERATIVE BANK LIMITED",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2da706a5",
+    "verifier_a": "verifiera-77445326",
+    "verifier_b": "verifierb-36d5e1ad",
+    "reviewer": "review-73008551"
+   },
+   "bundle": "2027-01-02-050450-batch",
+   "bundle_hashes": {
+    "scout": "f95c90bec44f6fdd444a31cdde3c755f4e15eb27d50e9ebcdddc52cdab633f0b",
+    "verifier-a": "b35705bd61b4cfc7d3e598fc3b9f3c34c5137b2abb5da4bdc5182b9784db678f",
+    "verifier-b": "ebc6dfae1a328e6da913e33f8318e85fabbff8ed2f69f03fd9355d5be74ef453",
+    "review": "8d7dd9efa91fa5fc55fd82cbd57555261995e12c6192411618c19a45b2090444"
+   }
+  },
+  {
+   "at": "2027-01-02T05:16:09.182054+00:00",
+   "bank_id": "hadagali-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My own fetches support the town-and-state value: DICGC active insured list row 'Hadagali Urban Coop Bank Ltd,Hadagali,Karnataka'; GLEIF legal and headquarters addresses both show addressLines 'PLOT NO 143A/1 & 143A/2, WARD NO 9','HOLAGUNDI MAIN ROAD','HOOVINA HADAGALLI', city VIJAYANAGARA, region IN-KA, country IN, postalCode 583219 (Hoovina Hadagalli, Vijayanagara district, Karnataka). The packet apex hadagaliurban.bank.in is an under-construction placeholder and contributed nothing. Both verifiers confirmed.",
+   "value": "Hadagali, Karnataka",
+   "requested_value": "Hadagali, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2da706a5",
+    "verifier_a": "verifiera-77445326",
+    "verifier_b": "verifierb-36d5e1ad",
+    "reviewer": "review-73008551"
+   },
+   "bundle": "2027-01-02-050450-batch",
+   "bundle_hashes": {
+    "scout": "f95c90bec44f6fdd444a31cdde3c755f4e15eb27d50e9ebcdddc52cdab633f0b",
+    "verifier-a": "b35705bd61b4cfc7d3e598fc3b9f3c34c5137b2abb5da4bdc5182b9784db678f",
+    "verifier-b": "ebc6dfae1a328e6da913e33f8318e85fabbff8ed2f69f03fd9355d5be74ef453",
+    "review": "8d7dd9efa91fa5fc55fd82cbd57555261995e12c6192411618c19a45b2090444"
+   }
+  },
+  {
+   "at": "2027-01-02T05:16:09.182054+00:00",
+   "bank_id": "hadagali-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Directly fetched GLEIF LEI 335800HIATARFMK7IF79: entity.creationDate '1998-11-02T18:30:00Z', i.e. 1998-11-03 00:00 IST — the year 1998 is unambiguous either side of the UTC/IST boundary and matches the year-precision value. No registrar or RBI source was fetched to refine the date, so year precision is correct. Both verifiers confirmed with identity_ok=true.",
+   "value": "1998",
+   "requested_value": "1998",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2da706a5",
+    "verifier_a": "verifiera-77445326",
+    "verifier_b": "verifierb-36d5e1ad",
+    "reviewer": "review-73008551"
+   },
+   "bundle": "2027-01-02-050450-batch",
+   "bundle_hashes": {
+    "scout": "f95c90bec44f6fdd444a31cdde3c755f4e15eb27d50e9ebcdddc52cdab633f0b",
+    "verifier-a": "b35705bd61b4cfc7d3e598fc3b9f3c34c5137b2abb5da4bdc5182b9784db678f",
+    "verifier-b": "ebc6dfae1a328e6da913e33f8318e85fabbff8ed2f69f03fd9355d5be74ef453",
+    "review": "8d7dd9efa91fa5fc55fd82cbd57555261995e12c6192411618c19a45b2090444"
+   }
+  },
+  {
+   "at": "2027-01-02T05:16:09.182054+00:00",
+   "bank_id": "hadagali-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record fetched directly shows legal name 'HADAGALI URBAN CO OPERATIVE BANK LIMITED', legalForm FPZK, eventGroups all STANDALONE with no associatedEntity/parent; DICGC active insured list carries it as 'Hadagali Urban Coop Bank Ltd'. Packet category ucb-o. 'cooperative' is the correct enum; both verifiers confirmed with identity_ok=true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2da706a5",
+    "verifier_a": "verifiera-77445326",
+    "verifier_b": "verifierb-36d5e1ad",
+    "reviewer": "review-73008551"
+   },
+   "bundle": "2027-01-02-050450-batch",
+   "bundle_hashes": {
+    "scout": "f95c90bec44f6fdd444a31cdde3c755f4e15eb27d50e9ebcdddc52cdab633f0b",
+    "verifier-a": "b35705bd61b4cfc7d3e598fc3b9f3c34c5137b2abb5da4bdc5182b9784db678f",
+    "verifier-b": "ebc6dfae1a328e6da913e33f8318e85fabbff8ed2f69f03fd9355d5be74ef453",
+    "review": "8d7dd9efa91fa5fc55fd82cbd57555261995e12c6192411618c19a45b2090444"
+   }
   }
  ]
 }
