@@ -76147,6 +76147,198 @@
     "verifier-b": "25f7c7f5dfa499428fbbcff1bd39b345f7584465a1bfaf2bb5a8f7da32d06e35",
     "review": "2a0702faa0d469bdea71746cb5d30b0d1cb2d831d6649154c7fab5843dd6705b"
    }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Independently confirmed by both verifiers and by my own fetch: DICGC's list of insured banks (updated as on 2026-12-21) carries 'Indore Cloth Market Co-Op Bank Ltd.,,Indore,Madhya Pradesh', and the bank's official homepage states it is registered with DICGC. Identity tied by packet apex icmbankltd.bank.in, name and Indore, M.P. listing.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my fetch shows the official site header/sidebar publishes 'स्थापना दिवस : बसंत पंचमी संवत् 2030 - दिनांक 28 जनवरी 1974' and the history page states society registration on 01.03.1973 with RBI banking licence on 28 जनवरी 1974. The published foundation date/1974 licence date supports the claimed value; 1973-03-01 is the co-operative registration date, noted but not contradicting the bank's own establishment date.",
+   "value": "1974-01-28",
+   "requested_value": "1974-01-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my fetch of Contact.html shows 'HEAD OFFICE (प्रधान कार्यालय) ... ADMINISTRATIVE HEADQUARTERS ... 23, SIR HUKAMCHAND MARG, ITWARIYA BAZAR INDORE (M.P.) PinCode- 452 002'; the site-wide header also prints Indore, M.P. - 452002, and the DICGC list independently places the bank in Indore, Madhya Pradesh.",
+   "value": "Indore, Madhya Pradesh",
+   "requested_value": "Indore, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch shows the live homepage text 'INDORE CLOTH MARKET CO.OP. BANK LTD. is Registered with DICGC.' and footer 'INDORE CLOTH MARKET CO.OP BANK LTD. INDORE', consistent with DICGC's list name 'Indore Cloth Market Co-Op Bank Ltd.' and the Hindi header. The Scout's cited English history quote is in a commented-out block, but the visible pages independently carry the same legal name.",
+   "value": "Indore Cloth Market Co-op. Bank Ltd.",
+   "requested_value": "Indore Cloth Market Co-op. Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my fetch shows Management.html row 1 'ACTING MANAGER / HEAD OFFICE / MR. JAGDISH CHANDRA BAHETY' and Manager-msg.html signed 'श्री जगदीश चन्द्र बाहेती (प्रभारी प्रबंधक)'. No MD/CEO title is published; the Acting Manager is the top head-office executive office-holder, so the claimed value with its qualifier is supported. Spelling variants BAHETY/Baheti/bाहेती are transliterations of the same name.",
+   "value": "Jagdish Chandra Baheti (Acting Manager)",
+   "requested_value": "Jagdish Chandra Baheti (Acting Manager)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch of the visible history page shows 'बैंक को 01.03.1973 को सहकारिता विभाग में पंजीकृत किया गया था' (registered with the Co-operative Department), and the bank is a co-operative society (name 'Co-op. Bank Ltd.', member share capital), matching enum 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; my fetch shows the visible history text registering the bank with सहकारिता विभाग (Co-operative Department) on 01.03.1973, and the bank's registered office/head office is in Indore, Madhya Pradesh (also its DICGC-state), so the state Co-operative Department is the registering authority. The English Scout quote was in a commented-out block, but the visible Hindi text supports the claim.",
+   "value": "Co-operative Department, Madhya Pradesh",
+   "requested_value": "Co-operative Department, Madhya Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
+  },
+  {
+   "at": "2027-01-02T07:14:48.404954+00:00",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed and my fetch shows the site-wide header on the homepage and all fetched pages: 'पंजीयन क्रमांक 130/1-3-1973'; the '1-3-1973' suffix is consistent with the 01.03.1973 society registration date on bankhistory.html.",
+   "value": "130/1-3-1973",
+   "requested_value": "130/1-3-1973",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c597abcf",
+    "verifier_a": "verifiera-d95a049d",
+    "verifier_b": "verifierb-c0e49e57",
+    "reviewer": "review-725044f6"
+   },
+   "bundle": "2027-01-02-071015-batch",
+   "bundle_hashes": {
+    "scout": "1c71e477a710424a6e39986721cb2226597d63018f01b5572e86f0df00636aa8",
+    "verifier-a": "ae76d04c03bd30c43c0a4585b48e4d4e9f790f3dcf5955315d54a48b9f0abbf9",
+    "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
+    "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
+   }
   }
  ]
 }
