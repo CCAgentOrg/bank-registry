@@ -80129,6 +80129,202 @@
     "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
     "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
    }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched DICGC's insured-banks list on 2027-01-02 and it names 'Karamana Co-Operative Urban Bank Ltd.,Thiruvananthapuram,Kerala'; the bank's history.php states 'Qualified for insurance under DICGC'. Identity tied by apex karamanaurban.bank.in and name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched homepage states 'We started functioning on 13-05-1928 as Paraspara Sahaya Sahakarana Sangham' and history.php states '1928 -Started functioning on 13/05/1928'. Exact date published, YYYY-MM-DD format.",
+   "value": "1928-05-13",
+   "requested_value": "1928-05-13",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched homepage states the bank started in 1928 as 'Paraspara Sahaya Sahakarana Sangham' and was re-registered in 1969. Variant spelling 'Parasppara Sahaya Sahakarana Sankham' appears on bank.php/history.php for the same founding name.",
+   "value": [
+    "Paraspara Sahaya Sahakarana Sangham"
+   ],
+   "requested_value": [
+    "Paraspara Sahaya Sahakarana Sangham"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; DICGC insured-banks list (fetched) shows Thiruvananthapuram, Kerala and the bank homepage footer states 'Head Office:Karamana, Thiruvananthapuram'.",
+   "value": "Thiruvananthapuram, Kerala",
+   "requested_value": "Thiruvananthapuram, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; DICGC insured-banks list (fetched) names 'Karamana Co-Operative Urban Bank Ltd.' and the bank homepage carries the heading 'About Karamana Co-Operative Urban Bank Ltd'. (Scout's bank.php quote was imprecise, but the value is supported by DICGC and the homepage.)",
+   "value": "Karamana Co-Operative Urban Bank Ltd",
+   "requested_value": "Karamana Co-Operative Urban Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched bank.php states 'Now functions as non-scheduled Urban Co-operative bank' and history.php records re-registration as a Primary Co-operative Society under the Co-operative Societies Act. Enum 'cooperative' is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the Kerala High Court judgment states the bank is 'registered under the Kerala Co-operative Societies Act' and fetched bank.php says 'state registrar oversee Co-operative Governance' in Kerala. The value is the statutory title of that authority.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
+  },
+  {
+   "at": "2027-01-02T18:11:56.164079+00:00",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; fetched homepage/footer states 'Ltd.No.1761' and the Kerala High Court record on Indian Kanoon (fetched) names 'KARAMANA CO-OPERATIVE URBAN BANK LTD., NO.1761, KARAMANA .O.,THIRUVANANTHAPURAM'.",
+   "value": "1761",
+   "requested_value": "1761",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-51316aa9",
+    "verifier_a": "verifiera-3a75844d",
+    "verifier_b": "verifierb-70724f70",
+    "reviewer": "review-f3d51b1d"
+   },
+   "bundle": "2027-01-02-180926-batch",
+   "bundle_hashes": {
+    "scout": "1b7a4d16d898ddac8ad5adce0e581439b6003dc20f1c0f06dc3423a665e7d0d6",
+    "verifier-a": "0bcae30c9c4ae98d3e0ce3a56c6ff6e37d6f76da3c43b2e9d603b23a018dceda",
+    "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
+    "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
+   }
   }
  ]
 }
