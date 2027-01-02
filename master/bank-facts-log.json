@@ -78121,6 +78121,126 @@
     "verifier-b": "867b70d1fca0acce4cb5c7a9b0e21a1fd0d2c6fa94af1dc83fa81a3e4e15c5a5",
     "review": "f48132da183797796306b2dc05c0dd5b5338d1522df72b8c363f8c5ab14a34e7"
    }
+  },
+  {
+   "at": "2027-01-02T11:08:13.751408+00:00",
+   "bank_id": "jansewa-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok=true on the same value; I fetched GLEIF LEI record 335800HKEWKTOS86E898 myself (legalName.name 'JANSEWA URBAN CO-OPERATIVE BANK LIMITED', city NAGPUR, IN-MH 440002, validatedAs GSTIN 27AAAAJ3793L1Z8, corroborationLevel FULLY_CORROBORATED) and jucbank.co.in/our-branches ('JanSewa Urban Co-Operative bank Limited. Nagpur'). Entity tied to the packet's IFSC prefix JSWX/Nagpur, distinct from Janseva Nagari Sahakari Bank Ltd. Bhoom and Janaseva Co-operative Bank Nashik (separate DICGC entries).",
+   "value": "Jansewa Urban Co-operative Bank Limited",
+   "requested_value": "Jansewa Urban Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b671717",
+    "verifier_a": "verifiera-995dcc28",
+    "verifier_b": "verifierb-590f978f",
+    "reviewer": "review-7bd83348"
+   },
+   "bundle": "2027-01-02-110110-batch",
+   "bundle_hashes": {
+    "scout": "8cdc2484a0f6c0bdbac73273c56f8ced06f9a181ee376e68dba462e2f1bbc6b5",
+    "verifier-a": "4d56b7a3aedb39ce29322c0a5252463d6173c43f2d6b6163a489f111ed73c1af",
+    "verifier-b": "d64ce39f6c7581277d536b7bb4c9b6d3f0a7f1e4cfcd717f2eff55a76d3e66a3",
+    "review": "644bbed0eafe74b787f2284dcc429803d5350b952d8e53672de54b80b5a6aa6f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:08:13.751408+00:00",
+   "bank_id": "jansewa-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; my own fetch of jucbank.co.in/our-branches shows 'Branch 1 /Head Office : 1st Floor , Madhavleela Complex, Maskasath,Chowk, Itwari Nagpur - 440002' and GLEIF headquarters/legal address gives city NAGPUR, region IN-MH, postalCode 440002.",
+   "value": "Nagpur, Maharashtra",
+   "requested_value": "Nagpur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b671717",
+    "verifier_a": "verifiera-995dcc28",
+    "verifier_b": "verifierb-590f978f",
+    "reviewer": "review-7bd83348"
+   },
+   "bundle": "2027-01-02-110110-batch",
+   "bundle_hashes": {
+    "scout": "8cdc2484a0f6c0bdbac73273c56f8ced06f9a181ee376e68dba462e2f1bbc6b5",
+    "verifier-a": "4d56b7a3aedb39ce29322c0a5252463d6173c43f2d6b6163a489f111ed73c1af",
+    "verifier-b": "d64ce39f6c7581277d536b7bb4c9b6d3f0a7f1e4cfcd717f2eff55a76d3e66a3",
+    "review": "644bbed0eafe74b787f2284dcc429803d5350b952d8e53672de54b80b5a6aa6f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:08:13.751408+00:00",
+   "bank_id": "jansewa-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the bank's own site names it 'JanSewa Urban Co-Operative bank Limited', DICGC lists it as 'Janseva Urban Coop. Bank Ltd.,Nagpur,Maharashtra', and the packet category is ucb-o. Cooperative ownership is directly supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b671717",
+    "verifier_a": "verifiera-995dcc28",
+    "verifier_b": "verifierb-590f978f",
+    "reviewer": "review-7bd83348"
+   },
+   "bundle": "2027-01-02-110110-batch",
+   "bundle_hashes": {
+    "scout": "8cdc2484a0f6c0bdbac73273c56f8ced06f9a181ee376e68dba462e2f1bbc6b5",
+    "verifier-a": "4d56b7a3aedb39ce29322c0a5252463d6173c43f2d6b6163a489f111ed73c1af",
+    "verifier-b": "d64ce39f6c7581277d536b7bb4c9b6d3f0a7f1e4cfcd717f2eff55a76d3e66a3",
+    "review": "644bbed0eafe74b787f2284dcc429803d5350b952d8e53672de54b80b5a6aa6f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:08:13.751408+00:00",
+   "bank_id": "jansewa-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm from GLEIF; my own fetch of the LEI record shows entity creationDate '1999-04-04T18:30:00Z' (5 April 1999 IST), so the year 1999 is supported. Year-only value retained as claimed; no exact-date claim was made and I do not invent one.",
+   "value": "1999",
+   "requested_value": "1999",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b671717",
+    "verifier_a": "verifiera-995dcc28",
+    "verifier_b": "verifierb-590f978f",
+    "reviewer": "review-7bd83348"
+   },
+   "bundle": "2027-01-02-110110-batch",
+   "bundle_hashes": {
+    "scout": "8cdc2484a0f6c0bdbac73273c56f8ced06f9a181ee376e68dba462e2f1bbc6b5",
+    "verifier-a": "4d56b7a3aedb39ce29322c0a5252463d6173c43f2d6b6163a489f111ed73c1af",
+    "verifier-b": "d64ce39f6c7581277d536b7bb4c9b6d3f0a7f1e4cfcd717f2eff55a76d3e66a3",
+    "review": "644bbed0eafe74b787f2284dcc429803d5350b952d8e53672de54b80b5a6aa6f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:08:13.751408+00:00",
+   "bank_id": "jansewa-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched https://www.dicgc.org.in/insured-banks directly and it states 'This List has been updated as on December 21, 2026' and lists 'Janseva Urban Coop. Bank Ltd.,Nagpur,Maharashtra'. The Nagpur/Maharashtra entry matches this bank (spelling variant of Jansewa); the separately listed 'Janseva Nagari Sahkari Bank Ltd. Bhum.,Usmanabad,Maharashtra' is a different bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9b671717",
+    "verifier_a": "verifiera-995dcc28",
+    "verifier_b": "verifierb-590f978f",
+    "reviewer": "review-7bd83348"
+   },
+   "bundle": "2027-01-02-110110-batch",
+   "bundle_hashes": {
+    "scout": "8cdc2484a0f6c0bdbac73273c56f8ced06f9a181ee376e68dba462e2f1bbc6b5",
+    "verifier-a": "4d56b7a3aedb39ce29322c0a5252463d6173c43f2d6b6163a489f111ed73c1af",
+    "verifier-b": "d64ce39f6c7581277d536b7bb4c9b6d3f0a7f1e4cfcd717f2eff55a76d3e66a3",
+    "review": "644bbed0eafe74b787f2284dcc429803d5350b952d8e53672de54b80b5a6aa6f"
+   }
   }
  ]
 }
