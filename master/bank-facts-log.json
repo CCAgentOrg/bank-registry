@@ -74579,6 +74579,202 @@
     "verifier-b": "a5779b59a6d561cd8d86078fdec7a8b5c01d6f28ed1370052b19200b59136af7",
     "review": "ddba877bc28ce29527acd8d370ebcd801eebf66b3a9954a9fb2f7936ad9daa39"
    }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://guntururban.bank.in/api/public/index.php/api/admin/settings directly; it returns site_name \"The Guntur Co-operative Urban Bank Ltd.\" and the same payload's SEO title is 'The Guntur Co-Operative Urban Bank Limited - GCUB', with the RBI-circular domain-migration notice from guntururbanbank.org to the packet apex guntururban.bank.in. Both verifiers confirm the identical value; identity tied by packet apex, name and Guntur address.",
+   "value": "The Guntur Co-operative Urban Bank Ltd.",
+   "requested_value": "The Guntur Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://guntururban.bank.in/api/public/index.php/api/bank-about: \"Established in 1947, amidst the dawn of India's independence\"; the timeline separately records 1947 Inception as a Produce Consumers Co-operative Society and 1949 Urban Bank Conversion, so the year-only 1947 value matches the published establishment year. Both verifiers confirm.",
+   "value": "1947",
+   "requested_value": "1947",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-about payload shows the timeline entry {\"year\":\"1947\",\"title\":\"Inception\",\"description\":\"Established as Produce Consumers Co-operative Society\"} and the welcome text \"Our journey from a \\\"Produce Consumers Co-operative Society\\\" to a premier Urban Co-operative Bank\". Both verifiers confirm the same single-element list.",
+   "value": [
+    "Produce Consumers Co-operative Society"
+   ],
+   "requested_value": [
+    "Produce Consumers Co-operative Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched settings payload: address \"Door No:5-25-26, 3/2, Brodipet, Guntur, Andhra Pradesh\"; the branches endpoint's head-office record (is_head_office \"1\") gives \"Registered Office: Door NO.5-25-26, 3/2 BRODIPET GUNTUR -522002\", region GUNTUR. Both verifiers confirm the exact value.",
+   "value": "Guntur, Andhra Pradesh",
+   "requested_value": "Guntur, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched bank-about text states the bank is \"operating under the Andhra Pradesh Mutually Aided Co-operative Societies Act, 1995, we blend cooperative values with modern banking efficiency\", and the settings site_name is a Co-operative Urban Bank; the cooperative enum value is directly supported. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://guntururban.bank.in/api/public/index.php/api/board-directors: record id 15 {\"name\":\"Sri Nanneboina Sanjeevarao\",\"designation\":\"CHIEF EXECUTIVE OFFICER\"} with status \"active\" and updated_at \"2026-07-16 09:47:45\", within the 365-day TTL; the listed Chairman and directors are separate entries. Both verifiers confirm the same value.",
+   "value": "Nanneboina Sanjeevarao",
+   "requested_value": "Nanneboina Sanjeevarao",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the official site bundle https://guntururban.bank.in/assets/DICGCCertificate-DV4zcj4p.js served from the packet apex; it names the bank explicitly: \"The Guntur Co-Operative Urban Bank Limited is registered with the Deposit Insurance and Credit Guarantee Corporation (DICGC). All eligible deposits are insured up to a maximum of Rs 5,00,000 ... per depositor\", plus a 'GCUB is DICGC Insured' block. Both verifiers confirm. Caveat noted in bundle notes: the backing /api/public/index.php/api/dicgc-certificate returned 404 when I fetched it, so the JS bundle text is the evidence; the DICGC register itself was not fetched.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
+  },
+  {
+   "at": "2027-01-02T05:07:09.272221+00:00",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The only fetched source (bank-about) names the governing statute (Andhra Pradesh Mutually Aided Co-operative Societies Act, 1995), not any registering authority; the claimed string \"Registrar of Mutually Aided Co-operative Societies, Andhra Pradesh\" is an inference from the Act, not text on any fetched source. Both verifiers abstained rather than confirmed. Compounding this, the same page's timeline is internally contradictory about registration: 1949 'Urban Bank Conversion' is described as \"Registered under Andhra Pradesh Mutually Aided Co-operative Societies Act, 1995\" (anachronistic) while 1998 says \"Adopted the AP Mutually Aided Co-operative Societies Act, 1995\", so it cannot be settled from fetched sources whether the registering authority was the Registrar of Co-operative Societies, Andhra Pradesh or the MACS Registrar. No source supports the exact value; hold for fresh research.",
+   "value": null,
+   "requested_value": "Registrar of Mutually Aided Co-operative Societies, Andhra Pradesh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-a5351e83",
+    "verifier_a": "verifiera-b1f62324",
+    "verifier_b": "verifierb-303dc7b6",
+    "reviewer": "review-b8156b93"
+   },
+   "bundle": "2027-01-02-050102-batch",
+   "bundle_hashes": {
+    "scout": "d42f6d79debb7f5defb3c15a206853b98027fc43f6fedffac6c1877d69532007",
+    "verifier-a": "60b7980a3c0302cdfe8be16535231fecba0c04d4a73da5be61f2f5d9cd78a3bd",
+    "verifier-b": "685a1ab254fa0c648af90ac716f96641fb24fdbc371643d4c9007a04c533adec",
+    "review": "f9dadecdd63aca100a50b16fb08df6e5e1206c315d5436c4c771e2957c584fa9"
+   }
   }
  ]
 }
