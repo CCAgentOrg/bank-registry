@@ -76651,6 +76651,152 @@
     "verifier-b": "80d11fb82c42bc6bddbd69cf360b8906334140cc7307bedf2079eddddb952f93",
     "review": "676c0f7ccacab1e357f196d4cffa6b2f40a9147ca62f7380abc19782d1618d07"
    }
+  },
+  {
+   "at": "2027-01-02T09:07:50.724009+00:00",
+   "bank_id": "jalandhar-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC List of Insured Banks fetched directly in this review contains the entry 'Jullundar Central Coop. Bank Ltd' (between Jugalkishor Tapdiya and Junagadh Commercial), matching the packet alias 'THE JULLUNDUR CENTRAL COOPERATIVE BANK LIMITED'; both verifiers independently confirmed the same value against the same official register.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b488a00a",
+    "verifier_a": "verifiera-7a82ff8a",
+    "verifier_b": "verifierb-9dfa3141",
+    "reviewer": "review-673897b4"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e0522fb7ee7c9c093773ace94e1522b89e5ffe6bdbac3d1fea32e34c52973ba2",
+    "verifier-a": "734340cc520500da0d8b373c28e2675c023ba8de6fb727c8adeafcb8a3032667",
+    "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
+    "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
+   }
+  },
+  {
+   "at": "2027-01-02T09:07:50.724009+00:00",
+   "bank_id": "jalandhar-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI 335800OMGM4KRR71ND16 fetched directly shows legalName THE JALANDHAR CENTRAL CO-OP BANK LTD and creationDate 1909-02-10T18:30:00Z; The Tribune article fetched directly quotes the branch manager that 'The bank was registered in 1909, and its building was set up in 1924'. The article's separate 'founded in 1924' line refers to the headquarters/building and is internally inconsistent, but both verifiers confirmed the year 1909 with that caveat and the structured GLEIF record supports it; only the year is claimed.",
+   "value": "1909",
+   "requested_value": "1909",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b488a00a",
+    "verifier_a": "verifiera-7a82ff8a",
+    "verifier_b": "verifierb-9dfa3141",
+    "reviewer": "review-673897b4"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e0522fb7ee7c9c093773ace94e1522b89e5ffe6bdbac3d1fea32e34c52973ba2",
+    "verifier-a": "734340cc520500da0d8b373c28e2675c023ba8de6fb727c8adeafcb8a3032667",
+    "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
+    "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
+   }
+  },
+  {
+   "at": "2027-01-02T09:07:50.724009+00:00",
+   "bank_id": "jalandhar-central-co-operative-bank",
+   "field": "former_names",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers abstained and direct review confirms no fetched source documents 'The Jullundur Central Co-operative Bank Ltd.' as a former legal or trading name: DICGC currently lists 'Jullundar Central Coop. Bank Ltd' as an active insured-bank entry, GLEIF otherNames/transliteratedOtherNames are empty, and the exact claimed string appears nowhere in the sources. It is a spelling variant (and the packet alias), not a documented former name; held rather than asserting an undocumented rename.",
+   "value": null,
+   "requested_value": [
+    "The Jullundur Central Co-operative Bank Ltd."
+   ],
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-b488a00a",
+    "verifier_a": "verifiera-7a82ff8a",
+    "verifier_b": "verifierb-9dfa3141",
+    "reviewer": "review-673897b4"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e0522fb7ee7c9c093773ace94e1522b89e5ffe6bdbac3d1fea32e34c52973ba2",
+    "verifier-a": "734340cc520500da0d8b373c28e2675c023ba8de6fb727c8adeafcb8a3032667",
+    "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
+    "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
+   }
+  },
+  {
+   "at": "2027-01-02T09:07:50.724009+00:00",
+   "bank_id": "jalandhar-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record fetched directly gives headquartersAddress city JALANDHAR, region IN-PB, country IN, postalCode 144001 (Civil Lines, Opp GPO, address line naming THE JALANDHAR CENTRAL COOPERATIVE BANK LIMITED); both verifiers independently confirmed the same value from the same record.",
+   "value": "Jalandhar, Punjab",
+   "requested_value": "Jalandhar, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b488a00a",
+    "verifier_a": "verifiera-7a82ff8a",
+    "verifier_b": "verifierb-9dfa3141",
+    "reviewer": "review-673897b4"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e0522fb7ee7c9c093773ace94e1522b89e5ffe6bdbac3d1fea32e34c52973ba2",
+    "verifier-a": "734340cc520500da0d8b373c28e2675c023ba8de6fb727c8adeafcb8a3032667",
+    "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
+    "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
+   }
+  },
+  {
+   "at": "2027-01-02T09:07:50.724009+00:00",
+   "bank_id": "jalandhar-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record fetched directly publishes legalName 'THE JALANDHAR CENTRAL CO-OP BANK LTD' (same name as the Scout's title-case value) and its legal address line carries the expanded form 'THE JALANDHAR CENTRAL COOPERATIVE BANK LIMITED'; The Tribune fetched directly uses 'The Jalandhar Central Co-operative Bank Ltd.' Both verifiers confirmed the same value and nothing in the reviewed sources contradicts it.",
+   "value": "The Jalandhar Central Co-op Bank Ltd.",
+   "requested_value": "The Jalandhar Central Co-op Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b488a00a",
+    "verifier_a": "verifiera-7a82ff8a",
+    "verifier_b": "verifierb-9dfa3141",
+    "reviewer": "review-673897b4"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e0522fb7ee7c9c093773ace94e1522b89e5ffe6bdbac3d1fea32e34c52973ba2",
+    "verifier-a": "734340cc520500da0d8b373c28e2675c023ba8de6fb727c8adeafcb8a3032667",
+    "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
+    "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
+   }
+  },
+  {
+   "at": "2027-01-02T09:07:50.724009+00:00",
+   "bank_id": "jalandhar-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is listed as 'Jullundar Central Coop. Bank Ltd' on the DICGC insured-banks register fetched directly and described as a co-operative bank in The Tribune article fetched directly; both verifiers independently confirmed the same enum value, and no parent or company ownership is indicated.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b488a00a",
+    "verifier_a": "verifiera-7a82ff8a",
+    "verifier_b": "verifierb-9dfa3141",
+    "reviewer": "review-673897b4"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e0522fb7ee7c9c093773ace94e1522b89e5ffe6bdbac3d1fea32e34c52973ba2",
+    "verifier-a": "734340cc520500da0d8b373c28e2675c023ba8de6fb727c8adeafcb8a3032667",
+    "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
+    "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
+   }
   }
  ]
 }
