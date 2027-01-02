@@ -75787,6 +75787,198 @@
     "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
     "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
    }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live fetch of the packet apex https://incometax.bank.in/ (2027-01-02) carries 'Income Tax Department Co Operative Bank Ltd bank is registered with DICGC.' with a link to dicgc.org.in; identity tied by apex, legal name and itdcblho@incometax.bank.in contact. Both verifiers confirmed; statement is the bank's own site rather than the DICGC register list, but it names this bank and the value is supported.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page (fetched 2027-01-02) states 'This bank is formed on 17/08/1926 under Registration Number 5597'; the same sentence is on the homepage. Page date is DD/MM/YYYY, so 17/08/1926 = 1926-08-17. Both verifiers confirmed.",
+   "value": "1926-08-17",
+   "requested_value": "1926-08-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page states 'The Registered office with main branch is situated at Aaykar Bhavan, Room No 33, Ground floor, M.K. Marg, Churchgate. Mumbai- 400 020' and jurisdiction 'Mumbai, Thane and Raigad district'; the homepage head-office block repeats the Churchgate, Mumbai address. Mumbai/Thane/Raigad and RBI licence ref UBD.MH 610 place the state as Maharashtra. Both verifiers confirmed.",
+   "value": "Mumbai, Maharashtra",
+   "requested_value": "Mumbai, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Site title and About Us body on the live pages read 'The Income Tax Department Co Operative Bank Ltd' (trading form 'The Income Tax Dept. Co-Op. Bank Ltd' also used); matches the packet alias 'INCOME TAX DEPARTMENT CO OPERATIVE BANK LTD'. Both verifiers confirmed.",
+   "value": "The Income Tax Department Co Operative Bank Ltd",
+   "requested_value": "The Income Tax Department Co Operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Management page (fetched 2027-01-02) lists 'SHRI. SUDHIR RAJARAM GUJAR C.E.O The Income Tax Dept. Co-Op. Bank Ltd.'; the office is styled C.E.O., which fits the md_ceo field. Both verifiers confirmed; page is undated, so currency rests on the live page.",
+   "value": "Sudhir Rajaram Gujar",
+   "requested_value": "Sudhir Rajaram Gujar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us describes a salary-earner co-operative bank 'formed by the employees of Income Tax Department' registered with the commissioner of cooperation and Registrar of societies; packet category ucb-o. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us text reads 'under Registration Number 5597 allotted by the commissioner of cooperation and Registrar of the societies'; its Mumbai/Thane/Raigad jurisdiction, Mumbai registered office and RBI licence UBD.MH 610 give the Maharashtra qualifier. Both verifiers confirmed with the same state inference.",
+   "value": "Commissioner of Cooperation and Registrar of Societies, Maharashtra",
+   "requested_value": "Commissioner of Cooperation and Registrar of Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
+  },
+  {
+   "at": "2027-01-02T07:03:40.907026+00:00",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "About Us page states 'Registration Number 5597', repeated on the homepage. Both verifiers confirmed.",
+   "value": "5597",
+   "requested_value": "5597",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ac3dd765",
+    "verifier_a": "verifiera-f752c602",
+    "verifier_b": "verifierb-c0552690",
+    "reviewer": "review-1c3b6dd9"
+   },
+   "bundle": "2027-01-02-070102-batch",
+   "bundle_hashes": {
+    "scout": "b8a82470d03aecd72a6358fa5f996f2f6585d87550620b86d181e929b148a40a",
+    "verifier-a": "e7c0a92040adc7173a6d2a0ad0c6c45500d769058502f1d7798c3bb2e72a822f",
+    "verifier-b": "b27d219141e5e437941f423a866f9cfd3d19e0de92713b746e5d2516b4189528",
+    "review": "d8688f5bfb1ea300f5a728309d1ea62d12f2a2672b2bf822db00a283a824d772"
+   }
   }
  ]
 }
