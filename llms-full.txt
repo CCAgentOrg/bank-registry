@@ -1,7 +1,7 @@
 bank.in Birth & Death Registry — full digest
 ==============================================
 
-Snapshot: 2027-01-01
+Snapshot: 2027-01-02
 Site: https://bankregistry.cashlessconsumer.in/
 Publisher: CashlessConsumer (https://cashlessconsumer.in/)
 Source repo: https://github.com/CCAgentOrg/bank-registry
@@ -11,13 +11,13 @@ TOTALS
   registered: 1,614
   delegated: 1,608
   DNSSEC-signed: 269 (16.7% of registered)
-  hosts: 18,615
-  alive: 10,663
-  silent: 7,752
-  dead: 200
-  https: 3,607
-  our_dns: 4,652
-  up_live: 10,480
+  hosts: 18,633
+  alive: 10,684
+  silent: 7,746
+  dead: 203
+  https: 3,612
+  our_dns: 4,660
+  up_live: 10,503
 
 REPORTS
   DNSSEC: 269/1,614 signed (16.7%)
@@ -35,7 +35,7 @@ REPORTS
     PB: 5/11 (45.5%)
     LAB: 0/3 (0.0%)
   Largest unsigned zones:
-    axis.bank.in — 680 hosts (Private)
+    axis.bank.in — 681 hosts (Private)
     indusind.bank.in — 562 hosts (Private)
     deutsche.bank.in — 182 hosts (Foreign)
     southindianbank.bank.in — 144 hosts (Private)
@@ -44,8 +44,8 @@ REPORTS
     airtelpayments.bank.in — 100 hosts (PB)
     hsbc.bank.in — 86 hosts (Foreign)
     sc.bank.in — 83 hosts (Foreign)
-    unionbankofindia.bank.in — 73 hosts (PSB)
-  Test/UAT estates: 2,006 hosts across 125 banks
+    unionbankofindia.bank.in — 81 hosts (PSB)
+  Test/UAT estates: 2,010 hosts across 125 banks
   Top banks:
     hdfcuat.bank.in: 218
     axis.bank.in: 162
@@ -59,7 +59,7 @@ REPORTS
     kotakuat.bank.in: 48
     deutsche.bank.in: 45
     equitasuat.bank.in: 43
-  HTTPS gap: 1,045 of 4,652 probed hosts across 265 banks
+  HTTPS gap: 1,048 of 4,660 probed hosts across 266 banks
   Top banks:
     axis.bank.in: 75
     sbiuat.bank.in: 57
@@ -73,7 +73,7 @@ REPORTS
     canarabank.bank.in: 25
     idbi.bank.in: 21
     federal.bank.in: 21
-  Default hosting hostnames: 893 hosts across 464 banks
+  Default hosting hostnames: 893 hosts across 463 banks
   Top prefixes:
     mail: 436
     webmail: 142
@@ -105,7 +105,7 @@ REPORTS
     burdwanccb.bank.in (DCCB, 23 hosts): no DNSSEC; 2 test hosts; 3 no HTTPS; 7 default hostnames
     kerala.bank.in (SCB, 8 hosts): no DNSSEC; 1 test hosts; 1 no HTTPS; 1 default hostnames
     icici.bank.in (Private, 1079 hosts): 155 test hosts; 54 no HTTPS; 1 default hostnames
-    axis.bank.in (Private, 680 hosts): no DNSSEC; 162 test hosts; 75 no HTTPS
+    axis.bank.in (Private, 681 hosts): no DNSSEC; 162 test hosts; 75 no HTTPS
     indusind.bank.in (Private, 562 hosts): no DNSSEC; 40 test hosts; 17 no HTTPS
     idfcfirst.bank.in (Private, 397 hosts): 105 test hosts; 10 no HTTPS; 1 default hostnames
     idbi.bank.in (Private, 350 hosts): 25 test hosts; 21 no HTTPS; 1 default hostnames
@@ -139,8 +139,8 @@ TRIVIA
   biggest_estate: {"d": "icici.bank.in", "n": 1079}
   longest_hostname: {"d": "www.securehdfcuat-acs2ui-b1-indmum-mumsif.hdfcuat.bank.in", "n": 57}
   median_hosts_per_bank: 3.0
-  single_host_banks: 245
-  silent_banks: 93
+  single_host_banks: 244
+  silent_banks: 92
   in_zone_ns: 1608
   known_created: 1612
   known_created_missing: 2
@@ -149,7 +149,7 @@ TRIVIA
   up_only_apexes (9): easf.bank.in, hdfcbk.bank.in, indusinds.bank.in, iobuat.bank.in, jpbuat.bank.in, kalyan.bank.in, kalyanjanatauat.bank.in, kotakapis.bank.in, kucblho.bank.in
 
 TOP HOSTNAME PREFIXES
-  ['www', 4936]
+  ['www', 4938]
   ['mail', 739]
   ['webmail', 218]
   ['cpanel', 119]

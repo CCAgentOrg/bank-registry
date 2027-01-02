@@ -117,7 +117,7 @@
 "https://www.axis.bank.in/",
 "axis.bank.in"
 ],
-"hosts": 701,
+"hosts": 702,
 "hosts_alive": 523,
 "first_seen": "2025-07-03",
 "status": "active",
@@ -150,7 +150,7 @@
 "kotak.bank.in"
 ],
 "hosts": 626,
-"hosts_alive": 237,
+"hosts_alive": 236,
 "first_seen": "2025-08-19",
 "status": "active",
 "rbi_name": "Kotak Mahindra Bank Limited"
@@ -387,8 +387,8 @@
 "https://www.au.bank.in/",
 "au.bank.in"
 ],
-"hosts": 304,
-"hosts_alive": 209,
+"hosts": 305,
+"hosts_alive": 210,
 "first_seen": "2025-07-09",
 "status": "active",
 "rbi_name": "Au Small Finance Bank Limited"
@@ -750,7 +750,7 @@
 "https://www.karnatakabank.bank.in/",
 "karnatakabank.bank.in"
 ],
-"hosts": 132,
+"hosts": 133,
 "hosts_alive": 58,
 "first_seen": "2025-09-16",
 "status": "active",
@@ -949,33 +949,6 @@
 "rbi_name": "DBS Bank India Limited (Subsidiary of DBS Bank Ltd.)"
 },
 {
-"id": "bandhan-bank-limited",
-"name": "Bandhan Bank Limited",
-"aliases": [
-"Bandhan Bank"
-],
-"category": "private",
-"category_label": "Private Sector Bank",
-"rbi_listed": true,
-"ifsc_codes": [
-"BDBL"
-],
-"ifsc_branches": 2015,
-"ifsc_states": {},
-"apexes": [
-"bandhan.bank.in"
-],
-"websites": [
-"https://www.bandhan.bank.in/",
-"bandhan.bank.in"
-],
-"hosts": 94,
-"hosts_alive": 39,
-"first_seen": "2025-10-21",
-"status": "active",
-"rbi_name": "Bandhan Bank Limited"
-},
-{
 "id": "union-bank-of-india",
 "name": "Union Bank of India",
 "aliases": [
@@ -1001,11 +974,38 @@
 "https://www.unionbankonline.bank.in/",
 "unionbankonline.bank.in"
 ],
-"hosts": 91,
-"hosts_alive": 68,
+"hosts": 99,
+"hosts_alive": 79,
 "first_seen": "2025-08-08",
 "status": "active",
 "rbi_name": "Union Bank of India"
+},
+{
+"id": "bandhan-bank-limited",
+"name": "Bandhan Bank Limited",
+"aliases": [
+"Bandhan Bank"
+],
+"category": "private",
+"category_label": "Private Sector Bank",
+"rbi_listed": true,
+"ifsc_codes": [
+"BDBL"
+],
+"ifsc_branches": 2015,
+"ifsc_states": {},
+"apexes": [
+"bandhan.bank.in"
+],
+"websites": [
+"https://www.bandhan.bank.in/",
+"bandhan.bank.in"
+],
+"hosts": 94,
+"hosts_alive": 39,
+"first_seen": "2025-10-21",
+"status": "active",
+"rbi_name": "Bandhan Bank Limited"
 },
 {
 "id": "hong-kong-and-shanghai-banking-corporation-limited",
@@ -1514,7 +1514,7 @@
 "tripuragramin.bank.in"
 ],
 "hosts": 43,
-"hosts_alive": 19,
+"hosts_alive": 20,
 "first_seen": "2025-07-30",
 "status": "active",
 "rbi_name": "Tripura Gramin Bank"
@@ -1816,7 +1816,7 @@
 "pgb.bank.in"
 ],
 "hosts": 28,
-"hosts_alive": 16,
+"hosts_alive": 15,
 "first_seen": "2025-08-06",
 "status": "active",
 "rbi_name": "Punjab Gramin Bank"
@@ -3657,6 +3657,25 @@
 "status": "active"
 },
 {
+"id": "mamasaheb-pawar-satyavijay-co-op-bank-ltd-kundal",
+"name": "Mamasaheb Pawar Satyavijay Co-op Bank Ltd., Kundal",
+"aliases": [],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [],
+"ifsc_branches": 0,
+"ifsc_states": {},
+"apexes": [
+"mpsc.bank.in"
+],
+"websites": [],
+"hosts": 13,
+"hosts_alive": 12,
+"first_seen": "2025-10-17",
+"status": "active"
+},
+{
 "id": "prime-co-operative-bank",
 "name": "Prime Co-operative Bank",
 "aliases": [
@@ -3702,7 +3721,7 @@
 "shivalik.bank.in"
 ],
 "hosts": 13,
-"hosts_alive": 6,
+"hosts_alive": 7,
 "first_seen": "2025-10-17",
 "status": "active",
 "rbi_name": "Shivalik Small Finance Bank Limited"
@@ -4225,25 +4244,6 @@
 "hosts": 11,
 "hosts_alive": 10,
 "first_seen": "2025-10-27",
-"status": "active"
-},
-{
-"id": "mamasaheb-pawar-satyavijay-co-op-bank-ltd-kundal",
-"name": "Mamasaheb Pawar Satyavijay Co-op Bank Ltd., Kundal",
-"aliases": [],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [],
-"ifsc_branches": 0,
-"ifsc_states": {},
-"apexes": [
-"mpsc.bank.in"
-],
-"websites": [],
-"hosts": 11,
-"hosts_alive": 10,
-"first_seen": "2025-10-17",
 "status": "active"
 },
 {
@@ -6516,7 +6516,7 @@
 ],
 "websites": [],
 "hosts": 8,
-"hosts_alive": 6,
+"hosts_alive": 7,
 "first_seen": "2025-09-12",
 "status": "active"
 },
@@ -6845,6 +6845,29 @@
 "hosts": 7,
 "hosts_alive": 6,
 "first_seen": "2025-10-30",
+"status": "active"
+},
+{
+"id": "katihar-district-central-co-operative-bank",
+"name": "Katihar District Central Co-operative Bank",
+"aliases": [
+"THE KATIHAR DISTRICT CENTRAL COOPERATIVE BANK LTD"
+],
+"category": "dccb",
+"category_label": "District Central Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"KTDX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"dccbkatihar.bank.in"
+],
+"websites": [],
+"hosts": 7,
+"hosts_alive": 7,
+"first_seen": "2026-02-19",
 "status": "active"
 },
 {
@@ -7289,7 +7312,7 @@
 ],
 "websites": [],
 "hosts": 7,
-"hosts_alive": 6,
+"hosts_alive": 7,
 "first_seen": "2025-10-23",
 "status": "active",
 "rbi_name": "The Rajasthan State Co-operative Bank Ltd"
@@ -8816,7 +8839,7 @@
 ],
 "websites": [],
 "hosts": 5,
-"hosts_alive": 3,
+"hosts_alive": 4,
 "first_seen": "2025-10-01",
 "status": "active"
 },
@@ -10068,7 +10091,7 @@
 ],
 "websites": [],
 "hosts": 5,
-"hosts_alive": 2,
+"hosts_alive": 0,
 "first_seen": "2026-03-02",
 "status": "active"
 },
@@ -17303,29 +17326,6 @@
 "status": "active"
 },
 {
-"id": "katihar-district-central-co-operative-bank",
-"name": "Katihar District Central Co-operative Bank",
-"aliases": [
-"THE KATIHAR DISTRICT CENTRAL COOPERATIVE BANK LTD"
-],
-"category": "dccb",
-"category_label": "District Central Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"KTDX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"dccbkatihar.bank.in"
-],
-"websites": [],
-"hosts": 3,
-"hosts_alive": 3,
-"first_seen": "2026-02-19",
-"status": "active"
-},
-{
 "id": "khagaria-district-central-co-operative-bank",
 "name": "Khagaria District Central Co-operative Bank",
 "aliases": [
@@ -18212,7 +18212,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 0,
+"hosts_alive": 2,
 "first_seen": "2025-11-26",
 "status": "active"
 },
@@ -20035,7 +20035,7 @@
 ],
 "websites": [],
 "hosts": 3,
-"hosts_alive": 3,
+"hosts_alive": 2,
 "first_seen": "2026-03-26",
 "status": "active"
 },
@@ -27962,6 +27962,29 @@
 "status": "active"
 },
 {
+"id": "united-mercantile-co-operative-bank",
+"name": "United Mercantile Co-operative Bank",
+"aliases": [
+"UNITED MERCANTILE CO OPERATIVE BANK LTD"
+],
+"category": "ucb-o",
+"category_label": "Urban Co-operative Bank",
+"rbi_listed": false,
+"ifsc_codes": [
+"UNMX"
+],
+"ifsc_branches": 1,
+"ifsc_states": {},
+"apexes": [
+"umcb.bank.in"
+],
+"websites": [],
+"hosts": 2,
+"hosts_alive": 2,
+"first_seen": "2025-12-12",
+"status": "active"
+},
+{
 "id": "united-puri-nimapara-central-bank",
 "name": "United Puri Nimapara Central Bank",
 "aliases": [
@@ -31327,29 +31350,6 @@
 "hosts": 1,
 "hosts_alive": 1,
 "first_seen": "2026-02-19",
-"status": "active"
-},
-{
-"id": "united-mercantile-co-operative-bank",
-"name": "United Mercantile Co-operative Bank",
-"aliases": [
-"UNITED MERCANTILE CO OPERATIVE BANK LTD"
-],
-"category": "ucb-o",
-"category_label": "Urban Co-operative Bank",
-"rbi_listed": false,
-"ifsc_codes": [
-"UNMX"
-],
-"ifsc_branches": 1,
-"ifsc_states": {},
-"apexes": [
-"umcb.bank.in"
-],
-"websites": [],
-"hosts": 1,
-"hosts_alive": 1,
-"first_seen": "2025-12-12",
 "status": "active"
 },
 {
