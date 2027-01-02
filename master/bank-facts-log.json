@@ -78001,6 +78001,126 @@
     "verifier-b": "553ed599efefba216eb8b4888f34dd511c7b0bdb8818ab2f239f8a094e7003ee",
     "review": "c6325a15b9e74c14d0da740f5c33a813bcae16ebfc9547261c805c013d5cee5c"
    }
+  },
+  {
+   "at": "2027-01-02T10:16:00.480191+00:00",
+   "bank_id": "janata-co-operative-bank-sadalga",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' page fetched by Reviewer (2027-01-02) shows 'Janata Co-Op Bank Ltd Sadalga,Belgaum,Karnataka' and states updated as on December 21, 2026; both verifiers confirm; identity tied by DICGC entry and archived official site.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08a5c64b",
+    "verifier_a": "verifiera-74285ba8",
+    "verifier_b": "verifierb-d4d6d2c8",
+    "reviewer": "review-07c76384"
+   },
+   "bundle": "2027-01-02-100935-batch",
+   "bundle_hashes": {
+    "scout": "8d50c815eb4e8e7d24edf445dda575730474536942513b58ad2ae92b4c919aee",
+    "verifier-a": "c676bebe7aab706d2f7cfc15b90bd412790a94a5c758f9d9d36e5e65b2dd3e60",
+    "verifier-b": "867b70d1fca0acce4cb5c7a9b0e21a1fd0d2c6fa94af1dc83fa81a3e4e15c5a5",
+    "review": "f48132da183797796306b2dc05c0dd5b5338d1522df72b8c363f8c5ab14a34e7"
+   }
+  },
+  {
+   "at": "2027-01-02T10:16:00.480191+00:00",
+   "bank_id": "janata-co-operative-bank-sadalga",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched archived official homepage (Wayback 2025-02-27) confirming verbatim 'On 2nd August 1976 ... have founded The Janata Co-operative Bank Ltd., Sadalga'; archived finding date is historical and unaffected by live site outage; both verifiers confirm.",
+   "value": "1976-08-02",
+   "requested_value": "1976-08-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08a5c64b",
+    "verifier_a": "verifiera-74285ba8",
+    "verifier_b": "verifierb-d4d6d2c8",
+    "reviewer": "review-07c76384"
+   },
+   "bundle": "2027-01-02-100935-batch",
+   "bundle_hashes": {
+    "scout": "8d50c815eb4e8e7d24edf445dda575730474536942513b58ad2ae92b4c919aee",
+    "verifier-a": "c676bebe7aab706d2f7cfc15b90bd412790a94a5c758f9d9d36e5e65b2dd3e60",
+    "verifier-b": "867b70d1fca0acce4cb5c7a9b0e21a1fd0d2c6fa94af1dc83fa81a3e4e15c5a5",
+    "review": "f48132da183797796306b2dc05c0dd5b5338d1522df72b8c363f8c5ab14a34e7"
+   }
+  },
+  {
+   "at": "2027-01-02T10:16:00.480191+00:00",
+   "bank_id": "janata-co-operative-bank-sadalga",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched archived contact page confirming 'SADALGA – 591239 Tal : Chikodi Dist : Belagavi (Karnataka)' as the Sadalga Administrative Office; archived homepage states one Head Office in Belagavi District; DICGC lists Belgaum, Karnataka; both verifiers confirm.",
+   "value": "Sadalga, Chikodi Taluk, Belagavi District, Karnataka",
+   "requested_value": "Sadalga, Chikodi Taluk, Belagavi District, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08a5c64b",
+    "verifier_a": "verifiera-74285ba8",
+    "verifier_b": "verifierb-d4d6d2c8",
+    "reviewer": "review-07c76384"
+   },
+   "bundle": "2027-01-02-100935-batch",
+   "bundle_hashes": {
+    "scout": "8d50c815eb4e8e7d24edf445dda575730474536942513b58ad2ae92b4c919aee",
+    "verifier-a": "c676bebe7aab706d2f7cfc15b90bd412790a94a5c758f9d9d36e5e65b2dd3e60",
+    "verifier-b": "867b70d1fca0acce4cb5c7a9b0e21a1fd0d2c6fa94af1dc83fa81a3e4e15c5a5",
+    "review": "f48132da183797796306b2dc05c0dd5b5338d1522df72b8c363f8c5ab14a34e7"
+   }
+  },
+  {
+   "at": "2027-01-02T10:16:00.480191+00:00",
+   "bank_id": "janata-co-operative-bank-sadalga",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official homepage (Reviewer-fetched) uses this exact legal name and title; DICGC entry 'Janata Co-Op Bank Ltd Sadalga,Belgaum,Karnataka' matches packet alias; both verifiers confirm; namesake Janata banks excluded.",
+   "value": "The Janata Co-operative Bank Ltd., Sadalga",
+   "requested_value": "The Janata Co-operative Bank Ltd., Sadalga",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08a5c64b",
+    "verifier_a": "verifiera-74285ba8",
+    "verifier_b": "verifierb-d4d6d2c8",
+    "reviewer": "review-07c76384"
+   },
+   "bundle": "2027-01-02-100935-batch",
+   "bundle_hashes": {
+    "scout": "8d50c815eb4e8e7d24edf445dda575730474536942513b58ad2ae92b4c919aee",
+    "verifier-a": "c676bebe7aab706d2f7cfc15b90bd412790a94a5c758f9d9d36e5e65b2dd3e60",
+    "verifier-b": "867b70d1fca0acce4cb5c7a9b0e21a1fd0d2c6fa94af1dc83fa81a3e4e15c5a5",
+    "review": "f48132da183797796306b2dc05c0dd5b5338d1522df72b8c363f8c5ab14a34e7"
+   }
+  },
+  {
+   "at": "2027-01-02T10:16:00.480191+00:00",
+   "bank_id": "janata-co-operative-bank-sadalga",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official homepage describes the bank as founded by members as 'The Janata Co-operative Bank Ltd., Sadalga'; DICGC lists it among insured co-operative banks; no government/foreign/parent control in any fetched source; both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-08a5c64b",
+    "verifier_a": "verifiera-74285ba8",
+    "verifier_b": "verifierb-d4d6d2c8",
+    "reviewer": "review-07c76384"
+   },
+   "bundle": "2027-01-02-100935-batch",
+   "bundle_hashes": {
+    "scout": "8d50c815eb4e8e7d24edf445dda575730474536942513b58ad2ae92b4c919aee",
+    "verifier-a": "c676bebe7aab706d2f7cfc15b90bd412790a94a5c758f9d9d36e5e65b2dd3e60",
+    "verifier-b": "867b70d1fca0acce4cb5c7a9b0e21a1fd0d2c6fa94af1dc83fa81a3e4e15c5a5",
+    "review": "f48132da183797796306b2dc05c0dd5b5338d1522df72b8c363f8c5ab14a34e7"
+   }
   }
  ]
 }
