@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "runs": [
   {
    "run_at": "2026-12-30T05:45:09+00:00",
@@ -599,6 +599,67 @@
     }
    ],
    "notes": "Intraday outage watch 1634 UTC (jarvislabs/deepseek-v4.1-flash-1214). 1 Jan 2027 intraday sweep: 22 bank-matched items across 6 banks plus one missed Hindi co-op lead. Verified the BoM zero-balance episode (bank attributes it to an extended 31 Dec EOD process and a server glitch, systems secure, no cyber claim — dropped as a bank-declared technical glitch) and the second arrest in the SBI customer-data theft probe (1 Jan, Gadarwara MP; verified via direct fetch of India Today) — filed as an update to sbi-darkweb-2026-10-16. All ICICI, DCB, Bandhan, BoM-fraud-probe and Saraswat items were repeat coverage of entries already in the ledger."
+  },
+  {
+   "run_at": "2027-01-02T05:37:10+00:00",
+   "as_of": "2027-01-02",
+   "batch_sha256": "cfa43509ffbb2a409b6fd445f89e1e8f2d9f92aa18c213a2c4378fcc2d1d4966",
+   "added": [
+    {
+     "id": "tjsb-sahakari-bank-cyber-attempt-2026-12-31",
+     "date": "2026-12-31",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "banks": [
+      "tjsb-sahakari-bank"
+     ],
+     "apexes": [
+      "tjsb.bank.in",
+      "tjsbuat.bank.in"
+     ],
+     "title": "Attempted cyber attack on banking systems; NEFT, RTGS, internet and mobile banking suspended pending security review",
+     "page": "https://www.tjsb.bank.in/"
+    }
+   ],
+   "updated": [
+    {
+     "id": "icici-imobile-outage-2026-12-31",
+     "fields": [
+      "claim",
+      "verdict"
+     ],
+     "status_before": "under-verification",
+     "status_after": "under-verification",
+     "sources_added": [
+      "https://techobserver.in/news/bfsi/icici-bank-restores-digital-services-new-years-eve-outage-331034",
+      "https://www.indiatoday.in/amp/business/story/icici-bank-outage-cyber-attack-data-breach-digital-services-december-cyber-incidents-itspc-3073074-2027-01-01"
+     ],
+     "reason": "ICICI Bank confirmed full restoration of iMobile and internet banking on 1 Jan 2027 and reiterated the outage was an internal technical issue, not a cyber breach; direct-fetched Tech Observer and India Today reports."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "State Bank of India digital banking intermittent disruption 28-29 Dec 2026",
+     "reason": "Bank attributed intermittent impact on digital banking services to a technical issue with normalisation by 02:00 Hrs on 29 Dec; no cyber nexus reported in fetched sources."
+    },
+    {
+     "title": "Bank of Maharashtra salary accounts showing zero balance and delayed transactions 1 Jan 2027",
+     "reason": "Bank posted that systems were secure and functioning normally and that the delay in commencement of operations was due to an extended end-of-day process on 31 Dec 2026; press reported customer speculation of a cyber attack but no bank or regulator evidence of one."
+    },
+    {
+     "title": "RBI penalties 28-31 Dec 2026 (Karnataka Bank Rs 66 lakh; Beed DCCB Rs 20 lakh; Belagavi DCCB Rs 35 lakh; Shri Chatrapati Shivaji Maharaj Sahakari Bank Gulbarga Rs 15 lakh; Sree Harihareshwara UCB Harihar Rs 10 lakh; Aroodh Jyoti Pattana Sahakara Bank Athani Rs 5 lakh; UP Money Ltd Rs 2.05 lakh)",
+     "reason": "Penalties rest on KYC, director-loan/section 20, section 31 late accounts, balance-sheet/supervisory-return or compensation grounds; none cites cyber-security-framework violations or documented unauthorised e-transactions, so all fall outside the RBI penalty bar."
+    },
+    {
+     "title": "RBI cyber-attack rehearsal reporting and co-operative banking pause appeal (RBI Financial Stability Report commentary)",
+     "reason": "Policy commentary and an appeal by a former RBI Central Board director, not a bank incident or regulator order."
+    },
+    {
+     "title": "Aggregator December 2026 roundups (10-14 Indian banks with cyber incidents or outages)",
+     "reason": "Aggregators and listicles are leads only; underlying incidents already filed individually or checked against primary sources."
+    }
+   ],
+   "notes": "Daily sweep: added TJSB Sahakari Bank attempted cyber attack (bank website notice + direct press fetch); updated ICICI iMobile outage with 1 Jan 2027 full-restoration confirmation; ICICI watch item resolved and removed. TNGB, RSCB and other watch items checked with no new published evidence."
   }
  ]
 }

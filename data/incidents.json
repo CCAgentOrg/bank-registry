@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "window": {
   "from": "2023-12-25",
-  "to": "2027-01-01"
+  "to": "2027-01-02"
  },
  "snapshot": "2027-01-01",
  "counts": {
-  "incidents": 244,
-  "banks": 130,
-  "apexes": 145
+  "incidents": 245,
+  "banks": 131,
+  "apexes": 147
  },
  "status_labels": {
   "verified": "Verified by our bench",
@@ -68,11 +68,11 @@
    "actor": "Not attributed",
    "type": "outage (security-related)",
    "title": "iMobile app and internet banking disrupted; some users saw a 'DDOS Attack Detected' error; bank attributes outage to internal technical issue and denies cyber breach",
-   "claim": "On 31 Dec 2026 ICICI Bank customers reported login failures, missing account balances, failed or delayed payments (including credit-card bill payments made through third-party platforms such as CRED) and disruption of the iMobile app and internet banking. Downdetector complaints rose from about a dozen around 11:20 IST to roughly 900-1,000 by 12:30 IST, with mobile-app issues the largest share. Some users shared screenshots of an iMobile error reading 'DDOS Attack Detected from Requestor', alongside a second message citing a temporary issue (code FS-5001). In early replies to customers on social media the bank apologised and said it was taking steps to address the problem. Later on 31 Dec, in a post on X at about 18:57 IST, ICICI Bank said customers had been unable to access its digital channels due to an internal technical issue, that teams were working to restore services and that 'this incident is not linked to any cyber-breach'; the bank regretted the inconvenience. Business Standard reported on 31 Dec that the bank restored its retail and corporate net banking services after the internal technical issue and that the outage also affected salary payouts at some companies because it fell on the last day of the month, according to people familiar with the matter; Goodreturns reported the bank's X update at about 22:49 IST that its Corporate Net Banking and Retail Net Banking platforms were fully functional. The bank's statements did not specify the technical fault, explain why some users saw the DDoS-filter error screen, state how many customers were affected or publish a root-cause account. The disruption occurred on the last day of 2026 amid a month-long wave of cyber incidents and digital outages at Indian banks. No customer data or fund loss is established.",
+   "claim": "On 31 Dec 2026 ICICI Bank customers reported login failures, missing account balances, failed or delayed payments (including credit-card bill payments made through third-party platforms such as CRED) and disruption of the iMobile app and internet banking. Downdetector complaints rose from about a dozen around 11:20 IST to roughly 900-1,000 by 12:30 IST, with mobile-app issues the largest share. Some users shared screenshots of an iMobile error reading 'DDOS Attack Detected from Requestor', alongside a second message citing a temporary issue (code FS-5001). In early replies to customers on social media the bank apologised and said it was taking steps to address the problem. Later on 31 Dec, in a post on X at about 18:57 IST, ICICI Bank said customers had been unable to access its digital channels due to an internal technical issue, that teams were working to restore services and that 'this incident is not linked to any cyber-breach'; the bank regretted the inconvenience. Business Standard reported on 31 Dec that the bank restored its retail and corporate net banking services after the internal technical issue and that the outage also affected salary payouts at some companies because it fell on the last day of the month, according to people familiar with the matter; Goodreturns reported the bank's X update at about 22:49 IST that its Corporate Net Banking and Retail Net Banking platforms were fully functional. On 1 Jan 2027 the bank confirmed that iMobile and internet banking had been fully restored, with services brought back in stages from late on 31 Dec; press reports citing the bank's statement said the disruption spanned roughly 20 hours and the bank again attributed it to an internal technical issue, ruling out any cyber breach or DDoS attack. The bank's statements did not specify the technical fault, explain why some users saw the DDoS-filter error screen, state how many customers were affected or publish a root-cause account. The disruption occurred on the last day of 2026 amid a month-long wave of cyber incidents and digital outages at Indian banks. No customer data or fund loss is established.",
    "status": "under-verification",
    "status_label": "Under verification",
    "level": "L4",
-   "verdict": "Customer-visible disruption acknowledged by the bank; the bank attributes it to an internal technical issue, denies any cyber breach, and press citing the bank's evening X update reports retail and corporate net banking fully functional by about 22:49 IST on 31 Dec, but the customer-visible 'DDOS Attack Detected' error screen is unexplained and no root cause or scope has been published, so the entry stays under verification as an outage with an ambiguous, bank-declared technical cause.",
+   "verdict": "Customer-visible disruption acknowledged by the bank; the bank attributes it to an internal technical issue, denies any cyber breach or DDoS attack, and confirmed on 1 Jan 2027 that iMobile and internet banking were fully restored after staged restoration from late 31 Dec; the customer-visible 'DDOS Attack Detected' error screen remains unexplained and no root cause or scope has been published, so the entry stays under verification as an outage with a bank-declared technical cause.",
    "page": "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458",
    "sources": [
     "https://bfsi.economictimes.indiatimes.com/articles/icici-bank-faces-outage-internet-banking-mobile-app-down/137198458",
@@ -84,9 +84,11 @@
     "https://x.com/ICICIBank/status/2138627991811056027",
     "https://www.financialexpress.com/business/news/icici-bank-latest-to-face-outage-users-report-login-transaction-failures/4423150",
     "https://www.business-standard.com/industry/banking/icici-bank-internet-mobile-banking-outage-imobile-app-service-disruptions-cybersecurity-126123100480_1.html",
-    "https://www.goodreturns.in/news/icici-bank-outage-due-to-cyber-attack-unable-to-access-imobile-app-net-banking-icici-latest-update-1557455.html"
+    "https://www.goodreturns.in/news/icici-bank-outage-due-to-cyber-attack-unable-to-access-imobile-app-net-banking-icici-latest-update-1557455.html",
+    "https://techobserver.in/news/bfsi/icici-bank-restores-digital-services-new-years-eve-outage-331034",
+    "https://www.indiatoday.in/amp/business/story/icici-bank-outage-cyber-attack-data-breach-digital-services-december-cyber-incidents-itspc-3073074-2027-01-01"
    ],
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   "dcb-cyber-security-incident-2026-12-31": {
    "id": "dcb-cyber-security-incident-2026-12-31",
@@ -114,6 +116,33 @@
     "https://www.cnbctv18.com/business/companies/dcb-bank-detects-cyber-security-incident-says-customer-accounts-unaffected-20063717.htm"
    ],
    "updated": "2026-12-31"
+  },
+  "tjsb-sahakari-bank-cyber-attempt-2026-12-31": {
+   "id": "tjsb-sahakari-bank-cyber-attempt-2026-12-31",
+   "banks": [
+    "tjsb-sahakari-bank"
+   ],
+   "apexes": [
+    "tjsb.bank.in",
+    "tjsbuat.bank.in"
+   ],
+   "date": "2026-12-31",
+   "date_label": "31 Dec 2026",
+   "actor": "Not attributed",
+   "type": "intrusion attempt",
+   "title": "Attempted cyber attack on banking systems; NEFT, RTGS, internet and mobile banking suspended pending security review",
+   "claim": "TJSB Sahakari Bank, a Thane-headquartered multi-state scheduled co-operative bank, said a cyber attack attempt on its banking systems occurred in the early hours of 31 Dec 2026 and was identified and thwarted by its systems and staff. In a notice on its website the bank said it recently faced a cyber incident on its banking systems and that there was no loss to the bank or to any of its customers, with banking operations remaining secure. As a precaution the bank suspended NEFT, RTGS, internet banking and mobile banking until a full security review was completed; it said all other branch banking services were available during normal business hours. The bank's MD and CEO confirmed the incident to press on 1 Jan 2027, said there had been no financial loss to the bank or account holders, that a comprehensive security audit of its cybersecurity infrastructure was under way and that a police complaint was being filed. The bank did not publish the attack's origin, how many services or customers were affected, or a restoration date as of 1 Jan 2027. No customer data loss or fund loss is established.",
+   "status": "bank-confirmed",
+   "status_label": "Bank-confirmed",
+   "level": "L4",
+   "verdict": "Bank itself posted a website notice and its MD and CEO confirmed the attempted attack and the precautionary suspension of four digital channels; no loss is reported, attribution is not established and no restoration date has been published.",
+   "page": "https://www.tjsb.bank.in/",
+   "sources": [
+    "https://www.tjsb.bank.in/",
+    "https://www.etvbharat.com/en/state/cyberattack-attempt-on-tjsb-sahakari-bank-4-digital-services-suspended-bank-claims-vigilant-security-systems-prevented-major-incident-enn27010106846",
+    "https://www.thehindubusinessline.com/money-and-banking/cyber-attacks-co-op-banks-advised-to-suspend-digital-banking-services-pending-security-review/article71879219.ece"
+   ],
+   "updated": "2027-01-02"
   },
   "bandhan-bank-unauthorised-transfers-2026-12-30": {
    "id": "bandhan-bank-unauthorised-transfers-2026-12-30",
@@ -6157,6 +6186,12 @@
    "dcb-ncdrc-email-theft-2024-11-19",
    "dcb-rbi-swift-penalty-2019-03-08"
   ],
+  "tjsb.bank.in": [
+   "tjsb-sahakari-bank-cyber-attempt-2026-12-31"
+  ],
+  "tjsbuat.bank.in": [
+   "tjsb-sahakari-bank-cyber-attempt-2026-12-31"
+  ],
   "bandhan.bank.in": [
    "bandhan-bank-unauthorised-transfers-2026-12-30",
    "bandhan-bank-cyber-incident-2026-12-28",
@@ -6745,6 +6780,9 @@
    "dcb-cyber-security-incident-2026-12-31",
    "dcb-ncdrc-email-theft-2024-11-19",
    "dcb-rbi-swift-penalty-2019-03-08"
+  ],
+  "tjsb-sahakari-bank": [
+   "tjsb-sahakari-bank-cyber-attempt-2026-12-31"
   ],
   "bandhan-bank-limited": [
    "bandhan-bank-unauthorised-transfers-2026-12-30",

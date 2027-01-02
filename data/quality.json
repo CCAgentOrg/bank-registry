@@ -181,19 +181,19 @@
     "name": "exposed.json",
     "probe": "exposed",
     "unit": "alive hosts",
-    "measured": 6726,
+    "measured": 6727,
     "denominator": 10663,
     "coverage_pct": 63.1,
-    "generated_at": "2027-01-02T04:56:52Z",
+    "generated_at": "2027-01-02T05:25:07Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
-     "hosts_probed": 6795,
-     "hosts_with_response": 6795,
-     "hits_total": 4317,
+     "hosts_probed": 6796,
+     "hosts_with_response": 6796,
+     "hits_total": 4318,
      "marker_hits_total": 86,
      "marker_path_types": 9,
      "probed_path_types": 9
@@ -329,7 +329,7 @@
     "measured": 10663,
     "denominator": 10663,
     "coverage_pct": 100.0,
-    "generated_at": "2027-01-02T05:05:35Z",
+    "generated_at": "2027-01-02T05:28:52Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -337,51 +337,51 @@
     "vantage": "local",
     "metrics": {
      "hosts": 10815,
-     "responded": 6603,
+     "responded": 6604,
      "grades": {
-      "A": 1608,
+      "A": 1613,
       "B": 500,
-      "C": 695,
+      "C": 691,
       "D": 1082,
       "F": 2718
      },
      "cert_expired": 168,
-     "cert_none": 3851,
+     "cert_none": 3849,
      "cert_within_30d": 676,
      "cert_within_14d": 258,
-     "chain_invalid": 568,
-     "hsts": 3161,
-     "hsts_preload": 1385,
-     "weak_tls": 267,
-     "cookies": 4307,
+     "chain_invalid": 571,
+     "hsts": 3163,
+     "hsts_preload": 1387,
+     "weak_tls": 266,
+     "cookies": 4310,
      "cookies_unflagged": 2140,
-     "san_mismatch": 330
+     "san_mismatch": 331
     }
    }
   ],
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 1600,
-     "cycle": 24,
-     "hosts_total": 10663,
-     "kind": "exposed",
-     "last_run_at": "2027-01-02T04:56:52+00:00",
-     "slices": 171,
-     "vantage": "local"
-    },
-    "web": {
      "cursor": 3200,
      "cycle": 24,
      "hosts_total": 10663,
-     "kind": "web",
-     "last_run_at": "2027-01-02T05:05:35+00:00",
+     "kind": "exposed",
+     "last_run_at": "2027-01-02T05:25:07+00:00",
      "slices": 172,
+     "vantage": "local"
+    },
+    "web": {
+     "cursor": 4800,
+     "cycle": 24,
+     "hosts_total": 10663,
+     "kind": "web",
+     "last_run_at": "2027-01-02T05:28:52+00:00",
+     "slices": 173,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-02T05:05:35+00:00"
+   "updated_at": "2027-01-02T05:28:52+00:00"
   },
   "by_category": {
    "probes": {
@@ -2004,15 +2004,15 @@
  },
  "incidents": {
   "snapshot": "2027-01-01",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "window": {
    "from": "2023-12-25",
-   "to": "2027-01-01"
+   "to": "2027-01-02"
   },
   "counts": {
-   "incidents": 244,
-   "banks": 130,
-   "apexes": 145
+   "incidents": 245,
+   "banks": 131,
+   "apexes": 147
   },
   "by_status": [
    {
@@ -2031,7 +2031,7 @@
     "status": "bank-confirmed",
     "label": "Bank-confirmed",
     "class": "ok",
-    "count": 44
+    "count": 45
    },
    {
     "status": "regulator-confirmed",
@@ -2060,14 +2060,14 @@
   ],
   "by_level": {
    "L1": 46,
-   "L4": 198
+   "L4": 199
   },
-  "verified": 130,
+  "verified": 131,
   "unverified": 114,
   "watch": {
-   "count": 9,
-   "with_bank": 6,
-   "with_incident": 7,
+   "count": 8,
+   "with_bank": 5,
+   "with_incident": 6,
    "by_status": {},
    "by_kind": {},
    "by_tier": {},
@@ -2113,12 +2113,6 @@
      "bank": "",
      "incident_id": "surat-people-s-c-edge-ransomware-2024-07-31",
      "note": "Extend the existing C-Edge Jul 2024 shared-vendor entry when new client banks are documented by the bank's own site, Play app, API or press; never duplicate the shared-vendor item per client."
-    },
-    {
-     "id": "icici-imobile-outage-followup",
-     "bank": "icici-bank-limited",
-     "incident_id": "icici-imobile-outage-2026-12-31",
-     "note": "Watch for an ICICI Bank official statement or exchange filing on the 31 Dec 2026 iMobile/internet-banking disruption (cause, whether a DDoS occurred) and confirmed restoration; update the entry if the bank confirms a cyber incident or attributes the outage."
     },
     {
      "id": "tngb-mobile-app-restoration",
