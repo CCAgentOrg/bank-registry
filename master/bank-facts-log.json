@@ -77641,6 +77641,174 @@
     "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
     "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
    }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC List of Insured Banks myself (page states 'This List has been updated as on December 21, 2026'): exactly one Jamshedpur entry, 'Jamshedpur Urban Cooperative Bank Ltd.,Jamashedpur,Jharkhand'. De-registered list (updated August 12, 2026) has zero Jamshedpur hits, so the bank is still insured and not deregistered. Bank's own About page also states 'Bank is also covered by DICGC'. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jucbl.com/about-us.aspx myself: 'Founded: 2001' and 'The Bank was formally inaugurated in 17 Feb 2001', plus 'In February 2001, Reserve Bank of India gave the licence'. This is the only exact founding date the bank publishes; year 2001 consistent across the page, matching claim. Both verifiers confirm the same value.",
+   "value": "2001-02-17",
+   "requested_value": "2001-02-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about page: 'headquartered in Jamshedpur, Jharkhand, India', 'Headquarters: Jamshedpur', corporate address in Sakchi, Jamshedpur. DICGC insured list independently places the bank in Jharkhand. Both verifiers confirm.",
+   "value": "Jamshedpur, Jharkhand",
+   "requested_value": "Jamshedpur, Jharkhand",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about page reads 'Jamshedpur Urban Co-operative Bank Ltd is a primary urban co-op bank...' and site header 'Jamshedpur Urban Co-Operative Bank Ltd.'; DICGC list renders it 'Jamshedpur Urban Cooperative Bank Ltd.' (hyphen/spelling variant only). Same entity. Both verifiers confirm.",
+   "value": "Jamshedpur Urban Co-operative Bank Ltd.",
+   "requested_value": "Jamshedpur Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "The single source page I fetched, jucbl.com/about-us.aspx, internally conflicts: its contact block states 'CEO: Sri D.Roy.chowdhury' while the later board table headed 'BOARD OF DIRECTORS(2026-2029)' lists 'Mr. Ajay Kumar Gorai CHIEF EXECUTIVE OFFICER'. Both verifiers confirmed Ajay Kumar Gorai but both flagged this same-page conflict, and verifier A also noted the site is an HTTrack static mirror with a 'Copyright 2015' footer yet a 2026-2029 board term, so site currency is uncertain. No dated regulator, filing or press source names the current CEO. Conflict on the official page itself must be resolved by a fresh bundle with a dated source before publication.",
+   "value": null,
+   "requested_value": "Ajay Kumar Gorai",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about page: 'A primary urban co-op bank', vision text 'Engaged with all our shareholders'; packet category ucb-o; DICGC list places it among insured co-operative banks. Enum value 'cooperative' matches the schema. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
+  },
+  {
+   "at": "2027-01-02T09:27:53.959316+00:00",
+   "bank_id": "jamshedpur-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No fetched source names this bank's registering authority. The About page I fetched contains no 'Registrar'/'Registered'/'Reg. No.' text; the Scout's value 'Registrar of Co-operative Societies, Jharkhand' is derived from confirmed Jharkhand HQ plus the general DICGC FAQ statement about state Registrars, which is shared-infrastructure context, not evidence about this bank. Both verifiers abstained for the same reason. Nothing inspected supports the exact value, so it is held for a bundle that finds the actual registrar entry.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Jharkhand",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-212dd932",
+    "verifier_a": "verifiera-282b103f",
+    "verifier_b": "verifierb-0d0db2f6",
+    "reviewer": "review-15053204"
+   },
+   "bundle": "2027-01-02-092210-batch",
+   "bundle_hashes": {
+    "scout": "ceac8cb981412017e92da819184ba8e5f879b099a19a783ddaae696d0b3d610f",
+    "verifier-a": "5a81e44d9b97df5fbca61b686fce5e076c8190b866740b6d4a9af5144d8cd8a0",
+    "verifier-b": "0cfe3db23412ce3852036872e90a7a744b91c295813d051228d94608c084bc0e",
+    "review": "1a53939debb3eef469697afcdce99ca5a92b2ff7162db68a3ef33f76453c2418"
+   }
   }
  ]
 }
