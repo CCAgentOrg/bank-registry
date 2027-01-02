@@ -79379,6 +79379,198 @@
     "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
     "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
    }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I re-fetched https://www.dicgc.org.in/insured-banks (list marked updated 21 Dec 2026) and found the distinct entry 'Kalol Nagarik Sahakari Bank Ltd,Kalol,Gujarat' alongside the separate 'Kalol Urban Co-Operative Bank Ltd,Kalol,Gujarat'; knsbl.bank.in/about footer states 'DICGC Assurance The Kalol Nagarik Sahakari Bank Ltd. is registered with DICGC.' Identity tied by apex knsbl.bank.in and the Kalol 382721 address.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://knsbl.bank.in/about today: 'The Kalol Nagarik Sahakari Bank Ltd.( Uttar Gujarat ) was established and registered with the Registrar of Co-op. Societies, Gujarat State vide registration number 1549 dated 09-09-1969.' The page's 16-02-1970 date is commencement of functioning and the footer date, not the establishment/registration date, so 1969-09-09 is the supported value.",
+   "value": "1969-09-09",
+   "requested_value": "1969-09-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched site footer and contact block on knsbl.bank.in/about read 'Nagarik Bank Char Rasta, College Road, Kalol-382721.'; the DICGC insured-banks list entry places it at 'Kalol,Gujarat'.",
+   "value": "Kalol, Gujarat",
+   "requested_value": "Kalol, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The fetched page title and About text read 'The Kalol Nagarik Sahakari Bank Ltd', and the DICGC list entry is 'Kalol Nagarik Sahakari Bank Ltd,Kalol,Gujarat'; the footer copyright's 'Nagrik' is a spelling variant on the same site, not a different name.",
+   "value": "The Kalol Nagarik Sahakari Bank Ltd.",
+   "requested_value": "The Kalol Nagarik Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://knsbl.bank.in/bod today: 'RAJENDRABHAI SHANTILAL SHAH MANAGING DIRECTOR'. The same page lists a separate 'PARESHBHAI RAMESHCHANDRA JOSHI C.E.O'; the field accepts the managing director office-holder, so the MD value is supported (the parallel CEO is noted, not a contradiction).",
+   "value": "Rajendrabhai Shantilal Shah",
+   "requested_value": "Rajendrabhai Shantilal Shah",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched knsbl.bank.in/about: registered 'with the Registrar of Co-op. Societies, Gujarat State' and 'Bank started its functioning as Co-op. at Industrial area Kalol', with RBI licence UBD GJ 943 P; packet category ucb-o. 'cooperative' is the applicable enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched knsbl.bank.in/about: 'registered with the Registrar of Co-op. Societies, Gujarat State vide registration number 1549 dated 09-09-1969'.",
+   "value": "Registrar of Co-operative Societies, Gujarat State",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:18:40.789425+00:00",
+   "bank_id": "kalol-nagarik-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched knsbl.bank.in/about: registration number 1549 in the Bank History text and the footer line 'Registration No. - 1549 DATE : 16-02-1970'.",
+   "value": "1549",
+   "requested_value": "1549",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9245fa6d",
+    "verifier_a": "verifiera-f4f0adb9",
+    "verifier_b": "verifierb-079c468b",
+    "reviewer": "review-957ca378"
+   },
+   "bundle": "2027-01-02-171649-batch",
+   "bundle_hashes": {
+    "scout": "ded6b5ffc2351c9d60e0b48169b3df563378f459057a089367b3e0563a70e929",
+    "verifier-a": "b638641da3f352162a6a09740a6abc7ac1e1874835d046cb23320bb0c9b7f617",
+    "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
+    "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
+   }
   }
  ]
 }
