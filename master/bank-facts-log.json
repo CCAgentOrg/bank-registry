@@ -76339,6 +76339,198 @@
     "verifier-b": "7bb0698a023d0615ffd2ccec305506ae381952c10fb78fa971f085d4e3609c1e",
     "review": "eab8526fa5a61e919b03028012cea331556e74ab79b7bd01b2a91620ea4513af"
    }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://www.dicgc.org.in/insured-banks: page states 'updated as on December 21, 2026' and lists 'Jagruti Co Op Urban Bank Ltd.,Secunderabad,Telangana', distinct from the namesake 'Jagruti Co-Op Bank Ltd.,Belgaum,Karnataka'. Both verifiers confirm; identity tied by Secunderabad/Telangana and the official apex jagruticoop.bank.in.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched https://jagruticoop.bank.in/: verbatim 'The Jagruti Co-operative Urban Bank Ltd. ... was registered as a Primary Co-operative Urban Bank on 12th June,2000. The Bank has commenced its operations on 14th August,2000.' Both verifiers confirm. Note recorded: the same page dates registration number Tb 532 to 11.07.2000 (later than the stated registration date) and gives inauguration on 14 August 2000; the explicit registration-date statement supports the claimed incorporation date.",
+   "value": "2000-06-12",
+   "requested_value": "2000-06-12",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the contact page: 'REGISTERED OFFICE & BANK ADDRESS: 37-77/1, JJ Nagar, Defence Colony, Neredmet X Roads ... Secunderabad - 500094', with IFSC KKBK0JCUB01 tying it to the packet apex; DICGC list entry reads 'Secunderabad,Telangana' and the homepage describes the bank as a leading UCB in the State of Telangana. Both verifiers confirm.",
+   "value": "Secunderabad, Telangana",
+   "requested_value": "Secunderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the official site: page title/header 'JAGRUTI CO-OPERATIVE URBAN BANK LTD' and contact table 'Name of the Bank Jagruti Co-operative Urban Bank Ltd'; matches the packet alias 'JAGRUTI CO OPERATIVE URBAN BANK LTD'. Both verifiers confirm.",
+   "value": "Jagruti Co-operative Urban Bank Ltd.",
+   "requested_value": "Jagruti Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the contact page: 'P.P.Raja Kumar Chief Executive Officer' (with ceo@jagruticoop.bank.in as the corresponding mailbox); both verifiers also cite the about page and the 2024-25 annual report. Chairman Sri M.H. Rao is a separate office, not the CEO. Public office-holder only; no extra personal details.",
+   "value": "P.P. Raja Kumar",
+   "requested_value": "P.P. Raja Kumar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the homepage: the bank is a 'Primary Co-operative Urban Bank' managed on co-operative principles with a general body of members; no evidence of government, foreign or joint ownership. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the homepage: 'Register of Co-operative societies vide its registration number Tb 532 dated 11.07.2000', and the same site locates the bank in the State of Telangana with its registered office at Secunderabad, Telangana; the 2024-25 annual report references the Telangana Co-operative Societies Act. Bank was registered in 2000 in the undivided Andhra Pradesh era; current authority is Telangana's Registrar. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
+  },
+  {
+   "at": "2027-01-02T08:19:20.719291+00:00",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer re-fetched the homepage: verbatim 'registration number Tb 532 dated 11.07.2000'. Both verifiers confirm the value as printed. The date attached to the number (11.07.2000) differs from the 12 June 2000 registration date elsewhere on the page; that affects the date, not the number.",
+   "value": "Tb 532",
+   "requested_value": "Tb 532",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a120377d",
+    "verifier_a": "verifiera-5e120e0c",
+    "verifier_b": "verifierb-a38cd22d",
+    "reviewer": "review-b21ebf20"
+   },
+   "bundle": "2027-01-02-081107-batch",
+   "bundle_hashes": {
+    "scout": "2512fcf16861445db2b24c17188c37dd88903b08573a24f7000153ea3ab66bc3",
+    "verifier-a": "7f40a5484850e1d0b96847680dee5f0695ea280ecdd18ef19d8385e21383f850",
+    "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
+    "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
+   }
   }
  ]
 }

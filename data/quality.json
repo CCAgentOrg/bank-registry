@@ -181,20 +181,20 @@
     "name": "exposed.json",
     "probe": "exposed",
     "unit": "alive hosts",
-    "measured": 6728,
+    "measured": 6729,
     "denominator": 10663,
     "coverage_pct": 63.1,
-    "generated_at": "2027-01-02T06:57:32Z",
+    "generated_at": "2027-01-02T08:12:43Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
-     "hosts_probed": 6797,
-     "hosts_with_response": 6797,
-     "hits_total": 4318,
-     "marker_hits_total": 85,
+     "hosts_probed": 6798,
+     "hosts_with_response": 6798,
+     "hits_total": 4314,
+     "marker_hits_total": 83,
      "marker_path_types": 9,
      "probed_path_types": 9
     }
@@ -329,7 +329,7 @@
     "measured": 10663,
     "denominator": 10663,
     "coverage_pct": 100.0,
-    "generated_at": "2027-01-02T07:04:25Z",
+    "generated_at": "2027-01-02T08:17:04Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -337,51 +337,51 @@
     "vantage": "local",
     "metrics": {
      "hosts": 10815,
-     "responded": 6606,
+     "responded": 6599,
      "grades": {
-      "A": 1608,
-      "B": 498,
-      "C": 690,
-      "D": 1079,
-      "F": 2731
+      "A": 1611,
+      "B": 496,
+      "C": 689,
+      "D": 1076,
+      "F": 2727
      },
-     "cert_expired": 165,
-     "cert_none": 3837,
-     "cert_within_30d": 676,
-     "cert_within_14d": 259,
-     "chain_invalid": 568,
-     "hsts": 3155,
-     "hsts_preload": 1385,
-     "weak_tls": 268,
-     "cookies": 4299,
-     "cookies_unflagged": 2131,
-     "san_mismatch": 328
+     "cert_expired": 170,
+     "cert_none": 3840,
+     "cert_within_30d": 670,
+     "cert_within_14d": 257,
+     "chain_invalid": 572,
+     "hsts": 3153,
+     "hsts_preload": 1383,
+     "weak_tls": 271,
+     "cookies": 4283,
+     "cookies_unflagged": 2125,
+     "san_mismatch": 337
     }
    }
   ],
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 9600,
-     "cycle": 24,
+     "cursor": 3200,
+     "cycle": 25,
      "hosts_total": 10663,
      "kind": "exposed",
-     "last_run_at": "2027-01-02T06:57:32+00:00",
-     "slices": 176,
+     "last_run_at": "2027-01-02T08:12:43+00:00",
+     "slices": 179,
      "vantage": "local"
     },
     "web": {
-     "cursor": 0,
+     "cursor": 4800,
      "cycle": 25,
      "hosts_total": 10663,
      "kind": "web",
-     "last_run_at": "2027-01-02T07:04:25+00:00",
-     "slices": 177,
+     "last_run_at": "2027-01-02T08:17:04+00:00",
+     "slices": 180,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-02T07:04:25+00:00"
+   "updated_at": "2027-01-02T08:17:04+00:00"
   },
   "by_category": {
    "probes": {
@@ -1621,10 +1621,10 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 442,
-   "full_fact_profile": 188,
-   "full_core_profile": 124,
-   "missing_required_fact_instances": 9763,
+   "with_reviewed_facts": 443,
+   "full_fact_profile": 189,
+   "full_core_profile": 125,
+   "missing_required_fact_instances": 9755,
    "cin_found": 43,
    "gstin_found": 784,
    "listed_nse_bse": 41
@@ -1762,10 +1762,10 @@
     "with_apex": 871,
     "website_on_record": 871,
     "contact_complete": 590,
-    "with_reviewed_facts": 104,
-    "full_fact_profile": 25,
-    "full_core_profile": 21,
-    "missing_required_fact_instances": 7766,
+    "with_reviewed_facts": 105,
+    "full_fact_profile": 26,
+    "full_core_profile": 22,
+    "missing_required_fact_instances": 7758,
     "cin_found": 0,
     "gstin_found": 484,
     "listed_nse_bse": 0
@@ -1790,21 +1790,21 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 442,
-   "full_fact_profile": 188,
-   "full_core_profile": 124
+   "with_reviewed_facts": 443,
+   "full_fact_profile": 189,
+   "full_core_profile": 125
   }
  },
  "facts": {
   "as_of": "2027-01-02",
   "banks_in_scope": 1607,
-  "banks_with_facts": 442,
-  "facts_accepted": 3068,
+  "banks_with_facts": 443,
+  "facts_accepted": 3076,
   "holds": 84,
   "rejects": 1,
-  "audit_events": 3153,
+  "audit_events": 3161,
   "log_by_decision": {
-   "accept": 3068,
+   "accept": 3076,
    "hold": 84,
    "reject": 1
   },
@@ -1815,39 +1815,39 @@
     "label": "Legal name",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 441,
+    "accepted": 442,
     "stale": 0,
-    "missing_required": 1166,
-    "coverage_pct": 27.4
+    "missing_required": 1165,
+    "coverage_pct": 27.5
    },
    {
     "field": "established",
     "label": "Established",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 402,
+    "accepted": 403,
     "stale": 0,
-    "missing_required": 1205,
-    "coverage_pct": 25.0
+    "missing_required": 1204,
+    "coverage_pct": 25.1
    },
    {
     "field": "headquarters",
     "label": "Headquarters",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 441,
+    "accepted": 442,
     "stale": 0,
-    "missing_required": 1166,
-    "coverage_pct": 27.4
+    "missing_required": 1165,
+    "coverage_pct": 27.5
    },
    {
     "field": "ownership",
     "label": "Ownership",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 440,
+    "accepted": 441,
     "stale": 0,
-    "missing_required": 1167,
+    "missing_required": 1166,
     "coverage_pct": 27.4
    },
    {
@@ -1865,39 +1865,39 @@
     "label": "MD / CEO",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 328,
+    "accepted": 329,
     "stale": 0,
-    "missing_required": 1279,
-    "coverage_pct": 20.4
+    "missing_required": 1278,
+    "coverage_pct": 20.5
    },
    {
     "field": "registration_number",
     "label": "Registration number",
     "applicable": 1483,
     "required": 1483,
-    "accepted": 146,
+    "accepted": 147,
     "stale": 0,
-    "missing_required": 1337,
-    "coverage_pct": 9.8
+    "missing_required": 1336,
+    "coverage_pct": 9.9
    },
    {
     "field": "registration_authority",
     "label": "Registration authority",
     "applicable": 1483,
     "required": 1483,
-    "accepted": 217,
+    "accepted": 218,
     "stale": 0,
-    "missing_required": 1266,
-    "coverage_pct": 14.6
+    "missing_required": 1265,
+    "coverage_pct": 14.7
    },
    {
     "field": "dicgc_insured",
     "label": "DICGC insured",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 438,
+    "accepted": 439,
     "stale": 0,
-    "missing_required": 1169,
+    "missing_required": 1168,
     "coverage_pct": 27.3
    },
    {
@@ -1978,8 +1978,8 @@
    {
     "category": "ucb-o",
     "banks": 1054,
-    "missing_required": 7766,
-    "accepted": 674,
+    "missing_required": 7758,
+    "accepted": 682,
     "stale": 0
    },
    {
