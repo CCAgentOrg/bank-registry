@@ -77497,6 +77497,150 @@
     "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
     "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
    }
+  },
+  {
+   "at": "2027-01-02T09:20:41.222944+00:00",
+   "bank_id": "jamkhandi-urban-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched DICGC's List of Insured Banks and it carries 'Jamkhandi Urban Co-Operative Bank Ltd.,,Jamkhandi,Karnataka'; the bank's own /about and /contact pages state 'The Jamkhandi Urban Cooperative Bank Ltd. is Registered with DICGC.' Identity tied by apex jamkhandiurban.bank.in, IFSC ICIC00TJUCB and RBI licence UBD KA 904P.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61d878ae",
+    "verifier_a": "verifiera-1b806b57",
+    "verifier_b": "verifierb-764216f0",
+    "reviewer": "review-d61225da"
+   },
+   "bundle": "2027-01-02-091214-batch",
+   "bundle_hashes": {
+    "scout": "349425591ff7e428a24096b412b23ff9bfa8f488237a2d23c86470fa82cf6b0e",
+    "verifier-a": "fc0f9f7f256369f8bebf8ec2390e9294871a4dd88825a523c70f47488e8336ef",
+    "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
+    "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
+   }
+  },
+  {
+   "at": "2027-01-02T09:20:41.222944+00:00",
+   "bank_id": "jamkhandi-urban-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched bank /contact page gives 'H.O. Address AMPC Yard, Girish Nagar, Jamkhandi-587301'; DICGC list places the bank at Jamkhandi, Karnataka; GLEIF record gives city JAMKHANDI, region IN-KA, postalCode 587301.",
+   "value": "Jamkhandi, Karnataka",
+   "requested_value": "Jamkhandi, Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61d878ae",
+    "verifier_a": "verifiera-1b806b57",
+    "verifier_b": "verifierb-764216f0",
+    "reviewer": "review-d61225da"
+   },
+   "bundle": "2027-01-02-091214-batch",
+   "bundle_hashes": {
+    "scout": "349425591ff7e428a24096b412b23ff9bfa8f488237a2d23c86470fa82cf6b0e",
+    "verifier-a": "fc0f9f7f256369f8bebf8ec2390e9294871a4dd88825a523c70f47488e8336ef",
+    "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
+    "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
+   }
+  },
+  {
+   "at": "2027-01-02T09:20:41.222944+00:00",
+   "bank_id": "jamkhandi-urban-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched GLEIF LEI record 3358004D36EW2VGL9N72 gives legalName 'THE JAMKHANDI URBAN CO-OPERATIVE BANK LTD' and the bank's /about page titles it 'The Jamkhandi Urban Cooperative Bank Ltd'; identity tied by PAN AAAAT6971E / GST 29AAAAT6971E2Z6 matching GLEIF registeredAs 29AAAAT6971E2Z6, IFSC ICIC00TJUCB and RBI licence UBD KA 904P.",
+   "value": "The Jamkhandi Urban Co-operative Bank Ltd",
+   "requested_value": "The Jamkhandi Urban Co-operative Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61d878ae",
+    "verifier_a": "verifiera-1b806b57",
+    "verifier_b": "verifierb-764216f0",
+    "reviewer": "review-d61225da"
+   },
+   "bundle": "2027-01-02-091214-batch",
+   "bundle_hashes": {
+    "scout": "349425591ff7e428a24096b412b23ff9bfa8f488237a2d23c86470fa82cf6b0e",
+    "verifier-a": "fc0f9f7f256369f8bebf8ec2390e9294871a4dd88825a523c70f47488e8336ef",
+    "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
+    "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
+   }
+  },
+  {
+   "at": "2027-01-02T09:20:41.222944+00:00",
+   "bank_id": "jamkhandi-urban-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts and both verifiers abstained. Fetched bank /about page says a cooperative credit society was established in 1940 and commenced operations, while the fetched GLEIF LEI record for the same entity (same PAN/GST) carries creationDate 1951-02-14, though GLEIF's registeredAt RA000754 is the GST portal rather than a co-operative registrar. Neither source is a registrar certificate; hold for human/registrar resolution.",
+   "value": null,
+   "requested_value": "1940",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-61d878ae",
+    "verifier_a": "verifiera-1b806b57",
+    "verifier_b": "verifierb-764216f0",
+    "reviewer": "review-d61225da"
+   },
+   "bundle": "2027-01-02-091214-batch",
+   "bundle_hashes": {
+    "scout": "349425591ff7e428a24096b412b23ff9bfa8f488237a2d23c86470fa82cf6b0e",
+    "verifier-a": "fc0f9f7f256369f8bebf8ec2390e9294871a4dd88825a523c70f47488e8336ef",
+    "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
+    "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
+   }
+  },
+  {
+   "at": "2027-01-02T09:20:41.222944+00:00",
+   "bank_id": "jamkhandi-urban-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched sources show the entity is a registered urban co-operative bank: DICGC lists 'Jamkhandi Urban Co-Operative Bank Ltd.' and the bank's footer carries Registration No. 20256/2 and RBI Urban Banks Department licence UBD KA 904P. Scout's cited 1904-Act quote was weak but the entity name, licence and DICGC listing support the enum value 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61d878ae",
+    "verifier_a": "verifiera-1b806b57",
+    "verifier_b": "verifierb-764216f0",
+    "reviewer": "review-d61225da"
+   },
+   "bundle": "2027-01-02-091214-batch",
+   "bundle_hashes": {
+    "scout": "349425591ff7e428a24096b412b23ff9bfa8f488237a2d23c86470fa82cf6b0e",
+    "verifier-a": "fc0f9f7f256369f8bebf8ec2390e9294871a4dd88825a523c70f47488e8336ef",
+    "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
+    "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
+   }
+  },
+  {
+   "at": "2027-01-02T09:20:41.222944+00:00",
+   "bank_id": "jamkhandi-urban-co-operative-bank-ltd",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched bank /contact and /about footer shows 'Registration No. - 20256/2' alongside RBI licence UBD KA 904P and IFSC ICIC00TJUCB, tying it to the packet bank.",
+   "value": "20256/2",
+   "requested_value": "20256/2",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-61d878ae",
+    "verifier_a": "verifiera-1b806b57",
+    "verifier_b": "verifierb-764216f0",
+    "reviewer": "review-d61225da"
+   },
+   "bundle": "2027-01-02-091214-batch",
+   "bundle_hashes": {
+    "scout": "349425591ff7e428a24096b412b23ff9bfa8f488237a2d23c86470fa82cf6b0e",
+    "verifier-a": "fc0f9f7f256369f8bebf8ec2390e9294871a4dd88825a523c70f47488e8336ef",
+    "verifier-b": "042fd7819b81fb692c289e85504f2b1e7c6324697575121e1a993cb06a7d98d9",
+    "review": "d95f3749e3a725820ff6f9923cf5651ede97ec54fd1785a8e0e7f14719d98605"
+   }
   }
  ]
 }
