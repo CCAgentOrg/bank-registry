@@ -80493,6 +80493,198 @@
     "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
     "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
    }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched kcbl.bank.in/fixed-deposits/ directly: it states 'Deposit Insurance on Deposits up to Rs. 5 Lakh is Applicable through DICGC, India.' Official history page adds 'Deposit insurance cover as per DICGC Norms.' Identity tied to packet apex kcbl.bank.in and Visakhapatnam address in site chrome.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched kcbl.bank.in/history-profile which states 'the bank was registered on February 27, 1999, under Registered No.2121', under the Cooperative Societies Act of 1964. Exact date is published, so YYYY-MM-DD precision is warranted; about-us repeats 'was established in 1999' and the Silver Jubilee ('past 25 years') is consistent.",
+   "value": "1999-02-27",
+   "requested_value": "1999-02-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched kcbl.bank.in/contact/, whose Corporate Office block reads 'D.NO: 49-34-22, OPP SAI BABA TEMPLE, MAIN ROAD, AKKAYYAPALEM, VISAKHAPATNAM- 530016', and the history page places the head office in Visakhapatnam. Visakhapatnam is in Andhra Pradesh, corroborated by the 2025 Indian Cooperative piece describing it as an Andhra Pradesh urban co-operative bank.",
+   "value": "Visakhapatnam, Andhra Pradesh",
+   "requested_value": "Visakhapatnam, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm the value. In my own fetch the quoted sentence '\"Kanakamahalakshmi Cooperative Bank Limited\" was established in 1999' appears on the official history-profile page and also on the about-us page copy I retrieved, so the citation discrepancy noted by Verifier B does not affect the value. Consistent with the packet alias 'THE KANAKAMAHALAKSHMI COOPERATIVE BANK LTD'.",
+   "value": "Kanakamahalakshmi Cooperative Bank Limited",
+   "requested_value": "Kanakamahalakshmi Cooperative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched kcbl.bank.in/ceos-message/, which signs off 'Sri. K. Syam Kishore – Chief Executive Officer' on the official site. Press (Indian Cooperative, 2025-11-21) uses the variant spelling 'Shyam Kishore' for the same office-holder, which does not contradict the official rendering accepted here.",
+   "value": "K. Syam Kishore",
+   "requested_value": "K. Syam Kishore",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; the official history page I fetched records registration under the Cooperative Societies Act of 1964 with a shareholder meeting and share capital, and conversion to a Mutually Aided Cooperative Society under the APMACS Act of 1995 on 22 April 2002. A shareholder-owned urban co-operative maps directly to schema enum 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The fetched history page names 'the Registrar of Cooperative Societies' as the registration coordinators and records registration under the Cooperative Societies Act of 1964 and later conversion under the APMACS Act of 1995; the bank's corporate office and registration are in Visakhapatnam, Andhra Pradesh, so the state Registrar of Co-operative Societies, Andhra Pradesh is the registering authority. No source contradicts this.",
+   "value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "requested_value": "Registrar of Co-operative Societies, Andhra Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
+  },
+  {
+   "at": "2027-01-02T18:18:01.389818+00:00",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched kcbl.bank.in/history-profile and the sentence 'the bank was registered on February 27, 1999, under Registered No.2121' appears verbatim in its Establishment section.",
+   "value": "2121",
+   "requested_value": "2121",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c1ea744d",
+    "verifier_a": "verifiera-74cd41db",
+    "verifier_b": "verifierb-05476f88",
+    "reviewer": "review-d4f78584"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "b57eb0413b2b01526d8957645839c6dba9433a7fab00cbdc485d2ad615f56255",
+    "verifier-a": "e41923aa1b787641f556a647071fd115769dc42774d381c175572c14d757f75f",
+    "verifier-b": "f2a82dd44102060587d7a6102cf906c202c6e546fb4ce96faeaadcfde2e47eab",
+    "review": "82a095adb8646ea8b3240282fc95b428617b02a08bff9109a33c8bca0da8de29"
+   }
   }
  ]
 }
