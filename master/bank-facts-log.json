@@ -74459,6 +74459,126 @@
     "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
     "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
    }
+  },
+  {
+   "at": "2027-01-02T04:27:33.771662+00:00",
+   "bank_id": "gujarat-mercantile-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied to the packet: the registry's GMCX IFSC record carries sample IFSC GSCB0GUMC01, which is exactly the IFSC printed in the gmcbank.in footer (Registration No 30306, RBI Licence GUJ 1674P). I fetched the official site snapshot (web.archive.org 2026-10-27 of https://gmcbank.in/) and its title and copyright line read 'Gujarat Mercantile Co-operative Bank Ltd.' / 'Gujarat Mercantile Co-operative Bank ltd.'; both verifiers independently confirmed. DICGC's list shows a minor 'Gujrat' spelling variant of the same Ahmedabad bank, which is not a contradiction of the bank's own name.",
+   "value": "Gujarat Mercantile Co-operative Bank Ltd.",
+   "requested_value": "Gujarat Mercantile Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21b38677",
+    "verifier_a": "verifiera-a720a8fd",
+    "verifier_b": "verifierb-e5219115",
+    "reviewer": "review-cefd589e"
+   },
+   "bundle": "2027-01-02-041901-batch",
+   "bundle_hashes": {
+    "scout": "da264991b392850b8c1bc04388e5596c289f966b54d2536eda4dcafe5249bf27",
+    "verifier-a": "4a7e03bb5ddbec87cbf741c7feda7fe9020b71a243dd4d516afccddde5259d6e",
+    "verifier-b": "a5779b59a6d561cd8d86078fdec7a8b5c01d6f28ed1370052b19200b59136af7",
+    "review": "ddba877bc28ce29527acd8d370ebcd801eebf66b3a9954a9fb2f7936ad9daa39"
+   }
+  },
+  {
+   "at": "2027-01-02T04:27:33.771662+00:00",
+   "bank_id": "gujarat-mercantile-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site footer gives 'Panchali Apartments, Opposite Cadila Laboratory, Ghodasar, Ahmedabad – 380050'; the bank is a Gujarat urban co-operative bank (registration 30306, RBI licence GUJ 1674P) and both verifiers place it at Ahmedabad, Gujarat. City and state are directly supported.",
+   "value": "Ahmedabad, Gujarat",
+   "requested_value": "Ahmedabad, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21b38677",
+    "verifier_a": "verifiera-a720a8fd",
+    "verifier_b": "verifierb-e5219115",
+    "reviewer": "review-cefd589e"
+   },
+   "bundle": "2027-01-02-041901-batch",
+   "bundle_hashes": {
+    "scout": "da264991b392850b8c1bc04388e5596c289f966b54d2536eda4dcafe5249bf27",
+    "verifier-a": "4a7e03bb5ddbec87cbf741c7feda7fe9020b71a243dd4d516afccddde5259d6e",
+    "verifier-b": "a5779b59a6d561cd8d86078fdec7a8b5c01d6f28ed1370052b19200b59136af7",
+    "review": "ddba877bc28ce29527acd8d370ebcd801eebf66b3a9954a9fb2f7936ad9daa39"
+   }
+  },
+  {
+   "at": "2027-01-02T04:27:33.771662+00:00",
+   "bank_id": "gujarat-mercantile-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site footer reads 'Registration No: 30306 Date: 28-07-1998', i.e. the co-operative society registration (incorporation) date; the RBI licence date is shown separately as 12-12-1998. Incorporation date is the correct reading of the schema's 'established or incorporated', and both verifiers confirmed with the same distinction.",
+   "value": "1998-07-28",
+   "requested_value": "1998-07-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21b38677",
+    "verifier_a": "verifiera-a720a8fd",
+    "verifier_b": "verifierb-e5219115",
+    "reviewer": "review-cefd589e"
+   },
+   "bundle": "2027-01-02-041901-batch",
+   "bundle_hashes": {
+    "scout": "da264991b392850b8c1bc04388e5596c289f966b54d2536eda4dcafe5249bf27",
+    "verifier-a": "4a7e03bb5ddbec87cbf741c7feda7fe9020b71a243dd4d516afccddde5259d6e",
+    "verifier-b": "a5779b59a6d561cd8d86078fdec7a8b5c01d6f28ed1370052b19200b59136af7",
+    "review": "ddba877bc28ce29527acd8d370ebcd801eebf66b3a9954a9fb2f7936ad9daa39"
+   }
+  },
+  {
+   "at": "2027-01-02T04:27:33.771662+00:00",
+   "bank_id": "gujarat-mercantile-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site footer states 'Registration No: 30306'; both verifiers confirmed the same number from the same footer (live via reader for A, Wayback snapshot for B).",
+   "value": "30306",
+   "requested_value": "30306",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21b38677",
+    "verifier_a": "verifiera-a720a8fd",
+    "verifier_b": "verifierb-e5219115",
+    "reviewer": "review-cefd589e"
+   },
+   "bundle": "2027-01-02-041901-batch",
+   "bundle_hashes": {
+    "scout": "da264991b392850b8c1bc04388e5596c289f966b54d2536eda4dcafe5249bf27",
+    "verifier-a": "4a7e03bb5ddbec87cbf741c7feda7fe9020b71a243dd4d516afccddde5259d6e",
+    "verifier-b": "a5779b59a6d561cd8d86078fdec7a8b5c01d6f28ed1370052b19200b59136af7",
+    "review": "ddba877bc28ce29527acd8d370ebcd801eebf66b3a9954a9fb2f7936ad9daa39"
+   }
+  },
+  {
+   "at": "2027-01-02T04:27:33.771662+00:00",
+   "bank_id": "gujarat-mercantile-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The entity is a registered co-operative society bank: name 'Co-operative Bank', co-operative registration number 30306 in the official site footer, packet category ucb-o, and DICGC insured co-operative bank listing cited by both verifiers. Both verifiers independently confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-21b38677",
+    "verifier_a": "verifiera-a720a8fd",
+    "verifier_b": "verifierb-e5219115",
+    "reviewer": "review-cefd589e"
+   },
+   "bundle": "2027-01-02-041901-batch",
+   "bundle_hashes": {
+    "scout": "da264991b392850b8c1bc04388e5596c289f966b54d2536eda4dcafe5249bf27",
+    "verifier-a": "4a7e03bb5ddbec87cbf741c7feda7fe9020b71a243dd4d516afccddde5259d6e",
+    "verifier-b": "a5779b59a6d561cd8d86078fdec7a8b5c01d6f28ed1370052b19200b59136af7",
+    "review": "ddba877bc28ce29527acd8d370ebcd801eebf66b3a9954a9fb2f7936ad9daa39"
+   }
   }
  ]
 }
