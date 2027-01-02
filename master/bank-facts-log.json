@@ -73571,6 +73571,198 @@
     "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
     "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
    }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the DICGC insured-banks list myself and it carries 'Godavari Laxmi Coop. Bank Ltd.,Jalgaon,Maharashtra' (with the namesake Godavari Urban Co-Operative Banks of Nashik and Nanded listed separately), and the bank's own site footer states 'DICGC Assurance Godavari Laxmi Co-op Bank Ltd. is registered with DICGC'. Identity tied by apex godavarilaxmi.bank.in, IFSC YESB0GLCB01 and registration no. JGA/(JGA)/BNK/112(O)/2001.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://godavarilaxmi.bank.in/about: 'It is registered under Maharashtra Co-Operative Societies Act 1960 on 25.01.2001' (banking commenced 17.07.2001, per RBI licence). GLEIF LEI 335800UZXP9ZRB7GQJ36 creationDate 2001-01-24T18:30:00Z (fetched) is the UTC instant of 2001-01-25 IST, corroborating the exact date and the legal entity (registeredAs 27AABAG2477M1ZD equals the site's GST).",
+   "value": "2001-01-25",
+   "requested_value": "2001-01-25",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched /branch page: 'Head Office and Main Branch 121, Navi Peth, Bank Street, Opposite Union Bank, Jalgaon- 425001'; the DICGC list (fetched) places the bank at Jalgaon, Maharashtra; GLEIF headquartersAddress city JALGAON, region IN-MH, postal 425001.",
+   "value": "Jalgaon, Maharashtra",
+   "requested_value": "Jalgaon, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched GLEIF LEI record gives legalName 'GODAVARI LAXMI CO OPERATIVE BANK LIMITED' with registeredAs 27AABAG2477M1ZD matching the bank's own site footer (PAN AABAG2477M, GST 27AABAG2477M1ZD); the bank site styles it 'The Godavari Laxmi Co-Operative Bank Ltd., Jalgaon'. The Scout value is the same registered name in standard title case; no entity mismatch.",
+   "value": "Godavari Laxmi Co-operative Bank Limited",
+   "requested_value": "Godavari Laxmi Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://godavarilaxmi.bank.in/bod, which lists 'Shri Ashok Totaram Mahajan Managing Director' alongside Chairman Dr. Ulhas Vasudeo Patil, matching the promoter named on the About page. Office-holder only; no other personal details.",
+   "value": "Ashok Totaram Mahajan",
+   "requested_value": "Ashok Totaram Mahajan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched About page: the bank 'is registered under Maharashtra Co-Operative Societies Act 1960', carries 'Co-Operative Bank' in its registered name and is packet category ucb-o; DICGC lists it among co-operative banks. Not government, private, foreign or joint.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The fetched About page states registration under the Maharashtra Co-Operative Societies Act 1960, under which the registering authority is the state Registrar of Co-operative Societies, Maharashtra; the fetched footer registration number JGA/(JGA)/BNK/112(O)/2001 uses the Jalgaon district registrar prefix, consistent with that authority. The value is the statutory authority named by the cited Act rather than an unrelated inference.",
+   "value": "Registrar of Co-operative Societies, Maharashtra State",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra State",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
+  },
+  {
+   "at": "2027-01-02T03:28:12.027938+00:00",
+   "bank_id": "godavari-laxmi-co-operative-bank-limited",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched both /bank-document and /bod; the site-wide footer reads 'Registration No. - JGA/(JGA)/BNK/112(O)/2001' next to RBI License No. UBD.MUM.(MAH) 0024P/2001-02 and IFSC YESB0GLCB01, which ties the number to the packet apex godavarilaxmi.bank.in.",
+   "value": "JGA/(JGA)/BNK/112(O)/2001",
+   "requested_value": "JGA/(JGA)/BNK/112(O)/2001",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3be20684",
+    "verifier_a": "verifiera-7b109454",
+    "verifier_b": "verifierb-a57ea0c0",
+    "reviewer": "review-a46044ee"
+   },
+   "bundle": "2027-01-02-032425-batch",
+   "bundle_hashes": {
+    "scout": "3ebfdbd2f49bdb168cf0d9ffc260e8368c0a68b754ed8d5addeb6c1455a92085",
+    "verifier-a": "489c0f45a64bf97ad8f1f9b7973ed2bf9aac2bc4deced57fb2da465d2121a5b2",
+    "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
+    "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
+   }
   }
  ]
 }
