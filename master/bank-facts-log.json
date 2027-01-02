@@ -74267,6 +74267,198 @@
     "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
     "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
    }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm; I fetched the DICGC insured-banks list myself and it lists 'Godavari Urban Co-Operative Bank Ltd. Nashik,Nashik,Maharashtra' as a separate row from 'Godavari Urban Co-Operative Bank Ltd.,Nanded' and 'Godavari Laxmi Coop. Bank Ltd.,Jalgaon'. The bank's own page footer (contact/bod/about/financepos) states 'Godavari Urban Co. Op. Bank Limited is registered with DICGC. Bank deposits are insured up to ₹5 Lakh per depositor.' Identity tied by apex godavari.bank.in and IFSC prefix GODX. Note Verifier B's correction that the DICGC line appears in the site footer of all pages rather than in the about.php body; the claim itself is unaffected.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I fetched http://www.mscba.info/NO/member-banks/G directly: the entry headed 'गोदावरी अर्बन को-ऑप. बँक लि., नाशिक / Godavari Urban Co-op. Bank Ltd., Nashik' contains 'आपल्या गोदावरी अर्बन को बँकेनेही प्रमाण मानले आणि आपली वाटचाल सुरु केली,१९९५ साली' (founded 1995). The bank's about.php (read via Zo) states 'the bank has completed 30 years of excellence', consistent with 1995. Exact registration date is unverified across sources, so the year-only value as claimed is correct.",
+   "value": "1995",
+   "requested_value": "1995",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I read godavari.bank.in/contact.php via Zo: 'Head Office — Godavari Urban Co. Op Bank, Nashik Municipal Corporation Old Building, New Pandit Colony, Sharanpur Road, Nashik - 422002'. DICGC's list independently places the Nashik entity in Nashik, Maharashtra.",
+   "value": "Nashik, Maharashtra",
+   "requested_value": "Nashik, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. DICGC's insured-banks list, which I fetched directly, reads 'Godavari Urban Co-Operative Bank Ltd. Nashik,Nashik,Maharashtra'; the bank's site title is 'Godavari Urban Co. Op. Bank Limited Nashik' and the MSCB voters-list row reads 'GODAVARI URBAN CO-OP. BANK LTD.' Punctuation/capitalisation varies across official sources but all identify the same Nashik entity tied to apex godavari.bank.in and GST-format IFSC prefix GODX; the claimed rendering is faithful.",
+   "value": "Godavari Urban Co-operative Bank Ltd., Nashik",
+   "requested_value": "Godavari Urban Co-operative Bank Ltd., Nashik",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I read godavari.bank.in/bod.php via Zo and the page lists 'Shri. Suresh Gahvane — Chief Excutive Officer' [sic], an office-holder entry on the bank's current Board of Directors page. Surname spelling varies on the bank's own site (Gahvane/Gavhane); the accepted value matches the published BOD page text exactly and no other person is named to that office.",
+   "value": "Suresh Gahvane",
+   "requested_value": "Suresh Gahvane",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The bank is an urban co-operative bank (packet category ucb-o) listed in DICGC's insured-banks register as 'Godavari Urban Co-Operative Bank Ltd. Nashik' and as a member in the MSCBA urban co-op listing — both fetched by me directly — and its registration number in the MSCB voters list is in the state Registrar's co-operative society format. No government, foreign, private-corporate or joint ownership indicators appear in any source.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm and I read godavari.bank.in/financepos.php via Zo: the statutory annexure is '(Annexure- A given as per circular No. URD/D-4/AR Inform/92 dated 30 May 1992 issued by Commissioner & Registrar C.S. Maharashtra State Pune-1)'. Although the page names the authority as the issuer of the co-operative-department reporting circular rather than quoting a registration certificate, it is the Maharashtra State Commissioner & Registrar of Co-operative Societies, the registering authority for Maharashtra co-operative societies, and the registration number NSK/NSK/BNK/0/1622 from the MSCB voters list (Nashik/Nasik division format) independently corroborates the Maharashtra Registrar's Nashik office. Evidence supports the value; no contradictory authority is named anywhere in the bundle.",
+   "value": "Commissioner & Registrar of Co-operative Societies, Maharashtra State, Pune",
+   "requested_value": "Commissioner & Registrar of Co-operative Societies, Maharashtra State, Pune",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
+  },
+  {
+   "at": "2027-01-02T04:20:22.007523+00:00",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier B confirms; Verifier A abstained because its PDF text extraction was truncated before the Nashik (E/2) division, which is abstention, not disagreement. I downloaded the same MSCB voters-list PDF (msc.bank.in/storage/press-notes/1773917475_vteE2rqO.pdf) and extracted its full text with pdftotext; row '133  E/2/3  10  GODAVARI URBAN CO-OP. BANK LTD., OLD MUNICIPAL CORP. BLDG. NEW PANDIT COLONY, SHARANPUR ROAD, NASIK, TAL. NASIK, DIST. NASIK' carries registration number 'NSK/NSK/BNK/0/1622'. The address matches the bank's contact.php head office, tying the row to this entity and distinguishing it from Godavari Laxmi Co-op Bank, Jalgaon (JGA/(JGA)/BNK/0/112).",
+   "value": "NSK/NSK/BNK/0/1622",
+   "requested_value": "NSK/NSK/BNK/0/1622",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-ccf586b7",
+    "verifier_a": "verifiera-71e79f8e",
+    "verifier_b": "verifierb-4ede5ece",
+    "reviewer": "review-f196adff"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "b9a247f0c1e1025b5c874b96c3bf746b785c24a2b386b06b2f7d1d128ef2811c",
+    "verifier-a": "ea0bd43a1d71e9dffa0396b00736177230225c60e9260610916285cfb00fe00c",
+    "verifier-b": "6b15b20dc4e09809450ba442717d847c6490950363b84af13b928938546bd9c4",
+    "review": "5cce8eb05ae4fda3c6fc44e7b0103219e7288cb8c7533596c4c3c884de839f3a"
+   }
   }
  ]
 }
