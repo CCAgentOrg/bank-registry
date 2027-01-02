@@ -76797,6 +76797,150 @@
     "verifier-b": "56732490c035122d8bc848e57ff930fcfcd6fc4d37f9a4899c976b8d27e23871",
     "review": "3bff0c25c4efb0091fc6e3934ad66f6ddaa07fada0e130db3a84f7845ef66d29"
    }
+  },
+  {
+   "at": "2027-01-02T09:09:08.262719+00:00",
+   "bank_id": "jaisalmer-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks (page states 'This List has been updated as on December 21, 2026') and saw the entry 'Jaisalmer Central Co-Operative Bank Ltd.' between Jaipur Central Co-Operative Bank Ltd. and Jalaun District Co-Operative Bank Ltd.; the name matches the bank's own legal name on apex dccbjaisalmer.bank.in. Both verifiers independently fetched the same DICGC list and confirmed. No conflicting evidence.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ae10152",
+    "verifier_a": "verifiera-74be20f2",
+    "verifier_b": "verifierb-9e63f328",
+    "reviewer": "review-961a047b"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e571618caa68ef32fa65ba07a77e9f52d402b5af8724b17deb0efbef59b8d241",
+    "verifier-a": "77a745c3098c425cf253ef4c022118264e45a5298cfea3cc0650aefc0379c9b2",
+    "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
+    "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
+   }
+  },
+  {
+   "at": "2027-01-02T09:09:08.262719+00:00",
+   "bank_id": "jaisalmer-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dccbjaisalmer.bank.in/ directly: 'The Jaisalmer central co-operative bank ltd. was established in the year 1988 at Jaisalmer, the golden city of Rajasthan, and started functioning from 20.09.1988'; Bloomberg/GLEIF LEI 984500AE4FDA8E444D18 (fetched, status ACTIVE, last update 2026-10-21) gives Entity Creation Date 1988-09-20. Both verifiers confirmed. Accepted value is the Scout's year-only '1988' (validator requires the accepted value to equal the claim); the day-level precision '1988-09-20'/'20.09.1988' is published and noted for a future bundle, not substituted here.",
+   "value": "1988",
+   "requested_value": "1988",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ae10152",
+    "verifier_a": "verifiera-74be20f2",
+    "verifier_b": "verifierb-9e63f328",
+    "reviewer": "review-961a047b"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e571618caa68ef32fa65ba07a77e9f52d402b5af8724b17deb0efbef59b8d241",
+    "verifier-a": "77a745c3098c425cf253ef4c022118264e45a5298cfea3cc0650aefc0379c9b2",
+    "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
+    "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
+   }
+  },
+  {
+   "at": "2027-01-02T09:09:08.262719+00:00",
+   "bank_id": "jaisalmer-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's own homepage/contact text ('Near Custom Office Opp. BP Tank, Station Road, Jaisalmer... (Raj.)') and RSCB's DCCB directory ('JAISALMER DCCB The Jaisalmer Central Co-operative Bank Ltd. P NO 77, Opp. Collectrate, CVS Colony, Jaisalmer - 345001'). Both verifiers confirmed; the two street addresses differ but city and state (Jaisalmer, Rajasthan) agree, which is what the field requires. Bloomberg LEI headquarters address is also Jaisalmer, Rajasthan 345001.",
+   "value": "Jaisalmer, Rajasthan",
+   "requested_value": "Jaisalmer, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ae10152",
+    "verifier_a": "verifiera-74be20f2",
+    "verifier_b": "verifierb-9e63f328",
+    "reviewer": "review-961a047b"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e571618caa68ef32fa65ba07a77e9f52d402b5af8724b17deb0efbef59b8d241",
+    "verifier-a": "77a745c3098c425cf253ef4c022118264e45a5298cfea3cc0650aefc0379c9b2",
+    "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
+    "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
+   }
+  },
+  {
+   "at": "2027-01-02T09:09:08.262719+00:00",
+   "bank_id": "jaisalmer-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by the packet apex domain itself: dccbjaisalmer.bank.in (fetched) publishes 'The Jaisalmer Central Co-Operative Bank Ltd.' in its site header/content, and rscb.bank.in/Contact (fetched) lists the same name under JAISALMER DCCB; DICGC lists the same name. LEI legal name 'THE JAISALMER CENTRAL CO OP BANK LTD' and trading name 'THE JAISALMER CENTRAL CO-OPERATIVE BANK LIMITED' differ only in capitalisation/formatting and confirm the same entity. Both verifiers confirmed.",
+   "value": "The Jaisalmer Central Co-Operative Bank Ltd.",
+   "requested_value": "The Jaisalmer Central Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ae10152",
+    "verifier_a": "verifiera-74be20f2",
+    "verifier_b": "verifierb-9e63f328",
+    "reviewer": "review-961a047b"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e571618caa68ef32fa65ba07a77e9f52d402b5af8724b17deb0efbef59b8d241",
+    "verifier-a": "77a745c3098c425cf253ef4c022118264e45a5298cfea3cc0650aefc0379c9b2",
+    "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
+    "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
+   }
+  },
+  {
+   "at": "2027-01-02T09:09:08.262719+00:00",
+   "bank_id": "jaisalmer-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the Mukhpatra article (dated July 12, 2026) directly; its list of Rajasthan Co-operation Department postings of Managing Directors to district central co-operative banks contains 'वेदप्रकाश सैनी ज्वाइंट रजिस्ट्रार को उप रजिस्ट्रार खैरथल-तिजारा से जैसलमेर सीसीबी', and the same article records Om Pal Singh being moved out of Jaisalmer CCB, consistent with an MD change there. Both verifiers independently fetched and confirmed the same value; no verifier rejected or abstained and no conflicting office-holder was found. Caveat recorded: this is a single sectoral co-operative news source, the bank's own Board page is empty, and no government order was reachable; the item is within the 365-day TTL (published 2026-07-12) and should be rechecked at the next MD-watch refresh.",
+   "value": "Ved Prakash Saini",
+   "requested_value": "Ved Prakash Saini",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ae10152",
+    "verifier_a": "verifiera-74be20f2",
+    "verifier_b": "verifierb-9e63f328",
+    "reviewer": "review-961a047b"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e571618caa68ef32fa65ba07a77e9f52d402b5af8724b17deb0efbef59b8d241",
+    "verifier-a": "77a745c3098c425cf253ef4c022118264e45a5298cfea3cc0650aefc0379c9b2",
+    "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
+    "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
+   }
+  },
+  {
+   "at": "2027-01-02T09:09:08.262719+00:00",
+   "bank_id": "jaisalmer-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage text describing the bank within 'the three-tier structure at the state level (The Rajasthan state co-operative bank at the state level, central co-operative bank at district level & primary agriculture co-operative credit societies at village level)', plus the RSCB DCCB directory entry and the DICGC insured co-operative bank listing. Both verifiers confirmed. Enum value 'cooperative' is correct (note the packet category 'ucb-o' looks mis-assigned for a DCCB, but that is registry metadata, not this field).",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ae10152",
+    "verifier_a": "verifiera-74be20f2",
+    "verifier_b": "verifierb-9e63f328",
+    "reviewer": "review-961a047b"
+   },
+   "bundle": "2027-01-02-090102-batch",
+   "bundle_hashes": {
+    "scout": "e571618caa68ef32fa65ba07a77e9f52d402b5af8724b17deb0efbef59b8d241",
+    "verifier-a": "77a745c3098c425cf253ef4c022118264e45a5298cfea3cc0650aefc0379c9b2",
+    "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
+    "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
+   }
   }
  ]
 }
