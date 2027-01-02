@@ -71907,6 +71907,174 @@
     "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
     "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
    }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://ducobank.bank.in/ directly: <title>Devika Urban Co-operative Bank Ltd</title> and masthead 'Devika Urban Co - Operative Bank LTD. Udhampur, J&K'; profile.php reads 'Profile of DEVIKA URBAN CO-OP BANK LTD'. Identity tied to packet apex ducobank.bank.in and name; both verifiers confirmed with identity_ok=true; no reject or abstain.",
+   "value": "Devika Urban Co-operative Bank Ltd.",
+   "requested_value": "Devika Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched contactus.php: 'HEAD OFFICE P.N. DOGRA MARKET, UDHAMPUR (J&K) PIN- 182101'; profile.php: 'Its head quarter is housed in the Registered Office at P.N Dogra Market.'; all four branches on contactus.php are in Udhampur district. Both verifiers confirmed; no conflict.",
+   "value": "Udhampur, Jammu & Kashmir",
+   "requested_value": "Udhampur, Jammu & Kashmir",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched history.php: 'DATES ESTABLISHEMNT: 03 NOV 1998' and profile.php: 'Devika Urban Cooperative Bank ltd. came into existence on 3rd of November 1998.' Two official pages state the exact date; both verifiers confirmed. A site-wide banner reading 'Today Bank is celebrating 49th Foundation Day' exists only inside an HTML comment (<!-- ... -->) and is undated/stale, so it does not contradict the two explicit dated statements.",
+   "value": "1998-11-03",
+   "requested_value": "1998-11-03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched profile.php: 'Devika Urban Cooperative Bank is a primary Cooperative bank that deals in deposits...'; packet category is ucb-o. Both verifiers confirmed; enum value 'cooperative' matches the source.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected bod.php page source: 'as per order from RCS (JK, UT) the election of Devika Urban Coop. Bank Ltd. has been put on hold till further order' — the bank's own site acknowledges orders of the Registrar of Co-operative Societies for the UT of Jammu & Kashmir over it. Caveat recorded: that notice sits inside an HTML comment (not rendered) and no registration certificate was fetched; both verifiers confirmed with this caveat noted and neither rejected.",
+   "value": "Registrar of Co-operative Societies, Jammu & Kashmir (UT)",
+   "requested_value": "Registrar of Co-operative Societies, Jammu & Kashmir (UT)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected bod.php rendered HTML: '<h4>Chief Executive Officer / MD</h4>' followed by the single entry '<b>Sh. Rakesh Sharma</b>'. No other person is listed as CEO/MD (older board list is commented out). Both verifiers confirmed; page is undated, so currency rests on the live official site.",
+   "value": "Rakesh Sharma",
+   "requested_value": "Rakesh Sharma",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
+  },
+  {
+   "at": "2027-01-02T00:19:40.916701+00:00",
+   "bank_id": "devika-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks (HTTP 200): matches exactly one entry, 'Devika Urban Co-Op. Bank Ltd,Kashmir,Jammu & Kashmir', on the page stating 'updated as on December 21, 2026'; matches the Udhampur, J&K bank. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-cbb6a01c",
+    "verifier_a": "verifiera-5c03044f",
+    "verifier_b": "verifierb-feada3c0",
+    "reviewer": "review-9945719a"
+   },
+   "bundle": "2027-01-02-001628-batch",
+   "bundle_hashes": {
+    "scout": "d62d83681a6c65199125517a5b72024c8e27b9de767b812868d2851f0f3271a2",
+    "verifier-a": "dccb9f78b893b08a97e624916506b1f336dde31c9e53cd4b59e5d15adf9d7c59",
+    "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
+    "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
+   }
   }
  ]
 }
