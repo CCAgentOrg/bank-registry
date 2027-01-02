@@ -77137,6 +77137,174 @@
     "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
     "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
    }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jaloreccb.bank.in/about and /contact in this run: title and page header read 'The Jalore Central Co-op Bank Ltd.' with 'RBI licence no. RPCD.(JPR).Co-op.17' and Hindi name 'जालोर केन्द्रीय सहकारी बैंक लि.', matching the packet apex jaloreccb.bank.in and the registry contact details (dccb.jalore@rajasthan.gov.in, 02973-222354). Both verifiers independently confirmed the same value with identity_ok; Scout identity_check ok.",
+   "value": "The Jalore Central Co-op Bank Ltd.",
+   "requested_value": "The Jalore Central Co-op Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about ('The bank was registered under the Rajasthan Co-operative Societies Act on 2 July 1960'; Bank at a glance 'Registered 2 July 1960') and /history ('registered on 2 July 1960 as a cooperative society for Jalore district'). Exact date published on two pages of the bank's own apex, corroborated by both verifiers; no conflict.",
+   "value": "1960-07-02",
+   "requested_value": "1960-07-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /contact ('Head office · Bapu Nagar Colony, Badi Pole Road, Jalore – 343001') and /about (facts panel 'Head office Jalore'); both verifiers confirmed with identity_ok. City and state are stated verbatim in the flagged head-office address.",
+   "value": "Jalore, Rajasthan",
+   "requested_value": "Jalore, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about: 'A cooperative bank registered in Jalore in 1960, working for the families, farmers and traders of Jalore district', under the Rajasthan Co-operative Societies Act; packet category ucb-o and both verifiers confirmed the same enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about ('Deposits are insured by the Deposit Insurance and Credit Guarantee Corporation up to the limit set by law'; panel 'Deposit insurance DICGC') and /contact ('Deposits insured by DICGC'), with an About DICGC section in site navigation. Both verifiers confirmed the same boolean with identity_ok; no contradicting evidence.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /contact ('Registered under the Rajasthan Co-operative Societies Act, registration no. 205/N') and /about ('registered under the Rajasthan Co-operative Societies Act on 2 July 1960'). The named office is the statutory registering authority designated by that Act for Rajasthan, so the value is tied to the cited Act rather than quoted verbatim; both verifiers confirmed the identical value with identity_ok and flagged the same derivation, which is normal for registration-authority fields. Accepted as the schema's expected designation ('the state Registrar of Co-operative Societies or equivalent authority').",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
+  },
+  {
+   "at": "2027-01-02T09:12:08.770024+00:00",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched /about ('Its registration number is 205/N'; facts panel 'Registration no. 205/N') and /contact ('registration no. 205/N'). Same number on two pages, corroborated independently by both verifiers with identity_ok.",
+   "value": "205/N",
+   "requested_value": "205/N",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-ef5a3a30",
+    "verifier_a": "verifiera-a7b3824b",
+    "verifier_b": "verifierb-97e96e60",
+    "reviewer": "review-3f910914"
+   },
+   "bundle": "2027-01-02-090914-batch",
+   "bundle_hashes": {
+    "scout": "b94566742416a42d9c7c2fb2f5d466f54efd808c78dd2685eab448ab09a8f9a6",
+    "verifier-a": "cdab125703aada1888109b802b17ed97b47a5eda0dd0a9bf1f6fe26b0dd0b027",
+    "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
+    "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
+   }
   }
  ]
 }
