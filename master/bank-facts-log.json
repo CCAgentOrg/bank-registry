@@ -75619,6 +75619,174 @@
     "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
     "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
    }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I directly fetched the DICGC de-registered list (updated 12 Aug 2026) listing 'Imperial Urban Co-Op. Bank Ltd.,Jalandhar,Punjab' and the 5 May 2025 DICGC press release cancelling the bank's DICGC registration w.e.f. 25 April 2025. Identity tied via RBI 25 Apr 2025 licence-cancellation release. Note: legacy deposits as of 25 Apr 2025 remain eligible for up to Rs 5 lakh payout under Section 16, but current DICGC insurance registration is cancelled.",
+   "value": false,
+   "requested_value": false,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Evidence conflicts on the exact day: the bank's archived official site says it was 'inaugurated on 03.08.1998' (and I verified that text), while GLEIF LEI 3358009IB7319RMHDJ81 gives creationDate '1998-03-30T18:30:00Z' (31 Mar 1998 IST), a likely society-registration date. Both verifiers confirmed the Scout value but each flagged this ambiguity; source conflict requires human/research resolution (possibly the year alone, or a documented explanation of registration vs inauguration).",
+   "value": null,
+   "requested_value": "1998-08-03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record 3358009IB7319RMHDJ81 (fetched) shows headquarters address 450 Lajpat Nagar, Jalandhar, region IN-PB, PIN 144001; the archived official site also names Lajpat Nagar, Jalandhar. Both verifiers confirmed; Ayodhya namesake excluded.",
+   "value": "Jalandhar, Punjab",
+   "requested_value": "Jalandhar, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI press release 2025-2026/183 (25 Apr 2025, fetched) states the licence of 'Imperial Urban Co-operative Bank Ltd., Jalandhar' was cancelled; DICGC list and press release use the same entity name abbreviated. Both verifiers confirmed.",
+   "value": "Imperial Urban Co-operative Bank Ltd., Jalandhar",
+   "requested_value": "Imperial Urban Co-operative Bank Ltd., Jalandhar",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official site (fetched) describes a member-owned registered co-operative with 1500/3400 shareholder members and an elected 12-director management committee; RBI release requests the Punjab Registrar to wind up the bank. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "RBI licence-cancellation release (fetched) names the 'Registrar of Cooperative Societies, Government of Punjab' as the authority requested to issue the winding-up order and appoint a liquidator, tying the Punjab co-operative registrar to this Jalandhar bank. Both verifiers confirmed.",
+   "value": "Registrar of Cooperative Societies, Government of Punjab",
+   "requested_value": "Registrar of Cooperative Societies, Government of Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
+  },
+  {
+   "at": "2027-01-02T06:36:56.041563+00:00",
+   "bank_id": "imperial-urban-co-operative-bank-jalandhar",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official site (fetched) publishes 'Registration No. 1902' together with RBI License No. UBD.PB.1621P and IFSC YESB0IUBL01, tying the number to the packet entity. GLEIF 'registeredAs' UCCBPB00022 is a separate registry identifier, not a conflict. Both verifiers confirmed.",
+   "value": "1902",
+   "requested_value": "1902",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-27f70eef",
+    "verifier_a": "verifiera-816be43f",
+    "verifier_b": "verifierb-d0dffe6c",
+    "reviewer": "review-119e6c52"
+   },
+   "bundle": "2027-01-02-062939-batch",
+   "bundle_hashes": {
+    "scout": "609b85fb353a3521e648dc2f6ff7abbd3c2ef815f008a84fe263c0b7dc3793b5",
+    "verifier-a": "cb9e4a14af24360c15b6ce11873eef53367f326c2c5e729f8fb54a5f2a4e8c84",
+    "verifier-b": "f4584be5190d870ede10eaee36b301b8e341f117041fa1e9868506e31cb49a41",
+    "review": "0453892337d301a2ba6ef4487a243e0f0b909d9b1592e0314051e311840dc10f"
+   }
   }
  ]
 }
