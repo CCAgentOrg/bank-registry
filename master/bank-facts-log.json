@@ -77305,6 +77305,198 @@
     "verifier-b": "69b1a2ae5ad33914714f5cedcda842fed6a8c5d43aee60d28e363b0d6cc4fd46",
     "review": "ed9b7c4c2675165edf1a65181e33c7ad2a0373fdeb70daee504cb2687bd2c3c8"
    }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity validated on https://www.jalore.bank.in/en/ (fetched this review): page/site title and footer name 'Jalore Nagrik Sahakari Bank Ltd.', footer RBI License Number UBD/RJ/1028 P issued 24 July 1990, email headoffice@jalore.bank.in, address Jalore (Raj.) 343001, matching the packet apex jalore.bank.in, alias 'JALORE NAGRIK SAHAKARI BANK LTD' and IFSC JRSX. Both verifiers confirmed with identity_ok true, and the quoted registration sentence is on the live page verbatim.",
+   "value": "Jalore Nagrik Sahakari Bank Ltd.",
+   "requested_value": "Jalore Nagrik Sahakari Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.jalore.bank.in/en/history/ this review: 'was registered under the Rajasthan Sahakari Society Regulation, 1965 on 16 May 1990 with 419 members' and 'Established: 16 May 1990 / RBI License Issued: 24 July 1990'. Exact day is published, so YYYY-MM-DD is appropriate. Both verifiers confirmed the same date with identity_ok true.",
+   "value": "1990-05-16",
+   "requested_value": "1990-05-16",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage shows 'Address Rajendra Nagar Road, Near Jalore Club, Jalore (Raj.) 343001' in the contact block alongside headoffice@jalore.bank.in, i.e. the registered/head office is in Jalore, Rajasthan. Both verifiers confirmed with identity_ok true.",
+   "value": "Jalore, Rajasthan",
+   "requested_value": "Jalore, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage: bank 'was Registered under act 13, of RAJASTHAN SAHAKARI SOCIETY REGULATION, 1965 on 16 may 1990 with 419 members' and describes itself as a co-operative bank; packet category ucb-o is an urban co-operative bank. Both verifiers confirmed with identity_ok true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage and https://www.jalore.bank.in/en/history/: registration under Act 13 of the Rajasthan Sahakari Society Regulation, 1965 (with renewal in 2005 under Rajasthan Sahakari Regulation 2001 and Rules 2003). The page cites the statute rather than the office, but the schema's field definition for co-operative banks is the state Registrar of Co-operative Societies and the state (Rajasthan) is explicit; both verifiers confirmed with identity_ok true.",
+   "value": "Registrar of Co-operative Societies, Rajasthan",
+   "requested_value": "Registrar of Co-operative Societies, Rajasthan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage verbatim: 'Registration no. of Jalore Nagrik Sahakari Bank Ltd. is 832/n and whose renovation is done on the 31.12.2008 for lifetime which is safe in records.' Value matches the source exactly (including lowercase 'n'). Both verifiers confirmed with identity_ok true.",
+   "value": "832/n",
+   "requested_value": "832/n",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched homepage: 'Jalore Nagrik Sahakari Bank Ltd. is registered with DICGC.' Fetched history page: 'Insurance Coverage: Deposits up to ₹5 Lakh insured under DICGC scheme'. Both verifiers confirmed true with identity_ok true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
+  },
+  {
+   "at": "2027-01-02T09:13:19.360132+00:00",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.jalore.bank.in/en/current-leadership/ this review: the head-office staff table lists 'श्री परमानन्द भट्ट  मुख्य कार्यकारी अधिकारी' (Chief Executive Officer) at प्रधान कार्यालय - जालोर; the English section names only the Chairman (Shri Mohan Parashar) and board, no separate MD. 'Parmanand Bhatt' is the standard romanisation of the published Hindi name, which both verifiers independently confirmed with identity_ok true.",
+   "value": "Parmanand Bhatt",
+   "requested_value": "Parmanand Bhatt",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d60bbec6",
+    "verifier_a": "verifiera-9d7fafd1",
+    "verifier_b": "verifierb-6dd21f2f",
+    "reviewer": "review-1b018ec1"
+   },
+   "bundle": "2027-01-02-091030-batch",
+   "bundle_hashes": {
+    "scout": "d8eb8dceb84a88f318a3e321e9000687501453f25ec70fda98db3031909d2904",
+    "verifier-a": "dce803cba42b4ae5f3aa0b134b65544cd06f50681ef42c4c401ba2ab835e365c",
+    "verifier-b": "15549f18ffcfb4c1a8cebf6b4861096dc8fef306909937afe3dd986c5c600663",
+    "review": "95f3b0e4d092b9c3b95c5a2fa7befc5a2eb4c14fb06ee3e59c76202ca7cad861"
+   }
   }
  ]
 }
