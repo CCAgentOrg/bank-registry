@@ -697,6 +697,58 @@
     }
    ],
    "notes": "Intraday outage watch 1030 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-02 10:30 UTC: 3 bank-matched leads + 1 unmatched checked. Filed one new entry — Suryoday SFB's own Regulation 30 exchange filing (BSE, fetched 200) confirms a cyber security incident and precautionary suspension of internet banking. Bank of Maharashtra item is a repackaging of the Rs 92.54 crore heist probe already fully covered by existing entry bom-disclosure-2026-12-19 (up to the 1 Jan Chinese-link development, already cited). ICICI item is a re-run of 31 Dec outage coverage; existing entry icici-imobile-outage-2026-12-31 already records the 1 Jan restoration. Unmatched RBI-refund-guide explainer is not a bank incident."
+  },
+  {
+   "run_at": "2027-01-02T16:31:16+00:00",
+   "as_of": "2027-01-02",
+   "batch_sha256": "70a79c8e0cd16d77ffb9f4b1b8215bcdcd93c1ffea466aa61b26a2f33a9e5181",
+   "added": [],
+   "updated": [
+    {
+     "id": "bom-disclosure-2026-12-19",
+     "fields": [
+      "claim",
+      "verdict"
+     ],
+     "status_before": "bank-confirmed",
+     "status_after": "bank-confirmed",
+     "sources_added": [
+      "https://www.indiatoday.in/india/story/bank-of-maharashtra-cyber-fraud-pune-police-trace-money-trail-chinese-links-3074001-2027-01-02"
+     ],
+     "reason": "Pune police 2 Jan 2027 press briefing (India Today, directly fetched) reported new developments: 14 arrests, money trail traced to 50 layers, an LP Pay APK app allegedly used to bypass OTPs, 903 banks/3,803 ATM withdrawals, and foreign IP addresses under investigation."
+    }
+   ],
+   "dropped": [
+    {
+     "title": "Suryoday Small Finance Bank suspends internet banking after cybersecurity incident (Livemint, Economic Times, Business Standard, Jagran, Dainik Bhaskar, 2 Jan 2027)",
+     "reason": "Already in ledger as suryoday-sfb-internet-banking-suspension-2027-01-02 (bank-confirmed, L4) citing the bank's 2 Jan SEBI LODR filing; today's press repeats the filing (precautionary suspension, no customer financial impact, mobile/payment services working, no restoration timeline) with no new development."
+    },
+    {
+     "title": "ICICI बैंक की डिजिटल सर्विस डाउन, साइबर अटैक का शक (Dainik Bhaskar, Google News item dated 2 Jan 2027)",
+     "reason": "The linked Bhaskar story is the 31 Dec 2026 article on the last-day-of-the-year iMobile/net-banking outage (recirculated via RSS); already covered by icici-imobile-outage-2026-12-31, no new outage or statement on 2 Jan."
+    },
+    {
+     "title": "Chinese link found in Bank of Maharashtra cyber fraud (Inshorts, 2 Jan 2027)",
+     "reason": "Restates the 1 Jan development (Telegram contact with Chinese nationals, USDT/hawala) already recorded in bom-disclosure-2026-12-19; no new element."
+    },
+    {
+     "title": "Woman who carried out cyber fraud in Bank of Maharashtra was earlier held in Rs 21-lakh scam in Hyderabad (OpIndia, 2 Jan 2027)",
+     "reason": "Background on an accused's earlier case; no new development in the incident itself and no new verified facts for the ledger (and would carry unnecessary personal detail)."
+    },
+    {
+     "title": "सूर्योदय बैंक ने साइबर अटैक के बाद इंटरनेट बैंकिंग रोकी (Dainik Bhaskar, unmatched but Suryoday SFB)",
+     "reason": "Same Suryoday SFB 2 Jan filing already in the ledger; matched-bank gap only, no new development."
+    },
+    {
+     "title": "93% बैंक साइबर सिक्योरिटी के लिए बाहरी कंपनियों पर निर्भर: एक तकनीकी गड़बड़ी और कई बैंकों की सर्विस ठप (Dainik Bhaskar, unmatched)",
+     "reason": "Generic industry feature on bank reliance on third-party security vendors; names no specific bank or dated incident, so below the bar."
+    },
+    {
+     "title": "अब बैंकिंग होगी और भी आसान! RBI ने लॉन्च कीं 4 डिजिटल पहल (Jagran, unmatched)",
+     "reason": "RBI digital-initiatives announcement; not an outage or cyber incident."
+    }
+   ],
+   "notes": "Intraday outage watch 1630 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep window 2027-01-02T04:30-16:30Z (14 items, 11 matched, 3 banks). Suryoday SFB and ICICI Bank are already in the ledger with no new published development in today's coverage (all repeats of the 2 Jan filing / the 31 Dec outage). One genuinely new development verified by direct fetch: India Today (2 Jan, 19:51 IST) on the Bank of Maharashtra probe — 14 arrests, money trail traced to 50 layers, an 'LP Pay' APK app allegedly used to bypass OTP authentication, foreign IPs under investigation — so an update to the existing bom-disclosure-2026-12-19 entry is returned; no new adds clear the bar."
   }
  ]
 }
