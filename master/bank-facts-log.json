@@ -72295,6 +72295,150 @@
     "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
     "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
    }
+  },
+  {
+   "at": "2027-01-02T01:26:54.505985+00:00",
+   "bank_id": "etah-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched dicgc.org.in/insured-banks directly this run: the page states 'updated as on December 21, 2026' and carries the entry 'Etah Urban Co-Operative Bank Ltd.,Etah,Uttar Pradesh', listed immediately after the separate entry 'Etah District Co-Operative Bank Ltd.' and before 'Etawah Urban Co-Operative Bank Ltd.' Identity is anchored to the packet apex eucbletah.bank.in and IFSC prefix EUCX. Both verifiers independently confirmed the same value; presence on the insured-bank list supports dicgc_insured=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a4b8352",
+    "verifier_a": "verifiera-be672271",
+    "verifier_b": "verifierb-e0ae4b7a",
+    "reviewer": "review-42da8820"
+   },
+   "bundle": "2027-01-02-012047-batch",
+   "bundle_hashes": {
+    "scout": "6020b866b2edde1231a4b745cdacde96b9beb525d34255bb6f73360329c4e659",
+    "verifier-a": "53357286a2b2628b857a60c512d8d33d08a07adf522883bce664c8fa8a955888",
+    "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
+    "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
+   }
+  },
+  {
+   "at": "2027-01-02T01:26:54.505985+00:00",
+   "bank_id": "etah-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the GLEIF LEI record 335800BV3VDU6SP72D32 directly: legalName 'ETAH URBAN CO-OPERATIVE BANK LTD.', legal/HQ address Shah Palace, Gandhi Market, Etah 207001, IN-UP, status ACTIVE, legal form FPZK. The DICGC insured-bank list entry reads 'Etah Urban Co-Operative Bank Ltd.,Etah,Uttar Pradesh'. The bank's own site title renders 'Etah Urban Co-operative Bank Limited'; the registered form used by the Scout matches the registers. Both verifiers confirmed the same value. Same entity confirmed via matching LEI address and packet apex.",
+   "value": "Etah Urban Co-operative Bank Ltd.",
+   "requested_value": "Etah Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a4b8352",
+    "verifier_a": "verifiera-be672271",
+    "verifier_b": "verifierb-e0ae4b7a",
+    "reviewer": "review-42da8820"
+   },
+   "bundle": "2027-01-02-012047-batch",
+   "bundle_hashes": {
+    "scout": "6020b866b2edde1231a4b745cdacde96b9beb525d34255bb6f73360329c4e659",
+    "verifier-a": "53357286a2b2628b857a60c512d8d33d08a07adf522883bce664c8fa8a955888",
+    "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
+    "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
+   }
+  },
+  {
+   "at": "2027-01-02T01:26:54.505985+00:00",
+   "bank_id": "etah-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I inspected the DICGC list entry ('Etah Urban Co-Operative Bank Ltd.,Etah,Uttar Pradesh') and the GLEIF record (headquarters/legal address city ETAH, region IN-UP, postal 207001, Shah Palace, Gandhi Market). The bank site's head-office block agrees, and per both verifiers the rest of that site is copy-pasted namesake boilerplate but the name/head-office block is consistent with the registers. City+state value is supported; both verifiers confirmed the same value.",
+   "value": "Etah, Uttar Pradesh",
+   "requested_value": "Etah, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a4b8352",
+    "verifier_a": "verifiera-be672271",
+    "verifier_b": "verifierb-e0ae4b7a",
+    "reviewer": "review-42da8820"
+   },
+   "bundle": "2027-01-02-012047-batch",
+   "bundle_hashes": {
+    "scout": "6020b866b2edde1231a4b745cdacde96b9beb525d34255bb6f73360329c4e659",
+    "verifier-a": "53357286a2b2628b857a60c512d8d33d08a07adf522883bce664c8fa8a955888",
+    "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
+    "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
+   }
+  },
+  {
+   "at": "2027-01-02T01:26:54.505985+00:00",
+   "bank_id": "etah-urban-co-operative-bank",
+   "field": "established",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier B rejects and Verifier A confirms with an explicit caveat; a verifier reject is a hard block, and the reject is about this same bank (not a namesake): GLEIF stores creationDate as '1990-01-04T18:30:00Z', the UTC rendering of an Indian local midnight, so the local date is 5 January 1990 (same register pattern: SBI 1955-06-30T18:30:00Z = 01-Jul-1955, HDFC Bank 1994-08-29T18:30:00Z = 30-Aug-1994). I verified 1990-01-04T18:30:00Z in the GLEIF API record myself. Day precision is therefore ambiguous, and the only source is self-reported LEI reference data (legal form/creation date) rather than a state co-operative registrar record (states.ercs.nic.in/crcs.gov.in unreachable per both verifiers). Verifier B's alternative 1990-01-05 is in new_claims and is not adopted here. Hold for a fresh bundle that either cites the Uttar Pradesh RCS registration record or settles on year precision (1990).",
+   "value": null,
+   "requested_value": "1990-01-04",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-3a4b8352",
+    "verifier_a": "verifiera-be672271",
+    "verifier_b": "verifierb-e0ae4b7a",
+    "reviewer": "review-42da8820"
+   },
+   "bundle": "2027-01-02-012047-batch",
+   "bundle_hashes": {
+    "scout": "6020b866b2edde1231a4b745cdacde96b9beb525d34255bb6f73360329c4e659",
+    "verifier-a": "53357286a2b2628b857a60c512d8d33d08a07adf522883bce664c8fa8a955888",
+    "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
+    "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
+   }
+  },
+  {
+   "at": "2027-01-02T01:26:54.505985+00:00",
+   "bank_id": "etah-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I inspected the GLEIF record directly: legalForm FPZK (Banking Company - Scheduled Urban Cooperative Bank), no associated entity, direct-parent and ultimate-parent both reporting-exception (natural persons, i.e. no corporate parent), and legal name 'ETAH URBAN CO-OPERATIVE BANK LTD.'. The DICGC insured-bank list entry for this bank is a co-operative bank. Both verifiers confirmed the same value. The 'Scheduled' wording in the GLEIF legal-form caption is generic and not used as evidence of RBI scheduled status (packet category ucb-o). No controlling parent exists, so parent_or_sponsor remains unclaimed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-3a4b8352",
+    "verifier_a": "verifiera-be672271",
+    "verifier_b": "verifierb-e0ae4b7a",
+    "reviewer": "review-42da8820"
+   },
+   "bundle": "2027-01-02-012047-batch",
+   "bundle_hashes": {
+    "scout": "6020b866b2edde1231a4b745cdacde96b9beb525d34255bb6f73360329c4e659",
+    "verifier-a": "53357286a2b2628b857a60c512d8d33d08a07adf522883bce664c8fa8a955888",
+    "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
+    "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
+   }
+  },
+  {
+   "at": "2027-01-02T01:26:54.505985+00:00",
+   "bank_id": "etah-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Both verifiers abstain (not disagreement, but no confirmation), and the quoted sources do not support the exact value: the DICGC entry gives only name/city/state, and the GLEIF record I fetched names only registeredAt RA000754 with registeredAs 09AAAJE0481B1ZQ (GST/PAN-format identifier), not a state Registrar of Co-operative Societies. The value is an inference from the bank's Uttar Pradesh address and co-operative legal form; the bank site's 'Uttar Pradesh Cooperative Societies Act, 1965' reference sits inside boilerplate copied from National Mercantile Co-operative Bank, Lucknow. No primary register was inspected, so neither independently-confirmed nor official-source is available. Hold pending a fetched Uttar Pradesh RCS / National Cooperative Database record.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Uttar Pradesh",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-3a4b8352",
+    "verifier_a": "verifiera-be672271",
+    "verifier_b": "verifierb-e0ae4b7a",
+    "reviewer": "review-42da8820"
+   },
+   "bundle": "2027-01-02-012047-batch",
+   "bundle_hashes": {
+    "scout": "6020b866b2edde1231a4b745cdacde96b9beb525d34255bb6f73360329c4e659",
+    "verifier-a": "53357286a2b2628b857a60c512d8d33d08a07adf522883bce664c8fa8a955888",
+    "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
+    "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
+   }
   }
  ]
 }
