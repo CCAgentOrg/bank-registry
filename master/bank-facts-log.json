@@ -74099,6 +74099,174 @@
     "verifier-b": "b8b8f062d38334ce1153829fab55255372cc30c0d91edd5ef53d5a1e307bf6e5",
     "review": "e32f74305039ef4f1125aa0aa06bd5c8f82d4272f9a555c5d85ae9bc3ae98985"
    }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Spot-fetched ambuja.bank.in/about_us.php and homepage: title 'Gujarat Ambuja Co-Operative Bank limited', body 'Gujarat Ambuja Co-op. Bank Ltd.', footer 'Gujarat Ambuja Co-Operative Bank Limited'; spelling variants of the same registered name. Identity tied to packet apex ambuja.bank.in, IFSC prefix GACX, RBI licence UBD/GUJ/0001P, Ahmedabad address. Both verifiers confirm with identity_ok=true.",
+   "value": "Gujarat Ambuja Co-operative Bank Ltd.",
+   "requested_value": "Gujarat Ambuja Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Homepage fetched this run states 'Gujarat Ambuja Co-operative Bank Ltd. established on 2nd August 1999' and 'established on 2nd August, 1999'; about_us.php prints the same date with letter-O typos as 'O2/O8/1999', preceded by society registration 05/08/1998 and RBI licence 05/07/1999, consistent. Both verifiers confirm.",
+   "value": "1999-08-02",
+   "requested_value": "1999-08-02",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about_us.php contact block: '1-2-3, Navrang Tower, Near Satadhar Cross Road, Sola Road, Ghatlodiya, Ahmedabad, Gujarat-380061'; homepage branch list labels the Sola Road address 'Head Office'. Both verifiers confirm.",
+   "value": "Ahmedabad, Gujarat",
+   "requested_value": "Ahmedabad, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about_us.php: 'It is registered under co-operative society act 1961'; homepage describes services 'to the members' — a member-owned co-operative society bank with no disclosed parent or shareholder controller. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Source states registration under the co-operative societies act 1961 with registration no. 30308/98, and the registered office is in Gujarat; the state Registrar of Co-operative Societies, Gujarat is the registering authority for that Act and jurisdiction, though not named verbatim on the page. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Gujarat",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched about_us.php quote: 'registered under co-operative society act 1961 with registration no. 30308/98 dated 05/08/1998'. Both verifiers confirm verbatim.",
+   "value": "30308/98",
+   "requested_value": "30308/98",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
+  },
+  {
+   "at": "2027-01-02T04:18:56.201318+00:00",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched site notice on about_us.php and homepage: 'Bank is registered with DICGC, Deposit with bank up to Rs.500000 in respect of each depositor is fully insured by the Deposit Insurance and Credit Guarantee Corporation'. Both verifiers confirm.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-29025eed",
+    "verifier_a": "verifiera-5dd29367",
+    "verifier_b": "verifierb-2131ddda",
+    "reviewer": "review-500fe34a"
+   },
+   "bundle": "2027-01-02-041654-batch",
+   "bundle_hashes": {
+    "scout": "8775e212c43999825f44e64770720a6dbe4e9d3585eb49bae11f01f27ba64710",
+    "verifier-a": "197e1d643f1e42a145f65116d9c46968de5ab70e3fa0387ba6ed402d70d74143",
+    "verifier-b": "3656c761e71ff1aec184e56527c3bd42aa925e3bb1d285eb76013d8fad1e7426",
+    "review": "03464283dac3ee0e7c95603d96da22ba44d450a7940ba6b0f5c2321abd5a8b2d"
+   }
   }
  ]
 }
