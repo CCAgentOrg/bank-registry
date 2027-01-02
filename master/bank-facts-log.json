@@ -73763,6 +73763,174 @@
     "verifier-b": "b4226004d4dcb26e0ff7d43923f8f72f9ab453d1de278a6625a32b2b5ef7ff30",
     "review": "4082bc01a2c0b38af30e1f96f6dba02dbac932d8688cde0adb71e9401d987925"
    }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched tgucbl.bank.in/bank-profile/ (packet apex): page title and footer read 'The Godhra Urban Co-Operative Bank Limited', footer registered address '9/1633/A/A/1, THE GODHRA URBAN CO OPERATIVE BANK LTD, RANAVYAS MARG, ... Godhra, Panchmahals, Gujarat, 389001' matching the packet alias, and the profile row gives Registration No 4091 (18/11/1963), PAN AAAJT0211E, DICGC NO 42903. DICGC's live List of Insured Banks (updated 21.12.2026) independently lists 'Godhra Urban Co-Operative Bank Ltd,Godhra,Gujarat'. Identity is distinct from the separate Godhra City Co-Operative Bank Ltd line in the same DICGC list.",
+   "value": "The Godhra Urban Co-Operative Bank Limited",
+   "requested_value": "The Godhra Urban Co-Operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched tgucbl.bank.in/bank-history/ ('The bank had a very humble, but very inspiring beginning on 18th November 1963'), tgucbl.bank.in/who-we-are/ ('Established on : 18/11/1963') and tgucbl.bank.in/bank-profile/ ('Registration No 4091- Date:18/11/1963'). Three pages of the bank's own official site agree on the full date, so exact-date precision is supported.",
+   "value": "1963-11-18",
+   "requested_value": "1963-11-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched tgucbl.bank.in/bank-profile/, which reads 'Registration Office Address (Head Office) Rana Vyas Marg, Near Bethak Mandir Godhra-389001 (panchmahal) Gujarat'; the site footer gives 'Godhra, Panchmahals, Gujarat, 389001'; DICGC's insured-bank list places it in 'Godhra,Gujarat'. 'Panchmahal'/'Panchmahals' are the same district.",
+   "value": "Godhra, Panchmahals district, Gujarat",
+   "requested_value": "Godhra, Panchmahals district, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched tgucbl.bank.in/board-members/ (bank's own site) and the page lists 'Asgari N. Saherwala M.D./C.E.O.' verbatim, alongside a Chairman and directors of the same bank. Value is the public office-holder only. Caveat noted in the bundle: the page is undated (site footer 'Copyright © 2015-21'), so currency rests on it being the bank's currently published official board listing; no fetched source contradicts it and the 365-day TTL forces a recheck.",
+   "value": "Asgari N. Saherwala",
+   "requested_value": "Asgari N. Saherwala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the bank's pages: it is 'The Godhra Urban Co-Operative Bank Limited', a registered co-operative society with state registration no. 4091, 'More than 9000 share holders' (who-we-are), and it appears in DICGC's list of insured co-operative banks. No government, foreign or joint ownership is indicated on any inspected source.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched tgucbl.bank.in/bank-profile/, row reads 'Registration No 4091- Date:18/11/1963' in the same profile table as RBI License No GJ-UBD791P (22/12/1986), PAN AAAJT0211E and DICGC NO 42903, tying the number to this bank. No fetched page gives a conflicting number.",
+   "value": "4091",
+   "requested_value": "4091",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
+  },
+  {
+   "at": "2027-01-02T04:12:44.404256+00:00",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://dicgc.org.in/insured-banks and the live page (heading 'This List has been updated as on December 21, 2026') contains 'Godhra Urban Co-Operative Bank Ltd,Godhra,Gujarat' in the active insured-banks list; the bank's profile lists DICGC NO 42903 and the site carries 'The Godhra Urban Co-op. Bank Ltd. is registered with DICGC'. The separate namesake Godhra City Co-Operative Bank Ltd is a distinct line in the same list and was not used.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d6cafae2",
+    "verifier_a": "verifiera-b2c2badb",
+    "verifier_b": "verifierb-0f4bc711",
+    "reviewer": "review-f4cc7512"
+   },
+   "bundle": "2027-01-02-040102-batch",
+   "bundle_hashes": {
+    "scout": "1b3e54f0c09c024e9241c6bab2fd0ec8fd864ff25f4323ea6f93ac394beb2971",
+    "verifier-a": "dbb4e333e774fad6384b63c86d3afcee5944b318caffb1241728c6f9c71c8f41",
+    "verifier-b": "52632bedfc08da1ce4c5ea6481bffc0aa24f60328af9a469275cd61c91bf209b",
+    "review": "8cc9512c9aa424fcb296d450c553843c803661fe8b43d514d56984e858cb0946"
+   }
   }
  ]
 }
