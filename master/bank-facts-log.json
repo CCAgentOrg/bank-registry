@@ -75427,6 +75427,198 @@
     "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
     "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
    }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC insured-banks page (200) and found the single entry 'Illayangudi Co-Operative Urban Bank Ltd.,Muthu,Tamil Nadu' in the list stated 'updated as on December 21, 2026' (linked file 21.12.2026-updated-list-of-active-insured-banks.xlsx), and the bank's own profile page states 'DICGC deposit insurance up to ₹5,00,000'. Both verifiers confirm. Identity tied by packet apex icubr27.bank.in, registration R-27, Ilayangudi (Sivaganga, Tamil Nadu) and GLEIF LEI 984500Y0F42D6DN84B87; 'Illayangudi' is a romanisation variant of the same bank.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank profile page (fetched) states 'Ilayangudi Co-operative Urban Bank has served Ilayangudi and surrounding communities since 1943' and shows 'Established 1943'; GLEIF LEI record (fetched) gives creationDate 1943-03-11 for ILAYANKUDI CO-OP URBAN BANK LIMITED R 27. Year-precision value '1943' is supported and valid for date_year. Both verifiers confirm. Verifier B's finer '1943-03-11' is a refinement only, not adopted here.",
+   "value": "1943",
+   "requested_value": "1943",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank profile page (fetched) gives 'No.2 Bharathiyar Street, Ilayangudi, Sivaganga – 630702.' and home page (fetched) 'Ilayangudi Head Office — 2, Bharathiyar Street, Ilayangudi – 630702, Sivagangai District, Tamil Nadu'. City Ilayangudi, Sivaganga district, Tamil Nadu; GLEIF city/region also ILayangudi/IN-TN (older street address). Both verifiers confirm.",
+   "value": "Ilayangudi, Tamil Nadu",
+   "requested_value": "Ilayangudi, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own site (profile page and footer, fetched) renders 'The Ilayangudi Co-operative Urban Bank Ltd.' with registration prefix R-27; GLEIF legal name is 'ILAYANKUDI CO-OP URBAN BANK LIMITED R 27' (GSTIN 33AAAAI0561P1ZO) — same entity, spelling/spacing variant. Packet bank_id/name 'Ilayankudi ... Limited' corresponds. Both verifiers confirm the Scout's own-site rendering; no contradiction.",
+   "value": "The Ilayangudi Co-operative Urban Bank Ltd.",
+   "requested_value": "The Ilayangudi Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Management & Staff page (fetched) lists under 'Bank Management / Bank leadership' K. Vasanthi (B.Sc., HDCM.) as 'Deputy Registrar / Administrator', followed by K.A. Habeeb Rahman as 'General Manager (In Charge)'. The Registrar-appointed Administrator is the head office-holder of this co-operative bank under administration; the 'Name (Role)' form matches registry convention. Both verifiers confirm; page fetched 2027-01-02, currency adequate (365-day TTL).",
+   "value": "K. Vasanthi (Administrator)",
+   "requested_value": "K. Vasanthi (Administrator)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Packet category is ucb-o; the bank's profile page (fetched) describes 'Your Trusted Co-operative Bank' and refers to share capital/dividend; GLEIF legal form 'Association of Persons' for a co-operative urban bank. Enum value 'cooperative' is correct. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched www.rcs.tn.gov.in/admindepartment.php: it confirms the Registrar of Cooperative Societies (I.A.S. cadre) is Head of the Cooperative Department and exercises powers under the Tamil Nadu Cooperative Societies Act, 1983; the bank profile (fetched) shows a Tamil Nadu state registration 'R-27' and RBI licence UBD TN 577 P. The bank is a Tamil Nadu co-operative urban bank, so the state Registrar of Co-operative Societies is its registering authority. Both verifiers confirm (Verifier B noted the RCS page is a departmental page rather than a per-bank register entry; the conclusion rests on the TN registration series plus the departmental authority page, not on an inference about a namesake).",
+   "value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "requested_value": "Registrar of Co-operative Societies, Tamil Nadu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
+  },
+  {
+   "at": "2027-01-02T06:31:21.322190+00:00",
+   "bank_id": "ilayankudi-co-operative-urban-bank-limited",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank profile page (fetched) has label 'Bank Registration' = 'R-27' and footer '© 2026 R-27. The Ilayangudi Co-operative Urban Bank Ltd.'; home page (fetched) shows 'Since 1943 | R-27'; GLEIF legal name carries 'R 27'. Distinct from RBI licence UBD TN 577 P. Both verifiers confirm.",
+   "value": "R-27",
+   "requested_value": "R-27",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c30a271e",
+    "verifier_a": "verifiera-7f935481",
+    "verifier_b": "verifierb-0afb71f3",
+    "reviewer": "review-b06c663c"
+   },
+   "bundle": "2027-01-02-062104-batch",
+   "bundle_hashes": {
+    "scout": "315705e36bb5d0dc092a98fb57eb17a731efa186477a08649065dad4bbb81fd8",
+    "verifier-a": "8fc95b538af5aa47ba0aa10d2497daa585557f281da44cd6ff85de4abe7f6383",
+    "verifier-b": "efae808dbe6fed37d0d085bffd17f87f423cb7e6ad3fa7f52634bda390aded4e",
+    "review": "a7579facca0813b2bced1dddbe96f665d6d415db407aa99c02cf4a7a55d1cd26"
+   }
   }
  ]
 }
