@@ -75235,6 +75235,198 @@
     "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
     "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
    }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Identity tied by official site huts-bank apex hutatma.bank.in, IFSC HUSB0000001 in the site footer and Walwa/Sangli registered office. Reviewer fetched DICGC's insured-banks list which carries the entry 'Hutatma Sahakari Bank Ltd.,Walva,Maharashtra', and the bank's own site footer on /bom and /about states 'Hutatma Sahakari Bank Ltd. is registered with DICGC.' Both verifiers confirmed the same value.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /about ('Hutatma Sahakari Bank Was Established On 15th August 1996') and extracted the 29th Annual Report 2024-2025 PDF: 'Hutatma Sahakari Bank Limited (the Bank) was incorporated in 1996' and Annexure A 'Date Of Registration : 15/05/1996'. Year-level value 1996 avoids the day discrepancy between the two official sources, as planned by the schema (YYYY when exact date is not consistently published). Both verifiers confirmed 1996.",
+   "value": "1996",
+   "requested_value": "1996",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /contact: 'Registered Office Address 'B' Type, Kamgar Bhavan, Karkhana Road, Walwa, Tal-Walwa, Dist-Sangli. 416313', and the annual report Annexure A gives 'Head Office Address : Kamgar Bhawan, At. & P. Walwa, Tal. Walwa, Dist - Sangli. 416 313 (Maharashtra)' with Jurisdiction 'Maharashtra State'. Both verifiers confirmed the same value.",
+   "value": "Walwa, Maharashtra",
+   "requested_value": "Walwa, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer extracted the annual report Annexure A: 'Name of the Bank : HUTATMA SAHAKARI BANK LTD., WALWA'; the official site page titles on /bom, /about and /contact read 'HUTATMA SAHAKARI BANK LTD.,WALWA' and the footer reads 'Hutatma Sahakari Bank Ltd.,Walwa'. Both verifiers confirmed the same value.",
+   "value": "Hutatma Sahakari Bank Ltd., Walwa",
+   "requested_value": "Hutatma Sahakari Bank Ltd., Walwa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /bom: 'Our Management Mr.Shrikant Narayan Chavan Chief Executive Officer' (public office-holder only). The annual report's management listing also carries 'Mr. Shrikant Narayan Chavan, CEO' and the column header 'Chief Executive Officer'. Both verifiers confirmed the same value.",
+   "value": "Shrikant Narayan Chavan",
+   "requested_value": "Shrikant Narayan Chavan",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /about: 'Hutatma Sahakari Bank In Valwa Is A 28 Year Old Co-Operative Bank', and the annual report places the bank under the Maharashtra Co-operative Societies Act, 1960 and Banking Regulation Act, 1949 (as applicable to co-operative societies), with membership of 12,234 as recorded in Annexure A. Both verifiers confirmed 'cooperative'.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer extracted the annual report: 'the guidelines issued by the National Bank for Agricultural and Rural Development, the Registrar of the Co-operative Societies, Maharashtra, the Maharashtra Co-operative Societies Act, 1960, and the Maharashtra Co-operative Societies Rules, 1961(as applicable)'; Annexure A records Jurisdiction 'Maharashtra State' and the registration number prefix SAN/WVA/BNK. The reference is indirect (guidelines issuer) but together with the Act and jurisdiction it supports the Maharashtra Registrar of Co-operative Societies as registration authority. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
+  },
+  {
+   "at": "2027-01-02T06:21:49.514956+00:00",
+   "bank_id": "hutatma-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched /bom footer: 'Registration No. - SAN/WVA/BNK/0/103/96-97', and the annual report Annexure A carries the same number under 'No. of Registration' alongside 'Date Of Registration : 15/05/1996'; the Scout's note about an OCR variant rendering the O as zero is consistent with the same number. Both verifiers confirmed the same value.",
+   "value": "SAN/WVA/BNK/0/103/96-97",
+   "requested_value": "SAN/WVA/BNK/0/103/96-97",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-f5116185",
+    "verifier_a": "verifiera-2b03a755",
+    "verifier_b": "verifierb-a16f69a9",
+    "reviewer": "review-e7f5ec6d"
+   },
+   "bundle": "2027-01-02-061410-batch",
+   "bundle_hashes": {
+    "scout": "de9c510ea6bcb4a4e3941ef821dcc87d96d40726887b3fb0d284bcd53091c051",
+    "verifier-a": "f1d3cbe135b4bfb8ff703dc3c1cbdc25a26037dc772e7ef13e881257f0a92693",
+    "verifier-b": "c6f2685a22e5c55fb58852bb06c0cf8126fe5912e4d12ab2f52b1c1cb483cb3b",
+    "review": "0fff566ef58b6a448fac1c38c818a2194f4eba3f087516a096808ce97ef5116a"
+   }
   }
  ]
 }
