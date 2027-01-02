@@ -76941,6 +76941,202 @@
     "verifier-b": "7b4a5dddd4b95b8a55c17ac7ae6ee873e380b4e612d5e9b0d12b1817e83e1f04",
     "review": "ed94e8d1ee6b573988bd44a1cd504c31a25befe0c9ee4f19e9673201ce714340"
    }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched apex jpcb.bank.in directly; about text reads 'The Jalna People's Co-operative Bank Ltd. is a Co-operative society registered under the MCS Act, 1960 (Registration No. 313 dated 01.09.1917)'. Identity tied to packet apex jpcb.bank.in and Jalna address. Both verifiers confirmed the identical value, no verifier rejected.",
+   "value": "The Jalna People's Co-operative Bank Ltd.",
+   "requested_value": "The Jalna People's Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site gives registration date 01.09.1917 and 'Established in 1917'; legacy About page (jpcbnk.com, same reg no 313 and RBI licence ACD/MH/283/P) states 'established on 01 Sept 1917, with Registration no 313'. Fetched both sources directly; both verifiers confirmed.",
+   "value": "1917-09-01",
+   "requested_value": "1917-09-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site states registered and principal office at Kavi Ramkrishna Shola Chowk, Sadar Bazar, Jalna - 431203; DICGC List of Insured Banks row fetched directly reads 'Jalna Peoples Co-Operative Bank Ltd.,,Jalna,Maharashtra'. Both verifiers confirmed.",
+   "value": "Jalna, Maharashtra",
+   "requested_value": "Jalna, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site states the bank is a Co-operative society registered under the MCS Act, 1960; packet category ucb-o. Enum value matches the documented structure. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site states registration under the Maharashtra Co-operative Societies Act, 1960 and DICGC lists the bank in Jalna, Maharashtra; the registering authority under the MCS Act is the State Registrar of Co-operative Societies, Maharashtra. The site does not name the authority verbatim, only the statutory basis; both verifiers confirmed on the same reading and neither rejected.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched official site: 'Registration No. 313 dated 01.09.1917'; legacy About page: 'Registration no 313' with the same RBI licence ACD/MH/283/P. Both verifiers confirmed.",
+   "value": "313",
+   "requested_value": "313",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched legacy About page (jpcbnk.com, same registration no 313 and RBI licence ACD/MH/283/P tying it to this bank) reads 'Earlier Bank was known as Jalna Central Co-op Bank, later on 02 July 1958 Bank has renamed...'. Both verifiers confirmed.",
+   "value": [
+    "Jalna Central Co-op Bank"
+   ],
+   "requested_value": [
+    "Jalna Central Co-op Bank"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
+  },
+  {
+   "at": "2027-01-02T09:10:24.762959+00:00",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched DICGC List of Insured Banks page (updated 21 December 2026) directly; it contains the row 'Jalna Peoples Co-Operative Bank Ltd.,,Jalna,Maharashtra', distinct from the separate Jalna District Central Co-Op. Bank entry. Both verifiers confirmed.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e221e036",
+    "verifier_a": "verifiera-4e2d012e",
+    "verifier_b": "verifierb-6dfe49dc",
+    "reviewer": "review-c09a742f"
+   },
+   "bundle": "2027-01-02-090756-batch",
+   "bundle_hashes": {
+    "scout": "305ec6c4941083e21f3ab67030f9dbf39c9126c156f6823f0e6c08eab607eecf",
+    "verifier-a": "7dc46fee1a629a2be3263e0ea0bdc2d1c928e7cc377325b10a7bb03af51d284b",
+    "verifier-b": "8b5824f1c7cc2ed9a40bd1791fd1aab3294e87ad578b51c7a03285e08561cb00",
+    "review": "23a7d402fe94a04997fb45cc233a536dd801a30cde43fe4a59338836a7596add"
+   }
   }
  ]
 }
