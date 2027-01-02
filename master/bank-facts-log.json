@@ -79907,6 +79907,228 @@
     "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
     "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
    }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://kannururban.bank.in/highlights/dicgc-insurancecoverage at the packet apex: 'Customer Deposits in our bank is guaranteed with DICGC coverage by RBI'; site footer also carries 'Registered with DICGC'. Both verifiers confirmed; identity tied by apex domain, legal name 'The Kannur Co-operative Urban Bank Ltd. No.1534' and Kannur location.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the official About page: 'The Bank was incorporated in 01-05-1915 and started functioning on 24-05-1915, Under the Madras Co-operative Societies Act 1904.' Exact date published, so YYYY-MM-DD is right. Both verifiers confirmed.",
+   "value": "1915-05-01",
+   "requested_value": "1915-05-01",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official About page (fetched): 'Cannanore Urban Co.Op Society, converted into CannanoreCo.Op Urban Bank Ltd, 1534' (May 1945) and 'General Body meeting held on 3.8.2012 approved to change the name of the Bank as KANNUR CO.OPERATIVE URBAN BANK LTD, 1534 instead of Cannanore Co.Op Urban Bank Ltd. 1534.' Both prior names appear; both verifiers confirmed.",
+   "value": [
+    "Cannanore Co.Op Urban Bank Ltd",
+    "Cannanore Urban Co.Op Society"
+   ],
+   "requested_value": [
+    "Cannanore Co.Op Urban Bank Ltd",
+    "Cannanore Urban Co.Op Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page: 'Leading co-operative bank in Kannur, Kerala.'; fetched Contact page: 'Head Office The Kannur Co-operative Urban Bank Ltd. No.1534, Bank Building Thvakkara, Kannur-670002'. City and state supported; both verifiers confirmed.",
+   "value": "Kannur, Kerala",
+   "requested_value": "Kannur, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched Contact page prints 'The Kannur Co-operative Urban Bank Ltd. No.1534, Bank Building Thvakkara, Kannur-670002'; About page renaming resolution gives 'KANNUR CO.OPERATIVE URBAN BANK LTD, 1534'. Registered name matches packet alias. Both verifiers confirmed.",
+   "value": "The Kannur Co-operative Urban Bank Ltd.",
+   "requested_value": "The Kannur Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched AGM 2026 news page: 'ബാങ്ക് ജനറൽ മാനേജർ പി. രൂപ വാർഷിക റിപ്പോർട്ട് അവതരിപ്പിച്ചു' (Bank General Manager P. Roopa presented the annual report). The site publishes no MD/CEO title; the General Manager is the published executive head, which fits the schema's 'chief executive' scope. No conflicting executive found on the site; both verifiers confirmed. Title caveat noted.",
+   "value": "P. Roopa",
+   "requested_value": "P. Roopa",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page: co-operative society incorporated under the Madras Co-operative Societies Act 1904 and 'now working under' the Kerala Co-operative Societies Act; licensed and controlled by RBI. No external controlling shareholder documented; enum value 'cooperative' fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page: 'In 1969, The Kerala Co-operative Societies Act came in to force and the Bank is now working under this act' (originally registered under the Madras Co-operative Societies Act 1904). That Act's statutory registering authority is the state Registrar of Co-operative Societies, Kerala; the page names the Act, not the office. Both verifiers confirmed with the same mapping.",
+   "value": "Registrar of Co-operative Societies, Kerala",
+   "requested_value": "Registrar of Co-operative Societies, Kerala",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
+  },
+  {
+   "at": "2027-01-02T18:09:20.495174+00:00",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched About page header prints 'The Kannur Co-operative Urban, Bank LTD No.1534, Bank Road Thavakkara, Kannur - 2' and the Contact page repeats 'Ltd. No.1534'; the 1945 conversion sentence also carries '1534'. Both verifiers confirmed.",
+   "value": "1534",
+   "requested_value": "1534",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-9153c6d0",
+    "verifier_a": "verifiera-0e313dd6",
+    "verifier_b": "verifierb-03d9fa38",
+    "reviewer": "review-6855baef"
+   },
+   "bundle": "2027-01-02-180614-batch",
+   "bundle_hashes": {
+    "scout": "4b9b778a1a5a2f45cb1402e70041f381200d46a906fbbe8089633f16fe1c8b4e",
+    "verifier-a": "bad324953d0b787f4365f0d5c13fcb1fb7c70b75e582063c779aa789ad74ea2b",
+    "verifier-b": "f28d42384b44f869bc4eef36e05656ad10b009eb8ff924bfdb8a05f2f2739bf6",
+    "review": "6d3a271b107b07c856516b9599198328445de053c4591cbb673a79787468d971"
+   }
   }
  ]
 }
