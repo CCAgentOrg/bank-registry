@@ -71595,6 +71595,126 @@
     "verifier-b": "2eaa521fb2f30525cbf945905d4d9e50541cc6148c02101009a9afb0e50e51bd",
     "review": "dbe3c9831c2217260f1cf56ce7be755b8a810f9072ad718342fab2478e0b349c"
    }
+  },
+  {
+   "at": "2027-01-02T00:04:37.765914+00:00",
+   "bank_id": "dayalbagh-mahila-co-operative-bank-ltd",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: header reads 'updated as on December 21, 2026' and the list contains '<li>Dayalbagh Mahila Co-Op. Bank Ltd. [Agra],Agra,Uttar Pradesh</li>'. Both verifiers independently confirmed the same value with identity_ok=true; identity tied by name and Agra, Uttar Pradesh location.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b0ac158a",
+    "verifier_a": "verifiera-005ed241",
+    "verifier_b": "verifierb-e847c992",
+    "reviewer": "review-ab1df70d"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "379881e4949bf22df11053a28a1ef943802f21410805da48ff6c2cc398326d65",
+    "verifier-a": "4d7ebebc35d088a0758d8d033fa21208022c21504a242fdf78c73d1245191637",
+    "verifier-b": "761510454881fef275b0a32acf846a99049a9c55b70bf09b102ca1954ccdfb38",
+    "review": "170db57f383ae97570d4a879a3a2b3fe482f86452a987944242cbd4a5b40671e"
+   }
+  },
+  {
+   "at": "2027-01-02T00:04:37.765914+00:00",
+   "bank_id": "dayalbagh-mahila-co-operative-bank-ltd",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the GLEIF API record for LEI 335800JCBPSLO8JGXW36 (legal name DAYALBAGH MAHILA CO-OPERATIVE BANK LTD., AGRA; Agra IN-UP 282005): entity creationDate '1997-12-19T18:30:00Z' (1997-12-20 IST), so the calendar year 1997 holds on either side of the UTC offset, and the separate LEI initialRegistrationDate is 2020-03-12 so this is an entity date, not an LEI-record date. Both verifiers confirmed the same year; no contradicting source. Year-level precision is appropriate because no state-registrar or RBI date was found.",
+   "value": "1997",
+   "requested_value": "1997",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b0ac158a",
+    "verifier_a": "verifiera-005ed241",
+    "verifier_b": "verifierb-e847c992",
+    "reviewer": "review-ab1df70d"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "379881e4949bf22df11053a28a1ef943802f21410805da48ff6c2cc398326d65",
+    "verifier-a": "4d7ebebc35d088a0758d8d033fa21208022c21504a242fdf78c73d1245191637",
+    "verifier-b": "761510454881fef275b0a32acf846a99049a9c55b70bf09b102ca1954ccdfb38",
+    "review": "170db57f383ae97570d4a879a3a2b3fe482f86452a987944242cbd4a5b40671e"
+   }
+  },
+  {
+   "at": "2027-01-02T00:04:37.765914+00:00",
+   "bank_id": "dayalbagh-mahila-co-operative-bank-ltd",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC insured-banks page lists the bank at 'Agra,Uttar Pradesh' (fetched by me), and the GLEIF record's headquartersAddress gives addressLines 6/8-9 Bank Compound Dayalbagh, city AGRA, region IN-UP, postalCode 282005. Both verifiers confirmed the same city+state value; identity tied by matching legal name and address.",
+   "value": "Agra, Uttar Pradesh",
+   "requested_value": "Agra, Uttar Pradesh",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b0ac158a",
+    "verifier_a": "verifiera-005ed241",
+    "verifier_b": "verifierb-e847c992",
+    "reviewer": "review-ab1df70d"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "379881e4949bf22df11053a28a1ef943802f21410805da48ff6c2cc398326d65",
+    "verifier-a": "4d7ebebc35d088a0758d8d033fa21208022c21504a242fdf78c73d1245191637",
+    "verifier-b": "761510454881fef275b0a32acf846a99049a9c55b70bf09b102ca1954ccdfb38",
+    "review": "170db57f383ae97570d4a879a3a2b3fe482f86452a987944242cbd4a5b40671e"
+   }
+  },
+  {
+   "at": "2027-01-02T00:04:37.765914+00:00",
+   "bank_id": "dayalbagh-mahila-co-operative-bank-ltd",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched GLEIF record gives legalName 'DAYALBAGH MAHILA CO-OPERATIVE BANK LTD., AGRA' (only case differs from the Scout's value); DICGC lists 'Dayalbagh Mahila Co-Op. Bank Ltd. [Agra]' as the same entity. Both verifiers confirmed on the case-normalised name; no conflicting legal name found.",
+   "value": "Dayalbagh Mahila Co-Operative Bank Ltd., Agra",
+   "requested_value": "Dayalbagh Mahila Co-Operative Bank Ltd., Agra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b0ac158a",
+    "verifier_a": "verifiera-005ed241",
+    "verifier_b": "verifierb-e847c992",
+    "reviewer": "review-ab1df70d"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "379881e4949bf22df11053a28a1ef943802f21410805da48ff6c2cc398326d65",
+    "verifier-a": "4d7ebebc35d088a0758d8d033fa21208022c21504a242fdf78c73d1245191637",
+    "verifier-b": "761510454881fef275b0a32acf846a99049a9c55b70bf09b102ca1954ccdfb38",
+    "review": "170db57f383ae97570d4a879a3a2b3fe482f86452a987944242cbd4a5b40671e"
+   }
+  },
+  {
+   "at": "2027-01-02T00:04:37.765914+00:00",
+   "bank_id": "dayalbagh-mahila-co-operative-bank-ltd",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official DICGC insured-banks entry names it 'Dayalbagh Mahila Co-Op. Bank Ltd.' and GLEIF legal name is 'DAYALBAGH MAHILA CO-OPERATIVE BANK LTD., AGRA'; packet category is ucb-o (urban co-operative bank). Both verifiers confirmed 'cooperative'; no source indicates government, foreign or joint control.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b0ac158a",
+    "verifier_a": "verifiera-005ed241",
+    "verifier_b": "verifierb-e847c992",
+    "reviewer": "review-ab1df70d"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "379881e4949bf22df11053a28a1ef943802f21410805da48ff6c2cc398326d65",
+    "verifier-a": "4d7ebebc35d088a0758d8d033fa21208022c21504a242fdf78c73d1245191637",
+    "verifier-b": "761510454881fef275b0a32acf846a99049a9c55b70bf09b102ca1954ccdfb38",
+    "review": "170db57f383ae97570d4a879a3a2b3fe482f86452a987944242cbd4a5b40671e"
+   }
   }
  ]
 }

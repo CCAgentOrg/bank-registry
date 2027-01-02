@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "snapshot": "2027-01-01",
- "generated_at": "2027-01-01",
+ "snapshot": "2027-01-02",
+ "generated_at": "2027-01-02",
  "source": "master/bank-facts (Scout -> two blind Verifiers -> Reviewer)",
  "schema_version": "2026-12-28",
  "fields": {
@@ -25774,6 +25774,126 @@
        "published_at": "",
        "accessed_at": "2026-12-29",
        "quote": "(ನೊಂದಣಿ ಸಂಖ್ಯೆ:ಜೆಆರ್‍ಬಿ/ಡಿವಿಜಿ/ಆರ್‍ಎಸ್‍ಆರ್, ನೊಂದಣಿ 32096/2001-2002 ದಿನಾಂಕ: 07-12-2001)"
+      }
+     ]
+    }
+   }
+  },
+  "dayalbagh-mahila-co-operative-bank-ltd": {
+   "name": "Dayalbagh Mahila Co-operative Bank Ltd",
+   "category": "ucb-o",
+   "facts": {
+    "dicgc_insured": {
+     "value": true,
+     "basis": "independently-confirmed",
+     "as_of": "2026-12-21",
+     "reviewed_at": "2027-01-02",
+     "review_after": "2028-01-02",
+     "stale": false,
+     "sources": [
+      {
+       "url": "https://www.dicgc.org.in/insured-banks",
+       "publisher": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+       "title": "List of Insured Banks",
+       "published_at": "2026-12-21",
+       "accessed_at": "2027-01-02",
+       "quote": "This List has been updated as on December 21, 2026 ... Dayalbagh Mahila Co-Op. Bank Ltd. [Agra],Agra,Uttar Pradesh"
+      }
+     ]
+    },
+    "established": {
+     "value": "1997",
+     "basis": "independently-confirmed",
+     "as_of": "2027-01-02",
+     "reviewed_at": "2027-01-02",
+     "review_after": "2029-01-01",
+     "stale": false,
+     "sources": [
+      {
+       "url": "https://api.gleif.org/api/v1/lei-records/335800JCBPSLO8JGXW36",
+       "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+       "title": "LEI record 335800JCBPSLO8JGXW36",
+       "published_at": "2027-01-01",
+       "accessed_at": "2027-01-02",
+       "quote": "\"creationDate\":\"1997-12-19T18:30:00Z\""
+      }
+     ]
+    },
+    "headquarters": {
+     "value": "Agra, Uttar Pradesh",
+     "basis": "independently-confirmed",
+     "as_of": "2026-12-21",
+     "reviewed_at": "2027-01-02",
+     "review_after": "2029-01-01",
+     "stale": false,
+     "sources": [
+      {
+       "url": "https://www.dicgc.org.in/insured-banks",
+       "publisher": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+       "title": "List of Insured Banks",
+       "published_at": "2026-12-21",
+       "accessed_at": "2027-01-02",
+       "quote": "Dayalbagh Mahila Co-Op. Bank Ltd. [Agra],Agra,Uttar Pradesh"
+      },
+      {
+       "url": "https://api.gleif.org/api/v1/lei-records/335800JCBPSLO8JGXW36",
+       "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+       "title": "LEI record 335800JCBPSLO8JGXW36",
+       "published_at": "2027-01-01",
+       "accessed_at": "2027-01-02",
+       "quote": "\"headquartersAddress\":{...\"city\":\"AGRA\",\"region\":\"IN-UP\",\"country\":\"IN\",\"postalCode\":\"282005\"}"
+      }
+     ]
+    },
+    "legal_name": {
+     "value": "Dayalbagh Mahila Co-Operative Bank Ltd., Agra",
+     "basis": "independently-confirmed",
+     "as_of": "2027-01-02",
+     "reviewed_at": "2027-01-02",
+     "review_after": "2029-01-01",
+     "stale": false,
+     "sources": [
+      {
+       "url": "https://api.gleif.org/api/v1/lei-records/335800JCBPSLO8JGXW36",
+       "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+       "title": "LEI record 335800JCBPSLO8JGXW36",
+       "published_at": "2027-01-01",
+       "accessed_at": "2027-01-02",
+       "quote": "\"legalName\":{\"name\":\"DAYALBAGH MAHILA CO-OPERATIVE BANK LTD., AGRA\",\"language\":\"en\"}"
+      },
+      {
+       "url": "https://www.dicgc.org.in/insured-banks",
+       "publisher": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+       "title": "List of Insured Banks",
+       "published_at": "2026-12-21",
+       "accessed_at": "2027-01-02",
+       "quote": "Dayalbagh Mahila Co-Op. Bank Ltd. [Agra],Agra,Uttar Pradesh"
+      }
+     ]
+    },
+    "ownership": {
+     "value": "cooperative",
+     "basis": "independently-confirmed",
+     "as_of": "2026-12-21",
+     "reviewed_at": "2027-01-02",
+     "review_after": "2029-01-01",
+     "stale": false,
+     "sources": [
+      {
+       "url": "https://www.dicgc.org.in/insured-banks",
+       "publisher": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+       "title": "List of Insured Banks",
+       "published_at": "2026-12-21",
+       "accessed_at": "2027-01-02",
+       "quote": "Dayalbagh Mahila Co-Op. Bank Ltd. [Agra],Agra,Uttar Pradesh"
+      },
+      {
+       "url": "https://api.gleif.org/api/v1/lei-records/335800JCBPSLO8JGXW36",
+       "publisher": "Global Legal Entity Identifier Foundation (GLEIF)",
+       "title": "LEI record 335800JCBPSLO8JGXW36",
+       "published_at": "2027-01-01",
+       "accessed_at": "2027-01-02",
+       "quote": "\"legalName\":{\"name\":\"DAYALBAGH MAHILA CO-OPERATIVE BANK LTD., AGRA\",\"language\":\"en\"}"
       }
      ]
     }

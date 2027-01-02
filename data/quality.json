@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "snapshot": "2027-01-01",
- "generated_at": "2027-01-01T00:00:00Z",
+ "generated_at": "2027-01-02T00:00:00Z",
  "scope": {
   "snapshot": "2027-01-01",
   "banks": 1647,
@@ -19,7 +19,7 @@
   "stale_days_gt": 7
  },
  "probes": {
-  "reference_date": "2027-01-01",
+  "reference_date": "2027-01-02",
   "files": [
    {
     "name": "benchmark.json",
@@ -29,7 +29,7 @@
     "denominator": null,
     "coverage_pct": null,
     "generated_at": "2026-12-16T17:22:23Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -63,7 +63,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:56:27Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -81,7 +81,7 @@
     "denominator": 10663,
     "coverage_pct": 97.9,
     "generated_at": "2026-12-16T17:17:10Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -101,7 +101,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:56:02Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -118,7 +118,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:36:08Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -137,7 +137,7 @@
     "denominator": 1573,
     "coverage_pct": 99.7,
     "generated_at": "2026-12-16T16:06:47Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -157,7 +157,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:55:22Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -184,8 +184,8 @@
     "measured": 6726,
     "denominator": 10663,
     "coverage_pct": 63.1,
-    "generated_at": "2027-01-01T23:20:40Z",
-    "age_days": 0,
+    "generated_at": "2027-01-01T23:48:07Z",
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
@@ -193,7 +193,7 @@
     "metrics": {
      "hosts_probed": 6795,
      "hosts_with_response": 6795,
-     "hits_total": 4323,
+     "hits_total": 4325,
      "marker_hits_total": 83,
      "marker_path_types": 9,
      "probed_path_types": 9
@@ -207,7 +207,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:57:41Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -227,7 +227,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:54:17Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -251,7 +251,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T17:02:18Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -269,7 +269,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:58:10Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -289,7 +289,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T17:01:51Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -307,7 +307,7 @@
     "denominator": 1573,
     "coverage_pct": 99.8,
     "generated_at": "2026-12-16T16:16:00Z",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad",
     "cadence": "manual snapshot",
@@ -329,32 +329,32 @@
     "measured": 10663,
     "denominator": 10663,
     "coverage_pct": 100.0,
-    "generated_at": "2027-01-01T23:04:25Z",
-    "age_days": 0,
+    "generated_at": "2027-01-01T23:53:22Z",
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok",
     "cadence": "hourly sweep",
     "vantage": "local",
     "metrics": {
      "hosts": 10815,
-     "responded": 6675,
+     "responded": 6620,
      "grades": {
-      "A": 1653,
-      "B": 495,
-      "C": 708,
-      "D": 1075,
-      "F": 2744
+      "A": 1638,
+      "B": 492,
+      "C": 701,
+      "D": 1069,
+      "F": 2720
      },
-     "cert_expired": 165,
-     "cert_none": 3817,
-     "cert_within_30d": 660,
+     "cert_expired": 164,
+     "cert_none": 3838,
+     "cert_within_30d": 659,
      "cert_within_14d": 241,
-     "chain_invalid": 560,
-     "hsts": 3200,
-     "hsts_preload": 1408,
+     "chain_invalid": 566,
+     "hsts": 3178,
+     "hsts_preload": 1390,
      "weak_tls": 270,
-     "cookies": 4399,
-     "cookies_unflagged": 2203,
+     "cookies": 4335,
+     "cookies_unflagged": 2165,
      "san_mismatch": 332
     }
    }
@@ -362,26 +362,26 @@
   "sweep": {
    "probes": {
     "exposed": {
-     "cursor": 1600,
+     "cursor": 3200,
      "cycle": 22,
      "hosts_total": 10663,
      "kind": "exposed",
-     "last_run_at": "2027-01-01T23:20:40+00:00",
-     "slices": 157,
+     "last_run_at": "2027-01-01T23:48:07+00:00",
+     "slices": 158,
      "vantage": "local"
     },
     "web": {
-     "cursor": 1600,
+     "cursor": 4800,
      "cycle": 22,
      "hosts_total": 10663,
      "kind": "web",
-     "last_run_at": "2027-01-01T23:04:25+00:00",
-     "slices": 157,
+     "last_run_at": "2027-01-01T23:53:22+00:00",
+     "slices": 159,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-01T23:20:40+00:00"
+   "updated_at": "2027-01-01T23:53:22+00:00"
   },
   "by_category": {
    "probes": {
@@ -1432,7 +1432,7 @@
   }
  },
  "datasets": {
-  "reference_date": "2027-01-01",
+  "reference_date": "2027-01-02",
   "definition": "Moving datasets from data/catalog.json with a concrete on-disk path. Wildcard catalog entries (probes/*.json, badges/*.json, exports/*.csv), static files, and this report (data/quality.json) are excluded. as_of is taken from an explicit top-level metadata field in the committed file (generated_at, snapshot, updated, date, generated, fetched_at, as_of or created); files without one are reported as no timestamp, never from filesystem mtime. Age is measured against reference_date.",
   "files": [
    {
@@ -1442,7 +1442,7 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2027-01-01",
     "as_of_field": "generated",
-    "age_days": 0,
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1451,7 +1451,7 @@
     "class": "derived",
     "producer": "scripts/build_bank_facts.py",
     "cadence": "after fact_ops.py apply or a periodic maintenance bundle; rebuilt before Kundli",
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "as_of_field": "generated_at",
     "age_days": 0,
     "status": "fresh",
@@ -1475,7 +1475,7 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2027-01-01",
     "as_of_field": "updated",
-    "age_days": 0,
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1497,7 +1497,7 @@
     "cadence": "on IFSC refresh (manual) + rebuild; state totals from cache",
     "as_of": "2026-12-17",
     "as_of_field": "updated",
-    "age_days": 15,
+    "age_days": 16,
     "status": "stale",
     "status_class": "bad"
    },
@@ -1508,7 +1508,7 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2027-01-01",
     "as_of_field": "snapshot",
-    "age_days": 0,
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1519,7 +1519,7 @@
     "cadence": "on intel publish (scripts/intel_publish.py) + daily refresh rebuild",
     "as_of": "2026-12-31T09:47:23Z",
     "as_of_field": "updated",
-    "age_days": 1,
+    "age_days": 2,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1530,7 +1530,7 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2027-01-01",
     "as_of_field": "snapshot",
-    "age_days": 0,
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1541,7 +1541,7 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2027-01-01",
     "as_of_field": "date",
-    "age_days": 0,
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1552,7 +1552,7 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2027-01-01",
     "as_of_field": "snapshot",
-    "age_days": 0,
+    "age_days": 1,
     "status": "fresh",
     "status_class": "ok"
    },
@@ -1607,24 +1607,24 @@
     "cadence": "daily (refresh.sh / GHA 04:00 UTC)",
     "as_of": "2026-12-16",
     "as_of_field": "fetched_at",
-    "age_days": 16,
+    "age_days": 17,
     "status": "stale",
     "status_class": "bad"
    }
   ]
  },
  "completeness": {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "definition": "Scope mirrors scripts/fact_ops.py census: active banks in master/active-banks.json whose category is in master/bank-facts-schema.json categories (category 'other' excluded). with_apex = bank has at least one apex in master/active-banks.json. website_on_record = non-empty website in data/contacts.json. contact_complete = contacts.json status 'complete'. with_reviewed_facts = at least one accepted profile fact in master/bank-facts/*.json. full_fact_profile = every schema-required field applicable to the bank's category has an accepted fact (optional fields are not required). full_core_profile = full_fact_profile plus website_on_record plus contact_complete. missing_required_fact_instances = required field-instances without a reviewed fact across the category. CIN/GSTIN/listed mirror data/legal.json status/listed flags and are not part of the core profile because CIN and listing do not apply to most co-operatives.",
   "totals": {
    "banks": 1607,
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 415,
+   "with_reviewed_facts": 416,
    "full_fact_profile": 177,
    "full_core_profile": 116,
-   "missing_required_fact_instances": 9949,
+   "missing_required_fact_instances": 9944,
    "cin_found": 43,
    "gstin_found": 784,
    "listed_nse_bse": 41
@@ -1762,10 +1762,10 @@
     "with_apex": 871,
     "website_on_record": 871,
     "contact_complete": 590,
-    "with_reviewed_facts": 77,
+    "with_reviewed_facts": 78,
     "full_fact_profile": 14,
     "full_core_profile": 13,
-    "missing_required_fact_instances": 7952,
+    "missing_required_fact_instances": 7947,
     "cin_found": 0,
     "gstin_found": 484,
     "listed_nse_bse": 0
@@ -1790,21 +1790,21 @@
    "with_apex": 1390,
    "website_on_record": 1388,
    "contact_complete": 911,
-   "with_reviewed_facts": 415,
+   "with_reviewed_facts": 416,
    "full_fact_profile": 177,
    "full_core_profile": 116
   }
  },
  "facts": {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "banks_in_scope": 1607,
-  "banks_with_facts": 415,
-  "facts_accepted": 2878,
+  "banks_with_facts": 416,
+  "facts_accepted": 2883,
   "holds": 77,
   "rejects": 1,
-  "audit_events": 2956,
+  "audit_events": 2961,
   "log_by_decision": {
-   "accept": 2878,
+   "accept": 2883,
    "hold": 77,
    "reject": 1
   },
@@ -1815,9 +1815,9 @@
     "label": "Legal name",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 414,
+    "accepted": 415,
     "stale": 0,
-    "missing_required": 1193,
+    "missing_required": 1192,
     "coverage_pct": 25.8
    },
    {
@@ -1825,9 +1825,9 @@
     "label": "Established",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 377,
+    "accepted": 378,
     "stale": 0,
-    "missing_required": 1230,
+    "missing_required": 1229,
     "coverage_pct": 23.5
    },
    {
@@ -1835,9 +1835,9 @@
     "label": "Headquarters",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 414,
+    "accepted": 415,
     "stale": 0,
-    "missing_required": 1193,
+    "missing_required": 1192,
     "coverage_pct": 25.8
    },
    {
@@ -1845,10 +1845,10 @@
     "label": "Ownership",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 413,
+    "accepted": 414,
     "stale": 0,
-    "missing_required": 1194,
-    "coverage_pct": 25.7
+    "missing_required": 1193,
+    "coverage_pct": 25.8
    },
    {
     "field": "parent_or_sponsor",
@@ -1895,10 +1895,10 @@
     "label": "DICGC insured",
     "applicable": 1607,
     "required": 1607,
-    "accepted": 412,
+    "accepted": 413,
     "stale": 0,
-    "missing_required": 1195,
-    "coverage_pct": 25.6
+    "missing_required": 1194,
+    "coverage_pct": 25.7
    },
    {
     "field": "former_names",
@@ -1978,8 +1978,8 @@
    {
     "category": "ucb-o",
     "banks": 1054,
-    "missing_required": 7952,
-    "accepted": 484,
+    "missing_required": 7947,
+    "accepted": 489,
     "stale": 0
    },
    {
