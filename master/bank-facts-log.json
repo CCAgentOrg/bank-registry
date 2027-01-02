@@ -75063,6 +75063,178 @@
     "verifier-b": "d7a4e2bcac91460ad251d77ceff0090cf073bfdea0b47a8b2fb2fae31df10211",
     "review": "1d18d2a8d9add76d59cb9c7372c8326b14f82cd8649e283153331729f67f5b95"
    }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the DICGC insured-banks page (header 'as on December 21, 2026'), which lists 'Hubli Urban Co-Operative Bank Ltd.,Hubli,Karnataka', and the bank's own homepage, which states 'The Hubli Urban Co-op. Bank Ltd. is Registered with DICGC'. Identity tied by apex hubliurban.bank.in and name/HQ match.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the bank's official Profile page on the packet apex www.hubliurban.bank.in: 'The Society was formed by Rao Bahadur Late Shri. K. R. Walvekar with his 18 other promoters on 6th January 1906', and the same page states the society was converted into the bank in 1922; the bank itself counts 'One hundred twenty years of useful services', so 1906 is its stated founding year. GLEIF's LEI acquisition date differs on day (1906-03-30) but agrees on year, so the year is corroborated across sources.",
+   "value": "1906-01-06",
+   "requested_value": "1906-01-06",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's own Profile page (fetched today) states 'Its humble but inspiring roots are in the Hubli Urban Co-operative Society' and 'this society was converted into The Hubli Urban Co-operative Bank in the year of 1922', directly establishing the predecessor name.",
+   "value": [
+    "Hubli Urban Co-operative Society"
+   ],
+   "requested_value": [
+    "Hubli Urban Co-operative Society"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. My fetch of the Profile page shows the contact line 'Lamington Road, Opp:HDMC Office, Hubli 580020' and the DICGC insured-banks list carries 'Hubli Urban Co-Operative Bank Ltd.,Hubli,Karnataka'. The parenthetical 'Hubballi' is the official alternate spelling of Hubli and matches the registry's accepted style for dual-name cities (e.g. 'Prayagraj (Allahabad), Uttar Pradesh'); it is not contradicted by any source.",
+   "value": "Hubballi (Hubli), Karnataka",
+   "requested_value": "Hubballi (Hubli), Karnataka",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's Profile page reads 'The Hubli Urban Co-operative Bank Ltd, ...' and the site footer reads '(c) Hubli Urban Co-operative Bank Ltd.'; DICGC lists 'Hubli Urban Co-Operative Bank Ltd.,Hubli,Karnataka' and GLEIF carries 'HUBLI URBAN CO-OPERATIVE BANK LTD.' Variation is only in the leading 'The' and capitalization, consistent with the packet alias.",
+   "value": "The Hubli Urban Co-operative Bank Ltd.",
+   "requested_value": "The Hubli Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the bank's Board of director page today from the packet apex site; the board listing ends with 'Shri. P. B. Mathapati CEO', and verifier A also saw 'P.B. Mathapati CEO' on the Branch network Head office entry. Current office-holder on the official site.",
+   "value": "P. B. Mathapati",
+   "requested_value": "P. B. Mathapati",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
+  },
+  {
+   "at": "2027-01-02T06:20:58.835444+00:00",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank is registered as an urban co-operative bank per the packet category, its own Profile page ('The Hubli Urban Co-operative Bank is a chapter unmatched in Co-operative Banking sector'), and the DICGC insured-banks listing for co-operative banks; the enum value 'cooperative' is correct.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c7733b6a",
+    "verifier_a": "verifiera-b319aa48",
+    "verifier_b": "verifierb-aec3793e",
+    "reviewer": "review-67091a18"
+   },
+   "bundle": "2027-01-02-061104-batch",
+   "bundle_hashes": {
+    "scout": "65263155ba7d6c7353c79776b70de6dae62799003cb28784a2054ecfb634550c",
+    "verifier-a": "4999e78e279a7943f5cfdfcacf381d7aa7ccae7e9b842fb9bdfb102caf935d4f",
+    "verifier-b": "4837582567c033eed727ad10ea71b21251af9d5098a93d63e34231a011d93c6e",
+    "review": "acd83c253949f8260d7f9e6b56936afecee8da29d0275aab19965bc59807fe1d"
+   }
   }
  ]
 }
