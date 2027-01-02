@@ -78433,6 +78433,202 @@
     "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
     "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
    }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched DICGC's List of Insured Banks (dicgc.org.in/insured-banks) directly and it contains the entry 'Jivan Commercial Co-Operative Bank Ltd,Rajkot,Gujarat', matching the packet apex jivan.bank.in and Rajkot head office. Both verifiers confirmed the same value from the same list.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's History page at jivan.bank.in/about-us/history/ (HTTP 200); the text reads 'Jivan Commercial Co-operative Bank Limited has recently completed its 55th Year... The registration of our bank happened on 18th April, 1972. The commencement of banking transactions happened from 7th August, 1972.' I also fetched the GLEIF LEI record 335800W24W2QZY6RMK20, whose creationDate 1972-04-17T18:30:00Z equals 18 April 1972 IST. Both verifiers confirmed.",
+   "value": "1972-04-18",
+   "requested_value": "1972-04-18",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched GLEIF LEI 335800W24W2QZY6RMK20 myself; otherNames lists {\"name\":\"JIVAN COMMERCIAL CO-OPERATIVE BANK LTD.\",\"type\":\"PREVIOUS_LEGAL_NAME\"} against the current legal name JIVAN COMMERCIAL CO OPERATIVE BANK LIMITED RAJKOT, with a CHANGE_LEGAL_NAME event effective 2022-08-31. Both verifiers confirmed the identical value. Caveat carried forward: this is a documented previous legal-name string differing only in punctuation/abbreviation, not a materially different trading name, so it is weak evidence for finding older records.",
+   "value": [
+    "JIVAN COMMERCIAL CO-OPERATIVE BANK LTD."
+   ],
+   "requested_value": [
+    "JIVAN COMMERCIAL CO-OPERATIVE BANK LTD."
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF record fetched in this run gives legalAddress and headquartersAddress with addressLines 'VITTALAY, NEAR SIIWADI STREET, DHEBAR ROAD, RAJKOT,', city RAJKOT, region IN-GJ, postalCode 360001; DICGC's list likewise shows 'Rajkot,Gujarat'. My direct fetches of the bank homepage were blocked (406 Mod_Security) and timed out, but both verifiers read the same head-office address on jivan.bank.in and confirmed.",
+   "value": "Rajkot, Gujarat",
+   "requested_value": "Rajkot, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank's History page, fetched directly in this run, uses exactly 'Jivan Commercial Co-operative Bank Limited' in body text; GLEIF's registered legal name is the same string in capitals with locality 'RAJKOT' appended. Formatting-only differences. Both verifiers confirmed the same value.",
+   "value": "Jivan Commercial Co-operative Bank Limited",
+   "requested_value": "Jivan Commercial Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched jivan.bank.in/about-us/board-of-directors/ directly. The managing-committee table row 2 reads 'શ્રી નરેન્દ્રસિંહ એ. જાડેજા' with designation 'મેનેજીંગ ડિરેકટરશ્રી' (Managing Director), the only office-holder at a Rajkot head-office bank. Latin transliteration 'Narendrasinh A. Jadeja' is a faithful rendering of the Gujarati. Both verifiers confirmed.",
+   "value": "Narendrasinh A. Jadeja",
+   "requested_value": "Narendrasinh A. Jadeja",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record fetched here shows legalForm QCSO (co-operative society) with associatedEntity null; the bank's History page self-describes as an Urban Co-operative bank operating under RBI guidelines, and it is packet category ucb-o. Both verifiers confirmed the enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
+  },
+  {
+   "at": "2027-01-02T17:07:15.897003+00:00",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched indiankanoon.org/doc/11732424 (Jivan Commercial Co-Operative Bank Ltd. vs State of Gujarat, 6 February 2020) directly; the judgment text states the petitioner is a Co-operative Bank under the Gujarat Co-operative Societies Act, 1961 whose bye-laws are approved by the Registrar of Co-operative Societies and refers to the District Registrar Rajkot — same Rajkot bank as the packet apex. The bank's History page confirms 1972 registration. Both verifiers confirmed the same value.",
+   "value": "Registrar of Co-operative Societies, Gujarat",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-476fa617",
+    "verifier_a": "verifiera-71b99f0f",
+    "verifier_b": "verifierb-b2d81457",
+    "reviewer": "review-9e6628de"
+   },
+   "bundle": "2027-01-02-170102-batch",
+   "bundle_hashes": {
+    "scout": "8db22b3ed79ca494abc35edfd2236ece80e68def5423ef9ec08c3902779e8ee3",
+    "verifier-a": "c0ff6135e810819cb4a037d509d1f434d0a3d7282560cbbf8a2b5b527960a4c1",
+    "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
+    "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
+   }
   }
  ]
 }
