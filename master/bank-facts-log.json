@@ -79715,6 +79715,198 @@
     "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
     "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
    }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://www.dicgc.org.in/insured-banks myself: page states 'This List has been updated as on December 21, 2026' and lists 'Kankaria Maninagar Nagarik Sahakari Bank,Ahmedabad,Gujarat' under List of Insured Banks; the bank's own bank-profile page states 'DICGC Assurance (Kankaria Maninagar Nagrik Sahakari Bank Ltd is registered with DICGC)'. Identity tied by apex kmns.bank.in and Ahmedabad/Gujarat location.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kmns.bank.in/bank-profile/ and saw '6. Registration No 12427 7. Registration Date 13-10-1973', and kmns.bank.in/ states 'Kankaria Maningar Nagarik Sahakari Bank Limited was established in Ahmedabad on 13, October, 1973'. Both the registration date and the stated establishment date agree on 13 October 1973.",
+   "value": "1973-10-13",
+   "requested_value": "1973-10-13",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kmns.bank.in/contact-us/ ('HEAD OFFICE Address: Jupiter House Maninagar Cross Road Maninagar Ahmedabad 380008.', with branch entries such as 'Vastral, Ahmedabad Gujarat - 382418') and kmns.bank.in/bank-profile/ ('Address Bhagwan Chambers,Maninagar Cross Road,Maninagar,Ahmedabad.' plus RBI licence 'UBD GUJ 1194-P'). Head office is in Ahmedabad, Gujarat.",
+   "value": "Ahmedabad, Gujarat",
+   "requested_value": "Ahmedabad, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kmns.bank.in/bank-profile/ myself: '1. Bank Name KANKARIA MANINAGAR NAGRIK SAHAKARI BANK LIMITED', matching the packet alias. Site uses spelling variants Nagarik/Maningar in prose but the Bank Name field is as claimed.",
+   "value": "Kankaria Maninagar Nagrik Sahakari Bank Limited",
+   "requested_value": "Kankaria Maninagar Nagrik Sahakari Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kmns.bank.in/board-of-directors/ myself: 'Pareshbhai K. Kodiyatar Chairman Hiteshbhai J. Savadhariya Vice-Chairman Dr. Bhargavbhai S. Dave Managing Director Dr. Bhaveshbhai P. Shastri Joint Managing Director'. The office-holder is the Managing Director, distinct from Chairman and Joint MD.",
+   "value": "Dr. Bhargavbhai S. Dave",
+   "requested_value": "Dr. Bhargavbhai S. Dave",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kmns.bank.in/ ('One of the Best Co-op. Bank in Ahmedabad') and kmns.bank.in/bank-profile/ (Sahakari Bank, co-operative registration no. 12427, RBI licence 'UBD GUJ 1194-P'), plus the DICGC insured-banks listing. The bank is an urban co-operative bank, so ownership is cooperative.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Verifier A abstained and Verifier B confirmed, but the exact value 'Registrar of Co-operative Societies, Gujarat' is not stated by any inspected source. I fetched kmns.bank.in/bank-profile/ and found only 'Registration No 12427', 'Registration Date 13-10-1973' and RBI licence 'UBD GUJ 1194-P', with no naming of the registering authority; kmns.bank.in/ and /board-of-directors/ likewise do not name it. The authority name is an inference from the Gujarat co-operative registration; the Gujarat RCS site was unreachable in both the Scout and verifier runs. Per the no-guessing rule and the requirement that the source inspected support the value, hold for a primary register/gazette source or human confirmation.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
+  },
+  {
+   "at": "2027-01-02T18:08:05.259637+00:00",
+   "bank_id": "kankaria-mainagar-nagrik-sahakari-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched kmns.bank.in/bank-profile/ myself: '6. Registration No 12427 7. Registration Date 13-10-1973'.",
+   "value": "12427",
+   "requested_value": "12427",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-1a2385d5",
+    "verifier_a": "verifiera-73443352",
+    "verifier_b": "verifierb-c440371a",
+    "reviewer": "review-eb417f9a"
+   },
+   "bundle": "2027-01-02-180102-batch",
+   "bundle_hashes": {
+    "scout": "8ba9386484b17b0a4e1a31434ceac829d2db6a43b78f664ab54b467f7e4fb2f3",
+    "verifier-a": "ae8075c018881c1ba0b08732e6595d290adcf557939aa0bc99737fab3513bb61",
+    "verifier-b": "686a0f5fdd31099b81d2a087617e5260680ee8bb96e8e35e60d36fb9281b53eb",
+    "review": "557775fc2b79ca152afa6c42c959266b2cbcc04f148a7eb41c407efeaa959d4e"
+   }
   }
  ]
 }
