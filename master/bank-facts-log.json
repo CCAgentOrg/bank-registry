@@ -73375,6 +73375,202 @@
     "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
     "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
    }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://www.dicgc.org.in/insured-banks: G block entry 'Ghatal Peoples Co-Operative Bank Ltd.,,Ghatal,West Bengal' (list file dated 21.12.2026). Both verifiers confirmed; identity matches packet apex gpcbl.bank.in and DICGC place entry.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://gpcbl.bank.in/aboutus.html: 'The bank was established on the 20th may, 1911.' and https://gpcbl.bank.in/chairman.html: 'The Bank started its journey on 20th day of May in 1911'. Both verifiers confirmed; exact day published so YYYY-MM-DD fits.",
+   "value": "1911-05-20",
+   "requested_value": "1911-05-20",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://gpcbl.bank.in/aboutus.html: 'At the begin the bank name was \"The Ghatal People's Urban bank Limited\". Later, on 28th june,1944 ... renamed'. Both verifiers confirmed the same earlier name.",
+   "value": [
+    "The Ghatal People's Urban bank Limited"
+   ],
+   "requested_value": [
+    "The Ghatal People's Urban bank Limited"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://gpcbl.bank.in/location.html: 'Konnagar,Ghatal Paschim Medinipur West Bengal Pin- 721212 India'; city+state rendering correct. Both verifiers confirmed; DICGC entry also places it at Ghatal, West Bengal.",
+   "value": "Ghatal, West Bengal",
+   "requested_value": "Ghatal, West Bengal",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched site header on gpcbl.bank.in: 'Welcome To The Ghatal Peoples Co-operative Bank Ltd.' and DICGC entry 'Ghatal Peoples Co-Operative Bank Ltd.,,Ghatal,West Bengal' (case/hyphen variants only). Both verifiers confirmed this spelling.",
+   "value": "The Ghatal Peoples Co-operative Bank Ltd.",
+   "requested_value": "The Ghatal Peoples Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Fetched https://gpcbl.bank.in/empprofile.html shows 'Chandan Karmakar C.E.O.', so the value exists at that URL, but both verifiers abstained on currency: the page is undated, footer reads 'Copyrights © 2020', and no current-dated source (RBI list, recent press) confirms the sitting CEO. Field TTL is 365 days and no verifier confirmed; holding for a fresh bundle with a current office-holder source rather than publishing a possibly 2020-vintage listing.",
+   "value": null,
+   "requested_value": "Chandan Karmakar",
+   "confirmations": 1,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://gpcbl.bank.in/chairman.html: 'started its journey on 20th day of May in 1911 as co-operative society ... largest urban co-operative Bank'; aboutus confirms co-operative registration no. 817. Both verifiers confirmed; enum 'cooperative' applies.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
+  },
+  {
+   "at": "2027-01-02T03:24:18.643521+00:00",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://gpcbl.bank.in/aboutus.html: 'Bank Co-Operative Registration no :- 817,Dated:-20.05.1911 and IFSC Code is HDFC0CGPCBL'. Both verifiers confirmed verbatim.",
+   "value": "817",
+   "requested_value": "817",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-b5316600",
+    "verifier_a": "verifiera-03a18bd3",
+    "verifier_b": "verifierb-3449bc1a",
+    "reviewer": "review-d8bd23ef"
+   },
+   "bundle": "2027-01-02-031906-batch",
+   "bundle_hashes": {
+    "scout": "803ab789a6542d1b3f145803d8864c51d1562e4627519fb62e402813205af3d2",
+    "verifier-a": "e9a4beca78678f92a91c484d553d2495f061ece49a6145cd16794e610c3015b7",
+    "verifier-b": "536ff1fff72c04b4fbb98703ae68d555a85f547cd51a6ebb62fecc448a2d37f9",
+    "review": "43046e00ca261eb07eb1e8301d656afc7d936f21e5990ce4531cff96f1f2db4f"
+   }
   }
  ]
 }
