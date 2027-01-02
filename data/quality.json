@@ -329,7 +329,7 @@
     "measured": 10663,
     "denominator": 10663,
     "coverage_pct": 100.0,
-    "generated_at": "2027-01-02T09:52:22Z",
+    "generated_at": "2027-01-02T10:16:19Z",
     "age_days": 0,
     "status": "fresh",
     "status_class": "ok",
@@ -342,20 +342,20 @@
       "A": 1608,
       "B": 499,
       "C": 690,
-      "D": 1076,
-      "F": 2724
+      "D": 1077,
+      "F": 2723
      },
      "cert_expired": 172,
      "cert_none": 3845,
-     "cert_within_30d": 671,
+     "cert_within_30d": 670,
      "cert_within_14d": 256,
-     "chain_invalid": 583,
-     "hsts": 3152,
-     "hsts_preload": 1381,
+     "chain_invalid": 588,
+     "hsts": 3151,
+     "hsts_preload": 1380,
      "weak_tls": 272,
-     "cookies": 4298,
-     "cookies_unflagged": 2132,
-     "san_mismatch": 341
+     "cookies": 4293,
+     "cookies_unflagged": 2128,
+     "san_mismatch": 344
     }
    }
   ],
@@ -371,17 +371,17 @@
      "vantage": "local"
     },
     "web": {
-     "cursor": 0,
+     "cursor": 1600,
      "cycle": 26,
      "hosts_total": 10663,
      "kind": "web",
-     "last_run_at": "2027-01-02T09:52:22+00:00",
-     "slices": 184,
+     "last_run_at": "2027-01-02T10:16:19+00:00",
+     "slices": 185,
      "vantage": "local"
     }
    },
    "schema": 1,
-   "updated_at": "2027-01-02T10:07:46+00:00"
+   "updated_at": "2027-01-02T10:16:19+00:00"
   },
   "by_category": {
    "probes": {
@@ -2010,9 +2010,9 @@
    "to": "2027-01-02"
   },
   "counts": {
-   "incidents": 245,
-   "banks": 131,
-   "apexes": 147
+   "incidents": 246,
+   "banks": 132,
+   "apexes": 148
   },
   "by_status": [
    {
@@ -2031,7 +2031,7 @@
     "status": "bank-confirmed",
     "label": "Bank-confirmed",
     "class": "ok",
-    "count": 45
+    "count": 46
    },
    {
     "status": "regulator-confirmed",
@@ -2060,9 +2060,9 @@
   ],
   "by_level": {
    "L1": 46,
-   "L4": 199
+   "L4": 200
   },
-  "verified": 131,
+  "verified": 132,
   "unverified": 114,
   "watch": {
    "count": 8,

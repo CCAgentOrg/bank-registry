@@ -660,6 +660,43 @@
     }
    ],
    "notes": "Daily sweep: added TJSB Sahakari Bank attempted cyber attack (bank website notice + direct press fetch); updated ICICI iMobile outage with 1 Jan 2027 full-restoration confirmation; ICICI watch item resolved and removed. TNGB, RSCB and other watch items checked with no new published evidence."
+  },
+  {
+   "run_at": "2027-01-02T10:31:20+00:00",
+   "as_of": "2027-01-02",
+   "batch_sha256": "b58e6f059a8fa25930e637dce144d535bf57b3e7f33bc1cdb572ca35cfe3b851",
+   "added": [
+    {
+     "id": "suryoday-sfb-internet-banking-suspension-2027-01-02",
+     "date": "2027-01-02",
+     "status": "bank-confirmed",
+     "level": "L4",
+     "banks": [
+      "suryoday-small-finance-bank-limited"
+     ],
+     "apexes": [
+      "suryoday.bank.in"
+     ],
+     "title": "Suryoday Small Finance Bank suspends internet banking after detecting a cyber security incident; no financial impact reported",
+     "page": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f91eb2e4-0e22-4f35-831f-01bdc53dedb5.pdf"
+    }
+   ],
+   "updated": [],
+   "dropped": [
+    {
+     "title": "ICICI बैंक की डिजिटल सर्विस डाउन, साइबर अटैक का शक (Dainik Bhaskar)",
+     "reason": "Same 31 Dec 2026 iMobile/internet-banking outage already filed as icici-imobile-outage-2026-12-31 (under-verification, L4, updated 2027-01-02 with the 1 Jan restoration); the item carries no new published evidence or new development, only recycled outage coverage and the customer-reported DDoS error screen."
+    },
+    {
+     "title": "Chinese link found in Bank of Maharashtra cyber fraud (Inshorts/Moneycontrol)",
+     "reason": "Already covered: the Rs 92.54 crore heist and the 1 Jan 2027 police allegation of Telegram contact with Chinese nationals, USDT and hawala conversion are already in entry bom-disclosure-2026-12-19, which cites The Hindu's 1 Jan report on the same development; no further new evidence in this item."
+    },
+    {
+     "title": "Cyber fraud refund guide: Who qualifies under RBI's 2027 banking rules (Business Standard)",
+     "reason": "Explainer on RBI refund rules, not a bank outage or cyber incident; no bank-specific event."
+    }
+   ],
+   "notes": "Intraday outage watch 1030 UTC (jarvislabs/deepseek-v4.1-flash-1214). Sweep 2027-01-02 10:30 UTC: 3 bank-matched leads + 1 unmatched checked. Filed one new entry — Suryoday SFB's own Regulation 30 exchange filing (BSE, fetched 200) confirms a cyber security incident and precautionary suspension of internet banking. Bank of Maharashtra item is a repackaging of the Rs 92.54 crore heist probe already fully covered by existing entry bom-disclosure-2026-12-19 (up to the 1 Jan Chinese-link development, already cited). ICICI item is a re-run of 31 Dec outage coverage; existing entry icici-imobile-outage-2026-12-31 already records the 1 Jan restoration. Unmatched RBI-refund-guide explainer is not a bank incident."
   }
  ]
 }
