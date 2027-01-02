@@ -79187,6 +79187,198 @@
     "verifier-b": "8a13e67dee993d7b5b89e3eb408018f309f8a3913804ede27bbbd8009c7a536b",
     "review": "0463b9392c04dcf57fb385f2419dc1c0b60e8a7289879c91894e93774b04eb20"
    }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://dicgc.org.in/insured-banks and found the distinct entry 'Junagadh Commercial Co-Op. Bank Ltd,Junagadh,Gujarat' (adjacent to, and separate from, other Junagadh entries); jcom.bank.in/about-us.php states 'The Junagadh Commercial Co-Op Bank Ltd. is registered with DICGC.' Both verifiers confirm with identity_ok true. Identity anchored on packet apex jcom.bank.in plus matching name and Junagadh, Gujarat location.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jcom.bank.in/about-us.php reads 'Established in 1971'; the same page's Bank Details show 'Registration No : 8221, 18/02/1971' and 'RBI License No : GJ.521.P, 30/09/1971', all consistent with 1971. Year-only is valid per schema. Both verifiers confirm the same value.",
+   "value": "1971",
+   "requested_value": "1971",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jcom.bank.in/about-us.php shows 'Administrative Office CHANDRAKANT MALAVIYA SMRUTI BHAVAN, CHOKSHI BAZAR,JUNAGADH, Junagadh, Gujarat 362001' (repeated in the site footer on the Board page too). Both verifiers confirm. The policy PDF is compressed and not text-extractable in my run, but the bank's own page alone supports city and state.",
+   "value": "Junagadh, Gujarat",
+   "requested_value": "Junagadh, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jcom.bank.in/about-us.php renders the entity as 'The Junagadh Commercial Co-Op. Bank Ltd.' throughout (abbreviated form of the same name) and the site footer as 'The Junagadh Commercial Co-Opratetive Bank LTD'; Scout and Verifier A report the exact 'Co-Operative' spelling on page 1 of the bank's own policy PDF. The name matches packet alias 'THE JUNAGADH COMMERCIAL CO OPERATIVE BANK LIMITED' and is tied to bank_id by apex jcom.bank.in, Junagadh address and registration no 8221. Both verifiers confirm.",
+   "value": "The Junagadh Commercial Co-Operative Bank Ltd.",
+   "requested_value": "The Junagadh Commercial Co-Operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jcom.bank.in/boardofdirector.php lists 'Ashishbhai Jyotishbhai Mankad Managing director' among the current office-holders (Chairman Sagarbhai Kotecha, Vice Chairman Sujalbhai Doshi, then the MD). Office-holder only, within the no-personal-data rule. Both verifiers confirm the same value on the same live page.",
+   "value": "Ashishbhai Jyotishbhai Mankad",
+   "requested_value": "Ashishbhai Jyotishbhai Mankad",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jcom.bank.in/about-us.php describes 'The Junagadh Commercial Co-Op. Bank Ltd. is the largest Co-operative Bank in the Junagadh District' and 'a pioneer in the urban co-operative banking sector in Saurashtra region'; packet category is ucb-o and the bank carries a state co-operative registration number (8221). Enum value 'cooperative' is supported; both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No fetched source ties this bank to the Gujarat Registrar of Co-operative Societies. I fetched https://demorcs.gipl.in/ myself: it is only the departmental homepage (society/office login, generic services) with no society lookup, and it neither names this bank nor its registration number. The bank's own About Us page gives 'Registration No : 8221, 18/02/1971' without naming a registrar or a co-operative societies Act (contrast the accepted precedent for Vasai Vikas, whose own page names the Maharashtra Co-op Societies Act). Verifier A abstained for exactly this reason (value is inference from the Gujarat address, not page support); Verifier B confirmed only by that same inference. The value is plausible but unsupported by an inspected source, so held for human/fresh research rather than accepted on inference.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
+  },
+  {
+   "at": "2027-01-02T17:17:52.306020+00:00",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://jcom.bank.in/about-us.php Bank Details block reads 'Registration No : 8221, 18/02/1971'; the same block appears on the Board of Directors page I also fetched. Both verifiers confirm the identical value from the same source.",
+   "value": "8221",
+   "requested_value": "8221",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c73d1198",
+    "verifier_a": "verifiera-bd6ddc52",
+    "verifier_b": "verifierb-c9c8fec1",
+    "reviewer": "review-51f2dc7c"
+   },
+   "bundle": "2027-01-02-170722-batch",
+   "bundle_hashes": {
+    "scout": "22e87316a8eddf2023e68229230c3ea41841f0c78a0ad9b1aba034da2b595185",
+    "verifier-a": "7ffaf9b14606a5a2fcfca1e824600d3e57bebab81eaa6e5dbc23e82d07d1d4e7",
+    "verifier-b": "62f4747d0a9988d27b6f48823d992063c7b7965f8897205e614acd77f47b7bf4",
+    "review": "a64ff27e3943d52b67aef51488c9349c8c2d872f34cf67266835a65a5a6b6301"
+   }
   }
  ]
 }
