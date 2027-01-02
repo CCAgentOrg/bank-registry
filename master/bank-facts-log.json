@@ -73183,6 +73183,198 @@
     "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
     "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
    }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://dicgc.org.in/insured-banks myself on 2027-01-02: list headed 'updated as on December 21, 2026' carries '<li>Guwahati Co-Operative Urban Bank Ltd,Guwahati,Assam</li>' (only Gauhati/Guwahati co-operative urban bank on the list; spelling variant of the bank's own 'Gauhati'). Both verifiers confirm; identity tied via name, guahatiurban.in site and Assam location.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Inspected the bank's own pages: homepage (https://gauhatiurban.in/index) states 'The Gauhati Cooperative Urban Bank Ltd was established in 1965.' and the history page states the inaugural meeting on 16/02/1965 with registration dt.01/05/1965 and 'functioning non-stop since 1965'. Both verifiers confirm the year-only value.",
+   "value": "1965",
+   "requested_value": "1965",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Verifier A confirms and Verifier B only abstained (abstain is not disagreement) because the contact-us page rendered only its breadcrumb for it. I reproduced that rendering limit, but independently inspected the DICGC insured-banks list, which records the bank as 'Guwahati Co-Operative Urban Bank Ltd,Guwahati,Assam', and the bank's history page confirming its base and area of operation in Gauhati Town, Assam. Value city+state is supported by the primary register; the unverified part was only the street address in the Scout's quote, which is not part of the value.",
+   "value": "Guwahati, Assam",
+   "requested_value": "Guwahati, Assam",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank's own history page (fetched 2027-01-02) reads 'to earn glamour of the banks name as The Gauhati Cooperative Urban Bank Ltd.' and the homepage repeats the same legal form; page author metadata uses the hyphenated variant 'The Gauhati Co-operative Urban Bank Ltd'. Both verifiers confirm the same value; DICGC's 'Guwahati Co-Operative Urban Bank Ltd' is an orthographic variant of the same entity.",
+   "value": "The Gauhati Cooperative Urban Bank Ltd",
+   "requested_value": "The Gauhati Cooperative Urban Bank Ltd",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched https://gauhatiurban.in/index_page_people directly: under the 'Managing Director' heading the page lists 'Mrs. Bashabi Mahanta' (Chairman: Mr. Pranab Kr. Goswami). Both verifiers confirm from the same official page. Sole official-website source, but it is the bank's own current board page and no contradictory office-holder appears on it.",
+   "value": "Bashabi Mahanta",
+   "requested_value": "Bashabi Mahanta",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "History page (inspected) states the bank was 'duly registered by the Registrar of cooperative Societies, Assam as per the Assam Cooperative Societies Act,1949'; DICGC lists it in the urban co-operative banks list. Enum 'cooperative' matches; both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "History page (inspected) names 'the Registrar of cooperative Societies, Assam' as the registering authority under the Assam Cooperative Societies Act, 1949. Scout's normalised capitalisation is the same authority; both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Assam",
+   "requested_value": "Registrar of Co-operative Societies, Assam",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
+  },
+  {
+   "at": "2027-01-02T03:19:00.920004+00:00",
+   "bank_id": "gauhati-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "History page (inspected) states 'registered ... under regtn.No G-11/64-65 dt.01/05/1965.' Both verifiers confirm the same number. The Scout's annual-report variant ('Regd. No. G. 11 of 1964-65') was not relied on.",
+   "value": "G-11/64-65",
+   "requested_value": "G-11/64-65",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-0f410361",
+    "verifier_a": "verifiera-228a0b00",
+    "verifier_b": "verifierb-c59d5f65",
+    "reviewer": "review-5db608b4"
+   },
+   "bundle": "2027-01-02-030723-batch",
+   "bundle_hashes": {
+    "scout": "1968484714c11e15dbbf5c70f14def941e2172dbc1a303fa6429435ae7c94548",
+    "verifier-a": "4191f026d9d6bc2379a61f9606e9bbdaa641d4d4929079ae8fd5e5fb8d880c20",
+    "verifier-b": "9771dc83f04a7879556e4dae4eaa011880491d5b2d4bbdb8efb137d9ecf82c5e",
+    "review": "db10f0e159e4e75f258a2660bebdbb16c7d1bb359f6b831dc15245a9cb4a1d98"
+   }
   }
  ]
 }
