@@ -72439,6 +72439,174 @@
     "verifier-b": "8668d7874d1a44963bd87bda613d126e5f5d772c186cb82192aa3c2b7f163776",
     "review": "feef7cb4c896c0fdc95b20a3f6ba6546d9a0f58fbb6e97a7fa321862164a25cf"
    }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page states 'This List has been updated as on December 21, 2026' and the List of Insured Banks (F section, between Fatehpur District Co-Operative Bank Ltd. and Federal Bank Ltd.) carries 'Fazilka Central Co-Op Bank Ltd' — the packet alias. Both verifiers confirm the same boolean.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "My fetch of the bank's official site (apex fazilkaccb.bank.in) /about/ reads 'The Fazilka Central Cooperative Bank Ltd. Fazilka was established on 12.03.1915' (= 1915-03-12), and the National Cooperative Database DCCB register row 105 records date of registration '12 Mar 1915'. Both verifiers confirm the same value; identity tied by apex host and registered name.",
+   "value": "1915-03-12",
+   "requested_value": "1915-03-12",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official site /about/ states 'Abohar is a city in Fazilka where Head office of THE FAZILKA CENTRAL COOPERATIVE BANK LTD. is situated'; the fetched NCD DCCB row gives PUNJAB / FAZILKA / address 'OPP. NEW GRAIN MARKET, FAZILKA ROAD ABOHAR'. Both verifiers confirm. Abohar is in Fazilka district, Punjab, so 'Abohar, Punjab' matches both sources.",
+   "value": "Abohar, Punjab",
+   "requested_value": "Abohar, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched NCD DCCB register row 105 verbatim: 'The Fazilka Central Co-operative Bank Ltd., Abohar PUNJAB FAZILKA 12 Mar 1915 OPP. NEW GRAIN MARKET, FAZILKA ROAD ABOHAR'. The bank's own site spells it 'Central Cooperative' (no hyphen) and DICGC 'Co-Op'; the claimed registered form matches the register exactly. Both verifiers confirm.",
+   "value": "The Fazilka Central Co-operative Bank Ltd.",
+   "requested_value": "The Fazilka Central Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched the bank's official /organisation/ page: KEY PERSONNEL table row 2 reads 'Sh. Jaspal Singh Jassi Managing Director' (row 1 Chairman 'Vacant'). Office-holder only, in line with the no-personal-data rule. Both verifiers confirm; the page is undated but is the current official personnel page.",
+   "value": "Jaspal Singh Jassi",
+   "requested_value": "Jaspal Singh Jassi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Fetched NCD 'DISTRICT CENTRAL COOPERATIVE BANKS' register (ser. 105, Punjab) and the DICGC Insured Banks list entry 'Fazilka Central Co-Op Bank Ltd'; the entity is a district central co-operative bank, which is cooperatively owned — the schema enum 'cooperative'. Both verifiers confirm the same enum value.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
+  },
+  {
+   "at": "2027-01-02T02:21:02.849826+00:00",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "hold",
+   "basis": "",
+   "reason": "No source inspected states the registering authority. My fetch of the NCD DCCB register row shows only state PUNJAB, district FAZILKA and date of registration 12 Mar 1915; the portal footer says 'Contents are published by the respective states/UTs RCS offices' and nothing on the page names a Registrar of Co-operative Societies for this bank (no 'Registrar' string anywhere on the fetched page). The value is an inference from the state field, not a quoted fact; Verifier B abstained for the same reason, Verifier A confirmed while itself noting 'No fetched page names the registrar in words', and the direct Punjab RCS portal was unreachable in both the Scout's and verifiers' runs. Held for a fresh bundle with a Punjab RCS / state registration record that names the authority.",
+   "value": null,
+   "requested_value": "Registrar of Co-operative Societies, Punjab",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-66df3bdb",
+    "verifier_a": "verifiera-d58ebc1f",
+    "verifier_b": "verifierb-bb22f33f",
+    "reviewer": "review-5bab73b6"
+   },
+   "bundle": "2027-01-02-020526-batch",
+   "bundle_hashes": {
+    "scout": "5adc05e0dabc81280aaa364ee0416c638863566c007569a5e2945e451fc77b06",
+    "verifier-a": "9c4f99ee370103cd41a3c4e74ac8dbc3d1bae83316ab27b82d4461b9fef6bba2",
+    "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
+    "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
+   }
   }
  ]
 }
