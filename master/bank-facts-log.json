@@ -71715,6 +71715,198 @@
     "verifier-b": "761510454881fef275b0a32acf846a99049a9c55b70bf09b102ca1954ccdfb38",
     "review": "170db57f383ae97570d4a879a3a2b3fe482f86452a987944242cbd4a5b40671e"
    }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC 'List of Insured Banks' (updated 2026-12-21) fetched directly in this run; entry 'Dahod Mercantile Co-Operative Bank Ltd,Panchamahals,Gujarat' appears in the insured-banks list, distinct from Dahod Urban Co-Operative Bank. Both verifiers confirm; identity tied by name and Gujarat district.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI 335800WRUB1XEHJWF509 fetched directly: legalName matches, address Dahod 389151, creationDate 1947-05-04T18:30:00Z (00:00 IST 5 May 1947), matching the official-site 'Registration No. - 9536 – 05/05/1947' seen in live web retrieval. Both verifiers confirm.",
+   "value": "1947-05-05",
+   "requested_value": "1947-05-05",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF legal/headquarters address fetched directly: 'POST BOX NO 58 MULLAJI BAZAR', city DAHOD, region IN-GJ, country IN, PIN 389151; consistent with the RBI non-scheduled UCB list row and DICGC Panchamahals, Gujarat. Both verifiers confirm.",
+   "value": "Dahod, Gujarat",
+   "requested_value": "Dahod, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI record fetched directly: legalName exactly 'THE DAHOD MERCANTILE CO-OPERATIVE BANK LTD.', entity ACTIVE in Dahod, IN-GJ; matches packet alias and apex dmcb.bank.in. Both verifiers confirm.",
+   "value": "THE DAHOD MERCANTILE CO-OPERATIVE BANK LTD.",
+   "requested_value": "THE DAHOD MERCANTILE CO-OPERATIVE BANK LTD.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "hold",
+   "basis": "",
+   "reason": "Sole source is a single regional-language press item (Panchmahal Samachar, 2026-04-25) that mentions Murtuzabhai Shayar as Managing Director only incidentally in a political-defection report; the article quote was verified by direct fetch, but there is no bank, RBI or registry confirmation of the office-holder and the bank's own site was unreachable. Verifier B abstained on currency of a current office; press-only currency for a required current MD/CEO needs human attention.",
+   "value": null,
+   "requested_value": "Murtuzabhai Shayar",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The bank is a co-operative bank by legal name, GLEIF entity record, DICGC insured listing and RBI non-scheduled urban co-operative bank list (packet category ucb-o); GLEIF shows no corporate parent. Both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Bank is a Gujarat urban co-operative bank (GLEIF region IN-GJ; DICGC Panchamahals, Gujarat; RBI Ahmedabad RO with Dahod address), and the Gujarat Co-operative Societies Act 1961 s.3 vests registration in the State Registrar of Co-operative Societies. No bank-specific RCS record was fetched (1947 registration predates Gujarat state), but the statutory basis and Gujarat domicile support the value; both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Gujarat",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
+  },
+  {
+   "at": "2027-01-02T00:17:17.650400+00:00",
+   "bank_id": "dahod-mercantile-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Official bank homepage text 'Registration No. - 9536 – 05/05/1947' was retrieved live via web search in this run (direct fetch of dmcb.bank.in timed out here and for Verifier A; no Wayback copy); the quoted registration date independently matches GLEIF creationDate, and the quoted address/phone match the bank's GLEIF/DICGC record. Verifier B confirmed the same quote. Noted limitation: the homepage could not be fetched directly.",
+   "value": "9536",
+   "requested_value": "9536",
+   "confirmations": 2,
+   "runs": {
+    "scout": "scout-961a0315",
+    "verifier_a": "verifiera-ad1ec7dd",
+    "verifier_b": "verifierb-b4a4b648",
+    "reviewer": "review-319b873b"
+   },
+   "bundle": "2027-01-02-000110-batch",
+   "bundle_hashes": {
+    "scout": "5b861ca770943e1c6cebe25dc323a4e1dbd55f3158d9cacca4d5c1888239f01c",
+    "verifier-a": "6fb2dd9c6746355b2b9cf8214adcc7a551e9992d2a0ae93d30f07149fd7a5ac9",
+    "verifier-b": "623924e5e0fcf05b40f9f6e0d04e333a7320beed82e457d715936b9787739b6c",
+    "review": "1c5c354e60ed13b768f85286e586e89e0a5d76f2a327dce71cf161b8de8c6dca"
+   }
   }
  ]
 }
