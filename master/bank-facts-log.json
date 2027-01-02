@@ -72607,6 +72607,198 @@
     "verifier-b": "3fd39a3e988f696386f7af0b852a5805c7b9aea6993f5b3dec35a22ee7ebc762",
     "review": "a354ec6749adebb769d1c7d8ff8e4adaf77eea8612cc6af37d1a2856de354278"
    }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched DICGC's List of Insured Banks page and saw the exact entry 'Gadhinglaj Urban Co-Operative Bank Ltd.,,Gadhinglaj,Maharashtra' under letter G. Identity ties to Gadhinglaj, Maharashtra and the packet's aliases.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I decompressed the bank's 2020-21 annual report PDF and confirmed the masthead line 'a{O.Z§.18335 {X.13/11/1950' (society registration no. 18335 dated 13/11/1950), with the 71st AGM for FY 2020-21 corroborating 1950. Registration date used as establishment/incorporation date for a co-operative society.",
+   "value": "1950-11-13",
+   "requested_value": "1950-11-13",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched gadurban.in/location.html, which lists 'Head Office' at 'Ajara Sankeshwar Road. Gadhinglaj', and the 2020-21 annual report gives the head office at Gadhinglaj-416 502, Dist. Kolhapur (Maharashtra).",
+   "value": "Gadhinglaj, Maharashtra",
+   "requested_value": "Gadhinglaj, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched the bank's official site, which renders 'The Gadhinglaj Urban Co-Operative Bank Ltd.', and DICGC lists 'Gadhinglaj Urban Co-Operative Bank Ltd.,,Gadhinglaj,Maharashtra'. Capitalisation variants only; Scout's value is the RBI-style rendering.",
+   "value": "The Gadhinglaj Urban Co-operative Bank Ltd.",
+   "requested_value": "The Gadhinglaj Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched gadurban.in/board-directors.html, which lists 'Mr.Sunil S.Hatti' with designation 'General Manager Incharge', the highest executive office shown (no separate MD/CEO). The 2020-21 annual report notice is signed by Sunil S. Hatti as General Manager Incharge, and Maharashtra Sahakarayukta model bye-laws define the CEO as the highest executive authority however designated.",
+   "value": "Sunil S. Hatti",
+   "requested_value": "Sunil S. Hatti",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I fetched gadurban.in/about.html, which states compliance with the Banking Regulation Act, 1949 and Maharashtra Co-operative Societies Act, 1960, and DICGC lists the bank as a Co-Operative Bank. No government, foreign or joint ownership indication.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; the bank's own About page places it under the Maharashtra Co-operative Societies Act, 1960, and its 2020-21 annual report carries a Maharashtra society registration number; Sahakarayukta's model bye-laws define the Registrar of Co-operative Societies appointed under the MCS Act, 1960 as the registering authority.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
+  },
+  {
+   "at": "2027-01-02T02:26:29.629206+00:00",
+   "bank_id": "gadhinglaj-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed; I decompressed the 2020-21 annual report PDF and verified the masthead registration particulars: 'a{O.Z§.18335' (registration no. 18335) dated 13/11/1950 alongside RBI licence UBD/MH.704. Value records the society registration number only.",
+   "value": "18335",
+   "requested_value": "18335",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-a3bd9abc",
+    "verifier_a": "verifiera-f0c0b6d2",
+    "verifier_b": "verifierb-b593a456",
+    "reviewer": "review-374f921a"
+   },
+   "bundle": "2027-01-02-021746-batch",
+   "bundle_hashes": {
+    "scout": "59ebd6283fb6b4f71a47d9df0d45fd634de633862ab4740f0307b5a874a962ab",
+    "verifier-a": "a3a44b7eda44a8174d2768d7a090d3fc030aa7af5dfaf460ebc181d112a007ce",
+    "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
+    "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
+   }
   }
  ]
 }
