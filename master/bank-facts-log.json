@@ -79571,6 +79571,150 @@
     "verifier-b": "d0920eef866602e96b5b5f0ea8774cd9ae4c301221719f23a1d84541df5f5a00",
     "review": "c0cc0e52418213efd7aa2151eff21e79cc0f8514aa9fe44206dca9163bcadb8e"
    }
+  },
+  {
+   "at": "2027-01-02T17:19:53.830945+00:00",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://www.dicgc.org.in/insured-banks, which lists 'Kamla Co-Opertive Bank Ltd.,,Solapur,Maharashtra' (spelling variant, same city/state as the bank's registered office), and https://kamalabank.bank.in/index.php/page/about-bank, which states 'Kamala Co-operative Bank Ltd. is registered with DICGC'. Identity tied to the packet apex kamalabank.bank.in and IFSC prefix KAMX.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-57c6ebcf",
+    "verifier_a": "verifiera-e730e55a",
+    "verifier_b": "verifierb-f5402a0f",
+    "reviewer": "review-24e92135"
+   },
+   "bundle": "2027-01-02-171758-batch",
+   "bundle_hashes": {
+    "scout": "105ca056f59738f77dcb9a4d62e7c130b5b89fb7e4c2d17df5f272e9715c25c5",
+    "verifier-a": "92454750e82e88e56a11e38f50e1e1ed8d152a7aadf2fc06639178e612878c29",
+    "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
+    "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
+   }
+  },
+  {
+   "at": "2027-01-02T17:19:53.830945+00:00",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://kamalabank.bank.in/index.php/page/about-bank plainly reads 'Kamala Co-operative bank was registered on 09th July 1997 under the license no S.U.R./B.N.K/(O)/127, year 1997-98'; the later RBI licence date 02 Dec 1997 is distinct and not used.",
+   "value": "1997-07-09",
+   "requested_value": "1997-07-09",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-57c6ebcf",
+    "verifier_a": "verifiera-e730e55a",
+    "verifier_b": "verifierb-f5402a0f",
+    "reviewer": "review-24e92135"
+   },
+   "bundle": "2027-01-02-171758-batch",
+   "bundle_hashes": {
+    "scout": "105ca056f59738f77dcb9a4d62e7c130b5b89fb7e4c2d17df5f272e9715c25c5",
+    "verifier-a": "92454750e82e88e56a11e38f50e1e1ed8d152a7aadf2fc06639178e612878c29",
+    "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
+    "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
+   }
+  },
+  {
+   "at": "2027-01-02T17:19:53.830945+00:00",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched https://kamalabank.bank.in/index.php/contact-us gives the registered office at '14/30, Katare Complex, Raviwar Peth, Gandhi Nagar, Akkalkot Road, Solapur-413006 Maharashtra, India'; About page states jurisdiction covers Solapur district.",
+   "value": "Solapur, Maharashtra",
+   "requested_value": "Solapur, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-57c6ebcf",
+    "verifier_a": "verifiera-e730e55a",
+    "verifier_b": "verifierb-f5402a0f",
+    "reviewer": "review-24e92135"
+   },
+   "bundle": "2027-01-02-171758-batch",
+   "bundle_hashes": {
+    "scout": "105ca056f59738f77dcb9a4d62e7c130b5b89fb7e4c2d17df5f272e9715c25c5",
+    "verifier-a": "92454750e82e88e56a11e38f50e1e1ed8d152a7aadf2fc06639178e612878c29",
+    "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
+    "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
+   }
+  },
+  {
+   "at": "2027-01-02T17:19:53.830945+00:00",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched About page titled 'About Kamala Co-operative Bank Ltd. Solapur' and its DICGC notice 'Kamala Co-operative Bank Ltd. is registered with DICGC'; matches packet alias KAMALA CO OPERATIVE BANK LTD SOLAPUR.",
+   "value": "Kamala Co-operative Bank Ltd.",
+   "requested_value": "Kamala Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-57c6ebcf",
+    "verifier_a": "verifiera-e730e55a",
+    "verifier_b": "verifierb-f5402a0f",
+    "reviewer": "review-24e92135"
+   },
+   "bundle": "2027-01-02-171758-batch",
+   "bundle_hashes": {
+    "scout": "105ca056f59738f77dcb9a4d62e7c130b5b89fb7e4c2d17df5f272e9715c25c5",
+    "verifier-a": "92454750e82e88e56a11e38f50e1e1ed8d152a7aadf2fc06639178e612878c29",
+    "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
+    "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
+   }
+  },
+  {
+   "at": "2027-01-02T17:19:53.830945+00:00",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched About page shows co-operative society registration (license S.U.R./B.N.K/(O)/127); packet category is ucb-o (urban co-operative bank), so enum value 'cooperative' is supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-57c6ebcf",
+    "verifier_a": "verifiera-e730e55a",
+    "verifier_b": "verifierb-f5402a0f",
+    "reviewer": "review-24e92135"
+   },
+   "bundle": "2027-01-02-171758-batch",
+   "bundle_hashes": {
+    "scout": "105ca056f59738f77dcb9a4d62e7c130b5b89fb7e4c2d17df5f272e9715c25c5",
+    "verifier-a": "92454750e82e88e56a11e38f50e1e1ed8d152a7aadf2fc06639178e612878c29",
+    "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
+    "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
+   }
+  },
+  {
+   "at": "2027-01-02T17:19:53.830945+00:00",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. Fetched About page verbatim: 'registered on 09th July 1997 under the license no S.U.R./B.N.K/(O)/127, year 1997-98', distinct from the RBI licence U.B.D/Maharashtra/1515 P; the 1997-98 state registration licence is the co-operative registration number.",
+   "value": "S.U.R./B.N.K/(O)/127",
+   "requested_value": "S.U.R./B.N.K/(O)/127",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-57c6ebcf",
+    "verifier_a": "verifiera-e730e55a",
+    "verifier_b": "verifierb-f5402a0f",
+    "reviewer": "review-24e92135"
+   },
+   "bundle": "2027-01-02-171758-batch",
+   "bundle_hashes": {
+    "scout": "105ca056f59738f77dcb9a4d62e7c130b5b89fb7e4c2d17df5f272e9715c25c5",
+    "verifier-a": "92454750e82e88e56a11e38f50e1e1ed8d152a7aadf2fc06639178e612878c29",
+    "verifier-b": "87ed39a9f36c364ebdb0abf1bb143a5c366c941353d8400801311d6302f12bb8",
+    "review": "aa74a5766584a801111e0e52842882b26e5a36f65b35df5498dbef57dda0b1ab"
+   }
   }
  ]
 }
