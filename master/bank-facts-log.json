@@ -80325,6 +80325,174 @@
     "verifier-b": "307a7053e6512622d17bcca81390b76cd5c5bd21fe821c59af625c0868734717",
     "review": "4998e934c70a2db5203a0a1da74d4e35e4ec966d7b661c089731ff9be491f1a6"
    }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "DICGC official 'List of Insured Banks' page fetched in this review (updated as on December 21, 2026) contains the entry 'Kapurthala Central Co-Op Bank Ltd', matching the packet alias 'THE KAPURTHALA CENTRAL COOP BANK LTD'; the nearby 'Punjab Gramin Bank Kapurthala' is a different entity. Both verifiers confirm the same value with identity_ok.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The 2022-09-27 Internet Archive snapshot of the bank's official site coopbankkpt.com, fetched in this review, states 'The Kapurthala Central Cooperative Bank Limited: Kapurthala was registered on 16 July 1920.' Both verifiers confirm the year. GLEIF's creationDate (1930-03-31) is registry metadata for an LEI issued in 2021 and does not outweigh the bank's own stated registration date; the day is contested across secondary lists, so the year-only value is correct.",
+   "value": "1920",
+   "requested_value": "1920",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF LEI 3358008D7IP2LHCFWY63 fetched in this review gives legalName 'THE KAPURTHALA CENTRAL CO-OPERATIVE BANK LIMITED' with the same Kanjli Road, Kapurthala address, and the Punjab and Haryana High Court judgment (CWP 176 of 2021, Indian Kanoon) names 'The Kapurthala Central Co-operative Bank Limited' as petitioner. Both verifiers confirm.",
+   "value": "The Kapurthala Central Co-operative Bank Limited",
+   "requested_value": "The Kapurthala Central Co-operative Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "GLEIF headquarters/legal address fetched in this review is KANJLI ROAD NEAR MODEL TOWN, KAPURTHALA, IN-PB 144601, and the archived official site contact block reads 'P.O. Box 24, Kanjli Road, Kapurthala (Punjab)'. Both verifiers confirm.",
+   "value": "Kapurthala, Punjab",
+   "requested_value": "Kapurthala, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Archived official site describes 'one of the first Cooperative Banks in Punjab to whom Reserve Bank of India has issued banking license in 1981 under B.R. Act-1949', and the High Court judgment concerns the Registrar, Co-operative Societies, Punjab's amalgamation order for District Central Co-operative Banks with PSCB, this bank being a petitioner. Enum value 'cooperative' is correct; both verifiers confirm.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Ajit Jalandhar report of 26-09-2026 on the bank's 2025-26 AGM, fetched in this review, states twice 'ਬੈਂਕ ਦੇ ਪ੍ਰਬੰਧਕ ਨਿਰਦੇਸ਼ਕ ਹਰਜਿੰਦਰ ਸਿੰਘ ਸੰਧੂ' (the bank's Managing Director Harjinder Singh Sandhu); Babushahi (25-07-2025) says 'Managing Director at Kapurthala S. Harjinder Singh Sandhu', and distinguishes the similarly named S. Harjit Singh Sandhu, MD of Punjab State Cooperative Bank Ltd. Current within the 365-day TTL; both verifiers confirm. Press-only because the bank's live site returned 403 during the bundle.",
+   "value": "Harjinder Singh Sandhu",
+   "requested_value": "Harjinder Singh Sandhu",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
+  },
+  {
+   "at": "2027-01-02T18:14:47.533527+00:00",
+   "bank_id": "kapurthala-central-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "The Punjab and Haryana High Court judgment fetched in this review records 'the order (29.12.2020) of the Registrar, Co-operative Societies, Punjab, (for short 'RCS')' on the proposed amalgamation of DCCBs with PSCB, with this bank as a petitioner; the bank's own archived site notice directs objections 'to the office of Registrar Cooperative Societies, Punjab, Chandigarh'. Both verifiers confirm.",
+   "value": "Registrar of Co-operative Societies, Punjab",
+   "requested_value": "Registrar of Co-operative Societies, Punjab",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-c2d2de23",
+    "verifier_a": "verifiera-e335ef9d",
+    "verifier_b": "verifierb-dca242c1",
+    "reviewer": "review-349c29af"
+   },
+   "bundle": "2027-01-02-180812-batch",
+   "bundle_hashes": {
+    "scout": "72e9223d5e3583d35b531bf9e8a147560a5b18e77c2c25418bc3ab762f4887e5",
+    "verifier-a": "a69eca38f4c082310fc2fab98dee8111dd8eb0e18a00c4f833a9041dc1870ddc",
+    "verifier-b": "6335ee5ccecb185c11649b5c6a1c6b16e8f1a63fa7ff23ea455e5eddcc66ad2f",
+    "review": "355375eb28ee23e786cbc72059206fae6bf055e74305f8c0e3004e3b61bb6ec3"
+   }
   }
  ]
 }
