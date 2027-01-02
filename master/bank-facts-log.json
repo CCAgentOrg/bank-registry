@@ -78241,6 +78241,198 @@
     "verifier-b": "d64ce39f6c7581277d536b7bb4c9b6d3f0a7f1e4cfcd717f2eff55a76d3e66a3",
     "review": "644bbed0eafe74b787f2284dcc429803d5350b952d8e53672de54b80b5a6aa6f"
    }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched https://dicgc.org.in/insured-banks and found 'Jath Urban Co-Operative Bank Ltd.,,Jath,Maharashtra' in the list headed 'This List has been updated as on December 21, 2026'; the bank's own Introduction page states it is registered with DICGC. Identity anchored by apex, name, address and IFSC HDFC0CJATHB.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched introduction page reads 'Established in 1953 , Jath Urban Co-Operative Bank Ltd., Jath is a co-operative bank...'; GLEIF LEI 335800VBN3QXUVTGWZ29 (same legal name, region IN-MH) carries creationDate 1953-01-01. Year-only precision is appropriate; no exact day published.",
+   "value": "1953",
+   "requested_value": "1953",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched contact page gives 'Mangalwar peth Jath,Tal-Jath,Dist-Sangli Pin-416404' with IFSC HDFC0CJATHB; DICGC list gives city Jath, state Maharashtra; GLEIF legal/headquarters address city JATH, region IN-MH, postal 416404.",
+   "value": "Jath, Maharashtra",
+   "requested_value": "Jath, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. The official site's Introduction page uses 'Jath Urban Co-Operative Bank Ltd., Jath' and GLEIF gives legal name 'JATH URBAN CO-OPERATIVE BANK LTD'; case/spacing variants only, matching packet name.",
+   "value": "Jath Urban Co-operative Bank Ltd., Jath",
+   "requested_value": "Jath Urban Co-operative Bank Ltd., Jath",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Fetched https://www.jathurban.bank.in/executive shows 'Team of the Jath Bank Mr. Jagadish S Hiremath CEO'; site footer on contact page reads '© 2027', so the listing is current. Office-holder name only; no appointment order fetched but official-site listing supports it.",
+   "value": "Jagadish S Hiremath",
+   "requested_value": "Jagadish S Hiremath",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. Bank's official page describes it as 'a co-operative bank'; DICGC lists it in the co-operative banks insured list for Maharashtra; GLEIF shows no parent entity and status ACTIVE. No controlling private or government owner found.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the Wayback DICGC Maharashtra co-operative banks table showing the bank with registration no. 43359 under the Maharashtra list, GLEIF region IN-MH, and the Maharashtra Government page confirming the Commissioner for Cooperation and Registrar of Cooperative Societies is the state registrar. Attribution follows from the bank's Maharashtra co-operative registration.",
+   "value": "Registrar of Co-operative Societies, Maharashtra",
+   "requested_value": "Registrar of Co-operative Societies, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
+  },
+  {
+   "at": "2027-01-02T11:13:47.719611+00:00",
+   "bank_id": "jath-urban-co-operative-bank-ltd-jath",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm. I fetched the archived DICGC Maharashtra co-operative banks page and read row '162 MH275 43359 JATH URBAN CO-OPERATIVE BANK LTD., MANGALWAR PETH, TALUKA: JATH, JATH, SANGLI MAHARASHTRA 416404' under columns Sl. No, Bank Code, Registration No.; address and pincode match the bank's contact page and GLEIF. Snapshot dated 2016-08-25; registration numbers are permanent and the bank remains on the current DICGC list.",
+   "value": "43359",
+   "requested_value": "43359",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-e3ae7be0",
+    "verifier_a": "verifiera-f5831804",
+    "verifier_b": "verifierb-07089c2d",
+    "reviewer": "review-a47576b8"
+   },
+   "bundle": "2027-01-02-110819-batch",
+   "bundle_hashes": {
+    "scout": "2ec66d3cb5204faa594215d87ea6b51b4a687db5118f6047bc7545682e018363",
+    "verifier-a": "d23bdf8a88fb52c075a8a39c8a12c4e20ae7e2fbff8fafa8fe53a7b89becb6c6",
+    "verifier-b": "179d756077663b7900ca6194d54806b319e96557a0555389df126c9bb3f387f9",
+    "review": "64e4a6903fef9db118f4b0d3f7014cbc656b3112c23715fa9594aca73b6b962f"
+   }
   }
  ]
 }
