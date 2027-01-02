@@ -78629,6 +78629,198 @@
     "verifier-b": "51314ef08ff4e4d462b39bbf3d48a6c2deb06754b924d663f877061723bdd140",
     "review": "3675c987534ffb8f96ef89f55b18ee3f46abca6b9a61445f2445e0833f1d017e"
    }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. I fetched https://www.jcubl.bank.in/en/about-us/ myself (the apex jcubl.bank.in serves the site under www); the history text gives the registered title as 'JOWAI CO-OPERATIVE URBAN BANK LTD' and the page/site header uses 'Jowai Co-operative Urban Bank Limited'. Matches the Scout value exactly; packet apex and name agree.",
+   "value": "Jowai Co-operative Urban Bank Ltd.",
+   "requested_value": "Jowai Co-operative Urban Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. My fetch of the About Us page shows the footer address 'Head Office, Ladthadlaboh, Jowai, West Jaintia Hills, Meghalaya, 793150' and the history line 'The Bank moved into its present Head Office located at Ladthadlaboh, Jowai'. City+state Jowai, Meghalaya is directly supported.",
+   "value": "Jowai, Meghalaya",
+   "requested_value": "Jowai, Meghalaya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. My fetch shows the page sentence 'Established in 1976, Jowai Co-operative Urban Bank Limited is one of the leading Co-operative Banks in Meghalaya', and the history dates registration to 26 February 1976 (banking business commenced 1977). Year-only shape matches the date_year schema.",
+   "value": "1976",
+   "requested_value": "1976",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. Fetched About Us text: 'The Bank was registered in the Office of the Assistant Registrar of Co-operative Societies Jaintia Hills, Jowai as a Co-operative Society with limited liabilities', organised under the Meghalaya Co-operative Societies Act; packet category is ucb-o. Enum value 'cooperative' supported.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. My fetch of the current About Us page shows the Board of Management table row 'CEO Shri Anxiously H Lytan I/c', with financial highlights to 31.03.2025. Office-holder only, within scope; Scout normalisation to 'Anxiously H. Lytan (I/c)' is faithful.",
+   "value": "Anxiously H. Lytan (I/c)",
+   "requested_value": "Anxiously H. Lytan (I/c)",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. Fetched text: 'The registration for the Bank was sought for in the office of Assistant Registrar of Co-operative Societies Jaintia Hills Jowai' and 'registered in the Office of the Assistant Registrar of Co-operative Societies Jaintia Hills, Jowai', under the Government of Meghalaya's co-operative act; the Meghalaya qualifier is consistent with the fetched page.",
+   "value": "Assistant Registrar of Co-operative Societies, Jaintia Hills, Jowai, Meghalaya",
+   "requested_value": "Assistant Registrar of Co-operative Societies, Jaintia Hills, Jowai, Meghalaya",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. My fetch shows verbatim 'with Registration No. JWI/5 of 1975 – 76 Dated 26th February 1976'; the Scout value is the same number with the en-dash normalised to a hyphen.",
+   "value": "JWI/5 of 1975-76",
+   "requested_value": "JWI/5 of 1975-76",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
+  },
+  {
+   "at": "2027-01-02T17:08:49.511229+00:00",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirm with identity_ok. I fetched https://www.dicgc.org.in/insured-banks directly: the page states 'updated as on December 21, 2026' and the 'List of Insured Banks' contains the entry 'Jowai Co-Op Urban Bank Ltd,Jowai,Meghalaya', matching the packet bank's name and place.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2499f61e",
+    "verifier_a": "verifiera-154d868c",
+    "verifier_b": "verifierb-d4f7c6b3",
+    "reviewer": "review-b6248481"
+   },
+   "bundle": "2027-01-02-170646-batch",
+   "bundle_hashes": {
+    "scout": "a820d03384aa6368d922430f4f86649abdc115e91131287ca12fe674558440d3",
+    "verifier-a": "e1e89972d15a98661d5ad0bb93e04f9395fa5992acdfa8d51fefca1b5122f926",
+    "verifier-b": "97a710f9ec32e6a8eb7492b132a15fd45137a6793d9da181a9b3b0ff5774e7bf",
+    "review": "157f877d7a846e126e3c1bf0b40ab9cf2362acad1cd4efd9f707d7e5a6bca079"
+   }
   }
  ]
 }
