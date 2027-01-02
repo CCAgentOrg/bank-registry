@@ -76531,6 +76531,126 @@
     "verifier-b": "58823a1b7e8243de3c35180db914392f0931ff0d1a2e5199eb3dc85d03647b91",
     "review": "a2ed5f3e7e83398858527fa238354a24981cc563563c3bf14d3107ec09faa44c"
    }
+  },
+  {
+   "at": "2027-01-02T08:28:14.911387+00:00",
+   "bank_id": "jaihind-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched https://www.dicgc.org.in/insured-banks myself: the page carries 'updated as on December 21, 2026' and the entity appears in the active List of Insured Banks between 'Jai Tulaja Bhavani Urban Co-Op Bank Ltd,Beed,Maharashtra' and 'Jain Co-Operative Bank Ltd,Delhi', verbatim 'Jaihind Urban Co-Op. Bank Ltd.,Pune,Maharashtra'. Both verifiers independently confirmed true; no reject or abstain. Namesake Ambarnath Jai-Hind Co-Op Bank (Thane) is a distinct entry and was not used.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-866dc789",
+    "verifier_a": "verifiera-858b6fd9",
+    "verifier_b": "verifierb-95775964",
+    "reviewer": "review-77351973"
+   },
+   "bundle": "2027-01-02-081926-batch",
+   "bundle_hashes": {
+    "scout": "e157fccb4fb97a7b26f3280ade271fdcea90ab93f2ed35b97bff352a3b4840e5",
+    "verifier-a": "b0042a829d2fbfc1842363a83acc7e8dcb04f75915ae927fee6cc7ff40d64f82",
+    "verifier-b": "80d11fb82c42bc6bddbd69cf360b8906334140cc7307bedf2079eddddb952f93",
+    "review": "676c0f7ccacab1e357f196d4cffa6b2f40a9147ca62f7380abc19782d1618d07"
+   }
+  },
+  {
+   "at": "2027-01-02T08:28:14.911387+00:00",
+   "bank_id": "jaihind-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched http://jaihindbank.in/about-us myself and the quote is verbatim: 'जयहिंद अर्बन को ऑप बँक लिमिटेड ची स्थापना १५ ऑगस्ट १९९९ रॊजी झाली.' (15 August 1999). Both verifiers independently confirmed the same value and date. Only the bank's own About page states the date, but no source contradicts it and identity is tied to the Pune/Chinchwad bank.",
+   "value": "1999-08-15",
+   "requested_value": "1999-08-15",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-866dc789",
+    "verifier_a": "verifiera-858b6fd9",
+    "verifier_b": "verifierb-95775964",
+    "reviewer": "review-77351973"
+   },
+   "bundle": "2027-01-02-081926-batch",
+   "bundle_hashes": {
+    "scout": "e157fccb4fb97a7b26f3280ade271fdcea90ab93f2ed35b97bff352a3b4840e5",
+    "verifier-a": "b0042a829d2fbfc1842363a83acc7e8dcb04f75915ae927fee6cc7ff40d64f82",
+    "verifier-b": "80d11fb82c42bc6bddbd69cf360b8906334140cc7307bedf2079eddddb952f93",
+    "review": "676c0f7ccacab1e357f196d4cffa6b2f40a9147ca62f7380abc19782d1618d07"
+   }
+  },
+  {
+   "at": "2027-01-02T08:28:14.911387+00:00",
+   "bank_id": "jaihind-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched http://jaihindbank.in/contact-us myself: 'पहिला मजला, कुणाल मार्केट, चापेकर चौक, चिंचवड, पुणे ४११ ०३३ महाराष्ट्र' (Chinchwad, Pune 411033, Maharashtra), and the DICGC listing renders the same location as 'Pune,Maharashtra'. Both verifiers confirmed; the RBI non-scheduled UCB list (per verifier B) gives an older landmark still in Chinchwadgaon, Pune 411033, Maharashtra. City Pune, state Maharashtra supported.",
+   "value": "Pune, Maharashtra",
+   "requested_value": "Pune, Maharashtra",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-866dc789",
+    "verifier_a": "verifiera-858b6fd9",
+    "verifier_b": "verifierb-95775964",
+    "reviewer": "review-77351973"
+   },
+   "bundle": "2027-01-02-081926-batch",
+   "bundle_hashes": {
+    "scout": "e157fccb4fb97a7b26f3280ade271fdcea90ab93f2ed35b97bff352a3b4840e5",
+    "verifier-a": "b0042a829d2fbfc1842363a83acc7e8dcb04f75915ae927fee6cc7ff40d64f82",
+    "verifier-b": "80d11fb82c42bc6bddbd69cf360b8906334140cc7307bedf2079eddddb952f93",
+    "review": "676c0f7ccacab1e357f196d4cffa6b2f40a9147ca62f7380abc19782d1618d07"
+   }
+  },
+  {
+   "at": "2027-01-02T08:28:14.911387+00:00",
+   "bank_id": "jaihind-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Sources I inspected give the registered name in abbreviated/transliterated form: DICGC prints 'Jaihind Urban Co-Op. Bank Ltd.,Pune,Maharashtra' and the bank's own About page uses 'जयहिंद अर्बन को ऑप बँक लिमिटेड' (Jaihind Urban Co-op Bank Limited). The Scout value is the standard English expansion of the published abbreviation and matches the packet name plus the 'Ltd.' suffix, not a different entity; verifier B records the RBI list spelling 'Jai Hind Urban Co-operative Bank Ltd.' as an orthographic variant (single source page https://www.dicgc.org.in/insured-banks and http://jaihindbank.in/about-us inspected). Both verifiers confirmed.",
+   "value": "Jaihind Urban Co-operative Bank Ltd.",
+   "requested_value": "Jaihind Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-866dc789",
+    "verifier_a": "verifiera-858b6fd9",
+    "verifier_b": "verifierb-95775964",
+    "reviewer": "review-77351973"
+   },
+   "bundle": "2027-01-02-081926-batch",
+   "bundle_hashes": {
+    "scout": "e157fccb4fb97a7b26f3280ade271fdcea90ab93f2ed35b97bff352a3b4840e5",
+    "verifier-a": "b0042a829d2fbfc1842363a83acc7e8dcb04f75915ae927fee6cc7ff40d64f82",
+    "verifier-b": "80d11fb82c42bc6bddbd69cf360b8906334140cc7307bedf2079eddddb952f93",
+    "review": "676c0f7ccacab1e357f196d4cffa6b2f40a9147ca62f7380abc19782d1618d07"
+   }
+  },
+  {
+   "at": "2027-01-02T08:28:14.911387+00:00",
+   "bank_id": "jaihind-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched both the DICGC insured-banks page ('Jaihind Urban Co-Op. Bank Ltd.,Pune,Maharashtra') and the bank site (title 'जयहिंद अर्बन को - ऑप. बँक लि., (वाकड) पिंपरी-चिंचवड'); it is a registered urban co-operative bank, packet category ucb-o, with no government, foreign or joint ownership indicated on any source. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-866dc789",
+    "verifier_a": "verifiera-858b6fd9",
+    "verifier_b": "verifierb-95775964",
+    "reviewer": "review-77351973"
+   },
+   "bundle": "2027-01-02-081926-batch",
+   "bundle_hashes": {
+    "scout": "e157fccb4fb97a7b26f3280ade271fdcea90ab93f2ed35b97bff352a3b4840e5",
+    "verifier-a": "b0042a829d2fbfc1842363a83acc7e8dcb04f75915ae927fee6cc7ff40d64f82",
+    "verifier-b": "80d11fb82c42bc6bddbd69cf360b8906334140cc7307bedf2079eddddb952f93",
+    "review": "676c0f7ccacab1e357f196d4cffa6b2f40a9147ca62f7380abc19782d1618d07"
+   }
   }
  ]
 }
