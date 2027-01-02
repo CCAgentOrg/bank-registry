@@ -72991,6 +72991,198 @@
     "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
     "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
    }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/bank-history (page names the bank 'The Gandhinagar Urban Co-Op. Bank Ltd.' and confirms Reg. No. Se 28573), tgucb.bank.in/contact (IFSC HDFC0CTGUCB, apex anchor) and DICGC's insured-bank list updated 21-12-2026, which spells the name 'The Gandhinagar Urban Co-Operative Bank Ltd,Gandhinagar,Gujarat'. Identity tied by packet apex tgucb.bank.in, IFSC TGUX/HDFC0CTGUCB and registered office. Both verifiers confirm with identity_ok=true.",
+   "value": "The Gandhinagar Urban Co-operative Bank Ltd.",
+   "requested_value": "The Gandhinagar Urban Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/bank-history: 'has been registered under Gujarat Co-operative Societies Act, 1961 on 28-05-1999 and allotted Registration No. Se 28573'; RBI licence 22-09-1999 (Guj 008P). 28-05-1999 is the incorporation/registration date; the Scout's side note about commencing banking on 02-01-2000 is not on the fetched page but is not the claimed value. Both verifiers confirm with identity_ok=true.",
+   "value": "1999-05-28",
+   "requested_value": "1999-05-28",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/contact: 'Address: C 7/8, Shri Popatlal Dani Bhavan, Near Apana Bazar, Sector 21,Gandhinagar, Gujarat-382021.' Same page prints IFSC HDFC0CTGUCB and DICGC's insured list (21-12-2026) places 'The Gandhinagar Urban Co-Operative Bank Ltd' at Gandhinagar, Gujarat. Both verifiers confirm with identity_ok=true.",
+   "value": "Gandhinagar, Gujarat",
+   "requested_value": "Gandhinagar, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/bank-history confirming registration under the Gujarat Co-operative Societies Act, 1961 as an urban co-operative bank; packet category is ucb-o and DICGC's insured list carries it as a co-operative bank. Both verifiers confirm with identity_ok=true.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/management ('Ashokkumar J. Modi Managing Director / C.E.O.') and tgucb.bank.in/board-of-director ('16. Ashokkumar Jayantilal Modi MD/CEO'; summary card 'Ashokkumar J. Modi Managing Director / C.E.O.'). Public office-holder only. Both verifiers confirm with identity_ok=true.",
+   "value": "Ashokkumar J. Modi",
+   "requested_value": "Ashokkumar J. Modi",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/bank-history: the bank states it 'has been registered under Gujarat Co-operative Societies Act, 1961 on 28-05-1999 and allotted Registration No. Se 28573'; the registering authority under that Act is the Gujarat Registrar of Co-operative Societies. The office is not named verbatim on the page (both verifiers say the same), but the Act and society registration number identify the Gujarat RCS. Both verifiers confirm with identity_ok=true.",
+   "value": "Registrar of Co-operative Societies (RCS), Gujarat",
+   "requested_value": "Registrar of Co-operative Societies (RCS), Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched tgucb.bank.in/bank-history and tgucb.bank.in/contact, both printing 'allotted Registration No. Se 28573' in the bank's About block. Site matches packet apex and IFSC. Both verifiers confirm with identity_ok=true.",
+   "value": "Se 28573",
+   "requested_value": "Se 28573",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
+  },
+  {
+   "at": "2027-01-02T03:10:06.491358+00:00",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Reviewer fetched DICGC's List of Insured Banks, which states 'updated as on December 21, 2026' and lists 'The Gandhinagar Urban Co-Operative Bank Ltd,Gandhinagar,Gujarat'; tgucb.bank.in/contact footer also states 'DICGC Assurance (The Gandhinagar Urban Co-op Bank Ltd is Registered With DICGC)'. Both verifiers confirm with identity_ok=true.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-2ddebde1",
+    "verifier_a": "verifiera-03f747c1",
+    "verifier_b": "verifierb-238e5aa1",
+    "reviewer": "review-be88f6d7"
+   },
+   "bundle": "2027-01-02-030524-batch",
+   "bundle_hashes": {
+    "scout": "6fd9e4ea26668a5683b66403ce8e58964c149745f027573db64a6fb88d605ebd",
+    "verifier-a": "fe36a13764aeebc4bc44f433adefcdfecc0686d156d24831a264a73e7dce2cb3",
+    "verifier-b": "a579f3149092bc8b6badc30d9c8e1a7f0adf559f496bd7ca37dd0df3bb77ed4f",
+    "review": "ae8e0164a2207484670bf2167cb007f65f4f0aa3ffd9b867ec4f37bcd44e6fb4"
+   }
   }
  ]
 }
