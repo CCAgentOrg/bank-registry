@@ -72075,6 +72075,226 @@
     "verifier-b": "3eeca4e9f3b3b8d3ed7539836f8750a84e43d724bb6ec86eda34d83e46e18a19",
     "review": "7a573d3aa498029617b261d2554ee4b19c63c2891d865482c2c29a6cbba191ee"
    }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed, and I re-fetched https://www.dicgc.org.in/insured-banks (HTTP 200), which lists '<li>Devi Gayatri Coop Urban Bank Ltd,Hyderabad,Telangana</li>' among active insured banks; the FY2024-25 annual report (fetched, text extracted) states the bank's DICGC premium payment is up to date. Identity tied by name, Hyderabad location and the devigayatri.bank.in source.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the 26th Annual Report 2024-25 PDF from devigayatri.bank.in and its Final Audit Report reads 'Date of Registration &Business : 17.07.1998 & 25.11.1999. Commencement'; the registration date is the establishment date for the co-operative society, and the site's 'Established in the year 1999' refers to commencement. Value shape YYYY-MM-DD is valid for date_year and matches the Scout value exactly.",
+   "value": "1998-07-17",
+   "requested_value": "1998-07-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "former_names",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched https://devigayatri.bank.in/assets/index-BXBr9Cuh.js (HTTP 200) and read the About text: 'Established in the year 1999 in the name of M/S G.P.R. Co-op. Urban Bank Ltd ... After running successfully for 8 years, the Bank was taken over by Different Management in 2008 and the name changed as Devi Gayatri Co-op. Urban Bank Ltd.' The Scout value drops the 'M/S' prefix, which is not part of the name.",
+   "value": [
+    "G.P.R. Co-op. Urban Bank Ltd"
+   ],
+   "requested_value": [
+    "G.P.R. Co-op. Urban Bank Ltd"
+   ],
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the FY2024-25 annual report PDF, whose cover page gives 'Head Office 1st Floor, Sai Satya Commercial Complex, Bhagyanagar Colony, Near KPHB Metro Station, Kukatpally Main Road, Hyderabad-500 072, Telangana.' City/state ('Kukatpally, Hyderabad, Telangana') is supported.",
+   "value": "Kukatpally, Hyderabad, Telangana",
+   "requested_value": "Kukatpally, Hyderabad, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the FY2024-25 annual report PDF from the packet apex devigayatri.bank.in (title page 'DEVI GAYATRI CO-OPERATIVE URBAN BANK LIMITED 26TH ANNUAL REPORT 2024-25') and the site bundle, which render the same entity; matches the packet name and the apex anchor.",
+   "value": "Devi Gayatri Co-operative Urban Bank Limited",
+   "requested_value": "Devi Gayatri Co-operative Urban Bank Limited",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the FY2024-25 annual report PDF, whose Executives block reads 'Y. Lakshmi Narayana      C.E.O.', and the live site bundle index-BXBr9Cuh.js, which lists {id:1,name:\"Y. Lakshmi Narayana\",position:\"CEO\"} on the current team page, supporting both the value and its currency as of 2027-01-02.",
+   "value": "Y. Lakshmi Narayana",
+   "requested_value": "Y. Lakshmi Narayana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. The bank's own annual report (fetched) titles it a co-operative urban bank and its Chairman's Report records share capital held by 3824 shareholders; the site bundle describes a wide shareholders' base. Registered urban co-operative society owned by members, no government or corporate parent indicated; enum value 'cooperative' is correct for category ucb-o.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the FY2024-25 annual report PDF; its Audit Certificate, item 9, states the Final Audit Report is prepared 'as per the guidelines of Commissioner for Co-operation and Registrar of Co-operative Societies, Telangana and the Chief Auditor of Co-operative Societies, Telangana and other authorities.' Combined with the Telangana head office and Telangana-series registration number TBC 657, the Registrar of Co-operative Societies, Telangana is the registering authority.",
+   "value": "Registrar of Co-operative Societies, Telangana",
+   "requested_value": "Registrar of Co-operative Societies, Telangana",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
+  },
+  {
+   "at": "2027-01-02T00:20:29.593276+00:00",
+   "bank_id": "devi-gayatri-co-operative-urban-bank-limited",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Both verifiers confirmed. I fetched the FY2024-25 annual report PDF and found the Final Audit Report line 'Name of the Urban Bank : Devi Gayatri Co-op.Urban Bank Ltd., With Regd.No. TBC 657' and the General Body Meeting notice 'Devi Gayatri Co-Op. Urban bank Ltd. (Reg. No. TBC 657)'. Exact value matches the Scout claim.",
+   "value": "TBC 657",
+   "requested_value": "TBC 657",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-029fd992",
+    "verifier_a": "verifiera-e321e56a",
+    "verifier_b": "verifierb-538977b9",
+    "reviewer": "review-31bd4cc9"
+   },
+   "bundle": "2027-01-02-001546-batch",
+   "bundle_hashes": {
+    "scout": "86c83a6f00f3731313bf97c0502747d3f93934ed6a2dad1693d946e911e0d62d",
+    "verifier-a": "01e6cbe06606abe3bf5fe757cd1353b9575f662d83b4c935f4751da682b27a13",
+    "verifier-b": "b951df0b1d86806778884b612c94ac3ff9e64354ade7b841c6c22d7f3cae5d17",
+    "review": "2ac97fd9c52380e32c149ad70d39daee4559c881fd9d7f070e6526596ce0b52f"
+   }
   }
  ]
 }
