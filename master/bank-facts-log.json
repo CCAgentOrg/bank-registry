@@ -72799,6 +72799,198 @@
     "verifier-b": "6ad440eac7912cbd418807f26b110496c84e52e840a42f7fcf31b1c7c4ae48d6",
     "review": "48f05e2623ed192dc57d9f688a664cc1f5d0e76d9778c1dffd1cb6479ff9daf8"
    }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "dicgc_insured",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC insured-bank list and it carries 'Gandhidham Co-Operative Bank Ltd,Adipur,Gujarat' (distinct from the separate 'Gandhidham Mercantile Co Op Bank Ltd,Gandhidham,Gujarat' entry), and the bank's own homepage footer states 'DICGC Assurance The Gandhidham Co-op Bank Ltd. is Registered with DICGC.' Both verifiers confirmed with identity_ok; identity tied to apex gcbl.bank.in and the Adipur legal name.",
+   "value": true,
+   "requested_value": true,
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "established",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live /about page states 'The Bank started its business on Tuesday, 17th April 1951', matching the Scout quote verbatim; the FY2024-25 Chairman's Message ('completed 74 successful years', 74th AGM) is consistent with 1951. Both verifiers confirmed. Note the date is commencement of business, the only establishment date the bank publishes.",
+   "value": "1951-04-17",
+   "requested_value": "1951-04-17",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "headquarters",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the DICGC list entry ('Gandhidham Co-Operative Bank Ltd,Adipur,Gujarat') and the official /contact page ('Our Address T.B.X 1&2, Adipur(Kutch) 370205'); Adipur is in Kutch district, Gujarat. Both verifiers confirmed independently.",
+   "value": "Adipur, Gujarat",
+   "requested_value": "Adipur, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "legal_name",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "Live /about page reads 'The Gandhidham Co-Operative Bank Ltd ., was set up by Late Shri Bhai Pratap Dialdas'; DICGC lists 'Gandhidham Co-Operative Bank Ltd'. Matches the packet alias 'THE GANDHIDHAM CO OPERATIVE BANK LIMITED' in standard casing; both verifiers confirmed.",
+   "value": "The Gandhidham Co-operative Bank Ltd.",
+   "requested_value": "The Gandhidham Co-operative Bank Ltd.",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "md_ceo",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the official /bom (Bank Staff) page: 'Bank Officers MR. SURESH GORDHANDAS KESWANI C.E.O - IN - CHARGE'. The bank publishes no separate MD title; the CEO-in-charge is the chief executive office-holder, a public office-holder within scope. Both verifiers confirmed.",
+   "value": "Suresh Gordhandas Keswani",
+   "requested_value": "Suresh Gordhandas Keswani",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "ownership",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "/about states 'The Bank was registered under Bombay Co-Op. Societies Act VII of 1925' and the Chairman's Message reports share capital held by 9870 shareholders; no state or private controlling owner is documented. Category is ucb-o, so enum value 'cooperative' fits. Both verifiers confirmed.",
+   "value": "cooperative",
+   "requested_value": "cooperative",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "registration_authority",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched /chairmans-message, which names 'The Gujarat State Registrar of Co-operative Societies – Gandhinagar, The District Registrar Co-op. Societies – Bhuj', and /about confirming registration as a co-operative society under the Bombay Co-Op. Societies Act VII of 1925 (Gujarat/Kutch jurisdiction). The Gujarat State Registrar is the registering authority; both verifiers confirmed.",
+   "value": "Registrar of Co-operative Societies, Gujarat",
+   "requested_value": "Registrar of Co-operative Societies, Gujarat",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
+  },
+  {
+   "at": "2027-01-02T03:05:25.366461+00:00",
+   "bank_id": "gandhidham-co-operative-bank",
+   "field": "registration_number",
+   "decision": "accept",
+   "basis": "independently-confirmed",
+   "reason": "I fetched the site footer 'Banking Details' block on https://gcbl.bank.in/ : 'Registration No. - 03 RBI License No. - UBD. GJ. 761 P Bank's IFSC - HDFC0CGCBLG'. Value taken verbatim; both verifiers confirmed. It is the short society number only, no act/year suffix published, and is distinct from the RBI licence number.",
+   "value": "03",
+   "requested_value": "03",
+   "confirmations": 3,
+   "runs": {
+    "scout": "scout-d4c0dcca",
+    "verifier_a": "verifiera-71a9515f",
+    "verifier_b": "verifierb-33507007",
+    "reviewer": "review-8efa3639"
+   },
+   "bundle": "2027-01-02-030102-batch",
+   "bundle_hashes": {
+    "scout": "fdbb17a6d082c620e3d3114418e416a80b21436e1ad04d20032e0a4fe20ef45f",
+    "verifier-a": "6d23471923ea05f5f508cd2face55a70e8de7554851068b37bbf98d2066db7a0",
+    "verifier-b": "24b3537f1f38e76f7ddaf4ae9ffebbfdc5d3fa311e1e3209bfad5b00ec189ac7",
+    "review": "f028e51e08852970390f97788c0af91d32f90dae42bcb258e03fe1f06ac56163"
+   }
   }
  ]
 }
